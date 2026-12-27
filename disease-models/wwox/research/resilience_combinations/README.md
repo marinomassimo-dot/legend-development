@@ -460,3 +460,9 @@ Strengthen the conditional mechanism for NAC with creatine. Keep current ranking
 [How much protection can the active enzyme retain?](../axonal_reserve_20261225/recovery71.md) · [Mechanism](2026-12-27.71.json) · [Delivery](delivery/2026-12-27.71.json)
 
 Retain a prevention comparison for NAC with creatine. Stop using rapid direct peroxide removal to support the pair. Keep the delivery order unchanged.
+
+## 2026-12-27T04:15:48Z · Cycle 72
+
+[Which partner reaches a usable pool?](../axonal_reserve_20261225/recovery72.md) · [Mechanism](2026-12-27.72.json) · [Delivery](delivery/2026-12-27.72.json)
+
+Preserve both creatine pairs as conditional tests and distinguish NAC response by synthesis competence. Reopen glial release as a question only. Neither co-presence nor separation of NAC and sulforaphane has established superiority.

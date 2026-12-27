@@ -1,0 +1,29 @@
+{
+  "id": "recovery72-tracer",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery72.md",
+  "topics": [
+    "GATM",
+    "GAMT",
+    "SLC6A8",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery72-supply",
+    "finding:recovery72-pv"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "Separate tracer experiments show two distinct ways to build a neuronal pool",
+  "finding": "Cultured granule neurons accumulated labelled exogenous creatine to 91 percent of the intracellular pool in one assay. In another, precursor labelling accounted for about 2.7 percent after 24 hours.",
+  "limits": "Figure 2 and Table 2. Culture media and starting pools differ. These figures cannot be added or used to estimate in vivo reliance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "pmid-22536786"
+  ],
+  "show_limits": true,
+  "pmid": "22536786",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 21
+}

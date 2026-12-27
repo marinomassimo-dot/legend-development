@@ -1,0 +1,29 @@
+{
+  "id": "recovery72-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery72.md",
+  "topics": [
+    "GAMT",
+    "Oligodendrocytes",
+    "Myelin",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery72-supply",
+    "finding:recovery72-tracer"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "A glial synthesis defect can change myelin repair without demonstrating export",
+  "finding": "Conditional Gamt loss delayed remyelination after a focal lesion, with lower lesion MBP coverage at day 20.",
+  "limits": "Figure 6. This result can reflect a requirement within glia. Transfer into a neighbouring axon was not measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "pmid-36732069"
+  ],
+  "show_limits": true,
+  "pmid": "36732069",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 23
+}

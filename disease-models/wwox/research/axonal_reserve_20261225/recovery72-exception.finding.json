@@ -1,0 +1,28 @@
+{
+  "id": "recovery72-exception",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery72.md",
+  "topics": [
+    "NAC",
+    "GCLC",
+    "Lipid peroxidation"
+  ],
+  "related": [
+    "finding:recovery72-gcl",
+    "finding:recovery71-rates"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "Protection can persist under attempted synthesis blockade in another system",
+  "finding": "HT22 cells showed less lipid oxidation and better viability when NAC was present during BSO exposure.",
+  "limits": "Figure 3H–N. A cell line and different injury. Residual synthesis during the combined condition remains unresolved. The result cannot identify persulfides or direct scavenging as the route.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "pmid-42032582"
+  ],
+  "show_limits": true,
+  "pmid": "42032582",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 33
+}

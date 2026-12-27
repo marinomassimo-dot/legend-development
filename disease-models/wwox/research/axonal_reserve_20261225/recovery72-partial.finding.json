@@ -1,0 +1,27 @@
+{
+  "id": "recovery72-partial",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery72.md",
+  "topics": [
+    "SLC6A8",
+    "Creatine",
+    "Memory"
+  ],
+  "related": [
+    "finding:recovery72-pv"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "Partial return of brain creatine separates functional outcomes",
+  "finding": "Perinatal transporter restoration in deficient mice brought brain creatine to roughly half the wild-type value. At P100 object recognition improved while Y-maze performance did not.",
+  "limits": "Figure 6D–E and brain concentration results. The two tasks cannot supply a general threshold for inhibitory recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "pmid-40729420"
+  ],
+  "show_limits": true,
+  "pmid": "40729420",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 15
+}

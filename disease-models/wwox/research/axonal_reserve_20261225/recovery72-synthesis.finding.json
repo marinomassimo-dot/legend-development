@@ -1,0 +1,31 @@
+{
+  "id": "recovery72-synthesis",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery72.md",
+  "topics": [
+    "WWOX",
+    "GCLC",
+    "GCLM",
+    "GSS",
+    "SLC1A1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery72-uptake",
+    "finding:recovery71-window"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "The small coordinated change in synthesis genes warrants a class check",
+  "finding": "In the same GABA profiles Slc1a1 was 1.048 while Gclc, Gclm and Gss were 0.865, 0.913 and 0.885. In excitatory profiles they were 0.988, 0.977, 1.056 and 0.904. Lamp5 Gclc alone was 1.129.",
+  "limits": "A small exploratory contrast. Inhibition of synthesis, a cell-type interaction and cysteine sufficiency have not been established. Test the influence of general RNA composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 29
+}

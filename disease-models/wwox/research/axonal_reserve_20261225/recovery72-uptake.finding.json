@@ -1,0 +1,30 @@
+{
+  "id": "recovery72-uptake",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery72.md",
+  "topics": [
+    "WWOX",
+    "SLC6A8",
+    "PVALB",
+    "SST",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:recovery71-influence",
+    "finding:recovery71-release"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "The cortical mosaic gives little support for widespread loss of transporter RNA",
+  "finding": "At five depth bands, matched guide to control Slc6a8 RNA ratios were 1.087 in GABA and 1.055 in glutamatergic cells. In Lamp5, Pvalb and Sst they were 1.096, 1.062 and 1.056. Omitting each litter left 1.053–1.131 for pooled GABA.",
+  "limits": "Predicted classes, one postnatal perturbation screen, different support for each subset. RNA cannot establish surface delivery or uptake against an impaired ionic gradient.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 11
+}

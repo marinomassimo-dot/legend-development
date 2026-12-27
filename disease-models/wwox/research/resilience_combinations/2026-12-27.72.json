@@ -1,0 +1,2928 @@
+[
+  {
+    "id": "nam-pyruvate",
+    "rank": 1,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Pyruvate"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "NAD replenishment and fuel use. NAM supplies salvage. Pyruvate can support cytosolic NAD⁺ regeneration or mitochondrial oxidation.",
+    "assessment": "A rise in tissue nicotinamide may fail to restore local NAD. Retain the rapid recovery question at matched work.",
+    "limit": "Incremental functional benefit in WOREE is unknown. Check PRPP, mitochondrial NADP, fuel entry and the competing effect of NAM alone.",
+    "test": "Measure salvage and consumption as well as pyruvate oxidation. Compare each component independently.",
+    "findings": [
+      "recovery61-unused",
+      "recovery61-parent",
+      "recovery61-regionnad",
+      "recovery61-rule",
+      "recovery60-tracer",
+      "recovery60-arousal",
+      "recovery60-ocular",
+      "recovery60-test",
+      "recovery44-first",
+      "recovery44-fork",
+      "recovery44-cost",
+      "recovery44-choice",
+      "recovery34-region",
+      "recovery34-strain",
+      "recovery34-robust",
+      "recovery34-circuit",
+      "recovery34-decision",
+      "relay-delivery",
+      "coupling-budget",
+      "coupling-test",
+      "receiver-nam",
+      "receiver-pyr",
+      "receiver-idh",
+      "receiver-damage",
+      "debt-choice",
+      "debt-lag",
+      "debt-order",
+      "debt-cost",
+      "converge-stress",
+      "converge-budget",
+      "converge-cost",
+      "converge-reserve",
+      "converge-test",
+      "endpoint-trial",
+      "endpoint-reuse",
+      "endpoint-scale",
+      "endpoint-single",
+      "endpoint-choice",
+      "ribose-mouse",
+      "ribose-mosaic",
+      "ribose-organoid",
+      "ribose-km",
+      "ribose-sensitivity",
+      "ribose-distal",
+      "ribose-decision",
+      "pooltransfer-target",
+      "pooltransfer-age",
+      "pooltransfer-joint",
+      "pooltransfer-carrier",
+      "pooltransfer-chemistry",
+      "pooltransfer-test",
+      "nnt-pool",
+      "nnt-balance",
+      "nnt-human",
+      "nnt-empty",
+      "nnt-peroxide",
+      "nnt-backup",
+      "nnt-reverse",
+      "idh1-matrix",
+      "idh1-reverse",
+      "pgd-alternative",
+      "pgd-entry",
+      "axon-pair",
+      "axon-refill",
+      "axon-lipoyl",
+      "axon-poolcheck"
+    ],
+    "papers": [
+      "25855193",
+      "40069789",
+      "12834263",
+      "1837697",
+      "31745228",
+      "42517851",
+      "28397310",
+      "33318177",
+      "42039528",
+      "27049945",
+      "34268881",
+      "33914858",
+      "24722990",
+      "30281804",
+      "26256392",
+      "28817799",
+      "36202854",
+      "42575457",
+      "40258949",
+      "18823127",
+      "38282024",
+      "34792559",
+      "41167798",
+      "41137997",
+      "29074724",
+      "31553812",
+      "24987120",
+      "24841105",
+      "22416140",
+      "41997149",
+      "39809779",
+      "34433814",
+      "16804088",
+      "9607305",
+      "34634460",
+      "41273355"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "nac-sfn",
+    "rank": 1,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Sulforaphane"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Cysteine supply and inducible antioxidant defence. NAC supplies precursor while sulforaphane can activate NRF2.",
+    "assessment": "An absolute incompatibility is unsupported. Compare order and free inducer exposure with glutathione synthesis and inhibitory recovery at equal work.",
+    "limit": "NAC can alter accessible sulforaphane in vitro. Seizures were compared with vehicle only. A larger cystine exchange response could raise extracellular glutamate.",
+    "test": "Separate altered uptake from loss of induction and verify greater neuronal protection at similar work.",
+    "findings": [
+      "recovery72-synthesis",
+      "recovery72-gcl",
+      "recovery72-exception",
+      "recovery72-matrix",
+      "recovery72-return",
+      "recovery71-csf",
+      "recovery71-rates",
+      "recovery71-order",
+      "recovery58-primary",
+      "recovery58-spheroids",
+      "recovery58-modules",
+      "recovery58-fork",
+      "recovery55-outside",
+      "recovery55-within",
+      "recovery55-regional",
+      "recovery55-sfn",
+      "recovery55-scale",
+      "recovery54-pre",
+      "recovery54-redox",
+      "recovery54-energy",
+      "recovery47-subunits",
+      "recovery47-matched",
+      "recovery47-timing",
+      "recovery44-first",
+      "recovery44-fork",
+      "recovery44-cost",
+      "recovery44-choice",
+      "recovery39-signal",
+      "recovery39-selection",
+      "recovery39-transfer",
+      "recovery39-state",
+      "recovery34-region",
+      "recovery34-strain",
+      "recovery34-robust",
+      "recovery34-circuit",
+      "recovery34-decision",
+      "recovery31-steps",
+      "recovery31-staged",
+      "recovery31-access",
+      "relay-delivery",
+      "coupling-timing",
+      "coupling-test",
+      "receiver-supply",
+      "receiver-gsr",
+      "receiver-sfn",
+      "receiver-chem",
+      "receiver-nac",
+      "debt-schedule",
+      "debt-protein",
+      "debt-glia",
+      "debt-immature",
+      "converge-cell",
+      "converge-mixture",
+      "converge-guide",
+      "converge-human",
+      "converge-glia",
+      "converge-test",
+      "timing-schedule",
+      "timing-scale",
+      "timing-culture",
+      "timing-long",
+      "timing-entry",
+      "timing-release",
+      "timing-recovery",
+      "timing-test",
+      "gclreserve-induction",
+      "gclreserve-tissue",
+      "gclreserve-length",
+      "gclreserve-cell",
+      "gclreserve-nac",
+      "gclreserve-test",
+      "astrostate-signal",
+      "astrostate-warning",
+      "astrostate-state",
+      "astrostate-prediction",
+      "nrfwindow-mouse",
+      "nrfwindow-human",
+      "nrfwindow-identity",
+      "nrfwindow-time",
+      "nrfwindow-decision",
+      "sfn-state",
+      "sfn-clearance",
+      "sfn-opposite",
+      "sfn-pgd",
+      "pgd-rival",
+      "pgd-induction",
+      "lipid-gsh",
+      "lipid-astro",
+      "coq-gsh-test",
+      "axon-forkglut"
+    ],
+    "papers": [
+      "42039528",
+      "26572666",
+      "42032582",
+      "34854886",
+      "34202008",
+      "34208683",
+      "20541518",
+      "26687838",
+      "28817799",
+      "33914858",
+      "25100596",
+      "20164340",
+      "22300409",
+      "39520658",
+      "31145451",
+      "21490221",
+      "20888844",
+      "25967870",
+      "37549281",
+      "33079284",
+      "34268881",
+      "27354390",
+      "21945305",
+      "16081425",
+      "21657237",
+      "24952354",
+      "22065904",
+      "37584212",
+      "41137997",
+      "23922950",
+      "36598650",
+      "24814729",
+      "39028412",
+      "28940353",
+      "34433814",
+      "16804088",
+      "9607305",
+      "35453441",
+      "34634460",
+      "41273355",
+      "15342727"
+    ],
+    "change": "Stable",
+    "reason": "An absolute incompatibility is unsupported. Compare order and free inducer exposure with glutathione synthesis and inhibitory recovery at equal work.",
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "creatine-pyruvate",
+    "rank": 3,
+    "components": [
+      "Creatine",
+      "Pyruvate"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Starting PCr reserve and recovery. Creatine can expand the buffer. Pyruvate could supply energy to refill it.",
+    "assessment": "Test uptake and restoration of the phosphocreatine pool independently. Partial pool restoration can support selected functions while leaving others affected.",
+    "limit": "No single-component arms in that comparison. A larger PCr pool can mimic faster recovery. Pyruvate entry remains uncertain.",
+    "test": "Require absolute support of sustained work and a separate measurement of exchange and fractional PCr refill.",
+    "findings": [
+      "recovery72-uptake",
+      "recovery72-partial",
+      "recovery72-tracer",
+      "recovery72-glia",
+      "recovery72-driver",
+      "recovery69-panel",
+      "recovery69-opposite",
+      "recovery69-select",
+      "recovery69-overshoot",
+      "recovery69-compensate",
+      "recovery69-loading",
+      "recovery69-transfer",
+      "recovery68-litter",
+      "recovery68-identity",
+      "recovery68-kinase",
+      "recovery68-partners",
+      "recovery68-surface",
+      "recovery68-glia",
+      "recovery67-current",
+      "recovery67-oxidation",
+      "recovery67-pair",
+      "recovery67-salt",
+      "recovery67-work",
+      "recovery66-shuttle",
+      "recovery66-nonpv",
+      "recovery66-small",
+      "recovery66-ck",
+      "recovery66-gradient",
+      "recovery65-span",
+      "recovery65-state",
+      "recovery65-reserve",
+      "recovery65-shuttle",
+      "recovery65-matrix",
+      "recovery65-bypass",
+      "recovery64-match",
+      "recovery64-opposing",
+      "recovery64-transfer",
+      "recovery64-threshold",
+      "recovery64-sugar",
+      "recovery64-axons",
+      "recovery64-age",
+      "recovery64-trade",
+      "recovery63-larger",
+      "recovery63-local",
+      "recovery63-matrix",
+      "recovery63-carrier",
+      "recovery63-age",
+      "recovery63-decision",
+      "recovery62-nuclear",
+      "recovery62-bulk",
+      "recovery62-mosaic",
+      "recovery62-p47t",
+      "recovery62-emb",
+      "recovery62-alternative",
+      "recovery62-calcium",
+      "recovery62-pyruvate",
+      "recovery62-fork",
+      "recovery59-creatine",
+      "recovery59-salt",
+      "recovery59-joint",
+      "recovery59-choice",
+      "recovery54-pre",
+      "recovery54-redox",
+      "recovery54-energy",
+      "recovery53-receptor",
+      "recovery53-divert",
+      "recovery53-tonic",
+      "recovery53-conflict",
+      "recovery36-geometry",
+      "recovery36-measure",
+      "recovery36-isoform",
+      "recovery25-entry",
+      "recovery25-pv",
+      "recovery25-pediatric",
+      "recovery25-time",
+      "relay-choice",
+      "relay-glucose",
+      "coupling-kv",
+      "coupling-substrate",
+      "receiver-pyr",
+      "lipid-reserve",
+      "nadpath-carbon",
+      "nadpath-buffer",
+      "axon-reserve"
+    ],
+    "papers": [
+      "42039528",
+      "40729420",
+      "22536786",
+      "36732069",
+      "39792585",
+      "11746413",
+      "15341516",
+      "15056469",
+      "24260123",
+      "42315503",
+      "38126335",
+      "22347384",
+      "31352540",
+      "17997838",
+      "17028195",
+      "33914858",
+      "35387872",
+      "39546604",
+      "41704780",
+      "34268881",
+      "31862210",
+      "28414271",
+      "34432991",
+      "41980949",
+      "17409239",
+      "20510449",
+      "40691517",
+      "30874549",
+      "36828035",
+      "20695846",
+      "28779130",
+      "38265104",
+      "41671086",
+      "23430365",
+      "17409226",
+      "16736046",
+      "12701813",
+      "24841105",
+      "10484486",
+      "38266642",
+      "17290782",
+      "29490274",
+      "28572496",
+      "22521466",
+      "15342727",
+      "37024754",
+      "25100596",
+      "34634460"
+    ],
+    "change": "Stable",
+    "reason": "Test uptake and restoration of the phosphocreatine pool independently. Partial pool restoration can support selected functions while leaving others affected.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "b2-ubiquinol",
+    "rank": 3,
+    "components": [
+      "Riboflavin (B2)",
+      "Ubiquinol"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Flavin availability and membrane protection. Riboflavin supplies FAD precursors. Ubiquinol provides reduced CoQ.",
+    "assessment": "Retain a membrane recycling comparison when oxidised fraction is high despite adequate substrate. The apparent fall in PV Lpcat3 is filter-sensitive.",
+    "limit": "Protein stabilization may occur without catalysis. GSH can contribute to recycling. A different CoQ10 preparation cannot validate this pair.",
+    "test": "Measure membrane quinol turnover alongside oxidised and parent phospholipids. Require preserved late inhibitory output and added benefit over each component.",
+    "findings": [
+      "recovery55-sensitivity",
+      "recovery55-reflow",
+      "recovery55-cost",
+      "recovery55-lipid",
+      "recovery49-substrate",
+      "recovery49-remodel",
+      "recovery49-cross",
+      "recovery32-inhibitor",
+      "recovery32-species",
+      "recovery32-flavin",
+      "vitamin-ce-single",
+      "lipid-recycling",
+      "lipid-fad",
+      "coq-gsh",
+      "coq-surface",
+      "axon-forkentry"
+    ],
+    "papers": [
+      "42039528",
+      "35197442",
+      "42094061",
+      "32364701",
+      "41826699",
+      "41826758",
+      "37767398",
+      "41126967",
+      "37380771",
+      "27842066",
+      "33914858"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "pyruvate-nac",
+    "rank": 3,
+    "components": [
+      "Pyruvate",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Energy recovery and GSH synthesis. Pyruvate can restore energy. NAC could address residual cysteine limitation.",
+    "assessment": "Keep the comparison of glutathione supply and metabolic replenishment. Direct chemical rates alone do not explain restored neuronal function.",
+    "limit": "Each may already reduce oxidant signals alone. Chemical peroxide removal and excessive glutamate release could mimic or offset benefit.",
+    "test": "Check new GSH separately from recycling. Require more late inhibitory output than either single with stable ambient glutamate and a cell-free peroxide control.",
+    "findings": [
+      "recovery71-window",
+      "recovery71-csf",
+      "recovery71-rates",
+      "recovery71-pyruvate",
+      "recovery55-drive",
+      "recovery55-outside",
+      "recovery55-receptor",
+      "recovery55-within",
+      "recovery51-viable",
+      "recovery51-adapt",
+      "recovery51-plasticity",
+      "recovery38-site",
+      "recovery38-transport",
+      "recovery38-disease",
+      "recovery38-transfer",
+      "receiver-pyr",
+      "receiver-nac",
+      "converge-redundancy",
+      "converge-stress",
+      "converge-test",
+      "pooltransfer-chemistry",
+      "pooltransfer-test",
+      "gclreserve-human",
+      "gclreserve-scenario",
+      "gclreserve-nac",
+      "astrostate-signal",
+      "astrostate-state",
+      "astrostate-tissue",
+      "astrostate-human",
+      "astrostate-prediction",
+      "idh1-gate",
+      "idh1-local",
+      "idh1-comparison",
+      "pgd-rival",
+      "pgd-oxidase",
+      "axon-forknac",
+      "axon-forkglut",
+      "axon-forkoxid"
+    ],
+    "papers": [
+      "17097623",
+      "26572666",
+      "34208683",
+      "31862934",
+      "28150440",
+      "25100596",
+      "42039528",
+      "20633346",
+      "31079872",
+      "19503084",
+      "28827794",
+      "33914858",
+      "34268881",
+      "27354390",
+      "21657237",
+      "16081425",
+      "21945305",
+      "40258949",
+      "20182801",
+      "41137997",
+      "24841105",
+      "28940353",
+      "8043295",
+      "34707288",
+      "27888692",
+      "10759548",
+      "17426643",
+      "16984644"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "metabolic substrate",
+      "medicine and supplement"
+    ]
+  },
+  {
+    "id": "nam-creatine",
+    "rank": 6,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Creatine"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "NAD salvage and PCr buffering. Supply NAD precursor alongside creatine for a low starting reserve.",
+    "assessment": "Keep the reserve comparison. Intact CSF nicotinamide varies across participants and salvage could still limit use.",
+    "limit": "Lesion protection does not establish a faster refill rate. An increase in total creatine may leave usable PCr unchanged.",
+    "test": "Assess parent, compartmental NAD change and the additional contribution to repeated function over creatine alone.",
+    "findings": [
+      "recovery61-parent",
+      "recovery61-regionnad",
+      "recovery61-rule",
+      "recovery60-tracer",
+      "recovery60-arousal",
+      "recovery60-phosphate",
+      "recovery60-pressure",
+      "recovery60-test",
+      "recovery44-first",
+      "recovery44-fork",
+      "recovery44-cost",
+      "recovery44-choice",
+      "recovery40-contact",
+      "recovery40-catalysis",
+      "recovery40-recipient",
+      "recovery40-direct",
+      "recovery34-region",
+      "recovery34-strain",
+      "recovery34-robust",
+      "recovery34-circuit",
+      "recovery34-decision",
+      "recovery26-salvage",
+      "recovery26-disposal",
+      "recovery26-methyl",
+      "recovery26-brain",
+      "relay-delivery",
+      "axon-choose",
+      "axon-loading",
+      "axon-reserve"
+    ],
+    "papers": [
+      "40069789",
+      "12834263",
+      "1837697",
+      "31745228",
+      "38418482",
+      "28397310",
+      "10727643",
+      "18823127",
+      "42532849",
+      "42039528",
+      "16804088",
+      "9607305",
+      "15094054",
+      "16336223",
+      "34634460",
+      "41273355"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "creatine-coq",
+    "rank": 6,
+    "components": [
+      "Creatine",
+      "Coenzyme Q10 (CoQ10)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "PCr buffering and electron transfer. Creatine may support reserve while CoQ10 addresses a separate respiratory constraint.",
+    "assessment": "Less support for a phosphocreatine recovery interpretation. Retain the distinct preclinical redox comparison and withhold a claim of calcium-coupled rescue.",
+    "limit": "Survival can change the tissue readout. The report does not establish the same result with ubiquinol or in WWOX neurons.",
+    "test": "Drop CoQ10 from the recovery hypothesis if only the ratio rises or the pair fails to exceed the better single at comparable work.",
+    "findings": [
+      "recovery64-coq",
+      "recovery64-joint",
+      "recovery64-trade",
+      "lipid-reserve",
+      "axon-third"
+    ],
+    "papers": [
+      "18464278",
+      "25792086",
+      "41980949",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2866530/"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-naca",
+    "rank": 6,
+    "components": [
+      "Riboflavin (B2)",
+      "N-acetylcysteine amide (NACA)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Flavin supply and thiol protection. The amide is chemically distinct from ordinary NAC.",
+    "assessment": "In two riboflavin transporter deficiency lines, the estimated neurite length gain over the better single was about 17 and 16 µm.",
+    "limit": "Exploratory bar readings in a different disorder. Related panels reuse biological material. Growth alone cannot establish circuit rescue.",
+    "test": "Verify the amide and intracellular exposure. Require an incremental evoked response after matching neurite mass and connectivity.",
+    "findings": [
+      "flavin-amide",
+      "flavin-partner-controls"
+    ],
+    "papers": [
+      "33468503",
+      "33317017"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "investigational drug"
+    ]
+  },
+  {
+    "id": "nac-probenecid",
+    "rank": 6,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Probenecid"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "GSH supply and retention. NAC supports synthesis while probenecid may reduce export.",
+    "assessment": "Consider only if newly made neuronal GSH is lost rapidly. A rat neuronal stretch study found improved retention and injury measures.",
+    "limit": "Retaining GSH in astrocytes might reduce supply to neurons. Transport and channel effects can confound attribution.",
+    "test": "Resolve export and transfer in both directions. Drop retention blockade if neuronal supply or late inhibition worsens despite higher tissue GSH.",
+    "findings": [
+      "relay-delivery",
+      "lipid-astro",
+      "axon-forkglut"
+    ],
+    "papers": [
+      "26830358",
+      "16539673"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "medicine and supplement",
+      "prescription drug"
+    ]
+  },
+  {
+    "id": "ascorbate-tocopherol",
+    "rank": 6,
+    "components": [
+      "Ascorbic acid",
+      "Alpha-tocopherol (vitamin E)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Aqueous and membrane antioxidant protection downstream of a possible PGD limitation.",
+    "assessment": "Stronger as a preventive comparison in low-reserve settings. Aged rat functional results support the comparison while young animals and unclear component attribution constrain transfer.",
+    "limit": "In rats the singles improved GSH/GSSG without detected seizure improvement. Ascorbate alone lowered evoked output in slices.",
+    "test": "Check both singles, tissue pools, parent lipid and absolute second response at matched fibre recruitment. Reject a relative gain from lower baseline.",
+    "findings": [
+      "recovery56-diet",
+      "recovery56-cytokine",
+      "recovery56-volley",
+      "recovery55-sensitivity",
+      "recovery55-reflow",
+      "recovery55-cost",
+      "recovery55-lipid",
+      "recovery55-dual",
+      "recovery49-substrate",
+      "recovery49-remodel",
+      "recovery49-cross",
+      "recovery44-first",
+      "recovery44-fork",
+      "recovery44-cost",
+      "recovery44-choice",
+      "recovery34-region",
+      "recovery34-strain",
+      "recovery34-robust",
+      "recovery34-circuit",
+      "recovery34-decision",
+      "recovery33-status",
+      "recovery33-tissue",
+      "recovery33-counter",
+      "relay-delivery",
+      "ascshift-pool",
+      "ascshift-time",
+      "ascshift-gsh",
+      "ascshift-tracer",
+      "ascshift-export",
+      "ascshift-neuron",
+      "ascshift-guide",
+      "ascshift-organoid",
+      "ascshift-region",
+      "ascshift-test",
+      "vitamin-ce-culture",
+      "vitamin-ce-retention",
+      "vitamin-ce-single",
+      "vitamin-ce-output",
+      "vitamin-ce-transport",
+      "vitamin-ce-oxidized",
+      "pgd-protection",
+      "pgd-regional"
+    ],
+    "papers": [
+      "9575163",
+      "10995825",
+      "24605086",
+      "42039528",
+      "35197442",
+      "42094061",
+      "32364701",
+      "36830006",
+      "41832615",
+      "8219012",
+      "12763044",
+      "37767398",
+      "35276972",
+      "26497038",
+      "41830672",
+      "22300409",
+      "16198226",
+      "33914858",
+      "34268881",
+      "39468205",
+      "22878647",
+      "22431837",
+      "16804088",
+      "9607305",
+      "34634460",
+      "41273355",
+      "27842066"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "omaveloxolone-aebsf",
+    "rank": 6,
+    "components": [
+      "Omaveloxolone (RTA 408)",
+      "AEBSF"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Inducible NRF2 defences plus reduced oxidant generation. A benchmark for acting on supply and demand together.",
+    "assessment": "An acquired epilepsy study in rats compared both components and the pair. Seizure freedom vs vehicle was 4/10 vs 1/10 over 12 weeks, 7/10 vs 1/10 in weeks 8–12.",
+    "limit": "The windows overlap. AEBSF also inhibits serine proteases. The chronic comparison lacked both singles. No direct PGD or WWOX result.",
+    "test": "Require target-specific confirmation, intact maturation and plasticity, and incremental useful inhibition over each component.",
+    "findings": [
+      "nrfwindow-repair",
+      "nrfwindow-time",
+      "pgd-dual",
+      "pgd-plasticity",
+      "pgd-induction"
+    ],
+    "papers": [
+      "31382215",
+      "9148950",
+      "30181899",
+      "25967870",
+      "37291151"
+    ],
+    "component_types": [
+      "prescription drug",
+      "experimental probe"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "pyruvate-dca",
+    "rank": 6,
+    "components": [
+      "Pyruvate",
+      "Dichloroacetate (DCA)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Substrate delivery plus inhibition of pyruvate dehydrogenase kinases when excess PDH phosphorylation limits oxidation.",
+    "assessment": "Rat ischemia survival improved beyond each component. After experimental seizures, ATP and behaviour improved versus vehicle. No component comparison on those two outcomes.",
+    "limit": "DCA alone slightly favoured seizures in one mouse test. US approval of sodium DCA covers primary PDCD only. Neuropathy and ketoacidosis risks. No WOREE efficacy.",
+    "test": "Compare active to maximally dephosphorylated PDH. Require preserved glial supply or measured replacement, neuronal oxidation and stronger repeat inhibition than both components at matched work.",
+    "findings": [
+      "cofactor-p17",
+      "cofactor-matrix",
+      "cofactor-redox",
+      "cofactor-hif",
+      "cofactor-test",
+      "pdp-neurons",
+      "pdp-tissue",
+      "pdp-kinase",
+      "pdp-human",
+      "pdp-local",
+      "pdp-headroom",
+      "pdp-cost",
+      "pdp-calcium",
+      "pdp-learning",
+      "pdp-replace",
+      "pdp-test",
+      "hiftransfer-seizure",
+      "hiftransfer-ischemia",
+      "hiftransfer-risk",
+      "hiftransfer-scope",
+      "hiftransfer-test",
+      "hiftransfer-neuron",
+      "hiftransfer-human",
+      "hiftransfer-guide"
+    ],
+    "papers": [
+      "36432491",
+      "29593636",
+      "29913407",
+      "42770298",
+      "33914858",
+      "34268881",
+      "42039528",
+      "20544852",
+      "27909264",
+      "30809587",
+      "31286064",
+      "17035501",
+      "19686241",
+      "30008376"
+    ],
+    "component_types": [
+      "metabolic substrate",
+      "prescription drug"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nac-creatine",
+    "rank": 13,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Thiol defence and PCr availability. One component could preserve creatine kinase while the other supplies its substrate.",
+    "assessment": "A broad neuronal transporter RNA deficit looks less likely in one screen. Keep kinase protection conditional on actual uptake and glutathione production.",
+    "limit": "Overlapping effects on one enzyme may make the pair redundant. The study does not supply a combined arm.",
+    "test": "Separate labelled uptake and synthesis, measured creatine and kinase flux from a sustained inhibitory response at matched work.",
+    "findings": [
+      "recovery72-uptake",
+      "recovery72-pv",
+      "recovery72-partial",
+      "recovery72-supply",
+      "recovery72-tracer",
+      "recovery72-glia",
+      "recovery72-driver",
+      "recovery72-synthesis",
+      "recovery72-gcl",
+      "recovery72-exception",
+      "recovery71-influence",
+      "recovery71-shuffle",
+      "recovery71-retina",
+      "recovery71-release",
+      "recovery71-window",
+      "recovery71-repair",
+      "recovery71-csf",
+      "recovery71-rates",
+      "recovery70-paired",
+      "recovery70-scales",
+      "recovery70-specific",
+      "recovery70-local",
+      "recovery70-thiol",
+      "recovery70-choice",
+      "recovery67-current",
+      "recovery67-oxidation",
+      "recovery67-work",
+      "recovery44-first",
+      "recovery44-fork",
+      "recovery44-cost",
+      "recovery44-choice",
+      "recovery37-pump",
+      "recovery37-window",
+      "recovery37-reagent",
+      "recovery37-tradeoff",
+      "recovery35-animals",
+      "recovery35-nuclei",
+      "recovery35-sensitivity",
+      "recovery34-region",
+      "recovery34-strain",
+      "recovery34-robust",
+      "recovery34-circuit",
+      "recovery34-decision",
+      "recovery27-intersection",
+      "recovery27-reversible",
+      "recovery27-alternative",
+      "recovery27-cost",
+      "flavin-reserve-exchange",
+      "axon-forkglut",
+      "axon-loading"
+    ],
+    "papers": [
+      "42039528",
+      "36882863",
+      "40729420",
+      "22536786",
+      "36732069",
+      "39792585",
+      "26572666",
+      "42032582",
+      "20445106",
+      "38126335",
+      "17097623",
+      "24955845",
+      "34208683",
+      "23715059",
+      "10976754",
+      "22347384",
+      "23640702",
+      "6296376",
+      "9607305",
+      "18304734",
+      "21490221",
+      "16804088",
+      "21993987",
+      "18925260",
+      "19624717",
+      "34634460",
+      "41273355"
+    ],
+    "change": "Stable",
+    "reason": "A broad neuronal transporter RNA deficit looks less likely in one screen. Keep kinase protection conditional on actual uptake and glutathione production.",
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "nr-pyruvate",
+    "rank": 13,
+    "components": [
+      "Nicotinamide riboside (NR)",
+      "Pyruvate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Riboside-derived NAD and pyruvate use. Compare a different entry route into NAD salvage.",
+    "assessment": "Keep as a precursor comparison if NR reaches the relevant compartment. The organoid RNA signal does not establish an NR advantage over NAM.",
+    "limit": "NR cleavage may deliver NAM. Distal NMN accumulation or poor pyruvate entry could defeat the rationale.",
+    "test": "Verify intact ribose retention, NMN conversion, PRPP and axonal response versus NAM plus pyruvate and each single. Drop the bypass if both routes converge through NAM.",
+    "findings": [
+      "relay-reversal",
+      "relay-rates",
+      "debt-axon",
+      "debt-org",
+      "debt-p17",
+      "debt-mosaic",
+      "converge-cell",
+      "converge-mixture",
+      "converge-guide",
+      "converge-human",
+      "converge-cost",
+      "ribose-entry",
+      "ribose-brain",
+      "ribose-human",
+      "ribose-mosaic",
+      "ribose-organoid",
+      "ribose-mouse",
+      "ribose-distal",
+      "ribose-decision",
+      "nadpath-decision",
+      "axon-salvage",
+      "axon-antagonism"
+    ],
+    "papers": [
+      "36265580",
+      "29874584",
+      "29685734",
+      "41858901",
+      "42039528",
+      "34268881",
+      "33914858",
+      "38282024",
+      "18823127",
+      "29074724",
+      "39352636",
+      "25908823",
+      "35198877"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "nr-creatine",
+    "rank": 13,
+    "components": [
+      "Nicotinamide riboside (NR)",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Compartmental NAD supply and starting PCr. Creatine addresses reserve while NR supplies a salvage route.",
+    "assessment": "Check distal NR use and SARM1-dependent NAD consumption before comparing added reserve. No pair-specific harm demonstrated.",
+    "limit": "Preloading and post-injury rescue are different questions. A larger somatic NAD pool can hide distal loss.",
+    "test": "Require higher usable PCr and preserved axonal NAD without a rise in SARM1 activity. Compare with the NAM pair and both single agents.",
+    "findings": [
+      "relay-reversal",
+      "relay-rates",
+      "nadpath-decision",
+      "nadpath-fuel",
+      "axon-reserve",
+      "axon-antagonism"
+    ],
+    "papers": [
+      "22521466",
+      "39352636",
+      "35198877"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "alcar-creatine",
+    "rank": 13,
+    "components": [
+      "Acetyl-L-carnitine (ALCAR)",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Alternative acetyl supply and PCr buffering. ALCAR might support oxidative refill if its acetyl group reaches neuronal metabolism.",
+    "assessment": "Keep as a bypass question when pyruvate use is impaired. Brain tracer uptake alone cannot establish neuronal oxidation.",
+    "limit": "Rat cortical neurons did not show a respiratory capacity gain in the cited comparison. Acetyl carbon may enter other pools.",
+    "test": "Require neuronal carbon incorporation into oxidative metabolism and faster PCr refill over loaded creatine alone. Control recruitment and lipid incorporation.",
+    "findings": [
+      "nadpath-fuel",
+      "axon-loading"
+    ],
+    "papers": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949601/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3864688/"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "pyruvate-sfn",
+    "rank": 13,
+    "components": [
+      "Pyruvate",
+      "Sulforaphane"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Cytosolic NAD⁺ regeneration or mitochondrial fuel use alongside a slower inducible antioxidant response.",
+    "assessment": "Test if energy recovers first. Sulforaphane increased glial Pgd RNA in two states. A separate rat assay supports glial PPP induction. Direct neuronal rescue remains open.",
+    "limit": "No energy advantage detected at 30 minutes in an immature seizure model with sulforaphane alone. Excess early neuronal NRF2 can delay maturation.",
+    "test": "Compare both singles and the pair at fixed glucose. Require a larger recovery of late inhibition at matched work without greater glutamate exposure.",
+    "findings": [
+      "receiver-supply",
+      "receiver-pyr",
+      "receiver-sfn",
+      "debt-glia",
+      "debt-counter",
+      "debt-protein",
+      "debt-lag",
+      "debt-immature",
+      "converge-glia",
+      "converge-baseline",
+      "converge-chip",
+      "converge-redundancy",
+      "converge-warning",
+      "converge-rival",
+      "converge-test",
+      "pentose-conditional",
+      "pentose-transfer",
+      "pentose-mixture",
+      "carbon-glia",
+      "carbon-binding",
+      "carbon-cost",
+      "carbon-neurons",
+      "carbon-guide",
+      "carbon-human",
+      "carbon-plasticity",
+      "carbon-stress",
+      "carbon-oxidant",
+      "carbon-test",
+      "hiftransfer-guide",
+      "hiftransfer-human",
+      "hiftransfer-assay",
+      "timing-entry",
+      "timing-recovery",
+      "gclreserve-scenario",
+      "gclreserve-induction",
+      "gclreserve-human",
+      "astrostate-pump",
+      "astrostate-tissue",
+      "astrostate-prediction",
+      "nrfwindow-energy",
+      "nrfwindow-decision",
+      "nrfwindow-spheroid",
+      "sfn-pair",
+      "sfn-pgd",
+      "sfn-glia",
+      "sfn-state",
+      "sfn-opposite",
+      "sfn-immature",
+      "idh1-human",
+      "idh1-young",
+      "idh1-flux",
+      "pgd-induction",
+      "pgd-rival",
+      "pgd-transfer"
+    ],
+    "papers": [
+      "22965115",
+      "20888844",
+      "25967870",
+      "34268881",
+      "33914858",
+      "31058257",
+      "37549281",
+      "22300409",
+      "33079284",
+      "36598650",
+      "20452397",
+      "35370554",
+      "28817799",
+      "27354390",
+      "16081425",
+      "21657237",
+      "20541518",
+      "37584212",
+      "42039528",
+      "36001583",
+      "42527927",
+      "35779441",
+      "35347316",
+      "22040003",
+      "20182801",
+      "40175519",
+      "40258949",
+      "41137997",
+      "23922950",
+      "24987120",
+      "24841105",
+      "39028412"
+    ],
+    "component_types": [
+      "metabolic substrate",
+      "supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "thiamine-pyruvate",
+    "rank": 13,
+    "components": [
+      "Thiamine (B1)",
+      "Pyruvate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Cofactor supply and substrate availability for oxidation. Transketolase offers a separate redox explanation.",
+    "assessment": "Lower Tpk1 in a mosaic and lower Slc25a19 in P17 excitatory nuclei point to different steps. Check compartmental ThDP before selecting this pair.",
+    "limit": "Sparse Tpk1 counts. Human signals depend on the expression reference. Excess pyruvate could accumulate when oxidation is limited.",
+    "test": "Require increased matrix ThDP and oxidation, then improved repeat inhibition beyond both singles at equal work. Drop for a cytosolic-only response.",
+    "findings": [
+      "carbon-glia",
+      "carbon-stress",
+      "carbon-neurons",
+      "carbon-human",
+      "cofactor-supply",
+      "cofactor-specificity",
+      "cofactor-p17",
+      "cofactor-tissue",
+      "cofactor-human",
+      "cofactor-matrix",
+      "cofactor-neurons",
+      "cofactor-redox",
+      "cofactor-hif",
+      "cofactor-test"
+    ],
+    "papers": [
+      "42039528",
+      "33914858",
+      "34268881",
+      "17035501",
+      "28706281",
+      "19686241",
+      "30008376",
+      "37549281",
+      "35779441"
+    ],
+    "component_types": [
+      "medicine and supplement",
+      "metabolic substrate"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "bhb-creatine",
+    "components": [
+      "D-beta-hydroxybutyrate (D-BHB)",
+      "Creatine"
+    ],
+    "component_types": [
+      "ketone substrate via monoester",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Oxidative carbon downstream of MPC plus phosphocreatine buffering.",
+    "limit": "No paired brain exposure, improved PCr kinetics or WWOX efficacy established. The monoester also delivers a co-product.",
+    "papers": [
+      "42039528",
+      "41671086",
+      "33536056",
+      "26661221",
+      "12142574",
+      "27629100",
+      "41054910",
+      "36607453",
+      "36112685",
+      "24780902",
+      "29163194",
+      "34818031",
+      "17409226",
+      "9486983",
+      "38126335",
+      "35188099",
+      "41305866"
+    ],
+    "findings": [
+      "recovery62-mosaic",
+      "recovery62-train",
+      "recovery62-overlap",
+      "recovery62-adapt",
+      "recovery62-astro",
+      "recovery62-ketone",
+      "recovery62-substitution",
+      "recovery62-vision",
+      "recovery62-fork",
+      "recovery61-challenge",
+      "recovery61-opposite",
+      "recovery61-transport",
+      "recovery61-protein",
+      "recovery61-work",
+      "recovery61-meal",
+      "recovery59-time",
+      "recovery59-bhb",
+      "recovery59-age",
+      "recovery59-creatine",
+      "recovery59-choice",
+      "recovery30-capacity",
+      "recovery30-bypass",
+      "recovery30-receptor"
+    ],
+    "assessment": "Keep the comparison conditional. Direct evidence of human ketone carbon use coexists with possible substrate replacement and a slower inhibitory current.",
+    "test": "Require a second-train benefit over each single after correcting current overlap, with native inhibition and no extra recurrence.",
+    "rank": 13,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nam-pyruvate-coq",
+    "rank": 20,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Pyruvate",
+      "Coenzyme Q10 (CoQ10)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "NAD salvage, pyruvate use and quinone-dependent electron transfer. CoQ10 would address a residual respiratory limitation.",
+    "assessment": "The mixture preserved an axonal ATP signal after injury relative to vehicle. Start from the NAM and pyruvate comparison.",
+    "limit": "The third component was not isolated. Pretreatment and selection of surviving axons limit transfer.",
+    "test": "Compare all three pairs. Keep CoQ10 only if the triple adds functional recovery over the best pair at comparable axon survival.",
+    "findings": [
+      "axon-triple",
+      "axon-third",
+      "axon-pair"
+    ],
+    "papers": [
+      "43099300"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-ubiquinol-creatine",
+    "rank": 20,
+    "components": [
+      "Riboflavin (B2)",
+      "Ubiquinol",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Flavin availability, reduced membrane CoQ and PCr reserve. Creatine would cover residual buffering failure.",
+    "assessment": "Keep for a two-stage question. Establish membrane recovery first, then ask whether inadequate starting PCr still limits the circuit.",
+    "limit": "GPD2 RNA changes depend on cell composition. Three plausible mechanisms do not show that three agents are needed.",
+    "test": "Require a repeat-response gain over every pair at comparable work. Drop creatine if the redox pair restores late function without PCr loading.",
+    "findings": [
+      "converge-matrix",
+      "converge-perturb",
+      "converge-rival",
+      "lipid-recycling",
+      "lipid-reserve",
+      "coq-flavin-test",
+      "axon-forkentry"
+    ],
+    "papers": [
+      "12701813",
+      "42039528",
+      "35796562",
+      "40258949"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "creatine-pyruvate-nac",
+    "rank": 20,
+    "components": [
+      "Creatine",
+      "Pyruvate",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Initial PCr, recovery fuel and cysteine supply. NAC would address a residual synthesis constraint after energetic recovery.",
+    "assessment": "Only revisit after a simpler pair leaves a measured limitation. There is no demonstrated three-way benefit in WWOX neurons.",
+    "limit": "Energy and antioxidant effects may overlap. Both apparent extra ATP and lower oxidants can follow reduced firing.",
+    "test": "Compare all pairs and singles. Reject the extra component if work, glutamate control or GSH synthesis fails to improve over the best pair.",
+    "findings": [
+      "lipid-reserve",
+      "axon-forkglut",
+      "axon-forknac"
+    ],
+    "papers": [
+      "20633346"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "medicine and supplement"
+    ]
+  },
+  {
+    "id": "lactate-pyruvate",
+    "rank": 23,
+    "components": [
+      "L-lactate",
+      "Pyruvate"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Monocarboxylate oxidation and cytosolic redox balance. Both fuels share transport and LDH chemistry.",
+    "assessment": "A common uptake defect could limit both substrates. A cytosolic redox defect could separate their effects and make pyruvate alone the informative comparison.",
+    "limit": "Neither component can be credited separately. A difference within inhibitory neurons alone cannot establish cell-type selectivity.",
+    "test": "Do not combine unless each contributes at matched carbon availability and pH, with separate cytosolic and matrix reporters.",
+    "findings": [
+      "recovery65-span",
+      "recovery65-shuttle",
+      "recovery65-ldh",
+      "recovery65-matrix",
+      "recovery56-gamma",
+      "recovery56-spikes",
+      "recovery56-supply",
+      "recovery56-pgk",
+      "recovery34-region",
+      "recovery34-strain",
+      "recovery34-robust",
+      "recovery34-circuit",
+      "recovery34-decision",
+      "recovery28-composition",
+      "recovery28-trigger",
+      "recovery28-network",
+      "flavin-fuel-class",
+      "axon-fuel"
+    ],
+    "papers": [
+      "33914858",
+      "35387872",
+      "28768175",
+      "39546604",
+      "41048117",
+      "30673364",
+      "16914680",
+      "42039528",
+      "38895313",
+      "37988067",
+      "39792585",
+      "29490274",
+      "16804088",
+      "9607305"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "metabolic substrate",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "nam-nac",
+    "rank": 23,
+    "components": [
+      "Nicotinamide (NAM)",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "NAD availability and cysteine for glutathione synthesis.",
+    "assessment": "Conditional comparison when both inputs are low and PRPP use is intact.",
+    "limit": "Mouse liver protection could reflect reduced NAD consumption. No neuronal increment demonstrated.",
+    "test": "Separate labelled NAM incorporation from PARP activity and new GSH. Require an increment in repeat function over both singles.",
+    "findings": [
+      "debt-nac",
+      "debt-org",
+      "debt-p17",
+      "debt-mosaic",
+      "debt-order",
+      "converge-precursors",
+      "converge-cost",
+      "converge-reserve",
+      "converge-test"
+    ],
+    "papers": [
+      "9013204",
+      "29074724",
+      "31553812",
+      "41137997",
+      "34268881",
+      "33914858",
+      "42039528",
+      "24987120"
+    ],
+    "component_types": [
+      "supplement",
+      "medicine and supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "pyruvate-ag1",
+    "rank": 23,
+    "components": [
+      "Pyruvate",
+      "AG1"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "NAD⁺ regeneration and NADPH supply. Pyruvate can accept reducing equivalents through LDH. AG1 probes G6PD activity.",
+    "assessment": "A forced glucose diversion could leave local glycolytic support inadequate despite higher NADPH. Keep the low priority until receptor conductance survives the shift and PGD capacity is verified.",
+    "limit": "Extra entry could leave 6PG accumulating. Oxidant production may persist with pyruvate. Cell redox ratios and mouse seizures were measured separately.",
+    "test": "Require low G6PD activity, retained PGD capacity and better NADPH and late inhibitory recovery over both singles without extra oxidant injury.",
+    "findings": [
+      "recovery53-receptor",
+      "recovery53-divert",
+      "recovery53-tonic",
+      "recovery53-conflict",
+      "debt-output",
+      "debt-cost",
+      "debt-glia",
+      "pentose-region",
+      "pentose-specificity",
+      "pentose-transfer",
+      "pentose-protect",
+      "pentose-conditional",
+      "pentose-age",
+      "pentose-bound",
+      "pentose-mixture",
+      "pentose-test",
+      "sfn-mask",
+      "sfn-pgd",
+      "idh1-flux",
+      "idh1-support",
+      "pgd-trap",
+      "pgd-entry",
+      "pgd-transfer",
+      "pgd-oxidase",
+      "axon-forkag",
+      "axon-forkmosaic",
+      "axon-forkmix",
+      "axon-forkallele"
+    ],
+    "papers": [
+      "38875958",
+      "19107988",
+      "31183991",
+      "127127",
+      "19503084",
+      "31058257",
+      "42039528",
+      "37549281",
+      "33914858",
+      "34268881",
+      "22040003",
+      "36202854",
+      "38339211",
+      "41137997",
+      "15342727",
+      "37024754",
+      "25100596",
+      "34634460"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "metabolic substrate",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "nam-my9b",
+    "rank": 23,
+    "components": [
+      "Nicotinamide (NAM)",
+      "MY-9B"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "NAD salvage and SARM1 inhibition. MY-9B probes consumption while NAM supplies replacement.",
+    "assessment": "Consider only after distal SARM1 activity is demonstrated. An injured axon can preserve structure without useful transmission.",
+    "limit": "Precursor use depends on residual salvage. A SARM1 effect in another injury model cannot establish the mechanism in WOREE.",
+    "test": "Use a stereochemical control. Require added conduction over inhibition alone and reject a rise in distal injury or pathological firing.",
+    "findings": [
+      "coupling-safeguard",
+      "coupling-marker",
+      "coupling-adjunct",
+      "coupling-guide",
+      "receiver-damage",
+      "receiver-specific",
+      "receiver-pv",
+      "debt-org",
+      "debt-reference",
+      "debt-mosaic",
+      "debt-p17",
+      "debt-switch",
+      "debt-serial",
+      "axon-probe",
+      "axon-delay",
+      "axon-risk"
+    ],
+    "papers": [
+      "35994671",
+      "40473123",
+      "34268881",
+      "42039528",
+      "33914858",
+      "35198877",
+      "41997149",
+      "42156967",
+      "35869039",
+      "34935867",
+      "32087251",
+      "34747138"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "pyruvate-az67",
+    "rank": 23,
+    "components": [
+      "Pyruvate",
+      "AZ67"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Fuel supply and glucose allocation. AZ67 probes excessive PFKFB3 activity diverting glucose away from NADPH production.",
+    "assessment": "A mechanism probe only if carbon allocation is abnormal and pentose phosphate capacity remains. WWOX RNA directions differ across models.",
+    "limit": "Reducing glycolysis could worsen ATP availability at terminals, even if GSH improves.",
+    "test": "Measure carbon flux and bouton ATP alongside late inhibition. Reject a redox gain purchased by less work.",
+    "findings": [
+      "pgd-entry",
+      "pgd-transfer",
+      "axon-forkalloc",
+      "axon-forkmix"
+    ],
+    "papers": [
+      "31406177",
+      "42039528",
+      "34268881"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "metabolic substrate",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "pyruvate-s1qel",
+    "rank": 23,
+    "components": [
+      "Pyruvate",
+      "S1QEL2.1"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Substrate supply and peroxide production. S1QEL2.1 probes electron leak at mitochondrial complex I.",
+    "assessment": "Use for source attribution if oxidants persist after energy recovery. Glycerol phosphate oxidation can involve several respiratory sites.",
+    "limit": "Pyruvate itself consumes peroxide in buffer. The probe can alter NADH oxidation in isolated particles.",
+    "test": "Keep respiration, ATP and delivered work comparable. Drop the probe if cell-free chemistry explains the apparent gain.",
+    "findings": [
+      "pgd-oxidase",
+      "pgd-plasticity",
+      "axon-forkoxid",
+      "axon-backup"
+    ],
+    "papers": [
+      "36862427",
+      "30824536",
+      "9364052",
+      "19503084",
+      "30181899"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "metabolic substrate",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "creatine-lactate",
+    "rank": 23,
+    "components": [
+      "Creatine",
+      "L-lactate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "PCr buffering and carbon delivery. Lactate needs cellular entry and oxidation to support refill.",
+    "assessment": "A substrate comparator if lactate use is verified. Recovery after high potassium was similar across fuels in intact slices.",
+    "limit": "Fuel substitution can weaken inhibition despite preserved firing. Lactate and pyruvate share transport constraints.",
+    "test": "Compare against creatine plus pyruvate and both components with glucose held constant. Require faster refill and preserved inhibition.",
+    "findings": [
+      "lipid-reserve",
+      "axon-fuel",
+      "nadpath-fuel"
+    ],
+    "papers": [
+      "12701813",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7350153/"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "ag1-gsk2795039",
+    "rank": 23,
+    "components": [
+      "AG1",
+      "GSK2795039"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Increase G6PD entry while testing whether activated NOX2 consumes the added reducing power.",
+    "assessment": "A conditional mechanism test. First show an oxidant cost during AG1 exposure with preserved downstream processing.",
+    "limit": "No joint study identified here. NOX2 supports physiological plasticity. Lower ROS alone is insufficient.",
+    "test": "Require independent NOX2 attribution and better late transmission than each single without lost plasticity. Drop the pairing if AG1 does not increase NOX-dependent injury.",
+    "findings": [
+      "pgd-counter",
+      "pgd-oxidase",
+      "pgd-plasticity",
+      "pgd-trap"
+    ],
+    "papers": [
+      "38875958",
+      "40876443",
+      "19503084",
+      "30181899"
+    ],
+    "component_types": [
+      "experimental probe",
+      "experimental drug"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "tic-nac",
+    "rank": 23,
+    "components": [
+      "Trimethyl isocitrate (TIC)",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Test isocitrate-dependent NADPH regeneration for recycling alongside cysteine supply for new glutathione.",
+    "assessment": "A narrow comparison if new glutathione responds to NAC but recycling remains slow. An ester alone helped a separate stressed dopaminergic cell line.",
+    "limit": "The ester result cannot separate IDH1 and IDH2. No pair result, WWOX rescue or human neuronal exposure established.",
+    "test": "Verify intracellular delivery and the responsible compartment. Require better recycling and next-train inhibition than both singles without extra extracellular glutamate.",
+    "findings": [
+      "sfn-pgd",
+      "sfn-glia",
+      "idh1-comparison",
+      "idh1-tic",
+      "idh1-gate",
+      "idh1-support",
+      "idh1-reverse"
+    ],
+    "papers": [
+      "28827794",
+      "42039528",
+      "27049945",
+      "37549281",
+      "22300409"
+    ],
+    "component_types": [
+      "experimental probe",
+      "medicine and supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "sfn-creatine",
+    "components": [
+      "Sulforaphane",
+      "Creatine"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Inducible glutathione defence before work plus a verified creatine reserve.",
+    "limit": "No combined brain exposure or incremental neuronal result verified. Both could merely spare early work.",
+    "papers": [
+      "23715059",
+      "39028412",
+      "10976754",
+      "21358121",
+      "34034808",
+      "26907087"
+    ],
+    "findings": [
+      "recovery70-local",
+      "recovery70-form",
+      "recovery70-choice",
+      "recovery42-induction",
+      "recovery42-sfnpk",
+      "recovery42-loading"
+    ],
+    "assessment": "Keep the delayed induction comparator contingent on target engagement. No direct recovery of cytosolic kinase in identified inhibitory cells established.",
+    "test": "Verify the time course of antioxidant induction and kinase activity separately from loading.",
+    "rank": 23,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nac-ascorbate",
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Ascorbic acid"
+    ],
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Cysteine supply for GSH synthesis and a separate water-soluble antioxidant reserve.",
+    "limit": "No established dual deficiency or joint neuronal exposure in WOREE. Peripheral lipid oxidation increased in one injury context.",
+    "papers": [
+      "11162875",
+      "11557313",
+      "17015178",
+      "42039528",
+      "36830006",
+      "15761783",
+      "11557312"
+    ],
+    "findings": [
+      "recovery56-redundancy",
+      "recovery56-residual",
+      "recovery56-overlap",
+      "recovery55-within",
+      "recovery55-dual",
+      "recovery55-joint",
+      "recovery55-opposite",
+      "recovery55-decision"
+    ],
+    "assessment": "NAC alone can raise both pools. Reserve the pair for residual depletion and require a functional increment above each single.",
+    "test": "Compare vehicle, both singles and the pair. Require increased new GSH and reduced ascorbate, and better late inhibition without higher oxidised lipid or glutamate.",
+    "rank": 23,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "gln-pyruvate",
+    "components": [
+      "L-glutamine",
+      "Pyruvate"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Precursor supply plus an oxidisable substrate when inhibitory filling and energy recovery both fail.",
+    "limit": "Precursor uptake, pyruvate use and the incremental effect are unknown. Excitatory cost could dominate.",
+    "papers": [
+      "34308838",
+      "18596171",
+      "20418874",
+      "32902384",
+      "34038743",
+      "31050701",
+      "32668809",
+      "20492358",
+      "18751889",
+      "33914858",
+      "17070687",
+      "20107056",
+      "26661195",
+      "36334048",
+      "38114794",
+      "24841105",
+      "17290782"
+    ],
+    "findings": [
+      "recovery68-tail",
+      "recovery68-feedback",
+      "recovery68-supply",
+      "recovery68-clearance",
+      "recovery68-reset",
+      "recovery57-packet",
+      "recovery57-entry",
+      "recovery57-load",
+      "recovery57-local",
+      "recovery57-snat",
+      "recovery57-challenge",
+      "recovery57-excitatory",
+      "recovery57-tracer",
+      "recovery57-human",
+      "recovery57-mrs",
+      "recovery57-salt",
+      "recovery57-decision"
+    ],
+    "assessment": "Keep the pair conditional on a supply failure separate from the residual inhibitory signal. Evidence for glutamine concerns the response after the train.",
+    "test": "Measure incremental and net inhibition plus simultaneous excitation. Compare to each component with equal first output and a matched interval.",
+    "rank": 23,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "creatine-lactate-pyruvate",
+    "rank": 35,
+    "components": [
+      "Creatine",
+      "L-lactate",
+      "Pyruvate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "PCr reserve and two interconverting fuels. Lactate might extend a pyruvate response between bouts.",
+    "assessment": "Defer unless a remaining timing deficit survives a simpler fuel and buffer comparison.",
+    "limit": "Shared transport and LDH chemistry may make the second fuel redundant. Vesicle cycling is only one part of recovery.",
+    "test": "Compare all three pairs. Require added late inhibitory function at fixed glucose and matched spikes before retaining both fuels.",
+    "findings": [
+      "flavin-fuel-class",
+      "lipid-reserve",
+      "axon-fuel"
+    ],
+    "papers": [
+      "38895313",
+      "12701813"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "b2-ascorbate",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Ascorbic acid"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Antioxidant support alongside flavin supply.",
+    "assessment": "The pair fell short of B2 alone by about 26 and 9 µm in two lines.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Check native ascorbate content and assay interference before attributing any gain to GPD2.",
+    "findings": [
+      "vitamin-ce-retention",
+      "vitamin-ce-output",
+      "pgd-protection",
+      "flavin-partner-controls",
+      "flavin-asc-specificity"
+    ],
+    "papers": [
+      "33036493",
+      "41832615",
+      "12763044",
+      "35276972"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-coq",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Coenzyme Q10 (CoQ10)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Quinone supply alongside flavin-dependent electron transfer.",
+    "assessment": "The pair fell short of B2 alone by about 26 and 11 µm. The formulation does not establish a result for ubiquinol.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Reopen only with defined quinone chemistry and evidence of a separate CoQ constraint.",
+    "findings": [
+      "flavin-partner-controls",
+      "flavin-amide"
+    ],
+    "papers": [
+      "33036493"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-idebenone",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Idebenone"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Quinone-dependent electron transfer alongside flavin supply.",
+    "assessment": "The pair trailed the better single by about 84 and 13 µm.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Require a credible explanation for the growth loss and independent preservation of repeated function.",
+    "findings": [
+      "flavin-partner-controls",
+      "flavin-amide"
+    ],
+    "papers": [
+      "33036493"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "prescription drug"
+    ]
+  },
+  {
+    "id": "b2-vatiquinone",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Vatiquinone (EPI-743)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Lipid oxidation control alongside flavin supply.",
+    "assessment": "The pair exceeded the better single by about 2 µm in one line and trailed it by about 14 µm in the other.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Require a reproducible increment over both singles across independent backgrounds.",
+    "findings": [
+      "flavin-partner-controls",
+      "flavin-amide"
+    ],
+    "papers": [
+      "33036493"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size.",
+    "component_types": [
+      "supplement",
+      "investigational drug"
+    ]
+  },
+  {
+    "id": "nac-ceftriaxone",
+    "rank": null,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Ceftriaxone"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Cysteine supply with a laboratory test of whether glutamate removal can offset increased export.",
+    "assessment": "Hold. The two compounds attenuated excess glutamate separately in rat ischaemia. Adding an antibiotic has no established WWOX rationale until a clearance defect is measured.",
+    "limit": "Ceftriaxone failed to raise perisynaptic glial GLT-1a in a pump mutant. Smaller peaks alone can mislead.",
+    "test": "Reopen only for a residual glutamate rise with NAC, recovered gradients and low surface uptake. Require faster removal and preserved output over each single.",
+    "findings": [
+      "astrostate-parallel",
+      "astrostate-pump",
+      "astrostate-positive",
+      "astrostate-negative",
+      "astrostate-prediction"
+    ],
+    "papers": [
+      "29045497",
+      "27354390",
+      "27834383",
+      "33841104"
+    ],
+    "component_types": [
+      "medicine and supplement",
+      "antibiotic medicine"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "thiamine-biotin",
+    "rank": null,
+    "components": [
+      "Thiamine (B1)",
+      "Biotin (B7)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Brain thiamine availability and possible additional biotin-sensitive metabolism.",
+    "assessment": "Hold. Mouse benefit with a documented TPP deficit in a different disorder. Shorter crisis in a separate genetic transporter disorder versus thiamine alone.",
+    "limit": "No long-term superiority demonstrated there. Only thiamine alone compared. No confirmed WOREE cofactor defect.",
+    "test": "Reopen for measured cofactor deficiency and a biotin-sensitive residual limitation. Require functional gain over both components.",
+    "findings": [
+      "cofactor-pair",
+      "cofactor-hold",
+      "cofactor-human",
+      "cofactor-test"
+    ],
+    "papers": [
+      "34586830",
+      "26095097",
+      "34268881",
+      "17035501"
+    ],
+    "component_types": [
+      "medicine and supplement",
+      "medicine and supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nadph-nac",
+    "rank": null,
+    "components": [
+      "NADPH",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "External reducing equivalent and glutathione precursor.",
+    "assessment": "Retinal comparison on hold pending intracellular access.",
+    "limit": "Rat ocular hypertension has no demonstrated WOREE transfer. Exogenous NADPH may act outside cells.",
+    "test": "Require compartment-specific uptake, neuronal redox change and added functional recovery over each single.",
+    "findings": [
+      "debt-switch",
+      "debt-cost",
+      "converge-delivery",
+      "converge-stress",
+      "converge-test"
+    ],
+    "papers": [
+      "38735082",
+      "41137997",
+      "35198877"
+    ],
+    "component_types": [
+      "experimental probe",
+      "medicine and supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nam-sfn",
+    "rank": null,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Sulforaphane"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "NAD replacement and inducible glutathione recycling.",
+    "assessment": "Hold as a component control for pyruvate omission.",
+    "limit": "No verified direct neural increment for the pair. Increased NADK2 RNA does not establish kinase activity.",
+    "test": "Check restoration of both absolute pools and next response versus singles. Drop NAM if it adds no usable NAD or sustained output.",
+    "findings": [
+      "receiver-kinase",
+      "receiver-nam",
+      "receiver-sfn",
+      "debt-counter",
+      "debt-kinase",
+      "debt-cost",
+      "debt-immature"
+    ],
+    "papers": [
+      "37549281",
+      "35868311",
+      "41137997",
+      "36598650",
+      "35944895",
+      "40069789",
+      "39028412"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nam-pyruvate-sfn",
+    "rank": null,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Pyruvate",
+      "Sulforaphane"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "NAD resupply, oxidizable substrate and inducible redox protection.",
+    "assessment": "Hold until a redox-limited functional deficit survives the energy pair.",
+    "limit": "No verified test of all three. Better redox markers alone cannot establish extra functional recovery.",
+    "test": "Require better late and repeat inhibition over every omitted-component pair at matched work without excess excitation or extracellular glutamate.",
+    "findings": [
+      "receiver-kinase",
+      "receiver-idh",
+      "receiver-supply",
+      "receiver-sfn",
+      "debt-triple",
+      "debt-cost",
+      "debt-choice",
+      "debt-counter",
+      "debt-immature"
+    ],
+    "papers": [
+      "33318177",
+      "41137997",
+      "37549281",
+      "36598650",
+      "35944895",
+      "22416140",
+      "39028412"
+    ],
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "pyruvate-nb4746",
+    "rank": null,
+    "components": [
+      "Pyruvate",
+      "NB-4746"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Support early substrate use and test later SARM1-dependent NAD loss.",
+    "assessment": "Hold pending distal SARM1-dependent consumption and impaired conduction after partial correction. Verify performance as exposure falls.",
+    "limit": "No pair data or demonstrated repair preservation. Human exposure is sponsor-reported. NB-7 is a distinct molecule.",
+    "test": "Test each single and the pair for residual DNA lesions, local NAD cleavage, donor cost and repeated function at matched work.",
+    "findings": [
+      "relay-window",
+      "relay-plasticity",
+      "relay-rates",
+      "coupling-adjunct",
+      "coupling-glia",
+      "coupling-exposure",
+      "coupling-safeguard",
+      "coupling-test",
+      "receiver-order",
+      "receiver-damage",
+      "receiver-specific",
+      "receiver-pyr",
+      "receiver-test"
+    ],
+    "papers": [
+      "41997149",
+      "42156967",
+      "24841105",
+      "33296670",
+      "42380289",
+      "35869039",
+      "34747138",
+      "33406435",
+      "39349221",
+      "35198877"
+    ],
+    "component_types": [
+      "metabolic substrate",
+      "investigational drug"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "aut00206-pyruvate",
+    "rank": null,
+    "components": [
+      "AUT00206",
+      "Pyruvate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Test whether improved Kv3-dependent recruitment exposes an energy-limited loss of terminal inhibition.",
+    "assessment": "A high-frequency improvement could conceal poorer recruitment close to threshold or weaker calcium entry per spike. Keep on hold.",
+    "limit": "No demonstrated pair benefit in WOREE. The unnamed Baylor drug cannot be identified from these data.",
+    "test": "At fixed glucose compare both singles and the pair. Require more late principal-cell restraint at matched spike arrivals without extra bursts or harm to neighbours.",
+    "findings": [
+      "recovery58-ampar",
+      "recovery58-timing",
+      "recovery58-rescue",
+      "recovery58-waveform",
+      "recovery58-decision",
+      "recovery57-packet",
+      "recovery57-local",
+      "recovery57-cell",
+      "recovery57-anchor",
+      "recovery57-salt",
+      "recovery29-gradient",
+      "recovery29-chloride",
+      "recovery29-sign",
+      "relay-choice",
+      "relay-cost",
+      "relay-reserve",
+      "relay-myelin",
+      "coupling-partner",
+      "coupling-kv",
+      "coupling-counter",
+      "coupling-substrate",
+      "coupling-timing",
+      "coupling-guide",
+      "coupling-test"
+    ],
+    "papers": [
+      "25754824",
+      "35727131",
+      "38266642",
+      "27605535",
+      "31050701",
+      "18751889",
+      "33914858",
+      "28712654",
+      "24841105",
+      "34539351",
+      "17290782",
+      "34433814",
+      "42039528",
+      "29621485",
+      "34190042",
+      "35001871",
+      "35837012",
+      "30874549"
+    ],
+    "component_types": [
+      "investigational drug",
+      "metabolic substrate"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "aut00206-creatine",
+    "rank": null,
+    "components": [
+      "AUT00206",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Separate Kv3-dependent recruitment from inadequate early phosphocreatine reserve.",
+    "assessment": "A broadly pooled inhibitory comparison cannot identify the responder. The strongest transporter contrast is outside the principal Pvalb label and the acute creatine effect was measured in different cells.",
+    "limit": "Adult total creatine does not prove neuronal phosphocreatine loading. The Baylor molecule remains unidentified.",
+    "test": "Require verified subclass, preserved first output and a gain in late inhibitory charge per axonal spike beyond each single.",
+    "findings": [
+      "recovery67-class",
+      "recovery67-lamp",
+      "recovery67-chandelier",
+      "recovery67-timing",
+      "recovery67-current",
+      "recovery67-work",
+      "recovery29-gradient",
+      "recovery29-chloride",
+      "recovery29-sign",
+      "relay-choice",
+      "relay-cost",
+      "relay-reserve",
+      "relay-myelin",
+      "relay-delivery"
+    ],
+    "papers": [
+      "42039528",
+      "41159492",
+      "30874549",
+      "38126335",
+      "38266642",
+      "29621485",
+      "34190042",
+      "35001871",
+      "10484486",
+      "35837012",
+      "33914858"
+    ],
+    "component_types": [
+      "investigational drug",
+      "supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "aut00206-pyruvate-creatine",
+    "rank": null,
+    "components": [
+      "AUT00206",
+      "Pyruvate",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Test simultaneous recruitment, reserve and oxidative refill constraints.",
+    "assessment": "Kv3 probe only. Require an increment over all three pairs and maintained late inhibition. Greater interneuron recruitment can coexist with ineffective or adverse recipient responses.",
+    "limit": "Unverified neuronal exposure and energetic demand. No direct triple result.",
+    "test": "Compare all pairs and singles at matched delivered work. Require incremental late restraint and next response without extra pathological activity.",
+    "findings": [
+      "recovery29-gradient",
+      "recovery29-chloride",
+      "recovery29-sign",
+      "relay-choice",
+      "relay-cost",
+      "relay-reserve",
+      "relay-glucose"
+    ],
+    "papers": [
+      "38266642",
+      "29621485",
+      "17290782",
+      "31352540",
+      "29490274",
+      "35837012",
+      "33914858",
+      "30874549"
+    ],
+    "component_types": [
+      "investigational drug",
+      "metabolic substrate",
+      "supplement"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "perampanel-ubiquinol",
+    "components": [
+      "Perampanel",
+      "Ubiquinol"
+    ],
+    "component_types": [
+      "prescription drug",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Reduced AMPA drive alongside membrane lipid protection.",
+    "limit": "The rat intervention did not include ubiquinol. icFSP1 specificity and reduced demand confound the interpretation.",
+    "papers": [
+      "41126967",
+      "37380771",
+      "42039528"
+    ],
+    "findings": [
+      "recovery32-inhibitor",
+      "recovery32-species",
+      "recovery32-flavin"
+    ],
+    "assessment": "Hold pending species-valid target attribution and an incremental lipid or functional benefit.",
+    "test": "Compare both singles and the pair. Match AMPA inhibition and spike work before assigning reduced lipid injury to FSP1.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "ov350-creatine",
+    "components": [
+      "OV350",
+      "Creatine"
+    ],
+    "component_types": [
+      "investigational drug",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "KCC2-mediated chloride extrusion and a phosphocreatine reserve.",
+    "limit": "Different models and limited IV development. No combined exposure or WOREE recovery demonstrated.",
+    "papers": [
+      "42039528",
+      "23715059",
+      "16336223",
+      "33914858",
+      "22729174",
+      "26177896",
+      "30874549",
+      "36889319",
+      "31269453",
+      "41709000",
+      "29176664",
+      "35185464",
+      "34634460",
+      "15342727"
+    ],
+    "findings": [
+      "recovery70-paired",
+      "recovery70-local",
+      "recovery70-postsynaptic",
+      "recovery63-surface",
+      "recovery63-chloride",
+      "recovery63-brake",
+      "recovery63-recovery",
+      "recovery63-ck",
+      "recovery63-compound",
+      "recovery63-decision",
+      "recovery54-pre",
+      "recovery54-redox",
+      "recovery54-energy",
+      "recovery52-converge",
+      "recovery52-reverse",
+      "recovery52-side",
+      "recovery41-driving",
+      "recovery41-recovery",
+      "recovery41-probe",
+      "recovery41-timing"
+    ],
+    "assessment": "Retain the hold. A kinase signal in an inhibitory neuron does not localize a chloride defect in its target.",
+    "test": "Require altered native chloride recovery at the recipient cell, preserved conductance and an incremental benefit at equal transmitter input.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nac-sfn-creatine",
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Sulforaphane",
+      "Creatine"
+    ],
+    "component_types": [
+      "medicine and supplement",
+      "supplement",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Cysteine supply, inducible synthesis and phosphocreatine buffering.",
+    "limit": "GSH may recover without peroxide removal. No evidence that creatine corrects the residual limitation in the same model.",
+    "papers": [
+      "31145451",
+      "29561203",
+      "26907087"
+    ],
+    "findings": [
+      "recovery43-joint",
+      "recovery43-central",
+      "recovery43-increment"
+    ],
+    "assessment": "Hold until a two-agent comparison restores one limiting process and leaves the other impaired.",
+    "test": "Require a joint gain over all three pairs on matched late inhibition and recovery, without more resting glutamate or pathological activity.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "selenite-nac",
+    "components": [
+      "Sodium selenite",
+      "N-acetylcysteine (NAC)"
+    ],
+    "component_types": [
+      "trace element source, experimental comparison",
+      "medicine and supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Selenium incorporation into peroxidases alongside cysteine supply for new glutathione.",
+    "limit": "Neither neuronal enzyme activity nor the sign of a thiol interaction follows from absorption.",
+    "papers": [
+      "42039528",
+      "22487427",
+      "9650013",
+      "24392277",
+      "11756642",
+      "36182809",
+      "22594686",
+      "34634460",
+      "15342727"
+    ],
+    "findings": [
+      "recovery54-pre",
+      "recovery54-redox",
+      "recovery54-energy",
+      "recovery50-balance",
+      "recovery50-prevention",
+      "recovery50-chemistry",
+      "recovery46-parallel",
+      "recovery46-support",
+      "recovery46-terminal",
+      "recovery45-selective",
+      "recovery45-inversion",
+      "recovery45-serum"
+    ],
+    "assessment": "Hold for a demonstrated reversible selenium deficit and a residual glutathione supply problem after correction. Control thiol chemistry and early loss of reducing capacity.",
+    "test": "Compare repletion, NAC and both with vehicle at verified baseline selenium. Require active peroxidase, new GSH and better repeated inhibition than either component.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "selenite-tocopherol",
+    "components": [
+      "Sodium selenite",
+      "Alpha-tocopherol (vitamin E)"
+    ],
+    "component_types": [
+      "trace element source, experimental comparison",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Compare selenium-dependent hydroperoxide reduction with interception of membrane lipid radicals.",
+    "limit": "The positive pair comparison used mouse heart and injected vitamin E ester. Marker preservation can occur without functional recovery.",
+    "papers": [
+      "19890015",
+      "28212525",
+      "9706279",
+      "11756642",
+      "36182809",
+      "22594686",
+      "34634460",
+      "42039528",
+      "15342727"
+    ],
+    "findings": [
+      "recovery54-pre",
+      "recovery54-redox",
+      "recovery54-energy",
+      "recovery50-balance",
+      "recovery50-prevention",
+      "recovery50-chemistry",
+      "recovery48-genetics",
+      "recovery48-background",
+      "recovery48-heart"
+    ],
+    "assessment": "Hold for a reversible selenium deficit plus persistent membrane injury after correction. An isolated PV marker or low GPX1 RNA cannot qualify the pair.",
+    "test": "Control starting selenium and vitamin E. Require extra protection of membrane lipids and repeated inhibition over each component.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nac-sb3ct",
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "SB-3CT"
+    ],
+    "component_types": [
+      "medicine and supplement",
+      "experimental probe"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Redox substrate support plus conditional control of excess extracellular gelatinase activity.",
+    "limit": "No established WWOX activity excess or pair effect. Gelatinase inhibition can impair normal plasticity.",
+    "papers": [
+      "33914858",
+      "42039528",
+      "22496564",
+      "20729843",
+      "31772567",
+      "30561327",
+      "36199089",
+      "10986281",
+      "40273987",
+      "41261283",
+      "28712654",
+      "20566484",
+      "42237180",
+      "39242672",
+      "32374912",
+      "26093382",
+      "42277231",
+      "34268881",
+      "23077716",
+      "17015178",
+      "34764155"
+    ],
+    "findings": [
+      "recovery59-origin",
+      "recovery59-sparse",
+      "recovery59-pv",
+      "recovery59-traffic",
+      "recovery59-location",
+      "recovery59-binding",
+      "recovery59-reverse",
+      "recovery58-modules",
+      "recovery58-plat",
+      "recovery58-substrate",
+      "recovery58-bands",
+      "recovery58-sites",
+      "recovery58-assembly",
+      "recovery58-physiology",
+      "recovery57-link",
+      "recovery57-anchor",
+      "recovery57-assembly",
+      "recovery57-early",
+      "recovery57-subtype",
+      "recovery57-band",
+      "recovery57-seizures",
+      "recovery57-plasmin",
+      "recovery56-matrix",
+      "recovery56-support",
+      "recovery56-trace",
+      "recovery56-bulk",
+      "recovery56-organoid",
+      "recovery56-delivery",
+      "recovery56-overlap",
+      "recovery56-cost",
+      "recovery56-choice"
+    ],
+    "assessment": "Hold. An activator signal in more than one cell population does not establish extracellular gelatinase excess. Matrix retention and physiological plasticity remain alternative explanations.",
+    "test": "Separate degradation from failed assembly, test transient versus sustained action and preserve learning-related plasticity.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "gln-creatine",
+    "components": [
+      "L-glutamine",
+      "Creatine"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Separate transmitter precursor support and a preloaded phosphocreatine reserve.",
+    "limit": "A change in Glx relative to creatine can be driven by its denominator. Faster pathological recurrence would defeat the rationale.",
+    "papers": [
+      "42039528",
+      "11746413",
+      "15341516",
+      "31050701",
+      "33914858",
+      "17070687",
+      "26661195",
+      "36334048",
+      "38114794",
+      "12930166"
+    ],
+    "findings": [
+      "recovery69-opposite",
+      "recovery69-overshoot",
+      "recovery69-transfer",
+      "recovery57-packet",
+      "recovery57-snat",
+      "recovery57-challenge",
+      "recovery57-tracer",
+      "recovery57-human",
+      "recovery57-mrs",
+      "recovery57-pair"
+    ],
+    "assessment": "Retain the hold. A change in the balance of two enzymes does not show both a precursor limitation and an energy deficit in the same cells.",
+    "test": "Require both defects and an incremental improvement over the better single in late inhibition.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "gln-perampanel",
+    "components": [
+      "L-glutamine",
+      "Perampanel"
+    ],
+    "component_types": [
+      "supplement",
+      "medicine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Transmitter precursor support with AMPA antagonism to test the cost of increased recurrent excitation.",
+    "limit": "No jointly verified central exposure or selective effect. The precursor could also support excitation.",
+    "papers": [
+      "23889936",
+      "20729843",
+      "38597235",
+      "40345184",
+      "25754824",
+      "21857658",
+      "33914858",
+      "34268881",
+      "41866772",
+      "32901915",
+      "37185798"
+    ],
+    "findings": [
+      "recovery59-connection",
+      "recovery59-kindling",
+      "recovery59-contrary",
+      "recovery59-location",
+      "recovery59-test",
+      "recovery59-positive",
+      "recovery58-ampar",
+      "recovery58-thalamus",
+      "recovery58-wwox",
+      "recovery58-transfer",
+      "recovery58-partner",
+      "recovery58-counter",
+      "recovery58-exposure",
+      "recovery58-decision"
+    ],
+    "assessment": "Hold. Changing recurrent excitation and changing recruitment of inhibition can have competing signs. Confirm where AMPA drive changes.",
+    "test": "Compare pair and singles for pathological recurrence, normal weak-input response and late inhibitory charge per afferent command.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "creatine-ala",
+    "components": [
+      "Creatine",
+      "Alpha-lipoic acid"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Creatine loading with a proposed additional effect on cofactor availability or uptake.",
+    "limit": "No direct neuronal WWOX comparison or evidence of joint use.",
+    "papers": [
+      "14669930",
+      "42624371",
+      "41980949"
+    ],
+    "findings": [
+      "recovery64-ala",
+      "recovery64-free",
+      "recovery64-trade"
+    ],
+    "assessment": "Hold. The muscle result requires a third exposure and free lipoate does not establish enzyme restoration.",
+    "test": "Require incremental brain PCr and second response over each component independent of added carbohydrate.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "nv354-creatine",
+    "components": [
+      "NV354",
+      "Creatine"
+    ],
+    "component_types": [
+      "investigational drug",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Alternative succinate entry to the respiratory chain with phosphocreatine buffering.",
+    "limit": "No proof of independence from MCT2 in WWOX neurons or of benefit from the pair.",
+    "papers": [
+      "27287543",
+      "17028195",
+      "29211056",
+      "22378894",
+      "19605638",
+      "41704780",
+      "34494481",
+      "30042490",
+      "36282352"
+    ],
+    "findings": [
+      "recovery66-oaa",
+      "recovery66-ck",
+      "recovery66-phase",
+      "recovery66-cost",
+      "recovery66-output",
+      "recovery66-snac",
+      "recovery66-label",
+      "recovery66-pcr",
+      "recovery66-gradient",
+      "recovery65-arrival",
+      "recovery65-oxygen",
+      "recovery65-bypass"
+    ],
+    "assessment": "A direction reversal under complex III inhibition and a possible release cost weaken a general bypass claim. A specific upstream respiratory limitation remains a separate research question.",
+    "test": "Verify flux beyond succinate, oxidative response during refill and the next output beyond both single agents and the cleaved side chain.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  },
+  {
+    "id": "tatbck-creatine",
+    "components": [
+      "Tat-BCK",
+      "Creatine"
+    ],
+    "component_types": [
+      "experimental probe",
+      "supplement"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Separate availability of substrate from cytosolic creatine kinase activity.",
+    "limit": "No demonstrated joint exposure, cellular specificity or incremental benefit.",
+    "papers": [
+      "15341516",
+      "15056469",
+      "20979657"
+    ],
+    "findings": [
+      "recovery69-compensate",
+      "recovery69-loading",
+      "recovery69-enzyme",
+      "recovery69-transfer"
+    ],
+    "assessment": "Hold as a mechanistic control only. The enzyme and substrate have separate animal observations.",
+    "test": "Require active enzyme in the relevant compartment and superior late function over each component.",
+    "rank": null,
+    "change": "Carried forward",
+    "reason": "Outside this comparison. Position can shift with group size."
+  }
+]

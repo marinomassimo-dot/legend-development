@@ -1,0 +1,28 @@
+{
+  "id": "recovery72-supply",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery72.md",
+  "topics": [
+    "GATM",
+    "GAMT",
+    "WWOX",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:recovery72-uptake"
+  ],
+  "context": "Research review 72. Test the alternative that the brain has too little accessible creatine upstream of either kinase. Distinguish glutathione dependence from concurrent chemical interactions when choosing the second compound.",
+  "endpoint": "Sparse synthesis counts prevent assigning the creatine source",
+  "finding": "Gamt contributed only 8 molecules in matched inhibitory guide profiles and 26 in excitatory profiles at five bands. No oligodendrocyte or precursor stratum in isocortex supported all three arms at any of the three resolutions.",
+  "limits": "Missing overlap cannot establish loss of synthesis. The oligodendroglial source remains unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.72",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b56170cd47ca0fd6ed011eba1d6cf04692c459f0",
+  "line": 19
+}
