@@ -1,0 +1,30 @@
+{
+  "id": "recovery66-gradient",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery66.md",
+  "topics": [
+    "Phosphocreatine",
+    "Creatine",
+    "Succinate",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery66-ck",
+    "finding:recovery66-snac",
+    "finding:recovery66-pcr"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "A full reserve may have a different oxidative cost from a refilling reserve",
+  "finding": "When free creatine accepts phosphate, local ADP recycling could sustain forward electron flow. Near full refill, less demand could expose an oxidation cost if electron disposal is restricted.",
+  "limits": "Proposed interaction. No matched neural comparison in WOREE. Reduced release provides a simpler rival for apparently conserved energy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "pmid-17028195"
+  ],
+  "show_limits": true,
+  "pmid": "17028195",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 39
+}

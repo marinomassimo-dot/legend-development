@@ -424,3 +424,9 @@ Prioritize testing transport and demand separately. Galeno would hold the mitoch
 [Is the limiting step before or after cytosolic pyruvate?](../axonal_reserve_20261225/recovery65.md) · [Mechanism](2026-12-27.65.json) · [Delivery](delivery/2026-12-27.65.json)
 
 Compare cytosolic production with matrix transport before assigning any bypass. Weaken the rationale for automatically combining lactate and pyruvate. Keep NV354 with creatine on hold.
+
+## 2026-12-27T02:44:01Z · Cycle 66
+
+[Could a pathway around pyruvate create a second redox problem?](../axonal_reserve_20261225/recovery66.md) · [Mechanism](2026-12-27.66.json) · [Delivery](delivery/2026-12-27.66.json)
+
+Keep NV354 with creatine on hold. Separate oxidative cost during recovery from protection during an acute insult. Resolve the inhibitory-cell contrast before selecting a metabolic partner.

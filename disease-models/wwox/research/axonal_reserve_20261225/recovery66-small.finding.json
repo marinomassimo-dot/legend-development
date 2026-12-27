@@ -1,0 +1,28 @@
+{
+  "id": "recovery66-small",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery66.md",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:recovery66-nonpv",
+    "finding:recovery65-state"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "Hippocampal inhibitory data cannot settle generality",
+  "finding": "Under the same five-band rule only seven matched units per arm from six mice in four litters supported the hippocampal inhibitory contrast. Hippocampal excitatory support was 100 per arm and Slc16a7 was 1.263 against the mean control.",
+  "limits": "The excitatory estimate reuses a reported signal. A hippocampal inhibitory effect is unresolved. The opposite P17 result comes from a different model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 15
+}

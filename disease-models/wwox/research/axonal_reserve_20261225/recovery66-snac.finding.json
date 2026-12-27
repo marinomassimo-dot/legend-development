@@ -1,0 +1,29 @@
+{
+  "id": "recovery66-snac",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery66.md",
+  "topics": [
+    "NV354",
+    "Succinate",
+    "Complex I",
+    "Complex III"
+  ],
+  "related": [
+    "finding:recovery65-arrival",
+    "finding:recovery66-output"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "The sign depends on the respiratory defect even with a matched coproduct",
+  "finding": "NV354 lowered two oxidation-sensitive fluorescence signals relative to equimolar N-acetylcysteamine in human blood cells under complex I inhibition. Under complex III inhibition both signals increased, seven observations. In separate Ndufs4-null mouse cohorts, vestibular lesions occurred in 6 of 8 untreated versus 1 of 11 treated animals.",
+  "limits": "Figure 2 and text reporting S6. No neuronal identification in the distribution measurement, no coadministration with creatine and no demonstrated survival extension in the mouse comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "pmid-41704780"
+  ],
+  "show_limits": true,
+  "pmid": "41704780",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 33
+}

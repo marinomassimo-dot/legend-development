@@ -1,0 +1,29 @@
+{
+  "id": "recovery66-oaa",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery66.md",
+  "topics": [
+    "Oxaloacetate",
+    "SDH",
+    "Succinate",
+    "Complex II"
+  ],
+  "related": [
+    "finding:recovery66-nonpv",
+    "finding:recovery65-oxygen"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "Oxaloacetate occupancy could constrain succinate oxidation",
+  "finding": "In mouse brain mitochondrial preparations the estimated free fraction of succinate dehydrogenase was 56.4% versus 62.1% with an oxaloacetate-depleting system during isolation, p=0.12. The heart changed from 30.2% to 49.8%.",
+  "limits": "Figures 6–7. The tissue difference warns against importing a heart result. The brain comparison does not demonstrate relief of inhibition or limitation of active neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "pmid-27287543"
+  ],
+  "show_limits": true,
+  "pmid": "27287543",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 19
+}

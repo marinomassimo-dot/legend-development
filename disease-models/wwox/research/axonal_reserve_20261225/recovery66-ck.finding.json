@@ -1,0 +1,29 @@
+{
+  "id": "recovery66-ck",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery66.md",
+  "topics": [
+    "Creatine",
+    "CKMT1",
+    "Phosphocreatine",
+    "Hydrogen peroxide"
+  ],
+  "related": [
+    "finding:recovery66-oaa",
+    "finding:recovery65-bypass"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "The creatine pool can change the redox cost of respiration",
+  "finding": "In isolated brain mitochondria, recycling ADP through mitochondrial creatine kinase reduced peroxide generation in a manner dependent on the phosphocreatine to creatine ratio.",
+  "limits": "This preparation lacks a working circuit. The observation does not establish added benefit of creatine with NV354 or a directional dosing rule.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "pmid-17028195"
+  ],
+  "show_limits": true,
+  "pmid": "17028195",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 21
+}

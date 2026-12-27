@@ -1,0 +1,29 @@
+{
+  "id": "recovery66-label",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery66.md",
+  "topics": [
+    "Succinate",
+    "Fumarate",
+    "Malate",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:recovery66-oaa",
+    "finding:recovery65-arrival"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "Local human succinate label reaches downstream products",
+  "finding": "In adult traumatic brain injury, five local perfusions in four participants yielded labelled fumarate and malate after labelled disodium succinate. Median enrichment reached 6.6% in glutamine and 0.9% in lactate.",
+  "limits": "Figure 4. Local delivery bypasses systemic transport. A recovered extracellular metabolite cannot identify the cell that first metabolized succinate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "pmid-34494481"
+  ],
+  "show_limits": true,
+  "pmid": "34494481",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 35
+}

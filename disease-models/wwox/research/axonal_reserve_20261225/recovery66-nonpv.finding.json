@@ -1,0 +1,30 @@
+{
+  "id": "recovery66-nonpv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery66.md",
+  "topics": [
+    "WWOX",
+    "SLC16A7",
+    "MPC1",
+    "PVALB",
+    "SDHA"
+  ],
+  "related": [
+    "finding:recovery66-shuttle",
+    "finding:recovery65-span"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "The entry signals move apart in other cortical inhibitory populations",
+  "finding": "Under five depth bands and cell-average scaling, cortical inhibitory cells outside the predicted Pvalb subclass had Mpc1 0.887, Slc16a7 1.253 and a complex II panel relative to mitochondrial references of 0.937. In the predicted Pvalb class these values were 0.981, 0.980 and 1.018. Both had matched weight 98 per arm across eight litters.",
+  "limits": "The other inhibitory group is heterogeneous. Different cells and mice contribute to each class. No physiological inference follows from a relative four-gene panel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 13
+}

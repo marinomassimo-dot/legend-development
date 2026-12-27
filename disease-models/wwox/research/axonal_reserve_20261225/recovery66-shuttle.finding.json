@@ -1,0 +1,30 @@
+{
+  "id": "recovery66-shuttle",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery66.md",
+  "topics": [
+    "WWOX",
+    "SLC25A12",
+    "GOT2",
+    "MDH2",
+    "MPC1"
+  ],
+  "related": [
+    "finding:recovery65-shuttle",
+    "finding:recovery62-mosaic"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "A coordinated shuttle decline fails to transfer",
+  "finding": "Across nine choices of weighting and depth, the six-gene shuttle to mitochondrial reference ratio for Wwox guides versus the two control arms averaged within each comparison ranged from 0.975 to 1.048 in hippocampal excitatory cells, 1.022 to 1.072 in cortical excitatory cells and 1.025 to 1.062 in the cortical Pvalb class.",
+  "limits": "One postnatal mosaic experiment. Guide assignment cannot guarantee complete depletion. Overlapping sensitivity analyses do not constitute replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 11
+}

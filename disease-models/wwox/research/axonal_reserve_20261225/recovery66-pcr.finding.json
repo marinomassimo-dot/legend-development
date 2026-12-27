@@ -1,0 +1,29 @@
+{
+  "id": "recovery66-pcr",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery66.md",
+  "topics": [
+    "Succinate",
+    "Pyruvate",
+    "Phosphocreatine",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery66-label",
+    "finding:recovery66-ck"
+  ],
+  "context": "Research review 66. Does a shuttle deficit recur in independent cell populations? Could succinate be available yet fail to improve oxidative metabolism, or preserve ATP at the cost of transmission?",
+  "endpoint": "A change in extracellular redox markers did not settle the PCr question",
+  "finding": "In related adult brain injury work the extracellular lactate to pyruvate ratio decreased 13% over time. In seven evaluable paired regional observations the PCr to gamma-ATP contrast gave p=0.58.",
+  "limits": "Figures 3–4 and Table 3. Time and space contrasts differ. Neither an equivalence test nor a measurement of PCr half-refill.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.66",
+  "evidence_sets": [
+    "pmid-30042490"
+  ],
+  "show_limits": true,
+  "pmid": "30042490",
+  "source_blob": "8b8608cbbe7730975b9ea72031bc5f29aed051ab",
+  "line": 37
+}
