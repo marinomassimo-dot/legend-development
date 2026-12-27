@@ -1,0 +1,17 @@
+gene	ratio	reference	peers	at_or_below	fraction	median
+Gss	0.3938	balanced_mean	1337	73	0.0546	0.865
+Gss	0.3938	control	1448	77	0.0532	0.8789
+Flad1	0.5122	balanced_mean	1305	181	0.1387	0.8616
+Flad1	0.5122	control	1416	210	0.1483	0.8629
+Gsr	0.7256	balanced_mean	1419	407	0.2868	0.8938
+Gsr	0.7256	control	1441	453	0.3144	0.8769
+Gpx1	0.9319	balanced_mean	995	557	0.5598	0.8096
+Gpx1	0.9319	control	1001	622	0.6214	0.7046
+G6pdx	0.5217	balanced_mean	1001	308	0.3077	0.8049
+G6pdx	0.5217	control	986	336	0.3408	0.7536
+Pgd	1.0761	balanced_mean	1028	676	0.6576	0.8346
+Pgd	1.0761	control	1048	703	0.6708	0.8147
+Gclc	0.7134	balanced_mean	1095	194	0.1772	0.9182
+Gclc	0.7134	control	1017	223	0.2193	0.8822
+Wwox	0.0621	balanced_mean	1236	0	0.0	0.9089
+Wwox	0.0621	control	909	0	0.0	0.8914

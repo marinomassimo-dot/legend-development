@@ -75,11 +75,11 @@ for reg in ['HIP','Isocortex']:
 
    # Resample whole litters; pooled ratio check and equal mouse weighting kept distinct.
    choose=rng.multinomial(len(ls),np.ones(len(ls))/len(ls),size=5000)
-   w=choose@np.array([lit==v for v in ls],float)
+   w=choose @ np.array([lit==v for v in ls],float)
    A=p[:,:,2:]/p[:,:,1,None]*1e6
    for b in [1,2]:
     with np.errstate(divide='ignore',invalid='ignore'):
-     Z=np.log2((w@A[:,0,:])/(w@A[:,b,:]))
+     Z=np.log2((w @ A[:,0,:])/(w @ A[:,b,:]))
      r=np.log2(A[:,0,:].mean(0)/A[:,b,:].mean(0))
     def report(name,d,y):
      y=y[np.isfinite(y)]
@@ -102,7 +102,7 @@ for reg in ['HIP','Isocortex']:
     u=p[:,:,2+j];cpm=1e6*u/p[:,:,1]
     for b in [1,2]:
      q=cpm.mean(0);alt=u.sum(0)/p[:,:,1].sum(0)
-     boot=(w@cpm[:,0])/(w@cpm[:,b])
+     boot=(w @ cpm[:,0])/(w @ cpm[:,b])
      res.append([reg,cell,mode,g,arms[b],len(ls),len(p),int(p[:,0,0].sum()),int(u[:,0].sum()),int(p[:,0,-1].sum()),round(q[0],3),round(q[b],3),round(q[0]/q[b],4),round(alt[0]/alt[b],4),*np.round(np.quantile(boot,[.025,.975]),4)])
 save('sensitivity','region neurons matching control scale omitted_litter item ratio relative_Gsr',loo)
 save('modules','region neurons matching control module ratio valid_resamples resample_025 resample_975',mods)

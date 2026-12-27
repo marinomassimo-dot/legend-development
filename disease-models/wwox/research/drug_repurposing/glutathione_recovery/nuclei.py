@@ -45,7 +45,7 @@ for label in labels:
    for x in targets:
     if x not in g:continue
     v=g[x]
-    rows.append([label,threshold,['control','KO'][ar],len(dep),int(dep.sum()),x,int(v.sum()),int(sum(v>0)),1e6*v.sum()/dep.sum(),sum(weights.values()),1e6*(w@v)/(w@dep)])
+    rows.append([label,threshold,['control','KO'][ar],len(dep),int(dep.sum()),x,int(v.sum()),int(sum(v>0)),1e6*v.sum()/dep.sum(),sum(weights.values()),1e6*(w @ v)/(w @ dep)])
 save('nuclei','class min_markers group nuclei depth gene geneUMI detected CPM common_weight balanced_CPM',rows)
 
 save('nucleus_inputs','filename SHA256',paths)
@@ -93,7 +93,7 @@ for threshold in (1,2):
     return np.array([[v[d[k]].mean(),z[d[k]].mean()] for k in common])
    a,b=[row(arm,d) for arm,d in zip(arms,groups)]
    def ratio(u):
-    v=u@np.stack([a,b])
+    v=u @ np.stack([a,b])
     return (v[1,0]/v[1,1])/(v[0,0]/v[0,1]) if v[0,0]>0 else np.nan
    omits=[ratio(w*(np.arange(len(w))!=i)) for i in range(len(w))]
    checks.append([threshold,how,gene,stat,len(w),int(w.sum()),*np.round([ratio(w),min(omits),max(omits)],4)])

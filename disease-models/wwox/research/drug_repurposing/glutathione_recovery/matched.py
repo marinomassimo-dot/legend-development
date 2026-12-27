@@ -28,5 +28,5 @@ with open(p/'matched.tsv','w') as f:
    for i,z in zip(ix,weight):
     matches=np.flatnonzero((abs(baseline/baseline[i]-1)<=.20)&(x.min(1)>0)&(~np.isin(np.arange(len(x)),list(avoid))))
     ns.append(len(matches));draw+=z*d[rng.choice(matches,len(draw))]
-   target=d[ix]@weight
-   w.writerow([label,'GSR' if relative else 'none',round(2**target,4),round(2**np.median(draw),4),np.mean(draw<=target),int(np.sum((alt[:,ix]@weight)<target-1e-8))+1,','.join(map(str,ns))])
+   target=d[ix] @ weight
+   w.writerow([label,'GSR' if relative else 'none',round(2**target,4),round(2**np.median(draw),4),np.mean(draw<=target),int(np.sum((alt[:,ix] @ weight)<target-1e-8))+1,','.join(map(str,ns))])
