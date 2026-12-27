@@ -1,5 +1,4 @@
 from pathlib import Path
-out=Path(__file__).parent
 import numpy as np,csv,hashlib,sys,json,struct,gzip,zlib,re,zipfile,xml.etree.ElementTree as ET
 from collections import defaultdict
 out=Path(__file__).parent
@@ -109,4 +108,3 @@ save('sensitivity','region neurons matching control scale omitted_litter item ra
 save('modules','region neurons matching control module ratio valid_resamples resample_025 resample_975',mods)
 save('mosaic','region neurons matching gene control litters mice targeted targetUMI co_detected_Gsr_Gpx1 CPM_t CPM_c ratio_mouse ratio_pooled resample_025 resample_975',res)
 save('mosaic_files','file sha256',sorted(sources.items()))
-
