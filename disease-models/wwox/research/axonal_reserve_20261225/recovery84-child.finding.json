@@ -1,0 +1,27 @@
+{
+  "id": "recovery84-child",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery84.md",
+  "topics": [
+    "NAC",
+    "Probenecid",
+    "Cerebrospinal fluid"
+  ],
+  "related": [
+    "finding:recovery84-bound"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "A paediatric CSF measurement concerns a different partner",
+  "finding": "In severe paediatric brain injury with probenecid, reported total CSF NAC means were 269.3 and 467.9 ng/mL at 24 and 72 hours, approximately 1.65 and 2.87 micromolar.",
+  "limits": "Figure 2. Total NAC is not the free thiol concentration. No sulforaphane arm, intact-barrier comparison or component-alone estimate of probenecid contribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "pmid-28686657"
+  ],
+  "show_limits": true,
+  "pmid": "28686657",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 27
+}

@@ -1,0 +1,5 @@
+pmid	order	nominal_SFN_uM	nominal_NAC_uM	NAC_to_SFN	SFN_vs_CSF_quantification_limit	SFN_vs_highest_parent_blood_peak
+37857700	same_interval	6	3000	500.0	212.748	117.800664
+20541518	NAC_first	10	5000	500.0	354.58	196.334441
+38925635	NAC_first	10	1000	100.0	354.58	196.334441
+31145451	SFN_first	5	10000	2000.0	177.29	98.16722

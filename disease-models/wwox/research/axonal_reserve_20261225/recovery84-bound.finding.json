@@ -1,0 +1,28 @@
+{
+  "id": "recovery84-bound",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery84.md",
+  "topics": [
+    "Sulforaphane",
+    "Cerebrospinal fluid",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery83-species",
+    "finding:recovery77-barrier"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "Most CSF samples cannot quantify the parent",
+  "finding": "In a subarachnoid haemorrhage substudy, 5 of 95 CSF samples were above the parent quantification limit of 5 ng/mL or 0.0282 micromolar. For glutathione and NAC conjugates, 5 of 96 and 0 of 96 exceeded their respective limits.",
+  "limits": "Figure 3 and pharmacokinetic results. The 6 micromolar hepatic condition is about 213 times this parent measurement limit. The limit is neither a zero concentration nor an efficacy threshold. Repeated samples and barrier injury constrain transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "pmid-39028412"
+  ],
+  "show_limits": true,
+  "pmid": "39028412",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 25
+}

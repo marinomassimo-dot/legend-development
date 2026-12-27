@@ -1,0 +1,27 @@
+{
+  "id": "recovery84-reverse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery84.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery84-wash"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "A conjugate can return parent compound",
+  "finding": "In human plasma incubations the reported mean disappearance half-life of the NAC conjugate was 19 minutes and parent sulforaphane appeared.",
+  "limits": "Figure 5. Ex vivo plasma kinetics cannot predict neuronal free concentrations. Treating conjugation as permanent elimination would overstate antagonism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "pmid-34202008"
+  ],
+  "show_limits": true,
+  "pmid": "34202008",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 15
+}

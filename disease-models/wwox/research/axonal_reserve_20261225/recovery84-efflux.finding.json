@@ -1,0 +1,29 @@
+{
+  "id": "recovery84-efflux",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery84.md",
+  "topics": [
+    "ABCC1",
+    "Glutathione",
+    "PVALB",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:recovery83-influence",
+    "finding:recovery84-uptake"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "An efflux candidate shows opposite relative shifts with similar final abundance",
+  "finding": "At five depth bands Abcc1 was 1.359 in Pvalb 052 and 0.808 in other inhibitory profiles versus their respective controls. The guide means were nevertheless close at 43.4 and 44.0 UMI per million.",
+  "limits": "The two control means differed. Nfe2l2 contributed only two and one guide molecules respectively, making it unsuitable to infer transcription factor activation. Carrier RNA does not establish efflux or altered drug retention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 31
+}

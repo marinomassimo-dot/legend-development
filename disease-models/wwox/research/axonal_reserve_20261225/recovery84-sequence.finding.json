@@ -1,0 +1,28 @@
+{
+  "id": "recovery84-sequence",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery84.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:recovery84-pc",
+    "finding:recovery77-seizures"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "A larger nominal thiol excess can coexist with a response after earlier induction",
+  "finding": "In cortical cultures, sulforaphane preceded acute NAC by 24 hours. Mitochondrial hyperpolarization at 25–30 minutes was greater with the pair in the reported comparison even at a nominal molar ratio of 2000 to 1.",
+  "limits": "Republished study, Figure 2 and culture methods. Different assays and cells preclude inferring an order effect from this contrast. Membrane potential alone cannot establish useful recovery. The in vivo study included subsequent inducer alone.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "pmid-31145451"
+  ],
+  "show_limits": true,
+  "pmid": "31145451",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 21
+}

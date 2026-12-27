@@ -532,3 +532,9 @@ Keep sulforaphane plus selenite on hold with a weaker transfer rationale. Priori
 [Could local selenium retention uncouple a peripheral interaction from neuronal supply?](../axonal_reserve_20261225/recovery83.md) · [Mechanism](2026-12-27.83.json) · [Delivery](delivery/2026-12-27.83.json)
 
 Weaken the expectation of an unconditional concurrent benefit. Preserve priority for a comparison capable of distinguishing compatibility from interference. A change in peripheral carrier alone cannot establish brain harm.
+
+## 2026-12-27T06:05:34Z · Cycle 84
+
+[Does NAC change how much sulforaphane reaches a target?](../axonal_reserve_20261225/recovery84.md) · [Mechanism](2026-12-27.84.json) · [Delivery](delivery/2026-12-27.84.json)
+
+Retain a high priority for resolving the interaction. The evidence weakens an assumption of concurrent complementarity. A sequence comparison has more decision value than another pooled antioxidant measurement.

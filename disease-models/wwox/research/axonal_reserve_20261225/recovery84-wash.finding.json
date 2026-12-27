@@ -1,0 +1,27 @@
+{
+  "id": "recovery84-wash",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery84.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery84-uptake"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "Removing extracellular NAC can restore an effect",
+  "finding": "Removing NAC before sulforaphane restored protection against pyroptosis in the macrophage assay and partially restored inhibition of cytokine processing.",
+  "limits": "Figure 5. This effect was studied outside neurons on an inflammasome endpoint. Restoration supports a role for overlap. It does not establish a neural NRF2 mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "pmid-26269198"
+  ],
+  "show_limits": true,
+  "pmid": "26269198",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 13
+}

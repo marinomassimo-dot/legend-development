@@ -1,0 +1,28 @@
+{
+  "id": "recovery84-uptake",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery84.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery83-timing",
+    "finding:recovery77-increment"
+  ],
+  "context": "Research review 84. Compare the timing and matrix of the two agents. Separate loss of cellular exposure from feedback after glutathione synthesis. Determine whether either mechanism has been resolved in WWOX.",
+  "endpoint": "NAC reduced cellular accumulation of a labelled inducer",
+  "finding": "At a 500 to 1 NAC to sulforaphane molar excess, the authors reported eightfold lower cellular radioactivity from labelled sulforaphane in Hep3B cells and a greater than 28-fold reduction in the protein fraction at four hours.",
+  "limits": "Figure 2A right and results for Table S2. Total label does not specify free parent. The direct medium chromatogram for another isothiocyanate must not be assigned to sulforaphane.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.84",
+  "evidence_sets": [
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "pmid": "20541518",
+  "source_blob": "60c4ce0638b7c39f35a69cb34645a472bbcee042",
+  "line": 11
+}
