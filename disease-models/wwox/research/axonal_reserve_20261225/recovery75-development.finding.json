@@ -1,0 +1,28 @@
+{
+  "id": "recovery75-development",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery75.md",
+  "topics": [
+    "NFE2L2",
+    "Neuronal maturation",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery75-immature",
+    "finding:recovery75-glia"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "Maturation can change the cell competent to respond",
+  "finding": "Cortical neurons showed a developmental decrease in Nrf2 expression and their response to an inducer differed with maturity.",
+  "limits": "Figures 1 and 3. The inducer was tBHQ. A maturation effect in these cultures cannot predict the magnitude of the sulforaphane response in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-25967870"
+  ],
+  "show_limits": true,
+  "pmid": "25967870",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 31
+}

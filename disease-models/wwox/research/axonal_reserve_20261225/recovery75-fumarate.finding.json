@@ -1,0 +1,29 @@
+{
+  "id": "recovery75-fumarate",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery75.md",
+  "topics": [
+    "Dimethyl fumarate",
+    "GSR",
+    "Glutathione",
+    "NADPH"
+  ],
+  "related": [
+    "finding:recovery75-capacity",
+    "finding:recovery75-glia"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "Dimethyl fumarate offers a distinct recycling control",
+  "finding": "In HT22 cells dimethyl fumarate increased reductase and supported reduced glutathione without extracellular cystine. Acute inhibition of the reductase impeded the recovery.",
+  "limits": "Figures 1 and 4. Inhibiting this enzyme for longer itself induced a protective response. Timing, line and parent compound matter.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-28116039"
+  ],
+  "show_limits": true,
+  "pmid": "28116039",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 35
+}

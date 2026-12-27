@@ -1,0 +1,33 @@
+{
+  "id": "recovery75-supply",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery75.md",
+  "topics": [
+    "PVALB",
+    "WWOX",
+    "G6PD",
+    "PGD",
+    "NADPH",
+    "GSR",
+    "IDH1",
+    "ME1"
+  ],
+  "related": [
+    "finding:recovery75-identity",
+    "finding:recovery74-recycling"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "The data do not isolate PGD as the constraint in Pvalb cells",
+  "finding": "G6pdx was 0.787 and Pgd 1.000. Their geometric mean relative to Gsr was 0.773 with a fixed-support litter range of 0.544–1.070. Idh1 and Me1 moved in opposite directions with only 16 and 7 guide molecules.",
+  "limits": "No identified flux or general collapse. The apparent Gsr increase alone also has a broad range, 0.785–1.570. Low counts make exact alternative source assignment unsafe.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 13
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery75-immature",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery75.md",
+  "topics": [
+    "Sulforaphane",
+    "GCLM",
+    "GCLC",
+    "NFE2L2"
+  ],
+  "related": [
+    "finding:recovery75-glia"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "An early neuronal response remains plausible",
+  "finding": "In immature hippocampal cultures enriched in neurons, sulforaphane increased Gclm approximately twofold under the control condition. Gclc induction was inconclusive.",
+  "limits": "Figure 6. Residual glia, maturity and stress state matter. Functional glutathione synthesis in mature PV cells remains unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-19998483"
+  ],
+  "show_limits": true,
+  "pmid": "19998483",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 29
+}

@@ -1,0 +1,30 @@
+{
+  "id": "recovery75-matrix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery75.md",
+  "topics": [
+    "NNT",
+    "IDH2",
+    "NADK2",
+    "NADPH",
+    "WWOX",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery75-supply"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "Mitochondrial partners deserve a separate check",
+  "finding": "Nnt was 0.725 with 108 molecules in guide profiles. The geometric mean of Nnt and Idh2 was 0.790, whereas Nadk2 was 0.975. The source methods describe C57BL/6J or CD-1 crossed with Cas9 mice.",
+  "limits": "A common-mouse comparison reduces background imbalance. The animal sheet used for litter matching does not resolve functional Nnt alleles, protein or reaction direction. A matrix signal cannot establish the cytosolic source.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 15
+}

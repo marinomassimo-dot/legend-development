@@ -1,0 +1,29 @@
+{
+  "id": "recovery75-capacity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery75.md",
+  "topics": [
+    "GSR",
+    "NADPH",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery74-recycling",
+    "finding:recovery75-supply"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "Activity in supplied cofactor and endogenous flux are separable",
+  "finding": "The activity assay supplied NADPH. Neuronal activation increased reductase capacity, yet lower Gsr RNA after NMDA blockade in young animals did not establish a corresponding reduction in activity.",
+  "limits": "Methods, Figures 2–3 and S4. Reanalysis of the same study as the prior cycle. It cannot measure the cofactor available during repeated firing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-25854456"
+  ],
+  "show_limits": true,
+  "pmid": "25854456",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 21
+}

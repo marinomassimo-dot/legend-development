@@ -1,0 +1,28 @@
+{
+  "id": "recovery75-reference",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery75.md",
+  "topics": [
+    "Glutathione",
+    "Creatine",
+    "Dimethyl fumarate"
+  ],
+  "related": [
+    "finding:recovery75-metabolite",
+    "finding:recovery75-fumarate"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "An MRS change leaves synthesis and recycling unresolved",
+  "finding": "An open adult study reported higher estimated prefrontal glutathione over time without the same finding in the occipital voxel. It used total creatine fixed at 10 millimolar as the internal reference.",
+  "limits": "Table 5 and methods. Tissue ratios cannot resolve cellular flux. Reusing the reference assumption would be especially problematic in a study designed to change creatine.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-37651844"
+  ],
+  "show_limits": true,
+  "pmid": "37651844",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 39
+}

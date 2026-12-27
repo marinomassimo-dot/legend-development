@@ -1,0 +1,27 @@
+{
+  "id": "recovery75-strain",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery75.md",
+  "topics": [
+    "NNT",
+    "NADPH",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:recovery75-matrix"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "A known background allele complicates a functional reading of Nnt RNA",
+  "finding": "The C57BL/6J line can carry an in-frame deletion of Nnt exons 7–11 with absent protein. A signal elsewhere in the transcript cannot establish intact enzyme.",
+  "limits": "An external genetic result. It does not genotype the crossed mice or explain a within-mouse difference. Confirm background and protein before selecting an NNT-dependent intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-16804088"
+  ],
+  "show_limits": true,
+  "pmid": "16804088",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 17
+}

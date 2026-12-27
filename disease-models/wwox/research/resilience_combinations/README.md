@@ -478,3 +478,9 @@ Lower the priority of GABA-driven glial creatine release. Strengthen the questio
 [Is there a switch from new glutathione to recycling in Pvalb cells?](../axonal_reserve_20261225/recovery74.md) · [Mechanism](2026-12-27.74.json) · [Delivery](delivery/2026-12-27.74.json)
 
 Keep synthesis and recycling as competing explanations. Withdraw the general glial GAMT premise. Hold gamma-glutamylcysteine with sulforaphane as an unverified substitution control.
+
+## 2026-12-27T05:09:40Z · Cycle 75
+
+[Can an inducible reductase be supplied in the right cell?](../axonal_reserve_20261225/recovery75.md) · [Mechanism](2026-12-27.75.json) · [Delivery](delivery/2026-12-27.75.json)
+
+Retain the synthesis and recycling comparison without assigning the deficit to PGD. Keep NAC with dimethyl fumarate on hold as a chemical identity control. Verify background before extending the NNT signal.

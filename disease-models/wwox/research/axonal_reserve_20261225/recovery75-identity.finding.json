@@ -1,0 +1,31 @@
+{
+  "id": "recovery75-identity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery75.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GCLC",
+    "GCLM",
+    "GSS",
+    "GSR"
+  ],
+  "related": [
+    "finding:recovery74-specific",
+    "finding:recovery74-paired"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "The synthesis signal survives alternative identity denominators",
+  "finding": "Across 98 guide profiles with matched support at five bands, the synthesis fold was 0.789. It was 0.775 relative to Gad1, Gad2 and Slc32a1, 0.771 relative to Pvalb, Kcnc1 and Kcnc2 and 0.801 relative to Pkm and Pfkp. Additional matching on detected Pvalb together with either channel gave 0.788 for synthesis alone.",
+  "limits": "All comparisons reuse the same screen. Adjusting for state may condition on an effect of perturbation. Marker panels cannot establish equal firing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 11
+}

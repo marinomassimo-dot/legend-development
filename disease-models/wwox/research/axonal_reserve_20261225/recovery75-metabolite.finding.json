@@ -1,0 +1,27 @@
+{
+  "id": "recovery75-metabolite",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery75.md",
+  "topics": [
+    "Dimethyl fumarate",
+    "Monomethyl fumarate",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery75-fumarate"
+  ],
+  "context": "Research review 75. Ask what could support glutathione recycling during matched activity. Compare a mitochondrial alternative, a neighbouring astrocyte and an accessible drug metabolite.",
+  "endpoint": "The measured human CSF analyte was monomethyl fumarate",
+  "finding": "The reported adult CSF concentration of monomethyl fumarate was 11 percent of plasma. The reported peaks occurred at seven and five hours respectively.",
+  "limits": "Abstract, 16 adults with progressive multiple sclerosis. This does not establish central exposure to the parent used in the cell experiment, a shared peak concentration ratio or transfer to children.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.75",
+  "evidence_sets": [
+    "pmid-33773271"
+  ],
+  "show_limits": true,
+  "pmid": "33773271",
+  "source_blob": "500505b47edd8aef945ffc8f203cdaae460508a2",
+  "line": 37
+}
