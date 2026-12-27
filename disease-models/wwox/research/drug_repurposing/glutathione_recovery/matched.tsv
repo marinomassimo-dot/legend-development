@@ -1,0 +1,8 @@
+module	denominator	observed	matched_median	fraction_matched_le	observed_rank_ascending_of_15_labelings	peer_counts
+B2	none	0.7592	1.0046	0.0214	1	1307,1365,1228
+B2	GSR	0.6381	1.0038	0.05065	1	1307,1365,1228,1352
+PPP	none	0.8068	0.9741	0.1056	1	988,263
+PPP	GSR	0.6781	0.9726	0.10265	1	988,263,1352
+GPX1	none	0.6692	0.9794	0.011	1	597
+GSR	none	1.1898	0.9935	0.76755	14	1352
+GSS	none	1.1215	0.9894	0.6958	14	1499

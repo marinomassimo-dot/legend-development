@@ -1,0 +1,28 @@
+{
+  "id": "gsr-synthesis",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "cea4f6c91617d7f7a2de1e6820bc8d05c743a7a5",
+  "line": 13,
+  "topics": [
+    "GSS",
+    "Glutathione",
+    "GCLC"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine",
+    "finding:redox-balance-synthesis",
+    "finding:gsr-pair"
+  ],
+  "context": "Neuronal Wwox deletion, mouse hippocampus P17. One nuclear pool per genotype.",
+  "endpoint": "Gss in excitatory-enriched nuclei after depth, maturation and subfield matching",
+  "finding": "Gss RNA was 0.394 of control after matching and 0.424 with a broader gate. Detection ratio was 0.479 under the strict gate.",
+  "limits": "49 vs 11 UMIs before weighting in shared strata. No animal replication, catalytic assay or measurement of γ-GC incorporation.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

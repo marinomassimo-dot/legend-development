@@ -1,0 +1,5 @@
+min_markers	arm	nuclei	Gss	Gclc	Gsr	Gpx1	Rfk	Flad1	Slc52a2	G6pdx	Pgd	Idh1	Me1	Nnt	Idh2	Wwox
+1	ctrl	576	75	206	66	9	10	51	11	12	22	29	103	0	47	283
+1	ko	387	18	116	38	7	7	22	12	6	13	5	72	0	37	19
+2	ctrl	313	49	135	48	7	5	32	8	7	13	17	86	0	32	162
+2	ko	208	11	68	29	4	4	12	8	3	8	4	58	0	22	7

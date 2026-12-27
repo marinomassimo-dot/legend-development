@@ -1,0 +1,30 @@
+{
+  "id": "gsr-bypass",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "cea4f6c91617d7f7a2de1e6820bc8d05c743a7a5",
+  "line": 29,
+  "topics": [
+    "GPX1",
+    "GSR",
+    "Glutathione"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine",
+    "finding:gsr-pair",
+    "finding:redox-balance-peptide"
+  ],
+  "context": "Enzyme assays outside WWOX.",
+  "endpoint": "Direct peroxide removal versus reduction of oxidized γ-GC",
+  "finding": "γ-GC can support peroxidase chemistry. A newer enzyme assay detected no reduction of oxidized γ-GC under conditions that reduced GSSG.",
+  "limits": "An older assay reported inefficient reduction. No proof of sustained neuronal turnover or intact uptake in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "pmid-34923639",
+    "pmid-22395609"
+  ],
+  "show_limits": true,
+  "pmid": "34923639"
+}

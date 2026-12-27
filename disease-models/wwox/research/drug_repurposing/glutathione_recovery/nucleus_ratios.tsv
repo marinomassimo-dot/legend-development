@@ -1,0 +1,13 @@
+class	markers	method	nControl	nKO	weight	Gsr	Gpx1	Gss	B2	PPP	B2_over_Gsr	PPP_over_Gsr
+exc	1	raw	656	436	424	0.79	0.93	0.337	1.079	0.805	1.366	1.02
+exc	1	matched	656	436	424	0.784	0.987	0.368	1.074	0.871	1.369	1.111
+exc	2	raw	384	247	243	0.847	1.224	0.339	1.16	0.757	1.369	0.894
+exc	2	matched	384	247	243	0.845	1.291	0.369	1.173	0.825	1.387	0.976
+inh	1	raw	57	53	41	0.392	nan	1.488	nan	1.803	nan	4.596
+inh	1	matched	57	53	41	0.414	nan	0.997	nan	1.085	nan	2.619
+inh	2	raw	20	17	12	0.145	nan	0.436	nan	nan	nan	nan
+inh	2	matched	20	17	12	0.19	nan	nan	nan	nan	nan	nan
+astro	1	raw	313	402	299	1.113	0.85	1.159	2.064	0.803	1.855	0.722
+astro	1	matched	313	402	299	1.176	0.871	1.131	2.402	0.958	2.042	0.815
+astro	2	raw	91	81	64	1.557	1.46	3.244	nan	0.397	nan	0.255
+astro	2	matched	91	81	64	1.454	1.268	3.894	nan	0.574	nan	0.395

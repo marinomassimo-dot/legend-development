@@ -1,0 +1,27 @@
+{
+  "id": "gsr-cell-types",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "cea4f6c91617d7f7a2de1e6820bc8d05c743a7a5",
+  "line": 17,
+  "topics": [
+    "Astrocytes",
+    "Glutathione",
+    "GPX1"
+  ],
+  "related": [
+    "finding:gsr-synthesis",
+    "finding:redox-balance-peptide"
+  ],
+  "context": "Neuronal Wwox deletion, mouse hippocampus P17. One nuclear pool per genotype.",
+  "endpoint": "Sensitivity to cell gates and detection",
+  "finding": "The astrocyte Gss ratio varied from 1.13 to 3.89 across gates. Neither strict inhibitory group detected Gpx1.",
+  "limits": "Three vs ten strict astrocyte Gss UMIs. Absence of reads cannot exclude protein or assess inhibitory reserve.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

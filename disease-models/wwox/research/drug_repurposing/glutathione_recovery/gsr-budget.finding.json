@@ -1,0 +1,26 @@
+{
+  "id": "gsr-budget",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "cea4f6c91617d7f7a2de1e6820bc8d05c743a7a5",
+  "line": 33,
+  "topics": [
+    "GSR",
+    "FAD",
+    "NADPH",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:gsr-pair",
+    "finding:gsr-conversion"
+  ],
+  "context": "Illustrative repeated peroxide demands with fixed initial reserve and refill capacity.",
+  "endpoint": "Budget for five equal bouts",
+  "finding": "With limited NADPH the assumed gain in active GSR adds no refill. With sufficient NADPH both starting reserve and capacity can matter.",
+  "limits": "Illustrative parameters only. No fitted kinetics, repeated neuronal output or evidence of drug synergy.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-27.1",
+  "evidence_sets": [],
+  "show_limits": true
+}

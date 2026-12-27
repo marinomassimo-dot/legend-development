@@ -1,0 +1,40 @@
+{
+  "id": "gsr-pair",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "cea4f6c91617d7f7a2de1e6820bc8d05c743a7a5",
+  "line": 35,
+  "topics": [
+    "Glutathione",
+    "GSR",
+    "GPX1",
+    "NADPH",
+    "Riboflavin"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine",
+    "compound:riboflavin",
+    "finding:gsr-synthesis",
+    "finding:gsr-conversion",
+    "finding:gsr-bypass",
+    "finding:gsr-mosaic",
+    "finding:gsr-organoids",
+    "finding:gsr-budget",
+    "finding:redox-balance-decision"
+  ],
+  "context": "Proposed WWOX comparison at matched evoked activity.",
+  "endpoint": "γ-Glutamylcysteine plus riboflavin versus each single and vehicle",
+  "finding": "The pair could support repeated output if new GSH increases and B2 restores FAD-dependent GSR with NADPH available. Test regeneration separately from starting reserve.",
+  "limits": "Untested in these WWOX datasets. Reduced work, greater discharge burden or failure to improve recycling despite engagement weakens the pair.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

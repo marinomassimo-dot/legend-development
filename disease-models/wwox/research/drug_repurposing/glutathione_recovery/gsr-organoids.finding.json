@@ -1,0 +1,29 @@
+{
+  "id": "gsr-organoids",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "cea4f6c91617d7f7a2de1e6820bc8d05c743a7a5",
+  "line": 25,
+  "topics": [
+    "GSR",
+    "GPX1",
+    "Riboflavin",
+    "NADPH"
+  ],
+  "related": [
+    "finding:redox-balance-recycling",
+    "finding:gsr-conversion",
+    "finding:gsr-pair"
+  ],
+  "context": "Human WiBR3 cerebral organoids at 15 weeks, 4 KO vs 2 WT libraries.",
+  "endpoint": "RNA and expression-matched sensitivity",
+  "finding": "GSR rose to 1.19 while GPX1 fell to 0.669. B2 and PPP modules were 0.759 and 0.807 of WT.",
+  "limits": "One genetic background. Cell mixture unresolved. Expression matching is descriptive and does not measure redox reserve.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}
