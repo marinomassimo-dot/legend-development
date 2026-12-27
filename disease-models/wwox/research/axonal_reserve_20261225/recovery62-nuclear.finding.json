@@ -1,0 +1,29 @@
+{
+  "id": "recovery62-nuclear",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery62.md",
+  "topics": [
+    "WWOX",
+    "SLC16A7",
+    "OXCT1",
+    "NPTN"
+  ],
+  "related": [
+    "finding:recovery61-transport",
+    "finding:recovery59-nuclear"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "The excitatory contrast survives several state matches",
+  "finding": "In P17 hippocampal excitatory nuclei, Slc16a7 was 0.571 times control with state and depth matching, supported by 1,501 control and 790 knockout UMIs. Five and twenty depth intervals gave 0.572 and 0.586. Oxct1 was 1.152, Nptn 1.090, Emb 0.874 and Bsg 1.345 at ten intervals.",
+  "limits": "One pool per group, overlap weight 809. Cell selection and nuclear RNA processing remain alternatives. No coordinated loss of all ancillary transcripts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 11
+}

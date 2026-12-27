@@ -400,3 +400,9 @@ Weaken the claim of specificity of the delayed pentraxin signal. Retain both com
 [When energy availability and neuronal use diverge](../axonal_reserve_20261225/recovery61.md) · [Mechanism](2026-12-27.61.json) · [Delivery](delivery/2026-12-27.61.json)
 
 A nutritional challenge did not reproduce the Nptx2 rise. Fasting and longer adaptation point to a separate question about substrate use under load. Keep the existing ranks with the nicotinamide sensitivity visible. These are research comparisons only.
+
+## 2026-12-27T02:16:55Z · Cycle 62
+
+[From monocarboxylate access to effective inhibition](../axonal_reserve_20261225/recovery62.md) · [Mechanism](2026-12-27.62.json) · [Delivery](delivery/2026-12-27.62.json)
+
+Retain the two comparisons at their current priorities. A larger late current can arise without additional release, while calcium removal is a plausible competing demand. Neither delivery tier establishes benefit.

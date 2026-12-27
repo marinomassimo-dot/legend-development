@@ -1,0 +1,29 @@
+{
+  "id": "recovery62-astro",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery62.md",
+  "topics": [
+    "Ketones",
+    "Astrocytes",
+    "Potassium",
+    "Glucose"
+  ],
+  "related": [
+    "finding:recovery62-adapt",
+    "finding:recovery61-glia"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "A glial metabolic trade-off can coexist with inhibition",
+  "finding": "In the reported cultured astrocyte comparison three days of BHB reduced glucose consumption by about 80% and blunted the glycolytic response to elevated potassium. The effect reversed after washout.",
+  "limits": "Glucose sparing and impaired support are both compatible. This is not a measured loss of potassium clearance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "pmid-26661221"
+  ],
+  "show_limits": true,
+  "pmid": "26661221",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 39
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery62-emb",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery62.md",
+  "topics": [
+    "EMB",
+    "SLC16A7",
+    "Lactate"
+  ],
+  "related": [
+    "finding:recovery62-nuclear",
+    "finding:recovery61-transport"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "The identity of a membrane partner changes transport in an expression system",
+  "finding": "With MCT2 expressed in oocytes, added embigin increased radiolabelled lactate uptake from 32 ± 3 to 83 ± 3.3 pmol/min per oocyte, 30 and 106 oocytes respectively. Membrane signal increased and residual inhibitor-resistant uptake changed.",
+  "limits": "Endogenous partners remain. The approximately 2.6-fold contrast includes surface abundance and does not identify a neuronal turnover rate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "pmid-20695846"
+  ],
+  "show_limits": true,
+  "pmid": "20695846",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 23
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery62-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery62.md",
+  "topics": [
+    "PVALB",
+    "WWOX",
+    "SLC16A7",
+    "OXCT1"
+  ],
+  "related": [
+    "finding:recovery62-sparse",
+    "finding:recovery59-mosaic"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "A partial cortical perturbation challenges PV generalization",
+  "finding": "At five depth intervals in the cortical mosaic PV gate Wwox was 0.763 relative to two control arms. Slc16a7 was 0.980, Oxct1 1.030 and Nptn 0.951. Slc16a7 ranged 0.900–1.049 on fixed-weight litter omissions.",
+  "limits": "Weight 98 and 54 guide-arm Slc16a7 UMIs. Guide assignment in a mixed network differs from confirmed biallelic loss. Excitatory Slc16a7 was 0.966 with weak evidence of Wwox depletion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 17
+}

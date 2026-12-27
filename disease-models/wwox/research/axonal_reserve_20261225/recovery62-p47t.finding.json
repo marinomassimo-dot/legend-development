@@ -1,0 +1,29 @@
+{
+  "id": "recovery62-p47t",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery62.md",
+  "topics": [
+    "SLC16A7",
+    "WWOX",
+    "OXCT1",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:recovery62-mosaic",
+    "finding:recovery59-regional"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "A partial-loss allele gives another boundary",
+  "finding": "Sex-balanced P47T hippocampus and cortex Slc16a7 ratios were 1.021 and 1.059. Cerebellum was 0.869. In hippocampus Emb was 1.323 and Oxct1 0.919.",
+  "limits": "Five versus five libraries in each forebrain region. Cerebellum four versus three. Regions may reuse animals. Different age, allele and disease.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 19
+}

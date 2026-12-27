@@ -1,0 +1,31 @@
+{
+  "id": "recovery62-bulk",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery62.md",
+  "topics": [
+    "WWOX",
+    "SLC16A7",
+    "NPTN",
+    "Organoids"
+  ],
+  "related": [
+    "finding:recovery62-nuclear",
+    "finding:recovery61-human"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "The organoid result depends on the denominator",
+  "finding": "Relative to the geometric mean of SYN1, SNAP25, SYT1 and MAP2, Slc16a7 was 0.708 in S hippocampus and 0.746 in S cortex. In human organoids raw SLC16A7 was 0.684 but relative expression was 0.985. Corresponding NPTN ratios relative to the reference were 0.644, 0.732 and 1.798.",
+  "limits": "Only 2 versus 3, 4 versus 3 and 2 versus 4 libraries respectively. For relative SLC16A7, 3/10, 12/35 and 15/15 allocations were at least as extreme. A denominator diagnostic cannot correct cell composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 15
+}

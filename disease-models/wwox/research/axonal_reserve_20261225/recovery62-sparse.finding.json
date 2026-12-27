@@ -1,0 +1,29 @@
+{
+  "id": "recovery62-sparse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery62.md",
+  "topics": [
+    "WWOX",
+    "Interneurons",
+    "SLC16A7",
+    "OXCT1"
+  ],
+  "related": [
+    "finding:recovery62-nuclear",
+    "finding:recovery61-lrp"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "The apparent inhibitory loss is less secure",
+  "finding": "In the inhibitory gate, Slc16a7 was 0.634 and Oxct1 0.747 at weight 38 per group. Slc16a7 has 44 and 17 UMIs on support. Its ratio was 0.493 with five depth intervals and 0.540 with twenty.",
+  "limits": "This gate does not resolve PV terminals. A ratio in a sparse pool cannot determine selective vulnerability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 13
+}

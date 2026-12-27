@@ -1,0 +1,28 @@
+{
+  "id": "recovery62-substitution",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery62.md",
+  "topics": [
+    "Ketones",
+    "Glucose",
+    "Brain exposure"
+  ],
+  "related": [
+    "finding:recovery62-ketone",
+    "finding:recovery61-work"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "Greater ketone use can displace glucose",
+  "finding": "In ten adults after four days of ketogenic feeding reported acetoacetate utilisation rose from 0.7 to 4.8 and glucose utilisation fell from 31.6 to 24.5 micromoles per 100 g per minute.",
+  "limits": "Different molecules and energy yields. Substrate replacement cannot be counted as extra ATP or D-BHB exposure from the pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "pmid-27629100"
+  ],
+  "show_limits": true,
+  "pmid": "27629100",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 45
+}

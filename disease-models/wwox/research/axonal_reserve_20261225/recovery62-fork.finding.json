@@ -1,0 +1,32 @@
+{
+  "id": "recovery62-fork",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery62.md",
+  "topics": [
+    "WWOX",
+    "SLC16A7",
+    "NPTN",
+    "GABA",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery62-calcium",
+    "finding:recovery62-overlap",
+    "finding:recovery62-astro",
+    "finding:recovery62-pyruvate"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "Transport, calcium recovery and residual current predict different outcomes",
+  "finding": "Expect an entry defect to reduce substrate labelling before ATP recovery fails. A pump deficit predicts persistent calcium despite retained substrate entry. A tail-only explanation predicts little gain in deconvolved release despite a larger composite peak.",
+  "limits": "The mechanisms can coexist. Slower currents can be functionally helpful even with unchanged release. Native chloride and effective suppression of firing determine the sign.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "pmid-41671086"
+  ],
+  "show_limits": true,
+  "pmid": "41671086",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 51
+}

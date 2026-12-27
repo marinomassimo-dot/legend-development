@@ -1,0 +1,28 @@
+{
+  "id": "recovery62-calcium",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery62.md",
+  "topics": [
+    "NPTN",
+    "ATP2B2",
+    "Calcium"
+  ],
+  "related": [
+    "finding:recovery62-alternative",
+    "finding:recovery61-direction"
+  ],
+  "context": "Research review 62. Does lower MCT2 RNA identify a reusable barrier, and can stronger summation at 40 Hz establish improved energy supply?",
+  "endpoint": "An ancillary protein can alter recovery through calcium extrusion",
+  "finding": "Full neuroplastin loss reduced cortical calcium pump immunofluorescence from 100 ± 15.8 to 42.2 ± 19.1%, six animals per group, despite unchanged PMCA1/2/4 RNA. Pyramidal calcium recovery after stimulation was delayed.",
+  "limits": "Genetic loss of neuroplastin differs from WWOX deficiency. Changing the partner can alter calcium removal without a change in transport of fuels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.62",
+  "evidence_sets": [
+    "pmid-28779130"
+  ],
+  "show_limits": true,
+  "pmid": "28779130",
+  "source_blob": "ee29e71383899a1e84d78ae5467637da07f03b30",
+  "line": 27
+}
