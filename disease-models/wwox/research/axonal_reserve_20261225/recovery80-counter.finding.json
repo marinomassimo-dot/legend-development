@@ -1,0 +1,30 @@
+{
+  "id": "recovery80-counter",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery80.md",
+  "topics": [
+    "Sodium",
+    "Ascorbate",
+    "SLC23A2",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:recovery80-external",
+    "finding:recovery79-terminal",
+    "finding:recovery80-convert"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "A weak sodium gradient could reduce terminal vitamin loading despite an extracellular gain",
+  "finding": "Compare terminal ascorbate and extracellular persistence alongside sodium recovery. A slower terminal influx could leave more ascorbate outside.",
+  "limits": "Synaptosomes in Figures 3 and 4 establish transport dependence. A lower evoked supply or altered glial release could produce the opposite extracellular sign. No WWOX flux data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "pmid-26366722"
+  ],
+  "show_limits": true,
+  "pmid": "26366722",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 33
+}

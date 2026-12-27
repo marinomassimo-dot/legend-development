@@ -1,0 +1,29 @@
+{
+  "id": "recovery80-redox",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery80.md",
+  "topics": [
+    "Ascorbate",
+    "Glutathione",
+    "Lactate",
+    "NADPH"
+  ],
+  "related": [
+    "finding:recovery80-convert",
+    "finding:recovery79-fuel"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "Cortical neurons can recover from a transient glutathione cost",
+  "finding": "In cultured rat cortical neurons oxidized vitamin C caused a transient GSH decrease followed by recovery, with greater pentose phosphate activity and lactate uptake and reduced glycolysis.",
+  "limits": "The reduced vitamin is a different substrate. A transient cost need not impair later firing. No matched second response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "pmid-24460956"
+  ],
+  "show_limits": true,
+  "pmid": "24460956",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 13
+}

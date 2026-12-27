@@ -1,0 +1,28 @@
+{
+  "id": "recovery80-flip",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery80.md",
+  "topics": [
+    "SLC23A2",
+    "SLC2A3",
+    "Glucose"
+  ],
+  "related": [
+    "finding:recovery80-balance"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "A shared ratio does not establish reduced transporter availability",
+  "finding": "Relative to the geometric mean of SYN1, SNAP25, SYT1 and MAP2, SLC23A2 was 0.627 in S-KO cortex and 2.411 in KO organoids. Changing the denominator to either glucose carrier alone moves both below one.",
+  "limits": "Same libraries. The cell types contributing these transcripts can differ across tissues. This contrast does not isolate a neuronal effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 25
+}

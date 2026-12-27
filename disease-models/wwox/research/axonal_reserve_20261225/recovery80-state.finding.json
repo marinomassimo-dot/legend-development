@@ -1,0 +1,27 @@
+{
+  "id": "recovery80-state",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery80.md",
+  "topics": [
+    "Ascorbate",
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery80-redox"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "The glial response reverses across concentration and culture state",
+  "finding": "Figure 5B shows a sharp divergence at the high end of the concentration series. After ten minutes at 1 mM oxidized vitamin C, GSH rose in 15-day cultures while only about a tenth of control remained in 30-day cultures. At lower concentrations both could gain.",
+  "limits": "Figures 4 and 5. Culture age and activation covary. The high condition is a stress test. It is not evidence that the exposure is achieved in children.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "pmid-41830672"
+  ],
+  "show_limits": true,
+  "pmid": "41830672",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 17
+}

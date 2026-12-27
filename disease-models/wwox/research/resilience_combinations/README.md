@@ -508,3 +508,9 @@ Retain the first delivery tie with explicit reasons. Strengthen interest in the 
 [Can initial vitamin status explain a response without a general combination advantage?](../axonal_reserve_20261225/recovery79.md) · [Mechanism](2026-12-27.79.json) · [Delivery](delivery/2026-12-27.79.json)
 
 Preserve the CSF-based tier while making the uncertainty of neuronal loading explicit. A child seizure result in another population cannot establish an incremental WOREE recovery effect.
+
+## 2026-12-27T05:53:11Z · Cycle 80
+
+[Can recycling oxidized vitamin C consume the reserve required for the next response?](../axonal_reserve_20261225/recovery80.md) · [Mechanism](2026-12-27.80.json) · [Delivery](delivery/2026-12-27.80.json)
+
+Retain the reduced vitamin comparison. An increase in uptake alone cannot justify prioritizing oxidized vitamin C. Distinguish glutathione recycling from the parallel thioredoxin branch.

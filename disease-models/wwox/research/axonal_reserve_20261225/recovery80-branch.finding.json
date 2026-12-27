@@ -1,0 +1,30 @@
+{
+  "id": "recovery80-branch",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery80.md",
+  "topics": [
+    "TXNRD1",
+    "GSR",
+    "NADPH"
+  ],
+  "related": [
+    "finding:recovery80-balance",
+    "finding:recovery80-redox"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "Two reductase transcripts carry a new discriminator",
+  "finding": "TXNRD1 relative to GSR was 0.964 in hippocampus, 0.793 in cortex and 0.762 in organoids. The respective assignment counts were 8/10, 3/35 and 1/15.",
+  "limits": "Exploratory screen with multiple comparisons. Check isoforms, developmental state and cellular origins before considering a shift between reducing systems.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 27
+}

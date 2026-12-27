@@ -1,0 +1,28 @@
+{
+  "id": "recovery80-external",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery80.md",
+  "topics": [
+    "Ascorbate",
+    "Glutamate",
+    "Synapse"
+  ],
+  "related": [
+    "finding:recovery79-terminal",
+    "finding:recovery78-cost"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "Extracellular ascorbate can prolong glutamate exposure",
+  "finding": "In anaesthetized rats the highest local ascorbate condition more than doubled striatal basal glutamate and added over 100 seconds to the return within ten percent of baseline after stimulation.",
+  "limits": "Reverse dialysis. Release and clearance can both contribute. This local exposure cannot be inferred from the oral pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "pmid-15781152"
+  ],
+  "show_limits": true,
+  "pmid": "15781152",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 31
+}

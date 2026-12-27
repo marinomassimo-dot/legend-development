@@ -1,0 +1,28 @@
+{
+  "id": "recovery80-convert",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery80.md",
+  "topics": [
+    "Ascorbate",
+    "Glutathione",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery79-pet",
+    "finding:recovery79-mrs"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "Brain tracer accumulation can miss a loss of conversion capacity",
+  "finding": "In rats after experimental glutathione depletion, the estimated conversion rate for labelled dehydroascorbate fell from 14.15 to 7.48 per second, approximately 47 percent. PET did not detect a corresponding difference in brain tracer accumulation.",
+  "limits": "Figures 4b and 5. Separate tracer methods. Depletion by diethyl maleate has additional effects. This does not quantify conversion after oral vitamin C or in WWOX neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "pmid-29786697"
+  ],
+  "show_limits": true,
+  "pmid": "29786697",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 11
+}

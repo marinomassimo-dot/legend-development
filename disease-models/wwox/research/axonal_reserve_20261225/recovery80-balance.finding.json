@@ -1,0 +1,31 @@
+{
+  "id": "recovery80-balance",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery80.md",
+  "topics": [
+    "SLC23A2",
+    "SLC2A1",
+    "SLC2A3",
+    "Ascorbate"
+  ],
+  "related": [
+    "finding:recovery79-carrier",
+    "finding:recovery80-state"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "The ascorbate carrier relative to two glucose carriers shifts by region",
+  "finding": "For SLC23A2 divided by the geometric mean of SLC2A1 and SLC2A3, loss to control was 1.352 in mouse hippocampus, 0.703 in cortex and 0.679 in human organoids. Omitting any one library preserved each sign. The numbers of equally or more extreme absolute log differences were 2/10, 7/35 and 2/15 across label assignments.",
+  "limits": "Bulk mixtures. RNA for the two glucose carriers cannot specify flux of oxidized vitamin C. Assignment fractions assume exchangeability and are exploratory.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 23
+}

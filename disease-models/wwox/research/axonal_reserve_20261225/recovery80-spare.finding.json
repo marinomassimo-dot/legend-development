@@ -1,0 +1,28 @@
+{
+  "id": "recovery80-spare",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery80.md",
+  "topics": [
+    "Ascorbate",
+    "Glutathione",
+    "Alpha-tocopherol"
+  ],
+  "related": [
+    "finding:recovery80-state",
+    "finding:recovery79-competitor"
+  ],
+  "context": "Research review 80. Separate transport, conversion and useful synaptic work. Test whether a tissue expression ratio transfers across three existing WWOX datasets and whether a shared sign has a shared cause.",
+  "endpoint": "Tocopherol can preserve ascorbate accumulation without GSH restoration",
+  "finding": "After a lipophilic oxidant challenge, alpha-tocopherol restored astrocyte accumulation of ascorbate from dehydroascorbate while glutathione remained depleted.",
+  "limits": "A net pool cannot separate altered transport, protection against loss and increased reduction. The finding challenges any requirement that total GSH must recover first.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.80",
+  "evidence_sets": [
+    "pmid-12112364"
+  ],
+  "show_limits": true,
+  "pmid": "12112364",
+  "source_blob": "be3418dd98cd996d4cf2ca8d9ac7853b25537208",
+  "line": 19
+}
