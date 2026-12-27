@@ -1,0 +1,29 @@
+{
+  "id": "recovery69-shuffle",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery69.md",
+  "topics": [
+    "WWOX",
+    "MPC1",
+    "CKMT1",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:recovery69-select",
+    "finding:recovery68-litter"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "The Mpc1 sign change is ordinary under conditional reallocation at five depth bands",
+  "finding": "Within arm and the Lamp5 plus Reln strata, randomly reassigning the observed fine weights for Ndnf and Cplx3 yielded Mpc1 at or above one in 13266 of 20000 draws. In 4394 it reached the observed 1.044 or higher. At three depth bands only 2 of 20000 reached one. Ckmt1 did not reach one in any five-band draw.",
+  "limits": "These draws preserve selected totals. They ask whether the association with additional marker labels is needed for the observed shift. They do not test a random genotype effect, and do not give 20000 biological replicates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 19
+}

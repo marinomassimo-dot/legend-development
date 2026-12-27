@@ -1,0 +1,31 @@
+{
+  "id": "recovery69-opposite",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery69.md",
+  "topics": [
+    "WWOX",
+    "CKMT1",
+    "CKB",
+    "PVALB",
+    "SST",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:recovery69-panel",
+    "finding:recovery68-kinase"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "The mitochondrial to cytosolic kinase contrast switches direction across inhibitory classes",
+  "finding": "Ckmt1 relative to Ckb was 0.718 in predicted Lamp5, 0.886 in Pvalb and 1.565 in Sst. In Sst the component ratios were 1.171 and 0.748. Only 3 of 944 other perturbations reached this high a relative value, versus 25 for detection and 14 for weighted counts.",
+  "limits": "Weight 33 per arm for Sst. A high ratio may originate in a low denominator. These are separate matched cell sets from the same material.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 13
+}

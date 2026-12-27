@@ -1,0 +1,29 @@
+{
+  "id": "recovery69-enzyme",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery69.md",
+  "topics": [
+    "Creatine",
+    "Tat-BCK",
+    "CKB",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery69-compensate",
+    "finding:recovery67-timing"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "Separate acute benefits did not recur on a chronic EEG readout",
+  "finding": "In rats, latency to provoked epileptiform discharges was 598 seconds with saline, 1236 with creatine and 1598 with Tat-BCK. The separate interventions did not detectably alter EEG patterns in the short chronic epilepsy recordings.",
+  "limits": "Figures 3–6. Increased B-CK immunoreactivity was prominent in astrocytes. No demonstrated enzyme delivery to Lamp5 or Sst terminals and no combination arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "pmid-20979657"
+  ],
+  "show_limits": true,
+  "pmid": "20979657",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 31
+}

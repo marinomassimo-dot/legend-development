@@ -1,0 +1,29 @@
+{
+  "id": "recovery69-panel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery69.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "CKMT1",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:recovery68-kinase",
+    "finding:recovery67-background"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "The unusual position of Ckmt1 depends on the comparator",
+  "finding": "At five depth bands in class 049, Ckmt1 was 0.750. Eight of 910 other perturbations with comparable support fell at least as far. Relative to four mitochondrial transcripts it was 0.813 and 46 of 910 were as low. For detection relative to that panel it was 0.910 with 98 of 910 as low.",
+  "limits": "Shared controls, exploratory selection and incomplete perturbation. No calibrated probabilities. Several mitochondrial references are not a direct measure of mitochondrial mass.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 11
+}

@@ -1,0 +1,4 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+69	creatine-pyruvate	Stable	3	3	C	C	9	9	Creatine loading remains possible without mitochondrial kinase in another model. The relative kinase signals now motivate separating local use from refill in different cell classes.	No added joint delivery evidence. Retain the comparison without selecting cells on one transcript.
+69	gln-creatine	Unresolved			H	H			Retain the hold. A change in the balance of two enzymes does not show both a precursor limitation and an energy deficit in the same cells.	Hold remains. No demonstrated correction of both targets in the relevant terminals.
+69	tatbck-creatine	New				H			Hold as a mechanistic control only. The enzyme and substrate have separate animal observations.	H. No active enzyme delivery to identified human inhibitory terminals or joint exposure demonstrated.

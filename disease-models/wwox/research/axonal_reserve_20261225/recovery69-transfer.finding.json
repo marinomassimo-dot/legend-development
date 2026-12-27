@@ -1,0 +1,32 @@
+{
+  "id": "recovery69-transfer",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery69.md",
+  "topics": [
+    "WWOX",
+    "SST",
+    "LAMP5",
+    "CKB",
+    "CKMT1",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery69-loading",
+    "finding:recovery69-opposite",
+    "finding:recovery69-enzyme"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "Cell classes could preserve a reserve yet differ in how they use it",
+  "finding": "An intact cytosolic enzyme could support some loading when the mitochondrial arm falls. A lower cytosolic reserve could instead impair immediate local use before the next refill.",
+  "limits": "Two hypotheses with potentially overlapping compensation. Neither cell compartment nor isoenzyme activity follows directly from nuclear RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "pmid-15341516"
+  ],
+  "show_limits": true,
+  "pmid": "15341516",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 33
+}

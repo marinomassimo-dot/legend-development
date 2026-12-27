@@ -442,3 +442,9 @@ Preserve creatine with pyruvate as a conditional comparison. Require actual outp
 [Is the apparent Lamp5 mismatch intrinsic to the cell?](../axonal_reserve_20261225/recovery68.md) · [Mechanism](2026-12-27.68.json) · [Delivery](delivery/2026-12-27.68.json)
 
 Withdraw a uniform Lamp5 mitochondrial entry assumption. Check enzyme capacity and inhibitory timing independently. Keep the two pairs as controlled comparisons without assigning a responder subclass.
+
+## 2026-12-27T03:55:02Z · Cycle 69
+
+[Which side of the creatine kinase system changes?](../axonal_reserve_20261225/recovery69.md) · [Mechanism](2026-12-27.69.json) · [Delivery](delivery/2026-12-27.69.json)
+
+Withdraw a universal link between low mitochondrial kinase and poor refill. Retain the reserve comparison. Place Tat-BCK plus creatine on hold solely as an untested enzyme-versus-substrate control.

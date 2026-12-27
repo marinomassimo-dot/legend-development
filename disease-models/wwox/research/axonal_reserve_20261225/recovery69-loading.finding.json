@@ -1,0 +1,28 @@
+{
+  "id": "recovery69-loading",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery69.md",
+  "topics": [
+    "Creatine",
+    "CKMT1",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery69-compensate",
+    "finding:recovery67-pair"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "Creatine loading remained possible without mitochondrial creatine kinase",
+  "finding": "Creatine increased brain creatine and PCr and attenuated MPTP-related injury even in mice without mitochondrial creatine kinase.",
+  "limits": "No matched repeated output or identification of the compensating cell. The result does not establish a benefit from a combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "pmid-15056469"
+  ],
+  "show_limits": true,
+  "pmid": "15056469",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 27
+}

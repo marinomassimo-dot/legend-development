@@ -1,0 +1,29 @@
+{
+  "id": "recovery69-overshoot",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery69.md",
+  "topics": [
+    "CKMT1",
+    "Creatine",
+    "ATP",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery69-opposite",
+    "finding:recovery66-gradient"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "Mitochondrial kinase loss has different consequences under two loads",
+  "finding": "In mice lacking ubiquitous mitochondrial creatine kinase, baseline exchange was higher. During provoked seizures the expected acceleration failed and energy pools declined. During recovery from hypoxia, PCr and ATP instead rose about 20% above baseline in mutants.",
+  "limits": "Figures 1–5. Brain spectroscopy, variable demand and minute-scale sampling. An overshoot is insufficient to identify a faster refill time.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "pmid-11746413"
+  ],
+  "show_limits": true,
+  "pmid": "11746413",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 23
+}

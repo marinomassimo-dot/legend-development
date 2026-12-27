@@ -1,0 +1,29 @@
+{
+  "id": "recovery69-compensate",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery69.md",
+  "topics": [
+    "CKMT1",
+    "CKB",
+    "Phosphocreatine",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery69-overshoot",
+    "finding:recovery69-panel"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "Loss of one isoenzyme can leave the resting pool intact",
+  "finding": "Brain PCr in wild type, mitochondrial kinase knockout and brain cytosolic kinase knockout mice was 3.7, 4.0 and 4.4 mM respectively. In the double knockout it was undetectable with resting ATP preserved.",
+  "limits": "Table 1. Small groups of three to five animals. Chronic compensation and brain averaging limit inference about one inhibitory terminal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "pmid-15341516"
+  ],
+  "show_limits": true,
+  "pmid": "15341516",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 25
+}

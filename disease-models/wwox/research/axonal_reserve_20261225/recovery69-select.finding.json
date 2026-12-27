@@ -1,0 +1,29 @@
+{
+  "id": "recovery69-select",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery69.md",
+  "topics": [
+    "WWOX",
+    "MPC1",
+    "LAMP5",
+    "NDNF"
+  ],
+  "related": [
+    "finding:recovery68-identity",
+    "finding:recovery69-panel"
+  ],
+  "context": "Research review 69. Could selection alone erase the mitochondrial pyruvate signal while leaving a shift in the balance of creatine kinase transcripts? What would this predict about creatine use?",
+  "endpoint": "Restriction explains most of the Mpc1 reversal in one matching choice",
+  "finding": "At five depth bands the initial Mpc1 ratio was 0.843. Keeping original weights on only the cells with four-marker overlap gave 1.036. Rebalancing coarsely within these cells gave 1.041 and exact marker balance 1.044. Corresponding Ckmt1 values were 0.750, 0.713, 0.767 and 0.761.",
+  "limits": "Order-dependent diagnostic. Restricted arms need not retain the same weight until rebalanced. Weight 41 represents common support per arm under the final match.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.69",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "5c53a119d44e41a962ec88ef1ba4977f34ca81bb",
+  "line": 17
+}
