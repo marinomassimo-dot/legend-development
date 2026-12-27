@@ -1,0 +1,31 @@
+{
+  "id": "par-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "feedback.md",
+  "source_blob": "56f4e9d893caaf3fbe621d02717a070ede5442d9",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "Vigilance",
+    "ADRA2A",
+    "HCRTR1",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:par-feedback",
+    "finding:par-nuclei"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Test the distinction between state persistence, feedback and protection.",
+  "endpoint": "Bulk receptor RNA under library omission",
+  "finding": "ADRA2A loss/control ranges after individual omissions span one in hippocampus, cortex and organoids. Human HCRTR1 falls to 0.751 raw but reaches 1.081 relative to a neuronal panel.",
+  "limits": "Bulk composition and single-line sensitivity. These samples do not isolate locus coeruleus neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.2",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true
+}

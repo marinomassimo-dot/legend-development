@@ -1,0 +1,29 @@
+{
+  "id": "par-feedback",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "feedback.md",
+  "source_blob": "56f4e9d893caaf3fbe621d02717a070ede5442d9",
+  "line": 11,
+  "topics": [
+    "Vigilance",
+    "Locus coeruleus",
+    "ADRA2A",
+    "Noradrenaline"
+  ],
+  "related": [
+    "finding:par-persistence",
+    "finding:par-transfer"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Test the distinction between state persistence, feedback and protection.",
+  "endpoint": "Persistence during continued input",
+  "finding": "In mice, reducing Adra2a expression in locus coeruleus noradrenergic neurons attenuated the decline in noradrenaline release and prolonged the waking effect.",
+  "limits": "One study with different release and waking groups. It did not test WWOX loss, task persistence or a reduction in injury.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.2",
+  "evidence_sets": [
+    "pmid-39823324"
+  ],
+  "show_limits": true,
+  "pmid": "39823324"
+}

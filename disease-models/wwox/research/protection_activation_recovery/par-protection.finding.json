@@ -1,0 +1,32 @@
+{
+  "id": "par-protection",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "feedback.md",
+  "source_blob": "56f4e9d893caaf3fbe621d02717a070ede5442d9",
+  "line": 33,
+  "topics": [
+    "Vigilance",
+    "WWOX",
+    "Noradrenaline",
+    "Neuronal resilience"
+  ],
+  "related": [
+    "finding:par-feedback",
+    "finding:par-glia",
+    "finding:par-transfer",
+    "finding:par-persistence"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Test the distinction between state persistence, feedback and protection.",
+  "endpoint": "Test whether feedback preserves subsequent performance",
+  "finding": "Separate an active limit on persistence from protection by testing later response and injury at comparable work.",
+  "limits": "Changing arousal or sleep pressure alone does not demonstrate damage prevention. Separate seizure liability and feedback location.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.2",
+  "evidence_sets": [
+    "pmid-39823324",
+    "pmid-15183527",
+    "pmid-15837119"
+  ],
+  "show_limits": true
+}

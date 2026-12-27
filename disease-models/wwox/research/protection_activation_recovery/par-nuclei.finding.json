@@ -1,0 +1,29 @@
+{
+  "id": "par-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "feedback.md",
+  "source_blob": "56f4e9d893caaf3fbe621d02717a070ede5442d9",
+  "line": 29,
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "HCRTR1",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-transfer",
+    "finding:par-persistence"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Test the distinction between state persistence, feedback and protection.",
+  "endpoint": "Matched excitatory-enriched nuclear RNA",
+  "finding": "Mouse hippocampal Adora1 was 0.523-fold and Hcrtr1 2.098-fold after matching. Hcrtr1 ran opposite to bulk.",
+  "limits": "One pool per group, sparse Hcrtr1, same mouse study family. Neither receptor function nor transmitter release can be inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.2",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681"
+  ],
+  "show_limits": true
+}
