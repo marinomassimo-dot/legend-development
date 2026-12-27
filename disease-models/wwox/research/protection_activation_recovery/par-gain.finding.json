@@ -1,0 +1,33 @@
+{
+  "id": "par-gain",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cortical_gain.md",
+  "source_blob": "9bf788b9b7ea20f3d56299f032a0b2c2fa3db983",
+  "line": 5,
+  "topics": [
+    "Vigilance",
+    "PVALB",
+    "Basal forebrain",
+    "Interneurons",
+    "Baylor"
+  ],
+  "related": [
+    "finding:par-cortex",
+    "finding:par-performance",
+    "finding:par-persistence",
+    "finding:coupling-circuit"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public studies of circuit recruitment and functional persistence.",
+  "endpoint": "Cortical signal detection versus spontaneous activity",
+  "finding": "Basal forebrain PV neurons preferentially inhibit cortical PV interneurons in a mouse attention study. Test whether improved inhibitory recruitment preserves selective sensory amplification.",
+  "limits": "The circuit was studied outside WWOX. The Baylor conference reports do not establish this projection as a treatment target.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "pmid-42349384",
+    "baylor-aes-2026-1019"
+  ],
+  "show_limits": true,
+  "pmid": "42349384"
+}
