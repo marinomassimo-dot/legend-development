@@ -1,0 +1,29 @@
+{
+  "id": "recovery91-dual",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery91.md",
+  "topics": [
+    "NT5E",
+    "Adenosine",
+    "ATP",
+    "SLC29A1"
+  ],
+  "related": [
+    "finding:recovery90-adenosine",
+    "finding:recovery91-location"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "Loss of CD73 leaves a substantial response",
+  "finding": "In hippocampal CA1, evoked adenosine fell from 245 to 105 nM after CD73 loss. A transporter-dependent contribution persisted.",
+  "limits": "Figures 1 and 6–7. Biosensor responses do not identify which feedback mechanism dominates during repeated inhibitory recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "pmid-23713028"
+  ],
+  "show_limits": true,
+  "pmid": "23713028",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 25
+}

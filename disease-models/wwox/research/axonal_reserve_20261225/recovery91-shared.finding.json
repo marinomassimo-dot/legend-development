@@ -1,0 +1,29 @@
+{
+  "id": "recovery91-shared",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery91.md",
+  "topics": [
+    "Nicotinamide",
+    "Adenosine",
+    "SLC29A1",
+    "SLC29A2"
+  ],
+  "related": [
+    "finding:recovery91-direct",
+    "finding:recovery91-dual"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "Adenosine interferes with nicotinamide uptake in peripheral cells",
+  "finding": "ENT1 and ENT2 supported cellular nicotinamide transport. Adenosine inhibited labelled nicotinamide uptake in non-neural cells.",
+  "limits": "Figure 1. Reverse competition, neuronal concentrations and the influence of repeated activity are unknown. This supports a transport question before interpreting a change in energy recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "pmid-39885119"
+  ],
+  "show_limits": true,
+  "pmid": "39885119",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 31
+}

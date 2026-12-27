@@ -1,0 +1,31 @@
+{
+  "id": "recovery91-mixture",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery91.md",
+  "topics": [
+    "WWOX",
+    "P2RX7",
+    "ABCC1",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:recovery91-sparse",
+    "finding:recovery90-organoid",
+    "finding:recovery91-maturation"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "Matching P2RX7 alone misses two directions in both reference samples",
+  "finding": "Holding each reference profile fixed, a P2RX7 ratio of 2.275 requires an astrocyte RNA share of 23.9 percent from 5.0 or 76.0 percent from 6.7. Those fitted mixtures predict SLC7A11 ratios 2.081 and 3.055 vs observed 0.632, and ABCC1 0.889 and 0.786 vs observed 1.620.",
+  "limits": "Counterfactual RNA shares, not cell estimates. Receptor counts are sparse. The magnitudes depend heavily on the sample. This challenges only a single fixed astrocyte versus remainder mixture. Other subtypes, multiple shifts, sampling and state changes remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "36202854",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 19
+}

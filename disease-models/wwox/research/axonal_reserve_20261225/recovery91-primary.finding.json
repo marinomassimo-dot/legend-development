@@ -1,0 +1,30 @@
+{
+  "id": "recovery91-primary",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery91.md",
+  "topics": [
+    "P2RX7",
+    "PANX1",
+    "GPX1",
+    "Microglia"
+  ],
+  "related": [
+    "finding:recovery90-origin",
+    "finding:recovery90-astro",
+    "finding:recovery58-primary"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "Several glial populations can contribute receptor RNA",
+  "finding": "In primary human cortical GSE73721 the median P2RX7 values for oligodendroglia and myeloid columns were 7.1 and 7.2. The postnatal astrocyte median was 0.7. PANX1 and GPX1 medians in myeloid columns were 45.5 and 59.2.",
+  "limits": "Five oligodendroglial, three myeloid and twelve postnatal astrocyte columns. Donor reuse is possible. The single neuronal column cannot calibrate a neuronal distribution. This reference cannot be directly substituted for an organoid.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "pmid-26687838"
+  ],
+  "show_limits": true,
+  "pmid": "26687838",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 11
+}

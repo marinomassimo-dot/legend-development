@@ -1,0 +1,30 @@
+{
+  "id": "recovery91-maturation",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery91.md",
+  "topics": [
+    "SLC7A11",
+    "P2RX7",
+    "GSR",
+    "GPX1"
+  ],
+  "related": [
+    "finding:recovery91-primary",
+    "finding:recovery58-spheroids",
+    "finding:recovery90-organoid"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "Two astrocyte references suggest the opposite xCT trajectory to that observed in loss",
+  "finding": "The primary astrocyte SLC7A11 median increased from 3.1 to 29.6. In HepaCAM-enriched spheroids it rose from 15.42 to 24.64. GPX1 decreased from 2.5 to 1.7 and from 9.57 to 2.40 respectively. GSR rose in both.",
+  "limits": "GSE99951 uses six early and four late columns. All late samples came from one line. The same-line SLC7A11 value starts at 19.18. Different cell preparations and scales preclude pooling. A single developmental shift does not fit every organoid transcript.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "28817799",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 13
+}

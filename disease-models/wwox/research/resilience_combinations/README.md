@@ -574,3 +574,9 @@ Challenge an assumed early P2X7 to late xCT sequence. Test whether changes in tr
 [Does a human organoid signal support global ATP channel blockade?](../axonal_reserve_20261225/recovery90.md) · [Mechanism](2026-12-27.90.json) · [Delivery](delivery/2026-12-27.90.json)
 
 Pursue cell identity and local ATP conversion first. Separate substrate delivery from net network inhibition. Keep global channel modulation conditional.
+
+## 2026-12-27T06:38:12Z · Cycle 91
+
+[Could a single shift in astrocyte representation explain P2RX7, ABCC1 and xCT together?](../axonal_reserve_20261225/recovery91.md) · [Mechanism](2026-12-27.91.json) · [Delivery](delivery/2026-12-27.91.json)
+
+Retain a joint receptor, export and xCT discrepancy for cellular resolution. Add adenosine feedback as an independent alternative when testing energy recovery.

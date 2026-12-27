@@ -1,0 +1,29 @@
+{
+  "id": "recovery91-direct",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery91.md",
+  "topics": [
+    "Adenosine",
+    "ADORA1",
+    "SLC29A1",
+    "SLC29A2"
+  ],
+  "related": [
+    "finding:recovery91-dual",
+    "finding:recovery90-adenosine"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "A second response can be suppressed even without CD73",
+  "finding": "Following repeated firing of a CA1 neuron the next excitatory response was depressed by about 41 percent and still by about 45 percent without CD73. A1 blockade largely removed the depression.",
+  "limits": "Figure 5E–F. A larger subsequent response could reflect loss of feedback restraint. The result is not an interneuron energy measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "pmid-22421436"
+  ],
+  "show_limits": true,
+  "pmid": "22421436",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 27
+}

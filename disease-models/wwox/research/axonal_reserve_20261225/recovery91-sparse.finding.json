@@ -1,0 +1,29 @@
+{
+  "id": "recovery91-sparse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery91.md",
+  "topics": [
+    "P2RX7",
+    "PANX1",
+    "ABCC1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery90-organoid",
+    "finding:recovery91-primary"
+  ],
+  "context": "Research review 91. Start from the organoid observations. Fit only the P2RX7 ratio to a simple mixture and hold the other genes out of the fit. Compare the resulting predictions with the measured directions. Examine the consequences for adenosi",
+  "endpoint": "The receptor is sparsely recovered even in an astrocyte cluster",
+  "finding": "In GSE118697 five-month H9 samples 18054X1 and 18091X1, P2RX7 was detected in 11 of 178 and 2 of 131 annotated astrocytes. There were 35 and 11 receptor UMIs overall in 4682 and 2823 cells.",
+  "limits": "Separate samples from one line, distinct age and protocol from WiBR3. GPX1 total counts were zero in the two H9 extracts and were excluded from the mixture calculation. Do not infer protein absence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.91",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854",
+  "source_blob": "24860cbeca70449300e7afb27cd0f60f632d7ea7",
+  "line": 17
+}
