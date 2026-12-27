@@ -1,0 +1,29 @@
+{
+  "id": "recovery92-release",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery92.md",
+  "topics": [
+    "Adenosine",
+    "SLC29A1",
+    "SLC29A2",
+    "Calcium"
+  ],
+  "related": [
+    "finding:recovery92-uptake",
+    "finding:recovery91-direct"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "Blocking transport can remove restraint in another activity state",
+  "finding": "During established activity following extracellular calcium withdrawal, transporter inhibitors reduced the sustained sensor current from 345 to 120 pA. Pyramidal neurons depolarized by 12 mV on average and firing increased.",
+  "limits": "Figure 5C–E. Six slices for the sustained signal. Different ionic conditions and preparations. The two papers do not isolate a threshold for switching direction in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "pmid-29066955"
+  ],
+  "show_limits": true,
+  "pmid": "29066955",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 25
+}

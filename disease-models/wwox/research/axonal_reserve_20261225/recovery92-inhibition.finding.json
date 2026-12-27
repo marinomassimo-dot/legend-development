@@ -1,0 +1,30 @@
+{
+  "id": "recovery92-inhibition",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery92.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "SLC29A1",
+    "SLC29A2",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:recovery91-shared",
+    "finding:recovery88-guide"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "Neither transporter shows a large uniform reduction",
+  "finding": "Within subclass 052, Slc29a1 and Slc29a2 Wwox-guide ratios were 0.922 and 0.932 with 138 and 108 UMIs. Relative detection was 0.970 and 1.053. For GABA broadly, expression ratios were 1.010 and 1.039.",
+  "limits": "Five depth bands and shared support within mouse, batch and predicted groups. In 052 both genes contributed lower means in five of eight litters. The broad inhibitory group includes 052. Neither transcript demonstrates a transport defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 11
+}

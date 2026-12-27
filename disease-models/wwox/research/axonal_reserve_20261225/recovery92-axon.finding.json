@@ -1,0 +1,29 @@
+{
+  "id": "recovery92-axon",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery92.md",
+  "topics": [
+    "Nicotinamide",
+    "Axons",
+    "NAD",
+    "NMNAT2"
+  ],
+  "related": [
+    "finding:recovery92-access",
+    "finding:recovery92-salvage"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "Axons can use the precursor without identifying the carrier",
+  "finding": "In mouse sensory axons labelled nicotinamide supported new NAD production at a reported basal fractional rate of 6.9 percent per hour.",
+  "limits": "Figure 4A and supplements. Tracer enrichment and sensory axons differ from a developing forebrain circuit. Distinguish parent accumulation, NMN formation, NAD synthesis and loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "pmid-27735788"
+  ],
+  "show_limits": true,
+  "pmid": "27735788",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 19
+}

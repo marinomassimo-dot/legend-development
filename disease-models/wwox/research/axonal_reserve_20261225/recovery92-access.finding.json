@@ -1,0 +1,29 @@
+{
+  "id": "recovery92-access",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery92.md",
+  "topics": [
+    "Nicotinamide",
+    "SLC29A1",
+    "SLC29A2",
+    "NAD"
+  ],
+  "related": [
+    "finding:recovery91-shared",
+    "finding:recovery92-salvage"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "Transporter perturbation changes labelled nicotinamide accumulation",
+  "finding": "Introduction of ENT1 or ENT2 in CHO cells increased labelled nicotinamide uptake 4.31 or 2.32 fold at 100 micromolar. Combined knockdown in two other cell models left about one quarter to one third of the original accumulation.",
+  "limits": "Figure 1. Knockdown may be incomplete. These non-neural results cannot establish obligatory entry through either transporter or inhibition of adenosine export by nicotinamide.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "pmid-39885119"
+  ],
+  "show_limits": true,
+  "pmid": "39885119",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 17
+}

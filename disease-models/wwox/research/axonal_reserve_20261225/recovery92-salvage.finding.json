@@ -1,0 +1,29 @@
+{
+  "id": "recovery92-salvage",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery92.md",
+  "topics": [
+    "NMNAT2",
+    "NAMPT",
+    "SARM1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery92-inhibition",
+    "finding:recovery91-shared"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "A downstream difference is more visible in predicted excitatory profiles",
+  "finding": "In matched excitatory profiles Slc29a1 was 1.156, Nampt 1.071 and Nmnat2 0.912. Nmnat2 relative to Nampt was 0.852 overall, 0.823 and 0.882 against separate controls. For 052 this ratio was 1.001.",
+  "limits": "Nmnat2 contributed a lower excitatory mean in seven of eight litters. RNA profiles are from a mosaic screen. Differences between classes were selected retrospectively. No axonal NMN to NAD ratio or SARM1 activity is available.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 13
+}

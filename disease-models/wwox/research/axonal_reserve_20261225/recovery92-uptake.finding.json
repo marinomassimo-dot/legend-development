@@ -1,0 +1,29 @@
+{
+  "id": "recovery92-uptake",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery92.md",
+  "topics": [
+    "Adenosine",
+    "SLC29A1",
+    "SLC29A2",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:recovery91-dual",
+    "finding:recovery91-direct"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "Blocking transport can raise purine tone",
+  "finding": "In nominally magnesium-free hippocampal preparations transport inhibition raised purine tone in seven of nine slices. Mean fEPSP fell to 20.5 percent of control.",
+  "limits": "Figure 6C and text. The field amplitude is reported in text. This is a pharmacological perturbation of purine transport, not an observed nicotinamide effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "pmid-18957298"
+  ],
+  "show_limits": true,
+  "pmid": "18957298",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 23
+}

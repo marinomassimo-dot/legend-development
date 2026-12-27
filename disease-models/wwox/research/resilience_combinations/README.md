@@ -580,3 +580,9 @@ Pursue cell identity and local ATP conversion first. Separate substrate delivery
 [Could a single shift in astrocyte representation explain P2RX7, ABCC1 and xCT together?](../axonal_reserve_20261225/recovery91.md) · [Mechanism](2026-12-27.91.json) · [Delivery](delivery/2026-12-27.91.json)
 
 Retain a joint receptor, export and xCT discrepancy for cellular resolution. Add adenosine feedback as an independent alternative when testing energy recovery.
+
+## 2026-12-27T06:42:00Z · Cycle 92
+
+[Does nicotinamide entry or downstream salvage deserve the next comparison?](../axonal_reserve_20261225/recovery92.md) · [Mechanism](2026-12-27.92.json) · [Delivery](delivery/2026-12-27.92.json)
+
+Carry the excitatory Nmnat2 to Nampt ratio forward for a specificity challenge. Separate drug access, precursor flux and adenosine feedback. No broad entry lesion established.

@@ -1,0 +1,28 @@
+{
+  "id": "recovery92-csf",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery92.md",
+  "topics": [
+    "Nicotinamide",
+    "Exposure",
+    "NAD"
+  ],
+  "related": [
+    "finding:recovery92-access",
+    "finding:recovery92-axon"
+  ],
+  "context": "Research review 92. Quantify matched cell classes in the public mosaic. Relate precursor entry to neural NAD production and consider the sign of adenosine feedback during activity. Audit the human exposure denominator.",
+  "endpoint": "Separate the cohort average from the selected responder mean",
+  "finding": "At twelve months the treated adult group mean CSF nicotinamide was 18 micromolar. Only six of nineteen had elevated parent compound. Their subgroup mean was 57 micromolar.",
+  "limits": "Figures 1–3. The 57 and 86 micromolar CSF and plasma values describe differently selected groups. Their ratio cannot estimate individual penetration. Neither represents unbound concentration at a neuronal membrane.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.92",
+  "evidence_sets": [
+    "pmid-40069789"
+  ],
+  "show_limits": true,
+  "pmid": "40069789",
+  "source_blob": "f001845d4ba8c59da9526c3d24f34c156cc8aa1b",
+  "line": 29
+}
