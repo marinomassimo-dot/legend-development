@@ -1,0 +1,7 @@
+panel	analyte	contrast	n_each	wt	loss	loss_minus_wt	omit_low	omit_high
+B	Glu	evoked_minus_basal	7	0.459387	0.404278	-0.055109	-0.093395	-0.005438
+C	GABA	evoked_minus_basal	7	0.324418	0.25698	-0.067438	-0.104841	-0.038174
+D	Cr	evoked_minus_basal	7	0.085714	0.018186	-0.067529	-0.073814	-0.061164
+E	Glu	calcium_increment	5	0.22986	0.2625	0.03264	0.003015	0.071765
+F	GABA	calcium_increment	5	0.30742	0.382	0.07458	0.0295	0.13258
+G	Cr	calcium_increment	5	0.06642	-0.031016	-0.097436	-0.109041	-0.090041

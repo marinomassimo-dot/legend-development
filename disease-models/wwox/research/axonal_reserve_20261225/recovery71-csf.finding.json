@@ -1,0 +1,27 @@
+{
+  "id": "recovery71-csf",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery71.md",
+  "topics": [
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery71-window",
+    "finding:recovery70-form"
+  ],
+  "context": "Research review 71. Could a few large counts explain the kinase result? What evidence connects available creatine to release, and can a thiol preserve or restore enzyme function quickly enough?",
+  "endpoint": "Two central NAC estimates draw on the same adult cohort",
+  "finding": "The plotted total CSF estimate of 10.1 micromolar reuses the clinical series reported in PMID 25765302. Treat 9.26 and 10.1 as sensitivity inputs from a single family.",
+  "limits": "Figure 6 and prior adult Parkinson study. CSF sampled near 90 minutes cannot specify local free compound at a human neuronal kinase.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.71",
+  "evidence_sets": [
+    "pmid-25765302"
+  ],
+  "show_limits": true,
+  "pmid": "26572666",
+  "source_blob": "f2126fd8a3e8cc2979b8609f03b397d3ec4ce909",
+  "line": 29
+}

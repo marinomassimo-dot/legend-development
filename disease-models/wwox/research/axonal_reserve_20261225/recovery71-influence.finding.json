@@ -1,0 +1,30 @@
+{
+  "id": "recovery71-influence",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery71.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "SST",
+    "CKB",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery70-scales",
+    "finding:recovery70-paired"
+  ],
+  "context": "Research review 71. Could a few large counts explain the kinase result? What evidence connects available creatine to release, and can a thiol preserve or restore enzyme function quickly enough?",
+  "endpoint": "High counts amplify the contrast but one profile does not explain it",
+  "finding": "With five depth bands and shared mouse support, limiting high CPM to the pooled class and gene 90th percentile gives Ckmt1 to Ckb contrasts of 0.661 in Lamp5 and 1.484 in Sst. Capping at one count before depth adjustment gives 0.872 and 1.278. Detection gives 0.957 and 1.210. The lowest uncapped Sst over Lamp5 contrast after removing one profile per class is 2.038.",
+  "limits": "Only 38 and 23 contributing guide profiles. The order is robust to individual influence, the size depends on count information.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.71",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "f2126fd8a3e8cc2979b8609f03b397d3ec4ce909",
+  "line": 11
+}

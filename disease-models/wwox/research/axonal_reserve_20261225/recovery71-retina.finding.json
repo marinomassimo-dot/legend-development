@@ -1,0 +1,29 @@
+{
+  "id": "recovery71-retina",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery71.md",
+  "topics": [
+    "CKB",
+    "Creatine",
+    "ATP",
+    "Synapse"
+  ],
+  "related": [
+    "finding:recovery70-local",
+    "finding:recovery71-influence"
+  ],
+  "context": "Research review 71. Could a few large counts explain the kinase result? What evidence connects available creatine to release, and can a thiol preserve or restore enzyme function quickly enough?",
+  "endpoint": "Mitochondrial location can change terminal reliance on phosphocreatine",
+  "finding": "In salamander cones with mitochondria distant from the terminal, kinase inhibition impaired the postsynaptic response and supplying ATP to the cone prevented the fall. The vascularized mouse retina tolerated loss of brain creatine kinase much better.",
+  "limits": "Figures 4 and S9. Species, terminal structure and chronic compensation differ. The relevant location of mitochondria in WWOX inhibitory axons is unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.71",
+  "evidence_sets": [
+    "pmid-20445106"
+  ],
+  "show_limits": true,
+  "pmid": "20445106",
+  "source_blob": "f2126fd8a3e8cc2979b8609f03b397d3ec4ce909",
+  "line": 17
+}

@@ -454,3 +454,9 @@ Withdraw a universal link between low mitochondrial kinase and poor refill. Reta
 [Does the kinase balance reverse in cells from the same mice?](../axonal_reserve_20261225/recovery70.md) · [Mechanism](2026-12-27.70.json) · [Delivery](delivery/2026-12-27.70.json)
 
 Strengthen the conditional mechanism for NAC with creatine. Keep current ranking positions. The pair still lacks joint exposure and functional evidence in the affected cells.
+
+## 2026-12-27T04:11:44Z · Cycle 71
+
+[How much protection can the active enzyme retain?](../axonal_reserve_20261225/recovery71.md) · [Mechanism](2026-12-27.71.json) · [Delivery](delivery/2026-12-27.71.json)
+
+Retain a prevention comparison for NAC with creatine. Stop using rapid direct peroxide removal to support the pair. Keep the delivery order unchanged.

@@ -1,0 +1,28 @@
+{
+  "id": "recovery71-repair",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery71.md",
+  "topics": [
+    "CKB",
+    "PCMT1",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery71-window",
+    "finding:recovery70-thiol"
+  ],
+  "context": "Research review 71. Could a few large counts explain the kinase result? What evidence connects available creatine to release, and can a thiol preserve or restore enzyme function quickly enough?",
+  "endpoint": "Protein damage can also reduce activity at unchanged abundance",
+  "finding": "PIMT-deficient mice had approximately 30% lower brain kinase activity at similar protein abundance. In aged recombinant human CKB, PIMT with its methyl donor restored 69% of lost activity and removed 57% of isoaspartyl sites.",
+  "limits": "Figures 2, 3, 5 and 6. This is a separate damage mechanism. A low activity per protein does not by itself identify reversible thiol injury.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.71",
+  "evidence_sets": [
+    "pmid-24955845"
+  ],
+  "show_limits": true,
+  "pmid": "24955845",
+  "source_blob": "f2126fd8a3e8cc2979b8609f03b397d3ec4ce909",
+  "line": 25
+}
