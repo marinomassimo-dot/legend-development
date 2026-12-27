@@ -1,0 +1,32 @@
+{
+  "id": "recovery70-choice",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery70.md",
+  "topics": [
+    "NAC",
+    "Creatine",
+    "CKB",
+    "SST",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery70-thiol",
+    "finding:recovery70-paired",
+    "finding:recovery70-postsynaptic",
+    "finding:recovery27-reversible"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "Thiol protection should depend on residual enzyme and the kind of injury",
+  "finding": "A pair could help only if the enzyme is present yet reversibly impaired and if loaded creatine can be used. With loss of active protein, diminished postsynaptic conductance or reduced workload a larger pool may add little.",
+  "limits": "No evidence yet for this combination in working WWOX terminals. Protein oxidation, substrate availability and enzymatic flux are distinct.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "pmid-10976754"
+  ],
+  "show_limits": true,
+  "pmid": "10976754",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 33
+}

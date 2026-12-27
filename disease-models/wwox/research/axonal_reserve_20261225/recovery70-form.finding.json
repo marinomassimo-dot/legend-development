@@ -1,0 +1,28 @@
+{
+  "id": "recovery70-form",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery70.md",
+  "topics": [
+    "Sulforaphane",
+    "Glutathione",
+    "NAC"
+  ],
+  "related": [
+    "finding:recovery70-thiol",
+    "finding:recovery67-oxidation"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "Repeated CSF samples rarely contained quantifiable parent sulforaphane",
+  "finding": "In an adult study of stabilized SFX-01 after subarachnoid haemorrhage, 5 of 95 CSF samples had quantifiable parent, 5 of 96 the glutathione conjugate and none of 96 the NAC conjugate.",
+  "limits": "Figure 3 and pharmacokinetic results. Samples are repeated measurements. A conjugate cannot document coadministration. CSF alone cannot exclude a longer-lived intracellular response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "pmid-39028412"
+  ],
+  "show_limits": true,
+  "pmid": "39028412",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 31
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery70-local",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery70.md",
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "PVALB",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery70-paired",
+    "finding:recovery69-compensate"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "Protein localization differs between the neuronal body, terminals and glia",
+  "finding": "In human tissue, brain-type creatine kinase overlapped with parvalbumin and glial staining. In cerebellar glomeruli mitochondrial kinase overlapped with vesicular transporter markers where cytosolic kinase did not.",
+  "limits": "Figures 3 and 5. Different circuits. This cannot identify either protein specifically in Lamp5 or Sst terminals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "pmid-23715059"
+  ],
+  "show_limits": true,
+  "pmid": "23715059",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 21
+}

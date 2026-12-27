@@ -1,0 +1,30 @@
+{
+  "id": "recovery70-paired",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery70.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "SST",
+    "CKB",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery69-opposite",
+    "finding:recovery68-kinase"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "Opposing class contrasts persist with identical mouse weights",
+  "finding": "At five depth bands, using 18 mice in eight litters with matched weight 22 per class per arm, the Ckmt1 to Ckb ratio relative to controls was 0.641 in predicted Lamp5 and 1.529 in Sst. The latter divided by the former was 2.386 versus 2.180 on separate support.",
+  "limits": "One mosaic screen. Molecular labels can depend on cellular state. This is a relative expression contrast and cannot identify an enzyme defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 11
+}

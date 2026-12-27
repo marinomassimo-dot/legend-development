@@ -1,0 +1,30 @@
+{
+  "id": "recovery70-postsynaptic",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery70.md",
+  "topics": [
+    "CKB",
+    "KCC2",
+    "GABA-A",
+    "GAPDH"
+  ],
+  "related": [
+    "finding:recovery63-ck",
+    "finding:recovery53-receptor",
+    "finding:recovery70-local"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "A smaller inhibitory response can originate across the synapse",
+  "finding": "A dominant-negative kinase changed a chloride-sensitive readout with KCC2 in a heterologous model. The cortical neuronal test used a nonselective inhibitor. Earlier receptor work also permits a decline in conductance at preserved chloride.",
+  "limits": "The previously reviewed KCC2 and local glycolysis results are reused alternatives. The mosaic comparison concerns the inhibitory source cell, not a measured postsynaptic recipient.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "pmid-16336223"
+  ],
+  "show_limits": true,
+  "pmid": "16336223",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 25
+}

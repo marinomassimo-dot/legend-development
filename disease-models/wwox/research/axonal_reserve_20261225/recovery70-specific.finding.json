@@ -1,0 +1,30 @@
+{
+  "id": "recovery70-specific",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery70.md",
+  "topics": [
+    "WWOX",
+    "CAMK2B",
+    "H3F3A",
+    "CKMT1",
+    "CKB"
+  ],
+  "related": [
+    "finding:recovery70-paired",
+    "finding:recovery67-background"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "A rare joint contrast does not establish a unique mechanism",
+  "finding": "At five depth bands on common mouse support, 22 of 510 other guide targets had Lamp5 as low and 9 had Sst as high. None matched both extremes and 2 reached the same ratio of ratios. With wider support tolerance, Camk2b and H3f3a reached both thresholds among 1216.",
+  "limits": "Changing to ten bands and the original tolerance allowed Ephb1 to reach both. Different perturbations draw on different matched mice and share controls. No mechanistic relation to the named targets follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 17
+}

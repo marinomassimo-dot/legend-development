@@ -1,0 +1,29 @@
+{
+  "id": "recovery70-scales",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery70.md",
+  "topics": [
+    "WWOX",
+    "CKMT1",
+    "CKB",
+    "SST"
+  ],
+  "related": [
+    "finding:recovery70-paired",
+    "finding:recovery69-panel"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "The magnitude is sensitive to detection versus abundance",
+  "finding": "The common-mouse contrast for mean CPM ranged from 2.221 to 2.406 across three depth choices. Omitting each litter in turn at five bands left 1.910–2.792. With weighted counts it was 2.029 and with detection fractions 1.265.",
+  "limits": "Resampling only eight litters gave broad descriptive central 95% ranges of 1.226–4.945, 0.984–3.834 and 0.913–2.281 respectively. Post hoc, fixed support, unadjusted for gene and class selection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 13
+}

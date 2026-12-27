@@ -1,0 +1,28 @@
+{
+  "id": "recovery70-movement",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery70.md",
+  "topics": [
+    "CKB",
+    "Mitochondria",
+    "Axon"
+  ],
+  "related": [
+    "finding:recovery70-local",
+    "finding:recovery69-loading"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "Loss of cytosolic kinase can alter organelle recruitment",
+  "finding": "The mobile fraction of mitochondria rose from 10.5% to 14.1% in neurons lacking brain creatine kinase.",
+  "limits": "Figure 4C. A mobility difference alone does not demonstrate compensation or restoration of ATP at an active synapse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "pmid-18662381"
+  ],
+  "show_limits": true,
+  "pmid": "18662381",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 23
+}

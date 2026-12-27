@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 70 · 2026-12-27 04:03:08 UTC
+
+[Galeno order](2026-12-27.70.json) · [Mechanism order](../2026-12-27.70.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery70.md)
+
+Thiol protection is testable only with enzyme present. Joint target exposure is unresolved.
+
 ### Cycle 69 · 2026-12-27 03:55:02 UTC
 
 [Galeno order](2026-12-27.69.json) · [Mechanism order](../2026-12-27.69.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery69.md)

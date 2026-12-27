@@ -1,0 +1,29 @@
+{
+  "id": "recovery70-thiol",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery70.md",
+  "topics": [
+    "NAC",
+    "CKB",
+    "Hydrogen peroxide"
+  ],
+  "related": [
+    "finding:recovery27-reversible",
+    "finding:recovery69-opposite",
+    "finding:recovery70-local"
+  ],
+  "context": "Research review 70. Could an opposing Lamp5 and Sst RNA contrast reflect sampling across animals? Would a thiol-sensitive loss of enzyme activity or a postsynaptic problem change the compound comparison?",
+  "endpoint": "NAC limited oxidative inhibition in cytosolic kinase preparations",
+  "finding": "In rat cytosolic preparations including brain, NAC attenuated kinase inhibition under peroxide and xanthine oxidase challenge.",
+  "limits": "No isolated inhibitory terminal, combined creatine intervention or WWOX-specific rescue. A fall in protein abundance need not respond to reducing conditions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.70",
+  "evidence_sets": [
+    "pmid-10976754"
+  ],
+  "show_limits": true,
+  "pmid": "10976754",
+  "source_blob": "9bd432e1b74455e71ba4f4b7e0004ac33801648d",
+  "line": 29
+}
