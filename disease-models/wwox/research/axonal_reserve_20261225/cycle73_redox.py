@@ -61,7 +61,7 @@ for label,sel in [('GABA',kind==names('neuron_type').index('GABA')),('Glut',kind
             count=len(by)
             loo=evaluate(base-by)[1]
             reps=rng.multinomial(count,[1/count]*count,20000)
-            support,rel,alllow=evaluate((reps@by.reshape(count,-1)).reshape(-1,3,4))
+            support,rel,alllow=evaluate((reps @ by.reshape(count,-1)).reshape(-1,3,4))
             ok=np.isfinite(rel)
             rows.append([label,k,mode,count,len(np.unique(mouse)),s,q,int(down),np.nanmin(loo),np.nanmax(loo),sum(ok),*np.quantile(rel[ok],[.025,.975]),sum(alllow&ok)])
 save(out/'cycle73_redox.tsv','subset bins estimator litters mice synth vs_Slc1a1 all_lower omit_min omit_max finite_boot q025 q975 joint_lower',rows)
