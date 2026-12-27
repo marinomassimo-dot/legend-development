@@ -1,0 +1,4 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+81	selenite-nac	Stable			H	H			Hold. A lower Gpx1 in one inhibitory subclass and lower Txnrd1 in others do not establish a generalized selenium deficit or a reason to expect a combined benefit.	No new evidence of an exposure deficit or of functional selenium incorporation in WWOX neurons.
+81	nac-sfn	Stable	1	1	B	B	3	3	Keep the substrate and induction comparison conditional on active GSH synthesis and preserved thioredoxin recovery. A Gsr rise alone can reflect prior activity.	The new data do not establish joint exposure. Evaluate separately in neurons and glia.
+81	sfn-selenite	New				H			Hold for a mechanistic comparison. The enzyme activity result in liver cells raises a specific question for non-Pvalb inhibitory neurons.	Hold. Human selenate data cannot substitute for joint sulforaphane and selenite exposure in the target cells.

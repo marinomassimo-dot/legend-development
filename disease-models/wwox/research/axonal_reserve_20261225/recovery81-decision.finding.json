@@ -1,0 +1,30 @@
+{
+  "id": "recovery81-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery81.md",
+  "topics": [
+    "Sulforaphane",
+    "TXNRD1",
+    "NADPH",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery81-pair",
+    "finding:recovery81-others",
+    "finding:recovery80-branch"
+  ],
+  "context": "Research review 81. Compare the two sides of the bulk TXNRD1 to GSR signal under common support in the cortical Wwox mosaic. Distinguish cell identity, compensatory regulation and availability of a selenium-dependent enzyme.",
+  "endpoint": "A selective reductase test requires residual GSH and NADPH",
+  "finding": "A joint advantage would require an increase in active reductase over both components, reduced thioredoxin recovery, sufficient NADPH and a preserved second inhibitory response.",
+  "limits": "Interneuron RNA alone cannot establish co-limitation. Improvement confined to a depletion model would restrict the claim to that starting state.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.81",
+  "evidence_sets": [
+    "pmid-12663510"
+  ],
+  "show_limits": true,
+  "pmid": "12663510",
+  "source_blob": "4f100646bf073d65060c6754de55c4ac5ac6049b",
+  "line": 31
+}

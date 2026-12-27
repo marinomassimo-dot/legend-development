@@ -1,0 +1,28 @@
+{
+  "id": "recovery81-selenium",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery81.md",
+  "topics": [
+    "TXNRD1",
+    "GPX1",
+    "Selenium"
+  ],
+  "related": [
+    "finding:recovery81-pv",
+    "finding:recovery81-time"
+  ],
+  "context": "Research review 81. Compare the two sides of the bulk TXNRD1 to GSR signal under common support in the cortical Wwox mosaic. Distinguish cell identity, compensatory regulation and availability of a selenium-dependent enzyme.",
+  "endpoint": "Selenoprotein transcripts can miss a functional deficit",
+  "finding": "A Secisbp2 perturbation impaired cytosolic GPx activity by about 43 percent and moderately reduced thioredoxin reductase activity despite preserved Txnrd1 RNA. Protein effects depended on sex.",
+  "limits": "Figure 2 and expression results. A defect of selenocysteine incorporation is distinct from low dietary supply. No measurement of selenium deficiency in WOREE follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.81",
+  "evidence_sets": [
+    "pmid-24844465"
+  ],
+  "show_limits": true,
+  "pmid": "24844465",
+  "source_blob": "4f100646bf073d65060c6754de55c4ac5ac6049b",
+  "line": 25
+}

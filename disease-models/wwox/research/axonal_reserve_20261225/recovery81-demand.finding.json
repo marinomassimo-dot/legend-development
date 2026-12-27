@@ -1,0 +1,27 @@
+{
+  "id": "recovery81-demand",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery81.md",
+  "topics": [
+    "GSR",
+    "Glutathione",
+    "Synapse"
+  ],
+  "related": [
+    "finding:recovery81-pv"
+  ],
+  "context": "Research review 81. Compare the two sides of the bulk TXNRD1 to GSR signal under common support in the cortical Wwox mosaic. Distinguish cell identity, compensatory regulation and availability of a selenium-dependent enzyme.",
+  "endpoint": "Activity itself can increase the glutathione recycling response",
+  "finding": "Synaptic activity induced neuronal Gsr expression and glutathione reductase activity.",
+  "limits": "Figure 3. This establishes an alternative explanation for higher Gsr. A WWOX-specific compensatory response or adequate substrate supply remains unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.81",
+  "evidence_sets": [
+    "pmid-25854456"
+  ],
+  "show_limits": true,
+  "pmid": "25854456",
+  "source_blob": "4f100646bf073d65060c6754de55c4ac5ac6049b",
+  "line": 17
+}

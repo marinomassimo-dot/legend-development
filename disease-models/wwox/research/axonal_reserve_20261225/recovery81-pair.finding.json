@@ -1,0 +1,28 @@
+{
+  "id": "recovery81-pair",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery81.md",
+  "topics": [
+    "Sulforaphane",
+    "Selenium",
+    "TXNRD1"
+  ],
+  "related": [
+    "finding:recovery81-selenium",
+    "finding:recovery81-compensate"
+  ],
+  "context": "Research review 81. Compare the two sides of the bulk TXNRD1 to GSR signal under common support in the cortical Wwox mosaic. Distinguish cell identity, compensatory regulation and availability of a selenium-dependent enzyme.",
+  "endpoint": "Sulforaphane and selenite jointly increase reductase activity in a liver cell line",
+  "finding": "In HepG2 cells, selenite alone gave 2.1-fold protein and 4.8-fold activity. With sulforaphane the reported values were 5.5-fold and 13-fold. Inhibition of GSH synthesis reduced transcriptional induction.",
+  "limits": "The assay concerns a tumour line. The ratio of activities does not establish pharmacological synergy in neurons or added recovery benefit. No neural delivery margin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.81",
+  "evidence_sets": [
+    "pmid-12663510"
+  ],
+  "show_limits": true,
+  "pmid": "12663510",
+  "source_blob": "4f100646bf073d65060c6754de55c4ac5ac6049b",
+  "line": 29
+}

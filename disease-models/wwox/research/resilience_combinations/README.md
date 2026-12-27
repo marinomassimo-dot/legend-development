@@ -514,3 +514,9 @@ Preserve the CSF-based tier while making the uncertainty of neuronal loading exp
 [Can recycling oxidized vitamin C consume the reserve required for the next response?](../axonal_reserve_20261225/recovery80.md) · [Mechanism](2026-12-27.80.json) · [Delivery](delivery/2026-12-27.80.json)
 
 Retain the reduced vitamin comparison. An increase in uptake alone cannot justify prioritizing oxidized vitamin C. Distinguish glutathione recycling from the parallel thioredoxin branch.
+
+## 2026-12-27T05:54:44Z · Cycle 81
+
+[Which interneurons carry the apparent reductase shift?](../axonal_reserve_20261225/recovery81.md) · [Mechanism](2026-12-27.81.json) · [Delivery](delivery/2026-12-27.81.json)
+
+Add sulforaphane plus sodium selenite as a held mechanistic test. The subgroup contrast changes the experiment. It does not support a universal selenium limitation.

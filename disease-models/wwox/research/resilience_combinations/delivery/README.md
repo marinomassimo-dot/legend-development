@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 81 · 2026-12-27 05:54:44 UTC
+
+[Galeno order](2026-12-27.81.json) · [Mechanism order](../2026-12-27.81.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery81.md)
+
+Hold sulforaphane with selenite as an enzyme comparison without neural coexposure.
+
 ### Cycle 80 · 2026-12-27 05:53:11 UTC
 
 [Galeno order](2026-12-27.80.json) · [Mechanism order](../2026-12-27.80.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery80.md)

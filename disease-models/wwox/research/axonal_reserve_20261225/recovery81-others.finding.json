@@ -1,0 +1,28 @@
+{
+  "id": "recovery81-others",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery81.md",
+  "topics": [
+    "TXNRD1",
+    "GSR",
+    "GPX1",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery81-pv"
+  ],
+  "context": "Research review 81. Compare the two sides of the bulk TXNRD1 to GSR signal under common support in the cortical Wwox mosaic. Distinguish cell identity, compensatory regulation and availability of a selenium-dependent enzyme.",
+  "endpoint": "The other inhibitory profiles show a different pattern",
+  "finding": "Outside 052 in the GABA class, Txnrd1 was 0.644 on 55 guide molecules and Gsr 0.803. Txnrd1 was lower in each of eight litters, 0.693 versus non-target and 0.602 versus safe-target. Gpx1 was 1.049 on 28 molecules. Glutamatergic Txnrd1 was 1.064.",
+  "limits": "The split is post hoc. Separate contrasts are not a formal interaction. Other GABA profiles mix cell types. There are insufficient astrocyte counts for a comparable conclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.81",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4f100646bf073d65060c6754de55c4ac5ac6049b",
+  "line": 13
+}

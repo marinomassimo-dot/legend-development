@@ -1,0 +1,27 @@
+{
+  "id": "recovery81-pv",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery81.md",
+  "topics": [
+    "TXNRD1",
+    "GSR",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery80-branch"
+  ],
+  "context": "Research review 81. Compare the two sides of the bulk TXNRD1 to GSR signal under common support in the cortical Wwox mosaic. Distinguish cell identity, compensatory regulation and availability of a selenium-dependent enzyme.",
+  "endpoint": "An apparent reductase shift can be driven by Gsr",
+  "finding": "Within predicted cortical Pvalb subclass 052 and five depth strata, Wwox guides versus the mean of two separately balanced controls gave Txnrd1 1.040 and Gsr 1.148. Their relative shift of 0.906 therefore does not require less Txnrd1. Gpx1 was 0.530 on only 23 guide molecules.",
+  "limits": "98 matched guide profiles and eight litters. This class excludes the separate chandelier label. Neither catalytic activity nor protein supply was measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.81",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4f100646bf073d65060c6754de55c4ac5ac6049b",
+  "line": 11
+}
