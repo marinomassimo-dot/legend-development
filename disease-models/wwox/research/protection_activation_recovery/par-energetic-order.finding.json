@@ -1,0 +1,41 @@
+{
+  "id": "par-energetic-order",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "sensor.md",
+  "line": 74,
+  "topics": [
+    "WWOX",
+    "KATP",
+    "MCT2",
+    "MPC1",
+    "SIRT3",
+    "Creatine",
+    "Pyruvate",
+    "BHB"
+  ],
+  "related": [
+    "finding:par-kv7",
+    "finding:par-ketolysis",
+    "finding:par-coincidence",
+    "finding:par-glycogen",
+    "finding:par-serotonin",
+    "finding:par-routing",
+    "finding:par-channel",
+    "finding:par-performance"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Discriminate substrate use from electrical suppression",
+  "finding": "Compare pyruvate, lactate and D-BHB separately with glucose maintained. Determine whether late inhibition per command and per delivered spike and repeat performance recover alongside local energy.",
+  "limits": "No confirmed combination benefit, therapeutic order or joint exposure in WOREE. Suppressing firing alone may spare energy without preserving function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "pmid-35188099",
+    "pmid-37988067",
+    "pmid-39013907",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

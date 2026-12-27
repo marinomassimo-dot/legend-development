@@ -1,0 +1,31 @@
+{
+  "id": "par-channel",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sensor.md",
+  "line": 9,
+  "topics": [
+    "KATP",
+    "KCNJ11",
+    "PVALB",
+    "Baylor"
+  ],
+  "related": [
+    "finding:par-work",
+    "finding:par-gain",
+    "finding:par-firing"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Cell type and circuit sign",
+  "finding": "PV-targeted Kir6.2 activation was associated with seizures in 7/9 mice versus 0/8 littermates. Excitatory dentate KATP dampening limited provoked activity in a separate model.",
+  "limits": "Different models outside WWOX. Baylor supplies an inhibitory recruitment question, with no established KATP mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "pmid-38748482",
+    "pmid-29368690"
+  ],
+  "show_limits": true,
+  "pmid": "38748482",
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

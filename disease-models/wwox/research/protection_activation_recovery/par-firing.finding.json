@@ -1,0 +1,29 @@
+{
+  "id": "par-firing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sensor.md",
+  "line": 13,
+  "topics": [
+    "KATP",
+    "KCNJ11",
+    "Lactate",
+    "MCT2"
+  ],
+  "related": [
+    "finding:par-channel",
+    "finding:par-lactate"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Lactate and cortical firing",
+  "finding": "Mean normalized firing was 1.472 in WT versus 1.124 in Kir6.2-null cells. The absolute mean difference was matched or exceeded in 37,938 of 92,378 allocations.",
+  "limits": "Nine and ten cells, animal clustering unresolved. Separate changes from baseline cannot establish a genotype interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "pmid": "34766906",
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

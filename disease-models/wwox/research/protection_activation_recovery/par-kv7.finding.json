@@ -1,0 +1,31 @@
+{
+  "id": "par-kv7",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sensor.md",
+  "line": 31,
+  "topics": [
+    "MPC1",
+    "Kv7",
+    "KCNQ3",
+    "BHB",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-channel",
+    "finding:par-ketolysis"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Hyperexcitability after pyruvate transport loss",
+  "finding": "Adult excitatory Mpc1 deletion reduced M-current and increased CA1 excitability. BHB reduced firing and can activate KCNQ2/3 directly.",
+  "limits": "A fall in firing after BHB can reduce demand. It cannot alone establish energetic recovery or a WWOX effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "pmid-35188099",
+    "pmid-31757819"
+  ],
+  "show_limits": true,
+  "pmid": "35188099",
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

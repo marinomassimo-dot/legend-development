@@ -1,0 +1,33 @@
+{
+  "id": "par-glycogen",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor.md",
+  "line": 50,
+  "topics": [
+    "WWOX",
+    "GBE1",
+    "GYS1",
+    "Glycogen"
+  ],
+  "related": [
+    "finding:par-branching",
+    "finding:par-glia",
+    "finding:par-raphe"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Branching versus synthesis RNA",
+  "finding": "Astrocyte-enriched Gbe1 relative to Gys1 changed from 1.03 to 0.71 on adding state matching. Whole hippocampus and cortex gave 1.245 and 1.487.",
+  "limits": "Overlapping samples and model sensitivity. Test accessible glycogen, release and repletion separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

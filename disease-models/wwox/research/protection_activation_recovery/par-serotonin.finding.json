@@ -1,0 +1,30 @@
+{
+  "id": "par-serotonin",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sensor.md",
+  "line": 56,
+  "topics": [
+    "Serotonin",
+    "Glycogen",
+    "Lactate",
+    "ATP",
+    "Vigilance"
+  ],
+  "related": [
+    "finding:par-raphe",
+    "finding:par-lactate"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Peak versus integrated neuronal ATP",
+  "finding": "During serotonergic activation glycogenolysis inhibition attenuated the neuronal ATP reporter peak and lactate enhanced it. Neither comparison detected a change in area.",
+  "limits": "Separate groups of five mice. Exact signed-rank minimum two-sided probability 0.0625 at five independent pairs. No sustained functional benefit inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "pmid-36713262"
+  ],
+  "show_limits": true,
+  "pmid": "36713262",
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

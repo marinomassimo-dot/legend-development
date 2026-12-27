@@ -1,0 +1,9 @@
+scheme	loss	profiles	Htr2c_positive	Htr2c_umi	max_umi	Ttr_positive	Clic6_positive	Htr2c_in_Clic6	panel_positive	Htr2c_in_panel
+raw	0	291	10	334	107	256	5	328	13	328
+raw	1	290	4	4	1	43	0	0	5	0
+exact	0	272	9	333	107	240	5	328	13	328
+exact	1	266	4	4	1	40	0	0	5	0
+expanded_exclusion	0	202	3	3	1	182	1	0	7	0
+expanded_exclusion	1	162	4	4	1	20	0	0	4	0
+state	0	210	5	182	107	185	3	179	9	179
+state	1	201	3	3	1	31	0	0	3	0

@@ -1,0 +1,30 @@
+{
+  "id": "par-raphe",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor.md",
+  "line": 58,
+  "topics": [
+    "WWOX",
+    "HTR2C",
+    "Serotonin",
+    "Astrocytes",
+    "Vigilance"
+  ],
+  "related": [
+    "finding:par-glycogen",
+    "finding:par-gain",
+    "finding:par-serotonin"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Sensitivity to cell composition",
+  "finding": "Five Clic6-positive control profiles carried 328 of 333 Htr2c counts in the astrocyte gate. Exclusion and state rematching left three counts per arm.",
+  "limits": "Post hoc sensitivity in a single pooled contrast. Withdraw the general astrocytic receptor-loss interpretation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-coincidence",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor.md",
+  "line": 44,
+  "topics": [
+    "WWOX",
+    "MCT2",
+    "MPC1",
+    "SIRT3",
+    "KATP",
+    "ABCC8"
+  ],
+  "related": [
+    "finding:par-import",
+    "finding:par-nuclei",
+    "finding:par-ketolysis"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Joint detection on matched excitatory support",
+  "finding": "Slc16a7, Mpc1 and Sirt3 were detected together in 83 control and 28 loss profiles versus conditional expectations of 75.9 and 27.5. Adding Kcnj11 and Abcc8 left 2 and 0.",
+  "limits": "One P17 hippocampal pool per genotype. Conditional independence is a descriptive benchmark. Sparse detection cannot establish absence or coordinated failure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}

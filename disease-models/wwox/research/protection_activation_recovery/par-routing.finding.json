@@ -1,0 +1,30 @@
+{
+  "id": "par-routing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sensor.md",
+  "line": 15,
+  "topics": [
+    "KATP",
+    "KCNJ11",
+    "GABA",
+    "Lactate",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-firing",
+    "finding:par-work"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public tests of metabolic sensing and functional recovery.",
+  "endpoint": "Whole-brain glucose labelling",
+  "finding": "At 45 minutes Kir6.2 loss shifted glucose-derived labelling by +4.64 percentage points for lactate m+3 and −3.60 for combined labelled GABA. Glutamine fell by 5.17 points.",
+  "limits": "Whole-body knockout, 9 WT and 8 null mice across the same panels. Single time point. Flux, release and GABA selectivity remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.4",
+  "evidence_sets": [
+    "pmid-39964713"
+  ],
+  "show_limits": true,
+  "pmid": "39964713",
+  "source_blob": "f35484719a385acab49804aaffa82f596a8cf339"
+}
