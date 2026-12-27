@@ -1,0 +1,31 @@
+{
+  "id": "par-movement",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 54,
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "SCAR12",
+    "KCNA1"
+  ],
+  "related": [
+    "finding:par-skill",
+    "finding:par-nptransfer"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Cerebellar composition and motor transfer",
+  "finding": "The P47T cerebellar Kv1 panel was 0.980 versus Purkinje proxies and 0.887 versus inhibitory proxies. A separate Nptn deletion improved two rotarod measures.",
+  "limits": "Neither total neuroplastin nor these mixed ratios establish terminal inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-28779130",
+    "pmid-36828035",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "pmid": "28779130",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

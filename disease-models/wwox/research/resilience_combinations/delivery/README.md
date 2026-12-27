@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 96 · 2026-12-27 21:15:16 UTC
+
+[Membrane trafficking and timing](../../protection_activation_recovery/traffic.md) · [Paired review](2026-12-27.96.json)
+
+No new exposure basis for changing tiers. NAC plus creatine retains tier B. The added B5 and experimental PZ-2891 pair requires evidence of neuronal matrix exposure.
+
 ### Cycle 95 · 2026-12-27 19:41:01 UTC
 
 [Timing and functional preservation](../../protection_activation_recovery/preserved.md) · [Paired review](2026-12-27.95.json)

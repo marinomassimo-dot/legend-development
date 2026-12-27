@@ -1,0 +1,28 @@
+{
+  "id": "par-snap",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "traffic.md",
+  "line": 40,
+  "topics": [
+    "NPTN",
+    "SNAP25",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-splice",
+    "finding:par-mix"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Developmental splice comparator",
+  "finding": "The SNAP25 b/a fold moved in different directions across S regions while the long-to-short Nptn ratio fell in both.",
+  "limits": "Different developmental schedules remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

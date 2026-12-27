@@ -1,0 +1,30 @@
+{
+  "id": "par-ephaptic",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 56,
+  "topics": [
+    "KCNA1",
+    "PVALB",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-movement",
+    "finding:par-motor",
+    "finding:par-node"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Early versus total inhibitory output",
+  "finding": "A Kv1.1 model lost much of early field-mediated suppression despite similar total suppression. A separate myelin experiment showed more failures with similar timing among successes.",
+  "limits": "Distinct models and circuits. Measure success per command and timing among successes separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-37408217",
+    "pmid-35001871"
+  ],
+  "show_limits": true,
+  "pmid": "37408217",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

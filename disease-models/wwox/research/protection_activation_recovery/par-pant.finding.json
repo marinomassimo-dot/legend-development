@@ -1,0 +1,31 @@
+{
+  "id": "par-pant",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 64,
+  "topics": [
+    "SLC5A6",
+    "PANK2",
+    "SLC25A42",
+    "CoA"
+  ],
+  "related": [
+    "finding:par-panktest",
+    "finding:par-freecoa"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Distinguish precursor uptake from turnover and import",
+  "finding": "Check labeled intracellular precursor, phosphorylation, cytosolic and matrix free CoA separately.",
+  "limits": "Endothelial uptake and isolated mitochondrial transport cannot establish neuronal exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-25809983",
+    "pmid-34019583",
+    "pmid-40925986"
+  ],
+  "show_limits": true,
+  "pmid": "25809983",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

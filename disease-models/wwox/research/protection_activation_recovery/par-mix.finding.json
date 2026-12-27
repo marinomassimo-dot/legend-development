@@ -1,0 +1,27 @@
+{
+  "id": "par-mix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "traffic.md",
+  "line": 38,
+  "topics": [
+    "WWOX",
+    "NPTN"
+  ],
+  "related": [
+    "finding:par-splice",
+    "finding:par-maturation"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Simple two-source sensitivity",
+  "finding": "Required relative expansion was at least 1.516 or 1.498. Marker maxima were 1.304 and 1.191 for hippocampus and cortex.",
+  "limits": "Only these proxy choices were challenged. Cell state, subtype composition and assignment remain open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-splice",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "traffic.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-np65",
+    "finding:par-screen"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Ratio of coding transcripts compatible with Np65 versus Np55",
+  "finding": "P17 Synapsin deletion hippocampus and cortex gave 0.651 and 0.659 relative to controls, with lower long and short TPM.",
+  "limits": "One study family. Estimates do not establish altered splicing in a given cell or preserved balance in P47T.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

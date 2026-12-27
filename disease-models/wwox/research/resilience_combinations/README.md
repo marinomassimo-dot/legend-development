@@ -604,3 +604,9 @@ Keep nicotinamide plus pyruvate conditional on energy loss and the three AUT0020
 [Timing and functional preservation](../protection_activation_recovery/preserved.md) · [Mechanism](2026-12-27.95.json)
 
 Reassessed all 64 previous combinations against circuit availability, timing and reserve. The two dual-monocarboxylate mixtures and triheptanoin plus D-BHB lose mechanistic confidence within existing ties. BBP-671 (investigational drug) and retigabine (former antiseizure drug), each with D-BHB, enter on hold.
+
+### Cycle 96 · 2026-12-27 21:15:16 UTC
+
+[Membrane trafficking and timing](../protection_activation_recovery/traffic.md) · [Mechanism](2026-12-27.96.json)
+
+NAC plus creatine gains value as an independent comparison if monocarboxylate entry fails. Keep existing ties. Add pantothenate plus PZ-2891 (experimental drug) on hold. The comparison with both singles is in liver.

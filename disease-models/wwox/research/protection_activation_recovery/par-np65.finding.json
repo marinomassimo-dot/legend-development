@@ -1,0 +1,30 @@
+{
+  "id": "par-np65",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 25,
+  "topics": [
+    "NPTN",
+    "GABRA1",
+    "GABRA2",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-chaperone",
+    "finding:par-drive",
+    "finding:recovery63-ampa"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Isoform comparison for inhibitory receptor availability",
+  "finding": "Np65 prevented loss of evoked inhibition in hippocampal neurons. Surface GABA-A alpha1 differed directly between Np65 and Np55 rescue arms.",
+  "limits": "Prevention differs from reversal. This is not a WWOX experiment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "pmid": "43099216",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

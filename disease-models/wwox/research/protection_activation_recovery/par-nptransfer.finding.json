@@ -1,0 +1,33 @@
+{
+  "id": "par-nptransfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "traffic.md",
+  "line": 42,
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-splice",
+    "finding:recovery62-nuclear",
+    "finding:par-layers"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Total expression transfer",
+  "finding": "Nptn was near control in matched excitatory nuclei and mosaic comparisons despite lower P17 tissue ratios.",
+  "limits": "No isoform inference from gene-level counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243",
+    "gse158684",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

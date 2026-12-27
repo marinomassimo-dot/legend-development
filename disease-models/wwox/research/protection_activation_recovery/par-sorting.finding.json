@@ -1,0 +1,27 @@
+{
+  "id": "par-sorting",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 13,
+  "topics": [
+    "PICK1",
+    "SLC1A1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-substrates"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Surface cargo after PICK1 reduction",
+  "finding": "In cortical cultures surface EAAC1 was 65% and GluA2 130% of control. Total EAAC1 did not explain the shift. NAC improved cortical GSH in knockout mice.",
+  "limits": "No verified direct PICK1 binding to EAAC1 or WWOX. Neither MCT2 flux nor useful inhibition was demonstrated here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-25904794"
+  ],
+  "show_limits": true,
+  "pmid": "25904794",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

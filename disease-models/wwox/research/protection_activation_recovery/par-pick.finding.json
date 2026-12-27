@@ -1,0 +1,30 @@
+{
+  "id": "par-pick",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "traffic.md",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "PICK1"
+  ],
+  "related": [
+    "finding:par-cost",
+    "finding:par-discordance"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Sensitivity to carrier reference and feature identity",
+  "finding": "P17 cortical Pick1 was 0.795 against synaptic markers and 1.013 against transport genes. Two nuclear features were too sparse to settle the direction.",
+  "limits": "Whole-tissue expression cannot establish neuronal sorting.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

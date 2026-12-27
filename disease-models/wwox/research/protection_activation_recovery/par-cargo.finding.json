@@ -1,0 +1,31 @@
+{
+  "id": "par-cargo",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 50,
+  "topics": [
+    "ADORA1",
+    "SLC16A7",
+    "GRIA2",
+    "PICK1"
+  ],
+  "related": [
+    "finding:par-cotraf",
+    "finding:par-amemory",
+    "finding:par-areverse",
+    "finding:par-window"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Post-activation substrate access",
+  "finding": "If MCT2 follows GluA2 after A1 activation, receptor removal could reduce fuel entry for a later response.",
+  "limits": "Independent studies support separate edges. Intact flux after internalization breaks the proposed metabolic link.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-25031403",
+    "pmid-19453627"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

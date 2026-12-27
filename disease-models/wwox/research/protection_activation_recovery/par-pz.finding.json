@@ -1,0 +1,31 @@
+{
+  "id": "par-pz",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 66,
+  "topics": [
+    "PANK2",
+    "CoA",
+    "Pantothenate"
+  ],
+  "related": [
+    "finding:par-pant",
+    "finding:par-pank"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "PANK activation and pantothenate",
+  "finding": "PZ-2891 with pantothenate has a liver comparison. The added brain benefit of pantothenate is unresolved.",
+  "limits": "BBP-671 is a different compound. Increased total brain CoA does not resolve free matrix substrate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-30352999",
+    "pmid-37875310",
+    "pmid-24316510",
+    "pmid-31660701"
+  ],
+  "show_limits": true,
+  "pmid": "30352999",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

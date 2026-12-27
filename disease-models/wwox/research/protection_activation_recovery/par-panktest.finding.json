@@ -1,0 +1,33 @@
+{
+  "id": "par-panktest",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "traffic.md",
+  "line": 62,
+  "topics": [
+    "WWOX",
+    "PANK1",
+    "PANK2",
+    "SLC25A42",
+    "SLC25A16"
+  ],
+  "related": [
+    "finding:par-pank",
+    "finding:par-matrix"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Synthesis versus import transcripts",
+  "finding": "Matched deletion excitatory Pank1 and Pank2 ratios were 0.662 and 0.634. Neither decrease replicated in the hippocampal mosaic comparison.",
+  "limits": "One P17 pool per arm. Preserved transporter RNA cannot establish import.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse158684",
+    "shi-2026-whole-brain-perturb",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

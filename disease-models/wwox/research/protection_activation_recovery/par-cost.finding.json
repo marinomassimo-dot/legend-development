@@ -1,0 +1,29 @@
+{
+  "id": "par-cost",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 17,
+  "topics": [
+    "PICK1",
+    "GRIA2",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-sorting",
+    "finding:par-cotraf"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Antioxidant cost of changing AMPA composition",
+  "finding": "Test whether retaining GluA2 under stress can impair EAAT3 availability or cysteine use.",
+  "limits": "Interfering with one interaction differs from deleting PICK1. The proposed cost has not been demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-19321442",
+    "pmid-28951554",
+    "pmid-25904794"
+  ],
+  "show_limits": true,
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-amemory",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "traffic.md",
+  "line": 46,
+  "topics": [
+    "ADORA1",
+    "GRIA2",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-clocks",
+    "finding:par-neurabin"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Cargo-specific trafficking, temporal control and substrate access.",
+  "endpoint": "Late reversal after prolonged activation",
+  "finding": "After prolonged A1 agonism rat CA1 field responses remained at 48.4% after washout and 57% after antagonist.",
+  "limits": "Endocytosis prevention is not late rescue. ATP and ligand recovery were not jointly verified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.8",
+  "evidence_sets": [
+    "pmid-25031403",
+    "pmid-26626486"
+  ],
+  "show_limits": true,
+  "pmid": "25031403",
+  "source_blob": "5d5531b307ff3363f4f1c2819992cc95cba8feb9"
+}
