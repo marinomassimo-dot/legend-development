@@ -1,0 +1,30 @@
+{
+  "id": "recovery93-first",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery77-seizures",
+    "finding:recovery91-mixture",
+    "finding:recovery88-inflammation"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "For an immediate laboratory comparison separate precursor supply from inducible defence",
+  "finding": "A staged rat study provides an epilepsy outcome for the treatment sequence and a separate comparison against single agents for thiol measurements. Removing that study removes the main staged epilepsy precedent from this comparison.",
+  "limits": "The seizure outcome does not establish superiority over both single compounds. Compare vehicle, each single, simultaneous and staggered exposure. Track parent exposure, new neuronal GSH, extracellular glutamate, equal initial work and absolute late inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-31145451"
+  ],
+  "show_limits": true,
+  "pmid": "31145451",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 29
+}

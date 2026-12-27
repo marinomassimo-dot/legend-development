@@ -1,0 +1,13 @@
+group	scale	tolerance	inhibitory_fold	glut_fold	others	opposed_as_far	quotient_at_least
+Pvalb	cpm	1.5	1.000732	0.851992	1083	29	221
+Pvalb	cpm	2	1.000732	0.851992	1663	53	349
+Pvalb	weighted_counts	1.5	0.979799	0.915688	1083	121	356
+Pvalb	weighted_counts	2	0.979799	0.915688	1663	193	573
+Pvalb	detection	1.5	1.08938	0.913287	1083	32	139
+Pvalb	detection	2	1.08938	0.913287	1663	47	215
+GABA	cpm	1.5	1.027502	0.851992	1148	18	120
+GABA	cpm	2	1.027502	0.851992	1670	35	201
+GABA	weighted_counts	1.5	1.027453	0.915688	1148	74	226
+GABA	weighted_counts	2	1.027453	0.915688	1670	119	341
+GABA	detection	1.5	1.021949	0.913287	1148	59	181
+GABA	detection	2	1.021949	0.913287	1670	88	291

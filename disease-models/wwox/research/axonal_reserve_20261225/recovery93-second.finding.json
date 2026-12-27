@@ -1,0 +1,31 @@
+{
+  "id": "recovery93-second",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "NAD+",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery93-bulk",
+    "finding:recovery93-identity",
+    "finding:recovery93-transport",
+    "finding:recovery77-median"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "A direct salvage and substrate comparison remains tied on mechanistic value",
+  "finding": "An adult glaucoma comparison supports a functional question about the pair. Without it, the separate animal structural comparison does not establish improved human function. The new RNA comparisons neither require nor exclude a distal salvage problem.",
+  "limits": "Do not use the pair as a substitute for local measurements. With glucose held constant, distinguish NAD synthesis and consumption, axonal transport and second-train recovery over each single. A somatic rise with distal depletion would stop the rescue interpretation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-34792559"
+  ],
+  "show_limits": true,
+  "pmid": "34792559",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 31
+}

@@ -586,3 +586,9 @@ Retain a joint receptor, export and xCT discrepancy for cellular resolution. Add
 [Does nicotinamide entry or downstream salvage deserve the next comparison?](../axonal_reserve_20261225/recovery92.md) · [Mechanism](2026-12-27.92.json) · [Delivery](delivery/2026-12-27.92.json)
 
 Carry the excitatory Nmnat2 to Nampt ratio forward for a specificity challenge. Separate drug access, precursor flux and adenosine feedback. No broad entry lesion established.
+
+## 2026-12-27T06:48:35Z · Cycle 93
+
+[Would the same pairs advance after a challenge to local NAD synthesis and joint delivery?](../axonal_reserve_20261225/recovery93.md) · [Mechanism](2026-12-27.93.json) · [Delivery](delivery/2026-12-27.93.json)
+
+Retain two first mechanistic questions and distinguish the delivery leaders. Use the staged redox comparison first if one assay must be selected without a documented local NAD defect. Reverse that sequence if the measured bottleneck is axonal energy recovery.

@@ -1,0 +1,31 @@
+{
+  "id": "recovery93-bulk",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery93.md",
+  "topics": [
+    "NMNAT2",
+    "NAMPT",
+    "WWOX",
+    "SARM1"
+  ],
+  "related": [
+    "finding:recovery93-specificity",
+    "finding:recovery92-salvage"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "Regional concordance is incomplete and the human estimate is unstable",
+  "finding": "In neuronal deletion, coding Nmnat2 relative to Nampt was 1.096 in P17 hippocampus and 0.866 in cortex. Seven of ten and 20 of 35 label assignments reached the absolute log contrasts. The human organoid ratio was 0.787 with seven of fifteen as extreme and single omissions from 0.620 to 1.001.",
+  "limits": "Corresponding Sarm1 relative to Nmnat2 was 0.773, 0.850 and 1.845. A shared shift in SARM1 activity is not established by these transcript data. The two mouse regions reuse a study family and the organoids represent one background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 13
+}

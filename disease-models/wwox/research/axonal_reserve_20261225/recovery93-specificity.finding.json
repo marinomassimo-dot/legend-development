@@ -1,0 +1,29 @@
+{
+  "id": "recovery93-specificity",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery93.md",
+  "topics": [
+    "NMNAT2",
+    "NAMPT",
+    "WWOX",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery92-salvage",
+    "finding:recovery88-guide"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "The relative signal depends on the way counts are summarised",
+  "finding": "In predicted excitatory cells 66 of 1195 other perturbations reached the observed 0.852 or lower by mean per-cell CPM. With weighted counts 225 reached the observed 0.916 or lower. Among 1083 comparable on both supports, 29 met both observed CPM cutoffs but 221 reached the Pvalb to excitatory quotient.",
+  "limits": "Five depth bands and support from two thirds to 1.5 times the Wwox weight. Both cutoffs require at least the 052 ratio and at most the excitatory ratio. Thresholds were selected on the same screen. These counts do not test a genotype by cell class interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 11
+}

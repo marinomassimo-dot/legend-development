@@ -1,0 +1,29 @@
+{
+  "id": "recovery93-partial",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "NMNAT2",
+    "NAMPT",
+    "NAD+",
+    "SARM1"
+  ],
+  "related": [
+    "finding:recovery93-bulk",
+    "finding:recovery92-axon"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "The consequence of partial enzyme loss depends on the neuronal population",
+  "finding": "In sympathetic ganglion cultures halving NMNAT2 did not detectably lower NAD or NADP. With approximately 30 percent residual NMNAT2, NAD fell by about half and neurite outgrowth was impaired. Sensory cultures did not reproduce the basal deficit.",
+  "limits": "Figures 2–5. Neither the protein abundance nor the dependence of these populations can be assigned from the cortical RNA ratio. No transferable critical threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "39352636",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 17
+}

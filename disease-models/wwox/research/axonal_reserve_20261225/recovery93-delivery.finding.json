@@ -1,0 +1,31 @@
+{
+  "id": "recovery93-delivery",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "Ascorbate",
+    "Alpha-tocopherol",
+    "Creatine",
+    "Nicotinamide"
+  ],
+  "related": [
+    "finding:recovery78-sensitivity",
+    "finding:recovery78-family",
+    "finding:recovery79-mrs",
+    "finding:recovery92-csf"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "Only one of the two delivery leaders has a joint human CSF observation",
+  "finding": "Vitamins C and E have joint adult CSF support. Removing the related reports together removes that particular basis. Nicotinamide and creatine have separate evidence, with the parent nicotinamide increase concentrated in six of nineteen adults.",
+  "limits": "Count related reports together. Both retain A under the current rubric. Requiring joint CSF separates these two, and requiring joint neuronal sufficiency leaves none of the four leaders verified. This is a sensitivity check on the decision rule.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-11461772"
+  ],
+  "show_limits": true,
+  "pmid": "11461772",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 33
+}

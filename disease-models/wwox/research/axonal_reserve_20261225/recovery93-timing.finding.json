@@ -1,0 +1,28 @@
+{
+  "id": "recovery93-timing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "Nicotinamide",
+    "Hypoxia",
+    "Synaptic transmission"
+  ],
+  "related": [
+    "finding:recovery93-transport",
+    "finding:recovery92-release"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "Preloading and post-event rescue give different answers",
+  "finding": "In CA1 slices, nicotinamide pretreatment improved recovery after hypoxia prolonged for three minutes after spreading depression onset. Extending that period to five minutes removed the apparent protection.",
+  "limits": "Figures 1 and 2. A negative delayed treatment result was reported without the corresponding graph. These conditions differ from repeated physiological recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-24184921"
+  ],
+  "show_limits": true,
+  "pmid": "24184921",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 25
+}

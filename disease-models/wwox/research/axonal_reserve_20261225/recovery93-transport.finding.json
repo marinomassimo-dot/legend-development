@@ -1,0 +1,29 @@
+{
+  "id": "recovery93-transport",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "NMNAT2",
+    "Glycolysis",
+    "Pyruvate",
+    "Axons"
+  ],
+  "related": [
+    "finding:recovery93-identity",
+    "finding:recovery92-axon"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "Local glycolysis can remain necessary even with a mitochondrial substrate",
+  "finding": "In cortical NMNAT2 deletion, distal axonal transport failed before comparable proximal changes. Catalytically active enzyme improved the phenotype. Glycolytic inhibition with methyl pyruvate present abolished NAD-mediated rescue of transport.",
+  "limits": "Figures 3–6 and supplement. Complete loss and glycolytic inhibition are severe perturbations. Methyl pyruvate and pyruvate are distinct. This is a reason to preserve glucose and monitor terminal function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-38282024"
+  ],
+  "show_limits": true,
+  "pmid": "38282024",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 23
+}

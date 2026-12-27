@@ -1,0 +1,29 @@
+{
+  "id": "recovery93-identity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery93.md",
+  "topics": [
+    "NMNAT2",
+    "Nicotinamide",
+    "Nicotinamide riboside",
+    "SARM1"
+  ],
+  "related": [
+    "finding:recovery93-partial",
+    "finding:recovery92-access"
+  ],
+  "context": "Research review 93. Test the retrospective Nmnat2 to Nampt contrast outside the selected profiles. Ask which interpretation changes the next comparison and which part of each leading pair survives removal of one evidence family.",
+  "endpoint": "A precursor-specific counterexample makes distal NAD a separate endpoint",
+  "finding": "Nicotinamide riboside increased somatic NAD but lowered neurite NAD in the hypomorphic setting. The loss depended on SARM1. A corresponding worsening of morphology was not detected.",
+  "limits": "Figure 5 and related results. Same experiments as the partial-loss comparison. Nicotinamide alone did not significantly elevate NAD(P) in the reported normal sensory culture comparison. The riboside result does not demonstrate harm from nicotinamide.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.93",
+  "evidence_sets": [
+    "pmid-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "39352636",
+  "source_blob": "f63a229628844c1dc0257727a291f1640f9402c6",
+  "line": 19
+}
