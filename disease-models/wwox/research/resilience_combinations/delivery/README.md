@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 65 · 2026-12-27 02:36:56 UTC
+
+[Galeno order](2026-12-27.65.json) · [Mechanism order](../2026-12-27.65.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery65.md)
+
+NV354 provides animal brain label only. Lactate with pyruvate needs a better single-agent control.
+
 ### Cycle 64 · 2026-12-27 02:28:10 UTC
 
 [Galeno order](2026-12-27.64.json) · [Mechanism order](../2026-12-27.64.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery64.md)

@@ -1,0 +1,28 @@
+{
+  "id": "recovery65-oxygen",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery65.md",
+  "topics": [
+    "NV354",
+    "Succinate",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery65-arrival",
+    "finding:recovery64-sugar"
+  ],
+  "context": "Research review 65. Can reduced cytosolic supply, impaired mitochondrial entry and altered calcium sensitivity produce similar late failure? Would succinate add anything to creatine?",
+  "endpoint": "Respiratory preservation leaves the functional question open",
+  "finding": "NV354 attenuated a 20% deficit in complex I-linked respiratory capacity in brain homogenates after a metabolic insult in rats.",
+  "limits": "Figure 5. A tissue respiratory response cannot establish improved ATP recovery in an active neuron. No creatine arm or neuronal repeat response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.65",
+  "evidence_sets": [
+    "pmid-36282352"
+  ],
+  "show_limits": true,
+  "pmid": "36282352",
+  "source_blob": "17a36c732b1eb78b61211f3a31358a74dad2c565",
+  "line": 33
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery65-arrival",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery65.md",
+  "topics": [
+    "NV354",
+    "Succinate",
+    "Complex II"
+  ],
+  "related": [
+    "finding:recovery65-matrix",
+    "finding:recovery64-coq"
+  ],
+  "context": "Research review 65. Can reduced cytosolic supply, impaired mitochondrial entry and altered calcium sensitivity produce similar late failure? Would succinate add anything to creatine?",
+  "endpoint": "A succinate prodrug delivers labelled carbon to mouse brain",
+  "finding": "Fifteen minutes after oral exposure in mice, brain labelled succinate from NV354 exceeded that from equimolar free succinate by over two orders of magnitude. In vitro plasma half-lives differed sharply between mouse and human, 0.887 versus 52.2 minutes.",
+  "limits": "Figure 1. Brain tissue does not identify neurons, intact parent exposure or subsequent oxidation. In vitro stability cannot predict human exposure by itself.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.65",
+  "evidence_sets": [
+    "pmid-41704780"
+  ],
+  "show_limits": true,
+  "pmid": "41704780",
+  "source_blob": "17a36c732b1eb78b61211f3a31358a74dad2c565",
+  "line": 31
+}

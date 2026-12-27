@@ -1,0 +1,4 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+65	creatine-pyruvate	Stable	3	3	C	C	9	9	Keep the comparison but resolve production and matrix entry before expecting added fuel to help. The Calb1 subset weakens the assumption of a uniform mitochondrial block.	No new central exposure evidence for the combination. RNA cannot set a dose or select responders.
+65	lactate-pyruvate	Weakened	23	23	D	D	16	16	A common uptake defect could limit both substrates. A cytosolic redox defect could separate their effects and make pyruvate alone the informative comparison.	No new joint delivery evidence. Retain the route barrier and require a comparison to pyruvate alone.
+65	nv354-creatine	New				H			Hold for neuronal carbon transfer and functional increment.	H. Labelled succinate in mouse brain provides a lead for mechanism testing. Human joint neuronal exposure remains unknown.

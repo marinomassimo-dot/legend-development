@@ -1,0 +1,28 @@
+{
+  "id": "recovery65-stimulus",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery65.md",
+  "topics": [
+    "MICU3",
+    "MCU",
+    "Mitochondrial calcium"
+  ],
+  "related": [
+    "finding:recovery64-threshold",
+    "finding:recovery65-state"
+  ],
+  "context": "Research review 65. Can reduced cytosolic supply, impaired mitochondrial entry and altered calcium sensitivity produce similar late failure? Would succinate add anything to creatine?",
+  "endpoint": "Calcium sensitivity and channel availability separate at higher input",
+  "finding": "In hippocampal axons, the matrix calcium reporter peak for control, MICU3 knockdown and MCU knockdown was 0.41, 0.04 and 0.04 at 20 pulses and 20 Hz. At 100 pulses and 100 Hz it was 1.33, 1.04 and 0.28.",
+  "limits": "Figures 2 and 5 share control data. Pulse count and frequency change together. Lack of a detected difference at high input cannot establish equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.65",
+  "evidence_sets": [
+    "pmid-31862210"
+  ],
+  "show_limits": true,
+  "pmid": "31862210",
+  "source_blob": "17a36c732b1eb78b61211f3a31358a74dad2c565",
+  "line": 17
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery65-span",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery65.md",
+  "topics": [
+    "WWOX",
+    "MCT2",
+    "SLC16A7",
+    "MPC1"
+  ],
+  "related": [
+    "finding:recovery64-match",
+    "finding:recovery62-nuclear"
+  ],
+  "context": "Research review 65. Can reduced cytosolic supply, impaired mitochondrial entry and altered calcium sensitivity produce similar late failure? Would succinate add anything to creatine?",
+  "endpoint": "The cell entry signal survives matching on transcript span",
+  "finding": "In P17 excitatory nuclei, Slc16a7 loss/control was 0.571 and Mpc1 0.594. Of 300 genes matched by mean RNA, detection and genomic span, 3 and 13 fell as far respectively. Selecting on control abundance and detection gave 2 and 16. The stricter identity gate gave 2 and 9 with pooled matching.",
+  "limits": "One pair of nuclear pools. Descriptive neighbours depend on the gene set and distance. Transcribed span controls only part of intronic sampling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.65",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "17a36c732b1eb78b61211f3a31358a74dad2c565",
+  "line": 11
+}

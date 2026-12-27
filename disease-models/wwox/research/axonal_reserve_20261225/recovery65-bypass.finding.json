@@ -1,0 +1,30 @@
+{
+  "id": "recovery65-bypass",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery65.md",
+  "topics": [
+    "Creatine",
+    "NV354",
+    "Phosphocreatine",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery65-oxygen",
+    "finding:recovery65-reserve",
+    "finding:recovery65-shuttle"
+  ],
+  "context": "Research review 65. Can reduced cytosolic supply, impaired mitochondrial entry and altered calcium sensitivity produce similar late failure? Would succinate add anything to creatine?",
+  "endpoint": "A bypass needs to preserve work beyond both single agents",
+  "finding": "If pyruvate carbon access limits oxidation, a separate supply at complex II might complement creatine loading. If mitochondrial signalling or ATP use limits recovery, more carbon may accomplish little.",
+  "limits": "No proof of independence from neuronal MCT2, or of any extra benefit over creatine in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.65",
+  "evidence_sets": [
+    "pmid-41704780"
+  ],
+  "show_limits": true,
+  "pmid": "41704780",
+  "source_blob": "17a36c732b1eb78b61211f3a31358a74dad2c565",
+  "line": 35
+}

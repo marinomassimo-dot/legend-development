@@ -1,0 +1,29 @@
+{
+  "id": "recovery65-state",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery65.md",
+  "topics": [
+    "WWOX",
+    "MPC1",
+    "CALB1",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:recovery65-span",
+    "finding:recovery64-match"
+  ],
+  "context": "Research review 65. Can reduced cytosolic supply, impaired mitochondrial entry and altered calcium sensitivity produce similar late failure? Would succinate add anything to creatine?",
+  "endpoint": "The two transport signals diverge in a subset",
+  "finding": "With Dcx or Sox11 detected versus both undetected, Mpc1 was 0.571 versus 0.606, Slc16a7 0.527 versus 0.619. With Calb1 detected the ratios were 0.799 and 0.581, with 60 and 14 of 300 neighbours as low.",
+  "limits": "The latter matched weight was only 113 per arm. The subsets overlap. Detection can reflect depth or subtype and cannot date maturation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.65",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "17a36c732b1eb78b61211f3a31358a74dad2c565",
+  "line": 13
+}

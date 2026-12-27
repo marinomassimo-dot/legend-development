@@ -418,3 +418,9 @@ Keep OV350 plus creatine on hold. The stronger lead for investigation is the com
 [Which mitochondrial signal deserves the next comparison?](../axonal_reserve_20261225/recovery64.md) · [Mechanism](2026-12-27.64.json) · [Delivery](delivery/2026-12-27.64.json)
 
 Prioritize testing transport and demand separately. Galeno would hold the mitochondrial calcium rationale for both added partners. The retained B tier for creatine plus CoQ10 refers to the distinct redox comparison. Creatine plus alpha-lipoic acid enters on hold only.
+
+## 2026-12-27T02:36:56Z · Cycle 65
+
+[Is the limiting step before or after cytosolic pyruvate?](../axonal_reserve_20261225/recovery65.md) · [Mechanism](2026-12-27.65.json) · [Delivery](delivery/2026-12-27.65.json)
+
+Compare cytosolic production with matrix transport before assigning any bypass. Weaken the rationale for automatically combining lactate and pyruvate. Keep NV354 with creatine on hold.
