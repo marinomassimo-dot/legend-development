@@ -1,0 +1,28 @@
+{
+  "id": "recovery73-access",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery73.md",
+  "topics": [
+    "SLC6A8",
+    "Creatine",
+    "Blood brain barrier"
+  ],
+  "related": [
+    "finding:recovery72-partial",
+    "finding:recovery73-recipient"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "Systemic exposure can rise sharply while the missing transporter remains limiting",
+  "finding": "After prolonged exposure in transporter-deficient mice plasma creatine rose 9.07-fold in knockouts, without demonstrable restoration of brain creatine.",
+  "limits": "Figures 2C–D and 3A–B. Whole-body deficiency cannot locate a barrier versus cellular block. There is no established corresponding lesion in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "pmid-42934368"
+  ],
+  "show_limits": true,
+  "pmid": "42934368",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 27
+}

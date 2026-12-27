@@ -1,0 +1,29 @@
+{
+  "id": "recovery73-alternative",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery73.md",
+  "topics": [
+    "SLC6A8",
+    "Creatine",
+    "Synapse",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery71-release",
+    "finding:recovery73-duration"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "Evoked release already has a competing source",
+  "finding": "In the same release workbook, the stimulated minus basal creatine increment averaged 0.086 in controls and 0.018 nmol/min in transporter loss preparations. An activity-linked extracellular signal could arise from the nerve terminal itself.",
+  "limits": "Figure 5D. Reuse of the cycle 71 data, no additional replication. No demonstration of glial origin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "pmid-38126335"
+  ],
+  "show_limits": true,
+  "pmid": "38126335",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 25
+}

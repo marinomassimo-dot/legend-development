@@ -466,3 +466,9 @@ Retain a prevention comparison for NAC with creatine. Stop using rapid direct pe
 [Which partner reaches a usable pool?](../axonal_reserve_20261225/recovery72.md) · [Mechanism](2026-12-27.72.json) · [Delivery](delivery/2026-12-27.72.json)
 
 Preserve both creatine pairs as conditional tests and distinguish NAC response by synthesis competence. Reopen glial release as a question only. Neither co-presence nor separation of NAC and sulforaphane has established superiority.
+
+## 2026-12-27T04:19:05Z · Cycle 73
+
+[Can GABA mobilize creatine where it is made?](../axonal_reserve_20261225/recovery73.md) · [Mechanism](2026-12-27.73.json) · [Delivery](delivery/2026-12-27.73.json)
+
+Lower the priority of GABA-driven glial creatine release. Strengthen the question of synthesis versus recycling in Pvalb cells while retaining existing ranks.

@@ -1,0 +1,29 @@
+{
+  "id": "recovery73-recipient",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery73.md",
+  "topics": [
+    "WWOX",
+    "SLC6A8",
+    "SLC22A15",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:recovery73-export",
+    "finding:recovery72-uptake"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "Cortical and hippocampal transporter signals cannot be substituted",
+  "finding": "Matched excitatory hippocampal nuclei gave Slc6a8 1.373 and Slc22a15 0.621. The inhibitory Slc6a8 ratio was 0.448 from 15 versus 4 molecules.",
+  "limits": "P17 neuronal deletion differs from postnatal mosaic cortex in perturbation, region and sampling. The sparse inhibitory result warrants a separate uptake measurement. It does not overturn the cortical observation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 13
+}

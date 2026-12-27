@@ -1,0 +1,33 @@
+{
+  "id": "recovery73-synth",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery73.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GCLC",
+    "GCLM",
+    "GSS",
+    "SLC1A1",
+    "GSR"
+  ],
+  "related": [
+    "finding:recovery72-synthesis",
+    "finding:recovery72-gcl",
+    "finding:recovery73-recipient"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "A lower synthesis to uptake transcript contrast is clearest in predicted Pvalb cells",
+  "finding": "At five bands, the geometric mean of Gclc, Gclm and Gss guide folds divided by Slc1a1 fold was 0.755 for Pvalb, 0.847 for pooled GABA and 0.989 for glutamatergic profiles. Pvalb Gsr was 1.148 and Slc1a1 was 1.045.",
+  "limits": "The same screen contributed to class selection. A synthesis versus recycling contrast in RNA motivates a flux comparison only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 31
+}

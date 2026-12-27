@@ -1,0 +1,29 @@
+{
+  "id": "recovery73-scale",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery73.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "Glutathione",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:recovery73-synth",
+    "finding:recovery71-shuffle"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "The Pvalb estimate depends on abundance among expressing cells",
+  "finding": "For Pvalb, omission of individual litters gave 0.702–0.787. The central 95 percent of fixed-support litter resamples was 0.606–0.849. Using detection instead gave 0.891 with a range of 0.682–1.006.",
+  "limits": "Post hoc, eight litters, no family-wise correction. Sst showed 1.271 with a wide range. Test a shared animal contrast and other guide targets before favouring a particular class.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 33
+}

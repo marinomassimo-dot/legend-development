@@ -1,0 +1,30 @@
+{
+  "id": "recovery73-export",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery73.md",
+  "topics": [
+    "WWOX",
+    "SLC22A15",
+    "GAMT",
+    "GATM",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:recovery72-supply",
+    "finding:recovery72-driver"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "The glial export contrast loses its direction when maturation enters the match",
+  "finding": "In P17 hippocampal nuclei assigned to the oligodendroglial lineage, pooled Slc22a15 CPM loss to control was 1.627. Matching ten depth bands gave 1.495. Adding lineage markers and state flags gave 0.925 with only 3 control and 8 loss molecules on support.",
+  "limits": "One pool per genotype. Marker selection can itself change support. The apparent elevation cannot identify increased export.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 11
+}

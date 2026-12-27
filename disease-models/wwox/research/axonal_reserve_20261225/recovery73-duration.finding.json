@@ -1,0 +1,29 @@
+{
+  "id": "recovery73-duration",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery73.md",
+  "topics": [
+    "GABA",
+    "SLC22A15",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery73-contact",
+    "finding:recovery73-stage",
+    "finding:recovery72-driver"
+  ],
+  "context": "Research review 73. Separate a glial shuttle from neuronal release and ionic retention. Check if the cells most relevant for inhibition share a more direct constraint on glutathione synthesis.",
+  "endpoint": "An extracellular transient gives no estimate of exchange at the donor membrane",
+  "finding": "Representative local depolarization traces in rat motor cortex and striatum showed about 80 micromolar and 6 micromolar or no change respectively. The larger value is one tenth of the heterologous half-maximal concentration measured with prolonged exposure.",
+  "limits": "Figure 5 and PMID 39792585 Figure 5. Peak concentration divided by EC50 is neither fractional transport nor an upper bound on a synaptic peak. The locations and times differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.73",
+  "evidence_sets": [
+    "pmid-31600528"
+  ],
+  "show_limits": true,
+  "pmid": "31600528",
+  "source_blob": "61d2291223b1244a7c5a9949d0e5f5db2e2476a0",
+  "line": 21
+}
