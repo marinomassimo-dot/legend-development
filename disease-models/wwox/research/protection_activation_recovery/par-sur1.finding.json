@@ -1,0 +1,33 @@
+{
+  "id": "par-sur1",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "opposed.md",
+  "line": 26,
+  "topics": [
+    "WWOX",
+    "ABCC8",
+    "KCNJ11",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-background",
+    "finding:par-coincidence",
+    "finding:par-pv-panel"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Regional transfer of SUR1 RNA",
+  "finding": "Abcc8 RNA fell in hippocampal excitatory profiles in both the mosaic screen (0.789) and P17 deletion (0.684). Human organoids showed the opposite sign (1.765 raw).",
+  "limits": "Distinct contexts. Surface assembly, ATP sensitivity and current need separate evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse158684",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

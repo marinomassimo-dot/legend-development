@@ -1,0 +1,30 @@
+{
+  "id": "par-precursors",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "opposed.md",
+  "line": 50,
+  "topics": [
+    "NAD",
+    "NR",
+    "NMN",
+    "SIRT3"
+  ],
+  "related": [
+    "finding:par-distal",
+    "finding:par-energetic-order"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Adult brain NAD after precursors",
+  "finding": "No resolved NR versus NMN brain NAD difference at eight days in six healthy adults. The longer comparison only tested NR. Separate acute NR study reported 0.392 to 0.458 mM.",
+  "limits": "Bulk adult signals with different measurement methods. No neurite-specific, functional or WOREE conclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "pmid-41858901",
+    "pmid-39044608"
+  ],
+  "show_limits": true,
+  "pmid": "41858901",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

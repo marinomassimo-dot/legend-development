@@ -1,0 +1,30 @@
+{
+  "id": "par-regional",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "opposed.md",
+  "line": 67,
+  "topics": [
+    "Adenosine",
+    "ADORA1",
+    "Orexin",
+    "Vigilance"
+  ],
+  "related": [
+    "finding:par-hcrt-limit",
+    "finding:par-brakes",
+    "finding:par-separation"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Regional adenosine estimates",
+  "finding": "In Kcna1-null mice estimated synaptic adenosine decreased in CA1 from 304 to 197 nM and increased in lateral hypothalamus from 98 to 189 nM.",
+  "limits": "Pharmacological estimates, putative orexin neurons, different genotype. No direct individual coupling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "pmid-29409952"
+  ],
+  "show_limits": true,
+  "pmid": "29409952",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

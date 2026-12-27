@@ -1,0 +1,39 @@
+{
+  "id": "par-opposed",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "opposed.md",
+  "line": 75,
+  "topics": [
+    "WWOX",
+    "Vigilance",
+    "PVALB",
+    "KATP",
+    "MPC1",
+    "SIRT3",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-pv-timing",
+    "finding:par-current",
+    "finding:par-brakes",
+    "finding:par-separation",
+    "finding:par-bypass",
+    "finding:par-distal",
+    "finding:par-sur1",
+    "finding:par-energetic-order"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Useful activation versus abnormal firing",
+  "finding": "Test whether one local energy change precedes and corrects both loss of inhibitory precision and shortened accurate activity. Compare equally active windows without bursts.",
+  "limits": "Regional dissociation, state occupancy and reverse causation remain viable. No clinical event classification or treatment sequence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "pmid-29409952",
+    "pmid-38748482",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-ketone-panel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "opposed.md",
+  "line": 30,
+  "topics": [
+    "WWOX",
+    "SIRT3",
+    "OXCT1",
+    "ACAT1",
+    "BDH1"
+  ],
+  "related": [
+    "finding:par-succinyl",
+    "finding:par-ketolysis",
+    "finding:par-pv-panel"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Ketolysis transcript specificity",
+  "finding": "Bdh1, Oxct1 and Acat1 geometric mean fold 0.882 in hippocampal excitatory profiles becomes 0.914 relative to six mitochondrial markers. Litter range 0.834 to 1.063 after indexing.",
+  "limits": "Eight litters on fixed matched support. Specificity remains open. MCT2 changes direction versus P17.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

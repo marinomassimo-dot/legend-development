@@ -1,0 +1,29 @@
+{
+  "id": "par-hcrt-limit",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "opposed.md",
+  "line": 32,
+  "topics": [
+    "WWOX",
+    "Orexin",
+    "HCRT",
+    "Vigilance"
+  ],
+  "related": [
+    "finding:par-regional",
+    "finding:par-lactate"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Hypothalamic data adequacy",
+  "finding": "One Hcrt count across 86 Wwox-labelled hypothalamic profiles. No targeted profile reaches two counts.",
+  "limits": "Regional expression estimate cannot establish orexin-cell loss or preserved function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

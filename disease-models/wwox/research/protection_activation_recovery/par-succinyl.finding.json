@@ -1,0 +1,33 @@
+{
+  "id": "par-succinyl",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "opposed.md",
+  "line": 44,
+  "topics": [
+    "SIRT3",
+    "OXCT1",
+    "ACAT1",
+    "BHB",
+    "MPC1"
+  ],
+  "related": [
+    "finding:par-ketone-panel",
+    "finding:par-ketolysis",
+    "finding:par-bypass"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Ketolytic constraint downstream of MPC",
+  "finding": "SIRT3 increased the catalytic activity of K451-acetylated recombinant OXCT1 2.5-fold. Low succinyl-CoA unmasked impaired acetoacetate use in Sirt3-null cortical homogenates.",
+  "limits": "No intact WWOX flux or acetylation measurement. Glucose use can compensate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "pmid-25863253",
+    "pmid-23864654",
+    "pmid-23233542"
+  ],
+  "show_limits": true,
+  "pmid": "25863253",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

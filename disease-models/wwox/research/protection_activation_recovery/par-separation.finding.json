@@ -1,0 +1,30 @@
+{
+  "id": "par-separation",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "opposed.md",
+  "line": 71,
+  "topics": [
+    "Orexin",
+    "Vigilance",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:par-regional",
+    "finding:par-persistence",
+    "finding:par-bouts"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "State occupancy and event rate",
+  "finding": "Orexin receptor blockade altered sleep and seizures in Kcna1 loss. In a separate Tsc1 model it restored REM measures without a detected seizure benefit.",
+  "limits": "Different models and compounds. Compare event rates at common wake and sleep occupancy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "pmid-26446112",
+    "pmid-41677467"
+  ],
+  "show_limits": true,
+  "pmid": "26446112",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

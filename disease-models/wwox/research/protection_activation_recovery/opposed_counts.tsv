@@ -1,0 +1,16 @@
+region	arm	profiles	mice	Hcrt1	Hcrt2	Hcrt5	Hdc1	Hdc2	Hdc5	Pmch1	Pmch2	Pmch5
+CTX_PV	Wwox	99	46	0	0	0	0	0	0	2	0	0
+CTX_PV	Non_target	12578	74	44	0	0	36	0	0	211	21	4
+CTX_PV	Safe_target	5206	74	14	0	0	21	0	0	94	6	2
+CTX_other_GABA	Wwox	102	47	0	0	0	0	0	0	2	0	0
+CTX_other_GABA	Non_target	11479	74	44	4	1	43	0	0	176	13	1
+CTX_other_GABA	Safe_target	4535	73	14	2	0	11	0	0	72	7	1
+CTX_Glut	Wwox	427	70	2	1	0	3	0	0	8	1	0
+CTX_Glut	Non_target	41572	74	254	11	1	135	4	2	786	62	4
+CTX_Glut	Safe_target	17565	74	96	3	0	61	1	0	346	23	2
+HIP_Glut	Wwox	117	44	0	0	0	1	0	0	3	0	0
+HIP_Glut	Non_target	10884	74	43	7	1	81	3	0	215	14	2
+HIP_Glut	Safe_target	4706	74	22	1	0	31	1	0	90	5	1
+HY	Wwox	86	38	1	0	0	1	0	0	3	1	1
+HY	Non_target	9490	74	125	48	36	350	278	251	399	181	131
+HY	Safe_target	3807	74	46	14	12	159	125	110	145	69	50

@@ -1,0 +1,32 @@
+{
+  "id": "par-bypass",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "opposed.md",
+  "line": 46,
+  "topics": [
+    "BHB",
+    "Acetoacetate",
+    "BDH1",
+    "OXCT1",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-succinyl",
+    "finding:par-kv7",
+    "finding:par-energetic-order"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Distinguish ketone oxidation from electrical effects",
+  "finding": "Compare D-BHB and acetoacetate at maintained glucose alongside pyruvate. Verify entry, carbon use, repeated function and actual work.",
+  "limits": "BHB can activate Kv7 and acetoacetate can reduce vesicle filling. Suppressed release alone cannot establish an energy bypass.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "pmid-31757819",
+    "pmid-20920794",
+    "pmid-25863253"
+  ],
+  "show_limits": true,
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}

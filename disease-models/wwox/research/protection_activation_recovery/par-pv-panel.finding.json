@@ -1,0 +1,32 @@
+{
+  "id": "par-pv-panel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "opposed.md",
+  "line": 24,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "KCNQ2",
+    "KCNJ11",
+    "SIRT3",
+    "MCT2"
+  ],
+  "related": [
+    "finding:par-channel",
+    "finding:par-coincidence",
+    "finding:par-pv-timing"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory timing, fuel use and state persistence.",
+  "endpoint": "Cortical PV guide contrast",
+  "finding": "Across 98 Wwox-labelled profiles on support from 45 mice, Slc16a7, Mpc1 and Sirt3 ratios were 0.980, 0.981 and 0.993. Kcnq2 and Kcnq3 measured 1.012 and 1.006.",
+  "limits": "Postnatal mosaic, eight litters. RNA near parity does not establish full editing or preserved function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.5",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "75894fe56e1de03b59f6779fe17c4a2d53d6ed11"
+}
