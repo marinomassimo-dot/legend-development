@@ -1,0 +1,30 @@
+{
+  "id": "recovery74-stages",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery74.md",
+  "topics": [
+    "WWOX",
+    "GATM",
+    "GAMT",
+    "OLIG2",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:recovery73-export",
+    "finding:recovery73-stage"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "Stage selection can remove the apparent GAMT deficit",
+  "finding": "In P17 nuclear data, five depth bands and the broad lineage definition give loss to control Gatm 1.309 and Gamt 0.520. The late marker definition without a lineage requirement gives 1.201 and 1.094 respectively. The myelin-rich definition gives 1.087 and 0.782.",
+  "limits": "Late overlap weight 17 with only six mutant Gamt molecules. One pool per genotype. Changing the definition changes who is observed. No equivalence established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 25
+}

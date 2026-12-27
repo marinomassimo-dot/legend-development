@@ -1,0 +1,28 @@
+{
+  "id": "recovery74-age",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery74.md",
+  "topics": [
+    "GCLM",
+    "PVALB",
+    "GABA",
+    "Calcium"
+  ],
+  "related": [
+    "finding:recovery74-cortex"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "Early marker changes can precede a later functional difference",
+  "finding": "In global Gclm loss, adult thalamic reticular neurons required a more negative potential for repetitive bursting, −82.5 versus −69.2 mV. An earlier age comparison did not detect the same functional difference.",
+  "limits": "Figures 1–3. Regional and developmental differences. This does not establish a cortical WWOX phenotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "pmid-35079122"
+  ],
+  "show_limits": true,
+  "pmid": "35079122",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 21
+}

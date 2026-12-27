@@ -1,0 +1,28 @@
+{
+  "id": "recovery74-exposure",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery74.md",
+  "topics": [
+    "Gamma-glutamylcysteine",
+    "Glutathione",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery74-induction",
+    "finding:recovery74-cleavage"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "An increase in whole-brain glutathione leaves the active species open",
+  "finding": "Intravenous gamma-glutamylcysteine increased brain glutathione in mice.",
+  "limits": "Abstract. Intact compound in specific neuronal populations, engagement after oral delivery and a functional combination effect remain unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "pmid-21159318"
+  ],
+  "show_limits": true,
+  "pmid": "21159318",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 35
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery74-cleavage",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery74.md",
+  "topics": [
+    "Gamma-glutamylcysteine",
+    "GCLC",
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery74-induction",
+    "finding:recovery72-exception"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "Uptake and breakdown can invalidate a proposed first-step bypass",
+  "finding": "In neuron-rich primary cultures, GCL blockade abolished the glutathione response to extracellular gamma-glutamylcysteine.",
+  "limits": "Figure 4. Cleavage and resynthesis are compatible with this result. A precursor upstream of GSS cannot establish rescue of absent GSS.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "pmid-9880576"
+  ],
+  "show_limits": true,
+  "pmid": "9880576",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 33
+}

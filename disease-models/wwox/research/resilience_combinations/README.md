@@ -472,3 +472,9 @@ Preserve both creatine pairs as conditional tests and distinguish NAC response b
 [Can GABA mobilize creatine where it is made?](../axonal_reserve_20261225/recovery73.md) · [Mechanism](2026-12-27.73.json) · [Delivery](delivery/2026-12-27.73.json)
 
 Lower the priority of GABA-driven glial creatine release. Strengthen the question of synthesis versus recycling in Pvalb cells while retaining existing ranks.
+
+## 2026-12-27T04:25:05Z · Cycle 74
+
+[Is there a switch from new glutathione to recycling in Pvalb cells?](../axonal_reserve_20261225/recovery74.md) · [Mechanism](2026-12-27.74.json) · [Delivery](delivery/2026-12-27.74.json)
+
+Keep synthesis and recycling as competing explanations. Withdraw the general glial GAMT premise. Hold gamma-glutamylcysteine with sulforaphane as an unverified substitution control.

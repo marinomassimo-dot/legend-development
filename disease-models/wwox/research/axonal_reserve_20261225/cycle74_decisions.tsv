@@ -1,0 +1,4 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+74	nac-sfn	Stable	1	1	B	B	3	3	Keep the synthesis-versus-recycling comparison. Additional precursor may not help if residual synthetase or NADPH cannot support the response.	No verification of GSS induction or co-exposure in the relevant cells. The inducer remains conditional.
+74	nac-creatine	Stable	13	13	B	B	3	3	The broad oligodendroglial GAMT result loses direction with another late-cell definition. Do not select this pair on presumed precursor accumulation.	The tissue contrast supplies no additional delivery evidence.
+74	ggc-sfn	New				H			Hold as a substitution control for NAC plus sulforaphane. Intact entry and inducible residual GSS would both matter.	H. Only a mechanistic control. No confirmed joint central exposure in the relevant cells.

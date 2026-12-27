@@ -1,0 +1,29 @@
+{
+  "id": "recovery74-recycling",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery74.md",
+  "topics": [
+    "GSR",
+    "Glutathione",
+    "NADPH",
+    "GCLC"
+  ],
+  "related": [
+    "finding:recovery73-synth",
+    "finding:recovery72-gcl"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "Active neurons can preserve glutathione through recycling under an acute challenge",
+  "finding": "In cultured cortical neurons under peroxide challenge and synthesis blockade, glutathione declined more slowly after synaptic activation. Additional pharmacological inhibition of the reductase reversed the comparison. Reductase activity increased after activation.",
+  "limits": "Figures 2c and 3d,m–n. Distinct pharmacology and activity experiments. No PV selection or compartment-specific NADPH measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "pmid-25854456"
+  ],
+  "show_limits": true,
+  "pmid": "25854456",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 17
+}

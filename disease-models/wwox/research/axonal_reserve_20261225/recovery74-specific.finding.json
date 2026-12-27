@@ -1,0 +1,32 @@
+{
+  "id": "recovery74-specific",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery74.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GCLC",
+    "GCLM",
+    "GSS",
+    "SLC1A1",
+    "GSR"
+  ],
+  "related": [
+    "finding:recovery73-synth",
+    "finding:recovery73-scale"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "Few matched guide targets reproduce both redox contrasts",
+  "finding": "At five bands, the geometric mean of the three synthesis folds was 0.789, or 0.755 relative to Slc1a1 and 0.687 relative to Gsr. Of 1530 other perturbations with comparable Pvalb support, 19 reached the first relative contrast, 23 the second and 6 reached both. Detection alone yielded 42 joint matches.",
+  "limits": "Exploratory gene and population selection. The two contrasts share a numerator and controls. This is a specificity check, not a significance test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 11
+}

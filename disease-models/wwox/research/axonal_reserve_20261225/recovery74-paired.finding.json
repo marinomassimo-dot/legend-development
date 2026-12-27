@@ -1,0 +1,30 @@
+{
+  "id": "recovery74-paired",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery74.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "SST",
+    "LAMP5",
+    "GSR"
+  ],
+  "related": [
+    "finding:recovery74-specific",
+    "finding:recovery73-scale"
+  ],
+  "context": "Research review 74. Test the apparent synthesis change against other guide targets and the same animals. Challenge precursor, maturation and induction assumptions before preferring a combination.",
+  "endpoint": "A same-mouse comparison weakens claims of a unique Pvalb defect",
+  "finding": "Matching Pvalb to Sst profiles across 22 mice, the Pvalb-to-Sst contrast for synthesis relative to recycling was 0.327 with a central litter resampling range of 0.092–0.919. Detection gave 0.684 with 0.238–1.488. For Pvalb versus Lamp5 across 27 mice the CPM contrast was 0.594 with 0.204–1.364.",
+  "limits": "Only eight litters with fixed support. Retain the within-class question while keeping the cross-class difference unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.74",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "fb256774815ec46aba164ac7ad002865671d1b56",
+  "line": 13
+}
