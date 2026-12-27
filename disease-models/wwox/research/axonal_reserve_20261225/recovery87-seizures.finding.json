@@ -1,0 +1,29 @@
+{
+  "id": "recovery87-seizures",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery87.md",
+  "topics": [
+    "P2RX7",
+    "Microglia",
+    "GABA",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery87-filter",
+    "finding:recovery86-panx"
+  ],
+  "context": "Research review 87. Challenge the cellular origin of P2rx7 and separate a pharmacological subtype probe from any expectation of network benefit. Test the direction of the competing mechanisms before interpreting higher RNA.",
+  "endpoint": "The intervention direction can reverse by cell population",
+  "finding": "After kainate, microglial versus neuronal receptor deletion produced opposing seizure effects. A distinct interneuron overexpression arm had approximately one spontaneous seizure per day versus two to three in controls by video, five versus four animals.",
+  "limits": "Figures 2 and 7E. Interneuron targeting was not specific to PV. A change following an insult can be a compensatory response. No evidence that this effect transfers to WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.87",
+  "evidence_sets": [
+    "pmid-38777288"
+  ],
+  "show_limits": true,
+  "pmid": "38777288",
+  "source_blob": "541a0dd5fe8406837436fc4041b00f41cd7a2b96",
+  "line": 19
+}

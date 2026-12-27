@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 87 · 2026-12-27 06:17:41 UTC
+
+[Galeno order](2026-12-27.87.json) · [Mechanism order](../2026-12-27.87.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery87.md)
+
+Keep a receptor probe on hold because brain occupancy cannot isolate protective cell populations.
+
 ### Cycle 86 · 2026-12-27 06:13:58 UTC
 
 [Galeno order](2026-12-27.86.json) · [Mechanism order](../2026-12-27.86.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery86.md)

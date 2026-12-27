@@ -1,0 +1,29 @@
+{
+  "id": "recovery87-filter",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery87.md",
+  "topics": [
+    "P2RX7",
+    "PVALB",
+    "Microglia",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:recovery86-receptor",
+    "finding:recovery86-origin"
+  ],
+  "context": "Research review 87. Challenge the cellular origin of P2rx7 and separate a pharmacological subtype probe from any expectation of network benefit. Test the direction of the competing mechanisms before interpreting higher RNA.",
+  "endpoint": "An inhibitory signal survives several marker exclusions",
+  "finding": "P2rx7 in Pvalb 052 was 1.448 times matched controls on 33 guide molecules. After excluding profiles with any of nine microglial markers it was 1.450 on 29 molecules. Excluding any of 20 glial or endothelial markers gave 1.723 on only 13 molecules across 31 profiles.",
+  "limits": "Among profiles positive for at least two of these 20 markers the estimate was 0.755 on just four molecules. Exclusion changes depth and composition. Ambient RNA can persist in profiles without marker detection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.87",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "541a0dd5fe8406837436fc4041b00f41cd7a2b96",
+  "line": 11
+}

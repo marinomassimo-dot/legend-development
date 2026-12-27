@@ -1,0 +1,26 @@
+{
+  "id": "recovery87-pet",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery87.md",
+  "topics": [
+    "P2RX7",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery87-scale"
+  ],
+  "context": "Research review 87. Challenge the cellular origin of P2rx7 and separate a pharmacological subtype probe from any expectation of network benefit. Test the direction of the competing mechanisms before interpreting higher RNA.",
+  "endpoint": "A specific antagonist offers a separate human exposure reference",
+  "finding": "For JNJ-54175446 the human PET model estimated a maximal brain occupancy of 78.3 percent and a plasma concentration of 44.3 ng/mL for half of that maximum.",
+  "limits": "Table 2 and Figure 4. Small healthy adult PET sample. The model analysis and its underlying PET report are one exposure family. Regional occupancy cannot partition microglia and interneurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.87",
+  "evidence_sets": [
+    "pmid-31642608"
+  ],
+  "show_limits": true,
+  "pmid": "31642608",
+  "source_blob": "541a0dd5fe8406837436fc4041b00f41cd7a2b96",
+  "line": 27
+}

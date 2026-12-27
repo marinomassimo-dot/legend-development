@@ -1,0 +1,27 @@
+{
+  "id": "recovery87-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery87.md",
+  "topics": [
+    "P2RX7",
+    "Oligodendrocytes",
+    "Synapse"
+  ],
+  "related": [
+    "finding:recovery87-reporter"
+  ],
+  "context": "Research review 87. Challenge the cellular origin of P2rx7 and separate a pharmacological subtype probe from any expectation of network benefit. Test the direction of the competing mechanisms before interpreting higher RNA.",
+  "endpoint": "A current in a neuron can require a glial receptor",
+  "finding": "Selective oligodendroglial P2X7 loss markedly reduced agonist-evoked responses recorded from neighbouring CA3 pyramidal neurons.",
+  "limits": "Figure 3. This is a regional example of indirect activation. It cannot determine the receptor source in cortical Pvalb cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.87",
+  "evidence_sets": [
+    "pmid-35935830"
+  ],
+  "show_limits": true,
+  "pmid": "35935830",
+  "source_blob": "541a0dd5fe8406837436fc4041b00f41cd7a2b96",
+  "line": 15
+}

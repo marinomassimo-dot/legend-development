@@ -1,0 +1,30 @@
+{
+  "id": "recovery87-pair",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery87.md",
+  "topics": [
+    "P2RX7",
+    "NAC",
+    "Glutathione",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery87-seizures",
+    "finding:recovery87-pet",
+    "finding:recovery86-direct"
+  ],
+  "context": "Research review 87. Challenge the cellular origin of P2rx7 and separate a pharmacological subtype probe from any expectation of network benefit. Test the direction of the competing mechanisms before interpreting higher RNA.",
+  "endpoint": "A selective probe could separate a thiol response from a purinergic effect",
+  "finding": "A NAC background with a selective receptor probe could test whether a change in purinergic signalling adds to the thiol effect at comparable neuronal GSH. A loss of inhibitory output would reverse its interpretation even if a glial injury marker improved.",
+  "limits": "Unstudied pair in this context. First establish compartment-specific receptor function and direction. There is no basis to assume that global blockade is desirable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.87",
+  "evidence_sets": [
+    "pmid-38777288"
+  ],
+  "show_limits": true,
+  "pmid": "38777288",
+  "source_blob": "541a0dd5fe8406837436fc4041b00f41cd7a2b96",
+  "line": 31
+}
