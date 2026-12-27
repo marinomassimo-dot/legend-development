@@ -1,0 +1,29 @@
+{
+  "id": "recovery61-glia",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery61.md",
+  "topics": [
+    "LRP1",
+    "Lactate",
+    "Astrocytes",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:recovery61-unused",
+    "finding:recovery60-fuel"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "Astrocyte metabolism and support can move in opposite directions",
+  "finding": "The report links astrocytic LRP1 to less glycolysis and lactate production but greater mitochondrial transfer to injured neurons.",
+  "limits": "Injury model and abstract only. Lower transfer and more substrate could coexist. No proof of a WWOX response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-38906140"
+  ],
+  "show_limits": true,
+  "pmid": "38906140",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 27
+}

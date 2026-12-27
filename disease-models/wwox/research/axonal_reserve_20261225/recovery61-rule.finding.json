@@ -1,0 +1,29 @@
+{
+  "id": "recovery61-rule",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "Nicotinamide",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:recovery61-parent",
+    "finding:recovery61-regionnad",
+    "finding:recovery60-test"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "One exposure criterion materially changes the leading tier",
+  "finding": "Under the current separate central exposure criterion, nicotinamide plus creatine remains in A. Requiring a reproducible parent increase in a majority would put it in B in a one-step sensitivity analysis.",
+  "limits": "Sensitivity only. No validated majority threshold. Pyruvate already controls the other pair and the same uncertainty should not be counted twice.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-40069789"
+  ],
+  "show_limits": true,
+  "pmid": "40069789",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 51
+}

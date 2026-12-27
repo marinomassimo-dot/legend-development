@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-work",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery61.md",
+  "topics": [
+    "Ketones",
+    "Glucose",
+    "Neuronal activity"
+  ],
+  "related": [
+    "finding:recovery61-protein",
+    "finding:recovery59-choice"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "An increasing absolute contribution can still fall as a fraction of demand",
+  "finding": "In fasted rats the modelled ketone contribution to neuronal oxidation was near 100% in isoelectricity, 56% under halothane and 36% awake. Estimated ketone oxidation rose less steeply than total demand.",
+  "limits": "Tracer and model assumptions, different states and plasma concentrations of 6–13 mM. This is neither a human target nor evidence of failed recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-24780902"
+  ],
+  "show_limits": true,
+  "pmid": "24780902",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 41
+}

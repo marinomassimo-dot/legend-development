@@ -1,0 +1,31 @@
+{
+  "id": "recovery61-transport",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery61.md",
+  "topics": [
+    "SLC16A7",
+    "SLC16A1",
+    "OXCT1",
+    "SLC2A1",
+    "Ketones"
+  ],
+  "related": [
+    "finding:recovery61-challenge",
+    "finding:recovery61-unused",
+    "finding:recovery59-bhb"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "Higher cortical substrate coexists with lower transporter and ketolysis transcripts",
+  "finding": "Fasted to fed Slc16a7 was 0.468, Oxct1 0.728 and Slc16a1 1.178. Slc2a1 rose to 1.627. With refitted median scaling, the first two ratios were 0.478 and 0.743.",
+  "limits": "Same comparison as the Nptx2 result. Transporter and enzyme abundance, localization, tissue consumption and direction of net flux are unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "gse168724-cortex-48h"
+  ],
+  "show_limits": true,
+  "pmid": "36607453",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 37
+}

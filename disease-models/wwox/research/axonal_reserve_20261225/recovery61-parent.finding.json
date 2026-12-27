@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-parent",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "Nicotinamide",
+    "NAD+",
+    "Brain exposure"
+  ],
+  "related": [
+    "finding:recovery60-tracer",
+    "finding:recovery60-ocular"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "Intact nicotinamide is measurable in CSF in a subset",
+  "finding": "After twelve months in an adult trial, mean CSF nicotinamide in treated participants was approximately 18 micromolar. Six of nineteen showed marked elevation with a subgroup mean near 57 micromolar. NAD and NMN were below detection in this assay.",
+  "limits": "Protein precipitation does not measure unbound fraction. The subgroup was defined by the measurement. CSF does not report neuronal use or joint exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-40069789"
+  ],
+  "show_limits": true,
+  "pmid": "40069789",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 45
+}

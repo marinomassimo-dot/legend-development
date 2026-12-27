@@ -1,0 +1,29 @@
+{
+  "id": "recovery61-protein",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "OXCT1",
+    "SLC16A1",
+    "SLC16A7",
+    "Ketones"
+  ],
+  "related": [
+    "finding:recovery61-transport",
+    "finding:recovery59-bhb"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "A dietary adaptation separates SCOT abundance from RNA",
+  "finding": "Under sustained ketogenic feeding at P42, cortical MCT1 protein was approximately 1.5 times control and SCOT nearly four times control despite no detected diet effect on Oxct1 RNA. MCT2 expression was reported unchanged.",
+  "limits": "Different ages, exposures and timing. A large protein response with little RNA signal prevents inferring loss of catalytic capacity from the fasting RNA contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-36112685"
+  ],
+  "show_limits": true,
+  "pmid": "36112685",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 39
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-regionnad",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery61.md",
+  "topics": [
+    "Nicotinamide",
+    "NAD+",
+    "Ischaemia"
+  ],
+  "related": [
+    "finding:recovery61-parent",
+    "finding:recovery61-unused"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "Parent availability does not ensure a local NAD increase",
+  "finding": "In rat ischaemia, tissue nicotinamide rose across examined regions while NAD increased in penumbra but not the ischaemic core.",
+  "limits": "Severe injury is a different biological state. No co-treatment, flux or neuronal work measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-12834263"
+  ],
+  "show_limits": true,
+  "pmid": "12834263",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 47
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-prior",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "WWOX",
+    "NPTX2",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery59-nuclear",
+    "finding:recovery60-alternative"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "The P17 RNA sample comes after reported seizure onset in the model",
+  "finding": "In neuronal Wwox knockout mice motor seizures were reported from P9. Six P14–18 mutants had a reported seizure duration of 68.5 ± 13.4 seconds. At P13–17 sensory cortex bursts had a median duration of 350 ms at 300 micrometres.",
+  "limits": "These are model-level times. There is no verified individual event history for the pooled P17 nuclei.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-33914858"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 11
+}

@@ -394,3 +394,9 @@ The most informative observation would localise NPTX2 on identified targets afte
 [Separating state history from recovery after an input](../axonal_reserve_20261225/recovery60.md) · [Mechanism](2026-12-27.60.json) · [Delivery](delivery/2026-12-27.60.json)
 
 Weaken the claim of specificity of the delayed pentraxin signal. Retain both comparisons with state and actual work reported. A change in the sleep distribution is itself an outcome, to be interpreted separately from restoration at equal load.
+
+## 2026-12-27T02:11:18Z · Cycle 61
+
+[When energy availability and neuronal use diverge](../axonal_reserve_20261225/recovery61.md) · [Mechanism](2026-12-27.61.json) · [Delivery](delivery/2026-12-27.61.json)
+
+A nutritional challenge did not reproduce the Nptx2 rise. Fasting and longer adaptation point to a separate question about substrate use under load. Keep the existing ranks with the nicotinamide sensitivity visible. These are research comparisons only.

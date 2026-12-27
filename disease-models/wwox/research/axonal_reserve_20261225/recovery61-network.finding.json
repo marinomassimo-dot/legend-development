@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-network",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "LRP1",
+    "Astrocytes",
+    "Synapses"
+  ],
+  "related": [
+    "finding:recovery61-glia",
+    "finding:recovery61-region"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "Changing the astrocyte can also change the demand",
+  "finding": "When hippocampal neurons were grown with LRP1-deficient astrocytes the fraction of spikes in bursts fell from 55.92% to 38.79% at day 21, N=4.",
+  "limits": "Concurrent synaptogenesis and GLT1 changes preclude assignment to fuel. Lower bursting is not sufficient evidence of healthier inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-33519378"
+  ],
+  "show_limits": true,
+  "pmid": "33519378",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 29
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery61-lrp",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery61.md",
+  "topics": [
+    "LRP1",
+    "WWOX",
+    "Astrocytes",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:recovery60-uptake",
+    "finding:recovery59-pv"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "A near-neutral pool can obscure different cellular directions",
+  "finding": "The deposited P17 nuclear pool ratio for Lrp1 was 1.005. Within state and depth support it was 0.957 in excitatory, 1.122 in astrocyte and 0.587 in inhibitory gates. Varying depth strata from 5 to 20 gave inhibitory ratios 0.761 to 0.594 at the two extremes.",
+  "limits": "The middle inhibitory comparison has weight 38 per group, with 38 and 24 UMIs on support. One pool each. It does not isolate PV neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 23
+}

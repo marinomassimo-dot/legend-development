@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-human",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "WWOX",
+    "EEG",
+    "Development"
+  ],
+  "related": [
+    "finding:recovery61-prior",
+    "finding:recovery60-state"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "The organoid series also has earlier physiological differences",
+  "finding": "At seven weeks WWOX-deficient organoids showed higher slow-band and lower gamma-band power, with 14 slices in each arm from 5 and 8 organoids across three batches each. The transcript comparison used week 15.",
+  "limits": "Neither a seizure onset time nor paired longitudinal electrophysiology and RNA. Development and sampling can account for part of the contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-34268881"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 15
+}

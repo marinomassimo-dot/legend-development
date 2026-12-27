@@ -1,0 +1,29 @@
+{
+  "id": "recovery61-opposite",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery61.md",
+  "topics": [
+    "NPTX2",
+    "NPTX1",
+    "NPTXR",
+    "Fasting"
+  ],
+  "related": [
+    "finding:recovery61-challenge",
+    "finding:recovery60-alternative"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "A nutritional challenge gives the opposite Nptx2 direction",
+  "finding": "P35 cortical Nptx2 geometric mean fell from 19.537 to 12.914 FPKM. The ratio was 0.661, 0.675 after scaling, 0.639 relative to Fos, Arc and Egr1 and 0.687 relative to four synaptic markers. Nptx1 was 1.238 and Nptxr 0.979.",
+  "limits": "Four libraries per group. Eight of seventy balanced reassignments were at least as extreme for the activity-relative contrast. Bulk cortical RNA cannot exclude changed cellular composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "gse168724-cortex-48h"
+  ],
+  "show_limits": true,
+  "pmid": "36607453",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 35
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery61-meal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery61.md",
+  "topics": [
+    "Ketones",
+    "Brain exposure",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery61-challenge",
+    "finding:recovery59-salt"
+  ],
+  "context": "Research review 61. Does the NPTX2 increase precede seizures, and do higher substrate levels imply higher energy use in the neurons that need to respond?",
+  "endpoint": "Feeding changes blood exposure to a specific ketone ester",
+  "finding": "In sixteen adults a meal reduced the peak blood D-beta-hydroxybutyrate concentration after a specific monoester from 3.3 to 2.2 mM and reduced area by 27%.",
+  "limits": "No joint creatine comparison or cerebral kinetics. Ester results cannot be mapped directly to a salt, diet or fasting.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.61",
+  "evidence_sets": [
+    "pmid-29163194"
+  ],
+  "show_limits": true,
+  "pmid": "29163194",
+  "source_blob": "3036e980878ef207aaf8d6d1e8261e362f715a38",
+  "line": 49
+}
