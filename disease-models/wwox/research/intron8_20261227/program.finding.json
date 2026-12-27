@@ -1,0 +1,32 @@
+{
+  "id": "h-rs-03-program",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "c27a45453b796bdac152d04f43fce4975982c80c",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "Replication stress",
+    "FRA16D",
+    "H-RS-03"
+  ],
+  "related": [
+    "finding:h-rs-03-local",
+    "finding:h-rs-03-mouse",
+    "finding:fra16d-region"
+  ],
+  "context": "Alternative to direct transcription and replication encounters in a long intron.",
+  "endpoint": "Replication initiation landscape versus ongoing transcription in S phase.",
+  "finding": "Prior transcription could shape origin placement so that fragility persists even without a collision during S phase.",
+  "limits": "FHIT promoter loss and acute suppression used different models and endpoints. FANCD2-dependent pausing at FRA16D does not demonstrate this mechanism in WWOX-null neural cells.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-27",
+  "evidence_sets": [
+    "fhit-34181717",
+    "fhit-31836700",
+    "fra16d-27768874"
+  ],
+  "show_limits": true,
+  "pmid": "31836700"
+}

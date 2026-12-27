@@ -1,0 +1,35 @@
+{
+  "id": "h-rs-03-local",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "c27a45453b796bdac152d04f43fce4975982c80c",
+  "line": 29,
+  "topics": [
+    "WWOX",
+    "FRA16D",
+    "Replication stress",
+    "DNA repair",
+    "H-RS-03"
+  ],
+  "related": [
+    "finding:h-rs-03-rna",
+    "finding:h-rs-03-rescue",
+    "finding:h-rs-03-program",
+    "finding:repair-neural",
+    "finding:fra16d-region"
+  ],
+  "context": "Protein loss with continued expression of distal WWOX RNA.",
+  "endpoint": "Physical intron-8 lesions at comparable S phase and protein loss.",
+  "finding": "H-RS-03. Continued transcription at a susceptible locus might add local replication-associated lesions to impaired genome protection.",
+  "limits": "No matched measurement of transcription, replication and damage in WWOX-null progenitors. AF22 is a separate line. Persistent damage without distal transcription would weaken necessity.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-27",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "steinberg-organoids-34268881",
+    "af22-sbliss-18530531"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

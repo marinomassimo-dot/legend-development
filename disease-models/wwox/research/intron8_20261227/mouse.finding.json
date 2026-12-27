@@ -1,0 +1,31 @@
+{
+  "id": "h-rs-03-mouse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c27a45453b796bdac152d04f43fce4975982c80c",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "GSE158681",
+    "H-RS-03"
+  ],
+  "related": [
+    "finding:h-rs-03-rna",
+    "finding:repair-transfer"
+  ],
+  "context": "Mouse P17 hippocampus, 2 global-null and 3 WT libraries. Conditional comparisons separate.",
+  "endpoint": "Mean TPM allocated to ENSMUST00000004756.13.",
+  "finding": "Global-null hippocampus 0.167 TPM versus WT 3.300. Residual assignment is 5.1% of the WT mean.",
+  "limits": "Transcript quantification can allocate reads from shared exons. No direct mouse junction test. Conditional tissues can contain unrecombined cells.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-27",
+  "evidence_sets": [
+    "gse158681-null-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

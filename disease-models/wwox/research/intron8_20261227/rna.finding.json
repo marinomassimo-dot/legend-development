@@ -1,0 +1,30 @@
+{
+  "id": "h-rs-03-rna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c27a45453b796bdac152d04f43fce4975982c80c",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "FRA16D",
+    "GSE156243",
+    "H-RS-03"
+  ],
+  "related": [
+    "finding:h-rs-03-mouse",
+    "finding:h-rs-03-rescue",
+    "finding:repair-foci"
+  ],
+  "context": "WiBR3 week-15 cerebral organoids. GSE156243, 4 KO and 2 retained controls.",
+  "endpoint": "Reads spanning WWOX exon 8 to 9, exact 16+16 and nested 24+24 bases.",
+  "finding": "Exon 8 to 9 RNA detected in 4/4 KO libraries. Exact 32-base counts in KO 9, 6, 12, 2 versus controls 3, 3. Exact 48-base counts 7, 3, 12, 2 versus 3, 3.",
+  "limits": "Few reads. Bulk processed RNA cannot phase exon 1, identify the contributing cells or isoform, or establish polymerase flux, retained genomic distance, or local damage.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-27",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
