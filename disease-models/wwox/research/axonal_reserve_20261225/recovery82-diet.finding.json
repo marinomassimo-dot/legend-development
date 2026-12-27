@@ -1,0 +1,28 @@
+{
+  "id": "recovery82-diet",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery82.md",
+  "topics": [
+    "Sulforaphane",
+    "Selenium",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery82-serum",
+    "finding:recovery81-selenium"
+  ],
+  "context": "Research review 82. Evaluate the Wwox two-class observation against other perturbations. Test whether a biochemical response to two compounds could be offset by altered selenium delivery.",
+  "endpoint": "Human exposure markers do not identify the active pair",
+  "finding": "In a four-week study involving 76 healthy people, selenium-enriched broccoli increased serum selenium by up to 25 percent. Four sulforaphane conjugates were measured. The study did not detect a corresponding difference in those metabolites compared with ordinary broccoli.",
+  "limits": "The dietary matrix and total serum selenium cannot establish exposure to sodium selenite, neuronal selenoprotein synthesis or the absence of an interaction in brain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.82",
+  "evidence_sets": [
+    "pmid-21732669"
+  ],
+  "show_limits": true,
+  "pmid": "21732669",
+  "source_blob": "2a6bbb8ea984f9e184ec31e3e98ee8466bc862df",
+  "line": 29
+}

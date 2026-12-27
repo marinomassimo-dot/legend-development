@@ -1,0 +1,30 @@
+{
+  "id": "recovery82-transport",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery82.md",
+  "topics": [
+    "Sulforaphane",
+    "TXNRD1",
+    "SELENOP",
+    "NADPH"
+  ],
+  "related": [
+    "finding:recovery82-diet",
+    "finding:recovery82-adduct",
+    "finding:recovery81-decision"
+  ],
+  "context": "Research review 82. Evaluate the Wwox two-class observation against other perturbations. Test whether a biochemical response to two compounds could be offset by altered selenium delivery.",
+  "endpoint": "Cellular induction and systemic delivery could act in opposing directions",
+  "finding": "A direct exposure benefit might be attenuated with carrier-mediated supply. Separate intact carrier, selenium incorporation, active GPX and thioredoxin reductase, and late inhibition under equivalent recruitment.",
+  "limits": "Selenium source and route matter. A decline only under carrier-dependent conditions would argue against extrapolating a direct cell exposure experiment to oral coadministration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.82",
+  "evidence_sets": [
+    "pmid-39419192"
+  ],
+  "show_limits": true,
+  "pmid": "39419192",
+  "source_blob": "2a6bbb8ea984f9e184ec31e3e98ee8466bc862df",
+  "line": 31
+}

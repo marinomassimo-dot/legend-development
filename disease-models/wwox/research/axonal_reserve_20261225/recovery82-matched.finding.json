@@ -1,0 +1,29 @@
+{
+  "id": "recovery82-matched",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery82.md",
+  "topics": [
+    "TXNRD1",
+    "GPX1",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery81-others",
+    "finding:recovery81-pv"
+  ],
+  "context": "Research review 82. Evaluate the Wwox two-class observation against other perturbations. Test whether a biochemical response to two compounds could be offset by altered selenium delivery.",
+  "endpoint": "The stronger class contrast is in Txnrd1",
+  "finding": "Restricting to 35 shared mice from eight litters with overlap mass 51 per class, Txnrd1 guide to control was 0.974 in predicted subclass 052 and 0.481 in other inhibitory profiles. The quotient was 2.024. Litter resampling gave a central 95 percent range of 1.394 to 3.130.",
+  "limits": "For Gpx1 the quotient was 0.625 with a range of 0.282 to 1.069. Uncertainty includes no class contrast for Gpx1. Only 19,989 of 20,000 draws were finite and positive for that comparison. These are exploratory resampling ranges.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.82",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "2a6bbb8ea984f9e184ec31e3e98ee8466bc862df",
+  "line": 11
+}

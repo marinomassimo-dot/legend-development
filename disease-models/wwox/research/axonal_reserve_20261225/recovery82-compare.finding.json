@@ -1,0 +1,27 @@
+{
+  "id": "recovery82-compare",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery82.md",
+  "topics": [
+    "TXNRD1",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery82-matched"
+  ],
+  "context": "Research review 82. Evaluate the Wwox two-class observation against other perturbations. Test whether a biochemical response to two compounds could be offset by altered selenium delivery.",
+  "endpoint": "Other target contrasts show the class separation is unusual",
+  "finding": "The Txnrd1 contrast between the two classes was at least as large for 3 of 1,281 other targets with similar support. The ratio of Txnrd1 to Gpx1 contrasts was 3.237 for Wwox, matched or exceeded by 7 of 1,281. With weighted counts it was 2.673 and with detection rates 2.231.",
+  "limits": "These are counts among other genetic targets with shared controls. They are neither independent replicates nor calibrated null probabilities. The two genes were selected after viewing the screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.82",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "2a6bbb8ea984f9e184ec31e3e98ee8466bc862df",
+  "line": 13
+}

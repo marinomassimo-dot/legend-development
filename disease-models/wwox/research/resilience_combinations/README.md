@@ -520,3 +520,9 @@ Retain the reduced vitamin comparison. An increase in uptake alone cannot justif
 [Which interneurons carry the apparent reductase shift?](../axonal_reserve_20261225/recovery81.md) · [Mechanism](2026-12-27.81.json) · [Delivery](delivery/2026-12-27.81.json)
 
 Add sulforaphane plus sodium selenite as a held mechanistic test. The subgroup contrast changes the experiment. It does not support a universal selenium limitation.
+
+## 2026-12-27T05:56:23Z · Cycle 82
+
+[Does the redox split survive a comparison within the same animals?](../axonal_reserve_20261225/recovery82.md) · [Mechanism](2026-12-27.82.json) · [Delivery](delivery/2026-12-27.82.json)
+
+Keep sulforaphane plus selenite on hold with a weaker transfer rationale. Prioritize a class-resolved reductase comparison over an assumption of general GPX1 deficiency.

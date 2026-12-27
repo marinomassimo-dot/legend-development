@@ -1,0 +1,28 @@
+{
+  "id": "recovery82-load",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery82.md",
+  "topics": [
+    "SST",
+    "PVALB",
+    "Chloride",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery82-matched"
+  ],
+  "context": "Research review 82. Evaluate the Wwox two-class observation against other perturbations. Test whether a biochemical response to two compounds could be offset by altered selenium delivery.",
+  "endpoint": "Inhibitory subtypes can face different ionic work",
+  "finding": "During epileptiform activity an intracellular chloride reporter showed opposing median shifts in SST and PV interneurons.",
+  "limits": "Figure 6B–C. Distinct from postsynaptic chloride in a principal cell. It motivates matching ionic burden alongside firing. There is no paired reductase assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.82",
+  "evidence_sets": [
+    "pmid-37034992"
+  ],
+  "show_limits": true,
+  "pmid": "37034992",
+  "source_blob": "2a6bbb8ea984f9e184ec31e3e98ee8466bc862df",
+  "line": 19
+}

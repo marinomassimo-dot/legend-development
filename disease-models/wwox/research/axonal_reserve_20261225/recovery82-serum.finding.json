@@ -1,0 +1,28 @@
+{
+  "id": "recovery82-serum",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery82.md",
+  "topics": [
+    "Sulforaphane",
+    "SELENOP",
+    "Selenium"
+  ],
+  "related": [
+    "finding:recovery81-pair",
+    "finding:recovery81-decision"
+  ],
+  "context": "Research review 82. Evaluate the Wwox two-class observation against other perturbations. Test whether a biochemical response to two compounds could be offset by altered selenium delivery.",
+  "endpoint": "Sulforaphane can lower the circulating selenium carrier",
+  "finding": "In cultured hepatocytes sulforaphane increased lysosomal degradation of selenoprotein P. Mouse injection lowered serum carrier levels. The cellular effect persisted with NRF2 suppression.",
+  "limits": "Systemic exposure in mice and hepatocyte models. A fall in this carrier does not itself quantify brain delivery or oral effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.82",
+  "evidence_sets": [
+    "pmid-37857700"
+  ],
+  "show_limits": true,
+  "pmid": "37857700",
+  "source_blob": "2a6bbb8ea984f9e184ec31e3e98ee8466bc862df",
+  "line": 23
+}
