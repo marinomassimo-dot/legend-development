@@ -1,0 +1,31 @@
+{
+  "id": "par-discordance",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "preserved.md",
+  "line": 86,
+  "topics": [
+    "SLC1A1",
+    "SLC16A7",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-screen",
+    "finding:par-substrates"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Transfer across populations",
+  "finding": "The bulk pair contrast weakened against other carriers. Postnatal hippocampal mosaic guide ratios were 1.100 and 1.263.",
+  "limits": "Guide capture does not certify protein loss. Compare shared environment with uniform deficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-maturation",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "preserved.md",
+  "line": 80,
+  "topics": [
+    "MAG",
+    "MYRF",
+    "OLIG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-node",
+    "finding:par-motor"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Sensitivity to lineage state",
+  "finding": "MAG shifted from 0.549 to 1.249 in deletion oligodendroglial nuclei after adding maturation indicators.",
+  "limits": "Overlap weight fell from 83 to 44. Selection can remove a mediator or select survivors. One pool per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

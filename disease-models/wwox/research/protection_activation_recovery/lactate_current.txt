@@ -1,0 +1,7 @@
+Fig5D complete cells 2.186651 0.766407 1.602598
+D below L in all paired cells 11 11
+T above D 9 10
+ratio WT KO means, difference, omission range, absolute permutation tail, assignments, fraction 1.471922 1.124301 0.347621 0.134426 0.632421 37938.0 92378.0 0.410682
+log2 WT KO means, difference, omission range, absolute permutation tail, assignments, fraction 0.444381 -0.179085 0.623466 0.463199 0.852547 11373.0 92378.0 0.123114
+rank WT KO means, difference, omission range, absolute permutation tail, assignments, fraction 12.222222 8.0 4.222222 3.444444 5.444444 10416.0 92378.0 0.112754
+medians 1.2449133383571966 1.057464214147711

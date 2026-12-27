@@ -1,0 +1,28 @@
+{
+  "id": "par-sink",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 25,
+  "topics": [
+    "ADK",
+    "ADORA1",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-clocks",
+    "finding:par-adk"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Time to recovery after a burst",
+  "finding": "ADK overexpression, control and reduction yielded about 75, 120 and 240 seconds of field depression.",
+  "limits": "Sensor metabolites and cell composition limit assignment. Compare ligand disappearance after matched input.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-22997174"
+  ],
+  "show_limits": true,
+  "pmid": "22997174",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

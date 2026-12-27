@@ -1,0 +1,67 @@
+id	question	assessment	mechanism_rank	delivery_rank	tier	discriminator	delivery
+nam-pyruvate	Energy versus signal	Stable	1	9	C	Keep as a first comparison only for delayed energy recovery. If energy returns before recruitment, resolve A1 dependence first.	Uncertain input
+nac-sfn	GSH capacity	Stable	1	3	B	Retain as a capacity comparison. The tissue GCLM signal failed to identify a selective deficit in matched excitatory nuclei.	Indirect CNS
+creatine-pyruvate	Phosphagen reserve	Stable	3	9	C	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Uncertain input
+b2-ubiquinol	Membrane protection	Stable	3	3	B	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Indirect CNS
+pyruvate-nac	Substrate access	Stable	3	9	C	Test both substrate routes separately. The apparent joint loss did not exceed expectation and did not transfer to mosaic hippocampus.	Uncertain input
+nam-creatine	Phosphagen reserve	Stable	6	1	A	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Separate CNS
+creatine-coq	Membrane protection	Stable	6	3	B	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Indirect CNS
+b2-naca	Substrate access	Stable	6	16	D	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Restricted
+nac-probenecid	Substrate access	Stable	6	3	B	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Joint CSF
+ascorbate-tocopherol	Membrane protection	Stable	6	1	A	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Joint CSF
+omaveloxolone-aebsf	NADPH allocation	Stable	6	16	D	Separate antioxidant gain from reduced workload and verify timed inhibition.	Probe
+pyruvate-dca	Oxidation versus entry	Stable	6	16	D	Check entry, matrix use and CoA before assigning a cofactor or pyruvate oxidation defect.	Restricted
+nac-creatine	Substrate access	Stable	13	3	B	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Separate CNS
+nr-pyruvate	Energy versus signal	Stable	13	16	D	Verify persistent local energy loss before assigning a recruitment delay to fuel availability.	Uncertain input
+nr-creatine	Phosphagen reserve	Stable	13	9	C	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Indirect CNS
+alcar-creatine	Phosphagen reserve	Stable	13	9	C	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Indirect CNS
+pyruvate-sfn	Substrate access	Stable	13	16	D	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Uncertain input
+thiamine-pyruvate	Oxidation versus entry	Stable	13	16	D	Check entry, matrix use and CoA before assigning a cofactor or pyruvate oxidation defect.	Uncertain input
+bhb-creatine	Ketone use	Stable	13	3	B	Trace ketone carbon beyond uptake. Free matrix CoA and PCr refill are distinct prerequisites.	Separate CNS
+nam-pyruvate-coq	Energy versus signal	Stable	20	16	D	Verify persistent local energy loss before assigning a recruitment delay to fuel availability.	Uncertain input
+b2-ubiquinol-creatine	Membrane protection	Stable	20	16	D	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Indirect CNS
+creatine-pyruvate-nac	Substrate access	Stable	20	16	D	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Uncertain input
+lactate-pyruvate	Monocarboxylate dependence	Weakened	23	16	D	Shared uptake remains a constraint and the genotype comparison does not establish a KATP advantage.	Uncertain input
+nam-nac	Substrate access	Stable	23	9	C	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Separate CNS
+pyruvate-ag1	NADPH allocation	Stable	23	16	D	Separate antioxidant gain from reduced workload and verify timed inhibition.	Probe
+nam-my9b	NADPH allocation	Stable	23	16	D	Separate antioxidant gain from reduced workload and verify timed inhibition.	Probe
+pyruvate-az67	NADPH allocation	Stable	23	16	D	Separate antioxidant gain from reduced workload and verify timed inhibition.	Probe
+pyruvate-s1qel	Oxidation versus entry	Stable	23	16	D	Check entry, matrix use and CoA before assigning a cofactor or pyruvate oxidation defect.	Probe
+creatine-lactate	Monocarboxylate dependence	Stable	23	16	D	Measure shared entry and distinguish a current shift from a gain in usable work.	Uncertain input
+ag1-gsk2795039	NADPH allocation	Stable	23	16	D	Separate antioxidant gain from reduced workload and verify timed inhibition.	Probe
+tic-nac	Substrate access	Stable	23	16	D	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Probe
+sfn-creatine	GSH capacity	Stable	23	16	D	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Indirect CNS
+nac-ascorbate	Substrate access	Stable	23	9	C	Verify surface transport and independent deficits. Joint RNA detection fits marginal changes.	Separate CNS
+gln-pyruvate	Glutamine supply	Stable	23	16	D	Require direct spike arrival with fading GABA output. An upstream recruitment delay defeats the premise.	Uncertain input
+creatine-lactate-pyruvate	Monocarboxylate dependence	Weakened	35	16	D	The two fuels still share an entry risk. Demonstrate a third-component increment after matching reserve.	Uncertain input
+c7-bhb	Ketone use	Weakened	35	16	D	Extra carbon may leave free matrix CoA limiting at two steps. The rationale for automatic complementarity weakens.	Indirect CNS
+b2-ascorbate	Membrane protection	Stable			H	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Indirect CNS
+b2-coq	Membrane protection	Stable			H	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Indirect CNS
+b2-idebenone	Membrane protection	Stable			H	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Restricted
+b2-vatiquinone	Membrane protection	Stable			H	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Restricted
+nac-ceftriaxone	Extracellular environment	Stable			H	Distinguish extracellular purine persistence from glutamate clearance, matrix remodeling or injury.	Restricted
+thiamine-biotin	Oxidation versus entry	Stable			H	Check entry, matrix use and CoA before assigning a cofactor or pyruvate oxidation defect.	Indirect CNS
+nadph-nac	NADPH allocation	Stable			H	Separate antioxidant gain from reduced workload and verify timed inhibition.	Probe
+nam-sfn	GSH capacity	Stable			H	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Indirect CNS
+nam-pyruvate-sfn	Energy versus signal	Stable			H	Verify persistent local energy loss before assigning a recruitment delay to fuel availability.	Uncertain input
+pyruvate-nb4746	Oxidation versus entry	Stable			H	Check entry, matrix use and CoA before assigning a cofactor or pyruvate oxidation defect.	Restricted
+aut00206-pyruvate	Inhibitory timing	Stable			H	Test direct versus recruited spikes and in-window inhibition before combining.	Restricted
+aut00206-creatine	Inhibitory timing	Stable			H	Test direct versus recruited spikes and in-window inhibition before combining.	Restricted
+aut00206-pyruvate-creatine	Inhibitory timing	Stable			H	Test direct versus recruited spikes and in-window inhibition before combining.	Restricted
+perampanel-ubiquinol	Inhibitory timing	Stable			H	Test direct versus recruited spikes and in-window inhibition before combining.	Separate CNS
+ov350-creatine	Inhibitory timing	Stable			H	Test direct versus recruited spikes and in-window inhibition before combining.	Restricted
+nac-sfn-creatine	GSH capacity	Stable			H	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Indirect CNS
+selenite-nac	GSH capacity	Stable			H	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Indirect CNS
+selenite-tocopherol	Membrane protection	Stable			H	Test myelinated axon integrity and conduction over time. Changes in maturity could mimic protection.	Indirect CNS
+nac-sb3ct	Extracellular environment	Stable			H	Distinguish extracellular purine persistence from glutamate clearance, matrix remodeling or injury.	Probe
+gln-creatine	Glutamine supply	Stable			H	Require direct spike arrival with fading GABA output. An upstream recruitment delay defeats the premise.	Separate CNS
+gln-perampanel	Glutamine supply	Stable			H	Require direct spike arrival with fading GABA output. An upstream recruitment delay defeats the premise.	Separate CNS
+creatine-ala	Phosphagen reserve	Stable			H	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Uncertain input
+nv354-creatine	Phosphagen reserve	Stable			H	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Probe
+tatbck-creatine	Phosphagen reserve	Stable			H	Separate latency scatter from depletion. Require refill and useful second responses at matched work.	Probe
+ggc-sfn	GSH capacity	Stable			H	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Probe
+nac-dmf	GSH capacity	Stable			H	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Probe
+sfn-selenite	GSH capacity	Stable			H	A selective GCLM deficit failed to transfer. Separate precursor entry, GSH formation and recycling.	Probe
+nac-jnj54175446	Extracellular environment	Stable			H	Distinguish extracellular purine persistence from glutamate clearance, matrix remodeling or injury.	Probe
+bbp671-bhb	New diagnostic comparison	New			H	Hold until a matrix CoASH deficit limits oxidation.	Restricted
+retigabine-bhb	New diagnostic comparison	New			H	Hold for possible occlusion or suppression of recruitment.	Restricted

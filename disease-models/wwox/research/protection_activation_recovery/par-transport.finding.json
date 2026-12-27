@@ -1,0 +1,31 @@
+{
+  "id": "par-transport",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 27,
+  "topics": [
+    "SLC29A1",
+    "SLC29A2",
+    "NT5E",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-sink",
+    "finding:par-ent"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Direction of transport",
+  "finding": "ENT transport can support uptake or activity-related efflux. An early reduction could coexist with prolonged clearance.",
+  "limits": "Resolve early production and late clearance separately with AMP versus adenosine and subtype controls.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-36996110",
+    "pmid-21395582",
+    "pmid-23713028"
+  ],
+  "show_limits": true,
+  "pmid": "36996110",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-freecoa",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 43,
+  "topics": [
+    "OXCT1",
+    "ACAT1",
+    "OGDH",
+    "CoA"
+  ],
+  "related": [
+    "finding:par-succinyl",
+    "finding:par-c7-carbon"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "CoA use before and after ketone activation",
+  "finding": "Free CoA is required at alpha-ketoglutarate dehydrogenase and thiolase. Combined respiration can rise without identifying the carbon source.",
+  "limits": "Mixed brain mitochondria. Verify both intermediates and carbon flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-40244822"
+  ],
+  "show_limits": true,
+  "pmid": "40244822",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

@@ -598,3 +598,9 @@ Retain two first mechanistic questions and distinguish the delivery leaders. Use
 [Direct output versus recruitment, and ketone use](../protection_activation_recovery/branch.md) · [Mechanism](2026-12-27.94.json) · [Delivery](delivery/2026-12-27.94.json)
 
 Keep nicotinamide plus pyruvate conditional on energy loss and the three AUT00206 comparisons on hold. Retain D-BHB plus creatine where ketone oxidation is established. Add triheptanoin (prescription drug for LC-FAOD) plus D-BHB at the last exploratory tie. Check competition and neuronal carbon use separately.
+
+### Cycle 95 · 2026-12-27 19:41:01 UTC
+
+[Timing and functional preservation](../protection_activation_recovery/preserved.md) · [Mechanism](2026-12-27.95.json)
+
+Reassessed all 64 previous combinations against circuit availability, timing and reserve. The two dual-monocarboxylate mixtures and triheptanoin plus D-BHB lose mechanistic confidence within existing ties. BBP-671 (investigational drug) and retigabine (former antiseizure drug), each with D-BHB, enter on hold.

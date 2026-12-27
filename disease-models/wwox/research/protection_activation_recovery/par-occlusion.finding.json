@@ -1,0 +1,30 @@
+{
+  "id": "par-occlusion",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 37,
+  "topics": [
+    "MPC1",
+    "KCNQ2",
+    "KCNQ3",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-kv7",
+    "finding:par-permutation"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Fuel and current occlusion",
+  "finding": "Retigabine followed by beta-hydroxybutyrate gave no clear incremental firing suppression in an Mpc1 deletion study.",
+  "limits": "Floor effects and reduced inhibitory recruitment remain possible. No additive recovery result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-35188099",
+    "pmid-35691372"
+  ],
+  "show_limits": true,
+  "pmid": "35188099",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

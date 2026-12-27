@@ -1,0 +1,31 @@
+{
+  "id": "par-screen",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "preserved.md",
+  "line": 78,
+  "topics": [
+    "WWOX",
+    "SCAR12",
+    "MAG",
+    "MPC2",
+    "GCLM"
+  ],
+  "related": [
+    "finding:par-layers",
+    "finding:par-maturation"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Cross-model RNA sensitivity",
+  "finding": "Only MAG cleared six descriptive region and reference checks among 75 readouts at the 0.8 threshold. At 0.82 none did.",
+  "limits": "Adult P47T and juvenile deletion cohorts differ in age, preparation and background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-substrates",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "preserved.md",
+  "line": 84,
+  "topics": [
+    "SLC1A1",
+    "SLC16A7",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-entry",
+    "finding:par-discordance"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Joint substrate transporter detection",
+  "finding": "Joint detection fell from 35.03% to 24.30% in matched excitatory nuclei, close to expected overlap from marginal detection.",
+  "limits": "One pool per group. No excess joint dropout or proof of a coupled uptake deficit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

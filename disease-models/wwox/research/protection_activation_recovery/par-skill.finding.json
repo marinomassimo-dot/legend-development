@@ -1,0 +1,28 @@
+{
+  "id": "par-skill",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 57,
+  "topics": [
+    "WWOX",
+    "SCAR12",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-motor",
+    "finding:par-drive"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Residual trial improvement",
+  "finding": "P47T mice improved across trials despite lower performance and Purkinje loss.",
+  "limits": "Practice, engagement and recovery are confounded. Seizure recordings cannot be assigned to each trial.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

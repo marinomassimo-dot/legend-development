@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 95 · 2026-12-27 19:41:01 UTC
+
+[Timing and functional preservation](../../protection_activation_recovery/preserved.md) · [Paired review](2026-12-27.95.json)
+
+Retain prior exposure tiers. Central substrate presence does not establish neuronal carbon use or free matrix CoA. Both new comparisons remain on hold.
+
 ### Cycle 94 · 2026-12-27 17:31:36 UTC
 
 [Exposure and recruitment](../../protection_activation_recovery/branch.md) · [Paired review](2026-12-27.94.json)

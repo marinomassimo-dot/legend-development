@@ -1,0 +1,29 @@
+{
+  "id": "par-neurabin",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 29,
+  "topics": [
+    "PPP1R9A",
+    "ADORA1",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-drive",
+    "finding:par-sink"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Protective gain versus release of inhibition",
+  "finding": "Disrupting neurabin coupling amplified protective A1 signaling in a seizure model.",
+  "limits": "No evidence of shortened physiological depression or benefit from the inverse perturbation in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-35674133",
+    "pmid-15837119"
+  ],
+  "show_limits": true,
+  "pmid": "35674133",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

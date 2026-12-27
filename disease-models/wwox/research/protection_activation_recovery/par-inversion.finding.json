@@ -1,0 +1,32 @@
+{
+  "id": "par-inversion",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "preserved.md",
+  "line": 88,
+  "topics": [
+    "MPC1",
+    "MPC2",
+    "GCLM",
+    "GCLC"
+  ],
+  "related": [
+    "finding:par-screen",
+    "finding:par-substrates"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Subunit specificity",
+  "finding": "Bulk MPC2 relative to MPC1 fell. Matched excitatory nuclei instead showed MPC2 near control and lower MPC1. Selective GCLM loss also failed to transfer.",
+  "limits": "Cell composition, nuclear sampling and actual complex function remain open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse158684",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-pank",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 47,
+  "topics": [
+    "PANK2",
+    "CoA",
+    "OXCT1"
+  ],
+  "related": [
+    "finding:par-matrix",
+    "finding:par-freecoa"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Central exposure versus functional use",
+  "finding": "BBP-671 increased brain CoA in a PANK model. Test an added ketone only with verified matrix limitation.",
+  "limits": "Adult CSF presence and peripheral response cannot verify neuronal free CoA or benefit in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-37875310",
+    "pmid-36316571",
+    "pmid-33200489"
+  ],
+  "show_limits": true,
+  "pmid": "37875310",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

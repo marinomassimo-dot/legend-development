@@ -1,0 +1,30 @@
+{
+  "id": "par-drive",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 11,
+  "topics": [
+    "ADORA1",
+    "PVALB",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-clocks",
+    "finding:par-input"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Excitation of inhibitory neurons",
+  "finding": "Adenosine reduced input to cortical interneurons. A1 blockade improved input reliability in another circuit but failed under hypoxia.",
+  "limits": "Measure actual PV recruitment and direct output. Neither PV selectivity nor a WWOX rescue follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-27522071",
+    "pmid-9120580",
+    "pmid-15837119"
+  ],
+  "show_limits": true,
+  "pmid": "27522071",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

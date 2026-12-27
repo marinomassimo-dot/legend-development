@@ -1,0 +1,29 @@
+{
+  "id": "par-layers",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 53,
+  "topics": [
+    "WWOX",
+    "SCAR12",
+    "WOREE"
+  ],
+  "related": [
+    "finding:par-skill",
+    "finding:par-motor"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Developmental organization versus firing",
+  "finding": "Some cortical markers were retained despite sparse early G372R signal. Hyperactivity occurs in both phenotypes.",
+  "limits": "Small related lines, ages and activity assays differ. No longitudinal disease contrast or cerebellar inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-34268881",
+    "pmid-42397075"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

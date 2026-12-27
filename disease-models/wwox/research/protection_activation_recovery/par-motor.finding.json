@@ -1,0 +1,28 @@
+{
+  "id": "par-motor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 59,
+  "topics": [
+    "WWOX",
+    "SCAR12",
+    "Conduction"
+  ],
+  "related": [
+    "finding:par-clocks",
+    "finding:par-skill"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Amplitude and latency in a null series",
+  "finding": "Heterozygotes showed motor response amplitude near WT with longer latency. Null mice lost amplitude as well.",
+  "limits": "Peripheral contributions remain. Heterozygotes cannot substitute for SCAR12.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-32000863"
+  ],
+  "show_limits": true,
+  "pmid": "32000863",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-clocks",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "preserved.md",
+  "line": 9,
+  "topics": [
+    "ADORA1",
+    "ATP",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-direct-drive",
+    "finding:par-persistence"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and functional preservation.",
+  "endpoint": "Conduction versus synaptic and energy recovery",
+  "finding": "In hippocampal slices depression persisted another 6.4 minutes after the volley returned. A1 blockade accelerated recovery.",
+  "limits": "Electrical recovery can precede ATP recovery. The proposed ligand lag beyond local ATP has not been measured here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.7",
+  "evidence_sets": [
+    "pmid-22864185",
+    "pmid-40339120"
+  ],
+  "show_limits": true,
+  "pmid": "22864185",
+  "source_blob": "1640534400518ffb75de575589f994c81d799c1d"
+}
