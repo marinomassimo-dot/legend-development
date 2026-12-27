@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 60 · 2026-12-27 00:13:24 UTC
+
+[Galeno order](2026-12-27.60.json) · [Mechanism order](../2026-12-27.60.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery60.md)
+
+Keep both nicotinamide comparisons. Separate wake state and timing after a seizure from energy replenishment.
+
 ### Cycle 59 · 2026-12-27 00:04:31 UTC
 
 [Galeno order](2026-12-27.59.json) · [Mechanism order](../2026-12-27.59.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery59.md)

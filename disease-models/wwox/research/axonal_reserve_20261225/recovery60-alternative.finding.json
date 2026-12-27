@@ -1,0 +1,32 @@
+{
+  "id": "recovery60-alternative",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery60.md",
+  "topics": [
+    "WWOX",
+    "NPTX2",
+    "Seizures",
+    "Sleep"
+  ],
+  "related": [
+    "finding:recovery60-seizures",
+    "finding:recovery59-reference",
+    "finding:recovery59-nuclear"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "The earlier specificity argument weakens",
+  "finding": "The P47T hippocampal relative value of 3.70 lies within the descriptive range of external follow-up contrasts. The characteristic direction is therefore reproducible without Wwox loss.",
+  "limits": "This cannot estimate how much of a particular Wwox result comes from seizures, sleep or genotype. A common response can still be protective, harmful or ineffective.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "gse215425-p47t-regions",
+    "gse241219-ca1-time",
+    "gse319769-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 37
+}

@@ -388,3 +388,9 @@ Do not infer a general glutamate shortage or excess from tissue RNA. The first w
 [Where the excess pentraxin reaches the circuit](../axonal_reserve_20261225/recovery59.md) · [Mechanism](2026-12-27.59.json) · [Delivery](delivery/2026-12-27.59.json)
 
 The most informative observation would localise NPTX2 on identified targets after a measured input. Increased transcription is supported in more than one disease model, while intervention studies disagree on seizure direction. The two energy comparisons retain different mechanism and delivery priorities. Preserve the first response before claiming recovery.
+
+## 2026-12-27T00:13:24Z · Cycle 60
+
+[Separating state history from recovery after an input](../axonal_reserve_20261225/recovery60.md) · [Mechanism](2026-12-27.60.json) · [Delivery](delivery/2026-12-27.60.json)
+
+Weaken the claim of specificity of the delayed pentraxin signal. Retain both comparisons with state and actual work reported. A change in the sleep distribution is itself an outcome, to be interpreted separately from restoration at equal load.

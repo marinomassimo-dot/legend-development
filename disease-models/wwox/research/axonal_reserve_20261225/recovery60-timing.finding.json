@@ -1,0 +1,28 @@
+{
+  "id": "recovery60-timing",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery60.md",
+  "topics": [
+    "NPTX2",
+    "NPTXR",
+    "Sleep"
+  ],
+  "related": [
+    "finding:recovery60-wake",
+    "finding:recovery59-location"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "A delayed relative rise need not mean increased receptor capture",
+  "finding": "Arc was 9.528 times clock baseline at the end of deprivation but 0.722 six hours later. Nptx2 remained higher at both times and was 1.038 at the corresponding phase one day after the end.",
+  "limits": "The denominator itself moves. These are ratios reconstructed from processed log expression. Different animals supply different times.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-31776259"
+  ],
+  "show_limits": true,
+  "pmid": "31776259",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 13
+}

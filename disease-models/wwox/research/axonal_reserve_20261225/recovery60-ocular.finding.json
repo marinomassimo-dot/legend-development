@@ -1,0 +1,28 @@
+{
+  "id": "recovery60-ocular",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery60.md",
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Vision"
+  ],
+  "related": [
+    "finding:recovery60-phosphate",
+    "finding:recovery60-tracer"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Visual function is an endpoint in a different compartment",
+  "finding": "A post hoc analysis in 21 versus 11 eyes reported an odds ratio of 3.73 for improved visual locations.",
+  "limits": "The same trial contributes the earlier ocular evidence. Multiple locations are nested within eyes. No proof of joint exposure or acute neuronal recovery in the developing brain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-42517851"
+  ],
+  "show_limits": true,
+  "pmid": "42517851",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 51
+}

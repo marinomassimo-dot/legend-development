@@ -1,0 +1,29 @@
+{
+  "id": "recovery60-parallel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery60.md",
+  "topics": [
+    "PLAT",
+    "SLC7A11",
+    "ATP1A2",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:recovery58-fork",
+    "finding:recovery60-wake"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "The entire astrocyte pattern is not reproduced",
+  "finding": "Six hours into recovery from wake extension, bulk Slc7a11 was 0.826, Atp1a2 1.095, Slc1a2 1.026, Hapln1 0.863 and Plat 0.921.",
+  "limits": "Bulk adult cortex cannot exclude glial changes in the young Wwox hippocampus. This is a counterexample to assuming that all accompanying transcripts move as a unit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-31776259"
+  ],
+  "show_limits": true,
+  "pmid": "31776259",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 39
+}

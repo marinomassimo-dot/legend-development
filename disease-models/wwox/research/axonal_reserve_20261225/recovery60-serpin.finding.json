@@ -1,0 +1,28 @@
+{
+  "id": "recovery60-serpin",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery60.md",
+  "topics": [
+    "SERPINI1",
+    "PLAT",
+    "Plasmin"
+  ],
+  "related": [
+    "finding:recovery60-dose",
+    "finding:recovery59-origin"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Neuroserpin can help without tPA",
+  "finding": "Neuroserpin raised survival from 44.9% to 82.3% in tPA-deficient neurons after energy deprivation. It also opposed plasmin injury in a separate contrast.",
+  "limits": "The result rules out a universal requirement for blocking tPA for that endpoint. It does not show why the neuronal Wwox Serpini1 RNA signal is lower.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-20864675"
+  ],
+  "show_limits": true,
+  "pmid": "20864675",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 29
+}

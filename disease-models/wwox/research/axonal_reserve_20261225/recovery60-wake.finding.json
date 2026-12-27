@@ -1,0 +1,30 @@
+{
+  "id": "recovery60-wake",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery60.md",
+  "topics": [
+    "NPTX2",
+    "Sleep",
+    "ARC",
+    "FOS",
+    "EGR1"
+  ],
+  "related": [
+    "finding:recovery59-reference",
+    "finding:recovery59-time"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Induction and subsequent recovery give different signs",
+  "finding": "In adult male mouse cortex Nptx2 was 1.958 times the baseline-day value at the same clock phase after six hours of wake extension. Six hours into recovery it was 2.646. Relative to the geometric mean of Fos, Arc and Egr1, the contrast switched from 0.362 to 2.509.",
+  "limits": "Three challenged versus five baseline libraries per contrast. Cross-sectional groups, no concurrent undisturbed day controls. Sleep, handling, circadian phase and time since activity remain entangled.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-31776259"
+  ],
+  "show_limits": true,
+  "pmid": "31776259",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 11
+}

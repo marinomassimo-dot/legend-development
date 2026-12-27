@@ -1,0 +1,29 @@
+{
+  "id": "recovery60-uptake",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery60.md",
+  "topics": [
+    "LRP1",
+    "PLAT",
+    "Glutamate",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery59-traffic",
+    "finding:recovery58-plat"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Cell-associated activator and freely available activator can diverge",
+  "finding": "Astrocytic LRP1 silencing reduced tracer uptake by 66.2%. At one hour 59% of label remained intracellular, 26.7% was recycled and 14.3% degraded. With secondary uptake blocked, glutamate reduced return to medium by 91.2%.",
+  "limits": "Same culture study as the prior abstract, now checked at panel level. Tracer handling is distinct from endogenous free enzyme concentration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-22496564"
+  ],
+  "show_limits": true,
+  "pmid": "22496564",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 23
+}

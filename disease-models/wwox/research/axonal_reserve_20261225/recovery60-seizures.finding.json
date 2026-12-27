@@ -1,0 +1,29 @@
+{
+  "id": "recovery60-seizures",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery60.md",
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery60-wake",
+    "finding:recovery59-reference"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Two acquired seizure models also dissociate the transcripts",
+  "finding": "In pilocarpine CA1 the Nptx2 ratios were 34.82, 9.39 and 2.09 at 12, 36 and 72 hours. Relative to Fos, Arc and Egr1 they were 4.33, 6.63 and 4.31. In a separate kainate hippocampal series the corresponding relative values were 3.78, 3.13 and 3.54 on days 3, 7 and 14.",
+  "limits": "Three versus three CA1 libraries and six versus six hippocampal libraries per time. Different injuries, regions and reference pools. These are external controls, not WWOX replications.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "gse241219-ca1-time",
+    "gse319769-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "38092829",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 35
+}

@@ -1,0 +1,27 @@
+{
+  "id": "recovery60-tracer",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery60.md",
+  "topics": [
+    "Nicotinamide",
+    "NAD+",
+    "Brain exposure"
+  ],
+  "related": [
+    "finding:recovery60-state"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Brain radioactivity cannot resolve the active intracellular pool",
+  "finding": "Labelled nicotinamide gave a cortex to plasma activity ratio near five at 30 minutes versus 1.9 for nicotinic acid.",
+  "limits": "The experimental tracer signal cannot separate intact parent, downstream metabolites and incorporation into cerebral NAD.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-1837697"
+  ],
+  "show_limits": true,
+  "pmid": "1837697",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 43
+}

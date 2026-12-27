@@ -1,0 +1,28 @@
+{
+  "id": "recovery60-arousal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery60.md",
+  "topics": [
+    "Nicotinamide",
+    "Sleep",
+    "EEG"
+  ],
+  "related": [
+    "finding:recovery60-state",
+    "finding:recovery60-tracer"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "Sleep amount can miss a state change",
+  "finding": "In the mouse comparison nicotinamide did not reproduce the NREM extension seen with nicotinic acid. High exposure reduced movement and slow wave power.",
+  "limits": "No paired measure of restored neuronal NAD or tolerance of a second stimulus in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-31745228"
+  ],
+  "show_limits": true,
+  "pmid": "31745228",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 45
+}

@@ -1,0 +1,32 @@
+{
+  "id": "recovery60-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery60.md",
+  "topics": [
+    "WWOX",
+    "NPTX2",
+    "Sleep",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:recovery60-pressure",
+    "finding:recovery60-phosphate",
+    "finding:recovery60-alternative",
+    "finding:recovery60-arousal"
+  ],
+  "context": "Research review 60. Can sleep history or a recent seizure reproduce a high NPTX2 signal relative to immediate early genes and bias the comparison of energy combinations?",
+  "endpoint": "A state effect could mimic better energy recovery",
+  "finding": "If second responses improve only when spontaneous state occupancy shifts, a state effect can explain the pooled gain. If the gain persists at matched electrographic state, initial response and work, test whether energy recovery precedes it.",
+  "limits": "Conditioning on a state that treatment changes can hide a meaningful total effect. Show both contrasts and avoid claiming metabolic mediation from a conditional result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.60",
+  "evidence_sets": [
+    "pmid-28397310"
+  ],
+  "show_limits": true,
+  "pmid": "28397310",
+  "source_blob": "761e218a9fd9f0db5cd0a64834638a6210cccf9d",
+  "line": 53
+}
