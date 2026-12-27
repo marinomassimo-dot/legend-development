@@ -1,0 +1,31 @@
+{
+  "id": "h-rs-03-rescue",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "c27a45453b796bdac152d04f43fce4975982c80c",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "DNA repair",
+    "Radial glia",
+    "H-RS-03"
+  ],
+  "related": [
+    "finding:repair-foci",
+    "finding:h-rs-03-rna",
+    "finding:h-rs-03-local"
+  ],
+  "context": "Steinberg Fig. 3E–F. Separate locus add-back at week six, distal RNA at week 15 in different samples.",
+  "endpoint": "Does the endogenous edit alone account for global focus counts?",
+  "finding": "Lower damage signaling after WWOX add-back despite retention of the exon 1 edit supports a protein-dependent contribution.",
+  "limits": "Reuse of the original foci, one add-back batch. Endogenous transcription after add-back and damage at intron 8 were not measured.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-27",
+  "evidence_sets": [
+    "steinberg-organoids-34268881",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
