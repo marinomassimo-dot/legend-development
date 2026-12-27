@@ -1,0 +1,27 @@
+{
+  "id": "recovery88-adjacent",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX4",
+    "P2RX7",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery88-guide"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "The neighbouring receptor does not show the same pattern",
+  "finding": "P2rx4 guide to control was 0.889 in 052 and 1.072 in excitatory profiles. The relative increase in P2rx7 is therefore not a uniform upward change across these neighbouring genes.",
+  "limits": "The approach cannot resolve receptor protein localization, mapping of specific isoforms or the activity of either channel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 13
+}

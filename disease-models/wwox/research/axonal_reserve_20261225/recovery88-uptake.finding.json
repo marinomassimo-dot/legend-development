@@ -1,0 +1,29 @@
+{
+  "id": "recovery88-uptake",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "Glutamate",
+    "Sodium",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery88-inflammation",
+    "finding:recovery80-external"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "Glutamate removal can change before enzyme expression",
+  "finding": "In an astrocyte-like cell line, purinergic stimulation reduced sodium-dependent glutamate uptake within minutes. Glutamine synthetase activity and abundance fell after two hours.",
+  "limits": "Cell line and agonist pharmacology. This supports a competing rapid uptake mechanism alongside slower changes in xCT. It does not show a WWOX flux defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "pmid-18067549"
+  ],
+  "show_limits": true,
+  "pmid": "18067549",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 25
+}

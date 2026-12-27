@@ -1,0 +1,28 @@
+{
+  "id": "recovery88-white",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "White matter",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery87-pet",
+    "finding:recovery87-glia"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "Specific binding can be stronger outside cortical grey matter",
+  "finding": "In resected human epilepsy tissue the specific binding of a P2X7 radioligand was about twice as high in white matter as grey matter.",
+  "limits": "Figures 2–4. Ex vivo receptor distribution is distinct from drug occupancy, a cell assignment or an effect on seizures.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "pmid-36535632"
+  ],
+  "show_limits": true,
+  "pmid": "36535632",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 31
+}

@@ -1,0 +1,27 @@
+{
+  "id": "recovery88-audit",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "Glutathione",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:recovery88-inflammation"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "The reported summary statistics need clarification",
+  "finding": "For the two within-genotype comparisons in Figure 6A, the conventional two-group equal-size calculation gives F near 25.2 and 72.0 from the reported means and SEM, against 11.618 and 19.835 in the text.",
+  "limits": "Assumes independent groups, equal size and analysis on the stated scale. Raw values and underlying model terms were unavailable. Rounding the control reported as 5 to one decimal is an assumption. Do not substitute reconstructed significance for the published analysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "pmid-35453462"
+  ],
+  "show_limits": true,
+  "pmid": "35453462",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 21
+}

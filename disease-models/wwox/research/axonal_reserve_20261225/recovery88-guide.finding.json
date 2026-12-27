@@ -1,0 +1,28 @@
+{
+  "id": "recovery88-guide",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery87-filter",
+    "finding:recovery87-reporter"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "An uncommon two-class RNA pattern survives a change of scale",
+  "finding": "P2rx7 relative to controls was 1.448 in subclass 052 and 1.333 in predicted excitatory profiles. Of 1,083 other targets comparable on both supports, eight reached both cutoffs and 17 reached the product. Doubling the support tolerance from unity admitted 1,663 and the joint count was 16.",
+  "limits": "The thresholds came from the observed screen. The product and the joint rule ask different questions. Neither establishes a calibrated probability. Both use shared reference cells and the same underlying screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 11
+}

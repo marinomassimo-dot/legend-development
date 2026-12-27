@@ -1,0 +1,28 @@
+{
+  "id": "recovery88-inflammation",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "SLC7A11",
+    "Glutathione",
+    "GSS"
+  ],
+  "related": [
+    "finding:recovery88-nac"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "More xCT can accompany lower total glutathione",
+  "finding": "After an inflammatory challenge, wild-type mouse hippocampal xCT protein reached 137 percent of its control, with total glutathione about 86 percent of baseline. Knockout retained about 95 percent of its own lower baseline. Final levels were 4.29 and 4.31 micrograms per mg protein.",
+  "limits": "Figure 6A–G. Different starting points. Bulk protein cannot establish cystine flux, cellular localization or glutamate release. The immune challenge does not simulate ordinary physiological activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "pmid-35453462"
+  ],
+  "show_limits": true,
+  "pmid": "35453462",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 19
+}

@@ -1,0 +1,4 @@
+comparison	control_mean	contrast_mean	control_sem	contrast_sem	reported_F	estimated_F	approximate_lower	approximate_upper
+WT_LPS	5	4.29	0.14	0.02	11.618	25.205	19.8164	31.71951
+loss_LPS	4.55	4.31	0.02	0.02	19.835	72.0	42.32	138.88889
+baseline	5	4.55	0.14	0.02	21.361	10.125	7.2067	13.82249

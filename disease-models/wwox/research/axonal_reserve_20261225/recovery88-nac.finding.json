@@ -1,0 +1,28 @@
+{
+  "id": "recovery88-nac",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery87-pair",
+    "finding:recovery86-direct"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "A positive observation in one genotype is insufficient for a genotype interaction",
+  "finding": "In mouse hippocampus, vehicle to NAC total glutathione changed from 3.98 to 4.53 in wild type and 3.45 to 3.49 in receptor knockout, in micrograms per mg protein. Difference in changes 0.51. Assuming independent means, the propagated standard error is 0.449 and the absolute statistic is 1.14.",
+  "limits": "Figure 2 and results. Seven per group with reported SEM. No evidence that this difference reliably separates the genotypes follows from this approximation. A constitutive deletion is not an acute antagonist.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "pmid-32316268"
+  ],
+  "show_limits": true,
+  "pmid": "32316268",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 17
+}

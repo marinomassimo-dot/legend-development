@@ -556,3 +556,9 @@ Retain the exposure comparison, separate cell-specific effects and check glial o
 [Could a purinergic signal protect the inhibitory cell and injure its neighbours?](../axonal_reserve_20261225/recovery87.md) · [Mechanism](2026-12-27.87.json) · [Delivery](delivery/2026-12-27.87.json)
 
 Retain a held comparator for mechanism attribution only. The expression screen and adult PET do not justify broad antagonism. No change to active positions.
+
+## 2026-12-27T06:24:41Z · Cycle 88
+
+[Can the same purinergic mechanism support basal glutathione and worsen the response to stress?](../axonal_reserve_20261225/recovery88.md) · [Mechanism](2026-12-27.88.json) · [Delivery](delivery/2026-12-27.88.json)
+
+Elevate the question of context-dependent xCT and glutathione coupling. Keep receptor blockade on hold. Separate first amplitude, absolute second response and response ratio.

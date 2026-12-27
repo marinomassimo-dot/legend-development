@@ -1,0 +1,27 @@
+{
+  "id": "recovery88-function",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery88.md",
+  "topics": [
+    "P2RX7",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery87-pet",
+    "finding:recovery88-white"
+  ],
+  "context": "Research review 88. Evaluate how unusual the two-class RNA signal is and ask whether loss of receptor function helps the endpoint of interest. Relate this to xCT expression, absolute glutathione and the second inhibitory response.",
+  "endpoint": "A peripheral response can coexist with an inconclusive functional comparison",
+  "finding": "In an independent adult depression study the investigational antagonist reduced stimulated blood cytokine release. The main depression scales did not show a clear advantage.",
+  "limits": "Figures 2–3 and biomarker results. Different disease and endpoints. The study does not answer the seizure or interneuron question.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.88",
+  "evidence_sets": [
+    "pmid-37482560"
+  ],
+  "show_limits": true,
+  "pmid": "37482560",
+  "source_blob": "908c02c45c8fc4959d4c973de4a6fa14b7b2f9c3",
+  "line": 33
+}
