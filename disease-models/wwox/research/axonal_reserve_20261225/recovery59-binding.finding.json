@@ -1,0 +1,29 @@
+{
+  "id": "recovery59-binding",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "Hyaluronan",
+    "Perineuronal nets",
+    "HAPLN1"
+  ],
+  "related": [
+    "finding:recovery59-location",
+    "finding:recovery57-link"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The interaction can run in both directions",
+  "finding": "Purified NPTX2 bound hyaluronan and chondroitin sulfate E preferentially. Matrix digestion reduced surface NPTX2. Added NPTX2 during development increased the number of WFA-positive nets.",
+  "limits": "Direct HAPLN1 binding and a selective in vivo need for the sulfated motif were not established. WFA staining is not a synaptic functional assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-31772567"
+  ],
+  "show_limits": true,
+  "pmid": "31772567",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 39
+}

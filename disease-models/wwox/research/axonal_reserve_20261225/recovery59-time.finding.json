@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-time",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "Sleep",
+    "ARC"
+  ],
+  "related": [
+    "finding:recovery59-nuclear",
+    "finding:recovery59-positive"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Surface deposition varies without a change of promoter",
+  "finding": "A constitutively driven NPTX2 reporter increased after activity and declined during sleep. The normal oscillation was absent in Arc-null mice despite similar native NPTX2 levels.",
+  "limits": "Reporter surface dynamics do not measure inhibitory function. Prior activity, sleep and time since seizure can alter the contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-34818031"
+  ],
+  "show_limits": true,
+  "pmid": "34818031",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 47
+}

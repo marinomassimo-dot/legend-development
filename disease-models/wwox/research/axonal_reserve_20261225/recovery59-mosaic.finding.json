@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "WWOX",
+    "NPTX2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery59-nuclear",
+    "finding:recovery59-regional"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The cortical mosaic does not support a uniform cell-autonomous increase",
+  "finding": "With five depth bands in the isocortical mosaic, Wwox-guide excitatory Nptx2 was 0.970 versus the average of both controls, litter omissions 0.919–1.020. Wwox itself was 0.974. PV-enriched Nptx2 was 1.165 on eight guide-arm UMIs.",
+  "limits": "Guide assignment cannot establish target protein loss. Weak target RNA separation in these excitatory cells limits the counterexample. Sparse perturbation also changes the environment experienced by a cell.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 17
+}

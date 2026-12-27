@@ -1,0 +1,29 @@
+{
+  "id": "recovery59-sparse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "PVALB",
+    "PLG",
+    "PLAT",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:recovery59-origin",
+    "finding:recovery58-timing"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The P17 inhibitory contrast does not isolate PV neurons",
+  "finding": "The state-matched inhibitory subset had zero detected Pvalb molecules in both groups despite a Kcnc1 ratio of 0.612 and Gria4 of 1.005. Before matching the broad inhibitory set held seven and two Pvalb molecules. Plg had only one and three across all classes.",
+  "limits": "No reliable PV-specific verdict from this pool. Absent local RNA does not preclude extracellular supply.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 29
+}

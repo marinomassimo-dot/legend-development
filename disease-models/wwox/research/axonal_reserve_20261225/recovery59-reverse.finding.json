@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-reverse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "Perineuronal nets",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery59-binding",
+    "finding:recovery59-connection"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Net digestion can increase excitation reaching PV neurons",
+  "finding": "In adult visual cortex, digestion increased thalamic input to PV cells from 156 to 359 pA ms and inhibition onto pyramidal cells from 860 to 1715 pA at 1.5 times threshold. The latter effect was absent at threshold.",
+  "limits": "Seven cells from two animals per arm. Different circuit, stimulus and duration. No NPTX2 measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-30561327"
+  ],
+  "show_limits": true,
+  "pmid": "30561327",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 41
+}

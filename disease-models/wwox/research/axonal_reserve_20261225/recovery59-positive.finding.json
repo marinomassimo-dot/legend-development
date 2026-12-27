@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-positive",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery59-test",
+    "finding:recovery59-contrary"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "An increase can improve recruitment in a different disease model",
+  "finding": "In APP/PS1 visual cortex, excitatory-neuron NPTX2 overexpression increased excitatory synaptic contacts on PV somata and fast-spiking unit activity. Regular-spiking units had a lower burst fraction.",
+  "limits": "Five mice per group. Fast-spiking is a physiological classification. No Wwox experiment or test of late inhibitory charge at matched input.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-40345184"
+  ],
+  "show_limits": true,
+  "pmid": "40345184",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 45
+}

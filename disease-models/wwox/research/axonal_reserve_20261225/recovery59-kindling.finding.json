@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-kindling",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "Seizures",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery59-connection",
+    "finding:recovery57-seizures"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The sign depends on the stage of the endpoint",
+  "finding": "In adult WT and Narp-null mice, first class III–IV seizures required 4.5 and 4.4 afterdischarges but first class V required 9.3 and 5.9. Three class V events required 16.3 and 11.0.",
+  "limits": "Twenty-two controls versus seven mutants. This supports a contribution to progression in that model. It cannot establish how a higher amount acts in another model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-20729843"
+  ],
+  "show_limits": true,
+  "pmid": "20729843",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 21
+}

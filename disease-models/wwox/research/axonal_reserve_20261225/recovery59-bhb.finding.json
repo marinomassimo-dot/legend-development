@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-bhb",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "D-BHB",
+    "GABA",
+    "KATP"
+  ],
+  "related": [
+    "finding:recovery58-timing",
+    "finding:recovery59-connection"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Ketone fuel can reduce inhibitory firing",
+  "finding": "With glucose present, R-beta-hydroxybutyrate reduced firing in substantia nigra GABAergic neurons by about 16% in normal calcium and 32% at lower calcium. The S form behaved differently.",
+  "limits": "Spontaneous activity in a distinct circuit. Slower firing is neither a measured failure of PV recruitment nor proof of improved reserve.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-17409226"
+  ],
+  "show_limits": true,
+  "pmid": "17409226",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 51
+}

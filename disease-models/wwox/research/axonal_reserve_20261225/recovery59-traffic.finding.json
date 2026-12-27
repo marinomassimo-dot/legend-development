@@ -1,0 +1,29 @@
+{
+  "id": "recovery59-traffic",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery59.md",
+  "topics": [
+    "PLAT",
+    "LRP1",
+    "Glutamate",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery59-origin",
+    "finding:recovery59-pv"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The site of protein detection need not be the site of production",
+  "finding": "Cultured astrocytes internalised neuronal tPA through LRP-family uptake and released it again under glutamate-sensitive control. Capture reduced tPA potentiation of NMDA-mediated responses.",
+  "limits": "Culture evidence. An extracellular effect could reflect capture and release rather than changed synthesis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-22496564"
+  ],
+  "show_limits": true,
+  "pmid": "22496564",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 33
+}

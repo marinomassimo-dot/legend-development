@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-contrary",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "GRIA1",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery59-kindling",
+    "finding:recovery58-partner"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Reducing Nptx2 helped in a different seizure setting",
+  "finding": "In a kainate model, prior CA1 knockdown reduced subsequent seizure counts and duration together with lower GluA1 phosphorylation and membrane abundance.",
+  "limits": "Different timing, anatomical scope and disease model from constitutive loss. Initial severity selection and no direct PV specificity restrict inference. There is no verified quantitative mediation effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-38597235"
+  ],
+  "show_limits": true,
+  "pmid": "38597235",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 23
+}

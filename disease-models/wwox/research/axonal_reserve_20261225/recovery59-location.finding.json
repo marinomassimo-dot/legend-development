@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-location",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "PVALB",
+    "Perineuronal nets"
+  ],
+  "related": [
+    "finding:recovery59-kindling",
+    "finding:recovery58-assembly"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Whole-culture and local surface signals can move in opposite directions",
+  "finding": "After matrix digestion and bicuculline, whole-culture surface Narp was 210% of control across three measurements, versus 52.47% on PV dendrites in 19 cells. Digestion alone gave 96.45% and 45.83%.",
+  "limits": "Different denominators and assays in the same paper as the kindling experiment. No attribution to a specific link protein.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-20729843"
+  ],
+  "show_limits": true,
+  "pmid": "20729843",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 37
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-salt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery57-salt",
+    "finding:recovery59-creatine"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "An oral salt does not establish exposure to both components",
+  "finding": "In six adults an oral creatine pyruvate crossover did not detect a plasma pyruvate increase versus other creatine forms. Peak plasma creatine relative to monohydrate was about 1.29 with nominal P of 0.075.",
+  "limits": "First sample at 30 minutes. The salt differs from creatine monohydrate with sodium pyruvate. No matched neural energy or functional measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-17997838"
+  ],
+  "show_limits": true,
+  "pmid": "17997838",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 57
+}

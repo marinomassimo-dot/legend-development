@@ -1,0 +1,29 @@
+{
+  "id": "recovery59-reference",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "EGR1",
+    "FOS"
+  ],
+  "related": [
+    "finding:recovery59-regional",
+    "finding:recovery59-nuclear"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The higher Nptx2 signal survives two reference choices",
+  "finding": "Relative to the geometric mean of Fos, Arc and Egr1 the same four contrasts were 7.54, 3.70, 8.07 and 4.13. Relative to Syn1, Snap25, Syt1 and Map2 they were 5.70, 5.29, 5.72 and 3.26.",
+  "limits": "Exact within-sex reassignments at least as extreme for the activity reference were 1/100, 3/100, 2/100 and 2/18. Exploratory, unadjusted, assuming exchangeability. The reference cannot control prior seizures, sleep or timing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 15
+}

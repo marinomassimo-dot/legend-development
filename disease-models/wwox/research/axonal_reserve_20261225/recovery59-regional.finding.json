@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-regional",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "WWOX",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery59-nuclear",
+    "finding:recovery58-wwox"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "An independent partial-loss model provides a regional challenge",
+  "finding": "In P47T relative to WT the sex-balanced Nptx2 ratios were 6.05 prefrontal, 5.32 hippocampal, 5.90 cortical and 2.90 cerebellar. The original paper already reports the common increase. The four regions are one study family.",
+  "limits": "Partial function in a SCAR12 model, not interchangeable with severe biallelic deficiency. Regional estimates are variable. The hippocampal omission range was 2.36–11.97.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 13
+}

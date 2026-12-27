@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-joint",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery59.md",
+  "topics": [
+    "Pyruvate",
+    "Creatine",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery59-salt",
+    "finding:recovery59-creatine"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Real coadministration leaves recovery unresolved",
+  "finding": "Joint administration in an experimental phenylketonuria model supported preservation of dendritic spines.",
+  "limits": "An injected animal combination with a structural endpoint cannot establish oral exposure to both ingredients or a faster return of evoked function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-23430365"
+  ],
+  "show_limits": true,
+  "pmid": "23430365",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 59
+}

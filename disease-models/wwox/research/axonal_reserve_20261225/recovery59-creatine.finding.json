@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-creatine",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "Creatine",
+    "Excitability",
+    "Energy"
+  ],
+  "related": [
+    "finding:recovery59-bhb",
+    "finding:recovery58-waveform"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "A common component can change work",
+  "finding": "In cortical recordings creatine suppressed evoked firing in 16 of 51 pyramidal cells.",
+  "limits": "Bath exposure is not an oral exposure curve. A smaller recruited population may spare apparent reserve.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-38126335"
+  ],
+  "show_limits": true,
+  "pmid": "38126335",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 55
+}

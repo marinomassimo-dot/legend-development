@@ -1,0 +1,32 @@
+{
+  "id": "recovery59-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "WWOX",
+    "NPTX2",
+    "GRIA1",
+    "GRIA4",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery59-location",
+    "finding:recovery59-binding",
+    "finding:recovery59-reverse",
+    "finding:recovery59-contrary"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "A destination-specific compensation test",
+  "finding": "If secreted NPTX2 rises while its PV-associated surface pool falls, ask whether recruitment can recover through restored retention at the same secretion level. Compare GluA4 on PV targets and GluA1 on recurrent excitatory targets at matched activity.",
+  "limits": "Normal local retention with preserved afferent recruitment weakens the proposed failure. A benefit independent of NPTX2 would redirect attention to matrix mechanics or another organiser.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-20729843"
+  ],
+  "show_limits": true,
+  "pmid": "20729843",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 43
+}

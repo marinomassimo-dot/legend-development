@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 59 · 2026-12-27 00:04:31 UTC
+
+[Galeno order](2026-12-27.59.json) · [Mechanism order](../2026-12-27.59.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery59.md)
+
+The ketone and creatine comparison weakens on functional grounds within B. Creatine with pyruvate remains in C with uncertain systemic pyruvate exposure.
+
 ### Cycle 58 · 2026-12-26 23:56:10 UTC
 
 [Galeno order](2026-12-26.58.json) · [Mechanism order](../2026-12-26.58.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery58.md)

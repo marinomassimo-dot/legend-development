@@ -1,0 +1,29 @@
+{
+  "id": "recovery59-nuclear",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "WWOX",
+    "NPTXR",
+    "ARC"
+  ],
+  "related": [
+    "finding:recovery58-wwox",
+    "finding:recovery58-transfer"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Nptx2 diverges from several immediate early transcripts",
+  "finding": "In P17 excitatory-enriched hippocampal nuclei matched on marker pattern, depth and subfield indicators, Nptx2 was 3.732 times control with 72 and 167 observed UMIs on support. Nptxr was 1.383 and Nptx1 was 1.041. Fos, Arc, Egr1 and Npas4 were 0.245, 0.586, 0.513 and 1.048.",
+  "limits": "One nuclear pool per arm. Different induction and decay times can produce divergent RNA signs with the same prior stimulus.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 11
+}

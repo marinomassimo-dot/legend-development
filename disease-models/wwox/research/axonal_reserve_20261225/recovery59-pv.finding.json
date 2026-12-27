@@ -1,0 +1,30 @@
+{
+  "id": "recovery59-pv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "PVALB",
+    "PLAT",
+    "SERPINI1",
+    "KCNC1",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:recovery59-sparse",
+    "finding:recovery59-mosaic"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "A second screen separates the channel and activator signals",
+  "finding": "In the independent cortical mosaic PV contrast Kcnc1 was 0.991, Gria4 0.989, Plat 1.408 and Serpini1 0.894. Plat was supported by 31 guide-arm UMIs and remained 1.196–1.637 across litter omissions.",
+  "limits": "This is one mosaic study reused across comparisons. Cell and regional differences prevent treating the signs as replication of the P17 astrocyte mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 31
+}

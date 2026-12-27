@@ -1,0 +1,31 @@
+{
+  "id": "recovery59-choice",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "D-BHB",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery59-joint",
+    "finding:recovery59-age",
+    "finding:recovery59-test",
+    "finding:recovery59-time"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Two complementary comparisons require two baselines",
+  "finding": "First compare the probability and latency of a response to an identical weak input. Then compare absolute phosphocreatine, depletion, fractional refill and second-train inhibition at matched realised work and pH.",
+  "limits": "No verified paired WWOX experiment. Preserved recruitment and faster recovery are distinct outcomes. A reduced initial workload cannot count as a faster refill.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-17409226"
+  ],
+  "show_limits": true,
+  "pmid": "17409226",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 61
+}

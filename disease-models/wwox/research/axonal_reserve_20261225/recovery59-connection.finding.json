@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-connection",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery59.md",
+  "topics": [
+    "NPTX2",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery59-mosaic",
+    "finding:recovery58-ampar"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "Connection probability can fall with preserved responses at surviving contacts",
+  "finding": "In visual cortex, pyramidal to PV connection probability was 0.73 in controls and 0.47 after Narp loss across 52 and 72 pairs from 12 and nine mice. Connected pairs did not show a significant unitary amplitude deficit. IPSCs evoked by direct PV depolarisation were also similar.",
+  "limits": "The release-site and release-probability estimates moved in opposite directions. A normal unitary amplitude cannot exclude fewer functional inputs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-23889936"
+  ],
+  "show_limits": true,
+  "pmid": "23889936",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 19
+}

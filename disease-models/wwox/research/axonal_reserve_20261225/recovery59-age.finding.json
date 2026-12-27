@@ -1,0 +1,28 @@
+{
+  "id": "recovery59-age",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery59.md",
+  "topics": [
+    "D-BHB",
+    "Energy",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery59-bhb",
+    "finding:recovery56-gamma"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "A positive ketone response changes with developmental stage",
+  "finding": "D-beta-hydroxybutyrate restored evoked hippocampal responses after glucose withdrawal at P15 but not at P30 or P120.",
+  "limits": "Animal glucose substitution, not supplementation under normal activity. A developmental difference cannot establish the response in children with WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "pmid-9486983"
+  ],
+  "show_limits": true,
+  "pmid": "9486983",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 53
+}

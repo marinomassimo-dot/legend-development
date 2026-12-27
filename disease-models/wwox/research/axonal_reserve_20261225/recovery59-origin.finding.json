@@ -1,0 +1,29 @@
+{
+  "id": "recovery59-origin",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery59.md",
+  "topics": [
+    "PLAT",
+    "SERPINI1",
+    "Astrocytes",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery58-plat",
+    "finding:recovery58-substrate"
+  ],
+  "context": "Research review 59. Could the same rise in NPTX2 support inhibitory recruitment at one set of synapses and amplify recurrent excitation at another?",
+  "endpoint": "The largest PLAT source and the strongest relative increase differ",
+  "finding": "Pooled P17 Plat counts were 502 and 578 across nuclei. Excitatory-enriched cells contributed 349 and 281, astrocyte-enriched 12 and 51. After state and depth matching, ratios were 0.946 and 11.124 respectively.",
+  "limits": "The current exclusion gate uses OLIG1, OLIG2 and SOX10. The earlier panel using MOG and PLP1 gave an astrocyte ratio of 6.784. Only seven control molecules in the current matched arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.59",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b01e6290b3391c881edd7e5b3a1043bc24760fdf",
+  "line": 27
+}
