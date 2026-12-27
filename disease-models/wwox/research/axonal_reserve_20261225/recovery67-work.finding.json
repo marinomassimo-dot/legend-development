@@ -1,0 +1,30 @@
+{
+  "id": "recovery67-work",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery67.md",
+  "topics": [
+    "Creatine",
+    "Phosphocreatine",
+    "PVALB",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:recovery67-current",
+    "finding:recovery67-lamp",
+    "finding:recovery67-pair"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "A smaller energetic dip may reflect a changed input to the circuit",
+  "finding": "If acute creatine changes thresholds in a subset, protocol-matched stimulation could reduce total work and appear to preserve reserve without improving late transmission.",
+  "limits": "Separate models and cell types. The cortical workbook does not identify a responsive inhibitory subtype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-38126335"
+  ],
+  "show_limits": true,
+  "pmid": "38126335",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 35
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery67-current",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery67.md",
+  "topics": [
+    "Creatine",
+    "Action potential",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery66-ck",
+    "finding:recovery67-timing"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "Fixed current did not ensure matched work during acute creatine exposure",
+  "finding": "In both source sheets together, 51 cortical neurons produced 582 spikes before acute creatine, 532 during exposure and 578 after washout at 300 pA. Within cells, 23 fell, 23 were unchanged and 5 increased. Median change was zero.",
+  "limits": "Figure 7F–G. The selected sensitive group accounts for 47 of the net 50 fewer spikes. These cells cannot be treated as independent animals. Current injection does not measure output in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-38126335"
+  ],
+  "show_limits": true,
+  "pmid": "38126335",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 25
+}

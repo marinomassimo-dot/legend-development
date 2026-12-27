@@ -1,0 +1,28 @@
+{
+  "id": "recovery67-oxidation",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery67.md",
+  "topics": [
+    "Creatine",
+    "Hydrogen peroxide",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery67-current",
+    "finding:recovery66-gradient"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "Preserved cellular energy did not guarantee protection from peroxide",
+  "finding": "In embryonic neuronal cultures creatine preserved the combined ATP and PCr measurement under moderate peroxide challenge, yet it failed to prevent peroxide-induced injury and worsened toxicity at high exposure.",
+  "limits": "Figures 3–5. The combined energy readout cannot resolve PCr kinetics. This model differs from ordinary firing and from the isolated mitochondrial creatine kinase preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-22347384"
+  ],
+  "show_limits": true,
+  "pmid": "22347384",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 27
+}

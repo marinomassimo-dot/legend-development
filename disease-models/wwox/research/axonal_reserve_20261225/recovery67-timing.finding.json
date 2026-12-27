@@ -1,0 +1,28 @@
+{
+  "id": "recovery67-timing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery67.md",
+  "topics": [
+    "PVALB",
+    "KCC2",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery67-chandelier",
+    "finding:recovery66-output"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "Less late interneuron activity can abbreviate an established event",
+  "finding": "In a different cortical seizure model, driving PV cells toward hyperpolarization after more than two seconds shortened seizures by 29.1% over 31 trials in six mice.",
+  "limits": "Results referring to supplementary Figure 5. Timing, location, circuit and chloride history differ. Neither result predicts the effect of restoring a physiological second response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-30874549"
+  ],
+  "show_limits": true,
+  "pmid": "30874549",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 21
+}

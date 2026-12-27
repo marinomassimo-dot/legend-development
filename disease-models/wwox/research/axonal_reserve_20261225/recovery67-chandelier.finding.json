@@ -1,0 +1,28 @@
+{
+  "id": "recovery67-chandelier",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery67.md",
+  "topics": [
+    "PVALB",
+    "Chandelier cells",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery67-class",
+    "finding:recovery66-output"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "Convulsive and electrographic events can diverge",
+  "finding": "Activation of hippocampal chandelier cells in an adult mouse kainate model was associated with convulsions in 2 of 10 animals compared with 8 of 10 controls. Electrographic events still occurred across groups.",
+  "limits": "Figures 1 and 4. No inference of ATP reserve, Wwox response or identity of cortical cells from the separate mosaic screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-41159492"
+  ],
+  "show_limits": true,
+  "pmid": "41159492",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 19
+}

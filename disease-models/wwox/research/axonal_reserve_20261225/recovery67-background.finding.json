@@ -1,0 +1,29 @@
+{
+  "id": "recovery67-background",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery67.md",
+  "topics": [
+    "WWOX",
+    "MPC1",
+    "SLC16A7",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:recovery67-lamp",
+    "finding:recovery66-nonpv"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "The perturbation comparison depends on the measurement scale",
+  "finding": "After excluding 051 and 052, among 965 other perturbations with comparable matched support, 9 matched or exceeded both directions on cell-average CPM, 35 on weighted counts and none on detected fraction. For the ratio alone the respective counts were 43, 95 and 27.",
+  "limits": "The same comparison pool was reused and the target contrast selected after inspection. These counts describe the matched screen. They have no calibrated inferential interpretation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 15
+}

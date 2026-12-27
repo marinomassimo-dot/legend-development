@@ -1,0 +1,28 @@
+{
+  "id": "recovery67-pair",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery67.md",
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Creatine kinase"
+  ],
+  "related": [
+    "finding:recovery67-oxidation",
+    "finding:recovery65-matrix"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "The combination protected some biochemical endpoints in a different lesion",
+  "finding": "Concurrent creatine and pyruvate during induction of experimental phenylketonuria in young rats prevented some redox and phosphotransfer abnormalities.",
+  "limits": "No attribution of an increment over each single, direct measure of PCr half-refill or matched evoked response. The article reports several regional comparisons. No reliance on an ambiguous cortical statistic.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-31352540"
+  ],
+  "show_limits": true,
+  "pmid": "31352540",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 31
+}

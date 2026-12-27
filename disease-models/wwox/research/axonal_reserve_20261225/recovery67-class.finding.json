@@ -1,0 +1,29 @@
+{
+  "id": "recovery67-class",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery67.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "MPC1",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:recovery66-nonpv",
+    "finding:recovery66-small"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "Chandelier cells were not estimable on matched support",
+  "finding": "The preceding residual group excluded class 052 but allowed 051. Excluding both Pvalb labels changed the Slc16a7 and Mpc1 guide ratios from 1.253 and 0.887 to 1.257 and 0.888 under five depth bands. Isolating 051 yielded no common support.",
+  "limits": "Zero support does not imply absence of an effect. Recomputing depth bands changes some weights even when omitted profiles contribute no direct matched counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 11
+}

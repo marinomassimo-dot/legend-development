@@ -1,0 +1,30 @@
+{
+  "id": "recovery67-lamp",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery67.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "SST",
+    "SLC16A7",
+    "MPC1"
+  ],
+  "related": [
+    "finding:recovery67-class",
+    "finding:recovery65-state"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "The joint direction is concentrated in the predicted Lamp5 group",
+  "finding": "Class 049 had Slc16a7 1.350 and Mpc1 0.843 with matched weight 63 per arm from 37 mice and eight litters. Class 053 Sst had 0.966 and 0.995 with weight 33. Excluding 049 from the residual group left 1.111 and 0.948 by cell-average CPM but 0.975 and 1.019 by weighted counts.",
+  "limits": "Predicted subclass and marker expression differ. The cell sets supporting different contrasts overlap. Only 39 weighted Slc16a7 guide UMIs in 049. No subtype-specific disease effect is established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 13
+}

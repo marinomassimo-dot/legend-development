@@ -430,3 +430,9 @@ Compare cytosolic production with matrix transport before assigning any bypass. 
 [Could a pathway around pyruvate create a second redox problem?](../axonal_reserve_20261225/recovery66.md) · [Mechanism](2026-12-27.66.json) · [Delivery](delivery/2026-12-27.66.json)
 
 Keep NV354 with creatine on hold. Separate oxidative cost during recovery from protection during an acute insult. Resolve the inhibitory-cell contrast before selecting a metabolic partner.
+
+## 2026-12-27T02:51:26Z · Cycle 67
+
+[Which inhibitory cells carry the contrast, and did creatine reduce the work?](../axonal_reserve_20261225/recovery67.md) · [Mechanism](2026-12-27.67.json) · [Delivery](delivery/2026-12-27.67.json)
+
+Preserve creatine with pyruvate as a conditional comparison. Require actual output matching and separate assessment of the Lamp5 signal. No promotion of an interneuron-targeted pair.

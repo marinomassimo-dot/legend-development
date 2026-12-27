@@ -1,0 +1,28 @@
+{
+  "id": "recovery67-salt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery67.md",
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Absorption"
+  ],
+  "related": [
+    "finding:recovery67-pair",
+    "finding:recovery65-matrix"
+  ],
+  "context": "Research review 67. Does a cell class explain the apparent mismatch between monocarboxylate and mitochondrial entry? Can a change in firing mimic preservation of energy?",
+  "endpoint": "Higher plasma peak for a salt does not establish joint delivery",
+  "finding": "In six adults the creatine peak with creatine pyruvate was 1.29 times that with creatine monohydrate, p=0.075.",
+  "limits": "Table 3. No demonstration of a gain versus monohydrate or of simultaneous cerebral pyruvate delivery. The salt is a different intervention from separately supplied substrates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.67",
+  "evidence_sets": [
+    "pmid-17997838"
+  ],
+  "show_limits": true,
+  "pmid": "17997838",
+  "source_blob": "0f17828fe118c81b8d22432c8fa42da0f7d36753",
+  "line": 33
+}
