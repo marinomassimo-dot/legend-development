@@ -562,3 +562,9 @@ Retain a held comparator for mechanism attribution only. The expression screen a
 [Can the same purinergic mechanism support basal glutathione and worsen the response to stress?](../axonal_reserve_20261225/recovery88.md) · [Mechanism](2026-12-27.88.json) · [Delivery](delivery/2026-12-27.88.json)
 
 Elevate the question of context-dependent xCT and glutathione coupling. Keep receptor blockade on hold. Separate first amplitude, absolute second response and response ratio.
+
+## 2026-12-27T06:30:38Z · Cycle 89
+
+[Does the purinergic signal transfer across WWOX models or track seizure history?](../axonal_reserve_20261225/recovery89.md) · [Mechanism](2026-12-27.89.json) · [Delivery](delivery/2026-12-27.89.json)
+
+Challenge an assumed early P2X7 to late xCT sequence. Test whether changes in transmitter handling precede seizures and survive matching the activity burden. Keep the two drug comparisons separate.

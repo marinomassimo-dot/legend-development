@@ -1,0 +1,28 @@
+{
+  "id": "recovery89-reverse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery89.md",
+  "topics": [
+    "WWOX",
+    "Microglia",
+    "Gliosis",
+    "GFAP"
+  ],
+  "related": [
+    "finding:recovery89-regional"
+  ],
+  "context": "Research review 89. Look for a P2rx7 increase in an independent Wwox allele, challenge the cell assignment in two time courses, then compare the temporal predictions with measured functional outcomes.",
+  "endpoint": "Restoring neuronal WWOX also changes glial markers",
+  "finding": "In global knockout mice, early neuronal WWOX replacement reduced cortical hyperactivity and the number of CA3 cells positive for GFAP or Iba1 at P19.",
+  "limits": "Figure 3A–B and E–G. Histology used three animals per genotype. Development, injury and activity can all change together. Glial activation could be secondary. The study does not attribute rescue to P2X7.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.89",
+  "evidence_sets": [
+    "pmid-34747138"
+  ],
+  "show_limits": true,
+  "pmid": "34747138",
+  "source_blob": "c9924930b936dc4ef4b06f886b1361b7b02a9771",
+  "line": 13
+}

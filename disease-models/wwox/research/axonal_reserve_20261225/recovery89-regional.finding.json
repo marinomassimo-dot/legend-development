@@ -1,0 +1,29 @@
+{
+  "id": "recovery89-regional",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery89.md",
+  "topics": [
+    "WWOX",
+    "P2RX7",
+    "P2RX4",
+    "PANX1"
+  ],
+  "related": [
+    "finding:recovery88-guide",
+    "finding:recovery62-p47t"
+  ],
+  "context": "Research review 89. Look for a P2rx7 increase in an independent Wwox allele, challenge the cell assignment in two time courses, then compare the temporal predictions with measured functional outcomes.",
+  "endpoint": "The bulk increase does not carry across to P47T",
+  "finding": "Sex-balanced P2rx7 mutant to control was 1.005 in prefrontal cortex, 1.004 in hippocampus, 0.947 in cortex and 0.963 in cerebellum. In cortex P2rx4 was 1.325, Panx1 1.385 and Abcc1 1.330. Cerebellar Abcc1 was 0.806.",
+  "limits": "GSE215425, five per group in forebrain, four controls and three mutants in cerebellum. Six cerebellar omissions retain both sexes per arm. Regions may reuse animals. Adult partial loss and bulk measurement do not exclude an interneuron effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.89",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "c9924930b936dc4ef4b06f886b1361b7b02a9771",
+  "line": 11
+}

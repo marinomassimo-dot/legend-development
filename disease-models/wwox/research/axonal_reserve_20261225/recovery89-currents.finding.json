@@ -1,0 +1,28 @@
+{
+  "id": "recovery89-currents",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery89.md",
+  "topics": [
+    "P2RX7",
+    "Microglia",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery89-challenge",
+    "finding:recovery88-adjacent"
+  ],
+  "context": "Research review 89. Look for a P2rx7 increase in an independent Wwox allele, challenge the cell assignment in two time courses, then compare the temporal predictions with measured functional outcomes.",
+  "endpoint": "A single seizure can increase purinergic current without a detectable RNA increase",
+  "finding": "After electroconvulsive shock, mean ATP-evoked current density in microglia was 0.596 versus 0.152 pA per pF in controls, eight versus twelve cells. No corresponding significant increase in P2rx7 transcript was detected.",
+  "limits": "Figures 7–8. Acute seizure model. ATP current does not uniquely measure a single receptor subtype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.89",
+  "evidence_sets": [
+    "pmid-31058213"
+  ],
+  "show_limits": true,
+  "pmid": "31058213",
+  "source_blob": "c9924930b936dc4ef4b06f886b1361b7b02a9771",
+  "line": 19
+}

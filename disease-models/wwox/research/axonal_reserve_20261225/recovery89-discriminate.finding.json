@@ -1,0 +1,31 @@
+{
+  "id": "recovery89-discriminate",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery89.md",
+  "topics": [
+    "WWOX",
+    "P2RX7",
+    "Seizures",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:recovery89-reverse",
+    "finding:recovery89-currents",
+    "finding:recovery89-late",
+    "finding:recovery89-drug"
+  ],
+  "context": "Research review 89. Look for a P2rx7 increase in an independent Wwox allele, challenge the cell assignment in two time courses, then compare the temporal predictions with measured functional outcomes.",
+  "endpoint": "Test receptor function before the first electrographic event",
+  "finding": "Compare cell-resolved ATP responses before and after onset, at comparable seizure burden with and without neuronal WWOX restoration. Include a seizure-reduced group with Wwox unchanged.",
+  "limits": "A pre-onset change surviving seizure suppression would favour an upstream role. A signal confined to affected tissue after seizures would instead direct attention to the reactive compartment. No such contrast is claimed here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.89",
+  "evidence_sets": [
+    "pmid-34747138"
+  ],
+  "show_limits": true,
+  "pmid": "34747138",
+  "source_blob": "c9924930b936dc4ef4b06f886b1361b7b02a9771",
+  "line": 29
+}

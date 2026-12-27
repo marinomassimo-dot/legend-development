@@ -1,0 +1,30 @@
+{
+  "id": "recovery89-challenge",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery89.md",
+  "topics": [
+    "P2RX7",
+    "P2RX4",
+    "Microglia",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:recovery89-regional",
+    "finding:recovery60-seizures"
+  ],
+  "context": "Research review 89. Look for a P2rx7 increase in an independent Wwox allele, challenge the cell assignment in two time courses, then compare the temporal predictions with measured functional outcomes.",
+  "endpoint": "A large tissue signal can lag the innate response",
+  "finding": "In pilocarpine CA1, P2rx7 rose to 1.137, 1.909 and 3.051 times time-matched control at 12, 36 and 72 h. Relative to the geometric mean of Aif1 and C1qa the ratios were 1.343, 0.660 and 0.416. Relative to Cx3cr1, P2ry12 and Tmem119 they were 4.554, 2.233 and 1.018.",
+  "limits": "Three per arm per time. Both reference panels can change within a cell. In an independent acquired kainate series, six per arm, day 7 P2rx7 was 2.102 and only 0.232 relative to Aif1 and C1qa. Ratios demonstrate sensitivity to the reference, not estimates of cell fraction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.89",
+  "evidence_sets": [
+    "gse241219-ca1-time",
+    "gse319769-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "38092829",
+  "source_blob": "c9924930b936dc4ef4b06f886b1361b7b02a9771",
+  "line": 17
+}
