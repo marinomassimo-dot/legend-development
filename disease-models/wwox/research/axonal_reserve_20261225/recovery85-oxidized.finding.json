@@ -1,0 +1,27 @@
+{
+  "id": "recovery85-oxidized",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery85.md",
+  "topics": [
+    "ABCC1",
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery85-nac"
+  ],
+  "context": "Research review 85. Check whether Abcc1 changes imply different final levels, whether its substrates include the measured agents, and which compartment could benefit from retaining glutathione.",
+  "endpoint": "Higher astrocyte GSH can accompany loss of oxidized glutathione export",
+  "finding": "Mrp1-deficient mouse astrocytes contained about 50 percent more GSH. Release fell from about three to one nmol per hour per mg and stress-associated GSSG export became undetectable.",
+  "limits": "A larger intracellular pool is compatible with impaired export. No paired synaptic response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.85",
+  "evidence_sets": [
+    "pmid-16539673"
+  ],
+  "show_limits": true,
+  "pmid": "16539673",
+  "source_blob": "98090f08f83fd8d4a83c69aeb7d2f92d8fd29fc7",
+  "line": 23
+}

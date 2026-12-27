@@ -538,3 +538,9 @@ Weaken the expectation of an unconditional concurrent benefit. Preserve priority
 [Does NAC change how much sulforaphane reaches a target?](../axonal_reserve_20261225/recovery84.md) · [Mechanism](2026-12-27.84.json) · [Delivery](delivery/2026-12-27.84.json)
 
 Retain a high priority for resolving the interaction. The evidence weakens an assumption of concurrent complementarity. A sequence comparison has more decision value than another pooled antioxidant measurement.
+
+## 2026-12-27T06:09:57Z · Cycle 85
+
+[Does efflux remove a protective agent or supply a neighbouring neuron?](../axonal_reserve_20261225/recovery85.md) · [Mechanism](2026-12-27.85.json) · [Delivery](delivery/2026-12-27.85.json)
+
+Weaken the simple retention rationale for NAC with probenecid. Retain the distinct exposure question. New information about efflux must be interpreted by species and cellular source.

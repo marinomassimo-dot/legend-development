@@ -1,0 +1,29 @@
+{
+  "id": "recovery85-sfn",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery85.md",
+  "topics": [
+    "ABCC1",
+    "Sulforaphane",
+    "Glutathione",
+    "NRF2"
+  ],
+  "related": [
+    "finding:recovery85-background",
+    "finding:recovery84-reverse"
+  ],
+  "context": "Research review 85. Check whether Abcc1 changes imply different final levels, whether its substrates include the measured agents, and which compartment could benefit from retaining glutathione.",
+  "endpoint": "MRP1 can export a glutathione conjugate and shorten induction",
+  "finding": "In engineered cells and membrane vesicles, MRP1 transported the sulforaphane glutathione conjugate. Nuclear NRF2 persisted for less time in MRP1 expressing cells, particularly with GSTP1.",
+  "limits": "Figures 1–2 and 4–6. Non-neural cells. This does not show that raising ABCC1 transcription reduces neuronal GSH or that MRP1 is the only route.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.85",
+  "evidence_sets": [
+    "pmid-18204073"
+  ],
+  "show_limits": true,
+  "pmid": "18204073",
+  "source_blob": "98090f08f83fd8d4a83c69aeb7d2f92d8fd29fc7",
+  "line": 17
+}

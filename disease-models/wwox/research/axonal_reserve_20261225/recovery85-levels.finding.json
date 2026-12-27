@@ -1,0 +1,28 @@
+{
+  "id": "recovery85-levels",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery85.md",
+  "topics": [
+    "ABCC1",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery84-efflux",
+    "finding:recovery82-matched"
+  ],
+  "context": "Research review 85. Check whether Abcc1 changes imply different final levels, whether its substrates include the measured agents, and which compartment could benefit from retaining glutathione.",
+  "endpoint": "Most of the relative contrast starts in the controls",
+  "finding": "Across 35 shared mice the ratio between Pvalb 052 and other inhibitory profiles was 0.608 for control Abcc1 and 0.914 for Wwox guides. The corresponding normalized guide means were 44.5 and 48.7 UMI per million. The quotient of guide effects was 1.504.",
+  "limits": "An increase relative to a lower starting level does not make the perturbed Pvalb group the higher expressing group. The two classes may also differ in total cellular RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.85",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "98090f08f83fd8d4a83c69aeb7d2f92d8fd29fc7",
+  "line": 11
+}

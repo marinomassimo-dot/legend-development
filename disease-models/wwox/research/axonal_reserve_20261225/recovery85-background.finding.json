@@ -1,0 +1,28 @@
+{
+  "id": "recovery85-background",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery85.md",
+  "topics": [
+    "ABCC1",
+    "GCLC",
+    "GSR",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery85-levels"
+  ],
+  "context": "Research review 85. Check whether Abcc1 changes imply different final levels, whether its substrates include the measured agents, and which compartment could benefit from retaining glutathione.",
+  "endpoint": "An internally stable contrast is not necessarily specific",
+  "finding": "The central 95 percent litter resampling interval for the Abcc1 quotient was 1.198 to 1.854. In the matched screen, 125 of 1,281 other targets gave a quotient as large. With detection frequency, the quotient fell to 1.366 and 142 targets matched or exceeded it.",
+  "limits": "Other genetic targets do not constitute a randomized null. The exploratory multigene tails were selected post hoc and cannot establish specificity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.85",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "98090f08f83fd8d4a83c69aeb7d2f92d8fd29fc7",
+  "line": 13
+}

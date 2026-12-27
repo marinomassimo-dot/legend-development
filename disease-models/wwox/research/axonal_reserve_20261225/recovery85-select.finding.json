@@ -1,0 +1,30 @@
+{
+  "id": "recovery85-select",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery85.md",
+  "topics": [
+    "ABCC1",
+    "NAC",
+    "Sulforaphane",
+    "Probenecid"
+  ],
+  "related": [
+    "finding:recovery85-sfn",
+    "finding:recovery85-relay",
+    "finding:recovery85-nac"
+  ],
+  "context": "Research review 85. Check whether Abcc1 changes imply different final levels, whether its substrates include the measured agents, and which compartment could benefit from retaining glutathione.",
+  "endpoint": "Blockade could preserve inducer exposure and diminish intercellular support",
+  "finding": "Measure unbound parent, conjugate efflux, glial GSH and GSSG release, neuronal GSH synthesis and second-train inhibition independently. The retention explanation loses support if neuron-specific recovery worsens while astrocytic stores increase.",
+  "limits": "The premise depends on substrate and cell type. No triple combination or general MRP1 blockade is supported by these studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.85",
+  "evidence_sets": [
+    "pmid-19074031"
+  ],
+  "show_limits": true,
+  "pmid": "19074031",
+  "source_blob": "98090f08f83fd8d4a83c69aeb7d2f92d8fd29fc7",
+  "line": 31
+}
