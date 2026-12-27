@@ -1,0 +1,30 @@
+{
+  "id": "h-rs-03-internal",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "INTERNAL.md",
+  "source_blob": "d22c1005bd19861474abb5749c27382e06a6050c",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "FRA16D",
+    "GSE156243",
+    "H-RS-03"
+  ],
+  "related": [
+    "finding:h-rs-03-rna",
+    "finding:h-rs-03-local",
+    "finding:h-rs-03-program"
+  ],
+  "context": "Same week-15 WiBR3 samples as the splice check. First two million reads per library, nonrandom.",
+  "endpoint": "Distinct exact 64-base starts in the splice orientation inside intron 8 after excluding annotated exons and overlapping genes.",
+  "finding": "Internal RNA-compatible signal persists in all four KO samples. Distinct starts in KO (6, 5, 7, 5) and WT (5, 7). KO quartile totals 9, 4, 7, 3 and WT 2, 5, 3, 2. At Q20 across all 64 bases, KO 13 and WT 8.",
+  "limits": "Selected prefixes, sparse counts and unequal mappable lengths. Separate fragments cannot demonstrate continuous passage, rule out other RNA sources or locate a DNA break.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-27",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
