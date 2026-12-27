@@ -1,0 +1,29 @@
+{
+  "id": "recovery77-increment",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery77.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Microglia",
+    "Neuronal survival"
+  ],
+  "related": [
+    "finding:recovery77-seizures",
+    "finding:recovery72-matrix"
+  ],
+  "context": "Research review 77. Challenge the leading combinations against their own components on biochemical, functional and exposure endpoints. Treat the second response as a distinct outcome.",
+  "endpoint": "The direction of the apparent increment changes across concentrations",
+  "finding": "On the reported control-normalized scale the pair at a fixed 1 to 10 sulforaphane to NAC ratio differed from sulforaphane alone by +11 points at the lower inducer concentration and −18 at the higher. At the higher inducer level, two larger NAC ratios gave −62 and −51.",
+  "limits": "Figures 2A–B. Differences of reported means between panels on the MAP2 scale with induced injury at zero and the inhibitor control at 100. No paired observations or formal interaction. These are not percentages of neurons saved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.77",
+  "evidence_sets": [
+    "pmid-34638900"
+  ],
+  "show_limits": true,
+  "pmid": "34638900",
+  "source_blob": "811e91c12fc941157fa6547ec3987010e036f1e3",
+  "line": 13
+}

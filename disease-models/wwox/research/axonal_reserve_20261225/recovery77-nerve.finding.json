@@ -1,0 +1,29 @@
+{
+  "id": "recovery77-nerve",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery77.md",
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Retina",
+    "Axon"
+  ],
+  "related": [
+    "finding:recovery77-adapt",
+    "finding:recovery76-matrix"
+  ],
+  "context": "Research review 77. Challenge the leading combinations against their own components on biochemical, functional and exposure endpoints. Treat the second response as a distinct outcome.",
+  "endpoint": "Structural protection over individual arms leaves a functional gap",
+  "finding": "The mouse glaucoma comparison included individual components for nerve degeneration. The relevant electrophysiological comparison in the main figures concerned pyruvate alone.",
+  "limits": "Supplementary Figure S7 and Figure 1. This is the same study already used for the structural ranking. It cannot supply an incremental functional comparison for the pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.77",
+  "evidence_sets": [
+    "pmid-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177",
+  "source_blob": "811e91c12fc941157fa6547ec3987010e036f1e3",
+  "line": 19
+}

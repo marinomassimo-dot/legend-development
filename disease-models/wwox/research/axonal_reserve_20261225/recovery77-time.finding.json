@@ -1,0 +1,28 @@
+{
+  "id": "recovery77-time",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery77.md",
+  "topics": [
+    "Nicotinamide",
+    "NAD",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery77-median",
+    "finding:recovery77-adapt"
+  ],
+  "context": "Research review 77. Challenge the leading combinations against their own components on biochemical, functional and exposure endpoints. Treat the second response as a distinct outcome.",
+  "endpoint": "A selected subgroup can give a misleading impression of typical exposure",
+  "finding": "For nicotinamide in an adult study, mean CSF concentration rose from 18 to 57 micromolar when analysis was restricted to the subgroup with elevated CSF nicotinamide.",
+  "limits": "Figure 3C. The subgroup was selected on the response. A late observation cannot identify failure of absorption or simultaneous exposure with creatine or pyruvate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.77",
+  "evidence_sets": [
+    "pmid-40069789"
+  ],
+  "show_limits": true,
+  "pmid": "40069789",
+  "source_blob": "811e91c12fc941157fa6547ec3987010e036f1e3",
+  "line": 29
+}

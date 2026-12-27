@@ -490,3 +490,9 @@ Retain the synthesis and recycling comparison without assigning the deficit to P
 [Does a mitochondrial transcript identify a redox bottleneck?](../axonal_reserve_20261225/recovery76.md) · [Mechanism](2026-12-27.76.json) · [Delivery](delivery/2026-12-27.76.json)
 
 Retain a substrate-dependent matrix question in mice. Drop any claim of a general human NNT decline. Weaken the fumarate pair for the specific GSR mechanism while retaining it as a control.
+
+## 2026-12-27T05:16:43Z · Cycle 77
+
+[What survives a comparison with the better single component?](../axonal_reserve_20261225/recovery77.md) · [Mechanism](2026-12-27.77.json) · [Delivery](delivery/2026-12-27.77.json)
+
+Keep the two mechanism leaders tied on different questions. Do not equate either pair with functional superiority over single components. Preserve the Galeno distinction between separate and joint evidence.

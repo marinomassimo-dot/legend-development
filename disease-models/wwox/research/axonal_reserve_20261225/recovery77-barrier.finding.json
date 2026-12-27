@@ -1,0 +1,28 @@
+{
+  "id": "recovery77-barrier",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery77.md",
+  "topics": [
+    "Sulforaphane",
+    "NAC",
+    "Blood brain barrier"
+  ],
+  "related": [
+    "finding:recovery77-increment",
+    "finding:recovery70-form"
+  ],
+  "context": "Research review 77. Challenge the leading combinations against their own components on biochemical, functional and exposure endpoints. Treat the second response as a distinct outcome.",
+  "endpoint": "The barrier context affects interpretation of sulforaphane measurements",
+  "finding": "In the adult haemorrhage study, CSF levels were often below quantification. The CSF to serum albumin ratio was associated with observed exposure, reported R squared 0.182.",
+  "limits": "Pharmacokinetic results. Repeated samples in injured adults cannot determine the fraction of children with useful exposure. No separate penalty for the same underlying observation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.77",
+  "evidence_sets": [
+    "pmid-39028412"
+  ],
+  "show_limits": true,
+  "pmid": "39028412",
+  "source_blob": "811e91c12fc941157fa6547ec3987010e036f1e3",
+  "line": 27
+}

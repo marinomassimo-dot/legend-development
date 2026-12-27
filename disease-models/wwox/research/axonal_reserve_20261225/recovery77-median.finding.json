@@ -1,0 +1,27 @@
+{
+  "id": "recovery77-median",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery77.md",
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Vision"
+  ],
+  "related": [
+    "finding:recovery77-nerve"
+  ],
+  "context": "Research review 77. Challenge the leading combinations against their own components on biochemical, functional and exposure endpoints. Treat the second response as a distinct outcome.",
+  "endpoint": "Completion and location-level estimates constrain the inference",
+  "finding": "In adult glaucoma, 21 of 29 assigned to the pair and 11 of 13 controls completed follow-up. Median numbers of improving test locations were 15 and 7. The full-arm medians could lie between observed order statistics 7 and 15 for the pair and 5 and 7 for controls.",
+  "limits": "Trial flow and Results. Those intervals denote positions in sorted completer data, not outcome values. They assume an outcome could be defined for missing participants and impose no mechanism for missingness. No single-component arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.77",
+  "evidence_sets": [
+    "pmid-34792559"
+  ],
+  "show_limits": true,
+  "pmid": "34792559",
+  "source_blob": "811e91c12fc941157fa6547ec3987010e036f1e3",
+  "line": 23
+}

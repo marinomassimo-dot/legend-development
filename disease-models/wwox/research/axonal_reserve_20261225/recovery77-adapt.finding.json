@@ -1,0 +1,29 @@
+{
+  "id": "recovery77-adapt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery77.md",
+  "topics": [
+    "Nicotinamide",
+    "NAD",
+    "Retina",
+    "Neural activity"
+  ],
+  "related": [
+    "finding:recovery76-ratio",
+    "finding:recovery76-brain"
+  ],
+  "context": "Research review 77. Challenge the leading combinations against their own components on biochemical, functional and exposure endpoints. Treat the second response as a distinct outcome.",
+  "endpoint": "Functional adaptation can involve a smaller response during stimulation",
+  "finding": "In a mouse glaucoma model, nicotinamide alone preserved a 17.5 percent adaptation of pattern electroretinography to flicker at the endpoint versus zero in controls.",
+  "limits": "Figure 1B. A physiological reduction during flicker differs from recovery after an interval. Higher amplitude throughout need not be better.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.77",
+  "evidence_sets": [
+    "pmid-32605122"
+  ],
+  "show_limits": true,
+  "pmid": "32605122",
+  "source_blob": "811e91c12fc941157fa6547ec3987010e036f1e3",
+  "line": 17
+}
