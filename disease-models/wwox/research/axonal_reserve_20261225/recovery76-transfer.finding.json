@@ -1,0 +1,31 @@
+{
+  "id": "recovery76-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery76.md",
+  "topics": [
+    "WWOX",
+    "NNT",
+    "Mitochondria",
+    "Human organoids"
+  ],
+  "related": [
+    "finding:recovery76-matrix",
+    "finding:recovery75-strain"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "Two mouse regions and a human organoid comparison do not agree",
+  "finding": "Relative to the four-gene mitochondrial panel, P17 neuronal deletion gave 0.658 in hippocampus and 0.621 in cortex. WiBR3 human organoids gave 1.206. Relative to CS, VDAC1 and TOMM20, organoids gave 1.017 with a single-library omission range of 0.971–1.067.",
+  "limits": "P17 mouse hippocampus 3 versus 2 and cortex 3 versus 4, both from one study. Human organoids 4 versus 2 libraries of one background. Model composition and timing differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 15
+}

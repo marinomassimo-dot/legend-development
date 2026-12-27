@@ -1,0 +1,31 @@
+{
+  "id": "recovery76-matrix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery76.md",
+  "topics": [
+    "WWOX",
+    "NNT",
+    "PVALB",
+    "IDH2",
+    "SIRT3",
+    "SLC25A51"
+  ],
+  "related": [
+    "finding:recovery75-matrix",
+    "finding:recovery75-strain"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "The mouse contrast survives several mitochondrial denominators",
+  "finding": "At five bands, Pvalb Nnt was 0.711 relative to Mdh2, Ogdh, Sdha and Ndufs1, 0.746 relative to Vdac1 and Tomm20, and 0.789 relative to Sdhb, Uqcrc2, Atp5a1 and Cox5a. Raw Sirt3 and Slc25a51 folds were 0.993 and 0.924.",
+  "limits": "The same mosaic. Mitochondrial content, Nnt alleles, protein and reaction direction cannot be inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 11
+}

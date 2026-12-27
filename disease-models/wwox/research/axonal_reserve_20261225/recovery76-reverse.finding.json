@@ -1,0 +1,29 @@
+{
+  "id": "recovery76-reverse",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery76.md",
+  "topics": [
+    "NNT",
+    "NADPH",
+    "NADH",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery76-brain",
+    "finding:recovery75-strain"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "NNT direction cannot be assigned from a low membrane potential alone",
+  "finding": "Cardiac overload provides precedent for NADPH consumption through reverse operation. In a neural context preserved ATP with worse matrix redox recovery could motivate a directional flux test.",
+  "limits": "Cardiac precedent only. Neither a transcript nor a pool change establishes reverse operation in an interneuron. An improvement that persists without NNT requires another mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "pmid-26256392"
+  ],
+  "show_limits": true,
+  "pmid": "26256392",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 21
+}

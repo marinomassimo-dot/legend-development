@@ -1,0 +1,29 @@
+{
+  "id": "recovery76-rates",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery76.md",
+  "topics": [
+    "NAC",
+    "Dimethyl fumarate",
+    "Monomethyl fumarate",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery75-metabolite",
+    "finding:recovery71-rates"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "Direct reaction with NAC differs sharply between parent and metabolite",
+  "finding": "Figure 2d gives 0.52 and 0.007 per molar per second for DMF and MMF. Holding free NAC at a hypothetical 10 micromolar for one hour gives estimated direct losses of 1.855 and 0.025 percent respectively.",
+  "limits": "Idealized constant NAC, pH 7.4, no other thiols, metabolism or compartmentalization. A CSF reference is not intracellular exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "pmid-36493513"
+  ],
+  "show_limits": true,
+  "pmid": "36493513",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 31
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery76-pool",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery76.md",
+  "topics": [
+    "Glutathione",
+    "GCLC",
+    "Sulforaphane",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:recovery75-immature",
+    "finding:recovery74-recycling"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "The glutathione pathway can change transmitter availability",
+  "finding": "In cortical neurons GCL inhibition lowered glutathione, raised intracellular glutamate and increased miniature excitatory event frequency. Sulforaphane changed the two metabolites in the opposite direction.",
+  "limits": "Figures 1–2 and supplementary results. The electrophysiology with inhibition cannot establish an inverse functional effect of the inducer. Intracellular glutamate is distinct from ambient extracellular glutamate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "pmid-30692251"
+  ],
+  "show_limits": true,
+  "pmid": "30692251",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 25
+}

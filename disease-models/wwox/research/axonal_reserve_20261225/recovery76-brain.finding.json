@@ -1,0 +1,29 @@
+{
+  "id": "recovery76-brain",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery76.md",
+  "topics": [
+    "NNT",
+    "NADPH",
+    "Pyruvate",
+    "Respiration"
+  ],
+  "related": [
+    "finding:recovery76-transfer",
+    "finding:recovery75-work"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "The brain mitochondrial phenotype depends on respiratory conditions",
+  "finding": "Mouse brain mitochondria lacking NNT showed slower peroxide removal under restricted substrate supply. A genotype difference in release was not apparent during ADP phosphorylation. With rotenone, the synaptosome comparison depended on whether the substrate was glucose, lactate or a mixture.",
+  "limits": "Figures 2–4 and 6. These conditions do not isolate added pyruvate. No matched firing, inhibitory output or direct reverse flux measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "pmid-30281804"
+  ],
+  "show_limits": true,
+  "pmid": "30281804",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 19
+}

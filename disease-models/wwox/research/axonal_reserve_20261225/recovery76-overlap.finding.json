@@ -1,0 +1,30 @@
+{
+  "id": "recovery76-overlap",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery76.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "NNT",
+    "SST",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:recovery76-matrix",
+    "finding:recovery74-paired"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "A selective lesion of Pvalb cells is less supported",
+  "finding": "Comparing the first normalized Nnt statistic in Pvalb with the same measure in other GABA classes on shared mouse support gave 0.981 with a central resampling range of 0.679–1.589. Versus glutamatergic cells it was 0.761 with 0.570–1.140.",
+  "limits": "Eight litters, overlapping controls and post hoc selection. The data also fit a change shared across several classes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 13
+}

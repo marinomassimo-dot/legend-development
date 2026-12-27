@@ -1,0 +1,30 @@
+{
+  "id": "recovery76-mmf",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery76.md",
+  "topics": [
+    "Monomethyl fumarate",
+    "GSR",
+    "Glutathione",
+    "Glucose"
+  ],
+  "related": [
+    "finding:recovery76-rates",
+    "finding:recovery75-fumarate",
+    "finding:recovery75-metabolite"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "An alternative explanation survives even if direct thiol loss is small",
+  "finding": "In mixed hippocampal cultures MMF reduced hyperexcitability-related oxidative injury via a pathway reported as glutathione-independent, with lower glycolytic capacity.",
+  "limits": "Cell culture exposure and time cannot establish GSR engagement at human central concentrations. A reduction in injury is distinct from preserved inhibitory output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "pmid-36521578"
+  ],
+  "show_limits": true,
+  "pmid": "36521578",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 33
+}

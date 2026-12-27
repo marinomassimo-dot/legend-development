@@ -484,3 +484,9 @@ Keep synthesis and recycling as competing explanations. Withdraw the general gli
 [Can an inducible reductase be supplied in the right cell?](../axonal_reserve_20261225/recovery75.md) · [Mechanism](2026-12-27.75.json) · [Delivery](delivery/2026-12-27.75.json)
 
 Retain the synthesis and recycling comparison without assigning the deficit to PGD. Keep NAC with dimethyl fumarate on hold as a chemical identity control. Verify background before extending the NNT signal.
+
+## 2026-12-27T05:13:30Z · Cycle 76
+
+[Does a mitochondrial transcript identify a redox bottleneck?](../axonal_reserve_20261225/recovery76.md) · [Mechanism](2026-12-27.76.json) · [Delivery](delivery/2026-12-27.76.json)
+
+Retain a substrate-dependent matrix question in mice. Drop any claim of a general human NNT decline. Weaken the fumarate pair for the specific GSR mechanism while retaining it as a control.

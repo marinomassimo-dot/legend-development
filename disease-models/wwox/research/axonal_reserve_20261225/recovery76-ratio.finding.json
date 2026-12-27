@@ -1,0 +1,29 @@
+{
+  "id": "recovery76-ratio",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery76.md",
+  "topics": [
+    "NAC",
+    "GRM2",
+    "GRM3",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:recovery76-pool",
+    "finding:recovery75-work"
+  ],
+  "context": "Research review 76. Challenge the Nnt observation against other genes, animals and human material. Determine how substrate choice, transmitter demand and chemical identity could each reverse a decision.",
+  "endpoint": "A larger paired response ratio can be driven by loss of the first response",
+  "finding": "NAC reduced initial excitatory transmission and increased the paired ratio under one condition in rat accumbens. In the cystine comparison, reported relative means of 0.88 and 1.11 would multiply to 0.977.",
+  "limits": "Figures 2–3 and 5. Arithmetic illustration only. Multiplying group means cannot reconstruct paired second responses. Receptor context and concentration matter.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.76",
+  "evidence_sets": [
+    "pmid-22137594"
+  ],
+  "show_limits": true,
+  "pmid": "22137594",
+  "source_blob": "84491fe1f654eea102a8ab2b7a9343ee2d2882c5",
+  "line": 27
+}
