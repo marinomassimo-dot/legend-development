@@ -1,0 +1,29 @@
+{
+  "id": "recovery64-dual",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery64.md",
+  "topics": [
+    "MCU",
+    "TMEM65",
+    "Mitochondria",
+    "Calcium"
+  ],
+  "related": [
+    "finding:recovery63-carrier",
+    "finding:recovery64-opposing"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "The genetic sign can reverse when both processes are altered",
+  "finding": "Neural-lineage Tmem65 deletion in mice yielded mean survival 20.5 ± 2.3 days, n=32. In a separate whole-body knockout, removing one Mcu allele more than doubled survival. With both alleles lost most animals survived beyond one year.",
+  "limits": "Growth remained impaired. Whole-body survival does not demonstrate neuronal recovery during physiological activity. The genetic setting differs from WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-41980949"
+  ],
+  "show_limits": true,
+  "pmid": "41980949",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 19
+}

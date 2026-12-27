@@ -1,0 +1,29 @@
+{
+  "id": "recovery64-age",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery64.md",
+  "topics": [
+    "Glycolysis",
+    "Pyruvate",
+    "Development",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery64-axons",
+    "finding:recovery63-local"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "The limiting fuel can change with development",
+  "finding": "At the immature calyx of Held glycolytic blockade caused early failures despite pyruvate. At P16–18 respiratory block impaired recovery at 19 seconds after the third train.",
+  "limits": "Train durations differed by age. Propagation and synaptic mechanisms are not completely separated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-34432991"
+  ],
+  "show_limits": true,
+  "pmid": "34432991",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 31
+}

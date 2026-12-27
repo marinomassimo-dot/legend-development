@@ -1,0 +1,28 @@
+{
+  "id": "recovery64-coq",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery64.md",
+  "topics": [
+    "Coenzyme Q10",
+    "Creatine",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery60-phosphate",
+    "finding:recovery64-ala"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "A cerebral phosphocreatine ratio can rise through lower free creatine",
+  "finding": "With a specific CoQ10 preparation, lower unphosphorylated creatine contributed to an increased phosphocreatine to creatine ratio. Changes were significant in occipital cortex.",
+  "limits": "Different disease and formulation. The comparison did not establish faster PCr replenishment from the combined agents.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-18464278"
+  ],
+  "show_limits": true,
+  "pmid": "18464278",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 41
+}

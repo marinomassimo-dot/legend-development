@@ -412,3 +412,9 @@ Retain the two comparisons at their current priorities. A larger late current ca
 [The cost of a stronger second response](../axonal_reserve_20261225/recovery63.md) · [Mechanism](2026-12-27.63.json) · [Delivery](delivery/2026-12-27.63.json)
 
 Keep OV350 plus creatine on hold. The stronger lead for investigation is the combination of lower mitochondrial entry and exit transcripts in the P17 excitatory pool. Its functional sign remains open and the mosaic PV data constrain generalization.
+
+## 2026-12-27T02:28:10Z · Cycle 64
+
+[Which mitochondrial signal deserves the next comparison?](../axonal_reserve_20261225/recovery64.md) · [Mechanism](2026-12-27.64.json) · [Delivery](delivery/2026-12-27.64.json)
+
+Prioritize testing transport and demand separately. Galeno would hold the mitochondrial calcium rationale for both added partners. The retained B tier for creatine plus CoQ10 refers to the distinct redox comparison. Creatine plus alpha-lipoic acid enters on hold only.

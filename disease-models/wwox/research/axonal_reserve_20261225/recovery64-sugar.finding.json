@@ -1,0 +1,29 @@
+{
+  "id": "recovery64-sugar",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery64.md",
+  "topics": [
+    "Glucose",
+    "Pyruvate",
+    "Lactate",
+    "MCU"
+  ],
+  "related": [
+    "finding:recovery64-threshold",
+    "finding:recovery63-local"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "Glucose restores a vesicular endpoint despite impaired mitochondrial entry",
+  "finding": "After 600 pulses at 10 Hz on lactate and pyruvate, normalized presynaptic ATP change was −0.04 in controls and −0.17 with MCU knockdown. The unrecovered vesicle reporter fraction was 0.16 versus 0.40, and 0.15 with glucose in the knockdown.",
+  "limits": "A reporter of vesicle recovery in a different model. This panel did not show restoration of the ATP trace by glucose. No proof of added benefit from pyruvate when glucose is present.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-31862210"
+  ],
+  "show_limits": true,
+  "pmid": "31862210",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 27
+}

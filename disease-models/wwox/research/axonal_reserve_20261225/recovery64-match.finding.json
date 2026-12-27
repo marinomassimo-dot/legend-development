@@ -1,0 +1,30 @@
+{
+  "id": "recovery64-match",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery64.md",
+  "topics": [
+    "WWOX",
+    "MPC1",
+    "SLC16A7",
+    "TMEM65",
+    "MCU"
+  ],
+  "related": [
+    "finding:recovery63-matrix",
+    "finding:recovery62-nuclear"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "The two transport steps are more unusual in this nuclear pool",
+  "finding": "In P17 excitatory nuclei, of 300 other genes matched separately to each target by pooled abundance and detection, 3 fell at least as far as Slc16a7 and 9 as far as Mpc1. For Mcu, Micu1 and Tmem65 the counts were 20, 32 and 32.",
+  "limits": "One pair of pools. These are ranks among selected neighbours, not independent animals, significance tests or probabilities. Gene length and localization remain potential confounders.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 11
+}

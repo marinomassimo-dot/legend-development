@@ -1,0 +1,27 @@
+{
+  "id": "recovery64-joint",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery64.md",
+  "topics": [
+    "Coenzyme Q10",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery64-coq",
+    "finding:recovery64-retrieval"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "The human combination trial cannot isolate the added component",
+  "finding": "The oral combination was compared to placebo in a Parkinson disease study with 75 adults.",
+  "limits": "No separate constituent arms or direct readout of neuronal phosphocreatine recovery. It does not establish added value of CoQ10 over creatine.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-25792086"
+  ],
+  "show_limits": true,
+  "pmid": "25792086",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 43
+}

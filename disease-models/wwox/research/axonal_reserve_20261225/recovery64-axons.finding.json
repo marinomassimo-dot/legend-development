@@ -1,0 +1,29 @@
+{
+  "id": "recovery64-axons",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery64.md",
+  "topics": [
+    "SLC16A7",
+    "Pyruvate",
+    "ATP",
+    "Glucose"
+  ],
+  "related": [
+    "finding:recovery64-sugar",
+    "finding:recovery62-pyruvate"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "ATP signal and axonal propagation can diverge under load",
+  "finding": "In adult mouse optic nerve at 100 Hz, MCT blockade with glucose available reduced residual ATP signal from 59.7 to 24.8%, while the compound electrical response was 69.5 versus 62.8%, p=0.37.",
+  "limits": "Five to six nerves, no equivalence established. An axonal population response does not test terminal recycling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-28414271"
+  ],
+  "show_limits": true,
+  "pmid": "28414271",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 29
+}

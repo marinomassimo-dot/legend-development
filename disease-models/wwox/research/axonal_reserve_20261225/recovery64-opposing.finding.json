@@ -1,0 +1,30 @@
+{
+  "id": "recovery64-opposing",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery64.md",
+  "topics": [
+    "MICU3",
+    "MICU1",
+    "MCU",
+    "SMDT1",
+    "MPC2"
+  ],
+  "related": [
+    "finding:recovery64-match",
+    "finding:recovery63-matrix"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "The mitochondrial entry machinery has mixed RNA directions",
+  "finding": "The Mcu ratio was 0.745 but Micu3 was 1.187, Smdt1 1.293 and Micu2 1.019. Mpc1 was 0.594 and Mpc2 0.977. The stricter gate retained Mcu 0.767 and Micu3 1.166.",
+  "limits": "Neither complex stoichiometry nor the calcium threshold for activation follows from nuclear RNA. Distinct changes may restore or disrupt a net response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 13
+}

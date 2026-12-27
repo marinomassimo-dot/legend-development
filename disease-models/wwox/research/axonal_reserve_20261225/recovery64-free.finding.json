@@ -1,0 +1,28 @@
+{
+  "id": "recovery64-free",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery64.md",
+  "topics": [
+    "Alpha-lipoic acid",
+    "Mitochondria",
+    "Lipoylation"
+  ],
+  "related": [
+    "finding:recovery64-ala",
+    "finding:recovery64-rest"
+  ],
+  "context": "Research review 64. Is coordinated reduction of mitochondrial calcium entry and exit the strongest explanation for poor recovery, and can another substrate help if demand signalling is limiting?",
+  "endpoint": "More intracellular free lipoate need not restore enzyme lipoylation",
+  "finding": "Exogenous lipoic acid increased free intracellular material but did not restore protein lipoylation or respiratory function in cells lacking mitochondrial fatty acid synthesis.",
+  "limits": "A specific cellular lesion. No evidence that this lesion is present in WWOX or that other actions of the molecule are excluded.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.64",
+  "evidence_sets": [
+    "pmid-42624371"
+  ],
+  "show_limits": true,
+  "pmid": "42624371",
+  "source_blob": "3eee9f675fe71007fc8417be062885eacca4277c",
+  "line": 39
+}
