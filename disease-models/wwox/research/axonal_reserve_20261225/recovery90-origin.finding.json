@@ -1,0 +1,28 @@
+{
+  "id": "recovery90-origin",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery90.md",
+  "topics": [
+    "WWOX",
+    "GFAP",
+    "S100B",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery90-organoid"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "Radial glia complicate the cell assignment",
+  "finding": "The same organoid study used GFAP as a marker shared by radial glia and astrocytes at weeks 15 and 24. S100β and progenitor DNA damage were also assessed.",
+  "limits": "Figure 3 and EV2. Microscopy does not establish a microglial or neuronal source of P2RX7 in the sequenced organoids. Avoid counting it as a new human genetic background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-34268881"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 17
+}

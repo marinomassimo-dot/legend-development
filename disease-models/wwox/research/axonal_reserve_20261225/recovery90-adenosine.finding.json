@@ -1,0 +1,29 @@
+{
+  "id": "recovery90-adenosine",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery90.md",
+  "topics": [
+    "PANX1",
+    "ATP",
+    "Adenosine",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:recovery90-direction",
+    "finding:recovery89-currents"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "Less extracellular ATP can accompany greater paroxysmal activity",
+  "finding": "Loss of astroglial Panx1 lowered extracellular ATP during activity from 2.55 to 0.53 nM in juvenile hippocampal preparations. Paroxysms emerged and A1 receptor activation restored the ordinary pattern.",
+  "limits": "Figures 5–7. Bulk bath ATP and receptor dependence support a protective route. Local adenosine concentration was inferred. Test the balance of A1 restraint and excitatory signalling in the same circuit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-36477165"
+  ],
+  "show_limits": true,
+  "pmid": "36477165",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 27
+}

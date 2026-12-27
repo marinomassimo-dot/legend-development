@@ -1,0 +1,28 @@
+{
+  "id": "recovery90-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery90.md",
+  "topics": [
+    "PANX1",
+    "Astrocytes",
+    "Development"
+  ],
+  "related": [
+    "finding:recovery90-origin",
+    "finding:recovery90-brain"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "PANX1 can localise to several developing cell types",
+  "finding": "In a separate organoid model PANX1 was detected at the apical surface of ventricular-like zones and later in neurons and GFAP-positive glia.",
+  "limits": "Figures 3 and 8. Localisation alone cannot determine which channel opens under load.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-38212304"
+  ],
+  "show_limits": true,
+  "pmid": "38212304",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 21
+}

@@ -568,3 +568,9 @@ Elevate the question of context-dependent xCT and glutathione coupling. Keep rec
 [Does the purinergic signal transfer across WWOX models or track seizure history?](../axonal_reserve_20261225/recovery89.md) · [Mechanism](2026-12-27.89.json) · [Delivery](delivery/2026-12-27.89.json)
 
 Challenge an assumed early P2X7 to late xCT sequence. Test whether changes in transmitter handling precede seizures and survive matching the activity burden. Keep the two drug comparisons separate.
+
+## 2026-12-27T06:34:14Z · Cycle 90
+
+[Does a human organoid signal support global ATP channel blockade?](../axonal_reserve_20261225/recovery90.md) · [Mechanism](2026-12-27.90.json) · [Delivery](delivery/2026-12-27.90.json)
+
+Pursue cell identity and local ATP conversion first. Separate substrate delivery from net network inhibition. Keep global channel modulation conditional.

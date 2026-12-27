@@ -1,0 +1,29 @@
+{
+  "id": "recovery90-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery90.md",
+  "topics": [
+    "P2RX7",
+    "PANX1",
+    "ABCC1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery90-brain",
+    "finding:recovery89-regional"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "P2RX7 rises in organoids while PANX1 depends on the reference",
+  "finding": "In GSE156243 bulk organoids P2RX7 was 2.275 times control and 1.415 relative to AQP4, ALDH1L1, SOX9 and HEPACAM. ABCC1 moved from 1.620 to 1.008 with that reference. PANX1 was 0.800 raw, 1.150 relative to neuronal markers and 0.498 relative to the glial panel.",
+  "limits": "One WiBR3 background, four knockout vs two controls. P2RY12 had zero signal. No ratio to the three-marker homeostatic panel is available. The glial panel is a sensitivity analysis, not a cell count.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 13
+}

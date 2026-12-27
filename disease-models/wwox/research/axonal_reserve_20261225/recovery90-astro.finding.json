@@ -1,0 +1,28 @@
+{
+  "id": "recovery90-astro",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery90.md",
+  "topics": [
+    "P2RX7",
+    "Astrocytes",
+    "ATP"
+  ],
+  "related": [
+    "finding:recovery90-origin",
+    "finding:recovery89-currents"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "Functional receptor responses are possible in human astrocytes",
+  "finding": "In human iPSC-derived astrocytes, P2X7 antagonists reduced agonist-evoked calcium responses.",
+  "limits": "Figure 2. A plausible alternative cellular source in another system. No WWOX assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-37453017"
+  ],
+  "show_limits": true,
+  "pmid": "37453017",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 19
+}

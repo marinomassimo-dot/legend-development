@@ -1,0 +1,28 @@
+{
+  "id": "recovery90-direction",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery90.md",
+  "topics": [
+    "PANX1",
+    "Astrocytes",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery90-glia",
+    "finding:recovery89-discriminate"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "The sign of channel loss switches with the targeted cell",
+  "finding": "In juvenile mice after kainate, time to bilateral forelimb clonus averaged 19.7 minutes after astroglial Panx1 deletion, 26.1 in controls and 32.3 after neuronal deletion.",
+  "limits": "Figure 1c. Behavioural provocation endpoint. Global pharmacology need not reproduce either conditional genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-30862176"
+  ],
+  "show_limits": true,
+  "pmid": "30862176",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 25
+}

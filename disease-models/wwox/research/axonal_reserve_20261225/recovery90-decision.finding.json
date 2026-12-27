@@ -1,0 +1,30 @@
+{
+  "id": "recovery90-decision",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery90.md",
+  "topics": [
+    "Probenecid",
+    "NAC",
+    "PANX1",
+    "P2RX7"
+  ],
+  "related": [
+    "finding:recovery90-cohort",
+    "finding:recovery90-direction",
+    "finding:recovery86-direct"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "Ask for the increment at matched intracellular precursor exposure",
+  "finding": "The pair outperformed NAC after stretch injury for neuronal glutathione and cell survival. Loss of glial ATP signalling could have the opposite functional consequence in an intact circuit.",
+  "limits": "Figure 1A–D for the injury endpoints. Compare absolute late inhibition at matched work, interstitial ATP and adenosine, and spontaneous events. A benefit fully explained by higher NAC exposure would redirect attention to delivery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-26830358"
+  ],
+  "show_limits": true,
+  "pmid": "26830358",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 33
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery90-cohort",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery90.md",
+  "topics": [
+    "Probenecid",
+    "NAC",
+    "Glutathione",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery86-direct",
+    "finding:recovery90-adenosine"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "Human exposure evidence also signals other transported metabolites",
+  "finding": "An exploratory CSF analysis after brain injury found shifts in glutathione and conjugates, sulfate-related metabolites and prostaglandins.",
+  "limits": "Figure 5 and supplement 2. Same small clinical cohort as the pharmacokinetic trial. No independent replication or direct measure of synaptic rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "pmid-29742587"
+  ],
+  "show_limits": true,
+  "pmid": "29742587",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 31
+}

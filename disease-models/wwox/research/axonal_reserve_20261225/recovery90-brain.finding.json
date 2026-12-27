@@ -1,0 +1,30 @@
+{
+  "id": "recovery90-brain",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery90.md",
+  "topics": [
+    "WWOX",
+    "PANX1",
+    "P2RX7",
+    "ABCC1"
+  ],
+  "related": [
+    "finding:recovery89-regional",
+    "finding:recovery89-challenge"
+  ],
+  "context": "Research review 90. Revisit the three severe loss series. Check competing sources of the RNA, the sign of a cell-selective intervention and whether a combination effect survives the change from survival to physiological function.",
+  "endpoint": "Hippocampus and cortex disagree on Panx1",
+  "finding": "In P17 Syn1 loss, coding Panx1 ratios were 1.538 in hippocampus and 0.781 in cortex. Relative to Syn1, Snap25, Syt1 and Map2 they were 1.803 and 0.769. One of ten and nine of 35 label assignments reached the respective absolute log contrast. Raw P2rx7 ratios were 0.874 and 0.797.",
+  "limits": "Three loss vs two or four controls. Small numbers, selected genes and unverified exchangeability. A cortical P2rx7 ratio of 1.979 relative to Aif1 and C1qa illustrates how a collapsing reference reverses the sign.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.90",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "c2733ecdf38a2c135f1d55b1ae7056c0d1e89c1f",
+  "line": 11
+}
