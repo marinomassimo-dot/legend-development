@@ -1,0 +1,30 @@
+{
+  "id": "par-igcargo",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 87,
+  "topics": [
+    "RAB11A",
+    "PICK1",
+    "SLC1A1",
+    "SLC16A7",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-compare",
+    "finding:par-igtime"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Bulk coding marker sensitivity",
+  "finding": "S hippocampal SLC16A7 was 0.708 against synaptic markers and 1.088 against excitatory markers. RAB11A was above one with either reference.",
+  "limits": "Marker choice matters. Protein sorting and substrate entry were not measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

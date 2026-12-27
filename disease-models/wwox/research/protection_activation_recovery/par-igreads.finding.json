@@ -1,0 +1,29 @@
+{
+  "id": "par-igreads",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 46,
+  "topics": [
+    "NPTN",
+    "SCAR12",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igassign",
+    "finding:par-igboth",
+    "finding:par-igpreserve"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Adult P47T parietal cortex junctions",
+  "finding": "Across five libraries per group the sex-balanced Nptn inclusion estimate was 55.99% in controls and 49.82% in P47T. Omission changes ranged from −8.29 to −4.06 points.",
+  "limits": "Prefix sample, two technical runs per library. Absolute allocation tail 9/100. No human or age-matched comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse215425",
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

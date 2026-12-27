@@ -1,0 +1,31 @@
+{
+  "id": "par-igpreserve",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 57,
+  "topics": [
+    "NPTN",
+    "SCAR12",
+    "WWOX",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-igtransfer",
+    "finding:par-igcross",
+    "finding:par-pv-timing"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Alternative to a completely preserved splice switch",
+  "finding": "Compare receptor assembly, targeting and inhibitory timing at matched exon inclusion. Complete Nptn exon preservation in P47T is less compelling.",
+  "limits": "P47T and deletion estimates cannot be compared directly. Equivalent downstream impairment would redirect to development and conduction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse215425",
+    "gse158682",
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

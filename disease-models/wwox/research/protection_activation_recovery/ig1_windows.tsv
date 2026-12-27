@@ -1,0 +1,7 @@
+gene	side	transcript	length	exon_nt	windows	anchored	distinct_from_opposite	unique_anchors	unique_windows	other_cdnas
+Gabrg2	in	ENSMUST00000070735	2234	24	2160	80	80	80	98	3
+Gabrg2	skip	ENSMUST00000070725	4041	0	3967	56	56	0	1831	3
+Nptn	in	ENSMUST00000177292	1390	348	1316	112	112	112	471	12
+Nptn	skip	ENSMUST00000085651	2024	0	1950	56	56	0	0	12
+Nptn	skip	ENSMUST00000114121	863	0	789	56	56	0	70	12
+Nptn	skip	ENSMUST00000176557	1898	0	1824	56	56	0	73	12

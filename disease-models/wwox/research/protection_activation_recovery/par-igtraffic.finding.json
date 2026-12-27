@@ -1,0 +1,35 @@
+{
+  "id": "par-igtraffic",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ig1.md",
+  "line": 85,
+  "topics": [
+    "RAB11A",
+    "SLC1A1",
+    "SLC16A7",
+    "GABRG2",
+    "GRIA2",
+    "PICK1"
+  ],
+  "related": [
+    "finding:par-pick",
+    "finding:par-igcargo",
+    "finding:par-igcomp"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Distinct membrane routes",
+  "finding": "Rab11 perturbation affected GluA2 insertion with no detected decrease for γ2S. Restoring EAAT3 may leave the receiving synapse unchanged.",
+  "limits": "Models and interventions differ. No serial coupling to MCT2 or γ2L established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "pmid-26839408",
+    "pmid-20357106",
+    "pmid-25904794",
+    "pmid-19453627"
+  ],
+  "show_limits": true,
+  "pmid": "26839408",
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

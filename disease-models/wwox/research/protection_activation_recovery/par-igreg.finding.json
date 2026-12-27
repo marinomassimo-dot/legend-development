@@ -1,0 +1,31 @@
+{
+  "id": "par-igreg",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ig1.md",
+  "line": 34,
+  "topics": [
+    "NPTN",
+    "GABRG2",
+    "RBFOX1",
+    "NOVA2",
+    "PTBP2"
+  ],
+  "related": [
+    "finding:par-igptbp",
+    "finding:par-igbridge"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Competing predictions for two exon choices",
+  "finding": "RBFOX has opposite predicted directions at the two exons. The experimental regulator evidence is stronger for Gabrg2.",
+  "limits": "Prediction for Nptn is model-based. No direct WWOX regulator assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "pmid-29875359",
+    "pmid-12808107"
+  ],
+  "show_limits": true,
+  "pmid": "29875359",
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

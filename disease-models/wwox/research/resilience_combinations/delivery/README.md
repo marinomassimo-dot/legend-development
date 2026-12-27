@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 97 · 2026-12-27 22:35:24 UTC
+
+[Inhibitory recruitment and the receiving cell](../../protection_activation_recovery/ig1.md) · [Paired review](2026-12-27.97.json)
+
+No new joint exposure establishes a change of tier. The probenecid slice concentration and total CSF measurement come from different systems. Preserve existing ties and holds.
+
 ### Cycle 96 · 2026-12-27 21:15:16 UTC
 
 [Membrane trafficking and timing](../../protection_activation_recovery/traffic.md) · [Paired review](2026-12-27.96.json)

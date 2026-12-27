@@ -1,0 +1,29 @@
+{
+  "id": "par-igcounter",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ig1.md",
+  "line": 67,
+  "topics": [
+    "NPTN",
+    "GRIA1",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-igcross",
+    "finding:par-igrecv"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Peak and decay can diverge",
+  "finding": "In global knockout cultures miniature inhibitory peaks rose about 24% while decay shortened from 29.35 to 22.64.",
+  "limits": "Different preparation and manipulation. Measure charge and concurrent excitation directly.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "pmid-24554721",
+    "pmid-33627404"
+  ],
+  "show_limits": true,
+  "pmid": "24554721",
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

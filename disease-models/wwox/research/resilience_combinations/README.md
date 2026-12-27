@@ -610,3 +610,9 @@ Reassessed all 64 previous combinations against circuit availability, timing and
 [Membrane trafficking and timing](../protection_activation_recovery/traffic.md) · [Mechanism](2026-12-27.96.json)
 
 NAC plus creatine gains value as an independent comparison if monocarboxylate entry fails. Keep existing ties. Add pantothenate plus PZ-2891 (experimental drug) on hold. The comparison with both singles is in liver.
+
+### Cycle 97 · 2026-12-27 22:35:24 UTC
+
+[Inhibitory recruitment and the receiving cell](../protection_activation_recovery/ig1.md) · [Paired review](2026-12-27.97.json)
+
+Twelve focused reviews retain the order of all 67 combinations. Check the recipient response before adding a substrate to an interneuron intervention. Test the purine effect of probenecid separately from NAC retention.

@@ -1,0 +1,28 @@
+{
+  "id": "par-igassign",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 24,
+  "topics": [
+    "NPTN",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-splice",
+    "finding:par-iglength"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Within-gene sequence identifiability",
+  "finding": "All tested inclusion windows discriminated their respective transcripts. The 281-residue short Nptn form had 0 of 1,950 unique 75-base windows within its gene.",
+  "limits": "Ideal reference windows only. Joint allocation of shared reads can still inform abundance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

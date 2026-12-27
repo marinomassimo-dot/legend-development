@@ -1,0 +1,28 @@
+{
+  "id": "par-igreads2",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 55,
+  "topics": [
+    "GABRG2",
+    "SCAR12",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igreads",
+    "finding:par-igcomp"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "P47T receptor exon counts",
+  "finding": "The Gabrg2 inclusion estimate fell by 4.57 points while both inclusion and skipping counts rose.",
+  "limits": "Absolute allocation tail 35/100. A technical subset and one boundary crossed zero on omission. No measured loss of receptor.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse215425",
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

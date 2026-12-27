@@ -1,0 +1,32 @@
+{
+  "id": "par-igptbp",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 36,
+  "topics": [
+    "PTBP1",
+    "PTBP2",
+    "NPTN",
+    "GABRG2",
+    "NOVA2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igbridge",
+    "finding:par-igboth"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Predicted PTBP target orientation",
+  "finding": "Excluding both leads and restricting reference changes to under ten points left median PTBP-oriented shifts of +1.08 and +1.45 points in cortex and hippocampus.",
+  "limits": "RNA direction differed by region. This is a target pattern, not a measurement of PTBP activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

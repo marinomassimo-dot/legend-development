@@ -1,0 +1,30 @@
+{
+  "id": "par-igcomp",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ig1.md",
+  "line": 69,
+  "topics": [
+    "GABRG2",
+    "NPTN"
+  ],
+  "related": [
+    "finding:par-igboth",
+    "finding:par-igcross"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Compensated loss of the long γ2 form",
+  "finding": "Either splice form supported basic clustering in transgenic rescue. A smaller γ2L share might be a developmental marker.",
+  "limits": "Basic clustering does not establish sustained inhibition. Isolated loop localization differs from intact receptor behavior.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "pmid-10947838",
+    "pmid-10218866",
+    "pmid-15235089",
+    "pmid-20371809"
+  ],
+  "show_limits": true,
+  "pmid": "10947838",
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

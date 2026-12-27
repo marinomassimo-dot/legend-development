@@ -1,0 +1,30 @@
+{
+  "id": "par-igtransfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 44,
+  "topics": [
+    "WWOX",
+    "SCAR12",
+    "NPTN",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-igreads",
+    "finding:par-nptransfer"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Gene abundance transfer",
+  "finding": "Relative to synaptic markers P47T cortical Nptn and Gabrg2 were 0.962 and 1.045 of controls versus 0.732 and 0.794 in P17 deletion cortex.",
+  "limits": "Age, genotype, tissue and preparation differ. Human organoid gene totals do not determine splice usage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse215425",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}
