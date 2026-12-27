@@ -592,3 +592,9 @@ Carry the excitatory Nmnat2 to Nampt ratio forward for a specificity challenge. 
 [Would the same pairs advance after a challenge to local NAD synthesis and joint delivery?](../axonal_reserve_20261225/recovery93.md) · [Mechanism](2026-12-27.93.json) · [Delivery](delivery/2026-12-27.93.json)
 
 Retain two first mechanistic questions and distinguish the delivery leaders. Use the staged redox comparison first if one assay must be selected without a documented local NAD defect. Reverse that sequence if the measured bottleneck is axonal energy recovery.
+
+## 2026-12-27T17:31:36Z · Cycle 94
+
+[Direct output versus recruitment, and ketone use](../protection_activation_recovery/branch.md) · [Mechanism](2026-12-27.94.json) · [Delivery](delivery/2026-12-27.94.json)
+
+Keep nicotinamide plus pyruvate conditional on energy loss and the three AUT00206 comparisons on hold. Retain D-BHB plus creatine where ketone oxidation is established. Add triheptanoin (prescription drug for LC-FAOD) plus D-BHB at the last exploratory tie. Check competition and neuronal carbon use separately.

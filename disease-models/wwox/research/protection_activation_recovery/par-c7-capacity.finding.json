@@ -1,0 +1,30 @@
+{
+  "id": "par-c7-capacity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch.md",
+  "line": 35,
+  "topics": [
+    "WWOX",
+    "SIRT3",
+    "OXCT1",
+    "ACAT1",
+    "BDH1"
+  ],
+  "related": [
+    "finding:par-succinyl",
+    "finding:par-phenocopy"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Ketolytic RNA context",
+  "finding": "Sirt3, Oxct1 and Acat1 ratios were 0.858, 0.902 and 0.840 in hippocampal excitatory profiles versus 0.993, 1.030 and 1.043 in cortical PV profiles.",
+  "limits": "Regions and classes differ. No measure of free CoA, acetylation or succinyl-CoA turnover.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

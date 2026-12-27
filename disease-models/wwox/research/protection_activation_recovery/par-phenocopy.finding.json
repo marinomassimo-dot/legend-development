@@ -1,0 +1,29 @@
+{
+  "id": "par-phenocopy",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "MPC1",
+    "ABCC8",
+    "ADK"
+  ],
+  "related": [
+    "finding:par-subfield",
+    "finding:par-bypass"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Cross-guide sensitivity",
+  "finding": "Abcc8 RNA is 1.271 in Mpc1-targeted hippocampal excitatory profiles and 0.789 in Wwox-targeted profiles relative to their own controls.",
+  "limits": "Separate support and unknown perturbation strength. No epistasis or flux inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

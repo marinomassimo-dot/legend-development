@@ -1,0 +1,29 @@
+{
+  "id": "par-adk",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 31,
+  "topics": [
+    "ADK",
+    "ADORA1",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-ent",
+    "finding:par-girk",
+    "finding:par-protection"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Cost of evoked suppression",
+  "finding": "ADK inhibition in rat CA1 shortened evoked events from 18.5 to 4.1 s. Baseline transmission fell to 9.1% of control in a separate readout.",
+  "limits": "Magnesium withdrawal, different sample counts and no demonstrated durable protection in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-18957298"
+  ],
+  "show_limits": true,
+  "pmid": "18957298",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

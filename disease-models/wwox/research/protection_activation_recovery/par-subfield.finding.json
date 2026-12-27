@@ -1,0 +1,28 @@
+{
+  "id": "par-subfield",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "ABCC8"
+  ],
+  "related": [
+    "finding:par-sur1",
+    "finding:par-opposed"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Subfield attribution",
+  "finding": "CA3 supplies 68.5% of the positive Adora1 difference despite a Wwox RNA ratio of 1.087 there. Excluding CA3 gives Adora1 1.101 and Abcc8 0.758.",
+  "limits": "Guide label only. Sparse Wwox RNA and offsetting contributions limit attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

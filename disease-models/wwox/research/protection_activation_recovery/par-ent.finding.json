@@ -1,0 +1,32 @@
+{
+  "id": "par-ent",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 29,
+  "topics": [
+    "ADK",
+    "NT5E",
+    "SLC29A1",
+    "SLC29A2",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:par-girk",
+    "finding:par-subfield"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Adenosine source and time course",
+  "finding": "ENT1 and ENT2 supported somatodendritic release in culture. CD73 loss reduced the evoked signal in a slice preparation.",
+  "limits": "Measure onset and decay separately. Neuronal RNA cannot specify extracellular adenosine or astrocyte clearance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-36996110",
+    "pmid-23713028",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "36996110",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

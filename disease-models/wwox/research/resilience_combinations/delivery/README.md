@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 94 · 2026-12-27 17:31:36 UTC
+
+[Exposure and recruitment](../../protection_activation_recovery/branch.md) · [Paired review](2026-12-27.94.json)
+
+Triheptanoin (prescription drug for LC-FAOD) plus D-BHB enters D. The diet finding in another condition requires a joint exposure check with the actual ketone formulation. No change in previous tiers.
+
 ### Cycle 93 · 2026-12-27 06:48:35 UTC
 
 [Galeno order](2026-12-27.93.json) · [Mechanism order](../2026-12-27.93.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery93.md)

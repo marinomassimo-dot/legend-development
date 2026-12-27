@@ -1,0 +1,34 @@
+{
+  "id": "par-girk",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 25,
+  "topics": [
+    "KATP",
+    "KCNJ6",
+    "ADORA1",
+    "ABCC8",
+    "KCNJ11"
+  ],
+  "related": [
+    "finding:par-assembly",
+    "finding:par-brakes",
+    "finding:par-phenocopy"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Somatic and presynaptic effects",
+  "finding": "A1-sensitive CA3 suppression can involve KATP under glucose reduction. Other hippocampal evidence separates GIRK2-dependent somatic currents from presynaptic inhibition.",
+  "limits": "Conditional external models. Pore and regulatory subunits in WWOX remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-25170119",
+    "pmid-20237259",
+    "pmid-9331358",
+    "pmid-21653873"
+  ],
+  "show_limits": true,
+  "pmid": "25170119",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

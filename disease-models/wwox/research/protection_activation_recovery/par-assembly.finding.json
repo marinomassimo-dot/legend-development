@@ -1,0 +1,30 @@
+{
+  "id": "par-assembly",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch.md",
+  "line": 21,
+  "topics": [
+    "ABCC8",
+    "KCNJ11",
+    "ADORA1",
+    "KCNJ6",
+    "TRPM4"
+  ],
+  "related": [
+    "finding:par-subfield",
+    "finding:par-channel"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Channel co-detection",
+  "finding": "Of 101 targeted hippocampal excitatory profiles, 28 detected Abcc8, Kcnj11 and Adora1 versus 24.86 expected conditional on subclass and depth.",
+  "limits": "Descriptive. Only 22 profiles shared an exact stratum with another targeted profile. No protein assembly measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

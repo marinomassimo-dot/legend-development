@@ -1,0 +1,29 @@
+{
+  "id": "par-c7-bhb",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 39,
+  "topics": [
+    "Triheptanoin",
+    "BHB",
+    "ACAT1",
+    "OXCT1"
+  ],
+  "related": [
+    "finding:par-c7-carbon",
+    "finding:par-bypass"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Ketone exposure under coadministration",
+  "finding": "Adding C7 to a ketogenic diet reduced ketosis in four of eight participants with starting beta-hydroxybutyrate above 2 mM in glucose transporter deficiency.",
+  "limits": "Different condition and ketone source. Test monoester exposure and neuronal carbon use separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-37268656"
+  ],
+  "show_limits": true,
+  "pmid": "37268656",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

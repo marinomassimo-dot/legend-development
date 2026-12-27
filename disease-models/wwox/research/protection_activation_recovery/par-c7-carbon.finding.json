@@ -1,0 +1,30 @@
+{
+  "id": "par-c7-carbon",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 37,
+  "topics": [
+    "Triheptanoin",
+    "OXCT1",
+    "SIRT3",
+    "MMUT"
+  ],
+  "related": [
+    "finding:par-c7-capacity",
+    "finding:par-ketolysis"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Odd-chain carbon fate",
+  "finding": "Labelled heptanoate yielded about 70% M+3 enrichment in mouse brain propionyl-CoA and about 2% in succinyl-CoA.",
+  "limits": "Different pools do not measure conversion efficiency or neuronal rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-23072752",
+    "pmid-20691264"
+  ],
+  "show_limits": true,
+  "pmid": "23072752",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-direct-drive",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 51,
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "PVALB",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-input",
+    "finding:par-kv3-context",
+    "finding:par-girk",
+    "finding:par-c7-bhb"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Direct versus circuit-driven inhibition",
+  "finding": "Reduced excitation could preserve a principal cell while depriving an interneuron of recruitment. Test for preserved direct PV output during failed network recruitment.",
+  "limits": "Abandon a recruitment-only explanation if the direct late response fails with verified axonal input. Measure injury and recurrence separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-27522071",
+    "pmid-18957298"
+  ],
+  "show_limits": true,
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

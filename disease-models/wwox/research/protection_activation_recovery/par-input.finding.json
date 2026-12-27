@@ -1,0 +1,28 @@
+{
+  "id": "par-input",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch.md",
+  "line": 45,
+  "topics": [
+    "ADORA1",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-pv-region",
+    "finding:par-adk"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Interneuron recruitment",
+  "finding": "Rat layer 4 excitatory drive to interneurons retained 36% during adenosine exposure while the reciprocal inhibitory response retained 93%.",
+  "limits": "Connection types only. Different layers can show direct inhibition of release. No WWOX attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "pmid-27522071"
+  ],
+  "show_limits": true,
+  "pmid": "27522071",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}

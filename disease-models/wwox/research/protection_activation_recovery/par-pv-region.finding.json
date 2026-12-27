@@ -1,0 +1,30 @@
+{
+  "id": "par-pv-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch.md",
+  "line": 43,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "ADORA1",
+    "ABCC8",
+    "KCNJ11"
+  ],
+  "related": [
+    "finding:par-pv-panel",
+    "finding:par-subfield"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public research on inhibitory recovery and metabolism.",
+  "endpoint": "Regional control for PV comparisons",
+  "finding": "Adora1 was 0.891 in cortical PV and 1.011 in cortical excitatory profiles. Matched hippocampal PV support included just five targeted profiles.",
+  "limits": "Insufficient evidence for a cell-class by region interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.6",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1ef0f0641701e64ce0726500978f1cf7c3059365"
+}
