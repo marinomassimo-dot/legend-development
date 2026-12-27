@@ -1,0 +1,3 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+83	sfn-selenite	Stable			H	H			Hold. Liver-derived carrier could matter in profound depletion. Local maintenance makes extrapolation from a lower serum protein uncertain.	No automatic CNS penalty from a peripheral decrease alone. Paired central exposure and incorporation remain unresolved.
+83	nac-sfn	Weakened	1	1	B	B	3	3	Simultaneous exposure may blunt NRF2 induction at high NAC excess. Retain the high-value comparison while separating timing and active species.	B retained. High nominal exposure in liver cells cannot be assumed to occur at a neural target.

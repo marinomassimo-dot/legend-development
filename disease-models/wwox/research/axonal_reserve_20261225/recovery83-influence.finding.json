@@ -1,0 +1,29 @@
+{
+  "id": "recovery83-influence",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery83.md",
+  "topics": [
+    "TXNRD1",
+    "GPX1",
+    "GSR",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery82-matched",
+    "finding:recovery82-compare"
+  ],
+  "context": "Research review 83. Challenge the cellular contrast with technical and biological reweighting. Then distinguish hepatic supply, local retention and alternative receptor functions before inferring a neuronal shortage.",
+  "endpoint": "Txnrd1 separation survives several technical models",
+  "finding": "Across seven matching specifications and three weighting schemes, the subclass 052 to other inhibitory quotient of guide effects ranged from 1.226 to 2.492 for Txnrd1. For Gpx1 it ranged from 0.525 to 1.061. Equal litter weighting with mitochondrial percentage matching yielded 1.034 for Gpx1.",
+  "limits": "The 21 specifications reuse one experiment. Extra matching can condition on consequences of the perturbation and change the animals represented.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.83",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "c4136c362ee318da969d04c01a948cdefe2a9c9a",
+  "line": 11
+}

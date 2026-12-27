@@ -1,0 +1,29 @@
+{
+  "id": "recovery83-timing",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery83.md",
+  "topics": [
+    "Sulforaphane",
+    "NAC",
+    "NRF2",
+    "SELENOP"
+  ],
+  "related": [
+    "finding:recovery82-serum",
+    "finding:recovery82-transport"
+  ],
+  "context": "Research review 83. Challenge the cellular contrast with technical and biological reweighting. Then distinguish hepatic supply, local retention and alternative receptor functions before inferring a neuronal shortage.",
+  "endpoint": "NAC could attenuate both a liability and intended induction",
+  "finding": "The authors report that NAC counteracted both the fall in hepatocyte selenoprotein P and NRF2 activation with sulforaphane. The illustrated simultaneous exposure used a 500 to 1 nominal NAC to sulforaphane molar ratio.",
+  "limits": "Supplement pages 13 and 22, S9b and S18. The liver GSH comparison in S9a uses mice. It cannot verify the mechanism of the cell blot in S9b. No replicate-level uncertainty or neural recovery is shown in that panel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.83",
+  "evidence_sets": [
+    "pmid-37857700"
+  ],
+  "show_limits": true,
+  "pmid": "37857700",
+  "source_blob": "c4136c362ee318da969d04c01a948cdefe2a9c9a",
+  "line": 29
+}

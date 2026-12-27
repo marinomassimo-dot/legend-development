@@ -526,3 +526,9 @@ Add sulforaphane plus sodium selenite as a held mechanistic test. The subgroup c
 [Does the redox split survive a comparison within the same animals?](../axonal_reserve_20261225/recovery82.md) · [Mechanism](2026-12-27.82.json) · [Delivery](delivery/2026-12-27.82.json)
 
 Keep sulforaphane plus selenite on hold with a weaker transfer rationale. Prioritize a class-resolved reductase comparison over an assumption of general GPX1 deficiency.
+
+## 2026-12-27T05:59:55Z · Cycle 83
+
+[Could local selenium retention uncouple a peripheral interaction from neuronal supply?](../axonal_reserve_20261225/recovery83.md) · [Mechanism](2026-12-27.83.json) · [Delivery](delivery/2026-12-27.83.json)
+
+Weaken the expectation of an unconditional concurrent benefit. Preserve priority for a comparison capable of distinguishing compatibility from interference. A change in peripheral carrier alone cannot establish brain harm.

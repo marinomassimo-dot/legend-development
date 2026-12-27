@@ -1,0 +1,29 @@
+{
+  "id": "recovery83-receptor",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery83.md",
+  "topics": [
+    "LRP8",
+    "SELENOP",
+    "PVALB",
+    "Selenium"
+  ],
+  "related": [
+    "finding:recovery83-influence",
+    "finding:recovery82-transport"
+  ],
+  "context": "Research review 83. Challenge the cellular contrast with technical and biological reweighting. Then distinguish hepatic supply, local retention and alternative receptor functions before inferring a neuronal shortage.",
+  "endpoint": "No comparable Lrp8 separation in these profiles",
+  "finding": "Within the 35 shared mice, Lrp8 RNA guide to control was 1.030 in subclass 052 and 0.945 in other inhibitory cells. The class quotient across the same sensitivities spanned 0.910 to 1.101.",
+  "limits": "This does not establish equivalent receptor function or unchanged splicing. Other inhibitory profiles had higher mean expression than 052 in this sample. Selenop itself was too sparse for a cell-specific transport conclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.83",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "c4136c362ee318da969d04c01a948cdefe2a9c9a",
+  "line": 13
+}

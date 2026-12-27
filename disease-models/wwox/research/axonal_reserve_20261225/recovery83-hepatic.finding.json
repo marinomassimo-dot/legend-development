@@ -1,0 +1,28 @@
+{
+  "id": "recovery83-hepatic",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery83.md",
+  "topics": [
+    "SELENOP",
+    "Selenium",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery82-serum",
+    "finding:recovery83-receptor"
+  ],
+  "context": "Research review 83. Challenge the cellular contrast with technical and biological reweighting. Then distinguish hepatic supply, local retention and alternative receptor functions before inferring a neuronal shortage.",
+  "endpoint": "Hepatic loss can spare brain selenium",
+  "finding": "Liver-specific Trsp deletion lowered serum selenium from 298 to 50 micrograms per litre while brain selenium was preserved.",
+  "limits": "Hepatic disruption affects many selenoproteins. The comparison does not imply that peripheral supply is dispensable during prolonged deprivation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.83",
+  "evidence_sets": [
+    "pmid-15638810"
+  ],
+  "show_limits": true,
+  "pmid": "15638810",
+  "source_blob": "c4136c362ee318da969d04c01a948cdefe2a9c9a",
+  "line": 17
+}

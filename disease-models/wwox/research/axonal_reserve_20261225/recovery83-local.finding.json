@@ -1,0 +1,28 @@
+{
+  "id": "recovery83-local",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery83.md",
+  "topics": [
+    "SELENOP",
+    "GPX1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery83-hepatic",
+    "finding:recovery83-rescue"
+  ],
+  "context": "Research review 83. Challenge the cellular contrast with technical and biological reweighting. Then distinguish hepatic supply, local retention and alternative receptor functions before inferring a neuronal shortage.",
+  "endpoint": "Cell-specific local deletion leaves other brain sources",
+  "finding": "Nestin-mediated deletion reduced Selenop in astrocytes while microglia and endothelial cells retained expression. Regional Gpx1 RNA showed no clear loss.",
+  "limits": "Figures 1–2 and 6. Residual supply and a transcript endpoint preclude concluding that local retention is dispensable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.83",
+  "evidence_sets": [
+    "pmid-41612851"
+  ],
+  "show_limits": true,
+  "pmid": "41612851",
+  "source_blob": "c4136c362ee318da969d04c01a948cdefe2a9c9a",
+  "line": 21
+}
