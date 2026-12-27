@@ -1,0 +1,29 @@
+{
+  "id": "recovery86-receptor",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery86.md",
+  "topics": [
+    "P2RX7",
+    "PANX1",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery86-panx",
+    "finding:recovery85-levels"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "A purinergic signal needs a cell identity check",
+  "finding": "At five depth bands Panx1 guide to control was 1.014 in Pvalb 052 and 1.016 in predicted excitatory cells. P2rx7 was 1.448 and 1.333 on only 33 and 63 guide molecules respectively. Slc1a1 was 1.045 and 0.988.",
+  "limits": "Ggt1 and the organic anion transporters were sparse. RNA in a neuronal profile cannot assign receptor protein or barrier function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 31
+}

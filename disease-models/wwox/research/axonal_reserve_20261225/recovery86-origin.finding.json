@@ -1,0 +1,27 @@
+{
+  "id": "recovery86-origin",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery86.md",
+  "topics": [
+    "P2RX7",
+    "Microglia",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:recovery86-receptor"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "A glial origin remains a serious alternative",
+  "finding": "A reporter and nanobody comparison detected dominant P2X7 protein in microglia, Bergmann glia and oligodendrocytes and did not verify widespread neuronal expression.",
+  "limits": "Mouse model and detection sensitivity matter. Neuronal assignment requires independent protein and functional evidence even if the nuclear RNA survives a contamination check.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "pmid-30074479"
+  ],
+  "show_limits": true,
+  "pmid": "30074479",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 33
+}

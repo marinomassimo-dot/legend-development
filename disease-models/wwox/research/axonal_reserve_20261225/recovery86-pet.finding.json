@@ -1,0 +1,28 @@
+{
+  "id": "recovery86-pet",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery86.md",
+  "topics": [
+    "Probenecid",
+    "ABCC1",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery86-levels",
+    "finding:recovery85-sfn"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "Human peripheral and cerebral tracer responses can diverge",
+  "finding": "In seven adults probenecid reduced urinary clearance of tracer radioactivity relative to plasma by about half. No clear cortical or cerebellar elimination change was detected.",
+  "limits": "Figures 3–5. Limited sensitivity for slow brain elimination. This is neither NAC kinetics nor a direct test of astrocytic glutathione export.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "pmid-39920267"
+  ],
+  "show_limits": true,
+  "pmid": "39920267",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 15
+}

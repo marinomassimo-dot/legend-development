@@ -1,0 +1,3 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+86	nac-probenecid	Stable	6	6	B	B	3	3	Keep the measured exposure comparison and the direct injury result. Substantial neuronal PANX1 block and a universal gain from glial retention are weak explanations.	B. Evidence for systemic disposition is stronger than evidence for target engagement at brain channels. Injury-specific CSF measurements do not identify free neuronal exposure.
+86	nac-sfn	Stable	1	1	B	B	3	3	Keep intercellular precursor processing in the comparison. A glial GSH increase by itself need not deliver usable cysteine to the target neuron.	No gain in joint exposure evidence from the separate NAC and probenecid study.

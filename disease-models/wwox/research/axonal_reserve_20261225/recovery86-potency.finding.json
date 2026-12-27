@@ -1,0 +1,28 @@
+{
+  "id": "recovery86-potency",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery86.md",
+  "topics": [
+    "Probenecid",
+    "PANX1",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery86-levels",
+    "finding:recovery85-nac"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "A large direct channel block is a weak default explanation",
+  "finding": "The approximate half-inhibitory concentration for pannexin currents in the oocyte study was 150 micromolar, almost seven times the highest of those three mean CSF concentrations.",
+  "limits": "Figure 2. Comparisons across species, preparations and total versus free levels cannot determine occupancy or rule out a partial effect. Do not equate transport inhibition with channel inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "pmid-18596212"
+  ],
+  "show_limits": true,
+  "pmid": "18596212",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 13
+}

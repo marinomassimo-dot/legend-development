@@ -1,0 +1,28 @@
+{
+  "id": "recovery86-direct",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery86.md",
+  "topics": [
+    "NAC",
+    "Probenecid",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery85-relay",
+    "finding:recovery85-oxidized"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "The pair can outperform NAC after direct neuronal injury",
+  "finding": "After mechanical stretch, the combination improved intracellular GSH preservation and reduced neuronal death compared with NAC alone.",
+  "limits": "Figure 1A and D. Neuronal injury and survival do not measure donor glial supply or a second functional response. An incremental result does not by itself establish synergy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "pmid-26830358"
+  ],
+  "show_limits": true,
+  "pmid": "26830358",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 25
+}

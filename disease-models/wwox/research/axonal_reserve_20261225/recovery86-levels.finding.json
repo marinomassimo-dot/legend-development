@@ -1,0 +1,28 @@
+{
+  "id": "recovery86-levels",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery86.md",
+  "topics": [
+    "Probenecid",
+    "NAC",
+    "Cerebrospinal fluid"
+  ],
+  "related": [
+    "finding:recovery84-child",
+    "finding:recovery85-nac"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "Probenecid in CSF is measurable without resolving the neural target",
+  "finding": "The reported group means of 5.4, 6.2 and 4.6 micrograms per mL at 24, 48 and 72 hours correspond to 18.9, 21.7 and 16.1 micromolar probenecid.",
+  "limits": "Figure 3B, total CSF after severe paediatric brain injury. The individual peak, unbound concentration and exposure in WOREE neurons are unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "pmid-28686657"
+  ],
+  "show_limits": true,
+  "pmid": "28686657",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 11
+}

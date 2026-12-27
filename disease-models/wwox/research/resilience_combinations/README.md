@@ -544,3 +544,9 @@ Retain a high priority for resolving the interaction. The evidence weakens an as
 [Does efflux remove a protective agent or supply a neighbouring neuron?](../axonal_reserve_20261225/recovery85.md) · [Mechanism](2026-12-27.85.json) · [Delivery](delivery/2026-12-27.85.json)
 
 Weaken the simple retention rationale for NAC with probenecid. Retain the distinct exposure question. New information about efflux must be interpreted by species and cellular source.
+
+## 2026-12-27T06:13:58Z · Cycle 86
+
+[Can a gain in NAC exposure be distinguished from an effect on channel activity?](../axonal_reserve_20261225/recovery86.md) · [Mechanism](2026-12-27.86.json) · [Delivery](delivery/2026-12-27.86.json)
+
+Retain the exposure comparison, separate cell-specific effects and check glial origin before considering a purinergic mechanism. No new channel intervention earns a position.

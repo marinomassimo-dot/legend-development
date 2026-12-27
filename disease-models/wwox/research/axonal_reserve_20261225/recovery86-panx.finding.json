@@ -1,0 +1,27 @@
+{
+  "id": "recovery86-panx",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery86.md",
+  "topics": [
+    "PANX1",
+    "Astrocytes",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery86-potency"
+  ],
+  "context": "Research review 86. Separate pharmacokinetics, transmitter release and transfer of glutathione precursors. Compare the scale of a measured CSF exposure with channel pharmacology and test whether the Wwox screen identifies a cell target.",
+  "endpoint": "Neuronal and astroglial channel deletion can oppose one another",
+  "finding": "In a kainate comparison, mean times from the first EEG spike to status were 14.69 minutes in controls, 21.80 with neuronal deletion, 10.69 with astroglial deletion and 12.76 with global deletion.",
+  "limits": "Figure 3B, 7, 6, 6 and 6 mice respectively. The global difference was not significant. This is a progression endpoint in a provoked model. First seizure and repeated physiological responses are distinct.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.86",
+  "evidence_sets": [
+    "pmid-33910381"
+  ],
+  "show_limits": true,
+  "pmid": "33910381",
+  "source_blob": "19ff59830279735b1829ceb44c9736f1869f3e80",
+  "line": 19
+}
