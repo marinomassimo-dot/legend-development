@@ -1,0 +1,30 @@
+{
+  "id": "recovery63-matrix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery63.md",
+  "topics": [
+    "WWOX",
+    "MCU",
+    "MICU1",
+    "TMEM65",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery63-surface",
+    "finding:recovery62-nuclear"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "Both mitochondrial entry and exit candidates are lower",
+  "finding": "The corresponding Mcu, Micu1, Tmem65 and Ckmt1 ratios were 0.745, 0.745, 0.655 and 0.848, with Ckb at 1.410. Relative to five matrix references the first three were 0.694, 0.694 and 0.611. Tmem65 relative to membrane and respiratory panels was 0.616 and 0.572.",
+  "limits": "Post hoc panel in the same nuclear pools. The Slc8b1 result rests on only four and five UMIs. Lower uptake and slower exit could have opposing effects on matrix calcium.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 25
+}

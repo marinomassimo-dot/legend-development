@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 63 · 2026-12-27 02:23:09 UTC
+
+[Galeno order](2026-12-27.63.json) · [Mechanism order](../2026-12-27.63.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery63.md)
+
+OV350 plus creatine stays on hold. Distinguish total tissue exposure from useful chloride recovery and local energy availability.
+
 ### Cycle 62 · 2026-12-27 02:16:55 UTC
 
 [Galeno order](2026-12-27.62.json) · [Mechanism order](../2026-12-27.62.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery62.md)

@@ -1,0 +1,3 @@
+edition	id	assessment	previous_mechanism	mechanism	previous_tier	tier	previous_delivery	delivery	decision	exposure
+63	ov350-creatine	Stable			H	H			Hold. A chloride recovery endpoint exists, but the genetic KCC2 result and the CKB interaction do not establish an incremental effect of creatine.	H retained. Total mouse brain after intravenous OV350 and separate creatine exposure cannot establish usable joint neuronal concentrations.
+63	creatine-pyruvate	Stable	3	3	C	C	9	9	The compartment using ATP matters. A larger second peak can result from slow calcium removal. Preserve the energy comparison with actual late function measured.	C retained. No new joint exposure data or correction of pyruvate input constraints.

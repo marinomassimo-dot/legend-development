@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-frequency",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "NPTN",
+    "Calcium",
+    "ATP2B2"
+  ],
+  "related": [
+    "finding:recovery62-calcium",
+    "finding:recovery62-fork"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "A neuroplastin variant separates two stimulation rates",
+  "finding": "For ten stimuli the ratios of reported dendritic calcium decay times for audio-1 versus overexpressed WT Np65 were 0.59/0.63 at 10 Hz and 1.16/0.88 at 100 Hz.",
+  "limits": "At 100 Hz the peak also differed. These ratios do not test an interaction at matched load. Control decay was 1.15 at the higher rate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-38879011"
+  ],
+  "show_limits": true,
+  "pmid": "38879011",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 11
+}

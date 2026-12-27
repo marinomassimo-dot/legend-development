@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-compound",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "OV350",
+    "SLC12A5",
+    "Chloride"
+  ],
+  "related": [
+    "finding:recovery63-recovery",
+    "finding:recovery63-ck"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "The small molecule comparison has an exposure boundary",
+  "finding": "Under an imposed load OV350 shifted the reported GABA reversal potential to −59.3 versus −47.4 mV with vehicle. At 30 minutes after intravenous exposure total mouse brain and plasma values were 41.5 and 7.6 micromolar respectively.",
+  "limits": "Total tissue is not unbound neuronal exposure. The compound and genetic manipulations are separate. No creatine comparison or WWOX rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-36889319"
+  ],
+  "show_limits": true,
+  "pmid": "36889319",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 45
+}

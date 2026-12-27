@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-na",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "Calcium",
+    "SLC8A1",
+    "Sodium"
+  ],
+  "related": [
+    "finding:recovery63-local",
+    "finding:recovery62-fork"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "A different terminal relies heavily on sodium gradients",
+  "finding": "At the calyx of Held the estimated PMCA contribution was 23.8 ± 1.7% at a calcium increment of one micromolar. Lower extracellular sodium increased the final calcium increment after a train from 1.88 to 4.95 micromolar, n=3.",
+  "limits": "A highly specialized terminal. Sodium exchange and mitochondrial handling can compensate at different loads.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-15987935"
+  ],
+  "show_limits": true,
+  "pmid": "15987935",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 17
+}

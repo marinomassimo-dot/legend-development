@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-ampa",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "NPTN",
+    "GRIA1",
+    "Plasticity"
+  ],
+  "related": [
+    "finding:recovery63-frequency",
+    "finding:recovery62-alternative"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "A neuroplastin effect can bypass its native transmembrane region",
+  "finding": "A construct retaining the extracellular Np65 domain restored AMPA-mediated currents and long-term potentiation after Nptn loss in CA1. The current comparison used 13 pairs from four mice.",
+  "limits": "Calcium clearance and PMCA were not tested together with that rescue. Receptor stabilization remains a rival.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-33627404"
+  ],
+  "show_limits": true,
+  "pmid": "33627404",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 19
+}

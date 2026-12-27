@@ -1,0 +1,30 @@
+{
+  "id": "recovery63-surface",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery63.md",
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "ATP2B1",
+    "ATP2B2",
+    "ATP2B4"
+  ],
+  "related": [
+    "finding:recovery62-nuclear",
+    "finding:recovery63-frequency"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "The PMCA isoforms disagree",
+  "finding": "In state-matched P17 excitatory nuclei Atp2b1, Atp2b2, Atp2b3 and Atp2b4 were respectively 1.235, 0.913, 0.838 and 0.740 times control. Slc12a5 was 1.109.",
+  "limits": "One pool per group, weight 809. Neither partial isoform substitution nor decreased surface pump stability can be resolved with RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 23
+}

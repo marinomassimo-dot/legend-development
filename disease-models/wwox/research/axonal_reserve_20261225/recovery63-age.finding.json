@@ -1,0 +1,30 @@
+{
+  "id": "recovery63-age",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery63.md",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "MCU",
+    "TMEM65",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery63-matrix",
+    "finding:recovery62-mosaic"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "The mitochondrial signal is not shared across all inhibitory contexts",
+  "finding": "In isocortical mosaic PV nuclei Wwox was 0.763, Mcu 0.904, Tmem65 1.041 and Ckmt1 0.893 versus the two control arms. Slc16a7 was 1.276 at day 37 and 0.813 at day 42 with only 21 and 33 guide UMIs. Equal litter weighting changed the earlier ratio to 1.011.",
+  "limits": "Three and five separate litters, overlap weights 32 and 66. This cannot identify an age effect. Different cell class, region and model from the P17 contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 31
+}

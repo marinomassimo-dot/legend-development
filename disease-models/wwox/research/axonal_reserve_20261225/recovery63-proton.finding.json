@@ -1,0 +1,29 @@
+{
+  "id": "recovery63-proton",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "SLC8B1",
+    "TMEM65",
+    "Mitochondria",
+    "Calcium"
+  ],
+  "related": [
+    "finding:recovery63-carrier",
+    "finding:recovery63-matrix"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "SLC8B1 cannot serve as the sole proxy for sodium-dependent removal",
+  "finding": "Structural and functional work on NCLX supports proton-coupled calcium exchange, with pH and ion dependence tested in an expression system.",
+  "limits": "The disputed assignment cannot be resolved from nuclear RNA. Other proteins may still interact in intact cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-40931067"
+  ],
+  "show_limits": true,
+  "pmid": "40931067",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 29
+}

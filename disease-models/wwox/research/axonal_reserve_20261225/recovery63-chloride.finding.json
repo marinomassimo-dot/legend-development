@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-chloride",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "GABA",
+    "Chloride",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery62-overlap",
+    "finding:recovery63-larger"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "A chloride load can reverse the response to a subsequent input",
+  "finding": "At 250 ms following optogenetic chloride loading, evoked firing probability rose from 0.37 to 0.82 versus 0.43 to 0.45 for a proton pump control. Under gramicidin a GABA pulse could trigger spikes.",
+  "limits": "Artificial fifteen-second load. Not the five-pulse ketogenic comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-22729174"
+  ],
+  "show_limits": true,
+  "pmid": "22729174",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 35
+}

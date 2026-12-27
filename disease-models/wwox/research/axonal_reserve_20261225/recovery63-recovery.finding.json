@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-recovery",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "SLC12A5",
+    "Chloride",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery63-chloride",
+    "finding:recovery63-brake"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "Faster chloride recovery is possible after a controlled load",
+  "finding": "Increasing KCC2 in principal cells reduced inhibitory current depression during a ten-pulse train. In a separate loading comparison the recovery time constant changed from 46.5 to 16.6 seconds with seven cells per group.",
+  "limits": "Genetic perturbation, artificial load and normalized traces. No compound interaction established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-30874549"
+  ],
+  "show_limits": true,
+  "pmid": "30874549",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 39
+}

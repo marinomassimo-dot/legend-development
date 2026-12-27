@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-brake",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery63.md",
+  "topics": [
+    "GABA",
+    "Chloride",
+    "Development"
+  ],
+  "related": [
+    "finding:recovery63-chloride",
+    "finding:recovery61-human"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "Depolarization alone cannot establish loss of inhibition",
+  "finding": "In early postnatal cortex a depolarizing response of about 6.7 mV in 15 cells was compatible with no evoked spike and net network inhibition.",
+  "limits": "Different age and preparation. A reversal potential more positive than resting voltage need not be above firing threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-26177896"
+  ],
+  "show_limits": true,
+  "pmid": "26177896",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 37
+}

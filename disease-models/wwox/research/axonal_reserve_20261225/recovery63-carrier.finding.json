@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-carrier",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery63.md",
+  "topics": [
+    "TMEM65",
+    "Calcium",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:recovery63-matrix",
+    "finding:recovery63-na"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "Sodium-dependent mitochondrial export merits a separate node",
+  "finding": "Purified TMEM65 reconstituted in liposomes supported sodium-dependent calcium exchange. Expression conferred exchange activity in a system lacking native activity.",
+  "limits": "Reconstitution does not measure transporter abundance or activity in WWOX. Evidence for the molecular route does not establish a disease target.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-40691517"
+  ],
+  "show_limits": true,
+  "pmid": "40691517",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 27
+}

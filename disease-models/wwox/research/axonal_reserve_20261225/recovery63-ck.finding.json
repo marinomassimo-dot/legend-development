@@ -1,0 +1,28 @@
+{
+  "id": "recovery63-ck",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery63.md",
+  "topics": [
+    "CKB",
+    "SLC12A5",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery63-recovery",
+    "finding:recovery63-matrix"
+  ],
+  "context": "Research review 63. Could calcium persistence or a changing chloride gradient explain a larger second response, and where might creatine add to recovery?",
+  "endpoint": "Brain creatine kinase is a plausible constraint on KCC2",
+  "finding": "Manipulating brain creatine kinase in a KCC2 expression system altered a chloride-sensitive reversal readout.",
+  "limits": "A kinase perturbation cannot establish benefit from supplying its substrate. KCC2 depends on the potassium gradient and does not directly hydrolyse ATP.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.63",
+  "evidence_sets": [
+    "pmid-16336223"
+  ],
+  "show_limits": true,
+  "pmid": "16336223",
+  "source_blob": "3c881bc12f99458475c55d06ffc0a3165ac864b1",
+  "line": 43
+}
