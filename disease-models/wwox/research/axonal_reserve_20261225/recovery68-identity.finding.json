@@ -1,0 +1,31 @@
+{
+  "id": "recovery68-identity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery68.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "RELN",
+    "NDNF",
+    "CPLX3",
+    "MPC1"
+  ],
+  "related": [
+    "finding:recovery68-litter",
+    "finding:recovery67-class"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "A richer identity match destabilizes the mitochondrial signal",
+  "finding": "Balancing detection of Lamp5 and Reln gave Slc16a7 1.244 and Mpc1 0.855 at weight 62. Adding Ndnf and Cplx3 gave 1.274 and 1.044 at weight 41. Under this richer rule Mpc1 ranged from 0.848 to 1.044 across depth choices.",
+  "limits": "Balancing can select against affected cells. The mechanism behind loss of the sign may involve changed weights, lost overlap or genuine state variation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 13
+}

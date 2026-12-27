@@ -1,0 +1,28 @@
+{
+  "id": "recovery68-supply",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery68.md",
+  "topics": [
+    "Glutamine",
+    "GABA",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery68-feedback",
+    "finding:recovery66-output"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "Recovery after a train can improve while failure during the train persists",
+  "finding": "In gliotic CA1, post-train evoked inhibitory responses reached 57.5% of baseline without added glutamine and 88.6% with it. There was no corresponding rescue during the train.",
+  "limits": "Figures 3 and 5. Direct bath exposure, no evidence of an increment from pyruvate or preservation of simultaneous excitation after supplementation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "pmid-20418874"
+  ],
+  "show_limits": true,
+  "pmid": "20418874",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 35
+}

@@ -1,0 +1,30 @@
+{
+  "id": "recovery68-kinase",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery68.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "CKMT1",
+    "CKB",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery68-identity",
+    "finding:recovery66-ck"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "The mitochondrial creatine kinase transcript deserves a different check",
+  "finding": "Ckmt1 was 0.750 in class 049, with 0.728–0.780 across single litter omissions. In the four-marker balance it was 0.735, 0.761 and 0.838 at 3, 5 and 10 depth bands. Ckb was 1.045 before the additional match.",
+  "limits": "Exploratory screen with many possible transcripts. Compartment, catalytic activity and transport to the terminal remain unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 15
+}

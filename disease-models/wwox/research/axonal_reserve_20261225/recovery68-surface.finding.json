@@ -1,0 +1,28 @@
+{
+  "id": "recovery68-surface",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery68.md",
+  "topics": [
+    "MCT2",
+    "NPTN",
+    "Lactate"
+  ],
+  "related": [
+    "finding:recovery68-partners",
+    "finding:recovery66-nonpv"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "Surface recruitment changes uptake independently of a transcript screen",
+  "finding": "Reducing endogenous neuroplastin in Xenopus oocytes expressing MCT2 decreased surface localization and lactate uptake.",
+  "limits": "Figure 3. Heterologous cells establish a trafficking alternative. They cannot establish its limiting role in cortical Lamp5 neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "pmid-24260123"
+  ],
+  "show_limits": true,
+  "pmid": "24260123",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 21
+}

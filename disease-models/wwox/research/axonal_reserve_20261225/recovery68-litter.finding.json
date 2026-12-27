@@ -1,0 +1,29 @@
+{
+  "id": "recovery68-litter",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery68.md",
+  "topics": [
+    "WWOX",
+    "LAMP5",
+    "MPC1",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:recovery67-lamp",
+    "finding:recovery67-background"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "No individual litter or mouse explains the original directions",
+  "finding": "Within predicted cortical class 049 at five depth bands, dropping any one of eight litters left Slc16a7 at 1.195–1.445 and Mpc1 at 0.791–0.900. Dropping each of 37 mice also retained the joint direction.",
+  "limits": "These are fixed-stratum sensitivity ranges. The same 63 matched units per arm contribute to the base comparison. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 11
+}

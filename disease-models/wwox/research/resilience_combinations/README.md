@@ -436,3 +436,9 @@ Keep NV354 with creatine on hold. Separate oxidative cost during recovery from p
 [Which inhibitory cells carry the contrast, and did creatine reduce the work?](../axonal_reserve_20261225/recovery67.md) · [Mechanism](2026-12-27.67.json) · [Delivery](delivery/2026-12-27.67.json)
 
 Preserve creatine with pyruvate as a conditional comparison. Require actual output matching and separate assessment of the Lamp5 signal. No promotion of an interneuron-targeted pair.
+
+## 2026-12-27T03:28:28Z · Cycle 68
+
+[Is the apparent Lamp5 mismatch intrinsic to the cell?](../axonal_reserve_20261225/recovery68.md) · [Mechanism](2026-12-27.68.json) · [Delivery](delivery/2026-12-27.68.json)
+
+Withdraw a uniform Lamp5 mitochondrial entry assumption. Check enzyme capacity and inhibitory timing independently. Keep the two pairs as controlled comparisons without assigning a responder subclass.

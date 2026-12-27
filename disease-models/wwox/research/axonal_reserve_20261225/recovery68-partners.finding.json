@@ -1,0 +1,30 @@
+{
+  "id": "recovery68-partners",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery68.md",
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "MCT2",
+    "EMB",
+    "BSG"
+  ],
+  "related": [
+    "finding:recovery68-identity",
+    "finding:recovery65-span"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "Chaperone and transporter transcripts do not move in unison",
+  "finding": "In the same predicted class, Nptn was 1.104, Emb 0.909 and Bsg 0.969. Slc16a7 detection was 1.266 and joint detection with Mpc1 was 1.081.",
+  "limits": "A ratio of detected fractions does not show that the same cell increased one product and lost the other. The screen does not report membrane abundance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 19
+}

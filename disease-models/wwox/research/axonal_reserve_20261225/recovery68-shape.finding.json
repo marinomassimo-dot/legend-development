@@ -1,0 +1,28 @@
+{
+  "id": "recovery68-shape",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery68.md",
+  "topics": [
+    "LAMP5",
+    "Neurogliaform cells",
+    "GABA-B"
+  ],
+  "related": [
+    "finding:recovery68-identity",
+    "finding:recovery67-timing"
+  ],
+  "context": "Research review 68. Would the transport mismatch survive a change of litter and identity definition? Which timing and target of inhibition would make it relevant to recovery?",
+  "endpoint": "A predicted molecular class cannot specify the inhibitory waveform",
+  "finding": "In cortical recordings, neurogliaform and canopy cells evoked inhibitory potentials in 13 of 18 and 8 of 45 tested pairs with layer 2 pyramidal cells. A detectable GABA-B contribution to the area was reported for the former.",
+  "limits": "Figure 8. Connection rates depend on selection and geometry. No assignment of the mosaic class to one functional identity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.68",
+  "evidence_sets": [
+    "pmid-30413647"
+  ],
+  "show_limits": true,
+  "pmid": "30413647",
+  "source_blob": "8fe40ee083903e7ccb4a84f8d0dd8ed7bfd555ff",
+  "line": 27
+}
