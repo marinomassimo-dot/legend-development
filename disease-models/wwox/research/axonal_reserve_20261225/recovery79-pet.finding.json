@@ -1,0 +1,28 @@
+{
+  "id": "recovery79-pet",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery79.md",
+  "topics": [
+    "Ascorbate",
+    "Choroid plexus",
+    "Cerebrospinal fluid"
+  ],
+  "related": [
+    "finding:recovery78-lipid",
+    "finding:recovery78-family"
+  ],
+  "context": "Research review 79. Use the paediatric trial margins to test what is identifiable. Distinguish exposure in CSF from neuronal access and measure the relevance of a possible fuel constraint in the Wwox screen.",
+  "endpoint": "Early appearance in CSF can coexist with little parenchymal tracer",
+  "finding": "In the eight-person dynamic PET series, signal appeared first in the choroid plexus and increased in CSF with little parenchymal activity in 45 minutes.",
+  "limits": "Figures 2–3. A fluorinated analogue and short observation. Delayed entry and local turnover remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.79",
+  "evidence_sets": [
+    "pmid-42934786"
+  ],
+  "show_limits": true,
+  "pmid": "42934786",
+  "source_blob": "b330098cf0c9500ffe64df0aba0899a2ec72f063",
+  "line": 19
+}

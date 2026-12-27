@@ -1,0 +1,27 @@
+{
+  "id": "recovery79-report",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery79.md",
+  "topics": [
+    "Seizures",
+    "Ascorbate",
+    "Alpha-tocopherol"
+  ],
+  "related": [
+    "finding:recovery79-bounds"
+  ],
+  "context": "Research review 79. Use the paediatric trial margins to test what is identifiable. Distinguish exposure in CSF from neuronal access and measure the relevance of a possible fuel constraint in the Wwox screen.",
+  "endpoint": "Limit the weight of the trial for aetiology-specific decisions",
+  "finding": "The sex-count entries in Table 1 sum to 53 and 47 rather than the stated 50 in each arm. The vitamin E and outcome margins used above do sum to the stated arm sizes.",
+  "limits": "Treat the discrepancy as unresolved. Baseline seizure counts by arm are absent from this table. No EEG corroboration was identified in the outcome definition. Do not repair or impute the sex entries.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.79",
+  "evidence_sets": [
+    "pmid-39280329"
+  ],
+  "show_limits": true,
+  "pmid": "39280329",
+  "source_blob": "b330098cf0c9500ffe64df0aba0899a2ec72f063",
+  "line": 13
+}

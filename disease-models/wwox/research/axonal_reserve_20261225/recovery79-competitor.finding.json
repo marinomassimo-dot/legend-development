@@ -1,0 +1,27 @@
+{
+  "id": "recovery79-competitor",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery79.md",
+  "topics": [
+    "Alpha-tocopherol",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery79-bounds",
+    "finding:recovery78-single"
+  ],
+  "context": "Research review 79. Use the paediatric trial margins to test what is identifiable. Distinguish exposure in CSF from neuronal access and measure the relevance of a possible fuel constraint in the Wwox screen.",
+  "endpoint": "The vitamin E arm remains necessary in a comparison of the pair",
+  "finding": "An older paediatric study reported a significant seizure reduction in ten of twelve children receiving vitamin E as an adjunct versus none of twelve controls.",
+  "limits": "Abstract, different study and response criterion. This does not resolve the added value of vitamin C in the more recent study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.79",
+  "evidence_sets": [
+    "pmid-2643513"
+  ],
+  "show_limits": true,
+  "pmid": "2643513",
+  "source_blob": "b330098cf0c9500ffe64df0aba0899a2ec72f063",
+  "line": 15
+}

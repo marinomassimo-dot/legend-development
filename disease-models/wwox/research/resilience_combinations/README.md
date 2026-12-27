@@ -502,3 +502,9 @@ Keep the two mechanism leaders tied on different questions. Do not equate either
 [How stable is the first delivery tier?](../axonal_reserve_20261225/recovery78.md) · [Mechanism](2026-12-27.78.json) · [Delivery](delivery/2026-12-27.78.json)
 
 Retain the first delivery tie with explicit reasons. Strengthen interest in the C plus E seizure comparison and preserve the distinction from functional recovery. Do not rely on methyl sparing to support nicotinamide plus creatine.
+
+## 2026-12-27T05:23:18Z · Cycle 79
+
+[Can initial vitamin status explain a response without a general combination advantage?](../axonal_reserve_20261225/recovery79.md) · [Mechanism](2026-12-27.79.json) · [Delivery](delivery/2026-12-27.79.json)
+
+Preserve the CSF-based tier while making the uncertainty of neuronal loading explicit. A child seizure result in another population cannot establish an incremental WOREE recovery effect.
