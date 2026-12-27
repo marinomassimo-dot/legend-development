@@ -1,0 +1,28 @@
+{
+  "id": "recovery78-events",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery78.md",
+  "topics": [
+    "Ascorbate",
+    "Alpha-tocopherol",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery78-lipid",
+    "finding:recovery77-seizures"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "The responder contrast persists across missing binary classifications",
+  "finding": "A paediatric trial in drug-resistant epilepsy reported at least 50 percent seizure reduction in 40 of 50 versus 16 of 50 over eight weeks, a difference of 48 percentage points. Treating the eight and four outside the per-protocol populations as unknown yields a difference from 40 to 64 points across all 45 allocations.",
+  "limits": "Methods and Tables 2–4. This range addresses binary outcome assignment only. It cannot resolve outcome ascertainment, baseline imbalance, treatment changes or disease transfer. No individual component, WWOX-specific group or repeated output measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-39280329"
+  ],
+  "show_limits": true,
+  "pmid": "39280329",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 17
+}

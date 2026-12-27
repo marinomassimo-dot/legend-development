@@ -1,0 +1,28 @@
+{
+  "id": "recovery78-lesion",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery78.md",
+  "topics": [
+    "Nicotinamide",
+    "Creatine",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery78-methyl",
+    "finding:recovery77-adapt"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "An injury comparison retains the reserve question",
+  "finding": "In the rat striatal malonate study the pair improved lesion protection compared with creatine alone.",
+  "limits": "Figure 2. Same structural result previously cited. It cannot establish a methyl mechanism, a formal interaction, fractional phosphocreatine recovery or next-train output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-10727643"
+  ],
+  "show_limits": true,
+  "pmid": "10727643",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 27
+}

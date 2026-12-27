@@ -1,0 +1,29 @@
+{
+  "id": "recovery78-lipid",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery78.md",
+  "topics": [
+    "Ascorbate",
+    "Alpha-tocopherol",
+    "Cerebrospinal fluid",
+    "Cholesterol"
+  ],
+  "related": [
+    "finding:recovery77-barrier",
+    "finding:recovery77-time"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "Lipid normalization changes the apparent exposure advantage",
+  "finding": "In two groups of ten adults, the reported CSF alpha-tocopherol fold changes were 1.56 with both vitamins and 1.23 with vitamin E alone. Dividing by the cholesterol fold changes gives 1.328 and 1.505. Using total fatty acids gives 1.533 and 1.112.",
+  "limits": "Figures 1–2 and Table 3. Sensitivity using aggregate values, baseline lipid imbalance and initially low vitamin C. No individual covariance or privileged reference. The absolute joint exposure observation survives.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-11461772"
+  ],
+  "show_limits": true,
+  "pmid": "11461772",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 11
+}

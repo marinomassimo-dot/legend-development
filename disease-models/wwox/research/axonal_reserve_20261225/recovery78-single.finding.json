@@ -1,0 +1,26 @@
+{
+  "id": "recovery78-single",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery78.md",
+  "topics": [
+    "Alpha-tocopherol",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery78-events"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "Vitamin E alone has a contrary adult seizure result",
+  "finding": "A crossover comparison in 43 people with uncontrolled epilepsy reported mean seizure frequencies of 11.8 under placebo and 13.7 under vitamin E, without a significant benefit.",
+  "limits": "Different age and endpoint from the paediatric trial. Cross-study subtraction cannot isolate the contribution of ascorbate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-8156959"
+  ],
+  "show_limits": true,
+  "pmid": "8156959",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 19
+}

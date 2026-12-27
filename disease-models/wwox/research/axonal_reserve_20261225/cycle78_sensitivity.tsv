@@ -1,0 +1,176 @@
+scenario	id	mechanism	evidence	actual_order	scenario_order	tied	hold
+current	nam-creatine	6	Separate CNS	1	1	2	26
+current	ascorbate-tocopherol	6	Joint CSF	1	1	2	26
+current	nac-sfn	1	Indirect CNS	3	3	6	26
+current	b2-ubiquinol	3	Indirect CNS	3	3	6	26
+current	creatine-coq	6	Indirect CNS	3	3	6	26
+current	nac-probenecid	6	Joint CSF	3	3	6	26
+current	nac-creatine	13	Separate CNS	3	3	6	26
+current	bhb-creatine	13	Separate CNS	3	3	6	26
+current	nam-pyruvate	1	Uncertain input	9	9	7	26
+current	creatine-pyruvate	3	Uncertain input	9	9	7	26
+current	pyruvate-nac	3	Uncertain input	9	9	7	26
+current	nr-creatine	13	Indirect CNS	9	9	7	26
+current	alcar-creatine	13	Indirect CNS	9	9	7	26
+current	nam-nac	23	Separate CNS	9	9	7	26
+current	nac-ascorbate	23	Separate CNS	9	9	7	26
+current	b2-naca	6	Restricted	16	16	20	26
+current	omaveloxolone-aebsf	6	Probe	16	16	20	26
+current	pyruvate-dca	6	Restricted	16	16	20	26
+current	nr-pyruvate	13	Uncertain input	16	16	20	26
+current	pyruvate-sfn	13	Uncertain input	16	16	20	26
+current	thiamine-pyruvate	13	Uncertain input	16	16	20	26
+current	nam-pyruvate-coq	20	Uncertain input	16	16	20	26
+current	b2-ubiquinol-creatine	20	Indirect CNS	16	16	20	26
+current	creatine-pyruvate-nac	20	Uncertain input	16	16	20	26
+current	lactate-pyruvate	23	Uncertain input	16	16	20	26
+current	pyruvate-ag1	23	Probe	16	16	20	26
+current	nam-my9b	23	Probe	16	16	20	26
+current	pyruvate-az67	23	Probe	16	16	20	26
+current	pyruvate-s1qel	23	Probe	16	16	20	26
+current	creatine-lactate	23	Uncertain input	16	16	20	26
+current	ag1-gsk2795039	23	Probe	16	16	20	26
+current	tic-nac	23	Probe	16	16	20	26
+current	sfn-creatine	23	Indirect CNS	16	16	20	26
+current	gln-pyruvate	23	Uncertain input	16	16	20	26
+current	creatine-lactate-pyruvate	35	Uncertain input	16	16	20	26
+joint	nam-creatine	6	Separate CNS	1	2	5	26
+joint	ascorbate-tocopherol	6	Joint CSF	1	1	1	26
+joint	nac-sfn	1	Indirect CNS	3	2	5	26
+joint	b2-ubiquinol	3	Indirect CNS	3	2	5	26
+joint	creatine-coq	6	Indirect CNS	3	2	5	26
+joint	nac-probenecid	6	Joint CSF	3	2	5	26
+joint	nac-creatine	13	Separate CNS	3	7	7	26
+joint	bhb-creatine	13	Separate CNS	3	7	7	26
+joint	nam-pyruvate	1	Uncertain input	9	7	7	26
+joint	creatine-pyruvate	3	Uncertain input	9	7	7	26
+joint	pyruvate-nac	3	Uncertain input	9	7	7	26
+joint	nr-creatine	13	Indirect CNS	9	7	7	26
+joint	alcar-creatine	13	Indirect CNS	9	7	7	26
+joint	nam-nac	23	Separate CNS	9	14	22	26
+joint	nac-ascorbate	23	Separate CNS	9	14	22	26
+joint	b2-naca	6	Restricted	16	14	22	26
+joint	omaveloxolone-aebsf	6	Probe	16	14	22	26
+joint	pyruvate-dca	6	Restricted	16	14	22	26
+joint	nr-pyruvate	13	Uncertain input	16	14	22	26
+joint	pyruvate-sfn	13	Uncertain input	16	14	22	26
+joint	thiamine-pyruvate	13	Uncertain input	16	14	22	26
+joint	nam-pyruvate-coq	20	Uncertain input	16	14	22	26
+joint	b2-ubiquinol-creatine	20	Indirect CNS	16	14	22	26
+joint	creatine-pyruvate-nac	20	Uncertain input	16	14	22	26
+joint	lactate-pyruvate	23	Uncertain input	16	14	22	26
+joint	pyruvate-ag1	23	Probe	16	14	22	26
+joint	nam-my9b	23	Probe	16	14	22	26
+joint	pyruvate-az67	23	Probe	16	14	22	26
+joint	pyruvate-s1qel	23	Probe	16	14	22	26
+joint	creatine-lactate	23	Uncertain input	16	14	22	26
+joint	ag1-gsk2795039	23	Probe	16	14	22	26
+joint	tic-nac	23	Probe	16	14	22	26
+joint	sfn-creatine	23	Indirect CNS	16	14	22	26
+joint	gln-pyruvate	23	Uncertain input	16	14	22	26
+joint	creatine-lactate-pyruvate	35	Uncertain input	16	14	22	26
+mechanism	nam-creatine	6	Separate CNS	1	1	4	26
+mechanism	ascorbate-tocopherol	6	Joint CSF	1	1	4	26
+mechanism	nac-sfn	1	Indirect CNS	3	1	4	26
+mechanism	b2-ubiquinol	3	Indirect CNS	3	1	4	26
+mechanism	creatine-coq	6	Indirect CNS	3	5	7	26
+mechanism	nac-probenecid	6	Joint CSF	3	5	7	26
+mechanism	nac-creatine	13	Separate CNS	3	5	7	26
+mechanism	bhb-creatine	13	Separate CNS	3	5	7	26
+mechanism	nam-pyruvate	1	Uncertain input	9	5	7	26
+mechanism	creatine-pyruvate	3	Uncertain input	9	5	7	26
+mechanism	pyruvate-nac	3	Uncertain input	9	5	7	26
+mechanism	nr-creatine	13	Indirect CNS	9	12	24	26
+mechanism	alcar-creatine	13	Indirect CNS	9	12	24	26
+mechanism	nam-nac	23	Separate CNS	9	12	24	26
+mechanism	nac-ascorbate	23	Separate CNS	9	12	24	26
+mechanism	b2-naca	6	Restricted	16	12	24	26
+mechanism	omaveloxolone-aebsf	6	Probe	16	12	24	26
+mechanism	pyruvate-dca	6	Restricted	16	12	24	26
+mechanism	nr-pyruvate	13	Uncertain input	16	12	24	26
+mechanism	pyruvate-sfn	13	Uncertain input	16	12	24	26
+mechanism	thiamine-pyruvate	13	Uncertain input	16	12	24	26
+mechanism	nam-pyruvate-coq	20	Uncertain input	16	12	24	26
+mechanism	b2-ubiquinol-creatine	20	Indirect CNS	16	12	24	26
+mechanism	creatine-pyruvate-nac	20	Uncertain input	16	12	24	26
+mechanism	lactate-pyruvate	23	Uncertain input	16	12	24	26
+mechanism	pyruvate-ag1	23	Probe	16	12	24	26
+mechanism	nam-my9b	23	Probe	16	12	24	26
+mechanism	pyruvate-az67	23	Probe	16	12	24	26
+mechanism	pyruvate-s1qel	23	Probe	16	12	24	26
+mechanism	creatine-lactate	23	Uncertain input	16	12	24	26
+mechanism	ag1-gsk2795039	23	Probe	16	12	24	26
+mechanism	tic-nac	23	Probe	16	12	24	26
+mechanism	sfn-creatine	23	Indirect CNS	16	12	24	26
+mechanism	gln-pyruvate	23	Uncertain input	16	12	24	26
+mechanism	creatine-lactate-pyruvate	35	Uncertain input	16	12	24	26
+both	nam-creatine	6	Separate CNS	1	4	6	26
+both	ascorbate-tocopherol	6	Joint CSF	1	1	3	26
+both	nac-sfn	1	Indirect CNS	3	1	3	26
+both	b2-ubiquinol	3	Indirect CNS	3	1	3	26
+both	creatine-coq	6	Indirect CNS	3	4	6	26
+both	nac-probenecid	6	Joint CSF	3	4	6	26
+both	nac-creatine	13	Separate CNS	3	10	26	26
+both	bhb-creatine	13	Separate CNS	3	10	26	26
+both	nam-pyruvate	1	Uncertain input	9	4	6	26
+both	creatine-pyruvate	3	Uncertain input	9	4	6	26
+both	pyruvate-nac	3	Uncertain input	9	4	6	26
+both	nr-creatine	13	Indirect CNS	9	10	26	26
+both	alcar-creatine	13	Indirect CNS	9	10	26	26
+both	nam-nac	23	Separate CNS	9	10	26	26
+both	nac-ascorbate	23	Separate CNS	9	10	26	26
+both	b2-naca	6	Restricted	16	10	26	26
+both	omaveloxolone-aebsf	6	Probe	16	10	26	26
+both	pyruvate-dca	6	Restricted	16	10	26	26
+both	nr-pyruvate	13	Uncertain input	16	10	26	26
+both	pyruvate-sfn	13	Uncertain input	16	10	26	26
+both	thiamine-pyruvate	13	Uncertain input	16	10	26	26
+both	nam-pyruvate-coq	20	Uncertain input	16	10	26	26
+both	b2-ubiquinol-creatine	20	Indirect CNS	16	10	26	26
+both	creatine-pyruvate-nac	20	Uncertain input	16	10	26	26
+both	lactate-pyruvate	23	Uncertain input	16	10	26	26
+both	pyruvate-ag1	23	Probe	16	10	26	26
+both	nam-my9b	23	Probe	16	10	26	26
+both	pyruvate-az67	23	Probe	16	10	26	26
+both	pyruvate-s1qel	23	Probe	16	10	26	26
+both	creatine-lactate	23	Uncertain input	16	10	26	26
+both	ag1-gsk2795039	23	Probe	16	10	26	26
+both	tic-nac	23	Probe	16	10	26	26
+both	sfn-creatine	23	Indirect CNS	16	10	26	26
+both	gln-pyruvate	23	Uncertain input	16	10	26	26
+both	creatine-lactate-pyruvate	35	Uncertain input	16	10	26	26
+low_baseline_context	nam-creatine	6	Separate CNS	1	1	1	26
+low_baseline_context	ascorbate-tocopherol	6	Joint CSF	1	2	7	26
+low_baseline_context	nac-sfn	1	Indirect CNS	3	2	7	26
+low_baseline_context	b2-ubiquinol	3	Indirect CNS	3	2	7	26
+low_baseline_context	creatine-coq	6	Indirect CNS	3	2	7	26
+low_baseline_context	nac-probenecid	6	Joint CSF	3	2	7	26
+low_baseline_context	nac-creatine	13	Separate CNS	3	2	7	26
+low_baseline_context	bhb-creatine	13	Separate CNS	3	2	7	26
+low_baseline_context	nam-pyruvate	1	Uncertain input	9	9	7	26
+low_baseline_context	creatine-pyruvate	3	Uncertain input	9	9	7	26
+low_baseline_context	pyruvate-nac	3	Uncertain input	9	9	7	26
+low_baseline_context	nr-creatine	13	Indirect CNS	9	9	7	26
+low_baseline_context	alcar-creatine	13	Indirect CNS	9	9	7	26
+low_baseline_context	nam-nac	23	Separate CNS	9	9	7	26
+low_baseline_context	nac-ascorbate	23	Separate CNS	9	9	7	26
+low_baseline_context	b2-naca	6	Restricted	16	16	20	26
+low_baseline_context	omaveloxolone-aebsf	6	Probe	16	16	20	26
+low_baseline_context	pyruvate-dca	6	Restricted	16	16	20	26
+low_baseline_context	nr-pyruvate	13	Uncertain input	16	16	20	26
+low_baseline_context	pyruvate-sfn	13	Uncertain input	16	16	20	26
+low_baseline_context	thiamine-pyruvate	13	Uncertain input	16	16	20	26
+low_baseline_context	nam-pyruvate-coq	20	Uncertain input	16	16	20	26
+low_baseline_context	b2-ubiquinol-creatine	20	Indirect CNS	16	16	20	26
+low_baseline_context	creatine-pyruvate-nac	20	Uncertain input	16	16	20	26
+low_baseline_context	lactate-pyruvate	23	Uncertain input	16	16	20	26
+low_baseline_context	pyruvate-ag1	23	Probe	16	16	20	26
+low_baseline_context	nam-my9b	23	Probe	16	16	20	26
+low_baseline_context	pyruvate-az67	23	Probe	16	16	20	26
+low_baseline_context	pyruvate-s1qel	23	Probe	16	16	20	26
+low_baseline_context	creatine-lactate	23	Uncertain input	16	16	20	26
+low_baseline_context	ag1-gsk2795039	23	Probe	16	16	20	26
+low_baseline_context	tic-nac	23	Probe	16	16	20	26
+low_baseline_context	sfn-creatine	23	Indirect CNS	16	16	20	26
+low_baseline_context	gln-pyruvate	23	Uncertain input	16	16	20	26
+low_baseline_context	creatine-lactate-pyruvate	35	Uncertain input	16	16	20	26

@@ -1,0 +1,27 @@
+{
+  "id": "recovery78-family",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery78.md",
+  "topics": [
+    "Ascorbate",
+    "Alpha-tocopherol",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery78-lipid"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "Serial CSF measurements strengthen persistence more than replication",
+  "finding": "The follow-up report describes eight adults with serial CSF measurements including one and twelve months.",
+  "limits": "Shared investigators and regimen. Overlap with the earlier participants is unresolved. Keep a single evidence family until independence is demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-22878647"
+  ],
+  "show_limits": true,
+  "pmid": "22878647",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 13
+}

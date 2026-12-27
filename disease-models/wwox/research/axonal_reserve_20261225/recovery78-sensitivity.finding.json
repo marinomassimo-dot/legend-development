@@ -1,0 +1,32 @@
+{
+  "id": "recovery78-sensitivity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery78.md",
+  "topics": [
+    "Ascorbate",
+    "Alpha-tocopherol",
+    "Nicotinamide",
+    "Creatine",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery78-lipid",
+    "finding:recovery78-family",
+    "finding:recovery78-methyl",
+    "finding:recovery77-time"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "The Galeno tie depends on how joint evidence is valued",
+  "finding": "All 35 active positions and tiers reproduce under the current rule. Assigning one extra barrier to separate central observations leaves C plus E alone first. Discounting the low-baseline context by one band instead leaves nicotinamide plus creatine alone first.",
+  "limits": "This is a LEGEND policy sensitivity using edition 77. The paper anchors only the central exposure observation. These scenarios are not measured differences in efficacy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-11461772"
+  ],
+  "show_limits": true,
+  "pmid": "11461772",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 31
+}

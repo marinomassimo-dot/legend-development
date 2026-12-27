@@ -1,0 +1,30 @@
+{
+  "id": "recovery78-methyl",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery78.md",
+  "topics": [
+    "Creatine",
+    "Nicotinamide",
+    "GAMT",
+    "GATM",
+    "S-adenosylmethionine"
+  ],
+  "related": [
+    "finding:recovery74-stages",
+    "finding:recovery77-time"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "Lower precursor abundance does not establish a methyl reserve",
+  "finding": "At twelve weeks, plasma guanidinoacetate changed by −10.6 percent with creatine versus +3.7 percent with placebo. No corresponding significant difference in blood SAM or SAH was established.",
+  "limits": "Table 2. Peripheral measures and creatine alone. AGAT produces the substrate. GAMT consumes the methyl donor. Functional overlap with nicotinamide methylation in the same neural compartment is unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-26311810"
+  ],
+  "show_limits": true,
+  "pmid": "26311810",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 25
+}

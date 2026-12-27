@@ -1,0 +1,28 @@
+{
+  "id": "recovery78-cost",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery78.md",
+  "topics": [
+    "Ascorbate",
+    "Glutamate",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery78-events",
+    "finding:recovery77-adapt"
+  ],
+  "context": "Research review 78. Challenge the leading pairs against individual components, baseline nutrient status, choice of denominator and the distinction between joint and separate evidence.",
+  "endpoint": "A lower evoked field can reflect lower recruitment",
+  "finding": "In mouse CA1, ascorbate reduced the field response and the axonal volley at the low end of the tested range. Burst-induced plasticity was also lower.",
+  "limits": "Figures 1–2 and 4. Acute slice context and one component. The finding cautions against measuring only spontaneous events or the ratio between pulses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.78",
+  "evidence_sets": [
+    "pmid-35276972"
+  ],
+  "show_limits": true,
+  "pmid": "35276972",
+  "source_blob": "ad4c1e8bce40e65a61a9f27b1bbc2721015928b9",
+  "line": 21
+}

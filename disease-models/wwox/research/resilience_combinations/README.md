@@ -496,3 +496,9 @@ Retain a substrate-dependent matrix question in mice. Drop any claim of a genera
 [What survives a comparison with the better single component?](../axonal_reserve_20261225/recovery77.md) · [Mechanism](2026-12-27.77.json) · [Delivery](delivery/2026-12-27.77.json)
 
 Keep the two mechanism leaders tied on different questions. Do not equate either pair with functional superiority over single components. Preserve the Galeno distinction between separate and joint evidence.
+
+## 2026-12-27T05:20:35Z · Cycle 78
+
+[How stable is the first delivery tier?](../axonal_reserve_20261225/recovery78.md) · [Mechanism](2026-12-27.78.json) · [Delivery](delivery/2026-12-27.78.json)
+
+Retain the first delivery tie with explicit reasons. Strengthen interest in the C plus E seizure comparison and preserve the distinction from functional recovery. Do not rely on methyl sparing to support nicotinamide plus creatine.
