@@ -1,0 +1,30 @@
+{
+  "id": "par-cortex",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "67344c171b2e5c4f837c994dd78d18f70586cbb1",
+  "line": 11,
+  "topics": [
+    "Baylor",
+    "PVALB",
+    "Interneurons",
+    "WWOX"
+  ],
+  "related": [
+    "finding:coupling-circuit",
+    "finding:par-performance"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public studies of circuit recruitment and functional persistence.",
+  "endpoint": "Does cortical inhibitory recruitment support task performance?",
+  "finding": "Baylor reports impaired inhibitory recruitment in Wwox mice. A separate mouse study links prefrontal PV timing to task performance.",
+  "limits": "The second experiment used another model. The conference abstracts do not establish PV-specific rescue or sustained performance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "baylor-aes-2026-1019",
+    "pmid-26771492"
+  ],
+  "show_limits": true,
+  "pmid": "26771492"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-entry",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "67344c171b2e5c4f837c994dd78d18f70586cbb1",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "Basal forebrain",
+    "Vigilance",
+    "Sleep"
+  ],
+  "related": [
+    "finding:par-performance"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public studies of circuit recruitment and functional persistence.",
+  "endpoint": "Arousal latency and wake bout duration in mice",
+  "finding": "Basal forebrain PV activation shortened arousal latency from 19.5 to 4.0 s. Mean waking bouts rose from 49.5 to 59.6 s.",
+  "limits": "Repeated activation in mice without Wwox manipulation. Bout averages cannot measure useful performance after a single transition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "pmid-32413301"
+  ],
+  "show_limits": true,
+  "pmid": "32413301"
+}

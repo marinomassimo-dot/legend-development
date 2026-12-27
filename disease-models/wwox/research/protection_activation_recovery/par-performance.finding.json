@@ -1,0 +1,28 @@
+{
+  "id": "par-performance",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "67344c171b2e5c4f837c994dd78d18f70586cbb1",
+  "line": 15,
+  "topics": [
+    "Vigilance",
+    "Basal forebrain",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-entry",
+    "finding:par-cortex"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public studies of circuit recruitment and functional persistence.",
+  "endpoint": "Correct trial reaction time under cue-linked activation",
+  "finding": "In six mice, basal forebrain PV activation reduced mean reaction time from 445 to 382 ms.",
+  "limits": "Activation overlapped the cue. Neither persistence after withdrawal nor WWOX rescue was tested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.1",
+  "evidence_sets": [
+    "pmid-37211393"
+  ],
+  "show_limits": true,
+  "pmid": "37211393"
+}

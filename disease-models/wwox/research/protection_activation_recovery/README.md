@@ -1,0 +1,39 @@
+# Protection, Activation and Recovery Sequencing
+
+WWOX research · 27 December 2026 · Opening review · Public sources only · Preclinical questions
+
+**Decision.** Test the duration of accurate performance after activation ends. A faster first response, a longer waking interval and accurate performance late in that interval can move independently. No treatment sequence or ranking change follows from these studies.
+
+## What connects the circuits?
+
+**Baylor.** [Nappi et al., NIH poster 014, p. 56](https://mregs.nih.gov/FileStorage/NINDS/P3EP-A243/Curing%20the%20Epilepsies%20%202026%20Conference%20Program%20Ebook.pdf#page=56) discuss cortical parvalbumin (PV) interneurons as a rationale. [AES 2026 abstract 1.019, Results](https://aesnet.org/abstractslisting/cellular-and-circuit-dysfunction-driving-targeted-therapy-in-wwox-epilepsy) reports that inhibitory Wwox deletion sufficed for spontaneous seizures in mice. Cortical inhibitory recruitment was altered. Treatment improved firing ex vivo and reduced seizure burden in vivo. Count the presentations as one programme. Neither abstract establishes the drug identity, a selective PV or Kv3 rescue, or a change in sustained performance. The [existing comparison](../axonal_reserve_20261225/coupling.md#1-baylor-pvalb-and-a-problem-of-timing) includes the smaller mixed-interneuron sample with no detected spike count difference on current injection.
+
+**Cortical control.** In mice without a Wwox manipulation, sustained recruitment of medial prefrontal fast-spiking PV cells accompanied attention. Silencing impaired task performance and synchronizing at gamma frequencies improved it ([PMID 26771492](https://pubmed.ncbi.nlm.nih.gov/26771492/), abstract). A plausible bridge to Baylor is the ability of well-timed inhibition to preserve organized responses. It requires direct testing in Wwox models. Recruitment could change while task performance remains limited by sensory or motor capacity.
+
+**Entry and duration.** In 14 mice, McKenna et al. found that activating basal forebrain PV cells shortened the mean of individual median NREM arousal latencies from 19.5 to 4.0 s. Mean wake bout duration across six hours of repeated stimulation rose from 49.5 to 59.6 s and waking time from 36.9% to 41.9% ([PMID 32413301](https://pmc.ncbi.nlm.nih.gov/articles/PMC7757019/), Results, Figs. 1D and 2A–B). Differences are −15.5 s, +10.1 s and +5.0 percentage points. The latter two aggregate many cycles. Neither estimates the useful duration after one isolated transition. Basal forebrain PV neurons and cortical PV interneurons are different populations.
+
+**Performance.** In a separate mouse experiment, cue-linked basal forebrain PV activation reduced session mean reaction time on correct trials from 445 to 382 ms in six animals. After sleep deprivation, means were 533 and 422 ms without and with activation. In a separate inhibition group of five mice, reaction time rose from 426 to 531 ms and omissions rose from 2 to 14 ([PMID 37211393](https://pmc.ncbi.nlm.nih.gov/articles/PMC10659990/), Methods and Results, Figs. 1E and 2D and adjacent text). The descriptive differences with activation are −63 and −111 ms. Their difference of −48 ms has no paired uncertainty here. Excitation began before the cue and overlapped it. Faster successful responses during assistance cannot establish persistence after withdrawal. The arousal and task studies share a research programme and have distinct outcomes. Neither tests WWOX loss.
+
+## Strong alternatives
+
+**State stability.** Orexin knockout mice had short wake bouts despite nearly normal total waking and could remain awake for about 45 minutes in a novel cage ([PMID 15254084](https://pubmed.ncbi.nlm.nih.gov/15254084/), abstract). This provides an alternative to failing energy supply. It provides no evidence of an orexin deficit in WOREE. In a separate model, combined Kv3.1 and Kv3.3 deletion prolonged waking states ([PMID 16553620](https://pubmed.ncbi.nlm.nih.gov/16553620/), abstract). A global developmental deletion cannot predict the direction of a selective pharmacological effect.
+
+**WWOX boundary.** Kim et al. found shorter daytime sleep bouts in male Wwox mutant flies and a different nighttime pattern. The endpoint used at least five minutes of inactivity. The human association concerns reported sleep duration in community cohorts ([PMID 39952983](https://www.nature.com/articles/s41598-024-81158-8), Fig. 2 and [existing dossier](../fulltext_dossiers/PMID39952983.md)). Neither arm resolves short changes in useful wake performance.
+
+## The next comparison
+
+**Hypothesis.** Wwox loss might limit the persistence of organized performance after successful recruitment. The strongest alternative is ordinary decay of a brief arousal response. Compare model and control across spontaneous transitions at comparable starting vigilance, circadian phase, task opportunity and prior work. Include periods with no transition. Establish whether the change in function starts before the chosen transition marker. A preceding gain weakens causal attribution to that marker.
+
+| Observed pattern | Next decision |
+| --- | --- |
+| Fewer successful starts, similar persistence among comparable starts | Prioritize recruitment. Report all starts to expose selection of more capable responders. |
+| Similar starts, rapid decay even during rest, normal performance while equally alert | Investigate state maintenance and natural sleep pressure. |
+| Alertness remains stable while accuracy declines and late inhibition fails | Test cortical timing, inhibitory charge per successful axonal spike and recruitment separately. |
+| Decline tracks cumulative work more than elapsed time and local recovery lags | Test ATP/ADP, phosphocreatine and redox recovery against the next response at matched output. |
+| Similar trajectories in controls or benefit confined to each assisted trial | Retire the specific persistence claim in that setting. |
+
+Count correct responses per opportunity, omissions, errors and spontaneous activity separately. Compare the first interval with later unassisted intervals. Preserve failed starts. Analyze additional transitions as separate events, since frequent reactivation can masquerade as sustained function. Report overall benefit alongside conditional comparisons. Cluster by animal. Include a task whose sensory and motor demands are accessible in both groups. A rise in movements alone fails the functional criterion.
+
+**Sequencing.** Advance an order comparison only if the residual functional loss and a corresponding biochemical limitation coexist. Compare protection first, metabolic support first, concurrent exposure, each component and vehicle at comparable effective exposure and observation time. Require preserved performance after withdrawal, improved late output without increased pathological activity, and less injury at comparable work. A lower injury marker caused by reduced output is inconclusive. An unchanged functional outcome despite biochemical correction weakens the corresponding pair. No tested order in WOREE was established here.
+
+**Trace.** Atlas 091d9809e, topic Baylor and finding coupling-circuit directed the review to AES 1.019. The vigilance search led to a [prior review](../drug_repurposing/continuous_compounds/amantadine/exposure_and_vigilance_20261126.md) on state composition. We retained its denominator caution and separated entry, time awake and correct responses. The comparison above uses public conference summaries, abstracts, selected published results and the prior Kim dossier. No new complete paper read, individual observations, clinical inference or intervention.
