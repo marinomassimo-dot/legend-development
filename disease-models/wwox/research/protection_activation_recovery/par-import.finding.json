@@ -1,0 +1,32 @@
+{
+  "id": "par-import",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling.md",
+  "line": 22,
+  "topics": [
+    "WWOX",
+    "SLC16A7",
+    "MCT2",
+    "Lactate",
+    "Vigilance"
+  ],
+  "related": [
+    "finding:par-transfer",
+    "finding:par-lactate"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public WWOX baseline and external mechanisms of wake consolidation.",
+  "endpoint": "Relative MCT2 RNA across Wwox models",
+  "finding": "Relative to synaptic and neuronal markers, Slc16a7 was 0.689 and 0.746 in deletion hippocampus and cortex versus 1.041 and 1.201 in P47T. The human organoid fold was 0.954.",
+  "limits": "Panel sensitivity, model and age differences. No identified orexin neurons or measured transport.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.3",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6a864d8dcd32c19a27f9a2c24750ef0e01b7f47b"
+}

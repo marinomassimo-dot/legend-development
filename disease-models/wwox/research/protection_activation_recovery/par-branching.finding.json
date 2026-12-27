@@ -1,0 +1,31 @@
+{
+  "id": "par-branching",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling.md",
+  "line": 26,
+  "topics": [
+    "WWOX",
+    "Glycogen",
+    "GBE1",
+    "Astrocytes",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-import",
+    "finding:par-glia"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public WWOX baseline and external mechanisms of wake consolidation.",
+  "endpoint": "Branching versus mobilization markers",
+  "finding": "Gbe1 was 0.632-fold in matched P17 astrocyte-enriched hippocampal nuclei and 0.514 with added state matching. Pygb reached 1.355 with state matching.",
+  "limits": "One pool per group, sparse counts. Human organoid GBE1 was higher. Glycogen structure and replenishment remain unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.3",
+  "evidence_sets": [
+    "gse158684",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6a864d8dcd32c19a27f9a2c24750ef0e01b7f47b"
+}

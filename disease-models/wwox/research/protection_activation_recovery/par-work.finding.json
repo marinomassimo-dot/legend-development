@@ -1,0 +1,36 @@
+{
+  "id": "par-work",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "line": 35,
+  "topics": [
+    "Vigilance",
+    "PVALB",
+    "Baylor",
+    "ADORA1",
+    "MPC1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-bouts",
+    "finding:par-import",
+    "finding:par-gain",
+    "finding:par-protection",
+    "finding:par-branching"
+  ],
+  "context": "Protection, Activation and Recovery Sequencing. Public WWOX baseline and external mechanisms of wake consolidation.",
+  "endpoint": "Sustained function within wakefulness",
+  "finding": "Test whether impaired entry or subsequent oxidation limits late inhibitory output after matching waking duration and early recruitment. Check performance again after recovery.",
+  "limits": "No WWOX study establishes this chain. Network recruitment and feedback can change independently of energy reserve.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.3",
+  "evidence_sets": [
+    "gse158684",
+    "pmid-39013907",
+    "pmid-23684615",
+    "pmid-17093123"
+  ],
+  "show_limits": true,
+  "source_blob": "6a864d8dcd32c19a27f9a2c24750ef0e01b7f47b"
+}
