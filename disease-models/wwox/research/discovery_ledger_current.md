@@ -5334,3 +5334,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different models and pharmacological selectivity.
 - [Scientific comparison and replay](protection_activation_recovery/overlap.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-120 — Different histories could converge on higher NPTX2 relative to ARC
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 138 · targeted evidence. GSE156243 and GSE158684. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c138-relative.json`.
+- **Causal statement:** NPTX2 may persist after the activity associated with ARC has ended.
+- **Falsifying experiment / counter:** At matched input and maturity compare transcription, surface release and recruitment. Synchronous changes with matching decay weaken the interpretation.
+- **Transfer limit to WWOX:** Cross-sectional expression cannot establish order.
+- [Scientific comparison and replay](protection_activation_recovery/organ_transfer.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-217 — KCC2 modulation could have opposite potassium consequences under different loading
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 138 · targeted evidence. PMID 37537840 and 20211979. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c138-sign.json`.
+- **Causal statement:** Local ion gradients may move transport across reversal during the same event.
+- **Falsifying experiment / counter:** Simultaneously measure both ion trajectories across excitatory and inhibitory phases. A stable sign despite demonstrated reversal would challenge the account.
+- **Transfer limit to WWOX:** Different preparations and pharmacology.
+- [Scientific comparison and replay](protection_activation_recovery/organ_transfer.md) · RP-082
+- **Not medical advice.**
