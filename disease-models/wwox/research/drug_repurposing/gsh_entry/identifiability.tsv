@@ -1,0 +1,17 @@
+available	added	rank	pure_route	ideal_pattern
+1	increment	1	cystine_exchange	1
+1	increment	1	endosome_rebuild	1
+1	increment	1	outside_cleavage	1
+1	increment	1	cytosol_intact	1
+2	donor_cys_label	2	cystine_exchange	1,0
+2	donor_cys_label	2	endosome_rebuild	1,1
+2	donor_cys_label	2	outside_cleavage	1,1
+2	donor_cys_label	2	cytosol_intact	1,1
+3	GSS_independent	3	cystine_exchange	1,0,0
+3	GSS_independent	3	endosome_rebuild	1,1,0
+3	GSS_independent	3	outside_cleavage	1,1,0
+3	GSS_independent	3	cytosol_intact	1,1,1
+4	ecto_cleavage_dependent	4	cystine_exchange	1,0,0,0
+4	ecto_cleavage_dependent	4	endosome_rebuild	1,1,0,0
+4	ecto_cleavage_dependent	4	outside_cleavage	1,1,0,1
+4	ecto_cleavage_dependent	4	cytosol_intact	1,1,1,0

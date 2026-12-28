@@ -1,0 +1,28 @@
+{
+  "id": "gsh-entry-glia",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "489b4fd96703e1adf51110fd0a44671cc5d012c5",
+  "line": 11,
+  "topics": [
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:gsh-entry-nasal",
+    "finding:gsh-entry-fragments",
+    "finding:gsh-entry-astro",
+    "finding:ggc-reserve-carrier"
+  ],
+  "context": "Cultured fetal human and neonatal rat astrocytes outside WWOX.",
+  "endpoint": "Glial entry",
+  "finding": "Reported partially sodium-dependent uptake supports possible astrocyte access.",
+  "limits": "The endothelial controls cannot establish astrocyte cytosolic delivery.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid10678765"
+  ],
+  "show_limits": true
+}

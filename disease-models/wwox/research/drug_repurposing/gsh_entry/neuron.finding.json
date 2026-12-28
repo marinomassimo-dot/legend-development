@@ -1,0 +1,29 @@
+{
+  "id": "gsh-entry-neuron",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "489b4fd96703e1adf51110fd0a44671cc5d012c5",
+  "line": 13,
+  "topics": [
+    "Glutathione",
+    "Neurons"
+  ],
+  "related": [
+    "finding:gsh-entry-nasal",
+    "finding:gsh-entry-constraint",
+    "finding:gsh-entry-vesicle"
+  ],
+  "context": "Rat vesicles, rat embryonic cultures and a human neuronal model.",
+  "endpoint": "Possible neuronal uptake",
+  "finding": "Membrane transport and a cellular GSH rise coexist with a separate failure of native GSH loading.",
+  "limits": "No attribution of an intact cytosolic fraction or comparison in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid10402226",
+    "pmid30390092",
+    "pmid17049515"
+  ],
+  "show_limits": true
+}
