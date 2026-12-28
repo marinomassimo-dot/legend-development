@@ -48,7 +48,7 @@ Python 3 and NumPy. Run from this directory. FILES denotes the public LEGEND fil
     python3 -B tissue.py "$FILES"
     python3 -B nuclei.py "$FILES"
     python3 -B conditional.py "$FILES"
-    python3 -B test_bridge.py "$FILES"
+    python3 -B allocation.py "$FILES"
     python3 -B assay.py "$CACHE"
 
 Wwox tissue TPM, organoid CPM and within-pool weighted nuclear UMIs have separate denominators. Nuclei use at least 500 UMIs, two of Slc17a7, Camk2a, Satb2, other lineage exclusions and matched depth, Dcx/Sox11, Calb1, Prox1, Wfs1 and Grik4 indicators. Each stratum receives the smaller arm size. Analyses are descriptive, post hoc and use no pseudocount. Zero assignment cannot establish absence. Access was targeted to cited results, figures, reference sequences and public tables. Atlas links are documentary. No therapeutic rank or individual information.
