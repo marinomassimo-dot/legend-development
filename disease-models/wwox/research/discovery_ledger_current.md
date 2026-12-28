@@ -5400,3 +5400,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Bulk estimated RNA and no WWOX protein evidence.
 - [Scientific comparison and replay](protection_activation_recovery/tails.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-221 — Membrane targeting could delay recovery selectively after high drive
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 141 · targeted evidence. PMID 24755289 and GSE158684. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c141-anchor.json`.
+- **Causal statement:** Reduced anchoring could change signal termination with preserved total RGS7.
+- **Falsifying experiment / counter:** At matched ligand removal compare low and high drive. Normal membrane partition and decay would weaken the mechanism.
+- **Transfer limit to WWOX:** RNA does not measure scaffolding.
+- [Scientific comparison and replay](protection_activation_recovery/shutoff.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-122 — Two inputs to GIRK need not share a recovery defect
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 141 · targeted evidence. PMID 39542413. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c141-select.json`.
+- **Causal statement:** A GABA-B delay may coexist with a preserved A1 response.
+- **Falsifying experiment / counter:** Test agonist-specific removal at comparable fractional activation. Shared lag tracking ligand persistence would redirect upstream.
+- **Transfer limit to WWOX:** Deletion of RGS7 and loss of its anchor are distinct.
+- [Scientific comparison and replay](protection_activation_recovery/shutoff.md) · RP-082
+- **Not medical advice.**
