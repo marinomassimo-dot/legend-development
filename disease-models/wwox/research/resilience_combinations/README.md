@@ -868,3 +868,9 @@ Preserve the relative activity result. Separate age-dependent rhythms and bidire
 [The GIRK2 to HCN2 contrast survives, but the channel-family prediction does not](../protection_activation_recovery/balance.md) · [Paired review](2026-12-28.42.json)
 
 The subunit-specific relative signal survives but a common family shift fails. Test post-pause timing separately.
+
+### Cycle 140 · 2026-12-28 16:06:29 UTC
+
+[A relative GIRK2c shift without an increase in the longer isoform](../protection_activation_recovery/tails.md) · [Paired review](2026-12-28.43.json)
+
+Preserve the location-specific question and track prolonged inhibition independently of metabolic recovery.

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 140 · 2026-12-28 16:06:29 UTC
+
+[A relative GIRK2c shift without an increase in the longer isoform](../../protection_activation_recovery/tails.md) · [Paired review](2026-12-28.43.json)
+
+The high-concentration tiagabine observation does not bridge to exposure under the paired conditions.
+
 ### Cycle 139 · 2026-12-28 16:00:26 UTC
 
 [The GIRK2 to HCN2 contrast survives, but the channel-family prediction does not](../../protection_activation_recovery/balance.md) · [Paired review](2026-12-28.42.json)

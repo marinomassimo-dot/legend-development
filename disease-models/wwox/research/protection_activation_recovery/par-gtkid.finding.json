@@ -1,0 +1,27 @@
+{
+  "id": "par-gtkid",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tails.md",
+  "line": 15,
+  "topics": [
+    "KCNJ6",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-blid"
+  ],
+  "context": "WWOX state transitions · cycle 140 · public evidence only",
+  "endpoint": "Protein mapping",
+  "finding": "Full mouse GIRK2a and GIRK2c sequences match distinct release 92 transcripts.",
+  "limits": "Does not verify expression in individual cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.43",
+  "evidence_sets": [
+    "pmid-28487514"
+  ],
+  "show_limits": true,
+  "pmid": "28487514",
+  "source_blob": "0e091da6eeb273bb6ff73b137cf7cc30549d2b2e",
+  "portfolio": "RP-082"
+}

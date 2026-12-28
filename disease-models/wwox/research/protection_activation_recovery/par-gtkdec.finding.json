@@ -1,0 +1,28 @@
+{
+  "id": "par-gtkdec",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "tails.md",
+  "line": 5,
+  "topics": [
+    "KCNJ6",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-gtkhip",
+    "finding:par-gtkden",
+    "finding:par-bldec"
+  ],
+  "context": "WWOX state transitions · cycle 140 · public evidence only",
+  "endpoint": "Relative preservation",
+  "finding": "Higher hippocampal GIRK2c relative to GIRK2a does not require more GIRK2c.",
+  "limits": "No surface or current confirmation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.43",
+  "evidence_sets": [
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "0e091da6eeb273bb6ff73b137cf7cc30549d2b2e",
+  "portfolio": "RP-082"
+}

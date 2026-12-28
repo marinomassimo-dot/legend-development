@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Slow deactivation may persist after metabolic recovery",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 140 · targeted evidence. PMID 20453851 and 12807991.",
+ "causal_statement": "Signaling kinetics could limit restart despite sufficient ATP.",
+ "falsifier": "At equal peak inhibition compare ATP and GIRK current recovery. Resumption tied to ATP alone across perturbations would weaken the timing mechanism.",
+ "transfer_limit": "External preparations only.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/tails.md) · RP-082"
+ ]
+}

@@ -115,3 +115,7 @@ Cycle 138. Preserve the relative activity result. Separate age-dependent rhythms
 ### [Cycle 139 · The GIRK2 to HCN2 contrast survives, but the channel-family prediction does not](../protection_activation_recovery/balance.md)
 
 Cycle 139. The subunit-specific relative signal survives but a common family shift fails. Test post-pause timing separately. Test regional and acquired-model specificity and evaluate distinct annotated GIRK2 tails.
+
+### [Cycle 140 · A relative GIRK2c shift without an increase in the longer isoform](../protection_activation_recovery/tails.md)
+
+Cycle 140. Preserve the location-specific question and track prolonged inhibition independently of metabolic recovery. Compare the hippocampal variant result across deletion types, audit transcript leverage and assess regulators of termination.
