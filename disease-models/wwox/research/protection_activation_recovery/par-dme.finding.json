@@ -1,0 +1,27 @@
+{
+  "id": "par-dme",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared166.md",
+  "line": 15,
+  "topics": [
+    "ATP",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-dms"
+  ],
+  "context": "WWOX state transitions · cycle 166 · public evidence only",
+  "endpoint": "Demand contrast",
+  "finding": "Peroxide per unit respiration falls with ADP under four substrate conditions.",
+  "limits": "Isolated mouse mitochondria, group means.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.69",
+  "evidence_sets": [
+    "pmid-30582748"
+  ],
+  "show_limits": true,
+  "pmid": "30582748",
+  "source_blob": "a932a26b049e7638c87d3fee562862715a4106fe",
+  "portfolio": "RP-082"
+}

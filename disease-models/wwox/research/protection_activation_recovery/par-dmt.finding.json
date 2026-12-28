@@ -1,0 +1,27 @@
+{
+  "id": "par-dmt",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared166.md",
+  "line": 13,
+  "topics": [
+    "Recovery",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-dms"
+  ],
+  "context": "WWOX state transitions · cycle 166 · public evidence only",
+  "endpoint": "Terminal comparison",
+  "finding": "The relative respiratory contribution in synaptosomes depends on remaining pathways.",
+  "limits": "Uncoupled endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.69",
+  "evidence_sets": [
+    "pmid-24587137"
+  ],
+  "show_limits": true,
+  "pmid": "24587137",
+  "source_blob": "a932a26b049e7638c87d3fee562862715a4106fe",
+  "portfolio": "RP-082"
+}

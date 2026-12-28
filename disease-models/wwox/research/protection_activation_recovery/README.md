@@ -179,3 +179,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 164 · When oxygen falls, preserve the distinction between reserve and refill](fuel164.md) · Lower confidence in acute oxygen-independent rescue. Preserve a post-load comparison with glucose.
 
 [Cycle 165 · Test cytosolic rescue before adding a third substrate](shuttle165.md) · Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone.
+
+[Cycle 166 · The alternative shuttle may matter when other routes fail](shared166.md) · Measure demand before attributing an antioxidant gain to the pair. Withdraw the premise of consistently low Pvalb LDH balance.

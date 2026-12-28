@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "End of demand may alter oxidative pressure",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 166 · targeted evidence. PMID 30582748 Table 1.",
+ "causal_statement": "Falling ATP utilization may expose a redox liability after substantial work.",
+ "falsifier": "If oxidation resolves as work stops with sensors and scavenging controlled, reduce priority.",
+ "transfer_limit": "ADP contrast outside intact neurons.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shared166.md) · RP-082"
+ ]
+}

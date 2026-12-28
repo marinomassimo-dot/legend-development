@@ -219,3 +219,7 @@ Cycle 164. Lower confidence in acute oxygen-independent rescue. Preserve a post-
 ### [Cycle 165 · Test cytosolic rescue before adding a third substrate](../protection_activation_recovery/shuttle165.md)
 
 Cycle 165. Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone. Test glycerol phosphate shuttle support and peroxide generation at matched oxygen demand.
+
+### [Cycle 166 · The alternative shuttle may matter when other routes fail](../protection_activation_recovery/shared166.md)
+
+Cycle 166. Measure demand before attributing an antioxidant gain to the pair. Withdraw the premise of consistently low Pvalb LDH balance. Challenge the regional contrast and look for oxidation during recovery in intact neurons.
