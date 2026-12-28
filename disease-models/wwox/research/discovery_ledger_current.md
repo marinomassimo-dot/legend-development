@@ -5136,3 +5136,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External anesthetic recovery does not assign a mechanism in WOREE.
 - [Scientific comparison and replay](protection_activation_recovery/reweight.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-111 — PV marker changes can diverge from vesicle filling
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 129 · targeted evidence. PMID 42039528 mixed RT-ZI profiles under equal litter weighting. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c129-cargo.json`.
+- **Causal statement:** A larger buffer signal might coexist with restricted vesicular transmitter supply.
+- **Falsifying experiment / counter:** Compare Slc32a1 protein and transmitter per vesicle within independently identified interneurons.
+- **Transfer limit to WWOX:** Pooled inhibitory subclasses may account for the difference.
+- [Scientific comparison and replay](protection_activation_recovery/animal.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-208 — Functional delay can outlast an initiating energetic change
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 129 · targeted evidence. PMID 22864185 Figures 4 and 5, PMID 28414271 Figure 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c129-lag.json`.
+- **Causal statement:** A delayed inhibitory signal could prolong functional recovery in viable circuits.
+- **Falsifying experiment / counter:** Compare local ATP and adenosine trajectories with the second response while separating permanent injury.
+- **Transfer limit to WWOX:** External injury models differ from developmental loss.
+- [Scientific comparison and replay](protection_activation_recovery/animal.md) · RP-082
+- **Not medical advice.**
