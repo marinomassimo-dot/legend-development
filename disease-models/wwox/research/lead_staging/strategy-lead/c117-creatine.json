@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Creatine loading might conflict with glutamine-derived inhibitory transmitter supply",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 117 · targeted evidence. PMID 1971006 abstract and PMID 17290782 abstract.",
+ "causal_statement": "The proposed buffer could reduce the available GABA increment when the partner supplies precursor.",
+ "falsifier": "Remove the concern for the tested exposure if new GABA and correctly timed inhibition are maintained after verified loading across matched substrate conditions.",
+ "transfer_limit": "High-concentration rat slice exposure. No clinical or WWOX effect inferred.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/two_clock.md) · RP-082"
+ ]
+}

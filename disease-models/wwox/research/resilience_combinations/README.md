@@ -730,3 +730,9 @@ Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output an
 [Late responses can rise when adaptation weakens](../protection_activation_recovery/sst.md) · [Paired review](2026-12-28.19.json)
 
 Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations.
+
+### Cycle 117 · 2026-12-28 13:34:41 UTC
+
+[The larger voltage change did not identify the larger spike response](../protection_activation_recovery/two_clock.md) · [Paired review](2026-12-28.20.json)
+
+Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional.

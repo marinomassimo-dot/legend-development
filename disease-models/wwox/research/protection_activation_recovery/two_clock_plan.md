@@ -1,0 +1,3 @@
+# Cycle 117 · Before reading numerical cell values
+
+The article reports faster transitions after PV than SST suppression. The two source workbooks list window averages, not individual latency or full bout data. Extract changes during light and after its end compared with pre-light in each panel. Prioritize non-anesthetized Down starts for entry and Up starts for putative prolongation. Compare changes after deleting one cell. Do not pair across different panels, infer animal-level effects or treat different time windows for voltage and frequency as synchronous. If firing returns toward baseline despite a clear early response, retain the difference between response initiation and persistent output. Test the reverse perturbation separately.

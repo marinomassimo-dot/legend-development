@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Initial membrane response and timed spiking could dissociate",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 117 · targeted evidence. PMID 28509666 Figures 4 and 5 source workbooks, PMID 36371511 Figure 4.",
+ "causal_statement": "A maintained voltage response could coexist with impaired temporal selectivity.",
+ "falsifier": "Weaken this alternative if matched time windows show that sustained voltage predicts accurate late firing and rejection of non-targets within recorded cells.",
+ "transfer_limit": "Window summaries differ and cannot recover joint dynamics.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/two_clock.md) · RP-082"
+ ]
+}

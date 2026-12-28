@@ -1,0 +1,17 @@
+figure	condition	start	interval	PV_minus_SST	delete_min	delete_max
+4	anesthetized	Down	Light	5.46611	4.802451	6.137311
+4	anesthetized	Down	Post	2.466949	1.389293	3.132856
+4	anesthetized	Up	Light	-3.765121	-4.195978	-3.159728
+4	anesthetized	Up	Post	-0.881903	-1.653941	-0.074165
+4	non_anesthetized	Down	Light	-4.407751	-5.199254	-3.150976
+4	non_anesthetized	Down	Post	2.245538	1.682496	2.84011
+4	non_anesthetized	Up	Light	-6.086945	-6.752446	-5.032128
+4	non_anesthetized	Up	Post	2.701693	1.909186	3.439167
+5	anesthetized	Down	Light	3.21056	2.553378	3.560378
+5	anesthetized	Down	Post	0.220824	0.153551	0.276551
+5	anesthetized	Up	Light	2.443737	1.965556	3.246515
+5	anesthetized	Up	Post	-0.070202	-0.134508	-0.021111
+5	non_anesthetized	Down	Light	2.021137	0.841701	2.927402
+5	non_anesthetized	Down	Post	-0.045918	-0.2731	0.112801
+5	non_anesthetized	Up	Light	4.011136	3.053776	4.855245
+5	non_anesthetized	Up	Post	0.107275	0.009712	0.192983
