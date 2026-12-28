@@ -1,0 +1,28 @@
+{
+  "id": "par-reloc",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "rebound.md",
+  "line": 13,
+  "topics": [
+    "CACNA1G",
+    "CACNA1I"
+  ],
+  "related": [
+    "finding:par-retime",
+    "finding:par-reww",
+    "finding:par-isoreg"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "Regional blockade",
+  "finding": "Suppressing relay bursts did not detectably reduce seizure burden in one rat model. Reticular and cortical interventions reduced it.",
+  "limits": "Local diffusion and cell specificity unresolved. No inference to WOREE event type.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "pmid-29662216"
+  ],
+  "show_limits": true,
+  "pmid": "29662216",
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}

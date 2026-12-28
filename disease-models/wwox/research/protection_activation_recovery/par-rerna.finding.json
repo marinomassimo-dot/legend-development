@@ -1,0 +1,28 @@
+{
+  "id": "par-rerna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "rebound.md",
+  "line": 19,
+  "topics": [
+    "CACNA1G",
+    "CACNA1I",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-reloc",
+    "finding:par-deltag"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "T-type alpha subunit RNA ratio",
+  "finding": "Neuronal knockout Cacna1g to Cacna1i ratios increased in P17 hippocampus and cortex. Both components were lower in cortex against neuronal markers.",
+  "limits": "Denominator and region sensitive. No thalamic readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}

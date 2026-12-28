@@ -1,0 +1,26 @@
+{
+  "id": "par-reww",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "rebound.md",
+  "line": 7,
+  "topics": [
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igbaylor",
+    "finding:par-isoreg"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "Network endpoint in Wwox deficiency",
+  "finding": "Wwox-null pups showed epileptiform events and the neuronal restoration group showed fewer spike-wave events.",
+  "limits": "No localization, classification of human events or drug effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "pmid-42422765"
+  ],
+  "show_limits": true,
+  "pmid": "42422765",
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}
