@@ -5730,3 +5730,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Adult CSF values do not identify local exposures.
 - [Scientific comparison and replay](protection_activation_recovery/clean155.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-137 — Joint effects at two carriers could become more visible at higher substrate
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 156 · targeted evidence. PMID 18167356 Table 1. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c156-shload.json`.
+- **Causal statement:** A lower maximum can coexist with similar low-substrate transport.
+- **Falsifying experiment / counter:** Check glial removal and neuronal transport with graded glutamate. Identical proportional losses would challenge the load dependence.
+- **Transfer limit to WWOX:** Heterologous kinetics.
+- [Scientific comparison and replay](protection_activation_recovery/shuttle156.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-236 — Retention and recycling could move in opposite functional directions
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 156 · targeted evidence. PMID 42039528 guide reanalysis and PMID 20357106. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c156-shret.json`.
+- **Causal statement:** An altered retention to carrier balance might be buffered by active Rab11 recycling.
+- **Falsifying experiment / counter:** A preserved surface fraction and uptake despite reduced recycling would weaken compensation.
+- **Transfer limit to WWOX:** No active Rab11 measurement.
+- [Scientific comparison and replay](protection_activation_recovery/shuttle156.md) · RP-082
+- **Not medical advice.**
