@@ -1,0 +1,30 @@
+{
+  "id": "par-nbred",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 17,
+  "topics": [
+    "NPTX2",
+    "NPTXR",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-nbmix",
+    "finding:par-faneigh"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Partial redundancy",
+  "finding": "Joint loss can reduce membrane GluA4 despite preserved RNA.",
+  "limits": "Single gene effects depend on context.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-25754824",
+    "pmid-40750687"
+  ],
+  "show_limits": true,
+  "pmid": "25754824",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

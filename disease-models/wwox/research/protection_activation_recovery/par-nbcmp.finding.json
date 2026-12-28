@@ -1,0 +1,29 @@
+{
+  "id": "par-nbcmp",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 29,
+  "topics": [
+    "SLC12A5",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-nbcl",
+    "finding:par-nbrel"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Test of persistence",
+  "finding": "Test absolute late responses and recovery under equivalent demand.",
+  "limits": "No demonstration of a drug interaction in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-29273603",
+    "pmid-38346189"
+  ],
+  "show_limits": true,
+  "pmid": "29273603",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

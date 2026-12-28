@@ -1,0 +1,31 @@
+{
+  "id": "par-nbcl",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 21,
+  "topics": [
+    "SLC12A5",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-facl",
+    "finding:par-nbburst"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Receiving site",
+  "finding": "Slc12a5 contrasts depend on location and preparation.",
+  "limits": "Mixed thalamic markers cannot resolve chloride flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-29273603",
+    "pmid-42039528",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "pmid": "29273603",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

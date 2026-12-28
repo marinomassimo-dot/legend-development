@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Higher Nptx2 RNA could coexist with impaired extracellular receptor support",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 134 · targeted evidence. GSE158681, GSE158682 and PMID 25754824.",
+ "causal_statement": "Production and contact-specific retention may diverge if pentraxin partners differ.",
+ "falsifier": "Compare secretion, receptor localization and synaptic response after controlling for source activity.",
+ "transfer_limit": "No WWOX-specific deposition measurement.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/neighbor.md) · RP-082"
+ ]
+}

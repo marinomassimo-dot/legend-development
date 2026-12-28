@@ -1,0 +1,27 @@
+{
+  "id": "par-nbmix",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 15,
+  "topics": [
+    "NPTX2",
+    "NPTXR"
+  ],
+  "related": [
+    "finding:par-facl"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Sparse transporter context",
+  "finding": "One of 34 RT-ZI pentraxin guide UMIs belongs to Nptx2.",
+  "limits": "No evidence for local supply loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}
