@@ -6170,3 +6170,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Non-Wwox physiology, small separate cell sets and no measurement of metabolic diversion at PV contacts.
 - [Comparison and replay](protection_activation_recovery/branch175.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-257 — Astrocyte retention could mask a shortage at inhibitory terminals
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 176 · targeted results. PMID 26442479, PMID 41437789 and PMID 32668809. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c176-export.json`.
+- **Causal statement:** Glial glutamine and GSH may increase while export lags, limiting substrate delivery to active inhibitory neurons despite continued production.
+- **Falsifying experiment / counter:** Withdraw the export hypothesis if appearance of newly made glutamine outside glia and terminal delivery are preserved before inhibition fails at matched work.
+- **Transfer limit to WWOX:** Paired cortical and organoid RNA ratios reflect distinct components. Pooled hippocampal nuclei cannot identify flux. Blood transport is a separate route.
+- [Comparison and replay](protection_activation_recovery/route176.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-258 — Glutathione turnover might return carbon to the inhibitory transmitter pool
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 176 · targeted results. PMID 21539809, PMID 30692251 and PMID 37543592. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c176-reserve.json`.
+- **Causal statement:** A transient diversion into new glutathione could be followed by return of glutamate to GABA after a delay.
+- **Falsifying experiment / counter:** Drop this explanation for the recovery window if verified turnover yields no detectable contribution to GABA after resolving free precursor label, dilution and glial transfer.
+- **Transfer limit to WWOX:** Excitatory cell experiments and regional pools do not measure GABA release from Wwox PV terminals.
+- [Comparison and replay](protection_activation_recovery/route176.md) · RP-082
+- **Not medical advice.**
