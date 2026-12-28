@@ -1,0 +1,27 @@
+{
+  "id": "par-blch",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "balance.md",
+  "line": 27,
+  "topics": [
+    "KCNQ2",
+    "KCNQ3"
+  ],
+  "related": [
+    "finding:par-blload",
+    "finding:par-blfam"
+  ],
+  "context": "WWOX state transitions · cycle 139 · public evidence only",
+  "endpoint": "Potassium contrast",
+  "finding": "Channel RNA does not establish a need for more stabilizing current.",
+  "limits": "No combined intervention in the pooled data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.42",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "0b51e369c39caf38969c65e3419b0b49e7392e4b",
+  "portfolio": "RP-082"
+}
