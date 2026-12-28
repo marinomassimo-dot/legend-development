@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Two shrinking receptor signals can mimic substitution",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 171 · targeted evidence. GSE158684 and GSE156243.",
+ "causal_statement": "An elevated alpha5 to delta RNA ratio may reflect greater delta loss with reduced alpha5 function.",
+ "falsifier": "Within matched cells show increased surface alpha5 and restored inhibitory output despite low delta.",
+ "transfer_limit": "RNA and current are different measurements.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/field171.md) · RP-082"
+ ]
+}

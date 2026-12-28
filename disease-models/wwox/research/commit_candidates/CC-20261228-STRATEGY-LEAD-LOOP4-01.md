@@ -239,3 +239,7 @@ Cycle 169. Hold a newly identified enzyme–substrate comparison. Functional pre
 ### [Cycle 170 · How much tonic inhibition changes depends on the baseline and the target cell](../protection_activation_recovery/tonic170.md)
 
 Cycle 170. Keep the tonic pair on hold. Require temporal function and region-specific controls. Resolve regional receptor balance and separate transient termination from later recurrence.
+
+### [Cycle 171 · A rising receptor ratio can hide two losses](../protection_activation_recovery/field171.md)
+
+Cycle 171. Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction. Resolve maturity, dendritic NMDA gating and offset activity before inferring recovery.

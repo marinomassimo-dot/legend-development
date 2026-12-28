@@ -1054,3 +1054,9 @@ Hold a newly identified enzyme–substrate comparison. Functional preservation a
 [How much tonic inhibition changes depends on the baseline and the target cell](../protection_activation_recovery/tonic170.md) · [Paired review](2026-12-28.73.json)
 
 Keep the tonic pair on hold. Require temporal function and region-specific controls.
+
+### Cycle 171 · 2026-12-28 20:55:44 UTC
+
+[A rising receptor ratio can hide two losses](../protection_activation_recovery/field171.md) · [Paired review](2026-12-28.74.json)
+
+Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction.
