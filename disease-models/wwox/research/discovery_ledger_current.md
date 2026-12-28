@@ -5224,3 +5224,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No functional localization.
 - [Scientific comparison and replay](protection_activation_recovery/fixed.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-115 — The direction of chloride-dependent inhibition may differ across receiving cells
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 133 · targeted evidence. PMID 42039528 public profiles. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c133-location.json`.
+- **Causal statement:** Reduced Slc12a5 in an interneuron might act differently from a reduction in a principal neuron.
+- **Falsifying experiment / counter:** Compare native chloride behavior with functional spike suppression on both sides.
+- **Transfer limit to WWOX:** Sparse expression does not establish transporter activity.
+- [Scientific comparison and replay](protection_activation_recovery/families.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-212 — Presynaptic pentraxin supply could influence the postsynaptic PV phenotype
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 133 · targeted evidence. PMID 20729843 Figure 5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c133-source.json`.
+- **Causal statement:** A source-cell effect could operate despite near-normal receptor transcript abundance in the recipient.
+- **Falsifying experiment / counter:** Measure extracellular deposition at identified contacts and recipient currents at fixed prior activity.
+- **Transfer limit to WWOX:** Different gene and hippocampal cultures.
+- [Scientific comparison and replay](protection_activation_recovery/families.md) · RP-082
+- **Not medical advice.**
