@@ -976,3 +976,9 @@ Prioritize a contrast between substrate delivery and transporter localization ov
 [A higher trafficking ratio can mean different things](../protection_activation_recovery/matched157.md) · [Paired review](2026-12-28.60.json)
 
 Shift the mechanistic focus to surface cargo and opposing glial effects. No co-treatment benefit demonstrated.
+
+### Cycle 158 · 2026-12-28 18:52:12 UTC
+
+[Is the impaired step recycling, first delivery or release?](../protection_activation_recovery/cargo158.md) · [Paired review](2026-12-28.61.json)
+
+Lower the priority of a direct trafficking RNA mechanism. Preserve functional comparisons of spike arrival, calcium coupling and filling.

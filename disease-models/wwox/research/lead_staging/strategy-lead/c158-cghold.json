@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Impaired initial delivery could masquerade as recycling failure",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 158 · targeted evidence. PMID 42523332 Fig 5 and PMID 36604604 Figs 5–6.",
+ "causal_statement": "A secretory maturation defect could reduce surface cargo despite normal return of prelabelled molecules.",
+ "falsifier": "Measure new mature delivery and return separately. Preserved maturation plus delayed return would redirect to recycling.",
+ "transfer_limit": "No direct WWOX neuronal flux.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/cargo158.md) · RP-082"
+ ]
+}

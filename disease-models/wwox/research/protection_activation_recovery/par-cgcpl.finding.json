@@ -1,0 +1,30 @@
+{
+  "id": "par-cgcpl",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cargo158.md",
+  "line": 23,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-cgch",
+    "finding:par-shinh"
+  ],
+  "context": "WWOX state transitions · cycle 158 · public evidence only",
+  "endpoint": "Channel specificity",
+  "finding": "Channel and subunit identity limit inference for PV inhibition.",
+  "limits": "No direct trafficking result at the intended terminal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.61",
+  "evidence_sets": [
+    "pmid-33986433",
+    "pmid-32414783",
+    "pmid-17329622"
+  ],
+  "show_limits": true,
+  "pmid": "33986433",
+  "source_blob": "71322da024b975cb6ea60898583abea790d36481",
+  "portfolio": "RP-082"
+}

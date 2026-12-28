@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Channel coupling may limit inhibition even when the transmitter pool is sufficient",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 158 · targeted evidence. PMID 17329622 abstract and PMID 33986433 Fig 3.",
+ "causal_statement": "Lower terminal calcium could reduce release without less transmitter in each vesicle.",
+ "falsifier": "Preserved spike-triggered calcium and fusion with falling quantal content would redirect to filling.",
+ "transfer_limit": "Terminal identity is unresolved.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/cargo158.md) · RP-082"
+ ]
+}
