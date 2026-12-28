@@ -1,0 +1,26 @@
+{
+  "id": "par-rsseq",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shutoff.md",
+  "line": 13,
+  "topics": [
+    "KCNJ6"
+  ],
+  "related": [
+    "finding:par-rsm",
+    "finding:par-gtkid"
+  ],
+  "context": "WWOX state transitions · cycle 141 · public evidence only",
+  "endpoint": "Transcript distinction",
+  "finding": "Only four 100-base windows distinguish the short form within the annotated gene.",
+  "limits": "Sequence comparison only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.44",
+  "evidence_sets": [
+    "ensembl92"
+  ],
+  "show_limits": true,
+  "source_blob": "ad2e86500dab6b7b4edf19a1f007c5f3c88adf5c",
+  "portfolio": "RP-082"
+}

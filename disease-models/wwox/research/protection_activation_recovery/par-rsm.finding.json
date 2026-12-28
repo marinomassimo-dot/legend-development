@@ -1,0 +1,27 @@
+{
+  "id": "par-rsm",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shutoff.md",
+  "line": 9,
+  "topics": [
+    "KCNJ6",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-gtkhip",
+    "finding:par-gtkct"
+  ],
+  "context": "WWOX state transitions · cycle 141 · public evidence only",
+  "endpoint": "Control dependence",
+  "finding": "Two conditional losses share a direction that whole loss does not.",
+  "limits": "One P17 family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.44",
+  "evidence_sets": [
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "ad2e86500dab6b7b4edf19a1f007c5f3c88adf5c",
+  "portfolio": "RP-082"
+}

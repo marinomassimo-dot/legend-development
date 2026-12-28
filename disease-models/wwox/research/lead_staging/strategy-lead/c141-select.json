@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Two inputs to GIRK need not share a recovery defect",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 141 · targeted evidence. PMID 39542413.",
+ "causal_statement": "A GABA-B delay may coexist with a preserved A1 response.",
+ "falsifier": "Test agonist-specific removal at comparable fractional activation. Shared lag tracking ligand persistence would redirect upstream.",
+ "transfer_limit": "Deletion of RGS7 and loss of its anchor are distinct.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shutoff.md) · RP-082"
+ ]
+}

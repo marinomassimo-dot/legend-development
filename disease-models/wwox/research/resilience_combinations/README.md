@@ -874,3 +874,9 @@ The subunit-specific relative signal survives but a common family shift fails. T
 [A relative GIRK2c shift without an increase in the longer isoform](../protection_activation_recovery/tails.md) · [Paired review](2026-12-28.43.json)
 
 Preserve the location-specific question and track prolonged inhibition independently of metabolic recovery.
+
+### Cycle 141 · 2026-12-28 16:11:17 UTC
+
+[Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](../protection_activation_recovery/shutoff.md) · [Paired review](2026-12-28.44.json)
+
+Downweight direct inference from the short transcript. Separate R7BP expression and recovery after ligand removal.

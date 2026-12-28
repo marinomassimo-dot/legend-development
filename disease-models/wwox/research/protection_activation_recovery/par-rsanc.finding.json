@@ -1,0 +1,27 @@
+{
+  "id": "par-rsanc",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shutoff.md",
+  "line": 17,
+  "topics": [
+    "RGS7BP",
+    "RGS7",
+    "GNB5"
+  ],
+  "related": [
+    "finding:par-gtkkin"
+  ],
+  "context": "WWOX state transitions · cycle 141 · public evidence only",
+  "endpoint": "Discordant regulators",
+  "finding": "Rgs7bp 0.802, Rgs7 0.991 and Gnb5 1.196 in matched excitatory nuclei.",
+  "limits": "One pool per group.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.44",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "ad2e86500dab6b7b4edf19a1f007c5f3c88adf5c",
+  "portfolio": "RP-082"
+}

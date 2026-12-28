@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Membrane targeting could delay recovery selectively after high drive",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 141 · targeted evidence. PMID 24755289 and GSE158684.",
+ "causal_statement": "Reduced anchoring could change signal termination with preserved total RGS7.",
+ "falsifier": "At matched ligand removal compare low and high drive. Normal membrane partition and decay would weaken the mechanism.",
+ "transfer_limit": "RNA does not measure scaffolding.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shutoff.md) · RP-082"
+ ]
+}
