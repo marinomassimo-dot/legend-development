@@ -5928,3 +5928,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Outside WWOX.
 - [Scientific comparison and replay](protection_activation_recovery/fuel164.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-245 — Alternate transfer of cytosolic reducing equivalents under load
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 165 · targeted evidence. PMID 42039528, new shared animal contrast. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c165-shgp.json`.
+- **Causal statement:** A regional LDH contrast might coexist with mitochondrial glycerol phosphate shuttle use.
+- **Falsifying experiment / counter:** Lower priority if the difference disappears on common animal support or flux does not change.
+- **Transfer limit to WWOX:** Transcript data alone.
+- [Scientific comparison and replay](protection_activation_recovery/shuttle165.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-146 — Local glutathione cost could remain despite low bulk demand
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 165 · targeted evidence. PMID 25854456 Fig 3, prior cost note. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c165-shlo.json`.
+- **Causal statement:** Rapid local depletion might outpace terminal synthesis and reducing supply.
+- **Falsifying experiment / counter:** Test local synthesis flux against recycling and recovery at equal workload.
+- **Transfer limit to WWOX:** Resting ratios do not set a maximum.
+- [Scientific comparison and replay](protection_activation_recovery/shuttle165.md) · RP-082
+- **Not medical advice.**
