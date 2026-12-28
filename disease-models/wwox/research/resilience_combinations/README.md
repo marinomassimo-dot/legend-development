@@ -988,3 +988,9 @@ Lower the priority of a direct trafficking RNA mechanism. Preserve functional co
 [Separate glycan supply, first delivery and channel maturation](../protection_activation_recovery/glyco159.md) · [Paired review](2026-12-28.62.json)
 
 Keep presynaptic comparisons conditional on functional channels. Extend the investigation to postsynaptic maturation.
+
+### Cycle 160 · 2026-12-28 19:04:24 UTC
+
+[Can the target cell maintain inhibitory contacts?](../protection_activation_recovery/anchor160.md) · [Paired review](2026-12-28.63.json)
+
+Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair.

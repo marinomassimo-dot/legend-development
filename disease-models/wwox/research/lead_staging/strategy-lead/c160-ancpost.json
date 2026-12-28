@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Loss of target support could preferentially impair CCK input despite restored PV recruitment",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 160 · targeted evidence. PMID 27707967 Figs 4 and 9–11 and PMID 38179984 Fig 6.",
+ "causal_statement": "Postsynaptic dystroglycan dysfunction could limit one perisomatic input more than another.",
+ "falsifier": "Preserved target glycan and CCK transmission with impaired PV recruitment would downgrade this mechanism.",
+ "transfer_limit": "Target evidence remains outside WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/anchor160.md) · RP-082"
+ ]
+}

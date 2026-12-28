@@ -167,3 +167,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 158 · Is the impaired step recycling, first delivery or release?](cargo158.md) · Lower the priority of a direct trafficking RNA mechanism. Preserve functional comparisons of spike arrival, calcium coupling and filling.
 
 [Cycle 159 · Separate glycan supply, first delivery and channel maturation](glyco159.md) · Keep presynaptic comparisons conditional on functional channels. Extend the investigation to postsynaptic maturation.
+
+[Cycle 160 · Can the target cell maintain inhibitory contacts?](anchor160.md) · Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair.

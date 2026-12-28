@@ -195,3 +195,7 @@ Cycle 158. Lower the priority of a direct trafficking RNA mechanism. Preserve fu
 ### [Cycle 159 · Separate glycan supply, first delivery and channel maturation](../protection_activation_recovery/glyco159.md)
 
 Cycle 159. Keep presynaptic comparisons conditional on functional channels. Extend the investigation to postsynaptic maturation. Follow a glycosylated postsynaptic contact across cell type, developmental state and compound dependence.
+
+### [Cycle 160 · Can the target cell maintain inhibitory contacts?](../protection_activation_recovery/anchor160.md)
+
+Cycle 160. Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair. Recheck hippocampal target identity and separate reversible cholinergic or cannabinoid control from contact loss.
