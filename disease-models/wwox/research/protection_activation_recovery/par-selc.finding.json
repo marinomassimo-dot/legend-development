@@ -1,0 +1,29 @@
+{
+  "id": "par-selc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sel153.md",
+  "line": 19,
+  "topics": [
+    "Timing",
+    "NAC"
+  ],
+  "related": [
+    "finding:par-cntch"
+  ],
+  "context": "WWOX state transitions · cycle 153 · public evidence only",
+  "endpoint": "Direct channel comparison",
+  "finding": "Extracellular channel effects can differ in sign among redox agents.",
+  "limits": "No paired NAC demonstration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.56",
+  "evidence_sets": [
+    "pmid-16644797",
+    "pmid-17670971",
+    "pmid-18003836"
+  ],
+  "show_limits": true,
+  "pmid": "16644797",
+  "source_blob": "e87bd2f5a21f6e568d94a9375cceaadc31e4ae55",
+  "portfolio": "RP-082"
+}

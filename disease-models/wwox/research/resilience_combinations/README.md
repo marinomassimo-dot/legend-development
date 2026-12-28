@@ -946,3 +946,9 @@ Withdraw the general GSR interpretation. Distinguish partial glial support from 
 [Account for sparse counts and distinguish precursor supply from enzyme rescue](../protection_activation_recovery/count152.md) · [Paired review](2026-12-28.55.json)
 
 An early channel response may precede any new synthesis. Assess whether selection inflates marker representation.
+
+### Cycle 153 · 2026-12-28 17:52:52 UTC
+
+[Selection can mimic marker enrichment while leaving an RNA question open](../protection_activation_recovery/sel153.md) · [Paired review](2026-12-28.56.json)
+
+Discount fast-marker enrichment. Use NAC as an active comparator and check overlap at neuronal cysteine uptake.

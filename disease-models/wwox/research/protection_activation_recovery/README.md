@@ -153,3 +153,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 151 · Separate marker selection from the contribution of neighboring cells](swap151.md) · Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis.
 
 [Cycle 152 · Account for sparse counts and distinguish precursor supply from enzyme rescue](count152.md) · An early channel response may precede any new synthesis. Assess whether selection inflates marker representation.
+
+[Cycle 153 · Selection can mimic marker enrichment while leaving an RNA question open](sel153.md) · Discount fast-marker enrichment. Use NAC as an active comparator and check overlap at neuronal cysteine uptake.
