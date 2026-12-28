@@ -5356,3 +5356,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different preparations and pharmacology.
 - [Scientific comparison and replay](protection_activation_recovery/organ_transfer.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-218 — Distal GIRK2 recruitment may change despite an uninformative somatic current
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 139 · targeted evidence. PMID 28487514 and GSE158684. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c139-girk.json`.
+- **Causal statement:** Preferential recruitment of a longer variant may alter distal slow inhibition.
+- **Falsifying experiment / counter:** Compare dendritic and somatic responses with equal surface abundance and identified variant. Uniform changes weaken this route.
+- **Transfer limit to WWOX:** No demonstrated isoform change in WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/balance.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-121 — Post-pause onset and sustained gain may respond to different constraints
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 139 · targeted evidence. PMID 41006064. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c139-latency.json`.
+- **Causal statement:** The first interval could recover without durable recruitment if intrinsic recovery is brief.
+- **Falsifying experiment / counter:** Compare first spike latency and late train performance at matched starting voltage. Coupled normalization across independent perturbations weakens the distinction.
+- **Transfer limit to WWOX:** Mouse dopamine cell comparator only.
+- [Scientific comparison and replay](protection_activation_recovery/balance.md) · RP-082
+- **Not medical advice.**
