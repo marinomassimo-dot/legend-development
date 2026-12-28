@@ -910,3 +910,9 @@ Keep the moderate-or-severe structural comparison. Weaken transfer across injury
 [Near restoration of a glutathione pool leaves the reset question open](../protection_activation_recovery/pool_contrast.md) · [Paired review](2026-12-28.49.json)
 
 Keep the redox comparison. Distinguish an almost restored pool from the capacity to recycle after work.
+
+### Cycle 147 · 2026-12-28 16:42:47 UTC
+
+[Antioxidant supply, recycling and demand can move apart](../protection_activation_recovery/redoxpanel.md) · [Paired review](2026-12-28.50.json)
+
+Separate synthesis and recycling. No consistent direction across neuronal classes.

@@ -1,0 +1,28 @@
+{
+  "id": "par-rdex",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redoxpanel.md",
+  "line": 23,
+  "topics": [
+    "NAC",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-pools"
+  ],
+  "context": "WWOX state transitions · cycle 147 · public evidence only",
+  "endpoint": "Delivery constraints",
+  "finding": "CSF observations cannot establish paired terminal concentrations.",
+  "limits": "Different populations and compounds.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.50",
+  "evidence_sets": [
+    "pmid-40069789",
+    "pmid-28686657"
+  ],
+  "show_limits": true,
+  "pmid": "40069789",
+  "source_blob": "d3ef1d03d71bd2c5739c1140543f8abaf33a9cc0",
+  "portfolio": "RP-082"
+}

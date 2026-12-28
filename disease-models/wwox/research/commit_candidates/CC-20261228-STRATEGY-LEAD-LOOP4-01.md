@@ -143,3 +143,7 @@ Cycle 145. Keep the moderate-or-severe structural comparison. Weaken transfer ac
 ### [Cycle 146 · Near restoration of a glutathione pool leaves the reset question open](../protection_activation_recovery/pool_contrast.md)
 
 Cycle 146. Keep the redox comparison. Distinguish an almost restored pool from the capacity to recycle after work. Compare precursor entry, glutathione production, reducing power and energy markers in matched Wwox populations.
+
+### [Cycle 147 · Antioxidant supply, recycling and demand can move apart](../protection_activation_recovery/redoxpanel.md)
+
+Cycle 147. Separate synthesis and recycling. No consistent direction across neuronal classes. Check conditional noise and mitochondrial versus cytosolic recovery.

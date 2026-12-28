@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Greater recycling capacity can accompany limited synthesis",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 147 · targeted evidence. PMID 42039528 and PMID 25854456.",
+ "causal_statement": "Activity induces reductase while precursor use limits replacement.",
+ "falsifier": "Resolve labeled synthesis and redox return at fixed workload. Coupled recovery weakens the split.",
+ "transfer_limit": "Exploratory mosaic screen.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/redoxpanel.md) · RP-082"
+ ]
+}
