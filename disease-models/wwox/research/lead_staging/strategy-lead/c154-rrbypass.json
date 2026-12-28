@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "EAAT3 loss may leave a precursor route through NAC provided GCL remains active",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 154 · targeted evidence. PMID 26572666 Figures 2 and 3.",
+ "causal_statement": "Precursor rescue could survive transporter loss but fail at GCL.",
+ "falsifier": "Verify labeled incorporation in relevant cells across both constraints. Rescue despite absent synthesis would redirect to a different mechanism.",
+ "transfer_limit": "Existing mouse model is not WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/reroute154.md) · RP-082"
+ ]
+}

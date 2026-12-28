@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 154 · 2026-12-28 18:00:33 UTC
+
+[Separate an uptake bypass from an enzyme bottleneck](../../protection_activation_recovery/reroute154.md) · [Paired review](2026-12-28.57.json)
+
+A trough after repeated infusion does not predict oral pair exposure or response from a pretreatment level.
+
 ### Cycle 153 · 2026-12-28 17:52:52 UTC
 
 [Selection can mimic marker enrichment while leaving an RNA question open](../../protection_activation_recovery/sel153.md) · [Paired review](2026-12-28.56.json)
