@@ -1,0 +1,29 @@
+{
+  "id": "par-edfeed",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "editing.md",
+  "line": 25,
+  "topics": [
+    "GRIA2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-axcirc",
+    "finding:par-igbaylor",
+    "finding:par-edbio"
+  ],
+  "context": "Adult mouse P47T cerebral cortex and a separate P17 Wwox hippocampal experiment. RNA and functional evidence have different scopes.",
+  "endpoint": "Cost of blocking calcium-permeable receptors",
+  "finding": "In a thalamocortical circuit NASPM left 41% of fast-spiking cell excitation and 11% of feedforward inhibition.",
+  "limits": "Current blockade differs from a selective change of calcium permeability or chronic adaptation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.05",
+  "evidence_sets": [
+    "pmid-19605650",
+    "pmid-39358515"
+  ],
+  "show_limits": true,
+  "pmid": "19605650",
+  "source_blob": "4e693d9825f95868501aed63d8b1a55651560590"
+}

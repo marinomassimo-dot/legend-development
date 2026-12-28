@@ -1,0 +1,26 @@
+{
+  "id": "par-edrg",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "editing.md",
+  "line": 17,
+  "topics": [
+    "GRIA2",
+    "ADARB1"
+  ],
+  "related": [
+    "finding:par-edqr",
+    "finding:par-igreads2"
+  ],
+  "context": "Adult mouse P47T cerebral cortex and a separate P17 Wwox hippocampal experiment. RNA and functional evidence have different scopes.",
+  "endpoint": "Editing and neighboring exon",
+  "finding": "Overall R/G changed by −0.71 points. The post hoc flip minus flop contrast widened by 13.66 points but differed substantially by technical set.",
+  "limits": "Separate technical sets from the same five animals per arm. Unadjusted and exploratory.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.05",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "4e693d9825f95868501aed63d8b1a55651560590"
+}
