@@ -87,3 +87,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 120 · Late electrical response and local creatine kinase capacity](evoked.md) · Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test.
 
 [Cycle 121 · Matching initial power leaves a timing difference](trajectory.md) · Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation.
+
+[Cycle 122 · What survives alignment and a changing baseline?](alignment.md) · Require discrimination of a returning input and a prestimulus control for apparent alignment gains.

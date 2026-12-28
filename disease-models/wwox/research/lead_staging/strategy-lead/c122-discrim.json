@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Sustained relay and rule discrimination could have different preferred firing modes",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 122 · targeted evidence. PMID 24748112 and PMID 42581298 Figure 6.",
+ "causal_statement": "Tonic transfer during repetition could coexist with a requirement for specific bursts during learning.",
+ "falsifier": "Weaken if matching cue salience and reward history removes the burst contribution to discrimination.",
+ "transfer_limit": "Separate perturbations and readouts, no direct WWOX test.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/alignment.md) · RP-082"
+ ]
+}

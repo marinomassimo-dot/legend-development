@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Aligned evoked signals can overstate restoration of temporal precision",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 122 · targeted evidence. PMID 37358562 six mouse recording subset, four with recovery.",
+ "causal_statement": "Shared spontaneous activity can generalize a selected lag across channels.",
+ "falsifier": "Discount if the independent-channel gain persists beyond a matched pre-event window across sessions.",
+ "transfer_limit": "No spike-level synchrony measurement in the chosen files.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/alignment.md) · RP-082"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-alret",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "alignment.md",
+  "line": 23,
+  "topics": [
+    "EEG",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-alref"
+  ],
+  "context": "WWOX state transitions · cycle 122 · public evidence only",
+  "endpoint": "Return to the same stimulus",
+  "finding": "Compare a deviant with a gap of equal duration before the same standard.",
+  "limits": "Different physiological readouts can dissociate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.25",
+  "evidence_sets": [
+    "pmid-39124100"
+  ],
+  "show_limits": true,
+  "pmid": "39124100",
+  "source_blob": "e8dc9de776ae7a32a9313ca2212ad1bad123b32d",
+  "portfolio": "RP-082"
+}

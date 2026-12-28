@@ -1,0 +1,31 @@
+{
+  "id": "par-alres",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "alignment.md",
+  "line": 25,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "CKB"
+  ],
+  "related": [
+    "finding:par-alret",
+    "finding:par-vpool"
+  ],
+  "context": "WWOX state transitions · cycle 122 · public evidence only",
+  "endpoint": "Habituation behavior",
+  "finding": "A rat study of both ingredients lacked single-ingredient arms.",
+  "limits": "No evidence of incremental rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.25",
+  "evidence_sets": [
+    "pmid-12059977",
+    "pmid-16457851",
+    "pmid-22081291"
+  ],
+  "show_limits": true,
+  "pmid": "12059977",
+  "source_blob": "e8dc9de776ae7a32a9313ca2212ad1bad123b32d",
+  "portfolio": "RP-082"
+}

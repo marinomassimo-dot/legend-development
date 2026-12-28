@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 122 · 2026-12-28 14:08:33 UTC
+
+[What survives alignment and a changing baseline?](../../protection_activation_recovery/alignment.md) · [Paired review](2026-12-28.25.json)
+
+Creatine plus pyruvate has a behavioral comparator, without individual constituents or a WOREE delivery bridge.
+
 ### Cycle 121 · 2026-12-28 14:02:54 UTC
 
 [Matching initial power leaves a timing difference](../../protection_activation_recovery/trajectory.md) · [Paired review](2026-12-28.24.json)
