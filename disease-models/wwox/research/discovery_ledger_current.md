@@ -5532,3 +5532,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No patient-level inference.
 - [Scientific comparison and replay](protection_activation_recovery/pool_contrast.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-128 — Oxidation could accompany adequate energy recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 147 · targeted evidence. PMID 31186069. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c147-rdcost.json`.
+- **Causal statement:** Oxidative demand may rise with ATP generation.
+- **Falsifying experiment / counter:** Compare local ATP and peroxide after two matched trains alongside inhibitory charge. An ATP deficit preceding oxidation challenges this order.
+- **Transfer limit to WWOX:** Peripheral precedent.
+- [Scientific comparison and replay](protection_activation_recovery/redoxpanel.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-227 — Greater recycling capacity can accompany limited synthesis
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 147 · targeted evidence. PMID 42039528 and PMID 25854456. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c147-rdsyn.json`.
+- **Causal statement:** Activity induces reductase while precursor use limits replacement.
+- **Falsifying experiment / counter:** Resolve labeled synthesis and redox return at fixed workload. Coupled recovery weakens the split.
+- **Transfer limit to WWOX:** Exploratory mosaic screen.
+- [Scientific comparison and replay](protection_activation_recovery/redoxpanel.md) · RP-082
+- **Not medical advice.**
