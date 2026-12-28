@@ -1,0 +1,30 @@
+{
+  "id": "par-rwmark",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "reweight.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "GAD1",
+    "SYT2",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-rwsel",
+    "finding:par-kocov"
+  ],
+  "context": "WWOX state transitions · cycle 128 · public evidence only",
+  "endpoint": "Marker robustness",
+  "finding": "The Pvalb direction persists against four inhibitory references.",
+  "limits": "No independent replication or cell count.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.31",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7f12e859dd287411421c7bb34b4696c178d29a77",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Initial activation may recover earlier than reliable task performance",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 128 · targeted evidence. PMID 34867222 Figure 3 and PMID 32049333 Figures 1 and S4.",
+ "causal_statement": "The first observable response and the ability to respond repeatedly can depend on different network processes.",
+ "falsifier": "Compare error and omission trajectories conditional on first engagement and measured workload.",
+ "transfer_limit": "External anesthetic recovery does not assign a mechanism in WOREE.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/reweight.md) · RP-082"
+ ]
+}

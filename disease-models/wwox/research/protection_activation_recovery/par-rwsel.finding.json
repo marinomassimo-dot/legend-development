@@ -1,0 +1,29 @@
+{
+  "id": "par-rwsel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reweight.md",
+  "line": 9,
+  "topics": [
+    "KCNN2",
+    "CACNA1I",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-kosel",
+    "finding:par-rwalt"
+  ],
+  "context": "WWOX state transitions · cycle 128 · public evidence only",
+  "endpoint": "Target versus control weights",
+  "finding": "Channel balance 0.815 to 0.995 on retained profiles, then 0.994 after control adjustment.",
+  "limits": "No uniquely correct target identified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.31",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7f12e859dd287411421c7bb34b4696c178d29a77",
+  "portfolio": "RP-082"
+}

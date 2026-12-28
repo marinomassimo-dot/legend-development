@@ -99,3 +99,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 126 · A short burst can support a longer network state](history.md) · Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration.
 
 [Cycle 127 · A stable marker and an unstable channel balance](cosk.md) · Withdraw the SK2 shortage interpretation. Retain the state-transition comparison and the independent coupling endpoint.
+
+[Cycle 128 · Separate who remains in the sample from how controls are weighted](reweight.md) · Compare initiation, later correctness and omissions independently. The adjusted channel ratio does not support a simple SK2 shortage.

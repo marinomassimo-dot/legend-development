@@ -1,0 +1,31 @@
+{
+  "id": "par-rwdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "reweight.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-rwsel",
+    "finding:par-rwmark",
+    "finding:par-rwret"
+  ],
+  "context": "WWOX state transitions · cycle 128 · public evidence only",
+  "endpoint": "Interpretation of rematching",
+  "finding": "The dominant change followed the retained guide profiles. Keep performance separate from first response.",
+  "limits": "Descriptive data and external recovery tasks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.31",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-34867222"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7f12e859dd287411421c7bb34b4696c178d29a77",
+  "portfolio": "RP-082"
+}
