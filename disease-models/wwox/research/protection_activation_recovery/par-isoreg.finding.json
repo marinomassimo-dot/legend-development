@@ -1,0 +1,31 @@
+{
+  "id": "par-isoreg",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "isobole.md",
+  "line": 29,
+  "topics": [
+    "SLC6A1",
+    "GABRD",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-delsign",
+    "finding:par-isogat",
+    "finding:par-isotable"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Circuit-dependent reversal",
+  "finding": "Separate rat studies of the single agents reported opposite spike-wave effects after local cortical and thalamic delivery.",
+  "limits": "Abstract-level support. No regional test of the pair or WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "pmid-16631210",
+    "pmid-26040777",
+    "pmid-38287860"
+  ],
+  "show_limits": true,
+  "pmid": "16631210",
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-isolimit",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "isobole.md",
+  "line": 15,
+  "topics": [
+    "GABRD",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-isotable",
+    "finding:par-igbaylor"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Cross-endpoint transfer",
+  "finding": "The other two proportions were near additive in 6 Hz despite larger cellular effects. Kindling used a fixed partner.",
+  "limits": "No paired estimate of useful evoked responses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "pmid-31843812"
+  ],
+  "show_limits": true,
+  "pmid": "31843812",
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}

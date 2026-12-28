@@ -55,3 +55,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 105 · Glial GABA, adenosine and the receiver during recovery](tonic.md) · Check delta-sensitive tone, release per axonal spike and recruitment separately. Preserve the current ordering.
 
 [Cycle 106 · Delta receptor RNA, regional differences and the capacity to change inhibition](delta.md) · Preserved tonic current may coexist with limited modulation. Test this before attributing a late deficit to fuel or chloride.
+
+[Cycle 107 · Ganaxolone and tiagabine across tonic current, seizures and regional exposure](isobole.md) · Add ganaxolone (medicine) and tiagabine (medicine) on hold. The experimental interaction is endpoint-specific and can reverse its functional sign across circuits.

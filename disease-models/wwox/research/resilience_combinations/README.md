@@ -670,3 +670,9 @@ Check delta-sensitive tone, release per axonal spike and recruitment separately.
 [Delta receptor RNA, regional differences and the capacity to change inhibition](../protection_activation_recovery/delta.md) · [Paired review](2026-12-28.09.json)
 
 Preserved tonic current may coexist with limited modulation. Test this before attributing a late deficit to fuel or chloride.
+
+### Cycle 107 · 2026-12-28 04:43:02 UTC
+
+[Ganaxolone and tiagabine across tonic current, seizures and regional exposure](../protection_activation_recovery/isobole.md) · [Paired review](2026-12-28.10.json)
+
+Add ganaxolone (medicine) and tiagabine (medicine) on hold. The experimental interaction is endpoint-specific and can reverse its functional sign across circuits.

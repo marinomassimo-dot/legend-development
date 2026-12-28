@@ -1,0 +1,27 @@
+{
+  "id": "par-isogat",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "isobole.md",
+  "line": 25,
+  "topics": [
+    "SLC6A1",
+    "SLC6A11",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-toglia",
+    "finding:par-delsign"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Transporter availability",
+  "finding": "P17 inhibitory Slc6a1 estimates changed direction at stricter marker requirements with an overlap weight of four.",
+  "limits": "No thalamic tissue in this comparison. RNA cannot indicate flux or reversal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}
