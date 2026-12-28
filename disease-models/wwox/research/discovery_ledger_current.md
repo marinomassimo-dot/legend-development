@@ -5796,3 +5796,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No direct WWOX neuronal flux.
 - [Scientific comparison and replay](protection_activation_recovery/cargo158.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-140 — Two WWOX partners may distinguish the initial and return trips of cargo
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 159 · targeted evidence. PMID 30619736 Fig 3 and PMID 19158374 Fig 8. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c159-gyarrival.json`.
+- **Causal statement:** A selective delay might affect just one transit step.
+- **Falsifying experiment / counter:** Measure new and prelabelled cargo in the same relevant cells. Parallel slowing without specificity weakens a selective assignment.
+- **Transfer limit to WWOX:** No confirmation for the SCAR12 variant.
+- [Scientific comparison and replay](protection_activation_recovery/glyco159.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-239 — An excitatory cell defect could destabilize the inhibition it receives
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 159 · targeted evidence. PMID 42039528 cortical comparison and GSE158682. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c159-gycontact.json`.
+- **Causal statement:** A donor or processing defect in the target could impair inhibitory contacts despite preserved presynaptic GABA.
+- **Falsifying experiment / counter:** Preserved target glycan and contacts at matched excitatory maturity would weaken this route.
+- **Transfer limit to WWOX:** No measured neural glycan.
+- [Scientific comparison and replay](protection_activation_recovery/glyco159.md) · RP-082
+- **Not medical advice.**
