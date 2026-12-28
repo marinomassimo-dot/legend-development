@@ -1,0 +1,29 @@
+{
+  "id": "par-kofra",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "cosk.md",
+  "line": 21,
+  "topics": [
+    "NAC",
+    "GCLM",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-hswake",
+    "finding:par-hmov"
+  ],
+  "context": "WWOX state transitions · cycle 127 · public evidence only",
+  "endpoint": "Partial functional recovery",
+  "finding": "Improved sleep fragmentation coexisted with residual abnormal circuit coupling.",
+  "limits": "No arousal threshold or WOREE efficacy inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.30",
+  "evidence_sets": [
+    "pmid-35902628"
+  ],
+  "show_limits": true,
+  "pmid": "35902628",
+  "source_blob": "3a35e64700fa7935c6da4561913d116632c79d66",
+  "portfolio": "RP-082"
+}

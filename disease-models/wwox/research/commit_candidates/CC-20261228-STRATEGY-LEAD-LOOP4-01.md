@@ -63,3 +63,7 @@ Cycle 125. Disentangle extracellular modulation from redox recycling. No combine
 ### [Cycle 126 · A short burst can support a longer network state](../protection_activation_recovery/history.md)
 
 Cycle 126. Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration. Challenge the mixed-class signal under subtype and guide sensitivity and compare SK recruitment with channel abundance.
+
+### [Cycle 127 · A stable marker and an unstable channel balance](../protection_activation_recovery/cosk.md)
+
+Cycle 127. Withdraw the SK2 shortage interpretation. Retain the state-transition comparison and the independent coupling endpoint. Separate selection from control reweighting and recheck PV against independent inhibitory markers, GSH reserve and functional endpoints.

@@ -790,3 +790,9 @@ Disentangle extracellular modulation from redox recycling. No combined efficacy 
 [A short burst can support a longer network state](../protection_activation_recovery/history.md) · [Paired review](2026-12-28.29.json)
 
 Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration.
+
+### Cycle 127 · 2026-12-28 14:35:46 UTC
+
+[A stable marker and an unstable channel balance](../protection_activation_recovery/cosk.md) · [Paired review](2026-12-28.30.json)
+
+Withdraw the SK2 shortage interpretation. Retain the state-transition comparison and the independent coupling endpoint.

@@ -1,0 +1,29 @@
+{
+  "id": "par-kobuf",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "cosk.md",
+  "line": 17,
+  "topics": [
+    "PVALB",
+    "KCNN2",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-hshist"
+  ],
+  "context": "WWOX state transitions · cycle 127 · public evidence only",
+  "endpoint": "Residual calcium timing",
+  "finding": "A calcium buffer could blunt the peak but sustain residual signaling.",
+  "limits": "Different cell classes. No direct WWOX calcium readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.30",
+  "evidence_sets": [
+    "pmid-23486206",
+    "pmid-23551945"
+  ],
+  "show_limits": true,
+  "pmid": "23486206",
+  "source_blob": "3a35e64700fa7935c6da4561913d116632c79d66",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Guide-depth conditioning may shift the comparison set more than the biological signal",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 127 · targeted evidence. PMID 42039528 mixed RT-ZI, rebuilt matches.",
+ "causal_statement": "Dropping unmatched profiles can change the estimated contrast even without changing the controls within each group.",
+ "falsifier": "Weaken if the same profiles retain the ratio after alternative control weighting.",
+ "transfer_limit": "Few profiles and no direct electrophysiology.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/cosk.md) · RP-082"
+ ]
+}

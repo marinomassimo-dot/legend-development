@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 127 · 2026-12-28 14:35:46 UTC
+
+[A stable marker and an unstable channel balance](../../protection_activation_recovery/cosk.md) · [Paired review](2026-12-28.30.json)
+
+NAC has an external partial recovery signal. No new combination or evidence of clinically meaningful joint exposure.
+
 ### Cycle 126 · 2026-12-28 14:30:03 UTC
 
 [A short burst can support a longer network state](../../protection_activation_recovery/history.md) · [Paired review](2026-12-28.29.json)

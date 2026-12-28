@@ -1,0 +1,30 @@
+{
+  "id": "par-kodec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cosk.md",
+  "line": 5,
+  "topics": [
+    "KCNN2",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-kosel",
+    "finding:par-koshu",
+    "finding:par-kobuf"
+  ],
+  "context": "WWOX state transitions · cycle 127 · public evidence only",
+  "endpoint": "RNA sensitivity",
+  "finding": "Downgrade a primary channel shortage. Increased marker RNA is more stable than the channel balance.",
+  "limits": "A marker is not a permanent cell count.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.30",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "3a35e64700fa7935c6da4561913d116632c79d66",
+  "portfolio": "RP-082"
+}
