@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 101 · 2026-12-28 01:53:23 UTC
+
+[AMPA receptor composition, functional costs and the limit of PV inference](../../protection_activation_recovery/aux.md) · [Paired review](2026-12-28.04.json)
+
+Separate cohorts show a cost of early learning despite motor sparing. No demonstrated residual energy deficit or change of tier.
+
 ### Cycle 100 · 2026-12-28 01:31:35 UTC
 
 [AMPA receptor reserve and repeat recruitment](../../protection_activation_recovery/tarp.md) · [Paired review](2026-12-28.03.json)

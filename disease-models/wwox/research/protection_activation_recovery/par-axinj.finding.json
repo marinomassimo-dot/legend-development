@@ -1,0 +1,28 @@
+{
+  "id": "par-axinj",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "aux.md",
+  "line": 25,
+  "topics": [
+    "CACNG8",
+    "GRIA1"
+  ],
+  "related": [
+    "finding:par-axlearn",
+    "finding:par-taout"
+  ],
+  "context": "P17 Wwox hippocampal nuclei and AMPA receptor pharmacology in other models.",
+  "endpoint": "Protection can diverge from behavior",
+  "finding": "Reduced tissue injury coexisted with a similar seizure index in one model. Another reported reduced tonic convulsions.",
+  "limits": "Kainate susceptibility and injury severity are different endpoints.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.04",
+  "evidence_sets": [
+    "pmid-18000041",
+    "pmid-25921737"
+  ],
+  "show_limits": true,
+  "pmid": "18000041",
+  "source_blob": "e007aecf46831498b00ba84073364575dd2909c6"
+}

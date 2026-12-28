@@ -43,3 +43,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 99 · IQSEC2 transcript ends and excitation of inhibitory neurons](iqend.md) · The coding paths suggest different protein tails. A specific splice mechanism is unresolved. The demand-reduction rationale for perampanel plus ubiquinol weakens while the combination remains held.
 
 [Cycle 100 · AMPA receptor reserve and repeat recruitment](tarp.md) · The mouse auxiliary protein ratio is sensitive to pore references and fails to generalize to organoids. Preserve current ranks. Require a second response without disinhibition.
+
+[Cycle 101 · AMPA receptor composition, functional costs and the limit of PV inference](aux.md) · A cell-enriched comparison changes the tissue interpretation. Preserve the two perampanel holds. ES-481 remains an experimental control until useful inhibition is demonstrated.

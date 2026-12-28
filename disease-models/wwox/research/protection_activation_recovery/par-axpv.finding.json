@@ -1,0 +1,27 @@
+{
+  "id": "par-axpv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "aux.md",
+  "line": 11,
+  "topics": [
+    "CACNG8",
+    "PVALB",
+    "CACNG2"
+  ],
+  "related": [
+    "finding:par-axnuc",
+    "finding:par-axcirc"
+  ],
+  "context": "P17 Wwox hippocampal nuclei and AMPA receptor pharmacology in other models.",
+  "endpoint": "Inhibitory overlap",
+  "finding": "In matched inhibitory nuclei only two controls and one mutant profile had detectable Pvalb.",
+  "limits": "No reliable comparison of PV neurons or assembled receptors.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.04",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "e007aecf46831498b00ba84073364575dd2909c6"
+}
