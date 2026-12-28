@@ -652,3 +652,9 @@ Check channel composition and trafficking before invoking a widespread pore edit
 [Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](../protection_activation_recovery/held.md) · [Paired review](2026-12-28.06.json)
 
 The positive R/G prediction failed on new reads. Lower its priority. Add decanoic acid plus perampanel (medicine) on hold. The pair directly affects receptors without establishing useful recovery.
+
+### Cycle 104 · 2026-12-28 03:46:32 UTC
+
+[Decanoate, receptor inhibition and astrocyte fuel competition](../protection_activation_recovery/scale.md) · [Paired review](2026-12-28.07.json)
+
+Weaken translation of C10 plus perampanel (medicine) within the hold. Add C8 plus C10 as a separate held substrate comparison.

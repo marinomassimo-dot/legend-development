@@ -1,0 +1,31 @@
+{
+  "id": "par-dcrank",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 31,
+  "topics": [
+    "GLUL",
+    "PVALB",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-dctest",
+    "finding:par-dcfree",
+    "finding:par-dclimits"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Two holds for distinct reasons",
+  "finding": "Co-exposure limits the perampanel pair. Competition and divergent functional signs limit the substrate blend.",
+  "limits": "No direct WWOX combination effect in either case.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-27418037",
+    "pmid-39964192",
+    "pmid-34479615"
+  ],
+  "show_limits": true,
+  "pmid": "27418037",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

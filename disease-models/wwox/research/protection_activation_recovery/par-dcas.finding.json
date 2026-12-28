@@ -1,0 +1,29 @@
+{
+  "id": "par-dcas",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 23,
+  "topics": [
+    "GLUL",
+    "GAD1",
+    "GAD2"
+  ],
+  "related": [
+    "finding:par-dcbrain",
+    "finding:par-dcth"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Carbon transfer and respiration",
+  "finding": "C8 increased ATP-linked respiration and C10 increased proton leak in astrocytes. Glutamine synthetase blockade reduced GABA labeling from C10.",
+  "limits": "Labeling and oxygen consumption cannot quantify evoked inhibitory output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-34479615",
+    "pmid-28682459"
+  ],
+  "show_limits": true,
+  "pmid": "34479615",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

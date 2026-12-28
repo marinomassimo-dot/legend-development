@@ -1,0 +1,28 @@
+{
+  "id": "par-dcfree",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 17,
+  "topics": [
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-dcunit",
+    "finding:par-hdexp"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Free exposure gap",
+  "finding": "Conditional nominal perampanel in the human slice assay was about 11.4 times the high endpoint of a separate unbound plasma series.",
+  "limits": "Different systems. No estimate of synaptic co-exposure or maximum attainable concentration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-39964192",
+    "pmid-30324610"
+  ],
+  "show_limits": true,
+  "pmid": "39964192",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

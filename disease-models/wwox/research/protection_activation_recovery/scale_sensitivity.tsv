@@ -1,0 +1,9 @@
+contrast	unconstrained_power	observed_minus_model
+observed	144.7	0.0
+best_single	1088	-943.3
+additive_reductions	1019	-874.3
+multiplicative_remaining	1043.5787	-898.8787
+additive_min_corner	-1117	1261.7
+additive_max_corner	3152	-3007.3
+multiplicative_min_corner	122.1511	22.5489
+multiplicative_max_corner	3830.104	-3685.404
