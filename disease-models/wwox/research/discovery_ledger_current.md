@@ -4916,3 +4916,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Noise and common drive remain viable. No human WWOX inference.
 - [Scientific comparison and replay](protection_activation_recovery/spread.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-101 — Two creatine kinase transcripts could change in different directions across inhibitory populations
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 119 · targeted evidence. PMID 42039528 secondary reanalysis, 98 PV and 33 SST guide profiles. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c119-kinases.json`.
+- **Causal statement:** Buffer use and mitochondrial replenishment might have different constraints even with a similar combined transcript amount.
+- **Falsifying experiment / counter:** Reduce the hypothesis if unrelated mitochondrial and cytosolic markers show the same pattern or if it depends on a few profiles.
+- **Transfer limit to WWOX:** Post hoc nuclear RNA without activity or PCr data.
+- [Scientific comparison and replay](protection_activation_recovery/supply.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-198 — Similar GABA conductance may yield different effective inhibition across states
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 119 · targeted evidence. PMID 37659408 Figure 2 and PMID 25392490 Figures 3 and 6–7. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c119-shunt.json`.
+- **Causal statement:** A state-dependent driving force could change the relation between delivered GABA and useful output.
+- **Falsifying experiment / counter:** Retire a chloride-specific explanation if reversal and target spike suppression remain stable across matched transitions.
+- **Transfer limit to WWOX:** Awake shunting and epileptic afterdischarges are distinct conditions.
+- [Scientific comparison and replay](protection_activation_recovery/supply.md) · RP-082
+- **Not medical advice.**
