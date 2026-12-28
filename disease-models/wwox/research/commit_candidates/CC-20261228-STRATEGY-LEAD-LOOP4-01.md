@@ -215,3 +215,7 @@ Cycle 163. Separate oxygen and fuel limitations. A ceiling on hypoxia reduction 
 ### [Cycle 164 · When oxygen falls, preserve the distinction between reserve and refill](../protection_activation_recovery/fuel164.md)
 
 Cycle 164. Lower confidence in acute oxygen-independent rescue. Preserve a post-load comparison with glucose. Resolve shuttle function and compartment-specific redox against energy and performance.
+
+### [Cycle 165 · Test cytosolic rescue before adding a third substrate](../protection_activation_recovery/shuttle165.md)
+
+Cycle 165. Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone. Test glycerol phosphate shuttle support and peroxide generation at matched oxygen demand.

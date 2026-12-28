@@ -1018,3 +1018,9 @@ Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incr
 [When oxygen falls, preserve the distinction between reserve and refill](../protection_activation_recovery/fuel164.md) · [Paired review](2026-12-28.67.json)
 
 Lower confidence in acute oxygen-independent rescue. Preserve a post-load comparison with glucose.
+
+### Cycle 165 · 2026-12-28 20:07:06 UTC
+
+[Test cytosolic rescue before adding a third substrate](../protection_activation_recovery/shuttle165.md) · [Paired review](2026-12-28.68.json)
+
+Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone.
