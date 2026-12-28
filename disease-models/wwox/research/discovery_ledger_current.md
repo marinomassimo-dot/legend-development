@@ -5972,3 +5972,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** ADP contrast outside intact neurons.
 - [Scientific comparison and replay](protection_activation_recovery/shared166.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-148 — Oxidation may persist despite mixed precursor support
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 167 · targeted evidence. PMID 39193789 Fig 7 and slice preparation methods. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c167-srco.json`.
+- **Causal statement:** A specific residual injury could limit transfer above precursor support.
+- **Falsifying experiment / counter:** Require repeated function over the best single after controlling energy demand and probe chemistry.
+- **Transfer limit to WWOX:** No isolated pair or WWOX response.
+- [Scientific comparison and replay](protection_activation_recovery/split167.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-247 — Production and clearance may diverge after stimulation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 167 · targeted evidence. PMID 25248416 Fig 2 and PMID 20836702 Fig 1. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c167-srpo.json`.
+- **Causal statement:** Continued ROS emission might reflect poor removal or ongoing calcium activity.
+- **Falsifying experiment / counter:** Check production-corrected peroxide clearance with concurrent calcium and work.
+- **Transfer limit to WWOX:** Different preparations.
+- [Scientific comparison and replay](protection_activation_recovery/split167.md) · RP-082
+- **Not medical advice.**
