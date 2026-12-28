@@ -5554,3 +5554,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Exploratory mosaic screen.
 - [Scientific comparison and replay](protection_activation_recovery/redoxpanel.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-228 — Compartmental redox trajectories may cancel in whole-cell readouts
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 148 · targeted evidence. PMID 32786310 Figure 4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c148-rdmit.json`.
+- **Causal statement:** A persistent matrix cost could coexist with cytosolic reduction.
+- **Falsifying experiment / counter:** Test both trajectories in the same neuron. Concordant recovery challenges cancellation.
+- **Transfer limit to WWOX:** Reporter and pH dependence.
+- [Scientific comparison and replay](protection_activation_recovery/rdnull.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-129 — PV peroxide capacity may limit late inhibition
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 148 · targeted evidence. PMID 42039528 and PMID 10759548. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c148-rdpv.json`.
+- **Causal statement:** A class-restricted peroxidase deficit could precede loss of inhibitory output.
+- **Falsifying experiment / counter:** Compare actual peroxidase activity with charge per spike across matched cortical classes. Preserved enzyme activity weakens this account.
+- **Transfer limit to WWOX:** Sparse post hoc association.
+- [Scientific comparison and replay](protection_activation_recovery/rdnull.md) · RP-082
+- **Not medical advice.**
