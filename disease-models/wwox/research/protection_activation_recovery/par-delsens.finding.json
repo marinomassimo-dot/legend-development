@@ -1,0 +1,30 @@
+{
+  "id": "par-delsens",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "delta.md",
+  "line": 15,
+  "topics": [
+    "GABRD",
+    "GABRA6",
+    "GRIN2C",
+    "CBLN1"
+  ],
+  "related": [
+    "finding:par-deltag",
+    "finding:par-delmotor"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Sensitivity to sex and markers",
+  "finding": "The regional contrast was 1.228 in females and 2.782 in males. Both Gabrd and Gabrg2 rose relative to a granule marker panel in cerebellum.",
+  "limits": "Only one mutant male. Two of 18 sex-preserving reassignments were at least as extreme.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "gse215425",
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}

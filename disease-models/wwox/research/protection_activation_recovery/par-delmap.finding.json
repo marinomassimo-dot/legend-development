@@ -1,0 +1,29 @@
+{
+  "id": "par-delmap",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "delta.md",
+  "line": 7,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-todelta",
+    "finding:par-toorg"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Delta versus gamma2 robustness",
+  "finding": "P17 S knockout ratios remained low across annotation and length choices. Most Gabrd 75-base windows also occur in another Gabrd form.",
+  "limits": "Within-family check only. Human organoid direction opposes the mouse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}

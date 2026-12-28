@@ -664,3 +664,9 @@ Weaken translation of C10 plus perampanel (medicine) within the hold. Add C8 plu
 [Glial GABA, adenosine and the receiver during recovery](../protection_activation_recovery/tonic.md) · [Paired review](2026-12-28.08.json)
 
 Check delta-sensitive tone, release per axonal spike and recruitment separately. Preserve the current ordering.
+
+### Cycle 106 · 2026-12-28 04:26:42 UTC
+
+[Delta receptor RNA, regional differences and the capacity to change inhibition](../protection_activation_recovery/delta.md) · [Paired review](2026-12-28.09.json)
+
+Preserved tonic current may coexist with limited modulation. Test this before attributing a late deficit to fuel or chloride.

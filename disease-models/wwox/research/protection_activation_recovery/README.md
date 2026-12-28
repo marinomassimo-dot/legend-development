@@ -53,3 +53,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 104 · Decanoate, receptor inhibition and astrocyte fuel competition](scale.md) · Weaken translation of C10 plus perampanel (medicine) within the hold. Add C8 plus C10 as a separate held substrate comparison.
 
 [Cycle 105 · Glial GABA, adenosine and the receiver during recovery](tonic.md) · Check delta-sensitive tone, release per axonal spike and recruitment separately. Preserve the current ordering.
+
+[Cycle 106 · Delta receptor RNA, regional differences and the capacity to change inhibition](delta.md) · Preserved tonic current may coexist with limited modulation. Test this before attributing a late deficit to fuel or chloride.

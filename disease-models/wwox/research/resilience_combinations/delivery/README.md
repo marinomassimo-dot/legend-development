@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 106 · 2026-12-28 04:26:42 UTC
+
+[Delta receptor RNA, regional differences and the capacity to change inhibition](../../protection_activation_recovery/delta.md) · [Paired review](2026-12-28.09.json)
+
+A bath response does not resolve free brain exposure. Maintain the existing holds.
+
 ### Cycle 105 · 2026-12-28 04:02:13 UTC
 
 [Glial GABA, adenosine and the receiver during recovery](../../protection_activation_recovery/tonic.md) · [Paired review](2026-12-28.08.json)
