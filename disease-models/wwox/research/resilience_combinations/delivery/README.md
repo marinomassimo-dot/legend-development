@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 123 · 2026-12-28 14:13:39 UTC
+
+[Input discrimination and thalamic channel availability](../../protection_activation_recovery/relay.md) · [Paired review](2026-12-28.26.json)
+
+No new evidence that paired delivery preserves performance or that a T-type blocker would help WWOX.
+
 ### Cycle 122 · 2026-12-28 14:08:33 UTC
 
 [What survives alignment and a changing baseline?](../../protection_activation_recovery/alignment.md) · [Paired review](2026-12-28.25.json)

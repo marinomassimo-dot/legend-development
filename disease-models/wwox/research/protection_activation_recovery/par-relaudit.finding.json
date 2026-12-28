@@ -1,0 +1,27 @@
+{
+  "id": "par-relaudit",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "line": 11,
+  "topics": [
+    "CACNA1G",
+    "Learning"
+  ],
+  "related": [
+    "finding:par-alalt"
+  ],
+  "context": "WWOX state transitions · cycle 123 · public evidence only",
+  "endpoint": "Source data discrepancy",
+  "finding": "Figure 6d data give 758 versus 533 trials. Text gives 723 versus 533.",
+  "limits": "Small groups and unresolved difference in reported magnitude.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.26",
+  "evidence_sets": [
+    "pmid-42581298"
+  ],
+  "show_limits": true,
+  "pmid": "42581298",
+  "source_blob": "46dc29743a516a90cb3798227746a38fa0302dd1",
+  "portfolio": "RP-082"
+}

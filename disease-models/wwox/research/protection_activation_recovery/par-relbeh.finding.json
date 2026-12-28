@@ -1,0 +1,29 @@
+{
+  "id": "par-relbeh",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "line": 27,
+  "topics": [
+    "Pyruvate",
+    "Creatine"
+  ],
+  "related": [
+    "finding:par-alres",
+    "finding:par-relrule"
+  ],
+  "context": "WWOX state transitions · cycle 123 · public evidence only",
+  "endpoint": "Movement versus learning",
+  "finding": "The combination changed exploration without isolating the two ingredient effects.",
+  "limits": "Different challenges and routes preclude cross-study subtraction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.26",
+  "evidence_sets": [
+    "pmid-22081291",
+    "pmid-22101931"
+  ],
+  "show_limits": true,
+  "pmid": "22081291",
+  "source_blob": "46dc29743a516a90cb3798227746a38fa0302dd1",
+  "portfolio": "RP-082"
+}

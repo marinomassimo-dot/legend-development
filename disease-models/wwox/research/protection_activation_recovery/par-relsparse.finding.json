@@ -1,0 +1,28 @@
+{
+  "id": "par-relsparse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "line": 21,
+  "topics": [
+    "CACNA1H",
+    "CACNA1I",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-relrna"
+  ],
+  "context": "WWOX state transitions · cycle 123 · public evidence only",
+  "endpoint": "Low support signal",
+  "finding": "Cacna1h fold 1.450 with 30 positive Wwox-guide profiles.",
+  "limits": "Sparse exploratory observation in a broad population.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.26",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "46dc29743a516a90cb3798227746a38fa0302dd1",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,5 @@
+# Cycle 123 · Numerical audit before reading cell values
+
+The reported direction, aggregate numbers and spreadsheet layout are known in advance. Recalculate Fig 6f at six animals, averaging four sessions per condition within each mouse. Compare both conditions to preintervention expert performance. Check whether each animal shifts the same way, leave one animal out and compute a descriptive exact paired sign-flip tail under exchangeability of condition labels within animal. Session order and carryover are not eliminated by averaging. Verify contrasts 6d and g at animal level with complete reallocation of group labels. Replication within a paper is limited by common methods and controls.
+
+In the same mosaic screen use the previous thalamic glutamatergic three-arm matching. Primary descriptive contrast is Cacna1g over Hcn2. Keep the two components separate. Compare against Hcn4, Cacna1h, Cacna1i and opposing potassium channels. Report support, depth, litter and guide sensitivity. A joint signal can reflect maturity. Verify depletion of Wwox RNA rather than assuming it. A negative result leaves current and connectivity open.

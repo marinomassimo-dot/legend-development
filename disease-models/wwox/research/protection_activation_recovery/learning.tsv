@@ -1,0 +1,3 @@
+panel	mice_per_group	ref_median	test_median	difference	test_higher	pairs	median_tail	total
+d	5	533.0	758.0	225.0	23	25	12	252
+g	4	413.5	617.0	203.5	16	16	4	70

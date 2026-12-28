@@ -766,3 +766,9 @@ Keep the early time-locked control even after matching single-trial power. No pr
 [What survives alignment and a changing baseline?](../protection_activation_recovery/alignment.md) · [Paired review](2026-12-28.25.json)
 
 Require discrimination of a returning input and a prestimulus control for apparent alignment gains.
+
+### Cycle 123 · 2026-12-28 14:13:39 UTC
+
+[Input discrimination and thalamic channel availability](../protection_activation_recovery/relay.md) · [Paired review](2026-12-28.26.json)
+
+Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction.
