@@ -1,0 +1,27 @@
+{
+  "id": "par-hswake",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 11,
+  "topics": [
+    "KCNN2",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-hshist"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "Wake latency",
+  "finding": "Noise ramp wake latency rose from 124.2 to 149.8 seconds in the SK2 overexpression model.",
+  "limits": "Natural sleep, not postictal wake or WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-23035101"
+  ],
+  "show_limits": true,
+  "pmid": "23035101",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}

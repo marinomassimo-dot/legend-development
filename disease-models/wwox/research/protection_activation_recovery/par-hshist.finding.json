@@ -1,0 +1,29 @@
+{
+  "id": "par-hshist",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 9,
+  "topics": [
+    "KCNN2",
+    "Thalamus",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-hswake",
+    "finding:par-hmov"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "Burst versus state duration",
+  "finding": "Greater SK2 shortened first bursts but increased repetitive bursting and network oscillation duration.",
+  "limits": "These readouts share a study family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-23035101"
+  ],
+  "show_limits": true,
+  "pmid": "23035101",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}

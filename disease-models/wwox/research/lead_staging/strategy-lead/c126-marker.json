@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "PV detectability may change while inhibitory output is constrained",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 126 · targeted evidence. PMID 21315745 Figure 2 and PMID 42039528 mixed RT-ZI comparison.",
+ "causal_statement": "Changing cellular marker intensity may obscure a functional transition defect.",
+ "falsifier": "Check independently labeled cell numbers, per-cell signal and firing after the same prior voltage.",
+ "transfer_limit": "Sparse mixed-class nuclear RNA with no direct firing readout.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/history.md) · RP-082"
+ ]
+}

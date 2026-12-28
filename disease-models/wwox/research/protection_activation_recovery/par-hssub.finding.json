@@ -1,0 +1,29 @@
+{
+  "id": "par-hssub",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 19,
+  "topics": [
+    "SPP1",
+    "ECEL1",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-hsbal"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "Subtype composition",
+  "finding": "Subtypes with different rebound modes may alter mean signatures.",
+  "limits": "Marker dropout is not identity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-32699411",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "32699411",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}

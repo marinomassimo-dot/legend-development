@@ -1,0 +1,31 @@
+{
+  "id": "par-hsdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 5,
+  "topics": [
+    "KCNN2",
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-hshist",
+    "finding:par-hsbal",
+    "finding:par-hsvita"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "A history-dependent transition",
+  "finding": "Condition the same input on prior hyperpolarization to distinguish recruitment from switching.",
+  "limits": "The perturbation in the external comparator increases SK2.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-23035101",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "23035101",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}
