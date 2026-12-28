@@ -1036,3 +1036,9 @@ Measure demand before attributing an antioxidant gain to the pair. Withdraw the 
 [A regional signal fails transfer and a recovery bath hides a combination](../protection_activation_recovery/split167.md) · [Paired review](2026-12-28.70.json)
 
 Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of residual oxidation at matched demand.
+
+### Cycle 168 · 2026-12-28 20:31:59 UTC
+
+[A replenished pool can coexist with poor synaptic recovery](../protection_activation_recovery/carbon168.md) · [Paired review](2026-12-28.71.json)
+
+Add a held complex III control. Improved replenishment of glycogen alone does not establish recovered function.

@@ -1,0 +1,27 @@
+{
+  "id": "par-bka8",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "carbon168.md",
+  "line": 19,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-sra7"
+  ],
+  "context": "WWOX state transitions · cycle 168 · public evidence only",
+  "endpoint": "Exposure evidence",
+  "finding": "S3QEL2 concentrations vary with delivery conditions in mouse brain.",
+  "limits": "Free joint exposure unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.71",
+  "evidence_sets": [
+    "pmid-41188644"
+  ],
+  "show_limits": true,
+  "pmid": "41188644",
+  "source_blob": "af7aa61d24ee4fb868493973bc62dd01d8302ca9",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "External consumption of glutamate may change the apparent substrate response",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 168 · targeted evidence. PMID 35035352 Fig 6.",
+ "causal_statement": "Pyruvate may support extracellular glutamate consumption instead of solely mitochondrial function.",
+ "falsifier": "Match pyruvate and tonicity, measure early local exposure and a later response.",
+ "transfer_limit": "Mouse slicing injury.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/carbon168.md) · RP-082"
+ ]
+}

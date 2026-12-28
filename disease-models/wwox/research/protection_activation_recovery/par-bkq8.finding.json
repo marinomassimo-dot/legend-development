@@ -1,0 +1,29 @@
+{
+  "id": "par-bkq8",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "carbon168.md",
+  "line": 5,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-srb7",
+    "finding:par-bkl8",
+    "finding:par-bka8"
+  ],
+  "context": "WWOX state transitions · cycle 168 · public evidence only",
+  "endpoint": "Hold",
+  "finding": "Keep pyruvate plus experimental S3QEL2 on hold as a complex III comparison.",
+  "limits": "No isolated increment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.71",
+  "evidence_sets": [
+    "pmid-39193789"
+  ],
+  "show_limits": true,
+  "pmid": "39193789",
+  "source_blob": "af7aa61d24ee4fb868493973bc62dd01d8302ca9",
+  "portfolio": "RP-082"
+}
