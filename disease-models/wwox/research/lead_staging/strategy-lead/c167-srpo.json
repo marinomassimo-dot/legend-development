@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Production and clearance may diverge after stimulation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 167 · targeted evidence. PMID 25248416 Fig 2 and PMID 20836702 Fig 1.",
+ "causal_statement": "Continued ROS emission might reflect poor removal or ongoing calcium activity.",
+ "falsifier": "Check production-corrected peroxide clearance with concurrent calcium and work.",
+ "transfer_limit": "Different preparations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/split167.md) · RP-082"
+ ]
+}

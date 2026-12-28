@@ -223,3 +223,7 @@ Cycle 165. Hold the pair for recovery. Reduce support for adding NAC on an ATP-c
 ### [Cycle 166 · The alternative shuttle may matter when other routes fail](../protection_activation_recovery/shared166.md)
 
 Cycle 166. Measure demand before attributing an antioxidant gain to the pair. Withdraw the premise of consistently low Pvalb LDH balance. Challenge the regional contrast and look for oxidation during recovery in intact neurons.
+
+### [Cycle 167 · A regional signal fails transfer and a recovery bath hides a combination](../protection_activation_recovery/split167.md)
+
+Cycle 167. Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of residual oxidation at matched demand. Reconstruct the controlled recovery background and isolate the first comparison worth running.

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 167 · 2026-12-28 20:25:40 UTC
+
+[A regional signal fails transfer and a recovery bath hides a combination](../../protection_activation_recovery/split167.md) · [Paired review](2026-12-28.70.json)
+
+A mixed tissue preparation cannot establish concurrent brain delivery. New probe under review.
+
 ### Cycle 166 · 2026-12-28 20:17:50 UTC
 
 [The alternative shuttle may matter when other routes fail](../../protection_activation_recovery/shared166.md) · [Paired review](2026-12-28.69.json)

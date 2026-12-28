@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Oxidation may persist despite mixed precursor support",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 167 · targeted evidence. PMID 39193789 Fig 7 and slice preparation methods.",
+ "causal_statement": "A specific residual injury could limit transfer above precursor support.",
+ "falsifier": "Require repeated function over the best single after controlling energy demand and probe chemistry.",
+ "transfer_limit": "No isolated pair or WWOX response.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/split167.md) · RP-082"
+ ]
+}

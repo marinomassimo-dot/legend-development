@@ -1,0 +1,29 @@
+{
+  "id": "par-srp7",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "split167.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-srg7"
+  ],
+  "context": "WWOX state transitions · cycle 167 · public evidence only",
+  "endpoint": "Preparation sensitivity",
+  "finding": "Bulk and matched nuclei differ on Gpd2 to Pgd change.",
+  "limits": "Single pools and organoid background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.70",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse158684",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "ac9298c0dae086a3027653dcc01e668dfec5fe50",
+  "portfolio": "RP-082"
+}

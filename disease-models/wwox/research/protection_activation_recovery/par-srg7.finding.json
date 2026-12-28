@@ -1,0 +1,27 @@
+{
+  "id": "par-srg7",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "split167.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-dmn"
+  ],
+  "context": "WWOX state transitions · cycle 167 · public evidence only",
+  "endpoint": "Guide check",
+  "finding": "The strongest Wwox RNA reduction does not carry the same Pgd direction.",
+  "limits": "Sparse targeted counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "ac9298c0dae086a3027653dcc01e668dfec5fe50",
+  "portfolio": "RP-082"
+}

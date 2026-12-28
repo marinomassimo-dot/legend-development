@@ -1,0 +1,28 @@
+{
+  "id": "par-sra7",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "split167.md",
+  "line": 19,
+  "topics": [
+    "Recovery",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-srb7"
+  ],
+  "context": "WWOX state transitions · cycle 167 · public evidence only",
+  "endpoint": "Feasibility",
+  "finding": "Central exposure in mice coexists with an unresolved selectivity window.",
+  "limits": "Total exposure and cross-cell transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.70",
+  "evidence_sets": [
+    "pmid-41188644",
+    "pmid-34102573"
+  ],
+  "show_limits": true,
+  "pmid": "41188644",
+  "source_blob": "ac9298c0dae086a3027653dcc01e668dfec5fe50",
+  "portfolio": "RP-082"
+}
