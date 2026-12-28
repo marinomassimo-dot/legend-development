@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Transient clearance support could cost later transmission",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 169 · targeted evidence. PMID 35035352 Fig 6 and PMID 35059716 Fig 7.",
+ "causal_statement": "Reducing transmitter spillover may protect during injury and weaken subsequent responses during continued exposure.",
+ "falsifier": "Compare effects during exposure and after washout at equal activity.",
+ "transfer_limit": "Distinct preparations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/local169.md) · RP-082"
+ ]
+}

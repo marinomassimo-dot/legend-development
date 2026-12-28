@@ -1,0 +1,27 @@
+{
+  "id": "par-gqa9",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "local169.md",
+  "line": 7,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-bke8"
+  ],
+  "context": "WWOX state transitions · cycle 169 · public evidence only",
+  "endpoint": "Added enzyme",
+  "finding": "Adding GPT to pyruvate partially improved post-injury field responses.",
+  "limits": "No matched enzyme alone.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.72",
+  "evidence_sets": [
+    "pmid-35035352"
+  ],
+  "show_limits": true,
+  "pmid": "35035352",
+  "source_blob": "3c70c6603a9ce5b2064541a2cdbc2211e10d411e",
+  "portfolio": "RP-082"
+}

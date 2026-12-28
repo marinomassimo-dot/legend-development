@@ -1,0 +1,28 @@
+{
+  "id": "par-gqb9",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "local169.md",
+  "line": 15,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-gqt9"
+  ],
+  "context": "WWOX state transitions · cycle 169 · public evidence only",
+  "endpoint": "External kinetics",
+  "finding": "Peripheral enzyme activity cannot establish rapid perisynaptic action.",
+  "limits": "Rat studies only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.72",
+  "evidence_sets": [
+    "pmid-21936878",
+    "pmid-22846966"
+  ],
+  "show_limits": true,
+  "pmid": "21936878",
+  "source_blob": "3c70c6603a9ce5b2064541a2cdbc2211e10d411e",
+  "portfolio": "RP-082"
+}

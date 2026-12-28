@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 169 · 2026-12-28 20:38:17 UTC
+
+[Extracellular glutamate removal could protect and suppress at different times](../../protection_activation_recovery/local169.md) · [Paired review](2026-12-28.72.json)
+
+Separate a local experimental bath from a delayed circulating enzyme effect. Keep the new comparison off the active list.
+
 ### Cycle 168 · 2026-12-28 20:31:59 UTC
 
 [A replenished pool can coexist with poor synaptic recovery](../../protection_activation_recovery/carbon168.md) · [Paired review](2026-12-28.71.json)
