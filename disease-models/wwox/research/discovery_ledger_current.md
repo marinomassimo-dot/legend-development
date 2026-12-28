@@ -5312,3 +5312,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No measurement of these dynamics in Wwox.
 - [Scientific comparison and replay](protection_activation_recovery/activity.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-119 — Local PV connections may recover before afferent drive
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 137 · targeted evidence. PMID 34508001 and 36598942. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c137-contact.json`.
+- **Causal statement:** Local recovery may mask a persistent loss of recruitment from thalamus.
+- **Falsifying experiment / counter:** Measure pathway-specific responses through the same transition. Aligned recovery across both weakens the account.
+- **Transfer limit to WWOX:** Different cortical layers and no WWOX measurement.
+- [Scientific comparison and replay](protection_activation_recovery/overlap.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-216 — Chloride recovery may increase potassium burden under repeated drive
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 137 · targeted evidence. PMID 20211979 and 33239270. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c137-kcost.json`.
+- **Causal statement:** A recipient cell could improve chloride handling while neighboring neurons face a larger potassium transient.
+- **Falsifying experiment / counter:** At matched loading measure both trajectories and next-stimulus responses. Preserved potassium recovery weakens the proposed tradeoff.
+- **Transfer limit to WWOX:** Different models and pharmacological selectivity.
+- [Scientific comparison and replay](protection_activation_recovery/overlap.md) · RP-082
+- **Not medical advice.**
