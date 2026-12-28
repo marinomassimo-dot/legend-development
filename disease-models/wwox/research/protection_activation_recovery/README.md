@@ -131,3 +131,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 141 · Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](shutoff.md) · Downweight direct inference from the short transcript. Separate R7BP expression and recovery after ligand removal.
 
 [Cycle 142 · A relative RGS7BP signal in organoids does not transfer uniformly](anchors.md) · Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset.
+
+[Cycle 143 · No common Rgs7bp decrease in the postnatal mosaic comparison](position.md) · Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission.

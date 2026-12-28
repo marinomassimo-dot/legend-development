@@ -1,0 +1,28 @@
+{
+  "id": "par-psnarch",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "position.md",
+  "line": 21,
+  "topics": [
+    "GPR158",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-psnref",
+    "finding:par-orgstate"
+  ],
+  "context": "WWOX state transitions · cycle 143 · public evidence only",
+  "endpoint": "Input alternative",
+  "finding": "A weaker input can preserve the ratio of AMPA and NMDA responses.",
+  "limits": "GIRK independence unproven in vivo.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.46",
+  "evidence_sets": [
+    "pmid-30290982"
+  ],
+  "show_limits": true,
+  "pmid": "30290982",
+  "source_blob": "fee599953f5483bb374f040f7a4c4901b209ddf0",
+  "portfolio": "RP-082"
+}

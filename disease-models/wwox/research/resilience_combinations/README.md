@@ -886,3 +886,9 @@ Downweight direct inference from the short transcript. Separate R7BP expression 
 [A relative RGS7BP signal in organoids does not transfer uniformly](../protection_activation_recovery/anchors.md) · [Paired review](2026-12-28.45.json)
 
 Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset.
+
+### Cycle 143 · 2026-12-28 16:20:59 UTC
+
+[No common Rgs7bp decrease in the postnatal mosaic comparison](../protection_activation_recovery/position.md) · [Paired review](2026-12-28.46.json)
+
+Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission.

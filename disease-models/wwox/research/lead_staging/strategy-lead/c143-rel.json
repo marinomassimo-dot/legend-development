@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Initial suppression could inflate a measure of apparent endurance",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 143 · targeted evidence. PMID 23940376.",
+ "causal_statement": "Presynaptic inhibition could spare later relative amplitude while reducing effective transmission.",
+ "falsifier": "Compare absolute late activity with first output and failures at fixed input. A late gain without early loss weakens the artifact account.",
+ "transfer_limit": "Different synapses and intervention.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/position.md) · RP-082"
+ ]
+}
