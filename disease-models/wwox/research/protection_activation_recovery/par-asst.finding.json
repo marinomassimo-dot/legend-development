@@ -1,0 +1,30 @@
+{
+  "id": "par-asst",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "assembly.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "SST",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-amap",
+    "finding:par-ckv"
+  ],
+  "context": "WWOX state transitions · cycle 115 · public evidence only",
+  "endpoint": "Comparative RNA profiles",
+  "finding": "Cortical PV Gria4 and the sum of the three other subunits were close to controls. SST showed a divergent pattern.",
+  "limits": "33 guide profiles in the SST comparison. No synaptic measure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.18",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "c0bfce64c7caf61607720c71f55459fa5c887733",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "The relative GluA4 signal may be more pronounced in cortical SST than PV profiles",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 115 · targeted evidence. PMID 42039528 guide reanalysis.",
+ "causal_statement": "A receptor composition difference might shift the timing of recruitment in a separate inhibitory class.",
+ "falsifier": "Downweight the lead if litter, guide or denominator changes erase the difference. Require protein and synaptic confirmation.",
+ "transfer_limit": "Exploratory screen with 33 targeted SST profiles and shared controls.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/assembly.md) · RP-082"
+ ]
+}

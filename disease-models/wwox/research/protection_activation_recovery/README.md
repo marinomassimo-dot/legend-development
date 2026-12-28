@@ -73,3 +73,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 113 · Shared expression without selective coupling](convergence.md) · Shared expression was expected. Prioritize specificity and early versus late inhibition. Retain the combination order.
 
 [Cycle 114 · When early success selects the surviving episodes](specificity.md) · Drop a selective HCN2 interpretation of the joint detections. Preserve early failures and learned performance in comparisons. Both rankings retained.
+
+[Cycle 115 · Which input fails before the response fades?](assembly.md) · Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses.

@@ -15,3 +15,7 @@ Cycle 113. Shared expression was expected. Prioritize specificity and early vers
 ### [Cycle 114 · When early success selects the surviving episodes](../protection_activation_recovery/specificity.md)
 
 Cycle 114. Drop a selective HCN2 interpretation of the joint detections. Preserve early failures and learned performance in comparisons. Both rankings retained. Check HCN3 coverage and pre- versus postsynaptic predictions. Repeat the prior-state comparison with identical people across nights.
+
+### [Cycle 115 · Which input fails before the response fades?](../protection_activation_recovery/assembly.md)
+
+Cycle 115. Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses. Challenge the SST subunit signal and distinguish a change in intact recruitment from AMPA-blockade compensation.

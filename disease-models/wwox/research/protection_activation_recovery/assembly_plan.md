@@ -1,0 +1,5 @@
+# Cycle 115 · Checks specified after cycle 114
+
+The dopamine-neuron observation motivates Hcn3 alongside Hcn2. Compare coverage in midbrain dopamine-labelled and thalamic glutamatergic profiles. Add Gad1 and vesicular glutamate markers for context. Look separately at thalamic RT-ZI predictions and cortical PV profiles for Gria4 vs other AMPA subunits. Do not equate an atlas label to the anatomical synapse in the tissue preparation. The prediction is functional rather than transcriptional. If the initiating drive to inhibitory cells is weak, direct drive should rescue the early deficit more effectively than fuel.
+
+The prior-stage contrast reversed across nights. Keep only the same adults with both stages represented on both nights. Compare the last epoch with the unique modal stage of a complete preceding five minutes of uninterrupted sleep. Ties and insufficient history stay unresolved. Keep sleep-bounded runs. Check night contrast stability when changing the eligibility rule. This is post hoc and does not provide replication on withheld data.
