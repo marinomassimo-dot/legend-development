@@ -1,0 +1,33 @@
+{
+  "id": "par-sh178",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transfer178.md",
+  "line": 29,
+  "topics": [
+    "WWOX",
+    "SLC38A2",
+    "PHGDH",
+    "SLC7A5"
+  ],
+  "related": [
+    "finding:par-rp177",
+    "finding:par-rl178",
+    "finding:par-cp178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Shared tags",
+  "finding": "Slc38a2 drops across P47T regions. A forebrain consistency check gives 2/100 shared assignments, 38/100 allowing a 30-target search.",
+  "limits": "Exploratory transcript panel. Tissue origin and transport direction remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "gse215425",
+    "gse52564",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-081"
+}

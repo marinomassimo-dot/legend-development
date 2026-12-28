@@ -1,0 +1,29 @@
+{
+  "id": "par-rl178",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transfer178.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "SLC38A5",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-sp177",
+    "finding:par-sh178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Regional limit",
+  "finding": "Reference-relative Slc38a5 drops to 0.720 in P47T parietal cortex but reaches 1.329 in hippocampus.",
+  "limits": "Sex-stratified estimates disagree. Repeated tags cannot count as new replicates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-081"
+}

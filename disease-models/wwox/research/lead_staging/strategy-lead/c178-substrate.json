@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does transporter competition offset a precursor gain?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 178 · targeted results. PMID 37812701 and PMID 42756628.",
+ "causal_statement": "A gain in glutamine availability could coexist with reduced serine access in a susceptible developing network.",
+ "falsifier": "If both serine pools and entry remain stable at exposures increasing local glutamine, deprioritize this competition explanation.",
+ "transfer_limit": "High acute mouse exposure. WWOX transcript changes do not quantify substrate competition.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/transfer178.md) · RP-082"
+ ]
+}

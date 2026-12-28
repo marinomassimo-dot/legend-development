@@ -1,0 +1,29 @@
+{
+  "id": "par-ax178",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer178.md",
+  "line": 11,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-af178",
+    "finding:par-tp178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Axonal alternative",
+  "finding": "With confirmed somatic firing a late synaptic failure remained more frequent in Scn1a mutant mice.",
+  "limits": "Separate propagation from release. No transfer established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "pmid-35354025"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-082",
+  "pmid": "35354025"
+}

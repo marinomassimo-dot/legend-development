@@ -205,3 +205,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 176 · Can an astrocyte retain what an interneuron needs?](route176.md) · Glutamine plus pyruvate gains value as a test of transfer versus replenishment. Pyruvate plus NAC loses support as a general remedy before transfer is verified. No change of position or exposure tier.
 
 [Cycle 177 · What reaches the interneuron?](profiles177.md) · Prioritize developmental substrate delivery and distinguish donor export from extracellular processing. Hold both combination orders.
+
+[Cycle 178 · Which substrate signal transfers to P47T?](transfer178.md) · The Slc38a5 contrast is regional. Slc38a2 falls more consistently but lacks panel-level separation. Add a serine competition check to glutamine comparisons and retain both orders.

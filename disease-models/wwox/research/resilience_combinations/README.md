@@ -1096,3 +1096,9 @@ Glutamine plus pyruvate gains value as a test of transfer versus replenishment. 
 [What reaches the interneuron?](../protection_activation_recovery/profiles177.md) · [Paired review](2026-12-28.80.json)
 
 Prioritize developmental substrate delivery and distinguish donor export from extracellular processing. Hold both combination orders.
+
+### Cycle 178 · 2026-12-28 23:49:53 UTC
+
+[Which substrate signal transfers to P47T?](../protection_activation_recovery/transfer178.md) · [Paired review](2026-12-28.81.json)
+
+The Slc38a5 contrast is regional. Slc38a2 falls more consistently but lacks panel-level separation. Add a serine competition check to glutamine comparisons and retain both orders.
