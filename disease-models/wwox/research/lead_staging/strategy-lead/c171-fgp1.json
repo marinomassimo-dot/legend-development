@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Greater precision can conceal omissions",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 171 · targeted evidence. PMID 24399937 and PMID 22875944.",
+ "causal_statement": "Increased tonic inhibition may narrow successful timing but lose weak responses.",
+ "falsifier": "Show greater command-level accuracy at equal drive without later spontaneous events.",
+ "transfer_limit": "Two different model systems.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/field171.md) · RP-082"
+ ]
+}

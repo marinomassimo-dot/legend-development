@@ -1,0 +1,26 @@
+{
+  "id": "par-fgc1",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "field171.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-fgs1"
+  ],
+  "context": "WWOX state transitions · cycle 171 · public evidence only",
+  "endpoint": "Within-library RNA",
+  "finding": "Both messages fall in matched excitatory nuclei while their ratio increases. Organoids reverse the ratio.",
+  "limits": "Pooled mouse samples and one human background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.74",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "65ea3aabae0e0adea7eb70068ee4e60ebd27106f",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-fgq1",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "field171.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-tnq0",
+    "finding:par-fgc1",
+    "finding:par-fgt1",
+    "finding:par-fgw1"
+  ],
+  "context": "WWOX state transitions · cycle 171 · public evidence only",
+  "endpoint": "Useful activation",
+  "finding": "A receptor ratio can rise despite two losses. Count missing responses.",
+  "limits": "No direct intervention result in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.74",
+  "evidence_sets": [
+    "pmid-18256262",
+    "pmid-24399937"
+  ],
+  "show_limits": true,
+  "pmid": "18256262",
+  "source_blob": "65ea3aabae0e0adea7eb70068ee4e60ebd27106f",
+  "portfolio": "RP-082"
+}

@@ -189,3 +189,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 169 · Extracellular glutamate removal could protect and suppress at different times](local169.md) · Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests.
 
 [Cycle 170 · How much tonic inhibition changes depends on the baseline and the target cell](tonic170.md) · Keep the tonic pair on hold. Require temporal function and region-specific controls.
+
+[Cycle 171 · A rising receptor ratio can hide two losses](field171.md) · Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction.
