@@ -75,5 +75,22 @@ class Reserve(unittest.TestCase):
             self.assertAlmostEqual(float(r['pulses'])*float(r['upper_fixed_load_per_pulse_from_one_pair'])-float(r['restored_pairs_before_last']),1,5)
         self.assertAlmostEqual(float(one('thiols',group='mouse_brain')['GC_to_GSH_pct']),100*.26/24.2,5)
 
+    def test_energy_units(self):
+        r=one('energy',GSH_umol_g_h=0.06,Pi_ATP_umol_g_min=9.7,direct_fraction=1.0,GSH_rate_x=1)
+        self.assertAlmostEqual(float(r['pct_of_Pi_ATP']),100*.06/60/9.7,7)
+        self.assertEqual(float(r['multiplier_for_one_pct']),97)
+        for t in rows('routes'):
+            self.assertAlmostEqual(float(t['ATP_spared_vs_two']),float(t['intact_GSS'])-float(t['cyclotransfer_and_recovery']))
+        self.assertEqual(float(one('time',seconds=60,deficit_fraction=0.01,turnover_umol_g_h=0.06)['multiple_of_turnover_to_replace_deficit']),8)
+
+    def test_cell_partitions(self):
+        for arm,n,both in [('C',3182,8),('K',2920,2)]:
+            for gate in ['base','loose','strict','blind']:
+                r=rows('alloc',pool=arm,gate=gate,gene='Oplah')
+                self.assertEqual(sum(int(t['nuclei']) for t in r if t['class']!='all'),n)
+                self.assertEqual(sum(int(t['umi']) for t in r if t['class']!='all'),int(next(t for t in r if t['class']=='all')['umi']))
+                z=one('co_detect',pool=arm,gate=gate,x='Ggct',y='Oplah',**{'class':'all'})
+                self.assertEqual(int(z['seen_both']),both)
+
 if __name__=='__main__':
     unittest.main(verbosity=2)

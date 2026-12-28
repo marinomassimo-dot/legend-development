@@ -1,0 +1,35 @@
+{
+  "id": "ggc-reserve-diversion",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "COST.md",
+  "source_blob": "f5f0224998279e2b122487cb0da59d9bb95e1c7a",
+  "line": 13,
+  "topics": [
+    "GGCT",
+    "OPLAH",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:ggc-reserve-scale",
+    "finding:ggc-reserve-decision",
+    "finding:ggc-reserve-glia",
+    "finding:ggc-reserve-glutamine"
+  ],
+  "context": "Bulk organoids and P17 tissue with same-study hippocampal nuclei.",
+  "endpoint": "Potential 5-oxoproline recovery",
+  "finding": "OPLAH falls in three bulk contrasts. A lower OPLAH/GGCT ratio also occurs in normal younger references.",
+  "limits": "Selection changes the sign in astrocyte-enriched nuclei. These data do not establish altered clearance or ATP expenditure.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse161398",
+    "gse272573",
+    "e-mtab-6798"
+  ],
+  "show_limits": true
+}
