@@ -1,0 +1,49 @@
+{
+  "id": "pcx-reserve-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 42,
+  "topics": [
+    "PCX",
+    "Biotin",
+    "Pyruvate",
+    "ATP",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pcx-reserve-nuclei",
+    "finding:pcx-reserve-detection",
+    "finding:pcx-reserve-biotin",
+    "finding:pcx-reserve-entry",
+    "finding:pcx-reserve-tissue",
+    "finding:pcx-reserve-workload",
+    "finding:pcx-reserve-carrier",
+    "finding:pcx-reserve-comparison",
+    "finding:pcx-reserve-handoff",
+    "finding:pcx-reserve-counter",
+    "finding:pcx-reserve-activity",
+    "finding:nadc3-pyruvate",
+    "finding:nadc3-odd",
+    "compound:d_biotin",
+    "compound:sodium_pyruvate"
+  ],
+  "context": "Proposed WWOX comparison at matched activity.",
+  "endpoint": "Which step limits PC flux?",
+  "finding": "Measure matrix pyruvate and ATP with PC biotinylation before assigning a bottleneck. Separate carbon recovery from glutamine release.",
+  "limits": "No WWOX functional benefit established for either substrate or the pair.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "biorxiv-20260704-736458-v1",
+    "pmid1520405",
+    "pmid27264091",
+    "pmid37449752",
+    "pmc10066139"
+  ],
+  "show_limits": true
+}

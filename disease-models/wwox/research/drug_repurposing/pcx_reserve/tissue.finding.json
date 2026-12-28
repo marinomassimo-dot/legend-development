@@ -1,0 +1,32 @@
+{
+  "id": "pcx-reserve-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 24,
+  "topics": [
+    "PCX",
+    "MPC2",
+    "HLCS"
+  ],
+  "related": [
+    "finding:pcx-reserve-nuclei",
+    "finding:pcx-reserve-entry",
+    "finding:pcx-reserve-handoff",
+    "finding:pcx-reserve-decision",
+    "finding:nadc3-transfer"
+  ],
+  "context": "P17 mouse hippocampus and cortex, whole human week 15 organoids.",
+  "endpoint": "Cross-model check",
+  "finding": "Whole organoid PC ratio 0.771, HLCS 1.126 and SLC5A6 1.080. Juvenile brain tissue and selected nuclei differ.",
+  "limits": "Bulk mixtures are not astrocyte-specific.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}

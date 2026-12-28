@@ -1,0 +1,29 @@
+{
+  "id": "pcx-reserve-biotin",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 20,
+  "topics": [
+    "PCX",
+    "HLCS",
+    "Biotin"
+  ],
+  "related": [
+    "finding:pcx-reserve-entry",
+    "finding:pcx-reserve-activity",
+    "finding:pcx-reserve-decision",
+    "compound:d_biotin"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype.",
+  "endpoint": "Reference dependence",
+  "finding": "Hlcs relative to Pcx falls to 0.71 but relative to five biotin-requiring transcripts reaches 1.33 in the original gate.",
+  "limits": "Only 9 and 16 Hlcs UMIs. Neither pool measures cofactor loading.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}
