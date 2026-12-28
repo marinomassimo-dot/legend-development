@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Baseline extracellular ascorbate may limit additional channel effects",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 125 · targeted evidence. PMID 18003836 Figures 1 and 2 with sensitivity calculations.",
+ "causal_statement": "A large bath response from a depleted baseline could coexist with little remaining effect at a physiological baseline.",
+ "falsifier": "Reject if a measured small increment at a physiological baseline strongly changes reticular current and output.",
+ "transfer_limit": "Only two non-reticular fitted curves, no direct local concentration response.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/headroom.md) · RP-082"
+ ]
+}

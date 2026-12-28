@@ -778,3 +778,9 @@ Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magni
 [A rare channel signal and two measures of a cue](../protection_activation_recovery/sparse.md) · [Paired review](2026-12-28.27.json)
 
 A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation.
+
+### Cycle 125 · 2026-12-28 14:24:37 UTC
+
+[Can antioxidant support also change the relay current?](../protection_activation_recovery/headroom.md) · [Paired review](2026-12-28.28.json)
+
+Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms.

@@ -93,3 +93,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 123 · Input discrimination and thalamic channel availability](relay.md) · Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction.
 
 [Cycle 124 · A rare channel signal and two measures of a cue](sparse.md) · A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation.
+
+[Cycle 125 · Can antioxidant support also change the relay current?](headroom.md) · Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms.
