@@ -1,0 +1,29 @@
+{
+  "id": "h-rs-03-nac",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 35,
+  "topics": [
+    "H-RS-03",
+    "WWOX",
+    "NAC",
+    "Oxidative stress"
+  ],
+  "related": [
+    "finding:h-rs-03-cycling",
+    "finding:h-rs-03-local"
+  ],
+  "context": "Serially passaged Wwox-null mouse embryonic fibroblasts, Figure 6 and supplementary Figure S2d.",
+  "endpoint": "Microsatellite patterns and senescence under N-acetylcysteine.",
+  "finding": "NAC preserved microsatellite profiles and restored senescence in late-passage Wwox-null fibroblasts.",
+  "limits": "Passage count does not fix cell divisions or clonal selection. A stable profile cannot establish protection per division, intron specificity or preserved neural expansion.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-37897534"
+  ],
+  "show_limits": true,
+  "pmid": "37897534",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

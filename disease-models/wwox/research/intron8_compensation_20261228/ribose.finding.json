@@ -1,0 +1,32 @@
+{
+  "id": "h-rs-03-ribose",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 83,
+  "topics": [
+    "H-RS-03",
+    "Neural progenitors",
+    "TKT",
+    "D-ribose",
+    "Nucleosides"
+  ],
+  "related": [
+    "finding:h-rs-03-pentoses",
+    "finding:h-rs-03-h9",
+    "finding:h-rs-03-nucleosides",
+    "finding:h-rs-03-ascorbate"
+  ],
+  "context": "Human cortical organoids, weeks 8–12, transketolase inhibition with oroxylin A. Figures 6–7 and text on S16.",
+  "endpoint": "Cell composition after metabolic supplementation.",
+  "finding": "Ribose partly corrected altered cell proportions. The tested nucleoside mixture failed to restore composition despite uptake. Ribose alone also changed cell fate.",
+  "limits": "No WWOX comparison or DNA endpoint. The standalone fate effect limits interpretation. Confirm altered pentose and nucleotide metabolism in comparable progenitors first.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-42551423"
+  ],
+  "show_limits": true,
+  "pmid": "42551423",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

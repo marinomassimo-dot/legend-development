@@ -1,0 +1,29 @@
+{
+  "id": "h-rs-03-ascorbate",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 59,
+  "topics": [
+    "H-RS-03",
+    "Ascorbate",
+    "NAC",
+    "Neural progenitors"
+  ],
+  "related": [
+    "finding:h-rs-03-nac",
+    "finding:h-rs-03-cycling"
+  ],
+  "context": "Embryonic rat ventral midbrain progenitors, Figure 1K, S1B–C and 2F–H. Expansion exposure followed by withdrawal.",
+  "endpoint": "TH-positive fraction after differentiation and culture-level functional measurements.",
+  "finding": "Approximate TH-positive fractions were 12.6% with ascorbate, 5.6% in controls and 5.0% with NAC. Ascorbate pretreatment also increased culture-level dopamine release.",
+  "limits": "Three experiments in Figure 1K. A fate shift can increase the fraction. No proof of local protection during proliferation, noninferiority of expansion or preserved cortical output.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-28943252"
+  ],
+  "show_limits": true,
+  "pmid": "28943252",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}
