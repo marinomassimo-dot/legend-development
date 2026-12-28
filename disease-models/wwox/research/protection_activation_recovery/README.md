@@ -75,3 +75,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 114 · When early success selects the surviving episodes](specificity.md) · Drop a selective HCN2 interpretation of the joint detections. Preserve early failures and learned performance in comparisons. Both rankings retained.
 
 [Cycle 115 · Which input fails before the response fades?](assembly.md) · Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses.
+
+[Cycle 116 · Late responses can rise when adaptation weakens](sst.md) · Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations.

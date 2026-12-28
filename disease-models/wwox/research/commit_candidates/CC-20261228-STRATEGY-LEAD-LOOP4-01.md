@@ -19,3 +19,7 @@ Cycle 114. Drop a selective HCN2 interpretation of the joint detections. Preserv
 ### [Cycle 115 · Which input fails before the response fades?](../protection_activation_recovery/assembly.md)
 
 Cycle 115. Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses. Challenge the SST subunit signal and distinguish a change in intact recruitment from AMPA-blockade compensation.
+
+### [Cycle 116 · Late responses can rise when adaptation weakens](../protection_activation_recovery/sst.md)
+
+Cycle 116. Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations. Reanalyse the transition workbooks and test whether a response change is selective or shared with inappropriate output.

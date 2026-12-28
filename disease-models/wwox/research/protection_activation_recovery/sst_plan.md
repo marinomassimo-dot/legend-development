@@ -1,0 +1,3 @@
+# Cycle 116 · After the 33-profile SST observation
+
+Stress test that exploratory pattern in the same data. The primary panel contrast is the ratio of Gria4 to the sum of Gria1, Gria2 and Gria3 in the same arm. Check each separately, all three depth partitions, leave-one-litter, leave-one-profile and the control types separately. Ask whether removing nuclei assigned multiple guides, checking guide read depth or broadening from subclass 053 to include 056 changes direction or support. The indexed public fields include guide counts but no guide sequence identity. If the two arms lack common support, leave the question open. A relative shift does not imply stronger synapses. Compare PV within its own matches.

@@ -1,0 +1,31 @@
+{
+  "id": "par-tnmd",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sst.md",
+  "line": 21,
+  "topics": [
+    "AMPA",
+    "NMDA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-aout",
+    "finding:par-arat"
+  ],
+  "context": "WWOX state transitions · cycle 116 · public evidence only",
+  "endpoint": "Time and receptor compensation",
+  "finding": "Antagonism can potentiate NMDA responses in a preparation where persistent genetic depletion need not do so.",
+  "limits": "Different manipulations and developmental contexts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.19",
+  "evidence_sets": [
+    "pmid-36070750",
+    "pmid-19409270",
+    "pmid-30931998"
+  ],
+  "show_limits": true,
+  "pmid": "36070750",
+  "source_blob": "70de27afde5f5710b276f55f94c4e40f63a4be7a",
+  "portfolio": "RP-082"
+}

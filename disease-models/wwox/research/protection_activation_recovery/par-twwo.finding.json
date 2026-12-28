@@ -1,0 +1,29 @@
+{
+  "id": "par-twwo",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sst.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "NMDA",
+    "Excitability"
+  ],
+  "related": [
+    "finding:par-tnmd",
+    "finding:par-amap"
+  ],
+  "context": "WWOX state transitions · cycle 116 · public evidence only",
+  "endpoint": "Burst sensitivity",
+  "finding": "APV-sensitive Wwox cortical bursts were measured in five slices from three animals.",
+  "limits": "No absolute NMDA charge after AMPA inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.19",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "70de27afde5f5710b276f55f94c4e40f63a4be7a",
+  "portfolio": "RP-082"
+}

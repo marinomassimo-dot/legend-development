@@ -1,0 +1,30 @@
+{
+  "id": "par-tlate",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sst.md",
+  "line": 17,
+  "topics": [
+    "SST",
+    "PVALB",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-wpv",
+    "finding:par-srep"
+  ],
+  "context": "WWOX state transitions · cycle 116 · public evidence only",
+  "endpoint": "Late disinhibition",
+  "finding": "SST suppression increased late responses to repeated tones in mouse cortex.",
+  "limits": "No evidence for WWOX rescue or equal early responses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.19",
+  "evidence_sets": [
+    "pmid-29069595",
+    "pmid-28509666"
+  ],
+  "show_limits": true,
+  "pmid": "29069595",
+  "source_blob": "70de27afde5f5710b276f55f94c4e40f63a4be7a",
+  "portfolio": "RP-082"
+}

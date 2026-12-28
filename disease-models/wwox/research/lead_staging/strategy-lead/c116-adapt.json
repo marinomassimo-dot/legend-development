@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Loss of adaptation could mimic recovery during repetitive activity",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 116 · targeted evidence. PMID 29069595 Figure 3 and PMID 28509666 Figures 4–5.",
+ "causal_statement": "Less recruited inhibition might increase a repeated response without improving discrimination.",
+ "falsifier": "Weaken this alternative if unprompted output stays low while late discrimination and time-locked inhibition improve at matched entry.",
+ "transfer_limit": "External cortical studies. The mosaic transcript contrast cannot specify the physiological direction.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/sst.md) · RP-082"
+ ]
+}

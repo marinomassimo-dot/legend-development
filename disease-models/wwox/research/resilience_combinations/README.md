@@ -724,3 +724,9 @@ Drop a selective HCN2 interpretation of the joint detections. Preserve early fai
 [Which input fails before the response fades?](../protection_activation_recovery/assembly.md) · [Paired review](2026-12-28.18.json)
 
 Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses.
+
+### Cycle 116 · 2026-12-28 13:29:19 UTC
+
+[Late responses can rise when adaptation weakens](../protection_activation_recovery/sst.md) · [Paired review](2026-12-28.19.json)
+
+Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations.

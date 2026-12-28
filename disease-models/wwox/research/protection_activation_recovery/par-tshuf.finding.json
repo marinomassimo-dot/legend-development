@@ -1,0 +1,29 @@
+{
+  "id": "par-tshuf",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sst.md",
+  "line": 11,
+  "topics": [
+    "SST",
+    "WWOX",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-asst",
+    "finding:par-tguide"
+  ],
+  "context": "WWOX state transitions · cycle 116 · public evidence only",
+  "endpoint": "Selection control",
+  "finding": "333 of 10000 within-stratum shuffles reached the selected absolute log ratio. Wwox nuclear RNA ratio was 1.005.",
+  "limits": "No evidence of target engagement from this measure. Post hoc calibration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.19",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "70de27afde5f5710b276f55f94c4e40f63a4be7a",
+  "portfolio": "RP-082"
+}
