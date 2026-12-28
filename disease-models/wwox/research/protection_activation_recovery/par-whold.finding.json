@@ -1,0 +1,33 @@
+{
+  "id": "par-whold",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 5,
+  "topics": [
+    "Arousal",
+    "ADRB1",
+    "HCN2",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:par-whist",
+    "finding:par-wcr",
+    "finding:par-wpv",
+    "finding:par-trentry"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "A long current can accompany a short response",
+  "finding": "Prior inhibitory drive may prolong a local current yet leave late performance limited elsewhere.",
+  "limits": "Test current and conditional persistence separately in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-14678496",
+    "pmid-30349105"
+  ],
+  "show_limits": true,
+  "pmid": "14678496",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

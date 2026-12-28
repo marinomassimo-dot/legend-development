@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Brief inhibitory input may lengthen local adrenergic responsiveness",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 112 · targeted evidence. PMID 14678496 Figures 5 and 7. PMID 42039528 descriptive reanalysis.",
+ "causal_statement": "Inhibitory history could change the relation between state entry and persistence through local modulation of Ih.",
+ "falsifier": "Withdraw the relay explanation if history has no effect on matched adrenergic current or its time course. If only current changes, withdraw the behavioral extension.",
+ "transfer_limit": "No functional test of this coupling in WWOX. Pharmacology did not isolate beta1.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/within.md) · RP-082"
+ ]
+}

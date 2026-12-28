@@ -1,0 +1,30 @@
+{
+  "id": "par-wpos",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "ADRB1",
+    "HCN2",
+    "HCN4"
+  ],
+  "related": [
+    "finding:par-wdet",
+    "finding:par-trjoint"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Conditional RNA overlap",
+  "finding": "Among rematched Adrb1 detections the relative Hcn2/Hcn4 ratio was 1.220 and Adrb1 was 1.024.",
+  "limits": "Selection on detection may alter composition. No functional interaction test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

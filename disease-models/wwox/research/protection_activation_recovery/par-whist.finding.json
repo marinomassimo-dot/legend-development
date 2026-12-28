@@ -1,0 +1,30 @@
+{
+  "id": "par-whist",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 15,
+  "topics": [
+    "GABBR1",
+    "HCN2",
+    "cAMP",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-wroute",
+    "finding:par-wpos"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "History of inhibition",
+  "finding": "Baclofen with adrenergic stimulation prolonged Ih facilitation in a small thalamic sample.",
+  "limits": "Pharmacological decay and synaptic amplitude are separate. Net excitability unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-14678496"
+  ],
+  "show_limits": true,
+  "pmid": "14678496",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

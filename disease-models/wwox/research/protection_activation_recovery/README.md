@@ -65,3 +65,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 110 · Arousal at seizure offset, regional HCN composition and reliable inhibitory timing](arousal.md) · Maintain both rankings. Separate discharge offset from usable behavior, and regional HCN balance from a uniform channel loss.
 
 [Cycle 111 · Entering and sustaining a responsive state](transition.md) · Entry and maintenance remain separate. The predicted spectral precursor failed. A thalamic RNA shift warrants a functional test. No change to either research order.
+
+[LEGEND Discovery Loop 4](discovery_loop_4.md) · Reusable instructions for a time-limited series of complete research cycles.
+
+[Cycle 112 · A longer current and a shorter response](within.md) · Keep the current research order. A long adrenergic current could coexist with short-lived performance. Require timing of inhibition alongside energy recovery.

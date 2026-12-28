@@ -1,0 +1,29 @@
+{
+  "id": "par-wpv",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 27,
+  "topics": [
+    "PVALB",
+    "Inhibition",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-wrel",
+    "finding:par-trpv"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Electrical interruption",
+  "finding": "Brief inhibition interrupted PV firing for much longer than the input in CA1.",
+  "limits": "No concurrent energy readout or WWOX test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-36787751"
+  ],
+  "show_limits": true,
+  "pmid": "36787751",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

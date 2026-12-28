@@ -1,0 +1,28 @@
+{
+  "id": "par-wcr",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 19,
+  "topics": [
+    "Arousal",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-trhold",
+    "finding:par-whist"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Brief and prolonged activation",
+  "finding": "Different thalamic stimulation durations elicited short or prolonged arousal in mice.",
+  "limits": "No corresponding test of relay Ih or accuracy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-30349105"
+  ],
+  "show_limits": true,
+  "pmid": "30349105",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}
