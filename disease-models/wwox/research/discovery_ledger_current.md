@@ -5576,3 +5576,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Sparse post hoc association.
 - [Scientific comparison and replay](protection_activation_recovery/rdnull.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-229 — Reduced GPX1 could follow limited synthesis in active interneurons
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 149 · targeted evidence. PMID 39349423 and PMID 42039528. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c149-rdorder.json`.
+- **Causal statement:** Substrate limitation and changed cell state could lower both markers.
+- **Falsifying experiment / counter:** Track de novo GSH and GPX1 activity in lineage-labelled cells. Early enzyme loss with intact synthesis weakens this account.
+- **Transfer limit to WWOX:** Rat intervention and mouse RNA.
+- [Scientific comparison and replay](protection_activation_recovery/rdclass.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-130 — Improved firing could leave inhibitory transmission impaired
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 149 · targeted evidence. PMID 32653807 Figure 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c149-rdrelay.json`.
+- **Causal statement:** Vesicle supply or release may remain limiting despite better excitability.
+- **Falsifying experiment / counter:** Compare absolute late inhibitory charge per command and per presynaptic spike. Parallel restoration weakens dissociation.
+- **Transfer limit to WWOX:** Not tested with a WWOX compound pair.
+- [Scientific comparison and replay](protection_activation_recovery/rdclass.md) · RP-082
+- **Not medical advice.**
