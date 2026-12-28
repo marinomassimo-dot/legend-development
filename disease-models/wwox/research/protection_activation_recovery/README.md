@@ -91,3 +91,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 122 · What survives alignment and a changing baseline?](alignment.md) · Require discrimination of a returning input and a prestimulus control for apparent alignment gains.
 
 [Cycle 123 · Input discrimination and thalamic channel availability](relay.md) · Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction.
+
+[Cycle 124 · A rare channel signal and two measures of a cue](sparse.md) · A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation.

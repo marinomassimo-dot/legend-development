@@ -772,3 +772,9 @@ Require discrimination of a returning input and a prestimulus control for appare
 [Input discrimination and thalamic channel availability](../protection_activation_recovery/relay.md) · [Paired review](2026-12-28.26.json)
 
 Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction.
+
+### Cycle 124 · 2026-12-28 14:18:43 UTC
+
+[A rare channel signal and two measures of a cue](../protection_activation_recovery/sparse.md) · [Paired review](2026-12-28.27.json)
+
+A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation.

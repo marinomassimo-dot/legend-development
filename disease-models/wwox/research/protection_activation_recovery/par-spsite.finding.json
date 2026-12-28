@@ -1,0 +1,29 @@
+{
+  "id": "par-spsite",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sparse.md",
+  "line": 15,
+  "topics": [
+    "Thalamus",
+    "CACNA1H"
+  ],
+  "related": [
+    "finding:par-spdet",
+    "finding:par-spcirc"
+  ],
+  "context": "WWOX state transitions · cycle 124 · public evidence only",
+  "endpoint": "Cell localization",
+  "finding": "Inhibitory controls had substantially higher Cacna1h signal than excitatory controls.",
+  "limits": "Support and anatomical composition differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.27",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-10066243"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "10a04552960fdb085fb9e66d24061266e230d592",
+  "portfolio": "RP-082"
+}
