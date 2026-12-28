@@ -1,0 +1,30 @@
+{
+  "id": "gsh-membrane-cortex",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "2fa94db657766074ffbd766c7eb97453ee586b33",
+  "line": 30,
+  "topics": [
+    "SLC13A3",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:gsh-membrane-regions",
+    "finding:gsh-membrane-isoforms",
+    "finding:gsh-membrane-pools",
+    "finding:gsh-membrane-compartment",
+    "finding:gsh-membrane-cross",
+    "finding:gsh-membrane-decision"
+  ],
+  "context": "P17 neuronal deletion cortex, four controls and three loss libraries.",
+  "endpoint": "Expression-matched specificity",
+  "finding": "Cortical coding Slc13a3 ratio 0.370. None of 75 other Slc genes matched within twofold at baseline fell as far.",
+  "limits": "Post hoc rank in seven libraries. Unresolved cellular origin.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

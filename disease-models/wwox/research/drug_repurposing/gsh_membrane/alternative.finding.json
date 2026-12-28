@@ -1,0 +1,27 @@
+{
+  "id": "gsh-membrane-alternative",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "2fa94db657766074ffbd766c7eb97453ee586b33",
+  "line": 13,
+  "topics": [
+    "Glutathione",
+    "SLC22A8"
+  ],
+  "related": [
+    "finding:gsh-membrane-pools",
+    "finding:gsh-membrane-decision",
+    "finding:neuronal-gss-location"
+  ],
+  "context": "P17 mouse hippocampus after neuronal Wwox deletion, one pool per arm.",
+  "endpoint": "OAT3 localization",
+  "finding": "Vascular-enriched gates contain 74/98 and 166/185 Slc22a8 UMIs. Astrocyte-enriched gates have zero.",
+  "limits": "Overlapping markers and sparse nuclear sampling. Renal transport is a separate transfer.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

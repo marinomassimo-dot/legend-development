@@ -1,0 +1,28 @@
+{
+  "id": "gsh-membrane-cross",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "2fa94db657766074ffbd766c7eb97453ee586b33",
+  "line": 34,
+  "topics": [
+    "SLC13A3"
+  ],
+  "related": [
+    "finding:gsh-membrane-regions",
+    "finding:gsh-membrane-cortex",
+    "finding:gsh-membrane-decision",
+    "finding:gsh-entry-organoid"
+  ],
+  "context": "Week 15 WiBR3 organoids and older P47T mice.",
+  "endpoint": "Cross-model check",
+  "finding": "SLC13A3 RNA ratio 0.990 in whole organoids. Adult P47T hippocampus 1.805, parietal cortex 0.864.",
+  "limits": "Mixed compartments, ages and alleles. Strong dependence on marker reference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true
+}

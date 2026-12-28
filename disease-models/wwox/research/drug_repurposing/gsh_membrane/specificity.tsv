@@ -1,0 +1,9 @@
+series	control	loss	universe	factor	ratio	peers	at_least_as_low	allocations_as_low	allocations	full_order
+GSE158681	2	3	all	1.5	0.67032	2711	1143	1	10	1
+GSE158681	2	3	all	2	0.67032	4552	1904	1	10	1
+GSE158681	2	3	Slc	1.5	0.67032	51	25	1	10	1
+GSE158681	2	3	Slc	2	0.67032	77	37	1	10	1
+GSE158682	4	3	all	1.5	0.37046	2213	18	1	35	1
+GSE158682	4	3	all	2	0.37046	3698	27	1	35	1
+GSE158682	4	3	Slc	1.5	0.37046	40	0	1	35	1
+GSE158682	4	3	Slc	2	0.37046	75	0	1	35	1

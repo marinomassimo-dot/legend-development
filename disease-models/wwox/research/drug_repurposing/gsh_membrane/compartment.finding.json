@@ -1,0 +1,28 @@
+{
+  "id": "gsh-membrane-compartment",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "2fa94db657766074ffbd766c7eb97453ee586b33",
+  "line": 32,
+  "topics": [
+    "SLC13A3",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:gsh-membrane-bridge",
+    "finding:gsh-membrane-cortex",
+    "finding:gsh-membrane-decision"
+  ],
+  "context": "P17 neuronal deletion cortex, four controls and three loss libraries. Border tissue sensitivity.",
+  "endpoint": "Two-source model",
+  "finding": "An unchanged parenchymal component would require at least 63% of control coding RNA from a disappearing border source.",
+  "limits": "Illustrative bound, no measured mixture. A missing subtype remains possible.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "pmc9549923"
+  ],
+  "show_limits": true
+}

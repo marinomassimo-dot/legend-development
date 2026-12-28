@@ -1,0 +1,30 @@
+{
+  "id": "gsh-membrane-carrier",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "2fa94db657766074ffbd766c7eb97453ee586b33",
+  "line": 7,
+  "topics": [
+    "Glutathione",
+    "SLC13A3"
+  ],
+  "related": [
+    "finding:gsh-membrane-bridge",
+    "finding:gsh-membrane-scale",
+    "finding:gsh-membrane-decision",
+    "finding:gsh-entry-glia",
+    "finding:gsh-entry-origin"
+  ],
+  "context": "Human NaDC3 in oocytes and HEK293 cells.",
+  "endpoint": "Candidate for intact GSH uptake",
+  "finding": "GSH-induced current and greater accumulation of glycine-labeled GSH support NaDC3 as a candidate.",
+  "limits": "Heterologous systems. Label reuse and altered precursor metabolism remain possible.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid24247155",
+    "pmid39215042"
+  ],
+  "show_limits": true
+}
