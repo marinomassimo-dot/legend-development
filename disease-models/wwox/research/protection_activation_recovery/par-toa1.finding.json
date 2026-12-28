@@ -1,0 +1,27 @@
+{
+  "id": "par-toa1",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic.md",
+  "line": 17,
+  "topics": [
+    "SLC6A11",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:par-todir",
+    "finding:par-igbaylor"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Adenosine-dependent drive",
+  "finding": "A1 antagonism increased EPSC amplitude by 34.1 percent and occluded the effect of GAT3 inhibition in hippocampal slices.",
+  "limits": "No timed post-activity evidence in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "pmid-27886179"
+  ],
+  "show_limits": true,
+  "pmid": "27886179",
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}

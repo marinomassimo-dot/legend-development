@@ -1,0 +1,30 @@
+{
+  "id": "par-torank",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic.md",
+  "line": 37,
+  "topics": [
+    "GLUL",
+    "GABRD",
+    "SLC6A11"
+  ],
+  "related": [
+    "finding:par-totest",
+    "finding:par-tocarbon",
+    "finding:par-dcrank"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Timed inhibition before combination promotion",
+  "finding": "Require useful second output and distinguish tonic conductance from phasic charge before inferring benefit.",
+  "limits": "No matched WWOX comparison or pediatric exposure inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "pmid-34479615",
+    "pmid-35786638"
+  ],
+  "show_limits": true,
+  "pmid": "34479615",
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}

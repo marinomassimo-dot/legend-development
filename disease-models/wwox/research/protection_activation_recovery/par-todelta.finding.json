@@ -1,0 +1,32 @@
+{
+  "id": "par-todelta",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic.md",
+  "line": 23,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-tonuc",
+    "finding:par-toorg",
+    "finding:par-igbaylor"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Forebrain delta to gamma2 RNA ratio",
+  "finding": "The ratio fell to around one half in S knockout and adult P47T hippocampus and cortex. Adult cerebellum gave 1.045.",
+  "limits": "Distinct model ages and overlapping animals across regions. No motor attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}
