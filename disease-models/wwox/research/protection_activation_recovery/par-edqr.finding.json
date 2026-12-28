@@ -1,0 +1,28 @@
+{
+  "id": "par-edqr",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "editing.md",
+  "line": 15,
+  "topics": [
+    "GRIA2",
+    "ADARB1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-edref",
+    "finding:par-axdir",
+    "finding:par-igreads"
+  ],
+  "context": "Adult mouse P47T cerebral cortex and a separate P17 Wwox hippocampal experiment. RNA and functional evidence have different scopes.",
+  "endpoint": "Pore editing signatures",
+  "finding": "Among canonical A or G calls all 137 control and 186 P47T reads were G. One mutant T lay outside the denominator.",
+  "limits": "Limited sensitivity to rare cell classes. No matched DNA or mature-only measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.05",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "4e693d9825f95868501aed63d8b1a55651560590"
+}

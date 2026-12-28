@@ -640,3 +640,9 @@ The mouse auxiliary protein ratio is sensitive to pore references and fails to g
 [AMPA receptor composition, functional costs and the limit of PV inference](../protection_activation_recovery/aux.md) · [Paired review](2026-12-28.04.json)
 
 A cell-enriched comparison changes the tissue interpretation. Preserve the two perampanel holds. ES-481 remains an experimental control until useful inhibition is demonstrated.
+
+### Cycle 102 · 2026-12-28 02:48:42 UTC
+
+[Two Gria2 editing sites and the cost of limiting calcium](../protection_activation_recovery/editing.md) · [Paired review](2026-12-28.05.json)
+
+Check channel composition and trafficking before invoking a widespread pore editing deficit. Compare pyruvate and creatine separately and require evidence of a residual deficit for their combination.

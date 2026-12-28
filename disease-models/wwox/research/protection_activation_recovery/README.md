@@ -45,3 +45,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 100 · AMPA receptor reserve and repeat recruitment](tarp.md) · The mouse auxiliary protein ratio is sensitive to pore references and fails to generalize to organoids. Preserve current ranks. Require a second response without disinhibition.
 
 [Cycle 101 · AMPA receptor composition, functional costs and the limit of PV inference](aux.md) · A cell-enriched comparison changes the tissue interpretation. Preserve the two perampanel holds. ES-481 remains an experimental control until useful inhibition is demonstrated.
+
+[Cycle 102 · Two Gria2 editing sites and the cost of limiting calcium](editing.md) · Check channel composition and trafficking before invoking a widespread pore editing deficit. Compare pyruvate and creatine separately and require evidence of a residual deficit for their combination.

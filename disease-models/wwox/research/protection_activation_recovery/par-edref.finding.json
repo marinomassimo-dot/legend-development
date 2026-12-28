@@ -1,0 +1,29 @@
+{
+  "id": "par-edref",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "editing.md",
+  "line": 11,
+  "topics": [
+    "ADARB1",
+    "GRIA1",
+    "GRIA2",
+    "DLG4"
+  ],
+  "related": [
+    "finding:par-edstate",
+    "finding:par-axnuc"
+  ],
+  "context": "Adult mouse P47T cerebral cortex and a separate P17 Wwox hippocampal experiment. RNA and functional evidence have different scopes.",
+  "endpoint": "Compartment difference",
+  "finding": "Adarb1 relative to Gria1 gave 0.698 in matched excitatory nuclei and 1.523 in tissue.",
+  "limits": "Different denominators and capture, no inference about enzyme activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.05",
+  "evidence_sets": [
+    "gse158681",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "4e693d9825f95868501aed63d8b1a55651560590"
+}

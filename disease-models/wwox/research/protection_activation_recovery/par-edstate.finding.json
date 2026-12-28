@@ -1,0 +1,27 @@
+{
+  "id": "par-edstate",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "editing.md",
+  "line": 7,
+  "topics": [
+    "CACNG8",
+    "PROX1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-axnuc",
+    "finding:par-taden"
+  ],
+  "context": "Adult mouse P47T cerebral cortex and a separate P17 Wwox hippocampal experiment. RNA and functional evidence have different scopes.",
+  "endpoint": "Excitatory subpopulation sensitivity",
+  "finding": "Cacng8 mutant to control was 0.510 in Prox1-detected profiles and 0.872 with neither Prox1 nor Wfs1 detected.",
+  "limits": "One pool per group, marker detection cannot assign anatomy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.05",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "4e693d9825f95868501aed63d8b1a55651560590"
+}
