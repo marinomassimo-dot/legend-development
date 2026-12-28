@@ -6104,3 +6104,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Optogenetic manipulation in anaesthetized mouse V1.
 - [Scientific comparison and replay](protection_activation_recovery/stage172.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-154 — Guide-dependent differences may resemble an SST channel change
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 173 · targeted evidence. PMID 42039528 and cycle 173 tables. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c173-irh3.json`.
+- **Causal statement:** Lower Kcna1 in SST-labelled nuclei may reflect which guides reached the subset.
+- **Falsifying experiment / counter:** Require consistency across guides with evidence of reduced Wwox and matched non-target and safe arms.
+- **Transfer limit to WWOX:** Small subgroup with uncertain RNA editing proxy.
+- [Scientific comparison and replay](protection_activation_recovery/pause173.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-253 — Preserved recruitment may coexist with a second interruption
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 173 · targeted evidence. PMID 36787751 Figs 6 and 7. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c173-irp3.json`.
+- **Causal statement:** Afferent input could elicit the first PV spike but renew inhibition before sustained output.
+- **Falsifying experiment / counter:** Test first spike, continued firing, delivered inhibition and false positives with matched afferent drive.
+- **Transfer limit to WWOX:** Feedforward component separated in simulation only.
+- [Scientific comparison and replay](protection_activation_recovery/pause173.md) · RP-082
+- **Not medical advice.**
