@@ -1,0 +1,30 @@
+{
+  "id": "par-bkq",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "basket161.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ancq",
+    "finding:par-bknuc",
+    "finding:par-bkrec"
+  ],
+  "context": "WWOX state transitions · cycle 161 · public evidence only",
+  "endpoint": "Recipient and timing",
+  "finding": "Prioritize neuronal dystroglycan verification with reversible feedback as an alternative.",
+  "limits": "No receptor or contact deficit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.64",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "3f9ce74785a95db0895b3156544571be2fbd1829",
+  "portfolio": "RP-082"
+}

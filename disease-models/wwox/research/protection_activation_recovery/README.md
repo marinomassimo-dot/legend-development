@@ -169,3 +169,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 159 · Separate glycan supply, first delivery and channel maturation](glyco159.md) · Keep presynaptic comparisons conditional on functional channels. Extend the investigation to postsynaptic maturation.
 
 [Cycle 160 · Can the target cell maintain inhibitory contacts?](anchor160.md) · Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair.
+
+[Cycle 161 · An inhibitory input can be present yet temporarily silent](basket161.md) · Prioritize a connected-pair test distinguishing transient suppression from missing contacts. No therapeutic CB1 proposal.

@@ -1,0 +1,27 @@
+# Cycle 161 · An inhibitory input can be present yet temporarily silent
+
+[Discovery Loop 4](discovery_loop_4.md) · WWOX research · Public aggregate data · Strategy Lead, Keplero, SCI_CODEX and Galeno. Free assessment and Explore First 3.5. Targeted results, methods, legends and specified abstracts. No new complete reads.
+
+**Decision.** Upgrade the priority of directly verifying hippocampal postsynaptic dystroglycan. Downgrade a generalized FKRP deficit. Compare missing contacts against transient feedback on the same pathway. These explanations can coexist. This is the connection between [160](anchor160.md) and a timing question.
+
+## 1 · Independent family, conflicting denominator
+
+**Nuclei.** [GSE158684](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158684), [script](basket161.py), [table](basket161nuc.tsv). From repository root run python basket161.py CACHE AUTHOR_METADATA OUT with [160](anchor160.md) inputs. One hippocampal P17 pool per genotype. Select at least two of four excitatory markers, exclude profiles meeting any other of four lineage rules, require at least 500 UMIs. Match pooled depth deciles, detection pattern and Dcx/Sox11, Calb1, Prox1, Wfs1 and Grik4 indicators. Weight by smaller stratum size. Overlap weight 790. Dag1 relative RNA 0.643 (867 control and 574 loss UMIs across supported profiles) or 0.683 requiring three markers. Fkrp gives 1.213 or 1.245, opposing the guide result. Astrocyte and oligodendrocyte Dag1 point up in these pools. This offers an alternative to the aggregate tissue signal. Nuclear selection and study pooling preclude animal-level inference.
+
+**Guides.** [PMID 42039528](https://pmc.ncbi.nlm.nih.gov/articles/PMC13108593/), [guide splits](basket161.tsv). The separate postnatal perturbation family shows hippocampal excitatory Dag1 0.621, 28 detected in 77 target profiles. Folds on the four single guides are 1.048, 0.705, 0.463 and 0.669. Each one-guide omission remains below one (0.551–0.799). This is convergence of two different designs and not four replications. Contrast with the same-family Syn bulk tissue and the lack of a common organoid decrease in [160](anchor160.md).
+
+**New alternative.** The same P17 excitatory nuclei show Dagla 1.291, Mgll 0.901 and Abhd6 0.858. Under three markers the estimates are 1.267, 0.873 and 0.896. These post hoc observations motivate looking at termination of retrograde signalling. They do not measure ligand, activity or turnover. DAG1 and DAGLA are distinct genes. The inhibitory comparison has overlap weight only 20. Do not assign receptor changes to CCK terminals.
+
+## 2 · Stimulation and output can diverge
+
+**Recruitment.** [PMID 20427660](https://pmc.ncbi.nlm.nih.gov/articles/PMC2883452/), Figs 2–3 and 7, CA1 cholinergic fibre stimulation increased CCK firing from 10.2 to 17 Hz in five cells with no detected change in four PV cells. [PMID 17053036](https://pmc.ncbi.nlm.nih.gov/articles/PMC2075138/), Fig 3, rat CA1 under carbachol, spontaneous inhibitory events increased from 10.8 to 53 Hz while unitary CCK responses in four pairs fell from 101.7 pA to zero. CB1 blockade prevented the latter. These are separate preparations. [PMID 25556796](https://pmc.ncbi.nlm.nih.gov/articles/PMC4293063/), Figs 5–6, PV silencing nearly doubled the interval between inhibitory events after evoked acetylcholine release. Net output can remain substantial despite loss of one input.
+
+## 3 · Feedback or absence?
+
+**Silence.** [PMID 16452670](https://www.jneurosci.org/content/26/5/1465), Fig 2B–C, connected hippocampal CCK pairs. After postsynaptic depolarization, complete transmission failure at 10 Hz could give way to recovery after 6.7 spikes on average during a 100 Hz train (four pairs). [PMID 16908411](https://pmc.ncbi.nlm.nih.gov/articles/PMC1769341/), Figs 2 and 3, loss of CB1 from GABAergic neurons abolished suppression without an observed reduction in behavioural kainate severity. [PMID 38179984](https://elifesciences.org/articles/87965), Fig 6, 19/21 versus 13/22 cells recruited under carbachol in control and conditional Dag1 loss. Carbachol alone cannot assign a contact count. Count all attempted pairs, verified connections and anatomical contacts separately. In connected pairs retain failures in charge per arriving spike.
+
+## 4 · Avoid overreading an antagonist
+
+**Neutral control.** [PMID 26157003](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495235/), Figs 1–2. In perisomatic CB1-positive mouse pairs NESS0327 prevented induced suppression without changing basal success (53% in both conditions, seven pairs). AM251 increased success from 57% to 69% in separate pairs. [PMID 17053036](https://pmc.ncbi.nlm.nih.gov/articles/PMC2075138/), Fig 2, postsynaptic calcium buffering reduced the AM251 effect in rat pairs. [Direct GABA-A effects](https://pmc.ncbi.nlm.nih.gov/articles/PMC3423234/), Fig 2B, add a pharmacologic alternative. Include baseline and induced inhibition, late asynchronous charge, excitation and a contact-preserving comparison. A negative probe result is inconclusive without verified antagonism. No therapeutic nomination.
+
+**Next four questions.** Do the 2-AG pathway signals recur across guide and tissue settings? Does neuronal or glial degradation determine recovery? Could a glutamate-dependent signal prolong suppression despite restored energy? Which changes could preserve CCK output without removing control of recurrent excitation?

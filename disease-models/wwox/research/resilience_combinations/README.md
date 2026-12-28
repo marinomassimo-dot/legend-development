@@ -994,3 +994,9 @@ Keep presynaptic comparisons conditional on functional channels. Extend the inve
 [Can the target cell maintain inhibitory contacts?](../protection_activation_recovery/anchor160.md) · [Paired review](2026-12-28.63.json)
 
 Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair.
+
+### Cycle 161 · 2026-12-28 19:33:38 UTC
+
+[An inhibitory input can be present yet temporarily silent](../protection_activation_recovery/basket161.md) · [Paired review](2026-12-28.64.json)
+
+Prioritize a connected-pair test distinguishing transient suppression from missing contacts. No therapeutic CB1 proposal.

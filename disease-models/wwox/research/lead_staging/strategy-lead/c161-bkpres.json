@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Excitatory neuronal Dag1 may diverge from the tissue average",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 161 · targeted evidence. GSE158684 and PMID 42039528 matched profiles.",
+ "causal_statement": "Recipient rather than presynaptic identity may explain part of inhibitory vulnerability.",
+ "falsifier": "Compare protein and functional glycan per excitatory cell with matched glial abundance. Preserved recipient markers would weaken this route.",
+ "transfer_limit": "Sparse guide profiles and pooled nuclei.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/basket161.md) · RP-082"
+ ]
+}

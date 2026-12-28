@@ -1,0 +1,29 @@
+{
+  "id": "par-bkrec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "basket161.md",
+  "line": 17,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ancx"
+  ],
+  "context": "WWOX state transitions · cycle 161 · public evidence only",
+  "endpoint": "Recruitment and output",
+  "finding": "Cholinergic recruitment and single-connection efficacy can diverge.",
+  "limits": "Different species and stimuli.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.64",
+  "evidence_sets": [
+    "pmid-20427660",
+    "pmid-17053036",
+    "pmid-25556796"
+  ],
+  "show_limits": true,
+  "pmid": "20427660",
+  "source_blob": "3f9ce74785a95db0895b3156544571be2fbd1829",
+  "portfolio": "RP-082"
+}

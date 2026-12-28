@@ -199,3 +199,7 @@ Cycle 159. Keep presynaptic comparisons conditional on functional channels. Exte
 ### [Cycle 160 · Can the target cell maintain inhibitory contacts?](../protection_activation_recovery/anchor160.md)
 
 Cycle 160. Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair. Recheck hippocampal target identity and separate reversible cholinergic or cannabinoid control from contact loss.
+
+### [Cycle 161 · An inhibitory input can be present yet temporarily silent](../protection_activation_recovery/basket161.md)
+
+Cycle 161. Prioritize a connected-pair test distinguishing transient suppression from missing contacts. No therapeutic CB1 proposal. Compare 2-AG production and termination with direct, matched inhibition and recurrent excitation.
