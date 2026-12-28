@@ -5114,3 +5114,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Few profiles and no direct electrophysiology.
 - [Scientific comparison and replay](protection_activation_recovery/cosk.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-110 — Higher apparent PV signal may outlast changes to the composition of guide samples
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 128 · targeted evidence. PMID 42039528, 17 versus 24 guide profiles in RT-ZI. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c128-retained.json`.
+- **Causal statement:** A robust marker change could coexist with impaired switching if buffer kinetics differ.
+- **Falsifying experiment / counter:** Weaken if equal-animal and independently labeled populations do not support the marker direction.
+- **Transfer limit to WWOX:** No subtype-specific protein measurement.
+- [Scientific comparison and replay](protection_activation_recovery/reweight.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-207 — Initial activation may recover earlier than reliable task performance
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 128 · targeted evidence. PMID 34867222 Figure 3 and PMID 32049333 Figures 1 and S4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c128-returns.json`.
+- **Causal statement:** The first observable response and the ability to respond repeatedly can depend on different network processes.
+- **Falsifying experiment / counter:** Compare error and omission trajectories conditional on first engagement and measured workload.
+- **Transfer limit to WWOX:** External anesthetic recovery does not assign a mechanism in WOREE.
+- [Scientific comparison and replay](protection_activation_recovery/reweight.md) · RP-082
+- **Not medical advice.**
