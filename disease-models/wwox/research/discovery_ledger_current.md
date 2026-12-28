@@ -4694,3 +4694,38 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Falsifying experiment / counter:** In one system under voltage clamp, block of GluN1/GluN2A equal to GluN1/GluN2B, or block that is unchanged after GluN2B knockdown or in saturating ifenprodil (no occlusion), ends E1 and leaves a non-selective NMDAR blocker. The design template exists for a different guanidine-class ligand (agmatine, loss of effect in GluN2B-knockdown dorsal horn, PMID 30427758, abstract). A Wwox slice arm with the compound has no reading until E1 and E2 are separated, because d-APV alone removes the bursts.
 - **Transfer limit to WWOX:** no WWOX datum exists for the compound or for any GluN2B negative allosteric modulator; the only direction evidence for the NMDAR node in a WWOX-deficient system is acute d-APV in neuron-specific knockout slices (5 slices, 3 animals, one laboratory, AMPA receptors untested); GluN2B-selective effects are reported to fade across the juvenile mouse window; the paper gives no exposure and the open record gives no unbound brain level to set against the assay ladders, so whether the action is reachable in a human brain is unknown; human data are adults only, and the phase 2 report in bulbar ALS (PMID 43152665, 2026-12-08) records two unexplained sudden deaths on the compound as an unresolved safety signal, which by itself bars any child-directed use until explained; the authors of the source have a financial interest in the compound; a rat or human recombinant system is not the human genotype class; no compound is ranked or carded and nothing here changes a need, a card or the ranking. Not medical advice.
 - **Not medical advice.**
+
+## Run 2026-12-28 — leads appended by the validated writer (discovery_lead.py)
+
+### DL-MECH-183 — Does the transition precede the end of the discharge?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 110 · targeted passages and public reanalysis. Sharma preprint PMID 42996074 and pediatric MEG PMID 34759883. CHB-MIT 1.0.0 aggregate reanalysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c110-offset.json`.
+- **Causal statement:** A state transition could help end a discharge or follow it. An early joint delta and gamma rise also appears at shifted control times.
+- **Falsifying experiment / counter:** Reject the predictive version if clean pre-offset measures fail to separate imminent termination from state- and duration-matched continuation with adequate precision. Score behavioral recovery separately.
+- **Transfer limit to WWOX:** The public EEG stress test does not identify WWOX or isolate absences. Power is sensitive to movement. No inference about awareness.
+- [Scientific comparison and replay](protection_activation_recovery/arousal.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-184 — Recruitment and the next correctly timed inhibitory response can dissociate
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 110 · targeted passages and public reanalysis. Cycles 97–109, including a failed held editing prediction. PMID 34634460, PMID 32653807 and Baylor AES 2026 abstract 1.019. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c110-precision.json`.
+- **Causal statement:** In WWOX deficiency the residual limitation after an interneuron spike could be transmission, recipient efficacy or local recovery. Recovered firing alone would then overstate functional rescue.
+- **Falsifying experiment / counter:** Retire a residual transmission mechanism if matched axonal spikes consistently restore late inhibitory charge and correct responses with no added benefit of the proposed partner.
+- **Transfer limit to WWOX:** The Baylor intervention is not identified. Substrate replacement in a different preparation is not evidence that a WWOX compound combination works.
+- [Scientific comparison and replay](protection_activation_recovery/arousal.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-096 — Regional HCN2 to HCN4 balance may reflect different processes in Wwox models
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 110 · targeted passages and public reanalysis. Public GSE158681, GSE158682, GSE158684, GSE215425 and GSE156243. Channel context PMID 31045576 and PMID 30877792. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c110-relay.json`.
+- **Causal statement:** A regional shift in HCN4 contribution could alter the timing of the next response. The prefrontal P47T change largely reflects Hcn4 RNA. A cortical neuronal deletion comparison instead implicates Hcn2.
+- **Falsifying experiment / counter:** Drop the neuronal compensation account if the shift resolves after matching cell state or if altered transcript ratios leave channel contribution and response timing unchanged.
+- **Transfer limit to WWOX:** No relay tissue or isolated thalamic current in the reanalysis. Sparse Hcn4 nuclear counts. No mechanism for clinical motor preservation established.
+- [Scientific comparison and replay](protection_activation_recovery/arousal.md) · RP-082
+- **Not medical advice.**
