@@ -185,3 +185,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 167 · A regional signal fails transfer and a recovery bath hides a combination](split167.md) · Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of residual oxidation at matched demand.
 
 [Cycle 168 · A replenished pool can coexist with poor synaptic recovery](carbon168.md) · Add a held complex III control. Improved replenishment of glycogen alone does not establish recovered function.
+
+[Cycle 169 · Extracellular glutamate removal could protect and suppress at different times](local169.md) · Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests.

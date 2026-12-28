@@ -1,0 +1,29 @@
+{
+  "id": "par-gqv9",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "local169.md",
+  "line": 13,
+  "topics": [
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-gqt9"
+  ],
+  "context": "WWOX state transitions · cycle 169 · public evidence only",
+  "endpoint": "Volume and transmission",
+  "finding": "Volume changes can affect release and tonic inhibition.",
+  "limits": "Separate models and readouts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.72",
+  "evidence_sets": [
+    "pmid-43153515",
+    "pmid-24790187",
+    "pmid-35936495"
+  ],
+  "show_limits": true,
+  "pmid": "43153515",
+  "source_blob": "3c70c6603a9ce5b2064541a2cdbc2211e10d411e",
+  "portfolio": "RP-082"
+}

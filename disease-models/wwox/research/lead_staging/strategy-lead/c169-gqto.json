@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Tonic inhibition may decline as extracellular space expands",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 169 · targeted evidence. PMID 43153515 Figs 2–3.",
+ "causal_statement": "Expanding space could reduce ambient receptor occupancy and perturb inhibition.",
+ "falsifier": "Compare tonic and phasic currents at matched local exposure and chloride.",
+ "transfer_limit": "No WWOX verification.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/local169.md) · RP-082"
+ ]
+}

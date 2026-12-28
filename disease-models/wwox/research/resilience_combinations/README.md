@@ -1042,3 +1042,9 @@ Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of resi
 [A replenished pool can coexist with poor synaptic recovery](../protection_activation_recovery/carbon168.md) · [Paired review](2026-12-28.71.json)
 
 Add a held complex III control. Improved replenishment of glycogen alone does not establish recovered function.
+
+### Cycle 169 · 2026-12-28 20:38:17 UTC
+
+[Extracellular glutamate removal could protect and suppress at different times](../protection_activation_recovery/local169.md) · [Paired review](2026-12-28.72.json)
+
+Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests.

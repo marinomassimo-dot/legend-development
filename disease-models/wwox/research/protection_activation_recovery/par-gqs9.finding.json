@@ -1,0 +1,29 @@
+{
+  "id": "par-gqs9",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "local169.md",
+  "line": 11,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-gqa9",
+    "finding:par-gqt9"
+  ],
+  "context": "WWOX state transitions · cycle 169 · public evidence only",
+  "endpoint": "Ordinary evoked responses",
+  "finding": "The scavenger system can also weaken evoked responses.",
+  "limits": "Other preparations and intervals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.72",
+  "evidence_sets": [
+    "pmid-22573696",
+    "pmid-35059716"
+  ],
+  "show_limits": true,
+  "pmid": "22573696",
+  "source_blob": "3c70c6603a9ce5b2064541a2cdbc2211e10d411e",
+  "portfolio": "RP-082"
+}

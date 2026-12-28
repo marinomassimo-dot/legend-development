@@ -231,3 +231,7 @@ Cycle 167. Withdraw the assumption of a general Gpd2 to Pgd shift. Require evide
 ### [Cycle 168 · A replenished pool can coexist with poor synaptic recovery](../protection_activation_recovery/carbon168.md)
 
 Cycle 168. Add a held complex III control. Improved replenishment of glycogen alone does not establish recovered function. Compare local glutamate transamination against supply and dilution using an independent functional endpoint.
+
+### [Cycle 169 · Extracellular glutamate removal could protect and suppress at different times](../protection_activation_recovery/local169.md)
+
+Cycle 169. Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests. Separate dilution, transporter direction and receptor recruitment during recovery.

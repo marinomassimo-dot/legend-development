@@ -1,0 +1,5 @@
+pmid	result	first	second	second_over_first	first_over_second
+43153515	ECS_fraction	0.15	0.27	1.8	0.555556
+43153515	tonic_pA	24.5	9.2	0.37551	2.663043
+35936495	initial_mEPSC_Hz	0.14	0.32	2.285714	0.4375
+35059716	paired_percent_baseline	92	88	0.956522	1.045455
