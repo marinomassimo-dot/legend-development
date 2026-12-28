@@ -676,3 +676,9 @@ Preserved tonic current may coexist with limited modulation. Test this before at
 [Ganaxolone and tiagabine across tonic current, seizures and regional exposure](../protection_activation_recovery/isobole.md) · [Paired review](2026-12-28.10.json)
 
 Add ganaxolone (medicine) and tiagabine (medicine) on hold. The experimental interaction is endpoint-specific and can reverse its functional sign across circuits.
+
+### Cycle 108 · 2026-12-28 04:57:37 UTC
+
+[Rebound timing, ATP sensitivity and the circuit that actually drives events](../protection_activation_recovery/rebound.md) · [Paired review](2026-12-28.11.json)
+
+Check whether energy recovery improves the commanded response or increases uncommanded rebound. No combination promotion from T-channel RNA.

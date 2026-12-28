@@ -1,0 +1,30 @@
+{
+  "id": "par-retrans",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "rebound.md",
+  "line": 21,
+  "topics": [
+    "CACNA1G",
+    "CACNA1H",
+    "CACNA1I"
+  ],
+  "related": [
+    "finding:par-rerna",
+    "finding:par-toorg",
+    "finding:par-delsub"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "Cross-model T-channel contrast",
+  "finding": "P47T forebrain and cerebellum diverged. Human organoid ratio was 0.773. Hippocampal excitatory-enriched nuclear estimates separated Cacna1g and Cacna1i.",
+  "limits": "No reticular or relay cells identified. One nuclear pool per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "gse158684",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}

@@ -57,3 +57,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 106 · Delta receptor RNA, regional differences and the capacity to change inhibition](delta.md) · Preserved tonic current may coexist with limited modulation. Test this before attributing a late deficit to fuel or chloride.
 
 [Cycle 107 · Ganaxolone and tiagabine across tonic current, seizures and regional exposure](isobole.md) · Add ganaxolone (medicine) and tiagabine (medicine) on hold. The experimental interaction is endpoint-specific and can reverse its functional sign across circuits.
+
+[Cycle 108 · Rebound timing, ATP sensitivity and the circuit that actually drives events](rebound.md) · Check whether energy recovery improves the commanded response or increases uncommanded rebound. No combination promotion from T-channel RNA.

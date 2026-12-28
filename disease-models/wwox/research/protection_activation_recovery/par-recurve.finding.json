@@ -1,0 +1,26 @@
+{
+  "id": "par-recurve",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rebound.md",
+  "line": 27,
+  "topics": [
+    "CACNA1G"
+  ],
+  "related": [
+    "finding:par-reatp",
+    "finding:par-rerna"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "Calculated availability",
+  "finding": "Group curve parameters gave a 29.4 percentage point difference at minus 80 mV versus 4.5 at minus 100 mV.",
+  "limits": "Steady-state illustration rather than a prediction of firing or treatment response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "pmid-29468189"
+  ],
+  "show_limits": true,
+  "pmid": "29468189",
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}

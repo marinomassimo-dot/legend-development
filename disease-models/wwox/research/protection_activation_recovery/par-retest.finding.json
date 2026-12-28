@@ -1,0 +1,32 @@
+{
+  "id": "par-retest",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "rebound.md",
+  "line": 31,
+  "topics": [
+    "CACNA1G",
+    "SLC6A1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-recurve",
+    "finding:par-isohold",
+    "finding:par-recontra",
+    "finding:par-reww"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "Restored gain versus rebound",
+  "finding": "The same metabolic improvement could support commanded output or increase uncommanded rebound depending on voltage and timing.",
+  "limits": "No WWOX proof that fuel support alters bursting. Require linked energy and circuit measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "pmid-29468189",
+    "pmid-29662216",
+    "pmid-32902384"
+  ],
+  "show_limits": true,
+  "pmid": "29468189",
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}

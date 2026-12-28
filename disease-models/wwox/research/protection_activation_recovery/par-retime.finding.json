@@ -1,0 +1,29 @@
+{
+  "id": "par-retime",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "rebound.md",
+  "line": 9,
+  "topics": [
+    "SLC6A1",
+    "SLC6A11",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:par-isogat",
+    "finding:par-todir",
+    "finding:par-reww"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "GABA-B waveform and rebound",
+  "finding": "Single transporter block waveforms increased burst probability while the dual waveform reduced it by 82 percent at the reported double scale.",
+  "limits": "Young rat thalamic dynamic clamp. The fixed-charge comparison was simulated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "pmid-32902384"
+  ],
+  "show_limits": true,
+  "pmid": "32902384",
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}

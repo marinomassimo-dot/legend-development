@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 108 · 2026-12-28 04:57:37 UTC
+
+[Rebound timing, ATP sensitivity and the circuit that actually drives events](../../protection_activation_recovery/rebound.md) · [Paired review](2026-12-28.11.json)
+
+A total brain interaction without a plasma signal strengthens the need for local exposure data. No delivery upgrade.
+
 ### Cycle 107 · 2026-12-28 04:43:02 UTC
 
 [Ganaxolone and tiagabine across tonic current, seizures and regional exposure](../../protection_activation_recovery/isobole.md) · [Paired review](2026-12-28.10.json)

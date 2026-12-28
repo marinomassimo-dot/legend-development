@@ -1,0 +1,29 @@
+{
+  "id": "par-recontra",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "rebound.md",
+  "line": 15,
+  "topics": [
+    "CACNA1H",
+    "CACNA1I",
+    "CACNA1G"
+  ],
+  "related": [
+    "finding:par-reloc",
+    "finding:par-delmotor"
+  ],
+  "context": "Wwox public RNA and mouse electrocorticography compared with external thalamic models. Research only.",
+  "endpoint": "Genetic dissociations",
+  "finding": "Reticular double deletion increased provoked discharges. In another model global Cacna1g loss suppressed seizures while a behavioral deficit persisted.",
+  "limits": "Different models and endpoints. Global loss is not relay selective.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.11",
+  "evidence_sets": [
+    "pmid-25071191",
+    "pmid-42536722"
+  ],
+  "show_limits": true,
+  "pmid": "25071191",
+  "source_blob": "ee6b7221e10bb68e1d1591cb8dedc3e2466189f1"
+}
