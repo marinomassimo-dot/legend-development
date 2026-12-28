@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 162 · 2026-12-28 19:43:26 UTC
+
+[The early and late effects of retrograde feedback can disagree](../../protection_activation_recovery/lipid162.md) · [Paired review](2026-12-28.65.json)
+
+Bath effects at synapses do not establish a selective intervention for downstream vascular recovery.
+
 ### Cycle 161 · 2026-12-28 19:33:38 UTC
 
 [An inhibitory input can be present yet temporarily silent](../../protection_activation_recovery/basket161.md) · [Paired review](2026-12-28.64.json)

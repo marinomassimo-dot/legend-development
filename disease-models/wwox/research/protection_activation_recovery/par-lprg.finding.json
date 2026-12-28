@@ -1,0 +1,28 @@
+{
+  "id": "par-lprg",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "lipid162.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-lpxt"
+  ],
+  "context": "WWOX state transitions · cycle 162 · public evidence only",
+  "endpoint": "Ratios in tissue",
+  "finding": "Hippocampal and cortical message ratios differ in sign.",
+  "limits": "No common 2-AG excess.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.65",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "df9fa7011c95804e4c468781aa01fa31e8810617",
+  "portfolio": "RP-082"
+}

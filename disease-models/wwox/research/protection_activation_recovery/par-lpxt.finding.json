@@ -1,0 +1,27 @@
+{
+  "id": "par-lpxt",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "lipid162.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-bkalt"
+  ],
+  "context": "WWOX state transitions · cycle 162 · public evidence only",
+  "endpoint": "Cellular transportability",
+  "finding": "The guide comparison does not reproduce an increased Dagla signal in hippocampal excitatory cells.",
+  "limits": "RNA and mixed cellular partners.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.65",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "df9fa7011c95804e4c468781aa01fa31e8810617",
+  "portfolio": "RP-082"
+}

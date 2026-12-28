@@ -171,3 +171,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 160 · Can the target cell maintain inhibitory contacts?](anchor160.md) · Compare CCK and PV synapses against a common postsynaptic target. A glycan increment in muscle does not yet support a WWOX pair.
 
 [Cycle 161 · An inhibitory input can be present yet temporarily silent](basket161.md) · Prioritize a connected-pair test distinguishing transient suppression from missing contacts. No therapeutic CB1 proposal.
+
+[Cycle 162 · The early and late effects of retrograde feedback can disagree](lipid162.md) · Prioritize time-resolved comparisons and preserve recurrent seizure restraint. No cannabinoid intervention earns a combination slot.

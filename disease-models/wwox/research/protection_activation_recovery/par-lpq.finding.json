@@ -1,0 +1,30 @@
+{
+  "id": "par-lpq",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "lipid162.md",
+  "line": 5,
+  "topics": [
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-bkq",
+    "finding:par-lpxt",
+    "finding:par-lpad"
+  ],
+  "context": "WWOX state transitions · cycle 162 · public evidence only",
+  "endpoint": "Separate clocks",
+  "finding": "Smaller early suppression can coexist with longer recovery and divergent vascular outcomes.",
+  "limits": "No WWOX attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.65",
+  "evidence_sets": [
+    "pmid-21940435",
+    "pmid-34352214"
+  ],
+  "show_limits": true,
+  "pmid": "21940435",
+  "source_blob": "df9fa7011c95804e4c468781aa01fa31e8810617",
+  "portfolio": "RP-082"
+}
