@@ -1,0 +1,26 @@
+{
+  "id": "ggc-reserve-counter",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d661e5a7c685a808497da3c25e5a09872921289e",
+  "line": 31,
+  "topics": [
+    "GPX1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:ggc-reserve-gpx1",
+    "finding:ggc-reserve-mosaic"
+  ],
+  "context": "Postnatal mosaic hippocampal glutamatergic subclasses.",
+  "endpoint": "GPX1 sensitivity",
+  "finding": "Equal-mouse Gpx1 ratio 1.912 versus non-targeting controls falls to 1.202 with stricter coverage and pooling.",
+  "limits": "Only 25 UMIs before tightening support. Safe controls yield 1.059 pooled. No general GPX1 increase follows.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

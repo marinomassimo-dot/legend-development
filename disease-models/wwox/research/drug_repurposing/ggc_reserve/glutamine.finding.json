@@ -1,0 +1,29 @@
+{
+  "id": "ggc-reserve-glutamine",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d661e5a7c685a808497da3c25e5a09872921289e",
+  "line": 25,
+  "topics": [
+    "Astrocytes",
+    "Glutamine",
+    "SLC38A3",
+    "GPX1"
+  ],
+  "related": [
+    "finding:ggc-reserve-glia",
+    "finding:ggc-reserve-development",
+    "finding:ggc-reserve-decision"
+  ],
+  "context": "P17 hippocampal astrocyte-enriched nuclei, excluding the cycle genes from identity.",
+  "endpoint": "Glutamine export proxy",
+  "finding": "Slc38a3/Glul RNA 0.472, with 19 versus 12 transporter UMIs in 102 versus 84 nuclei.",
+  "limits": "The bulk hippocampus gives the opposite direction. No inference of net export or inhibition.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

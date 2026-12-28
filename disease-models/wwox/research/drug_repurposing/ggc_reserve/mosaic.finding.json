@@ -1,0 +1,28 @@
+{
+  "id": "ggc-reserve-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d661e5a7c685a808497da3c25e5a09872921289e",
+  "line": 29,
+  "topics": [
+    "GSS",
+    "GCLM",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:ggc-reserve-turnover",
+    "finding:ggc-reserve-counter",
+    "finding:ggc-reserve-decision"
+  ],
+  "context": "Postnatal mosaic mouse screen, cortical glutamatergic subclasses.",
+  "endpoint": "Gss in shared strata",
+  "finding": "Versus the same non-targeting controls Gss is 1.142 for Wwox and 0.730 for Gclm targeting.",
+  "limits": "Forty mice in the overlap. Guide labels do not establish protein loss. Timing and surrounding cells differ from juvenile deletion.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

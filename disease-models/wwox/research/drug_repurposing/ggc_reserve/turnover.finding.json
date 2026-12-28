@@ -1,0 +1,29 @@
+{
+  "id": "ggc-reserve-turnover",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d661e5a7c685a808497da3c25e5a09872921289e",
+  "line": 19,
+  "topics": [
+    "Glutathione",
+    "GSS",
+    "CHAC2"
+  ],
+  "related": [
+    "finding:ggc-reserve-rival",
+    "finding:ggc-reserve-carrier",
+    "finding:ggc-reserve-mosaic",
+    "finding:neuronal-gss-state"
+  ],
+  "context": "Synapsin deletion, P17 hippocampal excitatory-enriched nuclei.",
+  "endpoint": "Synthesis and breakdown RNA",
+  "finding": "Gss and Chac2 ratios 0.394 and 0.362 after state matching.",
+  "limits": "One pool per group. Their relative shift changes with selection. No turnover measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

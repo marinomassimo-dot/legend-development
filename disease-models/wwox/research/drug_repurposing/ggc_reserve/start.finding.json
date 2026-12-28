@@ -1,0 +1,25 @@
+{
+  "id": "ggc-reserve-start",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d661e5a7c685a808497da3c25e5a09872921289e",
+  "line": 13,
+  "topics": [
+    "GSS"
+  ],
+  "related": [
+    "finding:ggc-reserve-product",
+    "finding:gss-induction-exon"
+  ],
+  "context": "Week 15 WWOX KO versus WT cerebral organoids.",
+  "endpoint": "First versus internal junctions",
+  "finding": "First/internal GSS support ratio 0.746 with 14 bases per side.",
+  "limits": "The principal first junction is shared by twelve models. Six of fifteen label allocations were at least as extreme.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}
