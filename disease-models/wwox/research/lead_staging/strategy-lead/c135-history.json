@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "The pentraxin contrast could report recent seizure history",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 135 · targeted evidence. GSE215425, GSE241219 and GSE319769 paired directions.",
+ "causal_statement": "A later activity-dependent process could leave Nptx2 elevated after Arc falls.",
+ "falsifier": "Challenge in preparations with controlled recent activity and matched source classes.",
+ "transfer_limit": "Bulk kinetics and distinct time courses.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/pairtime.md) · RP-082"
+ ]
+}

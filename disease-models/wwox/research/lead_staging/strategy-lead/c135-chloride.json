@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Baseline displacement could determine the meaning of apparent chloride recovery",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 135 · targeted evidence. PMID 27853135 Figure 4 and PMID 36889319 Figure 3.",
+ "causal_statement": "After depletion a slower return may reflect restricted entry rather than failed extrusion.",
+ "falsifier": "Test matched overload and physiological inhibitory efficacy independently of an entry block.",
+ "transfer_limit": "No paired WWOX intervention.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/pairtime.md) · RP-082"
+ ]
+}

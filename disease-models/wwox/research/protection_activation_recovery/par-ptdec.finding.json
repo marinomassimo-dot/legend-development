@@ -1,0 +1,31 @@
+{
+  "id": "par-ptdec",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pairtime.md",
+  "line": 5,
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:par-ptpair",
+    "finding:par-pttime",
+    "finding:par-ptden"
+  ],
+  "context": "WWOX state transitions · cycle 135 · public evidence only",
+  "endpoint": "Transfer and specificity",
+  "finding": "Two directions transfer to P47T and overlap acquired seizure responses.",
+  "limits": "No inference of preserved motor activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.38",
+  "evidence_sets": [
+    "gse215425",
+    "gse241219",
+    "gse319769"
+  ],
+  "show_limits": true,
+  "source_blob": "e481de1d8f8ce883979d5d1b377121e5a9a740da",
+  "portfolio": "RP-082"
+}
