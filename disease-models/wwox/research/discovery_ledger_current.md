@@ -5664,3 +5664,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Screen-specific sampling.
 - [Scientific comparison and replay](protection_activation_recovery/count152.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-233 — Selection can enrich a phenotype without greater preservation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 153 · targeted evidence. PMID 42039528 and sel153.tsv. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c153-selgate.json`.
+- **Causal statement:** Requiring rare target profiles preferentially increases representation of eligible cells.
+- **Falsifying experiment / counter:** Rebuild eligibility inside randomized assignments. Failure to reproduce the gap would challenge the complete selection explanation.
+- **Transfer limit to WWOX:** Partial selection model.
+- [Scientific comparison and replay](protection_activation_recovery/sel153.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-134 — Two partners could overlap at neuronal uptake
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 153 · targeted evidence. PMID 21593323 and PMID 20357106. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c153-selupt.json`.
+- **Causal statement:** An induced uptake route could determine the added benefit of NAC.
+- **Falsifying experiment / counter:** Compare substrate incorporation across exposure-matched arms with and without the route. An unchanged increment weakens dependence.
+- **Transfer limit to WWOX:** Different neural preparations.
+- [Scientific comparison and replay](protection_activation_recovery/sel153.md) · RP-082
+- **Not medical advice.**
