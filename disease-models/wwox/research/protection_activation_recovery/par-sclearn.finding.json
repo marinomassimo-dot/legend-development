@@ -1,0 +1,29 @@
+{
+  "id": "par-sclearn",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "splicecheck.md",
+  "line": 29,
+  "topics": [
+    "CACNA1G",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-schcn",
+    "finding:par-delmotor",
+    "finding:par-retest"
+  ],
+  "context": "P17 public Wwox RNA and independent physiology. Gene and circuit effects remain distinct.",
+  "endpoint": "Cost in learning",
+  "finding": "Median whisker discrimination acquisition increased from 533 to 723 trials after thalamic CaV3.1 knockdown.",
+  "limits": "One task in a separate mouse model. Early and late inhibitory effects are separate rat observations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.12",
+  "evidence_sets": [
+    "pmid-42581298",
+    "pmid-8064344"
+  ],
+  "show_limits": true,
+  "pmid": "42581298",
+  "source_blob": "24b603713c87a6d29b305f402889d5407602d180"
+}

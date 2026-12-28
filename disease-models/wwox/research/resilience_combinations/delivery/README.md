@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 109 · 2026-12-28 05:07:21 UTC
+
+[A regional splice reversal, HCN timing and the cost of suppressing useful bursts](../../protection_activation_recovery/splicecheck.md) · [Paired review](2026-12-28.12.json)
+
+A substrate switch in GLUT1 deficiency and isolated slice responses do not establish free combined exposure in WWOX. Preserve both orders.
+
 ### Cycle 108 · 2026-12-28 04:57:37 UTC
 
 [Rebound timing, ATP sensitivity and the circuit that actually drives events](../../protection_activation_recovery/rebound.md) · [Paired review](2026-12-28.11.json)
