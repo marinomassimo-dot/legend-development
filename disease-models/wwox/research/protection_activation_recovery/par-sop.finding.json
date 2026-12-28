@@ -1,0 +1,33 @@
+{
+  "id": "par-sop",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "specificity.md",
+  "line": 17,
+  "topics": [
+    "KCTD16",
+    "GABBR2",
+    "HCN3",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-whist",
+    "finding:par-cout",
+    "finding:par-skct"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Two possible kinetic signs",
+  "finding": "A scaffold can oppose late inhibition or support a longer slow current in different preparations.",
+  "limits": "No demonstration of the same assembly in WWOX thalamus.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "pmid-39914775",
+    "pmid-28003345",
+    "pmid-29106983"
+  ],
+  "show_limits": true,
+  "pmid": "39914775",
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}

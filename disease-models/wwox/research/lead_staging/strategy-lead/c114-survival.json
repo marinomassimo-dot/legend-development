@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Selecting entries by duration can mimic maintained function",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 114 · targeted evidence. PhysioNet Sleep-EDF SC doi 10.13026/C2X676. Public aggregate reanalysis and PMID 22727943.",
+ "causal_statement": "Omission of brief failures could inflate the apparent persistence of a response even over equal future intervals.",
+ "falsifier": "Weaken this explanation if unconditional accuracy from all attempts and fixed-landmark persistence improve together with unchanged entry rates.",
+ "transfer_limit": "Wake labels lack behavioral information. No direct WWOX data.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/specificity.md) · RP-082"
+ ]
+}

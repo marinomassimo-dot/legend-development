@@ -712,3 +712,9 @@ Keep the current research order. A long adrenergic current could coexist with sh
 [Shared expression without selective coupling](../protection_activation_recovery/convergence.md) · [Paired review](2026-12-28.16.json)
 
 Shared expression was expected. Prioritize specificity and early versus late inhibition. Retain the combination order.
+
+### Cycle 114 · 2026-12-28 13:15:52 UTC
+
+[When early success selects the surviving episodes](../protection_activation_recovery/specificity.md) · [Paired review](2026-12-28.17.json)
+
+Drop a selective HCN2 interpretation of the joint detections. Preserve early failures and learned performance in comparisons. Both rankings retained.

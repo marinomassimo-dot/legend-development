@@ -11,3 +11,7 @@ Cycle 112. Keep the current research order. A long adrenergic current could coex
 ### [Cycle 113 · Shared expression without selective coupling](../protection_activation_recovery/convergence.md)
 
 Cycle 113. Shared expression was expected. Prioritize specificity and early versus late inhibition. Retain the combination order. Compare the joint potassium signal with alternative transcript blocks and evaluate duration-dependent selection in independent data.
+
+### [Cycle 114 · When early success selects the surviving episodes](../protection_activation_recovery/specificity.md)
+
+Cycle 114. Drop a selective HCN2 interpretation of the joint detections. Preserve early failures and learned performance in comparisons. Both rankings retained. Check HCN3 coverage and pre- versus postsynaptic predictions. Repeat the prior-state comparison with identical people across nights.

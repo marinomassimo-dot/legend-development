@@ -1,0 +1,30 @@
+{
+  "id": "par-ssub",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "specificity.md",
+  "line": 9,
+  "topics": [
+    "ADRB1",
+    "HCN2",
+    "HCN4",
+    "KCNJ6"
+  ],
+  "related": [
+    "finding:par-csix",
+    "finding:par-ssource"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Candidate substitutions",
+  "finding": "An excess of 8.27 overlaps was close to 7.49 with Hcn4 and 7.17 with other potassium markers.",
+  "limits": "Changing margins precludes direct subtype inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}

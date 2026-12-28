@@ -1,0 +1,29 @@
+{
+  "id": "par-sdur",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "specificity.md",
+  "line": 29,
+  "topics": [
+    "Arousal",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ccross",
+    "finding:par-srep"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Different conditional risk",
+  "finding": "Survival differed even at the same remaining horizon of 90 seconds.",
+  "limits": "Selection and time dependence are competing explanations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "pmid-22727943",
+    "sleep-edfx-sc"
+  ],
+  "show_limits": true,
+  "pmid": "22727943",
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}
