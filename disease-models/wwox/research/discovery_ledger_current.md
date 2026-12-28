@@ -5246,3 +5246,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different gene and hippocampal cultures.
 - [Scientific comparison and replay](protection_activation_recovery/families.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-116 — Higher Nptx2 RNA could coexist with impaired extracellular receptor support
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 134 · targeted evidence. GSE158681, GSE158682 and PMID 25754824. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c134-deposit.json`.
+- **Causal statement:** Production and contact-specific retention may diverge if pentraxin partners differ.
+- **Falsifying experiment / counter:** Compare secretion, receptor localization and synaptic response after controlling for source activity.
+- **Transfer limit to WWOX:** No WWOX-specific deposition measurement.
+- [Scientific comparison and replay](protection_activation_recovery/neighbor.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-213 — Regional chloride loading could alter the sign of an otherwise preserved input
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 134 · targeted evidence. PMID 29273603 and PMID 22674255. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c134-polarity.json`.
+- **Causal statement:** The same GABA input could shunt or recruit a burst depending on prior voltage and recovery.
+- **Falsifying experiment / counter:** Measure spike probability with native chloride and controlled prestimulus state across destinations.
+- **Transfer limit to WWOX:** The expression subset is anatomically mixed.
+- [Scientific comparison and replay](protection_activation_recovery/neighbor.md) · RP-082
+- **Not medical advice.**
