@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Two partners could overlap at neuronal uptake",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 153 · targeted evidence. PMID 21593323 and PMID 20357106.",
+ "causal_statement": "An induced uptake route could determine the added benefit of NAC.",
+ "falsifier": "Compare substrate incorporation across exposure-matched arms with and without the route. An unchanged increment weakens dependence.",
+ "transfer_limit": "Different neural preparations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/sel153.md) · RP-082"
+ ]
+}

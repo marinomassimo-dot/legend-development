@@ -167,3 +167,7 @@ Cycle 151. Withdraw the general GSR interpretation. Distinguish partial glial su
 ### [Cycle 152 · Account for sparse counts and distinguish precursor supply from enzyme rescue](../protection_activation_recovery/count152.md)
 
 Cycle 152. An early channel response may precede any new synthesis. Assess whether selection inflates marker representation. Challenge eligibility, alternate cysteine supply and early versus delayed effects.
+
+### [Cycle 153 · Selection can mimic marker enrichment while leaving an RNA question open](../protection_activation_recovery/sel153.md)
+
+Cycle 153. Discount fast-marker enrichment. Use NAC as an active comparator and check overlap at neuronal cysteine uptake. Repeat animal selection, check the EAAT3 route and test baseline-sensitive alternatives.

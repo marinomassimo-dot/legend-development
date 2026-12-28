@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Selection can enrich a phenotype without greater preservation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 153 · targeted evidence. PMID 42039528 and sel153.tsv.",
+ "causal_statement": "Requiring rare target profiles preferentially increases representation of eligible cells.",
+ "falsifier": "Rebuild eligibility inside randomized assignments. Failure to reproduce the gap would challenge the complete selection explanation.",
+ "transfer_limit": "Partial selection model.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/sel153.md) · RP-082"
+ ]
+}

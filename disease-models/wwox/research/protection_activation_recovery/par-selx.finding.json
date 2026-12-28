@@ -1,0 +1,28 @@
+{
+  "id": "par-selx",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sel153.md",
+  "line": 25,
+  "topics": [
+    "NAC",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-selm"
+  ],
+  "context": "WWOX state transitions · cycle 153 · public evidence only",
+  "endpoint": "Regional contrast",
+  "finding": "A positive medial prefrontal comparison does not imply a cingulate effect.",
+  "limits": "Separate populations and durations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.56",
+  "evidence_sets": [
+    "pmid-35839558",
+    "pmid-36878996"
+  ],
+  "show_limits": true,
+  "pmid": "35839558",
+  "source_blob": "e87bd2f5a21f6e568d94a9375cceaadc31e4ae55",
+  "portfolio": "RP-082"
+}
