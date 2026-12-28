@@ -1,0 +1,31 @@
+{
+  "id": "par-kopro",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cosk.md",
+  "line": 25,
+  "topics": [
+    "KCNN2",
+    "KCNN3",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-hshist",
+    "finding:par-alret"
+  ],
+  "context": "WWOX state transitions · cycle 127 · public evidence only",
+  "endpoint": "Timing probe boundaries",
+  "finding": "Prolonged interburst intervals and impaired recognition motivate a functional guardrail.",
+  "limits": "Different experiments, no selective clinical pairing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.30",
+  "evidence_sets": [
+    "pmid-37837643",
+    "pmid-17486140",
+    "pmid-19944112"
+  ],
+  "show_limits": true,
+  "pmid": "37837643",
+  "source_blob": "3a35e64700fa7935c6da4561913d116632c79d66",
+  "portfolio": "RP-082"
+}

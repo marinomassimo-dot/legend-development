@@ -1,0 +1,5 @@
+# Cycle 127 · Is the RT-ZI contrast dependent on which cells were captured?
+
+Follow-up to cycle 126 with the same cells. Check whether Pvalb and Kcnn2 co-occur and covary within the guide arm in raw and normalized counts. Avoid a simple sum-to-one interpretation of the within-cell correlation. The follow-up ratio Kcnn2/Pvalb is selected after seeing the two components and is mathematically coupled. Primary contrast remains Kcnn2/Cacna1i. Rebuild matches adding detected Spp1 and Ecel1, guide depth and finer depth adjustment, separately and jointly. Check the two control arms and all one-source omissions by rebuilding matches. Use shuffles conditional on original strata for magnitude and co-movement, without treating cells as independent mice or the selected ratio as prespecified. Check Wwox detection. If support is sparse, report loss explicitly.
+
+Why this matters. Failure of tonic re-entry after a prior voltage change and a change of excitability at all times would redirect the interpretation of an intervention. Consider PV buffering versus local calcium delivery and channel competence. Include natural sleep and pharmacological counterexamples.

@@ -1,0 +1,28 @@
+{
+  "id": "par-kosel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "cosk.md",
+  "line": 11,
+  "topics": [
+    "KCNN2",
+    "CACNA1I"
+  ],
+  "related": [
+    "finding:par-hsbal",
+    "finding:par-hssub"
+  ],
+  "context": "WWOX state transitions · cycle 127 · public evidence only",
+  "endpoint": "Guide sensitivity",
+  "finding": "Kcnn2 over Cacna1i changed from 0.815 to 0.994 after guide-depth adjustment.",
+  "limits": "Changing the matching changes the supported cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.30",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "3a35e64700fa7935c6da4561913d116632c79d66",
+  "portfolio": "RP-082"
+}

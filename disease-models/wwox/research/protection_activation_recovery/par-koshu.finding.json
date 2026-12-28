@@ -1,0 +1,28 @@
+{
+  "id": "par-koshu",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cosk.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "KCNN2"
+  ],
+  "related": [
+    "finding:par-kocov",
+    "finding:par-kosel"
+  ],
+  "context": "WWOX state transitions · cycle 127 · public evidence only",
+  "endpoint": "Post-selection",
+  "finding": "The post hoc ratio appears unusual while the planned ratio is less distinctive.",
+  "limits": "No independent validation or animal-level significance inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.30",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "3a35e64700fa7935c6da4561913d116632c79d66",
+  "portfolio": "RP-082"
+}

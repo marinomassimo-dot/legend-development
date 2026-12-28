@@ -97,3 +97,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 125 · Can antioxidant support also change the relay current?](headroom.md) · Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms.
 
 [Cycle 126 · A short burst can support a longer network state](history.md) · Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration.
+
+[Cycle 127 · A stable marker and an unstable channel balance](cosk.md) · Withdraw the SK2 shortage interpretation. Retain the state-transition comparison and the independent coupling endpoint.
