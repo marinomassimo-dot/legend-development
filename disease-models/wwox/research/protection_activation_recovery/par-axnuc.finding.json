@@ -1,0 +1,29 @@
+{
+  "id": "par-axnuc",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "aux.md",
+  "line": 9,
+  "topics": [
+    "CACNG8",
+    "GRIA1",
+    "CACNG2",
+    "CNIH2"
+  ],
+  "related": [
+    "finding:par-taratio",
+    "finding:par-taden"
+  ],
+  "context": "P17 Wwox hippocampal nuclei and AMPA receptor pharmacology in other models.",
+  "endpoint": "Nuclear versus tissue contrasts",
+  "finding": "In matched P17 excitatory profiles the Cacng8 to Gria1 ratio was 0.585 of control versus 0.988 in hippocampal tissue.",
+  "limits": "One nuclear pool per arm in the same study family. Different cellular and RNA compartments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.04",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "e007aecf46831498b00ba84073364575dd2909c6"
+}

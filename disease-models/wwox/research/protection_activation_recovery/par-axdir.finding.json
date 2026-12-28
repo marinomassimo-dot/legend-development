@@ -1,0 +1,28 @@
+{
+  "id": "par-axdir",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "aux.md",
+  "line": 19,
+  "topics": [
+    "GRIA1",
+    "GRIA2",
+    "CACNG8"
+  ],
+  "related": [
+    "finding:par-axcnih",
+    "finding:par-taden"
+  ],
+  "context": "P17 Wwox hippocampal nuclei and AMPA receptor pharmacology in other models.",
+  "endpoint": "Desensitization depends on receptor context",
+  "finding": "A γ8-directed probe produced opposing effects on GluA1 and GluA2Q desensitization.",
+  "limits": "Recombinant receptors. Probe-specific kinetics preclude generalization to native networks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.04",
+  "evidence_sets": [
+    "pmid-36966141"
+  ],
+  "show_limits": true,
+  "pmid": "36966141",
+  "source_blob": "e007aecf46831498b00ba84073364575dd2909c6"
+}

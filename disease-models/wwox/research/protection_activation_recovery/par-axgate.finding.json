@@ -1,0 +1,30 @@
+{
+  "id": "par-axgate",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "aux.md",
+  "line": 29,
+  "topics": [
+    "CACNG8",
+    "PVALB",
+    "SLC6A8"
+  ],
+  "related": [
+    "finding:par-axcirc",
+    "finding:par-axlearn",
+    "finding:par-axinj"
+  ],
+  "context": "P17 Wwox hippocampal nuclei and AMPA receptor pharmacology in other models.",
+  "endpoint": "Gate for a reserve partner",
+  "finding": "Require a residual energy deficit before attributing a learning cost to depleted reserve.",
+  "limits": "No demonstrated exposure or functional rescue for a combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.04",
+  "evidence_sets": [
+    "pmid-26989142",
+    "pmid-27820603"
+  ],
+  "show_limits": true,
+  "pmid": "26989142",
+  "source_blob": "e007aecf46831498b00ba84073364575dd2909c6"
+}

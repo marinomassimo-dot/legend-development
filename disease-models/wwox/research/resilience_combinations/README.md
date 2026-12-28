@@ -634,3 +634,9 @@ The coding paths suggest different protein tails. A specific splice mechanism is
 [AMPA receptor reserve and repeat recruitment](../protection_activation_recovery/tarp.md) · [Paired review](2026-12-28.03.json)
 
 The mouse auxiliary protein ratio is sensitive to pore references and fails to generalize to organoids. Preserve current ranks. Require a second response without disinhibition.
+
+### Cycle 101 · 2026-12-28 01:53:23 UTC
+
+[AMPA receptor composition, functional costs and the limit of PV inference](../protection_activation_recovery/aux.md) · [Paired review](2026-12-28.04.json)
+
+A cell-enriched comparison changes the tissue interpretation. Preserve the two perampanel holds. ES-481 remains an experimental control until useful inhibition is demonstrated.
