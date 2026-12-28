@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Oxidation could accompany adequate energy recovery",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 147 · targeted evidence. PMID 31186069.",
+ "causal_statement": "Oxidative demand may rise with ATP generation.",
+ "falsifier": "Compare local ATP and peroxide after two matched trains alongside inhibitory charge. An ATP deficit preceding oxidation challenges this order.",
+ "transfer_limit": "Peripheral precedent.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/redoxpanel.md) · RP-082"
+ ]
+}

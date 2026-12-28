@@ -1,0 +1,27 @@
+{
+  "id": "par-rdact",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "redoxpanel.md",
+  "line": 15,
+  "topics": [
+    "GSH",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-rddiv"
+  ],
+  "context": "WWOX state transitions · cycle 147 · public evidence only",
+  "endpoint": "Induced capacity",
+  "finding": "Disinhibited cultures increased glutathione reductase capacity.",
+  "limits": "Supplied cofactor in lysate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.50",
+  "evidence_sets": [
+    "pmid-25854456"
+  ],
+  "show_limits": true,
+  "pmid": "25854456",
+  "source_blob": "d3ef1d03d71bd2c5739c1140543f8abaf33a9cc0",
+  "portfolio": "RP-082"
+}

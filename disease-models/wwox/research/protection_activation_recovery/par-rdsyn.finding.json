@@ -1,0 +1,27 @@
+{
+  "id": "par-rdsyn",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redoxpanel.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-pooli"
+  ],
+  "context": "WWOX state transitions · cycle 147 · public evidence only",
+  "endpoint": "PV synthesis screen",
+  "finding": "Gclc, Gclm and Gss are lower on matched cortical PV support.",
+  "limits": "Guide assignment does not establish loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.50",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "d3ef1d03d71bd2c5739c1140543f8abaf33a9cc0",
+  "portfolio": "RP-082"
+}

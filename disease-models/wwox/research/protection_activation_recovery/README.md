@@ -139,3 +139,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 145 · Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](severity.md) · Keep the moderate-or-severe structural comparison. Weaken transfer across injury thresholds and require a functional increment.
 
 [Cycle 146 · Near restoration of a glutathione pool leaves the reset question open](pool_contrast.md) · Keep the redox comparison. Distinguish an almost restored pool from the capacity to recycle after work.
+
+[Cycle 147 · Antioxidant supply, recycling and demand can move apart](redoxpanel.md) · Separate synthesis and recycling. No consistent direction across neuronal classes.

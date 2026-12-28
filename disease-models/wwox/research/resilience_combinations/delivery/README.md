@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 147 · 2026-12-28 16:42:47 UTC
+
+[Antioxidant supply, recycling and demand can move apart](../../protection_activation_recovery/redoxpanel.md) · [Paired review](2026-12-28.50.json)
+
+Single-agent CSF evidence still leaves simultaneous active exposure unresolved.
+
 ### Cycle 146 · 2026-12-28 16:35:48 UTC
 
 [Near restoration of a glutathione pool leaves the reset question open](../../protection_activation_recovery/pool_contrast.md) · [Paired review](2026-12-28.49.json)
