@@ -4982,3 +4982,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Astrocytic rat protein is a different endpoint from SST guide RNA.
 - [Scientific comparison and replay](protection_activation_recovery/trajectory.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-201 — Sustained relay and rule discrimination could have different preferred firing modes
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 122 · targeted evidence. PMID 24748112 and PMID 42581298 Figure 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c122-discrim.json`.
+- **Causal statement:** Tonic transfer during repetition could coexist with a requirement for specific bursts during learning.
+- **Falsifying experiment / counter:** Weaken if matching cue salience and reward history removes the burst contribution to discrimination.
+- **Transfer limit to WWOX:** Separate perturbations and readouts, no direct WWOX test.
+- [Scientific comparison and replay](protection_activation_recovery/alignment.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-104 — Aligned evoked signals can overstate restoration of temporal precision
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 122 · targeted evidence. PMID 37358562 six mouse recording subset, four with recovery. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c122-lagctrl.json`.
+- **Causal statement:** Shared spontaneous activity can generalize a selected lag across channels.
+- **Falsifying experiment / counter:** Discount if the independent-channel gain persists beyond a matched pre-event window across sessions.
+- **Transfer limit to WWOX:** No spike-level synchrony measurement in the chosen files.
+- [Scientific comparison and replay](protection_activation_recovery/alignment.md) · RP-082
+- **Not medical advice.**
