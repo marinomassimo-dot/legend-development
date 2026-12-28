@@ -5290,3 +5290,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Bulk kinetics and distinct time courses.
 - [Scientific comparison and replay](protection_activation_recovery/pairtime.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-118 — Opposing Nptx2 and Arc population shifts may involve different cells
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 136 · targeted evidence. GSE158684 P17 hippocampal state-adjusted contrasts. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c136-overlap.json`.
+- **Causal statement:** Separate cell populations could change differentially with activity history.
+- **Falsifying experiment / counter:** Check co-detection above shared depth and cell-class expectations within each group.
+- **Transfer limit to WWOX:** Sparse nuclear profiles and one pool per genotype.
+- [Scientific comparison and replay](protection_activation_recovery/activity.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-215 — Impaired post-activity chloride recovery could survive preserved Slc12a5 transcription
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 136 · targeted evidence. GSE158684 and PMID 25733865. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c136-processing.json`.
+- **Causal statement:** Transporter regulation after activity could disconnect RNA from function.
+- **Falsifying experiment / counter:** Compare native reversal recovery after matched loading with surface protein and extracellular potassium.
+- **Transfer limit to WWOX:** No measurement of these dynamics in Wwox.
+- [Scientific comparison and replay](protection_activation_recovery/activity.md) · RP-082
+- **Not medical advice.**
