@@ -49,7 +49,7 @@ for test in ['depth','original','no_early','early_present','extended','maturity_
    markers.append([test,arm,k,w@(v>0)/sum(w),1e6*(w@v)/(w@depth)])
  a,b=ans
  rows.append([test,len(common),round(w.sum()),*a,*b,b[2]/a[2] if a[2] else None,b[3]/a[3] if a[3] else None])
-save('state','match strata mass nC rawC cpmC detC nK rawK cpmK detK fold detection_fold',rows)
+save('maturity','match strata mass nC rawC cpmC detC nK rawK cpmK detK fold detection_fold',rows)
 save('panel','match arm_loss item mean_detected_genes total_cpm',markers)
 
 # Post hoc. Randomly relabel *within* genotype and original depth/state strata.
