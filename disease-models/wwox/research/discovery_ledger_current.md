@@ -5950,3 +5950,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Resting ratios do not set a maximum.
 - [Scientific comparison and replay](protection_activation_recovery/shuttle165.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-147 — Multiple constraints can reveal a hidden reserve route
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 166 · targeted evidence. PMID 35999055 Fig 6 and PMID 24587137 Fig 8. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c166-dmct.json`.
+- **Causal statement:** Glycerol phosphate transfer may contribute preferentially during combined failure.
+- **Falsifying experiment / counter:** No selective deficit on matched late output weakens the interpretation.
+- **Transfer limit to WWOX:** Compartment and model differences.
+- [Scientific comparison and replay](protection_activation_recovery/shared166.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-246 — End of demand may alter oxidative pressure
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 166 · targeted evidence. PMID 30582748 Table 1. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c166-dmos.json`.
+- **Causal statement:** Falling ATP utilization may expose a redox liability after substantial work.
+- **Falsifying experiment / counter:** If oxidation resolves as work stops with sensors and scavenging controlled, reduce priority.
+- **Transfer limit to WWOX:** ADP contrast outside intact neurons.
+- [Scientific comparison and replay](protection_activation_recovery/shared166.md) · RP-082
+- **Not medical advice.**
