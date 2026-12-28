@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Reserve and recovery require distinct oxygen conditions",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 164 · targeted evidence. PMID 19362122 Fig 9 and PMID 39644170 Fig 6.",
+ "causal_statement": "Preloading may spare initial work while oxidative supply limits recovery.",
+ "falsifier": "Compare the incremental second response after matched work and reoxygenation.",
+ "transfer_limit": "No direct combination comparison.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/fuel164.md) · RP-082"
+ ]
+}

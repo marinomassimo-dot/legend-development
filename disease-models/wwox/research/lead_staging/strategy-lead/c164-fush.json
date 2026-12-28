@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Cytosolic electron acceptance could precede energy recovery",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 164 · targeted evidence. PMID 28768175 Fig 6.",
+ "causal_statement": "Pyruvate reduction may support glycolysis under shuttle restriction.",
+ "falsifier": "Test whether labeling of lactate and redox improve while late function remains impaired.",
+ "transfer_limit": "Outside WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/fuel164.md) · RP-082"
+ ]
+}

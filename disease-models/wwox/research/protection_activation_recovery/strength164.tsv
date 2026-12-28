@@ -1,0 +1,5 @@
+pmid	measure	comparison	t_or_first_count	second_count	directional_p	two_sided_p
+25632150	complex_attention	paired_t_df14	1.78	-	0.048391	0.096782
+25632150	creatine_pool	paired_t_df14	1.83	-	0.04431	0.08862
+39644170	seizure_incidence	fisher_7_per_arm	2	6	-	0.102564
+39644170	normal_background	fisher_7_per_arm	6	4	-	0.559441

@@ -1,0 +1,28 @@
+{
+  "id": "par-fub",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel164.md",
+  "line": 9,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-fua"
+  ],
+  "context": "WWOX state transitions · cycle 164 · public evidence only",
+  "endpoint": "Burden and incidence",
+  "finding": "Fetal seizure duration and incidence have different evidential strength.",
+  "limits": "Small samples and separate endpoints.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.67",
+  "evidence_sets": [
+    "pmid-39644170",
+    "pmid-35132347"
+  ],
+  "show_limits": true,
+  "pmid": "39644170",
+  "source_blob": "f1c6c15610dfa128d7631daeeb804aeb3dddddaa",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-fut",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "fuel164.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-fud"
+  ],
+  "context": "WWOX state transitions · cycle 164 · public evidence only",
+  "endpoint": "Model contrast",
+  "finding": "Whole hippocampal LDH transcript balance depends on the Wwox loss model.",
+  "limits": "Bulk composition unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.67",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f1c6c15610dfa128d7631daeeb804aeb3dddddaa",
+  "portfolio": "RP-082"
+}

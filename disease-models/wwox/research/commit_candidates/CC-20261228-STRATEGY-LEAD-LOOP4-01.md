@@ -211,3 +211,7 @@ Cycle 162. Prioritize time-resolved comparisons and preserve recurrent seizure r
 ### [Cycle 163 · Separate postictal oxygen from effective recovery](../protection_activation_recovery/oxygen163.md)
 
 Cycle 163. Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incremental recovery. Contrast reserve loading during hypoxia with metabolic support after reoxygenation.
+
+### [Cycle 164 · When oxygen falls, preserve the distinction between reserve and refill](../protection_activation_recovery/fuel164.md)
+
+Cycle 164. Lower confidence in acute oxygen-independent rescue. Preserve a post-load comparison with glucose. Resolve shuttle function and compartment-specific redox against energy and performance.

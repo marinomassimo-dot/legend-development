@@ -1,0 +1,27 @@
+{
+  "id": "par-fud",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel164.md",
+  "line": 15,
+  "topics": [
+    "WWOX",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-fuc"
+  ],
+  "context": "WWOX state transitions · cycle 164 · public evidence only",
+  "endpoint": "Class contrast",
+  "finding": "Ldha to Ldhb RNA changes in opposite directions between two targeted populations.",
+  "limits": "Low counts and different regions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.67",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "f1c6c15610dfa128d7631daeeb804aeb3dddddaa",
+  "portfolio": "RP-082"
+}
