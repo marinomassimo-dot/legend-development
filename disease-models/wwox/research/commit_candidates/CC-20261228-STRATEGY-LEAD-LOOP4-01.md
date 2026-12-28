@@ -83,3 +83,7 @@ Cycle 130. Limit the loading hypothesis to experimentally distinguishable subgro
 ### [Cycle 131 · A guide-sensitive vesicle result and a more consistent relative receptor signal](../protection_activation_recovery/gverify.md)
 
 Cycle 131. Limit the SST interpretation to relative receptor composition and separate target engagement from class assignment. Assess matched receptor composition at fixed control support before selecting any receptor intervention.
+
+### [Cycle 132 · Preserved relative GluA4 can coexist with a smaller AMPA transcript pool](../protection_activation_recovery/fixed.md)
+
+Cycle 132. Evaluate AMPA-dependent recruitment separately from inhibitory output. No selective GluA4 protection inferred. Resolve finer cell identities and broader receptor programs before localizing a late inhibitory deficit.
