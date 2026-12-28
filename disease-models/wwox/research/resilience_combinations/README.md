@@ -1072,3 +1072,9 @@ Measure response above omission trials across conditioning strengths before rein
 [An interrupted interneuron can still respond to a new input](../protection_activation_recovery/pause173.md) · [Paired review](2026-12-28.76.json)
 
 Separate a high first-spike probability from sustained PV output. Retain the current conditional comparisons.
+
+### Cycle 174 · 2026-12-28 21:17:51 UTC
+
+[A cell-specific hypothesis for the next inhibitory response](../protection_activation_recovery/recheck174.md) · [Paired review](2026-12-28.77.json)
+
+Flag the PV-specific question for physiology. Record DDL-920 with pyruvate outside the ranking without advancing a pair.

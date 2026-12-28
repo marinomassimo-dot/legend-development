@@ -195,3 +195,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 172 · Prior input can shape apparent recovery without a new command](stage172.md) · Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery.
 
 [Cycle 173 · An interrupted interneuron can still respond to a new input](pause173.md) · Separate a high first-spike probability from sustained PV output. Retain the current conditional comparisons.
+
+[Cycle 174 · A cell-specific hypothesis for the next inhibitory response](recheck174.md) · Flag the PV-specific question for physiology. Record DDL-920 with pyruvate outside the ranking without advancing a pair.
+
+[Cycles 150–174 · Redox, recruitment and persistence](loop4_redox.md) · Four findings per cycle, ranking implications and research limits.

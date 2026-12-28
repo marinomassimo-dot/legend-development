@@ -251,3 +251,7 @@ Cycle 172. Measure response above omission trials across conditioning strengths 
 ### [Cycle 173 · An interrupted interneuron can still respond to a new input](../protection_activation_recovery/pause173.md)
 
 Cycle 173. Separate a high first-spike probability from sustained PV output. Retain the current conditional comparisons. Test SST guide specificity and selective relief of tonic restraint against exposure and output.
+
+### [Cycle 174 · A cell-specific hypothesis for the next inhibitory response](../protection_activation_recovery/recheck174.md)
+
+Cycle 174. Flag the PV-specific question for physiology. Record DDL-920 with pyruvate outside the ranking without advancing a pair. Prioritize native tonic current, receptor assembly, state-specific costs and only then any residual substrate-responsive limitation.

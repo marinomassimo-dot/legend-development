@@ -1,0 +1,28 @@
+{
+  "id": "par-dlf4",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recheck174.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-dlp4",
+    "finding:par-dls4"
+  ],
+  "context": "WWOX state transitions · cycle 174 · public evidence only",
+  "endpoint": "Relative specificity",
+  "finding": "The PV contrast attenuates with both a marker change and exclusion of guide 2.",
+  "limits": "Exploratory shared-source estimates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.77",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "d6fe0d31239f0646ec2155faab3f354e7f26a958",
+  "portfolio": "RP-082"
+}

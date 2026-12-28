@@ -1,0 +1,28 @@
+{
+  "id": "par-dlp4",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recheck174.md",
+  "line": 11,
+  "topics": [
+    "GABA",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-irm3",
+    "finding:par-fgs1"
+  ],
+  "context": "WWOX state transitions · cycle 174 · public evidence only",
+  "endpoint": "Cortical delta RNA",
+  "finding": "PV-labelled Gabrd is relatively higher but guide 2 has high Wwox as well.",
+  "limits": "No dose response or current inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.77",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "d6fe0d31239f0646ec2155faab3f354e7f26a958",
+  "portfolio": "RP-082"
+}

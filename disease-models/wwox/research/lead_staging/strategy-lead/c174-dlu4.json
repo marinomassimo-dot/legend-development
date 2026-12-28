@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Higher Gabrd in cortical PV profiles could reflect a broader receptor program",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 174 · targeted evidence. PMID 42039528 and same-source estimates.",
+ "causal_statement": "An apparent increase in tonic receptor subunits might track other receptor changes without functional excess.",
+ "falsifier": "Test surface complexes, tonic conductance and command-specific recruitment within matched cells and regions.",
+ "transfer_limit": "Nuclear profiles and cell labels cannot demonstrate native currents.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/recheck174.md) · RP-082"
+ ]
+}
