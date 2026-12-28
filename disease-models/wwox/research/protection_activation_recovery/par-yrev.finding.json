@@ -1,0 +1,27 @@
+{
+  "id": "par-yrev",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "trajectory.md",
+  "line": 25,
+  "topics": [
+    "CKB",
+    "Seizure"
+  ],
+  "related": [
+    "finding:par-vref"
+  ],
+  "context": "WWOX state transitions · cycle 121 · public evidence only",
+  "endpoint": "Reverse direction",
+  "finding": "An astrocytic CK change followed experimental status.",
+  "limits": "Separate cell types and model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.24",
+  "evidence_sets": [
+    "pmid-20979657"
+  ],
+  "show_limits": true,
+  "pmid": "20979657",
+  "source_blob": "18518af367d595496d95d6765f80b1b035a24660",
+  "portfolio": "RP-082"
+}

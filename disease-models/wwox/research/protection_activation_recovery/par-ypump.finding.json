@@ -1,0 +1,29 @@
+{
+  "id": "par-ypump",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "trajectory.md",
+  "line": 29,
+  "topics": [
+    "Creatine",
+    "SLC12A5",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-vcl",
+    "finding:par-uwash"
+  ],
+  "context": "WWOX state transitions · cycle 121 · public evidence only",
+  "endpoint": "Energy use versus recovery",
+  "finding": "Pump activity can increase through an NMDA-sensitive mechanism.",
+  "limits": "No demonstrated KCC2 add-on rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.24",
+  "evidence_sets": [
+    "pmid-22742935"
+  ],
+  "show_limits": true,
+  "pmid": "22742935",
+  "source_blob": "18518af367d595496d95d6765f80b1b035a24660",
+  "portfolio": "RP-082"
+}

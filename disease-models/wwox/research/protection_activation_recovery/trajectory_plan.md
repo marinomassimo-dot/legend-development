@@ -1,0 +1,6 @@
+# Cycle 121 · Analysis choices after the cycle 120 aggregates
+
+Six sessions. Match quiet wake and isoflurane by the 10–50 ms **single-trial** spatial mean square on common support within current and mouse. Greedy one-to-one pairing without replacement, require a log difference at most 0.1. Cross-products require at least ten balanced trials. This conditions on a noisy outcome affected by treatment, so inspect residual group-level early differences. Also match independent halves at the current level where multiple currents exist. Choose the closest pair of currents by early signal on one half and evaluate both signals on the other. Different currents recruit different spatial populations. Neither matching scheme confers causal identification.
+
+Partition recovery by elapsed thirds at fixed current. Compare the first and last third against equivalent awake and anesthesia windows. Recheck with the immediately preceding movement criterion. Distinguish time-locked late spatial power from single-trial mean square change above the prestimulus reference. The latter can include induced activity, noise and movement. For kinase expression, add an exact guide read-depth indicator and retain the whole model. Check how often within-stratum shuffles give as extreme an exploratory kinase ratio. Keep post hoc status regardless of this result.
+
