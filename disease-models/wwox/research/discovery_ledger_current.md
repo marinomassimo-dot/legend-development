@@ -6148,3 +6148,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Nuclear profiles and cell labels cannot demonstrate native currents.
 - [Scientific comparison and replay](protection_activation_recovery/recheck174.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-255 — Impaired glial replenishment could mimic diversion of glutamate into neuronal oxidation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 175 · targeted results. PMID 28254829, PMID 42039528 and preprint 10.64898/2026.07.04.736458. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c175-carbon.json`.
+- **Causal statement:** A low pool can arise when astrocytic replenishment falls despite preserved consumption. A different redox reserve in PV and excitatory cells could alter the cost of restoring activity.
+- **Falsifying experiment / counter:** Reject failed supply as the driver if tracer-resolved replenishment is preserved and increased neuronal oxidation explains the deficit at matched delivery.
+- **Transfer limit to WWOX:** A separate preprint on astrocyte Mpc2 loss and exploratory Wwox guide profiles cannot prove direction or treatment response.
+- [Comparison and replay](protection_activation_recovery/branch175.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-256 — A common loss of excitatory drive could suppress inhibitory recruitment disproportionately
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 175 · targeted results. PMID 32375833 and PMID 32653807. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c175-drive.json`.
+- **Causal statement:** In Wwox a reduced excitatory input may cross the recruitment threshold of inhibitory cells before silencing the principal cell.
+- **Falsifying experiment / counter:** Withdraw this account of the deficit if afferent input is preserved or matched input replay cannot restore recruitment and downstream inhibition.
+- **Transfer limit to WWOX:** Non-Wwox physiology, small separate cell sets and no measurement of metabolic diversion at PV contacts.
+- [Comparison and replay](protection_activation_recovery/branch175.md) · RP-082
+- **Not medical advice.**
