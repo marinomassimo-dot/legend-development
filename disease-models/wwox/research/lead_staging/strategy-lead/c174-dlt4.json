@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Reducing a tonic restraint may change activity differently across states",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 174 · targeted evidence. PMID 40204438 and PMID 24027099.",
+ "causal_statement": "A gain in provoked inhibition could coexist with abnormal spontaneous activity during sleep.",
+ "falsifier": "Preserve late active inhibition and absence of new events in awake and sleeping states against the same controls.",
+ "transfer_limit": "Different cell populations and genetic perturbations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/recheck174.md) · RP-082"
+ ]
+}

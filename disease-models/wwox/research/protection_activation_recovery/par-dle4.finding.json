@@ -1,0 +1,29 @@
+{
+  "id": "par-dle4",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recheck174.md",
+  "line": 25,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-dlc4",
+    "finding:par-irf3"
+  ],
+  "context": "WWOX state transitions · cycle 174 · public evidence only",
+  "endpoint": "Free brain estimate",
+  "finding": "Total brain scaled by homogenate binding cannot identify a cell-specific concentration.",
+  "limits": "No direct simultaneous exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.77",
+  "evidence_sets": [
+    "pmid-39106304",
+    "pmid-40089466"
+  ],
+  "show_limits": true,
+  "pmid": "39106304",
+  "source_blob": "d6fe0d31239f0646ec2155faab3f354e7f26a958",
+  "portfolio": "RP-082"
+}

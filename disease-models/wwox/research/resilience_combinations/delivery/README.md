@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 174 · 2026-12-28 21:17:51 UTC
+
+[A cell-specific hypothesis for the next inhibitory response](../../protection_activation_recovery/recheck174.md) · [Paired review](2026-12-28.77.json)
+
+Keep the experimental comparator outside the order. The within-cell selectivity estimate cannot establish a therapeutic window.
+
 ### Cycle 173 · 2026-12-28 21:09:22 UTC
 
 [An interrupted interneuron can still respond to a new input](../../protection_activation_recovery/pause173.md) · [Paired review](2026-12-28.76.json)
