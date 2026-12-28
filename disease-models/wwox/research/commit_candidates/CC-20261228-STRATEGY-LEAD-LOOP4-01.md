@@ -123,3 +123,7 @@ Cycle 140. Preserve the location-specific question and track prolonged inhibitio
 ### [Cycle 141 · Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](../protection_activation_recovery/shutoff.md)
 
 Cycle 141. Downweight direct inference from the short transcript. Separate R7BP expression and recovery after ligand removal. Test the Rgs7bp signal across model families and evaluate alternative receptor anchors.
+
+### [Cycle 142 · A relative RGS7BP signal in organoids does not transfer uniformly](../protection_activation_recovery/anchors.md)
+
+Cycle 142. Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset. Test developmental and cell-state specificity and the alternative roles of GPR158.

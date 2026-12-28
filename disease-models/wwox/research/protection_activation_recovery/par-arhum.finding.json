@@ -1,0 +1,27 @@
+{
+  "id": "par-arhum",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "anchors.md",
+  "line": 9,
+  "topics": [
+    "RGS7BP",
+    "RGS7",
+    "GNB5"
+  ],
+  "related": [
+    "finding:par-rsanc"
+  ],
+  "context": "WWOX state transitions · cycle 142 · public evidence only",
+  "endpoint": "Human relative loss",
+  "finding": "Organoid RGS7BP is 0.461 by CPM and 0.543 relative to RGS7.",
+  "limits": "One line and six libraries.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.45",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "0595788a67f382516ffe7a2d88a855931aa3a3a6",
+  "portfolio": "RP-082"
+}

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 142 · 2026-12-28 16:15:50 UTC
+
+[A relative RGS7BP signal in organoids does not transfer uniformly](../../protection_activation_recovery/anchors.md) · [Paired review](2026-12-28.45.json)
+
+No paired central exposure demonstrates control of scaffold positioning.
+
 ### Cycle 141 · 2026-12-28 16:11:17 UTC
 
 [Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](../../protection_activation_recovery/shutoff.md) · [Paired review](2026-12-28.44.json)

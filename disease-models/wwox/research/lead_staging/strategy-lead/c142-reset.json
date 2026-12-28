@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Adaptation to changing input may fail despite preserved potentiation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 142 · targeted evidence. PMID 24755289.",
+ "causal_statement": "Prolonged deactivation could impair resetting without blocking initial learning.",
+ "falsifier": "Measure retention and reversal under comparable initial responses. Normal reversal despite slowed deactivation would weaken this mechanism.",
+ "transfer_limit": "External mouse deletion only.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/anchors.md) · RP-082"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-artissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "anchors.md",
+  "line": 11,
+  "topics": [
+    "RGS7BP",
+    "RGS7"
+  ],
+  "related": [
+    "finding:par-arhum",
+    "finding:par-rsanc"
+  ],
+  "context": "WWOX state transitions · cycle 142 · public evidence only",
+  "endpoint": "Tissue caution",
+  "finding": "P17 whole tissue does not isolate the Rgs7bp change from Rgs7.",
+  "limits": "Pooled nuclear comparison belongs to the same family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.45",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "0595788a67f382516ffe7a2d88a855931aa3a3a6",
+  "portfolio": "RP-082"
+}

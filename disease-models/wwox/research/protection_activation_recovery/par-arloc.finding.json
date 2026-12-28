@@ -1,0 +1,28 @@
+{
+  "id": "par-arloc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchors.md",
+  "line": 21,
+  "topics": [
+    "RGS7BP",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-arco"
+  ],
+  "context": "WWOX state transitions · cycle 142 · public evidence only",
+  "endpoint": "Time dependence",
+  "finding": "Lipid cycling could affect baseline localization before an event.",
+  "limits": "No second-scale localization evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.45",
+  "evidence_sets": [
+    "pmid-21343290",
+    "pmid-24385443"
+  ],
+  "show_limits": true,
+  "pmid": "21343290",
+  "source_blob": "0595788a67f382516ffe7a2d88a855931aa3a3a6",
+  "portfolio": "RP-082"
+}

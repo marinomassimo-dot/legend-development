@@ -1,0 +1,30 @@
+{
+  "id": "par-argate",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "anchors.md",
+  "line": 5,
+  "topics": [
+    "RGS7BP",
+    "GPR158",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-arhum",
+    "finding:par-artissue",
+    "finding:par-rso"
+  ],
+  "context": "WWOX state transitions · cycle 142 · public evidence only",
+  "endpoint": "Developmental transfer",
+  "finding": "Prioritize response timing while testing maturity and complex partition.",
+  "limits": "No validated WWOX functional delay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.45",
+  "evidence_sets": [
+    "gse156243",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "0595788a67f382516ffe7a2d88a855931aa3a3a6",
+  "portfolio": "RP-082"
+}

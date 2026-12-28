@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Baseline RGS7 distribution may set subsequent response timing",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 142 · targeted evidence. PMID 30315127 and GSE156243.",
+ "causal_statement": "An altered partner balance could limit receptor-specific termination.",
+ "falsifier": "Measure membrane complexes and evoked decay after verified ligand removal. Unchanged complexes and kinetics weaken this route.",
+ "transfer_limit": "One organoid background and different preparations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/anchors.md) · RP-082"
+ ]
+}
