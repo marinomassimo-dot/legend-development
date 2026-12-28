@@ -4784,3 +4784,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** CA1 and neocortical models are distinct. Neither tested the Baylor intervention.
 - [Scientific comparison and replay](protection_activation_recovery/within.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-189 — Early and late maintenance can diverge
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 113 · targeted evidence. PMID 26446125 Figures 3–5. PMID 18274271 Figures 2–3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c113-cross.json`.
+- **Causal statement:** Transitions can appear more stable early even while prolonged useful performance becomes less likely.
+- **Falsifying experiment / counter:** Withdraw evidence for a distinct maintenance deficit if the difference disappears when short entries and prior wake history are retained.
+- **Transfer limit to WWOX:** Orexin loss in mice and adult narcolepsy are external comparisons.
+- [Scientific comparison and replay](protection_activation_recovery/convergence.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-098 — Joint receptor and potassium detection may mark a specific relay subgroup
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 113 · targeted evidence. PMID 42039528 reanalysis. PMID 17881477 subtype mapping. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c113-six.json`.
+- **Causal statement:** The excess of paired beta and channel detections with GABA-B and two potassium transcripts could mark a subset with different sensitivity to recent inhibition.
+- **Falsifying experiment / counter:** Downgrade specificity if depth and related comparators explain the excess, or if matched local responses remain unchanged.
+- **Transfer limit to WWOX:** One guide screen. Detection does not measure conductance.
+- [Scientific comparison and replay](protection_activation_recovery/convergence.md) · RP-082
+- **Not medical advice.**
