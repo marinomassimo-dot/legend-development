@@ -5444,3 +5444,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External mouse deletion only.
 - [Scientific comparison and replay](protection_activation_recovery/anchors.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-124 — Different afferents may limit recovery even with similar receptor balance
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 143 · targeted evidence. PMID 30290982. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c143-arch.json`.
+- **Causal statement:** Changing contact architecture could alter the apparent magnitude of recruitment.
+- **Falsifying experiment / counter:** Compare identified afferents to the same target at the same state. Uniform input preservation would weaken the account.
+- **Transfer limit to WWOX:** No direct contact measurement in Wwox loss.
+- [Scientific comparison and replay](protection_activation_recovery/position.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-223 — Initial suppression could inflate a measure of apparent endurance
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 143 · targeted evidence. PMID 23940376. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c143-rel.json`.
+- **Causal statement:** Presynaptic inhibition could spare later relative amplitude while reducing effective transmission.
+- **Falsifying experiment / counter:** Compare absolute late activity with first output and failures at fixed input. A late gain without early loss weakens the artifact account.
+- **Transfer limit to WWOX:** Different synapses and intervention.
+- [Scientific comparison and replay](protection_activation_recovery/position.md) · RP-082
+- **Not medical advice.**
