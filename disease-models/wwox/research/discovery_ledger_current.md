@@ -4850,3 +4850,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Exploratory screen with 33 targeted SST profiles and shared controls.
 - [Scientific comparison and replay](protection_activation_recovery/assembly.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-192 — Loss of adaptation could mimic recovery during repetitive activity
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 116 · targeted evidence. PMID 29069595 Figure 3 and PMID 28509666 Figures 4–5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c116-adapt.json`.
+- **Causal statement:** Less recruited inhibition might increase a repeated response without improving discrimination.
+- **Falsifying experiment / counter:** Weaken this alternative if unprompted output stays low while late discrimination and time-locked inhibition improve at matched entry.
+- **Transfer limit to WWOX:** External cortical studies. The mosaic transcript contrast cannot specify the physiological direction.
+- [Scientific comparison and replay](protection_activation_recovery/sst.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-193 — Rapid compensation may uncouple AMPA inhibition from the energetic cost of excitation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 116 · targeted evidence. PMID 36070750 Figure 2 and PMID 34634460 Figure 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c116-comp.json`.
+- **Causal statement:** A presynaptic response to acute AMPA antagonism could preserve NMDA-dependent demand in part.
+- **Falsifying experiment / counter:** Reject this transfer if absolute NMDA charge and total cost both decline at equal input and maintained useful output.
+- **Transfer limit to WWOX:** A larger ratio alone cannot show increased work. No direct WWOX drug result.
+- [Scientific comparison and replay](protection_activation_recovery/sst.md) · RP-082
+- **Not medical advice.**
