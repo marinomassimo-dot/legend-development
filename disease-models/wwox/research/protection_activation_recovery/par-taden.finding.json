@@ -1,0 +1,30 @@
+{
+  "id": "par-taden",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "tarp.md",
+  "line": 31,
+  "topics": [
+    "CACNG8",
+    "CACNG2",
+    "GRIA1",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-taratio",
+    "finding:par-tain"
+  ],
+  "context": "WWOX, synaptic plasticity and two types of interneuron recruitment.",
+  "endpoint": "Reference choice",
+  "finding": "Near-unit mouse γ8/GRIA1 and γ2/GRIA4 ratios weaken a selective shortage interpretation.",
+  "limits": "Bulk RNA cannot recover synaptic stoichiometry.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.03",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "0a12ee69b8029c8fa1c3d71553caf4389c322414"
+}

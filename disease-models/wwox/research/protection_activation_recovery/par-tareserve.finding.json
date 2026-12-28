@@ -1,0 +1,29 @@
+{
+  "id": "par-tareserve",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tarp.md",
+  "line": 7,
+  "topics": [
+    "CACNG8",
+    "GRIA1",
+    "CAMK2A"
+  ],
+  "related": [
+    "finding:par-iqtail",
+    "finding:par-tacal"
+  ],
+  "context": "WWOX, synaptic plasticity and two types of interneuron recruitment.",
+  "endpoint": "Basal transmission versus plasticity",
+  "finding": "γ8 phosphorylation-site substitution preserved basal transmission with about 60% lower CA1 LTP.",
+  "limits": "Potentiation is distinct from recovery under an identical short workload.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.03",
+  "evidence_sets": [
+    "pmid-27667007",
+    "pmid-23235828"
+  ],
+  "show_limits": true,
+  "pmid": "27667007",
+  "source_blob": "0a12ee69b8029c8fa1c3d71553caf4389c322414"
+}

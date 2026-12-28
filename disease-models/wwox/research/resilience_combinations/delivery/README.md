@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 100 · 2026-12-28 01:31:35 UTC
+
+[AMPA receptor reserve and repeat recruitment](../../protection_activation_recovery/tarp.md) · [Paired review](2026-12-28.03.json)
+
+The adult γ8 trial does not demonstrate circuit selectivity. No new co-exposure or change of delivery tier.
+
 ### Cycle 99 · 2026-12-28 00:50:57 UTC
 
 [IQSEC2 transcript ends and excitation of inhibitory neurons](../../protection_activation_recovery/iqend.md) · [Paired review](2026-12-28.02.json)

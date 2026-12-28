@@ -1,0 +1,30 @@
+{
+  "id": "par-taratio",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tarp.md",
+  "line": 21,
+  "topics": [
+    "CACNG8",
+    "CACNG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-iqshare",
+    "finding:par-taden"
+  ],
+  "context": "WWOX, synaptic plasticity and two types of interneuron recruitment.",
+  "endpoint": "WWOX auxiliary RNA ratios",
+  "finding": "S cortex and hippocampus γ8/γ2 RNA ratios were 0.843 and 0.743 of control. Adult P47T estimates were near one. Organoids gave 1.508.",
+  "limits": "Exploratory. Age and preparations differ and the mouse tissues are related.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.03",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "0a12ee69b8029c8fa1c3d71553caf4389c322414"
+}
