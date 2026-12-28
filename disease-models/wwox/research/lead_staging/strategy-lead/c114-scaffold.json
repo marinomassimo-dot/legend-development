@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "KCTD16 could alter late inhibition through two opposed mechanisms",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 114 · targeted evidence. PMID 39914775, PMID 28003345 and PMID 29106983. Public guide reanalysis.",
+ "causal_statement": "Voltage recruitment of tethered channels may shorten inhibition while altered potassium kinetics prolong it elsewhere.",
+ "falsifier": "Separate the two by varying prior inhibition with voltage matched and quantifying both local cAMP and late current. Reject a tether explanation without localization and selective dependence.",
+ "transfer_limit": "Kctd16 detection is common. The direct scaffold experiment concerns dopamine neurons.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/specificity.md) · RP-082"
+ ]
+}

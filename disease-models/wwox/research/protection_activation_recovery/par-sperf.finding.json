@@ -1,0 +1,29 @@
+{
+  "id": "par-sperf",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "specificity.md",
+  "line": 35,
+  "topics": [
+    "GABA",
+    "Timing",
+    "Sleep"
+  ],
+  "related": [
+    "finding:par-ctia",
+    "finding:par-ctask"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Sleep physiology and learned output",
+  "finding": "Tiagabine increased slow-wave sleep with smaller gains in a trained motor sequence.",
+  "limits": "Single compound in adults. No pediatric joint exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "pmid-23997364"
+  ],
+  "show_limits": true,
+  "pmid": "23997364",
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}

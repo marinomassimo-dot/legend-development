@@ -1,0 +1,27 @@
+{
+  "id": "par-srep",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specificity.md",
+  "line": 31,
+  "topics": [
+    "Arousal",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-swake",
+    "finding:par-ctask"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Two nights",
+  "finding": "Across-night rank correlation for 120 s survival after 30 s was 0.269 among 75 paired adults.",
+  "limits": "Scored wake without task labels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "sleep-edfx-sc"
+  ],
+  "show_limits": true,
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-skct",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "specificity.md",
+  "line": 15,
+  "topics": [
+    "KCTD16",
+    "KCTD12",
+    "HCN2",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:par-cov",
+    "finding:par-sop"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Kctd16 coverage",
+  "finding": "All 109 joint profiles had Kctd16. Expected 107.73 under block independence.",
+  "limits": "High coverage does not demonstrate a molecular complex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}

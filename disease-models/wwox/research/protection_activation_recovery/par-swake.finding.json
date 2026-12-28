@@ -1,0 +1,27 @@
+{
+  "id": "par-swake",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specificity.md",
+  "line": 21,
+  "topics": [
+    "Arousal",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ccross",
+    "finding:par-sdur"
+  ],
+  "context": "WWOX state transitions · cycle 114 · public evidence only",
+  "endpoint": "Conditional wake survival",
+  "finding": "Among 78 adults the mean of within-person survival to 120 s rose from 31.63% to 52.11% after changing minimum entry from 30 to 60 s.",
+  "limits": "Adult hypnograms. Conditioning changes the denominator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.17",
+  "evidence_sets": [
+    "sleep-edfx-sc"
+  ],
+  "show_limits": true,
+  "source_blob": "e66295403b8cf4244e32cce1da157c295e6d1e0b",
+  "portfolio": "RP-082"
+}
