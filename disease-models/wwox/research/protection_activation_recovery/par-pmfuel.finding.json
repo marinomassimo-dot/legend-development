@@ -1,0 +1,29 @@
+{
+  "id": "par-pmfuel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 50,
+  "topics": [
+    "ATP2B3",
+    "CKB",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:par-igtraffic",
+    "finding:par-pmshort"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Local energy comparison",
+  "finding": "Lactate did not rectify calcium clearance during glycolytic inhibition in cerebellar neurons. In another preparation creatine increased synaptic phosphocreatine.",
+  "limits": "No direct comparison of creatine with pyruvate or evidence of combination efficacy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-20510449",
+    "pmid-6286944"
+  ],
+  "show_limits": true,
+  "pmid": "20510449",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

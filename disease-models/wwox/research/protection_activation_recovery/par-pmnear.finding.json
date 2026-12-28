@@ -1,0 +1,30 @@
+{
+  "id": "par-pmnear",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 24,
+  "topics": [
+    "ATP2B3",
+    "IQSEC2",
+    "HDAC7"
+  ],
+  "related": [
+    "finding:par-pmshift",
+    "finding:par-igreg"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Developmental background",
+  "finding": "Iqsec2 nearly meets both post hoc decreases. Atp2b3 is an outlier among adequately expressed paired events.",
+  "limits": "Thresholds were chosen after inspection. Correlated events and regions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-29875359",
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "pmid": "29875359",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

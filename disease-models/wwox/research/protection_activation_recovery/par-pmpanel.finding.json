@@ -1,0 +1,29 @@
+{
+  "id": "par-pmpanel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pump.md",
+  "line": 36,
+  "topics": [
+    "ATP2B3",
+    "BSG",
+    "NPTN"
+  ],
+  "related": [
+    "finding:par-igtransfer",
+    "finding:par-pmshift"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Transfer sensitivity",
+  "finding": "Against synaptic markers ATP2B3 folds were 0.748 in S cortex, 0.951 in P47T cortex and 1.549 in knockout organoids.",
+  "limits": "Different ages and models. Total RNA does not establish the cassette fraction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

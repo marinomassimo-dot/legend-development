@@ -1,0 +1,28 @@
+{
+  "id": "par-pmbsg",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 42,
+  "topics": [
+    "BSG",
+    "NPTN",
+    "ATP2B2"
+  ],
+  "related": [
+    "finding:par-pmshort",
+    "finding:par-pmpanel"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Partner compensation",
+  "finding": "Joint reduction of basigin and neuroplastin left about 9% of PMCA protein in cortical neurons.",
+  "limits": "A change in Ig1 inclusion is not a double deficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-29056295"
+  ],
+  "show_limits": true,
+  "pmid": "29056295",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

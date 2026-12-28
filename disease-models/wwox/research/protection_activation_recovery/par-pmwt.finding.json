@@ -1,0 +1,26 @@
+{
+  "id": "par-pmwt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 26,
+  "topics": [
+    "ATP2B3"
+  ],
+  "related": [
+    "finding:par-pmcass",
+    "finding:par-pmshift"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Two functional pump forms",
+  "finding": "Wild-type PMCA3a and PMCA3b both reduced the calcium peak after extracellular calcium was restored in HeLa cells.",
+  "limits": "Distinct mutation study. No established loss of neuronal clearance from an a to b shift.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-22912398"
+  ],
+  "show_limits": true,
+  "pmid": "22912398",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

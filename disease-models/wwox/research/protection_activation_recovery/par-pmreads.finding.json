@@ -1,0 +1,26 @@
+{
+  "id": "par-pmreads",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pump.md",
+  "line": 32,
+  "topics": [
+    "ATP2B3",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-igreads",
+    "finding:par-pmshift"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Direct junction sensitivity in P47T cortex",
+  "finding": "Atp2b3 inclusion was 77.45% versus 74.77% in first-run prefixes. The two inclusion boundaries disagree on direction.",
+  "limits": "Seven skip hits per group. No equivalence or comparison with P17 established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

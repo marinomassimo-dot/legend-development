@@ -1,0 +1,29 @@
+{
+  "id": "par-pmshift",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pump.md",
+  "line": 13,
+  "topics": [
+    "ATP2B3",
+    "WWOX",
+    "NPTN"
+  ],
+  "related": [
+    "finding:par-pmcass",
+    "finding:par-igboth",
+    "finding:par-pmtpm"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "P17 Atp2b3 exon estimates",
+  "finding": "Mean inclusion decreased by 22.57 points in S cortex and 30.48 points in S hippocampus.",
+  "limits": "Small, related comparisons using transcript estimates. Allocation tails 4/35 and 2/10.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

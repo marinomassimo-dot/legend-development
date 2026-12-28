@@ -1,0 +1,28 @@
+{
+  "id": "par-pmdist",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pump.md",
+  "line": 34,
+  "topics": [
+    "WWOX",
+    "ATP2B3",
+    "NPTN"
+  ],
+  "related": [
+    "finding:par-igbridge",
+    "finding:par-pmshift"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Distal transcription versus effects on other genes",
+  "finding": "Distal WWOX junctions can remain after an exon 1 disruption. They cannot explain a change at Atp2b3 by themselves.",
+  "limits": "Different organisms and deletion models. No direct splice target assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse156243",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

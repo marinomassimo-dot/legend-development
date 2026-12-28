@@ -1,0 +1,29 @@
+{
+  "id": "par-pmshort",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 40,
+  "topics": [
+    "NPTN",
+    "ATP2B3",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-igrecv",
+    "finding:par-pmwt"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Calcium versus inhibition",
+  "finding": "Np55 and Np65 each shortened dendritic calcium recovery relative to separate controls. Only Np65 prevented loss of evoked inhibition in a different study.",
+  "limits": "Separate preparations and controls preclude a direct ranking or WWOX rescue inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-42387534",
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "pmid": "42387534",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}
