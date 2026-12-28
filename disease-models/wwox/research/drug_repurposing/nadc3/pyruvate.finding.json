@@ -1,0 +1,33 @@
+{
+  "id": "nadc3-pyruvate",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 43,
+  "topics": [
+    "PCX",
+    "SLC13A3",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nadc3-reserve",
+    "finding:nadc3-odd",
+    "finding:nadc3-decision",
+    "compound:sodium_pyruvate",
+    "finding:gsh-membrane-decision"
+  ],
+  "context": "Transfer from cerebellar culture and public WWOX RNA.",
+  "endpoint": "Carbon without NaDC3 restoration",
+  "finding": "Test pyruvate carboxylation against matched glucose background while checking ion recovery and neural performance.",
+  "limits": "Uptake, peroxide chemistry and redox can confound. No WWOX rescue shown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "pmid11746400"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "nadc3-composition",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 31,
+  "topics": [
+    "NAT8L",
+    "ASPA",
+    "Myelin"
+  ],
+  "related": [
+    "finding:nadc3-balance",
+    "finding:nadc3-oligo",
+    "finding:nadc3-sensitivity",
+    "finding:nadc3-decision",
+    "finding:gsh-membrane-compartment"
+  ],
+  "context": "P17 mouse neuronal Wwox deletion, cortex and hippocampus.",
+  "endpoint": "Lineage sensitivity",
+  "finding": "Normalizing to neuronal and late myelin markers gives relative balances 0.704 and 0.973. Neither remains below one on every library omission.",
+  "limits": "Stage adjustment can remove a real tissue shortage. No direct cell counts.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "nadc3-oligo",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 33,
+  "topics": [
+    "ASPA",
+    "Myelin",
+    "NAA"
+  ],
+  "related": [
+    "finding:nadc3-composition",
+    "finding:nadc3-balance",
+    "finding:nadc3-protection",
+    "finding:nadc3-decision"
+  ],
+  "context": "P17 hippocampus, one pool per genotype.",
+  "endpoint": "Late-enriched nuclei",
+  "finding": "Aspa weighted ratio 0.304 after depth and marker matching, 0.306 omitting myelin counts from the denominator.",
+  "limits": "Only 4/12 loss nuclei positive versus 65/87 controls. No independent pool replication or enzyme readout.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

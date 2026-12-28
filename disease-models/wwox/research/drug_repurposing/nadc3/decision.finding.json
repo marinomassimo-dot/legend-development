@@ -1,0 +1,44 @@
+{
+  "id": "nadc3-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 47,
+  "topics": [
+    "SLC13A3",
+    "NAA",
+    "Astrocytes",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:nadc3-transport",
+    "finding:nadc3-protection",
+    "finding:nadc3-balance",
+    "finding:nadc3-composition",
+    "finding:nadc3-oligo",
+    "finding:nadc3-sensitivity",
+    "finding:nadc3-reserve",
+    "finding:nadc3-transfer",
+    "finding:nadc3-pyruvate",
+    "finding:nadc3-odd",
+    "finding:gsh-membrane-decision",
+    "finding:gsh-entry-decision"
+  ],
+  "context": "Proposed WWOX comparison after cortical localization.",
+  "endpoint": "Direction of intervention",
+  "finding": "Separate loss of usable carbon from lower sodium burden at matched activity. Keep direct NaDC3 modulation open.",
+  "limits": "No WWOX measurement of carrier flux, swelling or functional benefit. Regional signals cannot be pooled.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "gse215425-p47t-regions",
+    "pmid38282243",
+    "pmid30635937"
+  ],
+  "show_limits": true
+}

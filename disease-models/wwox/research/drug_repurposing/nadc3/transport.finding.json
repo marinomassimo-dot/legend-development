@@ -1,0 +1,30 @@
+{
+  "id": "nadc3-transport",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 9,
+  "topics": [
+    "SLC13A3",
+    "NAA",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nadc3-protection",
+    "finding:nadc3-decision",
+    "finding:gsh-membrane-carrier",
+    "finding:gsh-membrane-bridge"
+  ],
+  "context": "Heterologous cells and rat cultures outside WWOX.",
+  "endpoint": "Competing loads",
+  "finding": "Less carrier activity may reduce both dicarboxylate supply and sodium entry.",
+  "limits": "Substrate availability, flux and net benefit unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid30635937",
+    "pmid10428079"
+  ],
+  "show_limits": true
+}
