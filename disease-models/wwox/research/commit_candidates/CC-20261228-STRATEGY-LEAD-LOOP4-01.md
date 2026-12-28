@@ -159,3 +159,7 @@ Cycle 149. Test synthesis and recycling alongside inhibitory output. No selectiv
 ### [Cycle 150 · Test the cell definition before interpreting the recovery interval](../protection_activation_recovery/identity150.md)
 
 Cycle 150. Reduce reliance on selective GSR induction. Keep the synthesis comparison open. Disentangle changed cell selection and directly challenge recruitment, enzyme activity and conjugate handling.
+
+### [Cycle 151 · Separate marker selection from the contribution of neighboring cells](../protection_activation_recovery/swap151.md)
+
+Cycle 151. Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis. Resolve the excluded subset, exported substrates and functional target engagement.

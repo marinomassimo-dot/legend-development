@@ -934,3 +934,9 @@ Test synthesis and recycling alongside inhibitory output. No selective mitochond
 [Test the cell definition before interpreting the recovery interval](../protection_activation_recovery/identity150.md) · [Paired review](2026-12-28.53.json)
 
 Reduce reliance on selective GSR induction. Keep the synthesis comparison open.
+
+### Cycle 151 · 2026-12-28 17:32:23 UTC
+
+[Separate marker selection from the contribution of neighboring cells](../protection_activation_recovery/swap151.md) · [Paired review](2026-12-28.54.json)
+
+Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis.

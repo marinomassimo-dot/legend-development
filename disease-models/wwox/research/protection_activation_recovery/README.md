@@ -149,3 +149,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Loop 4 second window · Cycles 130–149](loop4_window2.md)
 
 [Cycle 150 · Test the cell definition before interpreting the recovery interval](identity150.md) · Reduce reliance on selective GSR induction. Keep the synthesis comparison open.
+
+[Cycle 151 · Separate marker selection from the contribution of neighboring cells](swap151.md) · Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis.
