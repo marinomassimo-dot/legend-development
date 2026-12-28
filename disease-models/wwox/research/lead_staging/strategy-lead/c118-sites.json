@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "A common cue may initiate a response with locally varying persistence",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 118 · targeted evidence. PMID 28509666 Figure 6 supplement 5 and PMID 34634460 Figure 2.",
+ "causal_statement": "A widespread initial response may be followed by different local recovery times.",
+ "falsifier": "Reduce priority if matched windows and controlled input eliminate the difference. Disrupting the connection should reduce distant effects if cortical propagation is required.",
+ "transfer_limit": "Noise and common drive remain viable. No human WWOX inference.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/spread.md) · RP-082"
+ ]
+}

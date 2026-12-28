@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 118 · 2026-12-28 13:40:24 UTC
+
+[Shared activation can give way to local recovery](../../protection_activation_recovery/spread.md) · [Paired review](2026-12-28.21.json)
+
+Glutamine plus creatine remains on hold. No evidence that the high experimental bath concentration occurs in the relevant extracellular space. No new exposure penalty.
+
 ### Cycle 117 · 2026-12-28 13:34:41 UTC
 
 [The larger voltage change did not identify the larger spike response](../../protection_activation_recovery/two_clock.md) · [Paired review](2026-12-28.20.json)

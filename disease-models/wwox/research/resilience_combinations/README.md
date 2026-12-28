@@ -736,3 +736,9 @@ Add a discrimination control. The SST contrast survives denominator checks but l
 [The larger voltage change did not identify the larger spike response](../protection_activation_recovery/two_clock.md) · [Paired review](2026-12-28.20.json)
 
 Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional.
+
+### Cycle 118 · 2026-12-28 13:40:24 UTC
+
+[Shared activation can give way to local recovery](../protection_activation_recovery/spread.md) · [Paired review](2026-12-28.21.json)
+
+Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery.

@@ -79,3 +79,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 116 · Late responses can rise when adaptation weakens](sst.md) · Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations.
 
 [Cycle 117 · The larger voltage change did not identify the larger spike response](two_clock.md) · Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional.
+
+[Cycle 118 · Shared activation can give way to local recovery](spread.md) · Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery.
