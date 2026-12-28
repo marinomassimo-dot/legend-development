@@ -898,3 +898,9 @@ Remove the generalized Rgs7bp premise. Test actual input, signal decay and absol
 [Categorical guide audit and direct Wwox evidence for pathway dependence](../protection_activation_recovery/identity_check.md) · [Paired review](2026-12-28.47.json)
 
 Retain afferent-specific recruitment and distinguish structural preservation from sustained functional gain.
+
+### Cycle 145 · 2026-12-28 16:30:50 UTC
+
+[Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](../protection_activation_recovery/severity.md) · [Paired review](2026-12-28.48.json)
+
+Keep the moderate-or-severe structural comparison. Weaken transfer across injury thresholds and require a functional increment.

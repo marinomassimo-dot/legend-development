@@ -1,0 +1,27 @@
+{
+  "id": "par-sevwt",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "severity.md",
+  "line": 13,
+  "topics": [
+    "NAM",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-sevcat"
+  ],
+  "context": "WWOX state transitions · cycle 145 · public evidence only",
+  "endpoint": "Threshold dependence",
+  "finding": "The weighted comparison crosses zero at about one quarter weight for moderate damage.",
+  "limits": "Graphical sensitivity, no sampling inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.48",
+  "evidence_sets": [
+    "pmid-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177",
+  "source_blob": "e913da484a9eb13cc9ff81f77ad9cfe3ff842309",
+  "portfolio": "RP-082"
+}

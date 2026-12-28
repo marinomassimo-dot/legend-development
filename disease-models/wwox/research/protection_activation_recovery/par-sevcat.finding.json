@@ -1,0 +1,27 @@
+{
+  "id": "par-sevcat",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "severity.md",
+  "line": 11,
+  "topics": [
+    "NAM",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-sevbar"
+  ],
+  "context": "WWOX state transitions · cycle 145 · public evidence only",
+  "endpoint": "Graphical sensitivity",
+  "finding": "Severe damage reads approximately 26 percent for NAM and 30 for the pair.",
+  "limits": "Post hoc reading without severe-only test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.48",
+  "evidence_sets": [
+    "pmid-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177",
+  "source_blob": "e913da484a9eb13cc9ff81f77ad9cfe3ff842309",
+  "portfolio": "RP-082"
+}

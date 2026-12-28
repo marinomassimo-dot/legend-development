@@ -1,0 +1,28 @@
+{
+  "id": "par-sevdel",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "severity.md",
+  "line": 27,
+  "topics": [
+    "NAM",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-sevper"
+  ],
+  "context": "WWOX state transitions · cycle 145 · public evidence only",
+  "endpoint": "Adult clinical comparison",
+  "finding": "No factorial component contrast or paired pediatric brain concentration.",
+  "limits": "One adult trial with a secondary analysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.48",
+  "evidence_sets": [
+    "pmid-34792559",
+    "pmid-42517851"
+  ],
+  "show_limits": true,
+  "pmid": "34792559",
+  "source_blob": "e913da484a9eb13cc9ff81f77ad9cfe3ff842309",
+  "portfolio": "RP-082"
+}

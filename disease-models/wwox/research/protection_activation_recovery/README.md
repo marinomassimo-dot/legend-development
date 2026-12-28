@@ -135,3 +135,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 143 · No common Rgs7bp decrease in the postnatal mosaic comparison](position.md) · Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission.
 
 [Cycle 144 · Categorical guide audit and direct Wwox evidence for pathway dependence](identity_check.md) · Retain afferent-specific recruitment and distinguish structural preservation from sustained functional gain.
+
+[Cycle 145 · Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](severity.md) · Keep the moderate-or-severe structural comparison. Weaken transfer across injury thresholds and require a functional increment.

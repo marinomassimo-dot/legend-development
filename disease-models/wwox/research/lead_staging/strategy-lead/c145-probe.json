@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Useful adaptation could require response attenuation plus normal return",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 145 · targeted evidence. PMID 32605122.",
+ "causal_statement": "Reduced response to a familiar input might spare recruitment for changed input.",
+ "falsifier": "Track absolute amplitude and timing on a changed probe then the original input. Failure on both despite preserved baseline challenges adaptive attenuation.",
+ "transfer_limit": "Retinal physiology and a single component.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/severity.md) · RP-082"
+ ]
+}
