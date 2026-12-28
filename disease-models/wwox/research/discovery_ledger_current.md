@@ -6203,3 +6203,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The mouse expression contrasts do not measure transport. Donor retention and recipient failure can coexist.
 - [Comparison and replay](protection_activation_recovery/profiles177.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-260 — Does transporter competition offset a precursor gain?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 178 · targeted results. PMID 37812701 and PMID 42756628. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c178-substrate.json`.
+- **Causal statement:** A gain in glutamine availability could coexist with reduced serine access in a susceptible developing network.
+- **Falsifying experiment / counter:** If both serine pools and entry remain stable at exposures increasing local glutamine, deprioritize this competition explanation.
+- **Transfer limit to WWOX:** High acute mouse exposure. WWOX transcript changes do not quantify substrate competition.
+- [Comparison and replay](protection_activation_recovery/transfer178.md) · RP-082
+- **Not medical advice.**
