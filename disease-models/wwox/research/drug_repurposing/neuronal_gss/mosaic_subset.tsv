@@ -1,0 +1,13 @@
+region	neurons	matching	gene	control	litters	mice	targeted	targetUMI	CPM_t	CPM_c	ratio_mouse	ratio_pooled	resamples	resample_025	resample_975	omit_min	omit_max
+HIP	Glut	subclass	Wwox	Non_target	8	38	105	44	20.496	35.465	0.5779	0.8482	5000	0.2758	0.887	0.4722	0.631
+HIP	Glut	subclass	Wwox	Safe_target	8	38	105	44	20.496	34.415	0.5956	0.9398	5000	0.2714	0.995	0.4815	0.7128
+HIP	Glut	subclass	Slc1a1	Non_target	8	38	105	292	230.803	196.354	1.1754	1.0466	5000	0.8461	1.4996	1.0008	1.2394
+HIP	Glut	subclass	Slc1a1	Safe_target	8	38	105	292	230.803	207.008	1.1149	0.9872	5000	0.8063	1.4173	0.942	1.1713
+HIP	Glut	subclass	Gss	Non_target	8	38	105	35	26.554	28.402	0.935	0.9579	5000	0.5537	1.5412	0.8068	1.1149
+HIP	Glut	subclass	Gss	Safe_target	8	38	105	35	26.554	28.221	0.9409	0.813	5000	0.5709	1.5553	0.7891	1.0813
+Isocortex	Glut	subclass	Wwox	Non_target	8	68	412	303	41.845	53.589	0.7809	0.8965	5000	0.6898	0.8777	0.7516	0.8039
+Isocortex	Glut	subclass	Wwox	Safe_target	8	68	412	303	41.845	47.113	0.8882	0.9566	5000	0.7751	1.0037	0.8548	0.9197
+Isocortex	Glut	subclass	Slc1a1	Non_target	8	68	412	1196	174.708	168.734	1.0354	0.9978	5000	0.9256	1.1437	0.996	1.0683
+Isocortex	Glut	subclass	Slc1a1	Safe_target	8	68	412	1196	174.708	169.523	1.0306	0.9907	5000	0.9099	1.1502	0.9876	1.0805
+Isocortex	Glut	subclass	Gss	Non_target	8	68	412	92	15.918	14.38	1.107	0.9363	5000	0.7269	1.5672	0.9162	1.1852
+Isocortex	Glut	subclass	Gss	Safe_target	8	68	412	92	15.918	14.791	1.0762	0.9398	5000	0.6953	1.5085	0.903	1.1644

@@ -1,0 +1,27 @@
+{
+  "id": "neuronal-gss-location",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 44,
+  "topics": [
+    "GGT1",
+    "ANPEP",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-cleavage",
+    "finding:neuronal-gss-entry"
+  ],
+  "context": "P17 hippocampal pools in neuronal Wwox deletion.",
+  "endpoint": "Vascular contribution to sparse reads",
+  "finding": "Vascular-enriched gates contain 3/8 and 7/16 Ggt1 UMIs and 3/7 and 8/16 Anpep UMIs.",
+  "limits": "Mixed nuclei remain possible. No localization of an enzyme deficit.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

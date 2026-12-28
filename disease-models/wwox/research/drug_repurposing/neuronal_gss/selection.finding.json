@@ -1,0 +1,27 @@
+{
+  "id": "neuronal-gss-selection",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 32,
+  "topics": [
+    "GSS",
+    "ATP",
+    "Glycolysis"
+  ],
+  "related": [
+    "finding:neuronal-gss-state",
+    "finding:neuronal-gss-atp"
+  ],
+  "context": "P17 excitatory-enriched mouse hippocampal nuclei.",
+  "endpoint": "Glycolytic RNA selection control",
+  "finding": "Adding glycolytic matching shifts Gss from 0.394 to 0.603. Restriction alone already gives 0.536.",
+  "limits": "One pool per arm. Weight permutations within the pools do not measure ATP or establish mediation.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

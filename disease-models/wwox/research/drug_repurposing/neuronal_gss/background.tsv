@@ -1,0 +1,9 @@
+group	method	transcripts	genes	equal_or_lower	all_loss_zero
+Syn	unrestricted	2758	1840	82	78
+Syn	positive_controls	2627	1791	48	44
+progenitor	unrestricted	2808	1894	983	69
+progenitor	positive_controls	2759	1879	962	59
+global	unrestricted	1222	993	180	180
+global	positive_controls	680	625	14	14
+cortex	unrestricted	2546	2030	1355	9
+cortex	positive_controls	2471	2001	1323	2

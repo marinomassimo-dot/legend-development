@@ -1,0 +1,29 @@
+{
+  "id": "neuronal-gss-bulk",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 22,
+  "topics": [
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-product",
+    "finding:neuronal-gss-resolution",
+    "finding:neuronal-gss-state",
+    "finding:gsr-coding"
+  ],
+  "context": "P17 neuronal, progenitor lineage and global loss in mouse hippocampus, neuronal loss in cortex.",
+  "endpoint": "Complete coding Gss transcript sum",
+  "finding": "Arithmetic mean ratios 0.339, 0.434, 0.591 and 0.793 remained below one after every single library omission.",
+  "limits": "Same study family. Whole tissue composition and assignment uncertainty. Selective depletion of Gss-201 was inconsistent.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

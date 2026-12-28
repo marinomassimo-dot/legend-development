@@ -1,0 +1,28 @@
+{
+  "id": "neuronal-gss-resolution",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 24,
+  "topics": [
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-bulk",
+    "finding:neuronal-gss-product"
+  ],
+  "context": "Ensembl 92, nominal 75-base reads in mouse Gss.",
+  "endpoint": "Within-gene coordinate specificity",
+  "finding": "Only 91/1889 Gss-201 and 21/1650 Gss-203 possible windows distinguish their model across nine transcripts.",
+  "limits": "Theoretical windows only. No raw read mapping or transcript-specific protein measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "ensembl-mouse-92"
+  ],
+  "show_limits": true
+}

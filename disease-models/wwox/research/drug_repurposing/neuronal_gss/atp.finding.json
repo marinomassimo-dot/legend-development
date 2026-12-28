@@ -1,0 +1,31 @@
+{
+  "id": "neuronal-gss-atp",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 34,
+  "topics": [
+    "GSS",
+    "ATP",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-selection",
+    "finding:neuronal-gss-decision",
+    "finding:gsr-budget",
+    "compound:creatine"
+  ],
+  "context": "Illustrative ATP dependence with human enzyme and separate presynaptic measurements.",
+  "endpoint": "ATP substrate sensitivity",
+  "finding": "At fixed capacity, 1.4 to 0.7 mM ATP retains 98.3–99.2% of the modeled rate under two published apparent affinities.",
+  "limits": "No WWOX ATP measurement. Compartment, other substrates and upstream energy use could change the response.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmc3065366",
+    "pmid-21771585",
+    "pmc3955179"
+  ],
+  "show_limits": true
+}

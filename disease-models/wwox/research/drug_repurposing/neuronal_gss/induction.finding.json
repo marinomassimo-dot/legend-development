@@ -1,0 +1,30 @@
+{
+  "id": "neuronal-gss-induction",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 50,
+  "topics": [
+    "GSS",
+    "NRF2",
+    "GPX1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-decision",
+    "finding:gsr-bypass",
+    "compound:gamma_glutamylcysteine",
+    "compound:acetylcysteine"
+  ],
+  "context": "Rat ischemia and PC12 reoxygenation outside WWOX.",
+  "endpoint": "GSS RNA and protein",
+  "finding": "Cortical GSS was better preserved with γ-GC. PC12 cells showed higher GSS expression at 3.5 mM.",
+  "limits": "Possible survival effects. No WWOX exposure evidence, direct superiority over NAC or proof of enzyme recovery.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmc9495808"
+  ],
+  "show_limits": true
+}
