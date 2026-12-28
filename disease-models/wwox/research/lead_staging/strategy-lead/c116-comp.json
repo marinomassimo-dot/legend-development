@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Rapid compensation may uncouple AMPA inhibition from the energetic cost of excitation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 116 · targeted evidence. PMID 36070750 Figure 2 and PMID 34634460 Figure 3.",
+ "causal_statement": "A presynaptic response to acute AMPA antagonism could preserve NMDA-dependent demand in part.",
+ "falsifier": "Reject this transfer if absolute NMDA charge and total cost both decline at equal input and maintained useful output.",
+ "transfer_limit": "A larger ratio alone cannot show increased work. No direct WWOX drug result.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/sst.md) · RP-082"
+ ]
+}

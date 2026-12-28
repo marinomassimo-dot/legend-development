@@ -1,0 +1,29 @@
+{
+  "id": "par-tpanel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sst.md",
+  "line": 9,
+  "topics": [
+    "SST",
+    "GRIA4",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-asst",
+    "finding:par-tshuf"
+  ],
+  "context": "WWOX state transitions · cycle 116 · public evidence only",
+  "endpoint": "Subunit ratios in cortical SST",
+  "finding": "Guide versus combined controls 1.261 in SST and 1.012 in PV for Gria4 relative to the other subunits.",
+  "limits": "No interaction tested. Same 33 SST guide profiles as the exploratory finding.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.19",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "70de27afde5f5710b276f55f94c4e40f63a4be7a",
+  "portfolio": "RP-082"
+}

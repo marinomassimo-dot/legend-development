@@ -1,0 +1,28 @@
+{
+  "id": "par-tguide",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sst.md",
+  "line": 13,
+  "topics": [
+    "SST",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-asst",
+    "finding:par-tpanel"
+  ],
+  "context": "WWOX state transitions · cycle 116 · public evidence only",
+  "endpoint": "Guide amount sensitivity",
+  "finding": "The relative change persisted after guide-count matching. Sequence identity unavailable in this panel.",
+  "limits": "Read depth is not an edit dose.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.19",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "70de27afde5f5710b276f55f94c4e40f63a4be7a",
+  "portfolio": "RP-082"
+}
