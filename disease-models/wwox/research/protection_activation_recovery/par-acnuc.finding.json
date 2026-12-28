@@ -1,0 +1,26 @@
+{
+  "id": "par-acnuc",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "activity.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "NPTX2"
+  ],
+  "related": [
+    "finding:par-vpnuc"
+  ],
+  "context": "WWOX state transitions · cycle 136 · public evidence only",
+  "endpoint": "Common support",
+  "finding": "1185 control and 1084 loss profiles contribute to a common weight of 790.",
+  "limits": "Not biological replicates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.39",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "655bcb1018fde90011e05790d945b0a4c50e94e8",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-acmat",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "activity.md",
+  "line": 17,
+  "topics": [
+    "SLC12A5",
+    "CALB1"
+  ],
+  "related": [
+    "finding:par-accl",
+    "finding:par-acact"
+  ],
+  "context": "WWOX state transitions · cycle 136 · public evidence only",
+  "endpoint": "Marker strata",
+  "finding": "No isolated decrease in the Calb1-detected sensitivity group.",
+  "limits": "Very sparse Arc and incomplete maturity assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.39",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "655bcb1018fde90011e05790d945b0a4c50e94e8",
+  "portfolio": "RP-082"
+}

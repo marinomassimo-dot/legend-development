@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Opposing Nptx2 and Arc population shifts may involve different cells",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 136 · targeted evidence. GSE158684 P17 hippocampal state-adjusted contrasts.",
+ "causal_statement": "Separate cell populations could change differentially with activity history.",
+ "falsifier": "Check co-detection above shared depth and cell-class expectations within each group.",
+ "transfer_limit": "Sparse nuclear profiles and one pool per genotype.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/activity.md) · RP-082"
+ ]
+}

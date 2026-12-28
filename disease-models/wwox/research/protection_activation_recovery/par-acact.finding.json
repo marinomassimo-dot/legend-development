@@ -1,0 +1,27 @@
+{
+  "id": "par-acact",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "activity.md",
+  "line": 11,
+  "topics": [
+    "NPTX2",
+    "ARC"
+  ],
+  "related": [
+    "finding:par-acnuc",
+    "finding:par-pttime"
+  ],
+  "context": "WWOX state transitions · cycle 136 · public evidence only",
+  "endpoint": "Excitatory contrast",
+  "finding": "State-matched Nptx2 relative to Arc reaches 6.323.",
+  "limits": "Ratio of means and sparse detection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.39",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "655bcb1018fde90011e05790d945b0a4c50e94e8",
+  "portfolio": "RP-082"
+}

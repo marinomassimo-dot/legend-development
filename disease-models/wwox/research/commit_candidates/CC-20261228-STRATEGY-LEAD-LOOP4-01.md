@@ -99,3 +99,7 @@ Cycle 134. Separate synaptic deposition from transcription and identify the GABA
 ### [Cycle 135 · A shared activity contrast and a conditional chloride signal across models](../protection_activation_recovery/pairtime.md)
 
 Cycle 135. Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation. Resolve P17 cell composition and kinetics of extracellular persistence separately from gene-level induction.
+
+### [Cycle 136 · The activity ratio survives cell matching while the chloride contrast separates](../protection_activation_recovery/activity.md)
+
+Cycle 136. Drop the broad excitatory transcription premise. Keep stress-dependent functional tests of chloride transport. Resolve co-detection, subpopulation support and timed synaptic changes alongside native potassium and chloride measurements.

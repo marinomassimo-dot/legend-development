@@ -1,0 +1,29 @@
+{
+  "id": "par-acdec",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "activity.md",
+  "line": 5,
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:par-acact",
+    "finding:par-accl",
+    "finding:par-ptdec"
+  ],
+  "context": "WWOX state transitions · cycle 136 · public evidence only",
+  "endpoint": "Separate signals",
+  "finding": "The activity contrast persists while the chloride transcript deficit does not transfer.",
+  "limits": "One pooled preparation per genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.39",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "655bcb1018fde90011e05790d945b0a4c50e94e8",
+  "portfolio": "RP-082"
+}

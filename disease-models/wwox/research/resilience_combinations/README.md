@@ -844,3 +844,9 @@ Separate synaptic deposition from transcription and identify the GABA recipient 
 [A shared activity contrast and a conditional chloride signal across models](../protection_activation_recovery/pairtime.md) · [Paired review](2026-12-28.38.json)
 
 Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation.
+
+### Cycle 136 · 2026-12-28 15:41:37 UTC
+
+[The activity ratio survives cell matching while the chloride contrast separates](../protection_activation_recovery/activity.md) · [Paired review](2026-12-28.39.json)
+
+Drop the broad excitatory transcription premise. Keep stress-dependent functional tests of chloride transport.
