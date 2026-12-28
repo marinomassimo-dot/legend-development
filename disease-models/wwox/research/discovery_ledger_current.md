@@ -5620,3 +5620,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Macrophage and plasma precedents.
 - [Scientific comparison and replay](protection_activation_recovery/identity150.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-132 — Glial support may spare the glutathione pool despite reduced neuronal capacity
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 151 · targeted evidence. PMID 19150461 Table 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c151-swapa.json`.
+- **Causal statement:** Precursor transfer could raise glutathione despite partial enzyme limitation.
+- **Falsifying experiment / counter:** Compare isotope incorporation with cell-selective support. Persistence without glial input weakens necessity.
+- **Transfer limit to WWOX:** Distinct disease model.
+- [Scientific comparison and replay](protection_activation_recovery/swap151.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-231 — An inhibitory subset may account for a recycling contrast
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 151 · targeted evidence. PMID 42039528 and swap151.tsv. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c151-swapg.json`.
+- **Causal statement:** Including non-fast profiles may elevate the guide-associated contrast.
+- **Falsifying experiment / counter:** Decompose guide and control counts at fixed weights. Diffuse contribution weakens this account.
+- **Transfer limit to WWOX:** Matching and detection remain coupled.
+- [Scientific comparison and replay](protection_activation_recovery/swap151.md) · RP-082
+- **Not medical advice.**
