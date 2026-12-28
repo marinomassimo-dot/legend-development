@@ -5048,3 +5048,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The direction of the mean shift remains partially identified.
 - [Scientific comparison and replay](protection_activation_recovery/sparse.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-204 — Baseline extracellular ascorbate may limit additional channel effects
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 125 · targeted evidence. PMID 18003836 Figures 1 and 2 with sensitivity calculations. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c125-margin.json`.
+- **Causal statement:** A large bath response from a depleted baseline could coexist with little remaining effect at a physiological baseline.
+- **Falsifying experiment / counter:** Reject if a measured small increment at a physiological baseline strongly changes reticular current and output.
+- **Transfer limit to WWOX:** Only two non-reticular fitted curves, no direct local concentration response.
+- [Scientific comparison and replay](protection_activation_recovery/headroom.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-107 — Higher T-current after antioxidant rescue can coexist with little change in a state threshold
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 125 · targeted evidence. PMID 35079122 Figure 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c125-switchgain.json`.
+- **Causal statement:** Parallel potassium conductance or voltage history might offset a change in calcium entry.
+- **Falsifying experiment / counter:** Weaken if matching starting voltage restores a monotonic relation between native current and transition threshold.
+- **Transfer limit to WWOX:** A developmental oxidative challenge, not WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/headroom.md) · RP-082
+- **Not medical advice.**
