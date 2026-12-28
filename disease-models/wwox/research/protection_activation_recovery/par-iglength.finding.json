@@ -1,0 +1,26 @@
+{
+  "id": "par-iglength",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 26,
+  "topics": [
+    "NPTN",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-igboth"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Sensitivity to transcript length",
+  "finding": "Among 70 other cortical genes with substantially shorter inclusion transcripts the median difference was −1.21 points. Fifteen fell by at least 6.5 points.",
+  "limits": "Length stratification cannot exclude technical bias at a particular locus.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-igcell",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ig1.md",
+  "line": 42,
+  "topics": [
+    "NPTN",
+    "WWOX",
+    "GAD1",
+    "SLC17A7"
+  ],
+  "related": [
+    "finding:par-mix",
+    "finding:par-igbaylor",
+    "finding:par-igcross"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Cell class confounding and the receiving neuron",
+  "finding": "Ig1 inclusion in the cortical reference favors glutamatergic cells. Compare receiving excitatory neurons and inhibitory sources separately.",
+  "limits": "Marker ratios in tissue cannot quantify class-specific exon usage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "pmid-33674385",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "pmid": "33674385",
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

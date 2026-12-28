@@ -1,0 +1,29 @@
+{
+  "id": "par-igpaths",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 11,
+  "topics": [
+    "NPTN",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-splice",
+    "finding:par-igboth"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Resolved cassette exon paths",
+  "finding": "GRCm38 release 92 matched 1,527 named developmental events with both inclusion and skipping paths. Nptn exon 2 and Gabrg2 exon 9 were resolved.",
+  "limits": "Transcript estimates can depend on other exons and RNA ends. The reference does not measure splice events in a WWOX cell.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}
