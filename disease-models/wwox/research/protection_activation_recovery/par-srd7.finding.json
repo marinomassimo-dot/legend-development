@@ -1,0 +1,27 @@
+{
+  "id": "par-srd7",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "split167.md",
+  "line": 15,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-src7"
+  ],
+  "context": "WWOX state transitions · cycle 167 · public evidence only",
+  "endpoint": "Direction of transfer",
+  "finding": "A site-sensitive signal cannot identify reverse flow alone.",
+  "limits": "Muscle comparator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.70",
+  "evidence_sets": [
+    "pmid-36862427"
+  ],
+  "show_limits": true,
+  "pmid": "36862427",
+  "source_blob": "ac9298c0dae086a3027653dcc01e668dfec5fe50",
+  "portfolio": "RP-082"
+}

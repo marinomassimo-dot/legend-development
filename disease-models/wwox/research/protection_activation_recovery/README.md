@@ -181,3 +181,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 165 · Test cytosolic rescue before adding a third substrate](shuttle165.md) · Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone.
 
 [Cycle 166 · The alternative shuttle may matter when other routes fail](shared166.md) · Measure demand before attributing an antioxidant gain to the pair. Withdraw the premise of consistently low Pvalb LDH balance.
+
+[Cycle 167 · A regional signal fails transfer and a recovery bath hides a combination](split167.md) · Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of residual oxidation at matched demand.

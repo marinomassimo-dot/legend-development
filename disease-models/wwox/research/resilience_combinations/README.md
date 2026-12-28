@@ -1030,3 +1030,9 @@ Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationa
 [The alternative shuttle may matter when other routes fail](../protection_activation_recovery/shared166.md) · [Paired review](2026-12-28.69.json)
 
 Measure demand before attributing an antioxidant gain to the pair. Withdraw the premise of consistently low Pvalb LDH balance.
+
+### Cycle 167 · 2026-12-28 20:25:40 UTC
+
+[A regional signal fails transfer and a recovery bath hides a combination](../protection_activation_recovery/split167.md) · [Paired review](2026-12-28.70.json)
+
+Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of residual oxidation at matched demand.

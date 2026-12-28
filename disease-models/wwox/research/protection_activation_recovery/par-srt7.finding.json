@@ -1,0 +1,28 @@
+{
+  "id": "par-srt7",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "split167.md",
+  "line": 11,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-dmq"
+  ],
+  "context": "WWOX state transitions · cycle 167 · public evidence only",
+  "endpoint": "After activity",
+  "finding": "A delayed redox signal may include persistent calcium signaling.",
+  "limits": "Different sensors and models.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.70",
+  "evidence_sets": [
+    "pmid-20836702",
+    "pmid-31186069"
+  ],
+  "show_limits": true,
+  "pmid": "20836702",
+  "source_blob": "ac9298c0dae086a3027653dcc01e668dfec5fe50",
+  "portfolio": "RP-082"
+}
