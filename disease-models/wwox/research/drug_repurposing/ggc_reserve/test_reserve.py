@@ -76,4 +76,4 @@ class Reserve(unittest.TestCase):
         self.assertAlmostEqual(float(one('thiols',group='mouse_brain')['GC_to_GSH_pct']),100*.26/24.2,5)
 
 if __name__=='__main__':
-    unittest.main()
+    unittest.main(verbosity=2)
