@@ -1,0 +1,31 @@
+{
+  "id": "gsh-entry-constraint",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "489b4fd96703e1adf51110fd0a44671cc5d012c5",
+  "line": 33,
+  "topics": [
+    "Glutathione",
+    "GSS",
+    "GCLC"
+  ],
+  "related": [
+    "finding:gsh-entry-neuron",
+    "finding:gsh-entry-vesicle",
+    "finding:gsh-entry-mix",
+    "finding:gsh-entry-organoid",
+    "finding:neuronal-gss-product",
+    "finding:gsh-entry-decision"
+  ],
+  "context": "P17 mouse hippocampus after neuronal Wwox deletion, one pool per arm.",
+  "endpoint": "Excitatory-enriched Gss",
+  "finding": "Matched Gss RNA ratio 0.394 rises to 0.601 with Ttr balance and 0.848 with wider exclusions.",
+  "limits": "Severe selection in sensitivity arms. No catalytic activity or flux.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

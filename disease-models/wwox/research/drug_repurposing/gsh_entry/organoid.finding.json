@@ -1,0 +1,29 @@
+{
+  "id": "gsh-entry-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "489b4fd96703e1adf51110fd0a44671cc5d012c5",
+  "line": 39,
+  "topics": [
+    "Glutathione",
+    "GSS",
+    "GCLC"
+  ],
+  "related": [
+    "finding:gsh-entry-astro",
+    "finding:gsh-entry-constraint",
+    "finding:ggc-reserve-product",
+    "finding:gsh-entry-decision"
+  ],
+  "context": "Week 15 cerebral organoids, two WT and four KO libraries.",
+  "endpoint": "Human bulk countercheck",
+  "finding": "GSS 1.126 and SLC15A2 0.988 by arithmetic mean CPM ratios.",
+  "limits": "Single background, mixed tissue, no uptake or selective neuronal resolution.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}

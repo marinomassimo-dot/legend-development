@@ -1,0 +1,30 @@
+{
+  "id": "gsh-entry-astro",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "489b4fd96703e1adf51110fd0a44671cc5d012c5",
+  "line": 35,
+  "topics": [
+    "Astrocytes",
+    "SLC15A2",
+    "GSS"
+  ],
+  "related": [
+    "finding:gsh-entry-glia",
+    "finding:gsh-entry-fragments",
+    "finding:gsh-entry-mix",
+    "finding:gsh-entry-organoid",
+    "finding:gsh-entry-decision"
+  ],
+  "context": "P17 mouse hippocampus after neuronal Wwox deletion, one pool per arm.",
+  "endpoint": "Astrocyte fragment use markers",
+  "finding": "Slc15a2 2.00 and Gclc 1.88 relative to control with only 8 and 10 Gss UMIs.",
+  "limits": "Neighbor glia. Strong gate sensitivity. No intact GSH transport inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,55 @@
+# Intranasal reduced glutathione and the fate of extracellular GSH in WWOX loss
+
+LEGEND SCI_CODEX · 28 December 2026 · secondary public analysis. Entry point [Atlas finding ggc-reserve-decision](../ggc_reserve/README.md) at f4e3e92b8fd6da714fd652498d132ea7cfe8e2eb. Its requirement for new neuronal GSH and repeat function survives. The [GGT1 and ANPEP localization check](../neuronal_gss/README.md) and [astrocyte selection study](../astro_peptide/README.md) use the same mouse pools. Here we challenge a proposed bypass of glutathione synthetase (GSS). Targeted source checks only. Research interpretation, no change to rankings.
+
+**Question.** Could extracellular native reduced glutathione reach the neuronal cytosol intact? Nasal delivery, tissue signal, uptake into a vesicle, escape into cytosol and subsequent entry into mitochondria are distinct events. Import, breakdown, extracellular thiol chemistry and slower use of existing GSH could coexist. None of the WWOX datasets below measures exposure, GSH transport, enzyme activity or the proportion imported intact.
+
+## Transfer evidence, outside WWOX
+
+**Nasal signal.** [Mischley et al., Table 2 and Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5516583/) observed rising regional GSH/creatine after intranasal delivery in adults with Parkinson disease. Compare 0.0170 at baseline (15, six values imputed) with 0.0385 at 32 minutes (15) and 0.0457 at 44.7 minutes (nine). At 32 minutes the ratio of group means is 2.26. The last scan has a different denominator. This uncontrolled regional spectroscopy measurement covers a 4 × 4 × 5 cm volume centered on the left dorsal putamen. No molecular provenance, cell identity, persistence, pediatric or WWOX inference follows.
+
+**Astrocytes.** [Kannan et al., abstract](https://pubmed.ncbi.nlm.nih.gov/10678765/) describe partially sodium-dependent GSH uptake and efflux in fetal human and neonatal rat astrocytes. The luminal uptake numbers and acivicin data in the abstract concern endothelial cells. This supports a candidate entry route while leaving intact cytosolic delivery in WWOX unresolved. [Mrp1 deletion](https://pubmed.ncbi.nlm.nih.gov/16539673/) reduces astrocyte GSH export. [SLC25A39](https://pubmed.ncbi.nlm.nih.gov/34707288/) mediates mitochondrial import. Neither measurement establishes import across the cell surface.
+
+**Neurons.** [Iantomasi et al., abstract](https://pubmed.ncbi.nlm.nih.gov/10402226/) report saturable uptake in rat cortical synaptosomal membrane vesicles (apparent Km 4.5 ± 0.8 µM). Isolated membranes do not establish net intact uptake into living neurons. [LUHMES cells under proteasome stress, Fig. 4a–b](https://pmc.ncbi.nlm.nih.gov/articles/PMC6261954/) showed increased intracellular GSH after extracellular GSH in a six-hour experiment. Precursor use can explain that result too. Conversely, [embryonic rat mesencephalic cultures, Fig. 1A–C](https://pmc.ncbi.nlm.nih.gov/articles/PMC1839874/) showed no intracellular gain from free reduced GSH over 24 hours despite an ester response. Distinct states, preparations and compounds preclude a pooled effect.
+
+**Vesicles.** [Zeevalk et al., Figs. 2a–c and 3](https://pubmed.ncbi.nlm.nih.gov/20535554/) found that in depleted mixed embryonic rat midbrain cultures liposomal GSH replenished intracellular GSH by four hours. Blocking the first synthetic step with BSO prevented that gain. Endosomal inhibition attenuated repletion with toxicity concerns for PAO. Extracellular GGT inhibition had a smaller effect. Dependence on synthesis in this preparation supports a route through catabolism even after uptake. No proof of the site of each cleavage or extrapolation to a native nasal spray.
+
+**Fragments.** In [isolated rat choroid plexus, Results](https://pubmed.ncbi.nlm.nih.gov/11474785/), CysGly competed for GlySar uptake at the tested concentration while glutathione did not. Competition alone does not measure transport. [Neonatal rat astroglia, abstract](https://pubmed.ncbi.nlm.nih.gov/9648888/) support PEPT2-dependent use of CysGly after deprivation. [Rat neurons](https://pubmed.ncbi.nlm.nih.gov/11746430/) lost CysGly utilization with aminopeptidase N inhibition while cysteine plus glycine still worked. [Astrocyte conditioned medium](https://doi.org/10.1046/j.1471-4159.2000.0741434.x) supports a further route in which extracellular GSH releases cysteine from cystine by exchange. That cysteine could be unlabeled even with labeled GSH. [GTRAP3-18 perturbation](https://pubmed.ncbi.nlm.nih.gov/18799673/) shows why EAAT3 abundance alone cannot identify cysteine uptake.
+
+## WWOX data and competing explanations
+
+**Design.** [Repudi et al., GSE158684](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158684), mouse P17 hippocampus after neuronal Wwox deletion, one pooled library per arm (3,182 control and 2,920 loss nuclei). Glia are neighbors of targeted neurons. [entry.py](entry.py) reclassifies nuclei with ≥500 UMIs. Excitatory and inhibitory enrichment requires ≥2 of three markers without opposite, major astrocyte or oligodendroglial markers. Astrocytes require ≥3 of 11 markers without neuronal, oligodendroglial, vascular including mural, immune or multiple plexus flags. This extra mural exclusion accounts for 159 versus 161 mutant astrocyte nuclei in the earlier broad analysis. Calls are operational, with possible mixtures and ambient RNA.
+
+**Estimates.** [cells.tsv](cells.tsv) reports raw UMIs on common support, detection and ratio of weighted RNA fractions, loss/control. Within shared strata weight each arm mean by the smaller stratum size, sum and divide by similarly weighted depth. Match half-log2 depth bins plus maturation and subgroup detections for neurons or reactive and marker breadth flags for glia (final). Sensitivities remove or balance markers and vary depth. Omission bounds drop one stratum per re-estimation, with undefined ratios marked NA and finite counts shown. No pseudocounts, independent animal contrasts, p-values or claims about flux.
+
+| RNA | Excitatory 313/208 | Excitatory + Ttr balance 148/146 | Astrocyte 181/159 | Astrocyte + Ttr balance 125/116 |
+|---|---:|---:|---:|---:|
+| Slc1a1 | 0.698 | 0.869 | 0.834 | 0.925 |
+| Gclc | 0.713 | 0.662 | 1.879 | 1.676 |
+| Gss | 0.394 | 0.601 | 1.073 | 1.482 |
+| Slc15a2 | 19.667 | 6.956 | 2.000 | 2.136 |
+| Slc7a11 | 2.562 | 1.402 | 0.445 | 0.303 |
+
+**Neuronal constraint.** Gss 49/11 UMIs and Gclc 135/68 suggest vulnerability of both synthesis steps in excitatory-enriched nuclei. After balancing Ttr, Gss has 21/9 UMIs and an omission range 0.462–0.701. With mixed vascular, immune and plexus flags removed (noMix), only 30/70 nuclei and 4/7 Gss UMIs remain, ratio 0.848 (0.593–1.133). Slc1a1 reaches 0.973 when Ttr-positive nuclei are excluded. Arl6ip5, a potential brake, is itself lower (0.811 in final). Do not assign a transporter defect or a GSS activity loss. Inhibitory matching retains just 13/8 nuclei, with Gss 2/0 UMIs and no strict overlap. No PV inference.
+
+**Glial constraint.** Gclc and Slc15a2 are higher in the broad astrocyte comparison despite lower Slc7a11. Gss has only 8/10 UMIs and its omission interval spans unity (0.787–1.635). The signal fits use of fragments if GSS is active. It cannot establish greater throughput, source of cysteine or transfer back to neurons. Excitatory Slc15a2 rests on one control UMI and 17 mutant UMIs. Strict neuronal filtering retains 35/21 nuclei and zero Slc15a2 in either group. No intact GSH transporter is identified by these counts.
+
+**Selection.** [mixture.tsv](mixture.tsv) shows Ttr in 158/181 control and 12/159 mutant astrocyte nuclei and 267/313 versus 21/208 excitatory nuclei. Subtracting Ttr counts from depth barely changes the estimates. Balancing detection retains matched mass 35 of 122 for astrocytes and 66 of 186 for excitatory nuclei. Removing Ttr-positive nuclei leaves 23/104 astrocyte nuclei, Slc15a2 1.263 (0.962–2.951) and zero control Gss UMIs. This drastic selection makes the magnitude fragile. Ttr marks sample asymmetry of unknown origin. Neither exclusion nor conditioning establishes purity.
+
+**Human check.** [GSE156243](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243), WiBR3 whole cerebral organoids at week 15, two WT and four KO libraries after two control QC exclusions. [Arithmetic mean CPM ratios](organoids.tsv) GCLC 1.142, GSS 1.126 (omit one library 1.072–1.162), SLC15A2 0.988, SLC1A1 0.880, GGT1 1.127, ANPEP 2.384 (1.274–3.081), RAB5A 0.850, LAMP1 1.238 and CTNS 0.985. Mixed endolysosomal RNA gives no estimate of vesicle escape. Even high ANPEP could reflect cell composition. The mouse neuronal signal is not reproduced as a general human tissue deficit. [GSS coding support](../ggc_reserve/README.md) remains ambiguous for functional protein.
+
+## Which comparison would move the decision?
+
+**Identifiability.** [Idealized calculation](identifiability.tsv) for four exclusive sources of a unit cytosolic gain with fixed losses and recycling. The rank is 1 for total gain alone, 2 with donor cysteine tracing, 3 with a selective GSS independence contrast, 4 only after adding dependence on extracellular cleavage. External and vesicular rebuilding can produce the same first three signals. This is a best-case bound assuming known label enrichment, no alternative sources, no exchange of labels or rerouting and selective perturbations. Adding redistribution, oxidation or recycling makes identification harder. There is no estimate of the intact fraction here.
+
+**Decision.** Prioritize fragment use and resynthesis for neuronal supply. Keep intact astrocyte entry and a smaller neuronal route open. Compare native GSH against CysGly, free precursors and γ-GC with matched extracellular exposure to the relevant sulfur equivalents in WWOX loss and reference neurons with and without astrocytes. Distinguish origin using complementary residue labels, extracellular cystine tracing and time-resolved cytosolic GSH versus surface, vesicular and GSSG pools. Mixed label combinations reveal rebuilding. Retained labels alone can reflect reassembly or glial transfer. Require recipient-specific independence from verified GSS and GCL suppression with preserved viability, matched donor availability and controls for carryover, recycling and compartment contamination. Independence in a recipient alone cannot prove intact transit from nose to brain. A sustained neuronal gain with preserved second response at equal work would raise priority. An exclusively extracellular or glial rise, or loss of the gain upon synthesis blockade, would lower the neuronal bypass hypothesis. No inference about seizure control.
+
+## Replay
+
+From this directory run with Python 3 and NumPy. Supply the public data root containing the GEO supplementary files under geo/GSE158684 and geo/GSE156243 listed in [inputs.tsv](inputs.tsv). Derived summaries only. Sampling and sensitivity checks reuse the same data. The tracer calculation is a model.
+
+```sh
+python3 -B entry.py /path/to/data
+python3 -B mass_balance.py
+python3 -B test_entry.py
+```
