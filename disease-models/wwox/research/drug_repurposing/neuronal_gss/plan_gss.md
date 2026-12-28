@@ -1,0 +1,7 @@
+# Additional product and state checks
+
+Exploratory follow-up to the known 0.394 nuclear and 0.317 complete coding signals and the earlier transfer plan in PLAN.md. Aggregate TPM and the first few isoform estimates are already known. Avoid claiming prospective validation.
+
+1. Compare a separate maturation panel with the legacy state controls, stratify within early marker strata and assess how much the matched contrast changes when energetic RNA scores are balanced. Use both ATP-consuming and ATP-producing pathways only as transcript controls. Convergence towards 1 would favor composition. A residual signal cannot establish developmental independence.
+2. Before using exact products, require agreement of the GSS protein sequence with mouse P51855, record isoform length, completeness and transcript version. Compare complete, exact and all assignments across all four P17 comparisons. A selective change should survive alternative grouping and exceed the fluctuation in other low-abundance isoforms. Check ties and zeros. No functional inference from missing short-read assignments.
+3. Keep ATP as substrate separate from RNA. Stress-test an ATP-only rate change against published human enzyme and synaptic ATP scales. Demand evidence would require ATP measured in the relevant neurons and preserved work. Compare NAC and gamma-glutamylcysteine accounting for an antioxidant effect independent of GSS.

@@ -1,0 +1,34 @@
+{
+  "id": "neuronal-gss-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 46,
+  "topics": [
+    "SLC1A1",
+    "EAAT3",
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-state",
+    "finding:neuronal-gss-export",
+    "finding:neuronal-gss-cleavage",
+    "finding:astro-peptide-decision",
+    "finding:neuronal-gss-decision"
+  ],
+  "context": "P17 hippocampal tissue and excitatory-enriched nuclei.",
+  "endpoint": "Synthesis relative to entry RNA",
+  "finding": "Gss relative to Slc1a1 is 0.564 in matched excitatory nuclei versus 1.302 in whole hippocampus.",
+  "limits": "Compartment and RNA assay differ. No flux or surface transporter readout.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}

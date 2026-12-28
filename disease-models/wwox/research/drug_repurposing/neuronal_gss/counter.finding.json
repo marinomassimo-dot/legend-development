@@ -1,0 +1,30 @@
+{
+  "id": "neuronal-gss-counter",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 36,
+  "topics": [
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:neuronal-gss-state",
+    "finding:gsr-organoids",
+    "finding:gsr-mosaic",
+    "finding:neuronal-gss-decision"
+  ],
+  "context": "Human organoids, mosaic mouse perturbation and a separate Gss heterozygote model.",
+  "endpoint": "Generalization and reserve",
+  "finding": "Human organoid GSS was 1.121. Postnatal mosaic hippocampal Gss was near reference. Gss heterozygotes retained GSH despite lower activity.",
+  "limits": "Stages and models differ. Basal pools cannot establish reserve under repeated activity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb",
+    "pmid-21802407"
+  ],
+  "show_limits": true
+}

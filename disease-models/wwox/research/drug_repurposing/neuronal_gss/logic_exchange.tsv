@@ -1,0 +1,8 @@
+single_failed_function	astro_source	external_GSH	external_CysGly	external_Cys_and_Gly	neuronal_Cys	neuronal_gammaGC
+donor_synthesis	0	1	1	1	1	1
+export	0	1	1	1	1	1
+GGT	1	1	1	1	1	1
+CysGly_cleavage	1	1	0	1	1	1
+Cys_entry	0	0	0	0	1	1
+GCL	0	0	0	0	0	1
+GSS	0	0	0	0	0	0

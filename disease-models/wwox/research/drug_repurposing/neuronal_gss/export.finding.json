@@ -1,0 +1,31 @@
+{
+  "id": "neuronal-gss-export",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 40,
+  "topics": [
+    "ABCC1",
+    "SLC7A11",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:astro-peptide-signal",
+    "finding:neuronal-gss-cleavage",
+    "finding:neuronal-gss-entry",
+    "compound:acetylcysteine"
+  ],
+  "context": "P17 astrocyte-enriched nuclei with external donor controls.",
+  "endpoint": "Donor supply versus export",
+  "finding": "Slc7a11 0.497 and Abcc1 0.966 after state matching. Joint donor and medium measurements can separate production and release.",
+  "limits": "Abcc1 is sparse and gate dependent. More intracellular GSH need not increase export.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "pmid-16539673",
+    "pmc5580048"
+  ],
+  "show_limits": true
+}

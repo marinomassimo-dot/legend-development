@@ -1,0 +1,29 @@
+{
+  "id": "neuronal-gss-product",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "650f74b6eb4f17ad7bf7d9cf26e441a5faa43f10",
+  "line": 9,
+  "topics": [
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:gsr-coding",
+    "finding:neuronal-gss-bulk",
+    "finding:neuronal-gss-structure"
+  ],
+  "context": "Mouse Gss in Ensembl 92, nine versioned transcripts.",
+  "endpoint": "Reference protein identity",
+  "finding": "Gss-201 matches all 474 residues of P51855. Gss-203 encodes residues 70–474.",
+  "limits": "No observation of translation, protein activity or a neuronal isoform switch.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "ensembl-mouse-92"
+  ],
+  "show_limits": true
+}
