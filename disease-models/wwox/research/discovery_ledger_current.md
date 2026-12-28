@@ -5466,3 +5466,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different synapses and intervention.
 - [Scientific comparison and replay](protection_activation_recovery/position.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-224 — Adaptive attenuation may obscure metabolic preservation during repeated stimulation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 144 · targeted evidence. PMID 33318177 and EP3364973A1. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c144-adapt.json`.
+- **Causal statement:** Recovery could restore a physiological change in amplitude rather than maximize the amplitude itself.
+- **Falsifying experiment / counter:** Compare healthy adaptation curves and absolute response on a new probe. Failure on the new probe argues against adaptive attenuation.
+- **Transfer limit to WWOX:** Retinal function may not generalize to WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/identity_check.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-125 — Higher evoked population spikes could reflect compensatory gain at weaker inputs
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 144 · targeted evidence. PMID 34634460 and 31749686. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c144-evoked.json`.
+- **Causal statement:** Reduced drive could be partly offset by changed intrinsic recruitment.
+- **Falsifying experiment / counter:** Compare identified afferents and direct activation. Preserved afferent strength would weaken the compensation claim.
+- **Transfer limit to WWOX:** The mouse genotypes are different.
+- [Scientific comparison and replay](protection_activation_recovery/identity_check.md) · RP-082
+- **Not medical advice.**
