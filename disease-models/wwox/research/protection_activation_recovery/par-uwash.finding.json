@@ -1,0 +1,30 @@
+{
+  "id": "par-uwash",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "supply.md",
+  "line": 31,
+  "topics": [
+    "Creatine",
+    "NMDA",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-pbound",
+    "finding:par-pcw"
+  ],
+  "context": "WWOX state transitions · cycle 119 · public evidence only",
+  "endpoint": "Persistent demand change",
+  "finding": "Even after washout the NMDA calcium response can remain attenuated.",
+  "limits": "Neither PCr replenishment nor human exposure follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.22",
+  "evidence_sets": [
+    "pmid-22347384",
+    "pmid-26930002"
+  ],
+  "show_limits": true,
+  "pmid": "22347384",
+  "source_blob": "25713dafe7179ec8555c716ca9254f3cad374f11",
+  "portfolio": "RP-082"
+}

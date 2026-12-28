@@ -31,3 +31,7 @@ Cycle 117. Use stimulus precision and absolute late firing. Glutamine plus creat
 ### [Cycle 118 · Shared activation can give way to local recovery](../protection_activation_recovery/spread.md)
 
 Cycle 118. Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery. Compare precursor and reserve markers by cell type and distinguish chloride-dependent efficacy from a presynaptic supply defect.
+
+### [Cycle 119 · Supply, release timing and the chloride gradient](../protection_activation_recovery/supply.md)
+
+Cycle 119. Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA. Challenge the kinase finding and compare the late evoked response at matched input across cortical states.

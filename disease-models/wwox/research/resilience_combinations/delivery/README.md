@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 119 · 2026-12-28 13:48:25 UTC
+
+[Supply, release timing and the chloride gradient](../../protection_activation_recovery/supply.md) · [Paired review](2026-12-28.22.json)
+
+Washout does not prove a reserve mechanism. No verified incremental effect of a chloride and reserve pair. Maintain delivery tiers.
+
 ### Cycle 118 · 2026-12-28 13:40:24 UTC
 
 [Shared activation can give way to local recovery](../../protection_activation_recovery/spread.md) · [Paired review](2026-12-28.21.json)

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Two creatine kinase transcripts could change in different directions across inhibitory populations",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 119 · targeted evidence. PMID 42039528 secondary reanalysis, 98 PV and 33 SST guide profiles.",
+ "causal_statement": "Buffer use and mitochondrial replenishment might have different constraints even with a similar combined transcript amount.",
+ "falsifier": "Reduce the hypothesis if unrelated mitochondrial and cytosolic markers show the same pattern or if it depends on a few profiles.",
+ "transfer_limit": "Post hoc nuclear RNA without activity or PCr data.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/supply.md) · RP-082"
+ ]
+}

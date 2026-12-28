@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Similar GABA conductance may yield different effective inhibition across states",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 119 · targeted evidence. PMID 37659408 Figure 2 and PMID 25392490 Figures 3 and 6–7.",
+ "causal_statement": "A state-dependent driving force could change the relation between delivered GABA and useful output.",
+ "falsifier": "Retire a chloride-specific explanation if reversal and target spike suppression remain stable across matched transitions.",
+ "transfer_limit": "Awake shunting and epileptic afterdischarges are distinct conditions.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/supply.md) · RP-082"
+ ]
+}

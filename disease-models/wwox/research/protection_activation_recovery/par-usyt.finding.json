@@ -1,0 +1,31 @@
+{
+  "id": "par-usyt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "supply.md",
+  "line": 27,
+  "topics": [
+    "SYT1",
+    "SYT2",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-wpv",
+    "finding:par-penergy"
+  ],
+  "context": "WWOX state transitions · cycle 119 · public evidence only",
+  "endpoint": "Release recovery",
+  "finding": "Different synaptotagmin rescues gave time constants of 2.17 and 4.89 seconds at basket cell synapses.",
+  "limits": "Sensor redundancy and transmitter filling require independent measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.22",
+  "evidence_sets": [
+    "pmid-28099850",
+    "pmid-28363983",
+    "pmid-27601664"
+  ],
+  "show_limits": true,
+  "pmid": "28099850",
+  "source_blob": "25713dafe7179ec8555c716ca9254f3cad374f11",
+  "portfolio": "RP-082"
+}
