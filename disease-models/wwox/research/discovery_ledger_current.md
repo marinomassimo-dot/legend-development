@@ -4960,3 +4960,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Electrical mouse stimulation, anesthetic state and a selected recording subset.
 - [Scientific comparison and replay](protection_activation_recovery/evoked.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-103 — Reference drift could inflate an apparent deficit in late recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 121 · targeted evidence. PMID 37358562 DANDI 000458 four recording subset. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c121-drift.json`.
+- **Causal statement:** Familiarity or technical drift might reduce the reference even within wakefulness.
+- **Falsifying experiment / counter:** Check whether a local time-matched awake reference preserves the effect and its magnitude.
+- **Transfer limit to WWOX:** A separate counterbalanced session would be needed for causal attribution.
+- [Scientific comparison and replay](protection_activation_recovery/trajectory.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-200 — Reduced cytosolic kinase capacity may be secondary to abnormal activity
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 121 · targeted evidence. PMID 20979657 Figure 1 and PMID 42039528 secondary contrast. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c121-kinaserev.json`.
+- **Causal statement:** Abnormal activity could change kinase availability after the primary network problem.
+- **Falsifying experiment / counter:** Weaken if neuronal protein and exchange differ before seizure exposure at matched development.
+- **Transfer limit to WWOX:** Astrocytic rat protein is a different endpoint from SST guide RNA.
+- [Scientific comparison and replay](protection_activation_recovery/trajectory.md) · RP-082
+- **Not medical advice.**
