@@ -5026,3 +5026,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Nuclear detection and RNA abundance cannot establish channel conductance.
 - [Scientific comparison and replay](protection_activation_recovery/relay.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-203 — Ascorbate can change firing without replenishing antioxidant reserves first
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 124 · targeted evidence. PMID 19357270 Figures 2 and 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c124-ascchannel.json`.
+- **Causal statement:** Extracellular channel modulation may alter responses independently of global redox reserve.
+- **Falsifying experiment / counter:** Weaken if relevant free concentration has no channel effect in the identified population.
+- **Transfer limit to WWOX:** Post-status midline thalamus, no WWOX pharmacokinetics.
+- [Scientific comparison and replay](protection_activation_recovery/sparse.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-106 — Fewer units with positive cue contrast may coexist with a stable average contrast
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 124 · targeted evidence. PMID 42581298 Figure 6j source values. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c124-cuesign.json`.
+- **Causal statement:** Redistribution across units could change the relation of bursting to sensory decisions.
+- **Falsifying experiment / counter:** Challenge by obtaining complete units linked to animal, choice and firing rate.
+- **Transfer limit to WWOX:** The direction of the mean shift remains partially identified.
+- [Scientific comparison and replay](protection_activation_recovery/sparse.md) · RP-082
+- **Not medical advice.**
