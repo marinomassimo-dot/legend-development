@@ -1,0 +1,28 @@
+{
+  "id": "par-astage",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "assembly.md",
+  "line": 21,
+  "topics": [
+    "Timing",
+    "Arousal",
+    "Sleep"
+  ],
+  "related": [
+    "finding:par-srep",
+    "finding:par-swake"
+  ],
+  "context": "WWOX state transitions · cycle 115 · public evidence only",
+  "endpoint": "Common eligibility",
+  "finding": "Among the same 48 adults both night contrasts were positive for last-epoch REM versus stage 2.",
+  "limits": "Eligibility and history definition alter the results.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.18",
+  "evidence_sets": [
+    "sleep-edfx-sc"
+  ],
+  "show_limits": true,
+  "source_blob": "c0bfce64c7caf61607720c71f55459fa5c887733",
+  "portfolio": "RP-082"
+}

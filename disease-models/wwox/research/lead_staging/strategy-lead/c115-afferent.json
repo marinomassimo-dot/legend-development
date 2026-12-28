@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Loss of drive to inhibitory cells may precede apparent late failure",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 115 · targeted evidence. PMID 21857658 Figure 7 and PMID 36070750 Figure 8.",
+ "causal_statement": "Isolated inhibitory output could rise while an afferent input fails to recruit that output consistently.",
+ "falsifier": "If direct activation fails as much as cortical drive after matching early spikes, weaken an afferent-only interpretation.",
+ "transfer_limit": "Distinct receptor and pharmacological models. No direct WWOX response.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/assembly.md) · RP-082"
+ ]
+}

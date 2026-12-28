@@ -1,0 +1,31 @@
+# Cycle 115 · Which input fails before the response fades?
+
+[Discovery Loop 4](discovery_loop_4.md) · WWOX research · Public aggregate data · Strategy Lead, Keplero, SCI_CODEX and Galeno. Free assessment and Explore First 3.5. Targeted results, methods, legends and specified abstracts. No new complete reads.
+
+**Decision.** A stronger second-to-first response ratio can accompany a profound loss of the first input. Prioritize absolute cortical drive to inhibitory cells, their spike timing and absolute output together. The guide screen gives little support for a selective GluA4 transcript deficit in cortical PV cells. Keep C8 plus C10 as an external exposure comparison and C10 plus perampanel as an interaction control.
+
+## 1 · Anatomical transfer of the late inhibitory mechanism
+
+**Scaffold.** [Analysis note](assembly_plan.md), [public guide data](https://pmc.ncbi.nlm.nih.gov/articles/PMC13108593/), PMID 42039528. In predicted thalamic glutamatergic nuclei with Wwox guides, 248/278 have Gabbr1, Gabbr2, Kctd16 and Hcn2. Requiring Hcn3 too leaves 86/278, weighted detection 30.87% versus 32.30% in controls. In predicted subclass 215, covering multiple dopaminergic regions, 6/15 satisfy all five detections. Coverage allows localization studies. It cannot establish the complex of [PMID 39914775](https://pubmed.ncbi.nlm.nih.gov/39914775/) in relay cells or isolate the ventral tegmental area. A result from six profiles cannot support a genotype-specific gain.
+
+## 2 · Presynaptic depression can invert a measure of recovery
+
+**Ratio.** [Mouse retinal input to thalamus, Figs. 1A–B and 4B](https://pmc.ncbi.nlm.nih.gov/articles/PMC6742324/), PMID 12716920. Under baclofen, the first AMPA current fell to 4.1% of control (seven observations) but the paired ratio at 50 ms rose from 0.50 to 1.52 (six). A change in terminal calcium supports a presynaptic effect. Do not multiply these group means to reconstruct paired second responses. Even evidence of absolute synaptic improvement later in a train needs a spike test. [Serotonergic comparison, Figs. 4D and 8B](https://pmc.ncbi.nlm.nih.gov/articles/PMC6730221/), PMID 15574745, found better later currents under rapid stimulation alongside reduced relay spike output. Neither agonist establishes endogenous activation in WOREE.
+
+**Recruitment.** [Paz et al., Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC3308017/), PMID 21857658. Five optical pulses at 70 Hz revealed impaired cortical recruitment of reticular cells in Gria4-null mice but similar recruitment from thalamic relay fibers. Cortical input could then drive prolonged relay firing. In a separate [hippocampal deletion, Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3366956/), PMID 22675480, fast-spiking AMPA-current decay lengthened from 4.22 to 6.74 ms (17 and 14 cells). This motivates comparing cortical afferent drive and direct excitation of the same inhibitory population in the [Baylor question](README.md). Neither preparation establishes a Baylor mechanism.
+
+**Subtypes.** On five-band support Gria4 versus the sum of Gria1–3 gives respective guide/control CPM folds 0.989 vs 0.978 in cortical PV (98 guide nuclei), 0.954 vs 0.924 in RT-ZI (27), and 1.113 vs 0.883 in cortical SST (33). The sign difference in SST is exploratory. The reticular prediction spans multiple regions. RNA cannot measure receptor positioning, charge or the delay to spike. Also retain the [WWOX miniature-current counterexample](tarp.md). The pattern does not justify a generalized AMPA shortage.
+
+## 3 · Revisit the reversal across nights
+
+**Same people.** [Sleep-EDF SC](https://doi.org/10.13026/C2X676), Kemp et al., PhysioNet, ODC-By 1.0, same [source and definition](specificity.md). In the 48 adults with at least one wake run after both REM and stage 2 on both nights, survival to 120 seconds after REM minus after stage 2 was +5.20 then +1.89 percentage points. The previous night-two negative sign disappears after fixing eligibility. Twenty-one showed the same nonzero direction across nights, 14 the opposite and 13 had a tie. Requiring at least three observations per state and night leaves 19 people. Replacing the last epoch with the unique modal stage of five minutes of continuous preceding sleep yields +2.90 then −0.60 points in 52 eligible people. This changes both definition and sample. Do not assign a reliable person-specific stage effect.
+
+## 4 · Mixtures and the distinction between evoked and recruited inhibition
+
+**Interaction.** [C10 plus perampanel, abstract](https://pubmed.ncbi.nlm.nih.gov/30324610/), PMID 30324610, reports synergy in AMPA inhibition and seizure readouts including human tissue. [Perampanel alone, Fig. 8G–I](https://pmc.ncbi.nlm.nih.gov/articles/PMC9588671/), PMID 36070750, increased evoked inhibitory currents after preincubation but decreased the paired ratio. AP5 and NBQX isolated the inhibitory output. This removed the AMPA recruitment step of interest. Assess the intact pathway as well as forced interneuron activation, and measure both absolute responses.
+
+**Exposure.** [Dravet-model dietary study, Results abstract](https://pubmed.ncbi.nlm.nih.gov/34713469/), PMID 34713469, reports lower seizures and mortality with C10 plus C8 and lower mortality alone with C10. This is a useful tissue-exposure comparison. Differences in significance across arms cannot establish incremental benefit. Total brain C10, free concentration at the receptor and activity of a still-recruited inhibitory pathway are separate endpoints. Galeno retains both holds.
+
+**Replay.** Run `python3 assembly.py CACHE OUTPUT` after cycle 113. [Code](assembly.py), [additional columns](assembly.sha256), [aggregate output](assembly.tsv). Rows with B16 report joint detection fractions, adding the indicated channels to Gabbr1, Gabbr2 and Kctd16. Single genes are mean CPM. Run `python3 stage.py SLEEP OUTPUT` on the same cache as cycle 114. [Code](stage.py) verifies the original boundaries and [results](stage.tsv) include eligibility thresholds.
+
+**Next four questions.** Is the SST result sensitive to guide, litter and denominator? Is recruitment impaired at the afferent or after an initial successful burst? Does AMPA blockade transfer work to NMDA currents? Does C8 change C10 exposure enough to alter the functional trade-off?

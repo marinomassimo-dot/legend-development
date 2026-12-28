@@ -1,0 +1,31 @@
+{
+  "id": "par-adec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "assembly.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Timing",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-arat",
+    "finding:par-amap",
+    "finding:par-aout"
+  ],
+  "context": "WWOX state transitions · cycle 115 · public evidence only",
+  "endpoint": "Absolute responses and recruitment",
+  "finding": "A favorable paired ratio can accompany a loss of input. Test absolute late output in the intact pathway.",
+  "limits": "No established WOREE benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.18",
+  "evidence_sets": [
+    "pmid-12716920",
+    "pmid-21857658"
+  ],
+  "show_limits": true,
+  "pmid": "12716920",
+  "source_blob": "c0bfce64c7caf61607720c71f55459fa5c887733",
+  "portfolio": "RP-082"
+}

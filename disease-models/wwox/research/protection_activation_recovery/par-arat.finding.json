@@ -1,0 +1,30 @@
+{
+  "id": "par-arat",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "assembly.md",
+  "line": 13,
+  "topics": [
+    "GABBR1",
+    "Thalamus",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-cout",
+    "finding:par-wpause"
+  ],
+  "context": "WWOX state transitions · cycle 115 · public evidence only",
+  "endpoint": "Depressed input with higher paired ratio",
+  "finding": "Retinal input fell to 4.1% of control while the paired ratio rose from 0.50 to 1.52.",
+  "limits": "Group summaries have different denominators. External preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.18",
+  "evidence_sets": [
+    "pmid-12716920",
+    "pmid-15574745"
+  ],
+  "show_limits": true,
+  "pmid": "12716920",
+  "source_blob": "c0bfce64c7caf61607720c71f55459fa5c887733",
+  "portfolio": "RP-082"
+}

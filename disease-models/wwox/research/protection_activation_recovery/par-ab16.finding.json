@@ -1,0 +1,30 @@
+{
+  "id": "par-ab16",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "assembly.md",
+  "line": 9,
+  "topics": [
+    "HCN3",
+    "KCTD16",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:par-skct",
+    "finding:par-sop"
+  ],
+  "context": "WWOX state transitions · cycle 115 · public evidence only",
+  "endpoint": "HCN3 extension",
+  "finding": "86 of 278 thalamic guide profiles carried Gabbr1 Gabbr2 Kctd16 Hcn2 and Hcn3 detections.",
+  "limits": "A joint detection cannot identify an assembled complex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.18",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-39914775"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "c0bfce64c7caf61607720c71f55459fa5c887733",
+  "portfolio": "RP-082"
+}

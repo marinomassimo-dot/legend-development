@@ -718,3 +718,9 @@ Shared expression was expected. Prioritize specificity and early versus late inh
 [When early success selects the surviving episodes](../protection_activation_recovery/specificity.md) · [Paired review](2026-12-28.17.json)
 
 Drop a selective HCN2 interpretation of the joint detections. Preserve early failures and learned performance in comparisons. Both rankings retained.
+
+### Cycle 115 · 2026-12-28 13:22:27 UTC
+
+[Which input fails before the response fades?](../protection_activation_recovery/assembly.md) · [Paired review](2026-12-28.18.json)
+
+Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses.
