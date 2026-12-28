@@ -1,0 +1,30 @@
+{
+  "id": "par-igpurine",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ig1.md",
+  "line": 91,
+  "topics": [
+    "ADORA1",
+    "ATP",
+    "NAC",
+    "PROBENECID"
+  ],
+  "related": [
+    "finding:par-igtime",
+    "finding:par-igdecision"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "Opposite extracellular purine changes",
+  "finding": "Under high potassium, probenecid decreased extracellular adenosine and increased ATP in rat hippocampal slices.",
+  "limits": "The slice concentration exceeded total CSF measured after severe injury. Intracellular reserve and WWOX exposure are unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "pmid-22394324",
+    "pmid-28686657"
+  ],
+  "show_limits": true,
+  "pmid": "22394324",
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}

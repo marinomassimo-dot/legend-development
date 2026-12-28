@@ -1,0 +1,30 @@
+{
+  "id": "par-igdev",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ig1.md",
+  "line": 32,
+  "topics": [
+    "NPTN",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igptbp",
+    "finding:par-snap",
+    "finding:par-igcell"
+  ],
+  "context": "SCAR12 and WOREE functional preservation. Developmental exon usage, synaptic inhibition and recovery.",
+  "endpoint": "External orientation of exon choices",
+  "finding": "Outside Nptn and Gabrg2, 72 of 106 cortical genes and 65 of 110 hippocampal genes shifted against the normal P7–P15 direction at the 20-point reference threshold.",
+  "limits": "Magnitude is threshold- and annotation-sensitive. Genes are correlated, not replicates. No developmental age inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-27.9",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "413d97eeee5048b1066c3749c5480e77b3ece877"
+}
