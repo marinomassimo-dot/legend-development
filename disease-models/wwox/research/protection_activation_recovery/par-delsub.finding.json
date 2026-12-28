@@ -1,0 +1,28 @@
+{
+  "id": "par-delsub",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "delta.md",
+  "line": 9,
+  "topics": [
+    "GABRD",
+    "GABRA4",
+    "PROX1",
+    "C1QL2"
+  ],
+  "related": [
+    "finding:par-delmap",
+    "finding:par-tonuc"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Dentate-like and other nuclei",
+  "finding": "Hippocampal Gabrd ratios were 0.313 inside and 0.305 outside Prox1 or C1ql2 detection. Stricter lineage gates gave 0.354 and 0.339.",
+  "limits": "Only one pool per arm. Later granule-like profiles had insufficient detectable transcript.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}

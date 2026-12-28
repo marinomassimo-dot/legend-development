@@ -1,0 +1,27 @@
+{
+  "id": "par-deltag",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "delta.md",
+  "line": 13,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-todelta",
+    "finding:par-delsens"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Cerebellum versus forebrain",
+  "finding": "The within-label regional ratio was 1.848 in P47T relative to control across seven shared labels. Cerebellum alone yielded 1.045.",
+  "limits": "Assumes physical pairing by repeated metadata tags. Reuses cycle 105 animals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}

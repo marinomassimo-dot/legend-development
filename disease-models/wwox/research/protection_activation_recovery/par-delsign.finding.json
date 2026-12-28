@@ -1,0 +1,28 @@
+{
+  "id": "par-delsign",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "delta.md",
+  "line": 23,
+  "topics": [
+    "GABRD",
+    "GAD2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-igbaylor",
+    "finding:par-delres"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Interneuron versus pyramidal effects",
+  "finding": "Deleting delta in GAD65-positive interneurons increased tonic current in CA1 principal cells.",
+  "limits": "Cell-specific mouse perturbation. Sparse inhibitory RNA prevents transfer to WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "pmid-24027099"
+  ],
+  "show_limits": true,
+  "pmid": "24027099",
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}

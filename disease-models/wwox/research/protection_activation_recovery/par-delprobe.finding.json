@@ -1,0 +1,29 @@
+{
+  "id": "par-delprobe",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "delta.md",
+  "line": 27,
+  "topics": [
+    "GABRD",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-delres",
+    "finding:par-delsign"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Separating tonic modulation and phasic prolongation",
+  "finding": "Compare DS2 with ganaxolone separately. Ganaxolone also prolongs phasic decay and does not isolate delta.",
+  "limits": "Free concentrations and cell-specific engagement in WWOX are unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "pmid-27743930",
+    "pmid-23061935",
+    "pmid-31736685"
+  ],
+  "show_limits": true,
+  "pmid": "27743930",
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}

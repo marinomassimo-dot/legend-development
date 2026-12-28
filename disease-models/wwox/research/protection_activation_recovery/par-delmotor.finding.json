@@ -1,0 +1,27 @@
+{
+  "id": "par-delmotor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "delta.md",
+  "line": 17,
+  "topics": [
+    "GABRD",
+    "GABRA6"
+  ],
+  "related": [
+    "finding:par-deltag",
+    "finding:par-delsub"
+  ],
+  "context": "Post hoc Wwox RNA, within-label adult mouse comparison and external receptor physiology. Research only.",
+  "endpoint": "Cerebellar current and movement",
+  "finding": "Granule cell delta deletion reduced tonic current from 74 to 21 pA with similar final rotarod times.",
+  "limits": "Specific mouse task. No inference of preserved motor capacity in human disease.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.09",
+  "evidence_sets": [
+    "pmid-33147470"
+  ],
+  "show_limits": true,
+  "pmid": "33147470",
+  "source_blob": "228c93929150bd9e593615d100dcb55723f71885"
+}
