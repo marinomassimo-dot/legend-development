@@ -1,0 +1,30 @@
+{
+  "id": "par-dt176",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "route176.md",
+  "line": 58,
+  "topics": [
+    "WWOX",
+    "GCLM",
+    "GSS",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-pv176",
+    "finding:par-sh175"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Detection versus expression among positives",
+  "finding": "Gss 0.612 depends mainly on detection. Among 43 sources, 13 have lower Gclm and Gad and 16 have lower Gclm with higher Gad.",
+  "limits": "Conditional means depend on sampling zeros. Descriptive paired source directions only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

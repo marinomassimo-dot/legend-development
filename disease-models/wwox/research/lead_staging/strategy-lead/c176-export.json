@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Astrocyte retention could mask a shortage at inhibitory terminals",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 176 · targeted results. PMID 26442479, PMID 41437789 and PMID 32668809.",
+ "causal_statement": "Glial glutamine and GSH may increase while export lags, limiting substrate delivery to active inhibitory neurons despite continued production.",
+ "falsifier": "Withdraw the export hypothesis if appearance of newly made glutamine outside glia and terminal delivery are preserved before inhibition fails at matched work.",
+ "transfer_limit": "Paired cortical and organoid RNA ratios reflect distinct components. Pooled hippocampal nuclei cannot identify flux. Blood transport is a separate route.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/route176.md) · RP-082"
+ ]
+}

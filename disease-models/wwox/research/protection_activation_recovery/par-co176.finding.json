@@ -1,0 +1,32 @@
+{
+  "id": "par-co176",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 39,
+  "topics": [
+    "Glutathione",
+    "SLC38A3",
+    "SLC38A5",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-gl176",
+    "finding:par-tr176",
+    "finding:par-car175"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Intracellular retention and release",
+  "finding": "Joint transporter reduction in cortical astrocytes decreased basal labeled glutamine release despite about 3.5-fold glutamine and doubled GSH inside cells.",
+  "limits": "Culture and two transporters. Ammonia changed the result. No PV outcome or Wwox evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-26442479",
+    "pmid-28272791"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "26442479"
+}

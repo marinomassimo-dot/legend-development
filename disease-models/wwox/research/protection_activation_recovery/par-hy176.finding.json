@@ -1,0 +1,40 @@
+{
+  "id": "par-hy176",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 72,
+  "topics": [
+    "WWOX",
+    "Glutamine",
+    "Glutathione",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-pv176",
+    "finding:par-tr176",
+    "finding:par-bl176",
+    "finding:par-co176",
+    "finding:par-at176",
+    "finding:par-gl176",
+    "finding:par-re176",
+    "finding:par-ti176",
+    "finding:par-pc176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Glial retention versus neuronal competition",
+  "finding": "Insufficient transfer could raise glial GSH while limiting inhibitory output. Resolve label from blood and glia to terminal GABA, new GSH and charge per arriving spike.",
+  "limits": "Withdraw if transfer is preserved. No WWOX donor and recipient experiment or proof of synergy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-26442479",
+    "pmid-41437789",
+    "pmid-32668809",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "26442479"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-ph176",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 64,
+  "topics": [
+    "Glutamine",
+    "GABA",
+    "Triheptanoin"
+  ],
+  "related": [
+    "finding:par-ct175",
+    "finding:par-at176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "During versus after stimulation",
+  "finding": "Glutamine improved post-train inhibition in gliotic CA1 but failed during stimulation. Triheptanoin partially protected a tonic threshold in another model despite similar GABA.",
+  "limits": "Distinct studies, no joint intervention and no WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-20418874",
+    "pmid-20691264"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "20418874"
+}

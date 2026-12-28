@@ -1,0 +1,30 @@
+{
+  "id": "par-de176",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "route176.md",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "SLC38A3",
+    "GCLM"
+  ],
+  "related": [
+    "finding:par-rd175",
+    "finding:par-sn176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Source and denominator sensitivity",
+  "finding": "Organoid SLC38A3 is 0.722 while GLUL is 1.339. Cortical GCLM over summed Gad reverses between total and coding RNA.",
+  "limits": "Cell mixture and transcript scope can move ratios. Marker references cannot correct composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-081"
+}

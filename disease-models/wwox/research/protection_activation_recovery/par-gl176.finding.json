@@ -1,0 +1,31 @@
+{
+  "id": "par-gl176",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "route176.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "SLC38A3",
+    "GLUL",
+    "Pcx",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-sn176",
+    "finding:pcx-reserve-nuclei",
+    "finding:par-co176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Hippocampal astrocyte-enriched nuclei",
+  "finding": "Slc38a3 0.774 versus Glul 1.309, Pcx 2.309 and Gclc 2.286 in a five-band check. The Slc38a3 direction survives four marker omissions.",
+  "limits": "One pool per group, 44 and 36 Slc38a3 UMIs. Selection changes size. Same study family as bulk.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-bl176",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 31,
+  "topics": [
+    "SLC38A3",
+    "Glutamine",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ce176",
+    "finding:par-tr176",
+    "finding:par-pk175"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Glutamine delivery from blood",
+  "finding": "Endothelial Slc38a3 loss lowered brain glutamine labeling and downstream GABA enrichment in pups. Systemic loss in another model yielded high brain glutamine with low GABA.",
+  "limits": "Different lesions and ages. Maternal dipeptide prevention does not establish later treatment or WWOX transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-41437789",
+    "pmid-26490457"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "41437789"
+}

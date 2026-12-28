@@ -1084,3 +1084,9 @@ Flag the PV-specific question for physiology. Record DDL-920 with pyruvate outsi
 [When a weaker excitatory input costs more inhibition](../protection_activation_recovery/branch175.md) · [Paired review](2026-12-28.78.json)
 
 Measure late inhibition per command and per arriving spike. The case for D-BHB plus creatine as a general bypass weakens. Keep the neuronal comparison conditional.
+
+### Cycle 176 · 2026-12-28 23:13:40 UTC
+
+[Can an astrocyte retain what an interneuron needs?](../protection_activation_recovery/route176.md) · [Paired review](2026-12-28.79.json)
+
+Glutamine plus pyruvate gains value as a test of transfer versus replenishment. Pyruvate plus NAC loses support as a general remedy before transfer is verified. No change of position or exposure tier.
