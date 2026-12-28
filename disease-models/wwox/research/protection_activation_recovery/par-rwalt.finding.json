@@ -1,0 +1,28 @@
+{
+  "id": "par-rwalt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reweight.md",
+  "line": 11,
+  "topics": [
+    "SPP1",
+    "ECEL1"
+  ],
+  "related": [
+    "finding:par-hssub",
+    "finding:par-kosel"
+  ],
+  "context": "WWOX state transitions · cycle 128 · public evidence only",
+  "endpoint": "Alternative strata",
+  "finding": "Conditioning on subtype detection changed both components.",
+  "limits": "Few supported observations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.31",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7f12e859dd287411421c7bb34b4696c178d29a77",
+  "portfolio": "RP-082"
+}

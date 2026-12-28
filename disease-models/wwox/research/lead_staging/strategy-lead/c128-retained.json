@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Higher apparent PV signal may outlast changes to the composition of guide samples",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 128 · targeted evidence. PMID 42039528, 17 versus 24 guide profiles in RT-ZI.",
+ "causal_statement": "A robust marker change could coexist with impaired switching if buffer kinetics differ.",
+ "falsifier": "Weaken if equal-animal and independently labeled populations do not support the marker direction.",
+ "transfer_limit": "No subtype-specific protein measurement.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/reweight.md) · RP-082"
+ ]
+}

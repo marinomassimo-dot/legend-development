@@ -1,0 +1,29 @@
+{
+  "id": "par-rwcort",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reweight.md",
+  "line": 23,
+  "topics": [
+    "NAC",
+    "EEG",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-rwmed",
+    "finding:par-rwret"
+  ],
+  "context": "WWOX state transitions · cycle 128 · public evidence only",
+  "endpoint": "Sensory response and performance",
+  "finding": "An evoked mismatch measure improved without a detected reaction time benefit.",
+  "limits": "Small external crossover with near-ceiling accuracy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.31",
+  "evidence_sets": [
+    "pmid-18004285"
+  ],
+  "show_limits": true,
+  "pmid": "18004285",
+  "source_blob": "7f12e859dd287411421c7bb34b4696c178d29a77",
+  "portfolio": "RP-082"
+}

@@ -796,3 +796,9 @@ Weaken the functional prediction for ascorbate plus tocopherol. Keep its value f
 [A stable marker and an unstable channel balance](../protection_activation_recovery/cosk.md) · [Paired review](2026-12-28.30.json)
 
 Withdraw the SK2 shortage interpretation. Retain the state-transition comparison and the independent coupling endpoint.
+
+### Cycle 128 · 2026-12-28 14:43:11 UTC
+
+[Separate who remains in the sample from how controls are weighted](../protection_activation_recovery/reweight.md) · [Paired review](2026-12-28.31.json)
+
+Compare initiation, later correctness and omissions independently. The adjusted channel ratio does not support a simple SK2 shortage.

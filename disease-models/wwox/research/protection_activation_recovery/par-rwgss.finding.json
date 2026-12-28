@@ -1,0 +1,30 @@
+{
+  "id": "par-rwgss",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "reweight.md",
+  "line": 17,
+  "topics": [
+    "GSS",
+    "GCLC",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-hmres",
+    "finding:par-rwmark"
+  ],
+  "context": "WWOX state transitions · cycle 128 · public evidence only",
+  "endpoint": "Compartment specificity",
+  "finding": "Gss comparisons vary across denominator, tissue and preparation.",
+  "limits": "No reticular GSS activity measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.31",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7f12e859dd287411421c7bb34b4696c178d29a77",
+  "portfolio": "RP-082"
+}
