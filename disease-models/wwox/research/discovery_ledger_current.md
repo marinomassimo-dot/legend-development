@@ -6192,3 +6192,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Excitatory cell experiments and regional pools do not measure GABA release from Wwox PV terminals.
 - [Comparison and replay](protection_activation_recovery/route176.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-259 — Is glutathione export or extracellular processing limiting?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 177 · targeted results. PMID 9880576 and PMID 16539673. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c177-split.json`.
+- **Causal statement:** In a subset of recovery failures neuronal precursor delivery could fall despite preserved extracellular glutathione if processing is limiting.
+- **Falsifying experiment / counter:** Preserved extracellular cleavage and neuronal precursor incorporation during the deficit disfavor this explanation.
+- **Transfer limit to WWOX:** The mouse expression contrasts do not measure transport. Donor retention and recipient failure can coexist.
+- [Comparison and replay](protection_activation_recovery/profiles177.md) · RP-082
+- **Not medical advice.**
