@@ -1,0 +1,28 @@
+{
+  "id": "par-orgrev",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "organ_transfer.md",
+  "line": 25,
+  "topics": [
+    "SLC12A5",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-oion",
+    "finding:par-orgref"
+  ],
+  "context": "WWOX state transitions · cycle 138 · public evidence only",
+  "endpoint": "Ionic direction",
+  "finding": "Under excitatory loading the transporter can also contribute to local potassium clearance.",
+  "limits": "Separate assays.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.41",
+  "evidence_sets": [
+    "pmid-37537840"
+  ],
+  "show_limits": true,
+  "pmid": "37537840",
+  "source_blob": "d5ba187a2e28766956378e4810f6f806f6d52122",
+  "portfolio": "RP-082"
+}
