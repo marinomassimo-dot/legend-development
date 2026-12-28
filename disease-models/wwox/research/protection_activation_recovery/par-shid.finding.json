@@ -1,0 +1,27 @@
+{
+  "id": "par-shid",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle156.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-clg"
+  ],
+  "context": "WWOX state transitions · cycle 156 · public evidence only",
+  "endpoint": "Supported classes",
+  "finding": "The PV marker comparison uses matched cortical guide groups.",
+  "limits": "Post hoc subgroup selection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.59",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "987ddc198b37dc82080a2f75e3d345810ba99fcd",
+  "portfolio": "RP-082"
+}

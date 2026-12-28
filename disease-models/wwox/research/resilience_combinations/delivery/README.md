@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 156 · 2026-12-28 18:22:51 UTC
+
+[Retention versus recycling at neuronal EAAT3](../../protection_activation_recovery/shuttle156.md) · [Paired review](2026-12-28.59.json)
+
+A central exposure precedent for a broad intervention fails to establish selective relief of transporter retention.
+
 ### Cycle 155 · 2026-12-28 18:11:16 UTC
 
 [Does glial induction add to precursor rescue?](../../protection_activation_recovery/clean155.md) · [Paired review](2026-12-28.58.json)

@@ -1,0 +1,30 @@
+{
+  "id": "par-shinh",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle156.md",
+  "line": 21,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-shsur",
+    "finding:par-cldose"
+  ],
+  "context": "WWOX state transitions · cycle 156 · public evidence only",
+  "endpoint": "First and repeated charge",
+  "finding": "A gain in inhibition need not change its ability to recover.",
+  "limits": "Separate circuits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.59",
+  "evidence_sets": [
+    "pmid-12151515",
+    "pmid-37435808",
+    "pmid-38154957"
+  ],
+  "show_limits": true,
+  "pmid": "12151515",
+  "source_blob": "987ddc198b37dc82080a2f75e3d345810ba99fcd",
+  "portfolio": "RP-082"
+}

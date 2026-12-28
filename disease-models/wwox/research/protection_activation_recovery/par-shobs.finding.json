@@ -1,0 +1,28 @@
+{
+  "id": "par-shobs",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle156.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-shid"
+  ],
+  "context": "WWOX state transitions · cycle 156 · public evidence only",
+  "endpoint": "Regulator over carrier",
+  "finding": "Arl6ip5 relative to Slc1a1 and Rab11a both rise in two PV definitions.",
+  "limits": "Different support across groups.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.59",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-20357106"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "987ddc198b37dc82080a2f75e3d345810ba99fcd",
+  "portfolio": "RP-082"
+}

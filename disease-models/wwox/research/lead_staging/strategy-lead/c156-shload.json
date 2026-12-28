@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Joint effects at two carriers could become more visible at higher substrate",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 156 · targeted evidence. PMID 18167356 Table 1.",
+ "causal_statement": "A lower maximum can coexist with similar low-substrate transport.",
+ "falsifier": "Check glial removal and neuronal transport with graded glutamate. Identical proportional losses would challenge the load dependence.",
+ "transfer_limit": "Heterologous kinetics.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shuttle156.md) · RP-082"
+ ]
+}

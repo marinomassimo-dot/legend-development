@@ -964,3 +964,9 @@ Support a narrow uptake bypass by NAC. Require incremental synthesis and control
 [Does glial induction add to precursor rescue?](../protection_activation_recovery/clean155.md) · [Paired review](2026-12-28.58.json)
 
 Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high.
+
+### Cycle 156 · 2026-12-28 18:22:51 UTC
+
+[Retention versus recycling at neuronal EAAT3](../protection_activation_recovery/shuttle156.md) · [Paired review](2026-12-28.59.json)
+
+Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA.

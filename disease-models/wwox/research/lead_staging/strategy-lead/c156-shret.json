@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Retention and recycling could move in opposite functional directions",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 156 · targeted evidence. PMID 42039528 guide reanalysis and PMID 20357106.",
+ "causal_statement": "An altered retention to carrier balance might be buffered by active Rab11 recycling.",
+ "falsifier": "A preserved surface fraction and uptake despite reduced recycling would weaken compensation.",
+ "transfer_limit": "No active Rab11 measurement.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shuttle156.md) · RP-082"
+ ]
+}
