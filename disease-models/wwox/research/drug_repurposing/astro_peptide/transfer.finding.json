@@ -1,0 +1,32 @@
+{
+  "id": "astro-peptide-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 25,
+  "topics": [
+    "SLC15A2",
+    "SLC1A1",
+    "NFE2L2",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astro-peptide-signal",
+    "finding:astro-peptide-decision",
+    "finding:gsr-organoids"
+  ],
+  "context": "Mouse P17 tissue and human week-15 cerebral organoids.",
+  "endpoint": "Slc15a2 tissue RNA and replication coverage",
+  "finding": "Tissue Slc15a2 was 0.520 and 0.679 times control in mouse hippocampus and cortex, versus 0.983 in organoids. The postnatal mosaic screen had no single-guide Wwox Astro-TE nuclei in hippocampus.",
+  "limits": "Whole tissue cannot resolve astrocyte expression. The mosaic comparison is unavailable.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

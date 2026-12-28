@@ -1,0 +1,27 @@
+{
+  "id": "astro-peptide-selection",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 21,
+  "topics": [
+    "SLC15A2",
+    "Astrocytes",
+    "Ttr"
+  ],
+  "related": [
+    "finding:astro-peptide-signal",
+    "finding:astro-peptide-joint"
+  ],
+  "context": "Sensitivity analysis of the same P17 pools.",
+  "endpoint": "Dependence on choroid or ependymal marker exclusions",
+  "finding": "Slc15a2 fell to 1.016 times control after excluding all detections. Only 22 controls remained versus 142 mutants. Matching Ttr detection within state gave 2.143 with matched weight 36.",
+  "limits": "Ttr also differs widely across excitatory nuclei. Neither filter resolves differential background or pool effects.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

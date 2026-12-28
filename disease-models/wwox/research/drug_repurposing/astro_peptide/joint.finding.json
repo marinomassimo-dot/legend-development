@@ -1,0 +1,28 @@
+{
+  "id": "astro-peptide-joint",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 23,
+  "topics": [
+    "SLC15A2",
+    "SLC7A11",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astro-peptide-signal",
+    "finding:astro-peptide-competition",
+    "finding:astro-nac-joint"
+  ],
+  "context": "Overlapping selections of the same mouse nuclei.",
+  "endpoint": "Slc15a2 and Slc7a11 co-detection relative to the product within strata",
+  "finding": "Mutant co-detection was 7.07% versus 8.28% expected within matched strata. Residual sign varied across selections.",
+  "limits": "No robust cell-specific substitution. Undetected nuclear RNA does not establish a cellular deficit.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

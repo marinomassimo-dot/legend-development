@@ -1,0 +1,34 @@
+{
+  "id": "astro-peptide-routing",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 31,
+  "topics": [
+    "CysGly",
+    "PEPT2",
+    "ANPEP",
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astro-peptide-probe",
+    "finding:astro-peptide-competition",
+    "finding:astro-peptide-signal",
+    "compound:gamma_glutamylcysteine"
+  ],
+  "context": "Rat astroglia and cultured neurons outside WWOX.",
+  "endpoint": "Glial uptake versus neuronal extracellular cleavage",
+  "finding": "Competing substrates reduced CysGly-supported glial GSH restoration. Aminopeptidase N inhibition blocked neuronal use of CysGly but spared free cysteine plus glycine.",
+  "limits": "Indirect PEPT2 attribution. No assignment of γ-glutamylcysteine to this carrier. Net glia-to-neuron transfer unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid-9648888",
+    "pmid-11746430",
+    "pmid-9880576"
+  ],
+  "show_limits": true,
+  "pmid": "9648888"
+}

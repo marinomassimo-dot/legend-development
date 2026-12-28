@@ -1,0 +1,29 @@
+{
+  "id": "astro-peptide-probe",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 33,
+  "topics": [
+    "PEPT2",
+    "SLC15A2",
+    "CysGly",
+    "Carnosine"
+  ],
+  "related": [
+    "finding:astro-peptide-routing",
+    "compound:l_carnosine"
+  ],
+  "context": "Neonatal mouse astrocytes outside WWOX.",
+  "endpoint": "Radiolabeled carnosine uptake",
+  "finding": "PEPT2 deletion reduced carnosine uptake by about 96%.",
+  "limits": "A transport probe without cysteine. This result cannot predict neuronal GSH or CysGly transport in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid-17034769"
+  ],
+  "show_limits": true,
+  "pmid": "17034769"
+}

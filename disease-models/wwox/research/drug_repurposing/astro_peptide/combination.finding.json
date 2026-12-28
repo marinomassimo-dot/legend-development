@@ -1,0 +1,30 @@
+{
+  "id": "astro-peptide-combination",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 37,
+  "topics": [
+    "Glutathione",
+    "NRF2",
+    "GSH"
+  ],
+  "related": [
+    "finding:astro-peptide-decision",
+    "finding:coq-gsh-test",
+    "compound:sulforaphane",
+    "compound:acetylcysteine"
+  ],
+  "context": "Corrected paper, rat acquired epilepsy after status epilepticus, five per group.",
+  "endpoint": "Hippocampal GSH, GSSG and their ratio",
+  "finding": "The staged NAC and sulforaphane regimen improved normalization over either single in Figure 2A.",
+  "limits": "Different schedules. No attribution to astrocytes, neuronal delivery or WWOX response. No formal synergy inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451"
+}

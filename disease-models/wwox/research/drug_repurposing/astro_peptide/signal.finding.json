@@ -1,0 +1,35 @@
+{
+  "id": "astro-peptide-signal",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 7,
+  "topics": [
+    "SLC15A2",
+    "PEPT2",
+    "Astrocytes",
+    "SLC7A11",
+    "SLC1A4",
+    "ABCC1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:astro-peptide-selection",
+    "finding:astro-peptide-joint",
+    "finding:astro-peptide-transfer",
+    "finding:lipid-astro",
+    "finding:astro-nac-joint",
+    "compound:acetylcysteine"
+  ],
+  "context": "Mouse P17 hippocampus after neuronal Wwox loss, one nuclear pool per arm.",
+  "endpoint": "Astrocyte-enriched nuclear RNA after depth, identity and reactive marker matching",
+  "finding": "Slc15a2 was 2.01 times control, Slc1a4 1.81, Slc7a11 0.50 and Abcc1 0.97 across 181 control and 161 mutant nuclei.",
+  "limits": "Pool and genotype confounded. Marker selection matters. No transport, export or same-cell compensation established.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

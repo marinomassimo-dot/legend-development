@@ -1,0 +1,31 @@
+{
+  "id": "astro-peptide-competition",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "39d29a4b7f22c23dd0ba3cf5bfc6e1f5a30ed5cd",
+  "line": 43,
+  "topics": [
+    "CysGly",
+    "PEPT2",
+    "ABCC1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:astro-peptide-routing",
+    "finding:astro-peptide-decision",
+    "finding:astro-peptide-joint"
+  ],
+  "context": "Illustrative partition at fixed extracellular CysGly supply.",
+  "endpoint": "Neuronal GSH yield after glial capture",
+  "finding": "Glial capture helps only if its subsequent neuronal yield exceeds that of substrate left outside glia over the same interval.",
+  "limits": "Direction unresolved. The assumed routing fractions are illustrative and cannot be estimated from RNA.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "pmid-9648888",
+    "pmid-11746430"
+  ],
+  "show_limits": true
+}
