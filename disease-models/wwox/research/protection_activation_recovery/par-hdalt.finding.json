@@ -1,0 +1,28 @@
+{
+  "id": "par-hdalt",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "held.md",
+  "line": 13,
+  "topics": [
+    "ADARB1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-hdreads",
+    "finding:par-hdsens"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Recent activity and RNA processing",
+  "finding": "Activity history could shift the association of editing with splicing, with no constitutive editase deficiency.",
+  "limits": "Regional effects in rat hippocampus do not establish this mechanism in mouse P47T cortex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "pmid-23172290",
+    "pmid-17517775"
+  ],
+  "show_limits": true,
+  "pmid": "23172290",
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}

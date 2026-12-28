@@ -1,0 +1,27 @@
+{
+  "id": "par-hdexp",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "held.md",
+  "line": 31,
+  "topics": [
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-hdcombo",
+    "finding:par-axgate"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Systemic decanoate after an MCT blend",
+  "finding": "Median plasma C10 at visit C was 165.1 micromolar in children and 104.8 in adults.",
+  "limits": "Mixed formulation and incomplete retention. No combined free synaptic measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "pmid-34729477"
+  ],
+  "show_limits": true,
+  "pmid": "34729477",
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}

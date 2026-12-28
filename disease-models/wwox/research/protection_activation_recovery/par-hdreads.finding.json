@@ -1,0 +1,26 @@
+{
+  "id": "par-hdreads",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "held.md",
+  "line": 9,
+  "topics": [
+    "GRIA2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-edrg",
+    "finding:par-edqr"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Unseen fragments of the existing animals",
+  "finding": "A predicted positive editing difference of +13.66 points in the original comparison did not recur. New reads gave −2.22 points.",
+  "limits": "Same adult P47T cortex libraries. New reads can test repeatability, not biological generality.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}

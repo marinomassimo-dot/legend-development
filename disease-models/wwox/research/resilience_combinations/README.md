@@ -646,3 +646,9 @@ A cell-enriched comparison changes the tissue interpretation. Preserve the two p
 [Two Gria2 editing sites and the cost of limiting calcium](../protection_activation_recovery/editing.md) · [Paired review](2026-12-28.05.json)
 
 Check channel composition and trafficking before invoking a widespread pore editing deficit. Compare pyruvate and creatine separately and require evidence of a residual deficit for their combination.
+
+### Cycle 103 · 2026-12-28 03:31:49 UTC
+
+[Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](../protection_activation_recovery/held.md) · [Paired review](2026-12-28.06.json)
+
+The positive R/G prediction failed on new reads. Lower its priority. Add decanoic acid plus perampanel (medicine) on hold. The pair directly affects receptors without establishing useful recovery.

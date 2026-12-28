@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 103 · 2026-12-28 03:31:49 UTC
+
+[Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](../../protection_activation_recovery/held.md) · [Paired review](2026-12-28.06.json)
+
+New H entry. Circulating decanoate after a triglyceride blend does not quantify simultaneous unbound concentrations. A unit discrepancy in the tissue paper needs resolution.
+
 ### Cycle 102 · 2026-12-28 02:48:42 UTC
 
 [Two Gria2 editing sites and the cost of limiting calcium](../../protection_activation_recovery/editing.md) · [Paired review](2026-12-28.05.json)

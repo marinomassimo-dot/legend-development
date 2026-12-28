@@ -1,0 +1,26 @@
+{
+  "id": "par-hdsens",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "held.md",
+  "line": 11,
+  "topics": [
+    "GRIA2",
+    "ADARB1"
+  ],
+  "related": [
+    "finding:par-hdreads",
+    "finding:par-edbio"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Scale and robustness",
+  "finding": "Sex-specific estimates have opposite signs. The omission range crosses zero. No robust association.",
+  "limits": "Ten animals. Unadjusted and conditioned on sufficient site coverage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}
