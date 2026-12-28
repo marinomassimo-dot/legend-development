@@ -1,0 +1,29 @@
+{
+  "id": "par-orgstate",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "organ_transfer.md",
+  "line": 21,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-orgt",
+    "finding:par-octa"
+  ],
+  "context": "WWOX state transitions · cycle 138 · public evidence only",
+  "endpoint": "Recruitment direction",
+  "finding": "Pathway and state can change the direction of recruitment.",
+  "limits": "Different circuits and no WWOX perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.41",
+  "evidence_sets": [
+    "pmid-30811979",
+    "pmid-33737458"
+  ],
+  "show_limits": true,
+  "pmid": "30811979",
+  "source_blob": "d5ba187a2e28766956378e4810f6f806f6d52122",
+  "portfolio": "RP-082"
+}

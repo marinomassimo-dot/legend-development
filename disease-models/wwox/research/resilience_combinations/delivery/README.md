@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 138 · 2026-12-28 15:55:01 UTC
+
+[An organoid activity contrast survives while gamma and chloride claims narrow](../../protection_activation_recovery/organ_transfer.md) · [Paired review](2026-12-28.41.json)
+
+Neither the RNA contrast nor the shift in ionic conditions identifies a better joint exposure.
+
 ### Cycle 137 · 2026-12-28 15:49:10 UTC
 
 [Who carries the activity contrast and who bears the ionic cost?](../../protection_activation_recovery/overlap.md) · [Paired review](2026-12-28.40.json)

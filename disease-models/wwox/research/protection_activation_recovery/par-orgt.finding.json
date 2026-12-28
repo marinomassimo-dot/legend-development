@@ -1,0 +1,28 @@
+{
+  "id": "par-orgt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "organ_transfer.md",
+  "line": 17,
+  "topics": [
+    "GABA",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-orgrna",
+    "finding:par-otim"
+  ],
+  "context": "WWOX state transitions · cycle 138 · public evidence only",
+  "endpoint": "Spectral check",
+  "finding": "Week seven gamma difference marked nonsignificant while both loss lines show lower slow power at week fifteen than week seven.",
+  "limits": "No paired transcript or transport measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.41",
+  "evidence_sets": [
+    "pmid-34268881"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "d5ba187a2e28766956378e4810f6f806f6d52122",
+  "portfolio": "RP-082"
+}

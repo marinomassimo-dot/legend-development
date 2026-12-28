@@ -856,3 +856,9 @@ Drop the broad excitatory transcription premise. Keep stress-dependent functiona
 [Who carries the activity contrast and who bears the ionic cost?](../protection_activation_recovery/overlap.md) · [Paired review](2026-12-28.40.json)
 
 Retain afferent-specific recruitment and simultaneous chloride and potassium recovery as distinct checks.
+
+### Cycle 138 · 2026-12-28 15:55:01 UTC
+
+[An organoid activity contrast survives while gamma and chloride claims narrow](../protection_activation_recovery/organ_transfer.md) · [Paired review](2026-12-28.41.json)
+
+Preserve the relative activity result. Separate age-dependent rhythms and bidirectional ionic effects.

@@ -1,0 +1,28 @@
+{
+  "id": "par-orgref",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "organ_transfer.md",
+  "line": 15,
+  "topics": [
+    "SLC12A5",
+    "HCN2",
+    "KCNJ6"
+  ],
+  "related": [
+    "finding:par-orgrna",
+    "finding:par-accl"
+  ],
+  "context": "WWOX state transitions · cycle 138 · public evidence only",
+  "endpoint": "Reference sensitivity",
+  "finding": "Human organoid SLC12A5 relative to SLC12A2 rises 1.549-fold.",
+  "limits": "No evidence of chloride gradient restoration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.41",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "d5ba187a2e28766956378e4810f6f806f6d52122",
+  "portfolio": "RP-082"
+}

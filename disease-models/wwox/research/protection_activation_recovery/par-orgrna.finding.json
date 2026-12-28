@@ -1,0 +1,27 @@
+{
+  "id": "par-orgrna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "organ_transfer.md",
+  "line": 13,
+  "topics": [
+    "NPTX2",
+    "ARC"
+  ],
+  "related": [
+    "finding:par-orgpart",
+    "finding:par-acact"
+  ],
+  "context": "WWOX state transitions · cycle 138 · public evidence only",
+  "endpoint": "Human relative shift",
+  "finding": "NPTX2 relative to ARC rises 3.918-fold in organoids.",
+  "limits": "Six libraries from one genetic background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.41",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "d5ba187a2e28766956378e4810f6f806f6d52122",
+  "portfolio": "RP-082"
+}

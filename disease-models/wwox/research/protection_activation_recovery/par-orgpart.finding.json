@@ -1,0 +1,27 @@
+{
+  "id": "par-orgpart",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "organ_transfer.md",
+  "line": 9,
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "PROX1"
+  ],
+  "related": [
+    "finding:par-ostr"
+  ],
+  "context": "WWOX state transitions · cycle 138 · public evidence only",
+  "endpoint": "Signed contributions",
+  "finding": "Prox1-detected profiles account for 44 percent of the Nptx2 increment while opposing the Arc decline.",
+  "limits": "Strata share one pool per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.41",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "d5ba187a2e28766956378e4810f6f806f6d52122",
+  "portfolio": "RP-082"
+}

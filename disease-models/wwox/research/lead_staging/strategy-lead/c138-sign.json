@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "KCC2 modulation could have opposite potassium consequences under different loading",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 138 · targeted evidence. PMID 37537840 and 20211979.",
+ "causal_statement": "Local ion gradients may move transport across reversal during the same event.",
+ "falsifier": "Simultaneously measure both ion trajectories across excitatory and inhibitory phases. A stable sign despite demonstrated reversal would challenge the account.",
+ "transfer_limit": "Different preparations and pharmacology.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/organ_transfer.md) · RP-082"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Different histories could converge on higher NPTX2 relative to ARC",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 138 · targeted evidence. GSE156243 and GSE158684.",
+ "causal_statement": "NPTX2 may persist after the activity associated with ARC has ended.",
+ "falsifier": "At matched input and maturity compare transcription, surface release and recruitment. Synchronous changes with matching decay weaken the interpretation.",
+ "transfer_limit": "Cross-sectional expression cannot establish order.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/organ_transfer.md) · RP-082"
+ ]
+}

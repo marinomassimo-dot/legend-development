@@ -107,3 +107,7 @@ Cycle 136. Drop the broad excitatory transcription premise. Keep stress-dependen
 ### [Cycle 137 · Who carries the activity contrast and who bears the ionic cost?](../protection_activation_recovery/overlap.md)
 
 Cycle 137. Retain afferent-specific recruitment and simultaneous chloride and potassium recovery as distinct checks. Partition activity signals by stratum and check human transfer, state dependence and joint ion measurements.
+
+### [Cycle 138 · An organoid activity contrast survives while gamma and chloride claims narrow](../protection_activation_recovery/organ_transfer.md)
+
+Cycle 138. Preserve the relative activity result. Separate age-dependent rhythms and bidirectional ionic effects. Test the relative HCN2 and KCNJ6 observation against cell composition, related subunits and coupling.
