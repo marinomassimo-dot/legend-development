@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Glial support may spare the glutathione pool despite reduced neuronal capacity",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 151 · targeted evidence. PMID 19150461 Table 3.",
+ "causal_statement": "Precursor transfer could raise glutathione despite partial enzyme limitation.",
+ "falsifier": "Compare isotope incorporation with cell-selective support. Persistence without glial input weakens necessity.",
+ "transfer_limit": "Distinct disease model.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/swap151.md) · RP-082"
+ ]
+}

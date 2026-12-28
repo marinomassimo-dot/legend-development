@@ -1,0 +1,28 @@
+{
+  "id": "par-swapc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "swap151.md",
+  "line": 25,
+  "topics": [
+    "NAC",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-idamount"
+  ],
+  "context": "WWOX state transitions · cycle 151 · public evidence only",
+  "endpoint": "Active source alternative",
+  "finding": "Parent detected after conjugate in rats. Cellular NRF2 effect is compatible with dissociation.",
+  "limits": "Not neuronal coexposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.54",
+  "evidence_sets": [
+    "pmid-34202008",
+    "pmid-29747418"
+  ],
+  "show_limits": true,
+  "pmid": "34202008",
+  "source_blob": "8c138c49d6e0ae41c07c82adf3a3870f4513dbfe",
+  "portfolio": "RP-082"
+}

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 151 · 2026-12-28 17:32:23 UTC
+
+[Separate marker selection from the contribution of neighboring cells](../../protection_activation_recovery/swap151.md) · [Paired review](2026-12-28.54.json)
+
+Conjugate activity remains plausible while central delivery of active forms is unresolved.
+
 ### Cycle 150 · 2026-12-28 17:23:35 UTC
 
 [Test the cell definition before interpreting the recovery interval](../../protection_activation_recovery/identity150.md) · [Paired review](2026-12-28.53.json)

@@ -1,0 +1,30 @@
+{
+  "id": "par-swapq",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "swap151.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-idrev",
+    "finding:par-swapg",
+    "finding:par-swapa"
+  ],
+  "context": "WWOX state transitions · cycle 151 · public evidence only",
+  "endpoint": "Restrict the recycling interpretation",
+  "finding": "Support for a general elevation of recycling is withdrawn.",
+  "limits": "Retain a subset question.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.54",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-19150461"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8c138c49d6e0ae41c07c82adf3a3870f4513dbfe",
+  "portfolio": "RP-082"
+}

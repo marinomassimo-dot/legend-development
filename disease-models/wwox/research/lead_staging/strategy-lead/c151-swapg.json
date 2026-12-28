@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "An inhibitory subset may account for a recycling contrast",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 151 · targeted evidence. PMID 42039528 and swap151.tsv.",
+ "causal_statement": "Including non-fast profiles may elevate the guide-associated contrast.",
+ "falsifier": "Decompose guide and control counts at fixed weights. Diffuse contribution weakens this account.",
+ "transfer_limit": "Matching and detection remain coupled.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/swap151.md) · RP-082"
+ ]
+}
