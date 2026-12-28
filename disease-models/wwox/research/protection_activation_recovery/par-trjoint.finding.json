@@ -1,0 +1,31 @@
+{
+  "id": "par-trjoint",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 27,
+  "topics": [
+    "ADRB1",
+    "HCN2",
+    "HCN4",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-trrelay",
+    "finding:par-trcheck",
+    "finding:par-trbeta"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Adrb1 and channel balance",
+  "finding": "Adrb1 RNA 1.202. Four of 1,341 other matched target labels reached both exploratory cutoffs.",
+  "limits": "Same cohort and controls. Post hoc background comparison without inferential probability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

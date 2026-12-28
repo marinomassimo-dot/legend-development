@@ -63,3 +63,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 109 · A regional splice reversal, HCN timing and the cost of suppressing useful bursts](splicecheck.md) · Check conditional splice estimates against local junction evidence. Require more correctly timed responses before escalating a combination.
 
 [Cycle 110 · Arousal at seizure offset, regional HCN composition and reliable inhibitory timing](arousal.md) · Maintain both rankings. Separate discharge offset from usable behavior, and regional HCN balance from a uniform channel loss.
+
+[Cycle 111 · Entering and sustaining a responsive state](transition.md) · Entry and maintenance remain separate. The predicted spectral precursor failed. A thalamic RNA shift warrants a functional test. No change to either research order.

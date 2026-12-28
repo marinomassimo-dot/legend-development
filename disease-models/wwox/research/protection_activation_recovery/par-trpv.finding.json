@@ -1,0 +1,31 @@
+{
+  "id": "par-trpv",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 43,
+  "topics": [
+    "PVALB",
+    "Baylor",
+    "Noradrenaline"
+  ],
+  "related": [
+    "finding:par-trlate",
+    "finding:par-trbeta",
+    "finding:par-ofpv"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Inhibitory effects vary with the recipient",
+  "finding": "In mouse V1 a noradrenergic change at VIP to SST synapses was not detected at PV to SST synapses.",
+  "limits": "Preprint. This does not measure PV to pyramidal transmission in Wwox.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-42990452",
+    "pmid-35277502"
+  ],
+  "show_limits": true,
+  "pmid": "42990452",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,6 @@
+item	weighted	equal_litter	without_largest_group	litters_above_one	litters	both_above_one	removed_W
+Hcn2	1.063539	1.033122	0.934745	5	8	5	232
+Hcn4	0.926955	0.907995	0.855685	1	8	5	232
+Adrb1	1.201519	1.120248	1.841152	5	8	5	232
+Wwox	0.855455	0.811652	0.808621	0	8	5	232
+Hcn2_over_Hcn4	1.147346	1.137806	1.092393	7	8	5	232

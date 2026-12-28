@@ -1,0 +1,28 @@
+{
+  "id": "par-trcurves",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 17,
+  "topics": [
+    "Thalamus",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-trhold",
+    "finding:par-trlate"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "A late difference in the group curves",
+  "finding": "Thalamic sustained minus transient difference +0.517 early, +0.779 late.",
+  "limits": "Centered fMRI source units. Group curves cannot resolve individual prediction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-36114170"
+  ],
+  "show_limits": true,
+  "pmid": "36114170",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

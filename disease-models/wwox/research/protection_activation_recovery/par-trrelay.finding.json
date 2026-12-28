@@ -1,0 +1,31 @@
+{
+  "id": "par-trrelay",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 23,
+  "topics": [
+    "HCN2",
+    "HCN4",
+    "WWOX",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-trjoint",
+    "finding:par-trcheck",
+    "finding:par-ofbalance"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Test a thalamic extension of pooled HCN ratios",
+  "finding": "Predicted thalamic glutamatergic Hcn2 1.064, Hcn4 0.927 and ratio 1.147 in Wwox guide profiles.",
+  "limits": "Mosaic postnatal screen, predicted identity. Neither a deletion series nor P47T.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

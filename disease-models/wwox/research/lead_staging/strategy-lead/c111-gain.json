@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Thalamic adrenergic gain may differ from the pooled forebrain HCN prediction",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 111 · targeted results and public data. PMID 42039528. Cycle 111 guide-label reanalysis, 63 mice and eight litters on five-band support.",
+ "causal_statement": "A change in thalamic beta-adrenergic responsiveness may alter state entry. Higher Adrb1 RNA could also compensate for a weaker response. A ratio shift alone cannot specify function.",
+ "falsifier": "Retire the proposed increase in beta sensitivity if verified Wwox loss leaves matched beta-sensitive cAMP and channel responses unchanged or reduced in independently identified relay cells.",
+ "transfer_limit": "Post hoc shared-control comparisons with guide labels. The rare joint contrast is not a probability, and P47T, cell type and perturbation are not interchangeable.",
+ "links": [
+  "[Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082"
+ ]
+}

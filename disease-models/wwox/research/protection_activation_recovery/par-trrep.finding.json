@@ -1,0 +1,27 @@
+{
+  "id": "par-trrep",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "line": 13,
+  "topics": [
+    "EEG",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-trfirst",
+    "finding:par-trhold"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Disjoint pair sensitivity",
+  "finding": "Whole montage 5/11 positive, central derivations 6/11 in disjoint second pairs.",
+  "limits": "Same participants. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "chbmit"
+  ],
+  "show_limits": true,
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

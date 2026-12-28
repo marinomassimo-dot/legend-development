@@ -1,0 +1,32 @@
+{
+  "id": "par-trtone",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 35,
+  "topics": [
+    "Thalamus",
+    "Arousal",
+    "Noradrenaline"
+  ],
+  "related": [
+    "finding:par-trlc",
+    "finding:par-trbeta",
+    "finding:par-oflc"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Noradrenaline depends on state and history",
+  "finding": "Thalamic noradrenaline fluctuates during non-REM sleep in mice. Mean levels can exceed quiet wakefulness.",
+  "limits": "Other sleep models. No universal NE threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-34648731",
+    "pmid-32285002",
+    "pmid-39005471"
+  ],
+  "show_limits": true,
+  "pmid": "34648731",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

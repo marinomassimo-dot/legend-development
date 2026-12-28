@@ -694,3 +694,9 @@ Check conditional splice estimates against local junction evidence. Require more
 [Arousal at seizure offset, regional HCN composition and reliable inhibitory timing](../protection_activation_recovery/arousal.md) · [Paired review](2026-12-28.13.json)
 
 Maintain both rankings. Separate discharge offset from usable behavior, and regional HCN balance from a uniform channel loss.
+
+### Cycle 111 · 2026-12-28 12:20:15 UTC
+
+[Entering and sustaining a responsive state](../protection_activation_recovery/transition.md) · [Paired review](2026-12-28.14.json)
+
+Entry and maintenance remain separate. The predicted spectral precursor failed. A thalamic RNA shift warrants a functional test. No change to either research order.
