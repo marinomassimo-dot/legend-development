@@ -1,0 +1,29 @@
+{
+  "id": "par-trhold",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 15,
+  "topics": [
+    "Thalamus",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-trcurves",
+    "finding:par-trtask",
+    "finding:par-trentry"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Brief and sustained arousals",
+  "finding": "Thalamic activation occurred in transient as well as sustained behavioral arousals. Late activity differed.",
+  "limits": "Healthy adults. Outcomes define groups.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-36114170"
+  ],
+  "show_limits": true,
+  "pmid": "36114170",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

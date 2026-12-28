@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 111 · 2026-12-28 12:20:15 UTC
+
+[Entering and sustaining a responsive state](../../protection_activation_recovery/transition.md) · [Paired review](2026-12-28.14.json)
+
+Retain both orders. Adult atomoxetine exposure and pupil change cannot name a useful pediatric partner. Reassessed nine comparisons at matched initial work.
+
 ### Cycle 110 · 2026-12-28 09:59:28 UTC
 
 [Arousal at seizure offset, regional HCN composition and reliable inhibitory timing](../../protection_activation_recovery/arousal.md) · [Paired review](2026-12-28.13.json)

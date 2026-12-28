@@ -1,0 +1,30 @@
+{
+  "id": "par-trlc",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 39,
+  "topics": [
+    "Atomoxetine",
+    "Noradrenaline"
+  ],
+  "related": [
+    "finding:par-trtone",
+    "finding:par-trbeta",
+    "finding:par-ofgal"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Exposure and behavioral separation",
+  "finding": "Adult CSF to plasma atomoxetine ratio 0.3% by AUC versus 11% predose. Separate study found no demonstrated sensitivity increase.",
+  "limits": "Different adult cohorts. No joint pediatric exposure or HCN specificity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-27755221",
+    "pmid-41803490"
+  ],
+  "show_limits": true,
+  "pmid": "27755221",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

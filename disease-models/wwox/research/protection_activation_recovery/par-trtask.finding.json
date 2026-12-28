@@ -1,0 +1,28 @@
+{
+  "id": "par-trtask",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 19,
+  "topics": [
+    "Thalamus",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:par-trhold",
+    "finding:par-trlate"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Postictal performance is task dependent",
+  "finding": "Rat avoidance responses 17.8% with sham versus 66.1% with central lateral stimulation.",
+  "limits": "Nine rats. No direct WWOX evidence or intervention proposal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-32826310"
+  ],
+  "show_limits": true,
+  "pmid": "32826310",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

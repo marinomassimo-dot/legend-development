@@ -1,0 +1,29 @@
+{
+  "id": "par-trfirst",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "line": 11,
+  "topics": [
+    "EEG",
+    "Epilepsy",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-trrep",
+    "finding:par-trpause",
+    "finding:par-ofsign"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Within-person continuing seizure comparison",
+  "finding": "Change in gamma relative to delta before termination versus ongoing seizures was positive in 8/18, median −0.219 dB.",
+  "limits": "CHB-MIT, no paired behavioral, vigilance or WWOX assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "chbmit"
+  ],
+  "show_limits": true,
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

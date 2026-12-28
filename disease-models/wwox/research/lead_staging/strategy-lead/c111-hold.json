@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "State entry and persistence may have different determinants",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 111 · targeted results and public data. Setzer et al. PMID 36114170, Figure 6 source workbook. PMID 32826310, Figures 5–6.",
+ "causal_statement": "A transient response could follow preserved entry into an active state, with failure to maintain subsequent appropriate responses. A common cause of discharge termination and activation remains possible.",
+ "falsifier": "If the late thalamic difference vanishes after matching the early response and subsequent movement, withdraw it as a specific persistence marker. Compare ordinary arousals and internal pauses.",
+ "transfer_limit": "Healthy sleep and postictal rats do not establish benefit from seizures, a WWOX arousal defect or a treatment.",
+ "links": [
+  "[Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082"
+ ]
+}

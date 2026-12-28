@@ -1,0 +1,32 @@
+{
+  "id": "par-trentry",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "line": 3,
+  "topics": [
+    "Arousal",
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-trfirst",
+    "finding:par-trhold",
+    "finding:par-trlate",
+    "finding:par-ofwhen"
+  ],
+  "context": "Cycle 111. Separate sleep, epilepsy, Wwox guide assignment and actual performance. No therapeutic inference.",
+  "endpoint": "Separate entry from persistence",
+  "finding": "First response, sustained function and termination can dissociate.",
+  "limits": "Hypothesis in WWOX. No human functional gain established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.14",
+  "evidence_sets": [
+    "pmid-36114170",
+    "pmid-36779245"
+  ],
+  "show_limits": true,
+  "pmid": "36114170",
+  "source_blob": "e4babe219803b323dc33e653a83faa2528eef818",
+  "portfolio": "RP-082"
+}

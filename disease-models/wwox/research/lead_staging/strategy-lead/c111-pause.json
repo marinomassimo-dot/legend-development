@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Lasting state changes should distinguish true discharge ends from internal pauses",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 111 · targeted results and public data. Cycle 111 continuing seizure contrast, CHB-MIT DOI 10.13026/C2K01R. PMID 37404335 Figures 5–6.",
+ "causal_statement": "If a shared upstream process precedes termination and sustained response it should distinguish true endings from pauses followed by resumed discharges. The proposed generic gamma relative to delta increase failed.",
+ "falsifier": "Withdraw a candidate state marker if matched pauses show the same change, or if the first appropriate response is explained entirely by movement or stimulus-response time windows crossing offset.",
+ "transfer_limit": "No behavioral validation in CHB-MIT. Absence fragmentation and refractory seizures in another cohort do not establish episode type in WWOX.",
+ "links": [
+  "[Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082"
+ ]
+}
