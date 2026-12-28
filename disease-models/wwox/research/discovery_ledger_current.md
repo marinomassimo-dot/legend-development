@@ -5818,3 +5818,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No measured neural glycan.
 - [Scientific comparison and replay](protection_activation_recovery/glyco159.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-240 — Loss of target support could preferentially impair CCK input despite restored PV recruitment
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 160 · targeted evidence. PMID 27707967 Figs 4 and 9–11 and PMID 38179984 Fig 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c160-ancpost.json`.
+- **Causal statement:** Postsynaptic dystroglycan dysfunction could limit one perisomatic input more than another.
+- **Falsifying experiment / counter:** Preserved target glycan and CCK transmission with impaired PV recruitment would downgrade this mechanism.
+- **Transfer limit to WWOX:** Target evidence remains outside WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/anchor160.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-141 — Contact maintenance and initial formation may differ in timing
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 160 · targeted evidence. PMID 40473926 Fig 5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c160-anctime.json`.
+- **Causal statement:** A delayed inhibitory deficit might reflect maintenance after initial contact formation.
+- **Falsifying experiment / counter:** Test restoring mature function after contacts are established. Failure to recover despite matched contacts would separate plasticity from restoration.
+- **Transfer limit to WWOX:** Deletion overlaps early development.
+- [Scientific comparison and replay](protection_activation_recovery/anchor160.md) · RP-082
+- **Not medical advice.**
