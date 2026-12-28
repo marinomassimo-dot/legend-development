@@ -163,3 +163,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 156 · Retention versus recycling at neuronal EAAT3](shuttle156.md) · Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA.
 
 [Cycle 157 · A higher trafficking ratio can mean different things](matched157.md) · Shift the mechanistic focus to surface cargo and opposing glial effects. No co-treatment benefit demonstrated.
+
+[Cycle 158 · Is the impaired step recycling, first delivery or release?](cargo158.md) · Lower the priority of a direct trafficking RNA mechanism. Preserve functional comparisons of spike arrival, calcium coupling and filling.

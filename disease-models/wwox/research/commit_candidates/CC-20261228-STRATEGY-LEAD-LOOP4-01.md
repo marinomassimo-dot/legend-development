@@ -187,3 +187,7 @@ Cycle 156. Prioritize a contrast between substrate delivery and transporter loca
 ### [Cycle 157 · A higher trafficking ratio can mean different things](../protection_activation_recovery/matched157.md)
 
 Cycle 157. Shift the mechanistic focus to surface cargo and opposing glial effects. No co-treatment benefit demonstrated. Resolve recycling signal specificity and determine whether EAAT3 or calcium channel cargo better predicts inhibition.
+
+### [Cycle 158 · Is the impaired step recycling, first delivery or release?](../protection_activation_recovery/cargo158.md)
+
+Cycle 158. Lower the priority of a direct trafficking RNA mechanism. Preserve functional comparisons of spike arrival, calcium coupling and filling. Distinguish first-pass secretory maturation from recycling and substrate delivery at a release-relevant cargo.

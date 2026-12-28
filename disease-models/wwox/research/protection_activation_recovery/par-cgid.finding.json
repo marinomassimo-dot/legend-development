@@ -1,0 +1,27 @@
+{
+  "id": "par-cgid",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cargo158.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-mtan"
+  ],
+  "context": "WWOX state transitions · cycle 158 · public evidence only",
+  "endpoint": "Endosome comparator",
+  "finding": "Reconstruct common support for separate guides and a broader expression reference.",
+  "limits": "Descriptive markers.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.61",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "71322da024b975cb6ea60898583abea790d36481",
+  "portfolio": "RP-082"
+}
