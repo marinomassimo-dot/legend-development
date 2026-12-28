@@ -1,0 +1,29 @@
+{
+  "id": "gss-induction-pathway",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "40dda6c4836a0c8ef3abd4ab720bd549b836d577",
+  "line": 19,
+  "topics": [
+    "PRKCE",
+    "NRF2",
+    "GSS"
+  ],
+  "related": [
+    "finding:gss-induction-assay",
+    "finding:gss-induction-availability",
+    "finding:neuronal-gss-induction",
+    "compound:gamma_glutamylcysteine"
+  ],
+  "context": "Rat PC12 cells after oxygen and glucose deprivation.",
+  "endpoint": "Pharmacological dependency",
+  "finding": "With γ-GC, PKCε inhibition attenuated NRF2 translocation and NRF2 inhibition attenuated GSS and glutathione responses.",
+  "limits": "Separate inhibitor observations. Survival and target specificity unresolved. No WWOX loss.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmc9495808"
+  ],
+  "show_limits": true
+}

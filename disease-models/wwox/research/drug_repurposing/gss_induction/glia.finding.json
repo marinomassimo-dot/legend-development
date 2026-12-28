@@ -1,0 +1,28 @@
+{
+  "id": "gss-induction-glia",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "40dda6c4836a0c8ef3abd4ab720bd549b836d577",
+  "line": 13,
+  "topics": [
+    "NRF2",
+    "GSS",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:gss-induction-availability",
+    "finding:gss-induction-decision",
+    "finding:neuronal-gss-entry"
+  ],
+  "context": "P17 hippocampus after neuronal deletion, alternative astrocyte gate.",
+  "endpoint": "Glial rival",
+  "finding": "Nfe2l2 ratio 0.409 alongside Gss 3.077 in astrocyte-enriched nuclei.",
+  "limits": "5 vs 16 Gss UMIs, one pool per arm. Neither glial deletion nor transfer established.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gss-induction-scaling",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "40dda6c4836a0c8ef3abd4ab720bd549b836d577",
+  "line": 29,
+  "topics": [
+    "GSS",
+    "NRF2"
+  ],
+  "related": [
+    "finding:gss-induction-exon",
+    "finding:gss-induction-region",
+    "finding:gss-induction-decision",
+    "finding:neuronal-gss-bulk"
+  ],
+  "context": "P17 neuronal deletion, bulk hippocampus and cortex.",
+  "endpoint": "Recovery at equal coding pair total",
+  "finding": "Scaling Gss-201 and 203 to their control sum leaves 6.2% of reference 201 in hippocampus versus 101.5% in cortex.",
+  "limits": "Arithmetic scenario. Adding RNA in control proportions gives 68.2% in hippocampus. Two of three loss libraries have zero assigned 201.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "ensembl-mouse-92"
+  ],
+  "show_limits": true
+}

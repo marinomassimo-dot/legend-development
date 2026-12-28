@@ -1,0 +1,29 @@
+{
+  "id": "gss-induction-assay",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "40dda6c4836a0c8ef3abd4ab720bd549b836d577",
+  "line": 21,
+  "topics": [
+    "NRF2",
+    "GSS"
+  ],
+  "related": [
+    "finding:gss-induction-pathway",
+    "finding:gss-induction-exon",
+    "finding:gss-induction-decision",
+    "finding:neuronal-gss-induction"
+  ],
+  "context": "Rat Gss Table S1, GRCr8 reference cDNAs and immunoblot.",
+  "endpoint": "Long product identification",
+  "finding": "Three transcripts share the 247 nt product. Two predicted proteins near 52 kDa could fit the band.",
+  "limits": "Reference matches only. Actual protein identity and catalytic activity unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmc9495808",
+    "ensembl-grcr8-gss"
+  ],
+  "show_limits": true
+}
