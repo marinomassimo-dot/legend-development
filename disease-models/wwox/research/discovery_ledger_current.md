@@ -5092,3 +5092,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Sparse mixed-class nuclear RNA with no direct firing readout.
 - [Scientific comparison and replay](protection_activation_recovery/history.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-206 — Reducing fragmentation might leave a deficit in the next useful response
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 127 · targeted evidence. PMID 35902628 Figures 1 and 5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c127-consolidation.json`.
+- **Causal statement:** State consolidation and circuit integration could recover separately.
+- **Falsifying experiment / counter:** Weaken if tracking shows simultaneous normalization of coupling and correct discrimination under matched state exposure.
+- **Transfer limit to WWOX:** Developmental oxidative stress model without direct WWOX validation.
+- [Scientific comparison and replay](protection_activation_recovery/cosk.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-109 — Guide-depth conditioning may shift the comparison set more than the biological signal
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 127 · targeted evidence. PMID 42039528 mixed RT-ZI, rebuilt matches. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c127-reweight.json`.
+- **Causal statement:** Dropping unmatched profiles can change the estimated contrast even without changing the controls within each group.
+- **Falsifying experiment / counter:** Weaken if the same profiles retain the ratio after alternative control weighting.
+- **Transfer limit to WWOX:** Few profiles and no direct electrophysiology.
+- [Scientific comparison and replay](protection_activation_recovery/cosk.md) · RP-082
+- **Not medical advice.**
