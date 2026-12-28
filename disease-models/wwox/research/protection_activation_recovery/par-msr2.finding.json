@@ -1,0 +1,28 @@
+{
+  "id": "par-msr2",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "stage172.md",
+  "line": 27,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-msq2",
+    "finding:par-msv2"
+  ],
+  "context": "WWOX state transitions · cycle 172 · public evidence only",
+  "endpoint": "Functional control",
+  "finding": "A separate dendritic probe could identify increased gain mistaken for restoration.",
+  "limits": "No combination evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.75",
+  "evidence_sets": [
+    "pmid-30177704"
+  ],
+  "show_limits": true,
+  "pmid": "30177704",
+  "source_blob": "298ff9a48ad3bf0129261b7cd2eb4278786b36e0",
+  "portfolio": "RP-082"
+}

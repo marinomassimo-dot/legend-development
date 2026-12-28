@@ -1,0 +1,29 @@
+{
+  "id": "par-msq2",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "stage172.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-fgq1",
+    "finding:par-mso2",
+    "finding:par-msd2"
+  ],
+  "context": "WWOX state transitions · cycle 172 · public evidence only",
+  "endpoint": "Next command",
+  "finding": "Separate conditioning history from output specific to the next command.",
+  "limits": "Proposed distinction without a direct WWOX test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.75",
+  "evidence_sets": [
+    "pmid-40668033"
+  ],
+  "show_limits": true,
+  "pmid": "40668033",
+  "source_blob": "298ff9a48ad3bf0129261b7cd2eb4278786b36e0",
+  "portfolio": "RP-082"
+}

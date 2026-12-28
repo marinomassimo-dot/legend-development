@@ -1,0 +1,26 @@
+{
+  "id": "par-msm2",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "stage172.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-mss2"
+  ],
+  "context": "WWOX state transitions · cycle 172 · public evidence only",
+  "endpoint": "Developmental controls",
+  "finding": "Progenitor, NMDA and chloride marker ratios do not give a single developmental ordering.",
+  "limits": "Not longitudinal or within cell.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.75",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "298ff9a48ad3bf0129261b7cd2eb4278786b36e0",
+  "portfolio": "RP-082"
+}

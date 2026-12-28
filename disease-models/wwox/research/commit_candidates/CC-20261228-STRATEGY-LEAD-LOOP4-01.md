@@ -243,3 +243,7 @@ Cycle 170. Keep the tonic pair on hold. Require temporal function and region-spe
 ### [Cycle 171 · A rising receptor ratio can hide two losses](../protection_activation_recovery/field171.md)
 
 Cycle 171. Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction. Resolve maturity, dendritic NMDA gating and offset activity before inferring recovery.
+
+### [Cycle 172 · Prior input can shape apparent recovery without a new command](../protection_activation_recovery/stage172.md)
+
+Cycle 172. Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery. Test whether SST abundance or PV state could alter pause and restart independently of energy.

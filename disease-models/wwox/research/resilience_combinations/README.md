@@ -1060,3 +1060,9 @@ Keep the tonic pair on hold. Require temporal function and region-specific contr
 [A rising receptor ratio can hide two losses](../protection_activation_recovery/field171.md) · [Paired review](2026-12-28.74.json)
 
 Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction.
+
+### Cycle 172 · 2026-12-28 21:02:37 UTC
+
+[Prior input can shape apparent recovery without a new command](../protection_activation_recovery/stage172.md) · [Paired review](2026-12-28.75.json)
+
+Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery.

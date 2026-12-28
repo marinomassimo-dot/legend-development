@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Different stage and cell composition may invert the receptor RNA contrast",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 172 · targeted evidence. GSE156243 and PMID 34268881.",
+ "causal_statement": "Changing contributions of different interneurons may shift bulk receptor RNA even with unchanged within-class expression.",
+ "falsifier": "Retain the sign within a common developmental subpopulation before invoking receptor substitution.",
+ "transfer_limit": "One organoid background and different preparations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/stage172.md) · RP-082"
+ ]
+}
