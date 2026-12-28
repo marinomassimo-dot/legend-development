@@ -5268,3 +5268,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The expression subset is anatomically mixed.
 - [Scientific comparison and replay](protection_activation_recovery/neighbor.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-214 — Baseline displacement could determine the meaning of apparent chloride recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 135 · targeted evidence. PMID 27853135 Figure 4 and PMID 36889319 Figure 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c135-chloride.json`.
+- **Causal statement:** After depletion a slower return may reflect restricted entry rather than failed extrusion.
+- **Falsifying experiment / counter:** Test matched overload and physiological inhibitory efficacy independently of an entry block.
+- **Transfer limit to WWOX:** No paired WWOX intervention.
+- [Scientific comparison and replay](protection_activation_recovery/pairtime.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-117 — The pentraxin contrast could report recent seizure history
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 135 · targeted evidence. GSE215425, GSE241219 and GSE319769 paired directions. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c135-history.json`.
+- **Causal statement:** A later activity-dependent process could leave Nptx2 elevated after Arc falls.
+- **Falsifying experiment / counter:** Challenge in preparations with controlled recent activity and matched source classes.
+- **Transfer limit to WWOX:** Bulk kinetics and distinct time courses.
+- [Scientific comparison and replay](protection_activation_recovery/pairtime.md) · RP-082
+- **Not medical advice.**
