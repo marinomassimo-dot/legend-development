@@ -5708,3 +5708,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Aggregate sensitivity only.
 - [Scientific comparison and replay](protection_activation_recovery/reroute154.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-235 — Astrocyte support could overlap direct precursor rescue
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 155 · targeted evidence. PMID 20855618 Fig 2C and PMID 34638900 Fig 2. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c155-clover.json`.
+- **Causal statement:** At matched neuronal GSH the glial contribution may cease to add to NAC.
+- **Falsifying experiment / counter:** An independent late gain at matched precursor and product would retain another glial route.
+- **Transfer limit to WWOX:** Different injury models.
+- [Scientific comparison and replay](protection_activation_recovery/clean155.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-136 — The effect of NAC on excitation could depend on local speciation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 155 · targeted evidence. PMID 22137594 Figs 2–4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c155-cltonic.json`.
+- **Causal statement:** A different mix of parent and cysteine could reverse a synaptic response.
+- **Falsifying experiment / counter:** Compare measured free species at the bouton with exchange disabled and uptake matched. A stable sign challenges this mechanism.
+- **Transfer limit to WWOX:** Adult CSF values do not identify local exposures.
+- [Scientific comparison and replay](protection_activation_recovery/clean155.md) · RP-082
+- **Not medical advice.**
