@@ -5378,3 +5378,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Mouse dopamine cell comparator only.
 - [Scientific comparison and replay](protection_activation_recovery/balance.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-219 — Slow deactivation may persist after metabolic recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 140 · targeted evidence. PMID 20453851 and 12807991. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c140-decay.json`.
+- **Causal statement:** Signaling kinetics could limit restart despite sufficient ATP.
+- **Falsifying experiment / counter:** At equal peak inhibition compare ATP and GIRK current recovery. Resumption tied to ATP alone across perturbations would weaken the timing mechanism.
+- **Transfer limit to WWOX:** External preparations only.
+- [Scientific comparison and replay](protection_activation_recovery/tails.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-220 — Sparing of distal inhibition could accompany a proximal loss
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 140 · targeted evidence. GSE158681 and PMID 28487514. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c140-tail.json`.
+- **Causal statement:** A change in GIRK2 composition could favor one input location.
+- **Falsifying experiment / counter:** Measure proximal and distal slow currents separately. An unchanged input contrast despite verified isoform redistribution would weaken the account.
+- **Transfer limit to WWOX:** Bulk estimated RNA and no WWOX protein evidence.
+- [Scientific comparison and replay](protection_activation_recovery/tails.md) · RP-082
+- **Not medical advice.**
