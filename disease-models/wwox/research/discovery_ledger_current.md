@@ -4806,3 +4806,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One guide screen. Detection does not measure conductance.
 - [Scientific comparison and replay](protection_activation_recovery/convergence.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-190 — KCTD16 could alter late inhibition through two opposed mechanisms
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 114 · targeted evidence. PMID 39914775, PMID 28003345 and PMID 29106983. Public guide reanalysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c114-scaffold.json`.
+- **Causal statement:** Voltage recruitment of tethered channels may shorten inhibition while altered potassium kinetics prolong it elsewhere.
+- **Falsifying experiment / counter:** Separate the two by varying prior inhibition with voltage matched and quantifying both local cAMP and late current. Reject a tether explanation without localization and selective dependence.
+- **Transfer limit to WWOX:** Kctd16 detection is common. The direct scaffold experiment concerns dopamine neurons.
+- [Scientific comparison and replay](protection_activation_recovery/specificity.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-099 — Selecting entries by duration can mimic maintained function
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 114 · targeted evidence. PhysioNet Sleep-EDF SC doi 10.13026/C2X676. Public aggregate reanalysis and PMID 22727943. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c114-survival.json`.
+- **Causal statement:** Omission of brief failures could inflate the apparent persistence of a response even over equal future intervals.
+- **Falsifying experiment / counter:** Weaken this explanation if unconditional accuracy from all attempts and fixed-landmark persistence improve together with unchanged entry rates.
+- **Transfer limit to WWOX:** Wake labels lack behavioral information. No direct WWOX data.
+- [Scientific comparison and replay](protection_activation_recovery/specificity.md) · RP-082
+- **Not medical advice.**
