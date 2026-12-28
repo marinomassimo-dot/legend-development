@@ -6082,3 +6082,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** RNA and current are different measurements.
 - [Scientific comparison and replay](protection_activation_recovery/field171.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-153 — Different stage and cell composition may invert the receptor RNA contrast
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 172 · targeted evidence. GSE156243 and PMID 34268881. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c172-msm2.json`.
+- **Causal statement:** Changing contributions of different interneurons may shift bulk receptor RNA even with unchanged within-class expression.
+- **Falsifying experiment / counter:** Retain the sign within a common developmental subpopulation before invoking receptor substitution.
+- **Transfer limit to WWOX:** One organoid background and different preparations.
+- [Scientific comparison and replay](protection_activation_recovery/stage172.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-252 — Conditioning history could masquerade as restored output
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 172 · targeted evidence. PMID 40668033 experiment 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c172-mso2.json`.
+- **Causal statement:** Prior excitation can increase rebound, reducing the fraction of second responses attributable to a new command.
+- **Falsifying experiment / counter:** Preserved improvements above matched omission responses at different delays would weaken this account.
+- **Transfer limit to WWOX:** Optogenetic manipulation in anaesthetized mouse V1.
+- [Scientific comparison and replay](protection_activation_recovery/stage172.md) · RP-082
+- **Not medical advice.**
