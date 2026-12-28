@@ -1,0 +1,27 @@
+{
+  "id": "par-gtkhis",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails.md",
+  "line": 11,
+  "topics": [
+    "KCNJ6",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-gtkreg"
+  ],
+  "context": "WWOX state transitions · cycle 140 · public evidence only",
+  "endpoint": "Time dependence",
+  "finding": "The acquired comparison changes direction from day three to seven.",
+  "limits": "Separate from congenital disease.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.43",
+  "evidence_sets": [
+    "gse319769",
+    "gse241219"
+  ],
+  "show_limits": true,
+  "source_blob": "0e091da6eeb273bb6ff73b137cf7cc30549d2b2e",
+  "portfolio": "RP-082"
+}

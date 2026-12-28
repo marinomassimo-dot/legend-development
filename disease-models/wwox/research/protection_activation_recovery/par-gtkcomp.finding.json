@@ -1,0 +1,29 @@
+{
+  "id": "par-gtkcomp",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "tails.md",
+  "line": 29,
+  "topics": [
+    "GABA",
+    "KCNJ6"
+  ],
+  "related": [
+    "finding:par-gtkkin",
+    "finding:par-blload"
+  ],
+  "context": "WWOX state transitions · cycle 140 · public evidence only",
+  "endpoint": "Presynaptic alternative",
+  "finding": "A reduction in drive can outlast the postsynaptic pause.",
+  "limits": "Exposure and compartment mismatch.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.43",
+  "evidence_sets": [
+    "pmid-31578230",
+    "pmid-9331358"
+  ],
+  "show_limits": true,
+  "pmid": "31578230",
+  "source_blob": "0e091da6eeb273bb6ff73b137cf7cc30549d2b2e",
+  "portfolio": "RP-082"
+}

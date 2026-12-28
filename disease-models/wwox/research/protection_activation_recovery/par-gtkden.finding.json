@@ -1,0 +1,28 @@
+{
+  "id": "par-gtkden",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails.md",
+  "line": 23,
+  "topics": [
+    "KCNJ6",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-gtkct",
+    "finding:par-blx"
+  ],
+  "context": "WWOX state transitions · cycle 140 · public evidence only",
+  "endpoint": "Relative direction",
+  "finding": "Both P17 bulk ratios rise with both numerator and denominator falling.",
+  "limits": "Same study family as nuclei.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.43",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "0e091da6eeb273bb6ff73b137cf7cc30549d2b2e",
+  "portfolio": "RP-082"
+}

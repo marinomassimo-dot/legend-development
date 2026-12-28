@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Sparing of distal inhibition could accompany a proximal loss",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 140 · targeted evidence. GSE158681 and PMID 28487514.",
+ "causal_statement": "A change in GIRK2 composition could favor one input location.",
+ "falsifier": "Measure proximal and distal slow currents separately. An unchanged input contrast despite verified isoform redistribution would weaken the account.",
+ "transfer_limit": "Bulk estimated RNA and no WWOX protein evidence.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/tails.md) · RP-082"
+ ]
+}

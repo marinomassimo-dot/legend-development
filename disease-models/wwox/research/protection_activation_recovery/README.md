@@ -125,3 +125,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 138 · An organoid activity contrast survives while gamma and chloride claims narrow](organ_transfer.md) · Preserve the relative activity result. Separate age-dependent rhythms and bidirectional ionic effects.
 
 [Cycle 139 · The GIRK2 to HCN2 contrast survives, but the channel-family prediction does not](balance.md) · The subunit-specific relative signal survives but a common family shift fails. Test post-pause timing separately.
+
+[Cycle 140 · A relative GIRK2c shift without an increase in the longer isoform](tails.md) · Preserve the location-specific question and track prolonged inhibition independently of metabolic recovery.
