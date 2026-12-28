@@ -151,3 +151,7 @@ Cycle 147. Separate synthesis and recycling. No consistent direction across neur
 ### [Cycle 148 · The PV peroxide signal survives omissions but remains exploratory](../protection_activation_recovery/rdnull.md)
 
 Cycle 148. Favor direct GPX1 measurement. Litter stability cannot establish a need for selenium. Match cortical classes from the same animals and distinguish mechanism from delivery.
+
+### [Cycle 149 · Same-animal cortical comparisons change which redox question comes first](../protection_activation_recovery/rdclass.md)
+
+Cycle 149. Test synthesis and recycling alongside inhibitory output. No selective mitochondrial or selenium attribution. Challenge the paired cortical result with independent lineage, functional and exposure evidence.

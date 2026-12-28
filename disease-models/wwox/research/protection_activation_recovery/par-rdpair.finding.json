@@ -1,0 +1,30 @@
+{
+  "id": "par-rdpair",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdclass.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-rdnoise",
+    "finding:par-rdsplit",
+    "finding:par-rdtrans"
+  ],
+  "context": "WWOX state transitions · cycle 149 · public evidence only",
+  "endpoint": "Discriminating measurement",
+  "finding": "Compare synthesis with recycling and actual inhibitory output before partner selection.",
+  "limits": "No intervention in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.52",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-32653807"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9a3641d32f9a5da90786e1d90fd9c2ec18e6d0e5",
+  "portfolio": "RP-082"
+}

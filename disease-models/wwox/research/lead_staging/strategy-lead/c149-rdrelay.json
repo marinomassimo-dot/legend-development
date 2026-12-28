@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Improved firing could leave inhibitory transmission impaired",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 149 · targeted evidence. PMID 32653807 Figure 6.",
+ "causal_statement": "Vesicle supply or release may remain limiting despite better excitability.",
+ "falsifier": "Compare absolute late inhibitory charge per command and per presynaptic spike. Parallel restoration weakens dissociation.",
+ "transfer_limit": "Not tested with a WWOX compound pair.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/rdclass.md) · RP-082"
+ ]
+}

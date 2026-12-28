@@ -1,0 +1,28 @@
+{
+  "id": "par-rdper",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdclass.md",
+  "line": 11,
+  "topics": [
+    "GPX1",
+    "NNT"
+  ],
+  "related": [
+    "finding:par-rdcommon",
+    "finding:par-rdvote"
+  ],
+  "context": "WWOX state transitions · cycle 149 · public evidence only",
+  "endpoint": "Class specificity",
+  "finding": "The central resampling range for the Gpx1 class contrast includes unity.",
+  "limits": "Unequal engagement and limited clusters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.52",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9a3641d32f9a5da90786e1d90fd9c2ec18e6d0e5",
+  "portfolio": "RP-082"
+}

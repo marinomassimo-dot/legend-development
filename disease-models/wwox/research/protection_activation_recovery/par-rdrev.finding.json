@@ -1,0 +1,28 @@
+{
+  "id": "par-rdrev",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdclass.md",
+  "line": 17,
+  "topics": [
+    "GPX1",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-rdfun",
+    "finding:par-rdsplit"
+  ],
+  "context": "WWOX state transitions · cycle 149 · public evidence only",
+  "endpoint": "Upstream alternative",
+  "finding": "GPX1 loss can follow a disturbance of glutathione supply.",
+  "limits": "Marker expression in a different model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.52",
+  "evidence_sets": [
+    "pmid-39349423"
+  ],
+  "show_limits": true,
+  "pmid": "39349423",
+  "source_blob": "9a3641d32f9a5da90786e1d90fd9c2ec18e6d0e5",
+  "portfolio": "RP-082"
+}
