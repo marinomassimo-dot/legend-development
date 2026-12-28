@@ -193,3 +193,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 171 · A rising receptor ratio can hide two losses](field171.md) · Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction.
 
 [Cycle 172 · Prior input can shape apparent recovery without a new command](stage172.md) · Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery.
+
+[Cycle 173 · An interrupted interneuron can still respond to a new input](pause173.md) · Separate a high first-spike probability from sustained PV output. Retain the current conditional comparisons.

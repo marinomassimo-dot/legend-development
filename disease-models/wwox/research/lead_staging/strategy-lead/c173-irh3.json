@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Guide-dependent differences may resemble an SST channel change",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 173 · targeted evidence. PMID 42039528 and cycle 173 tables.",
+ "causal_statement": "Lower Kcna1 in SST-labelled nuclei may reflect which guides reached the subset.",
+ "falsifier": "Require consistency across guides with evidence of reduced Wwox and matched non-target and safe arms.",
+ "transfer_limit": "Small subgroup with uncertain RNA editing proxy.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/pause173.md) · RP-082"
+ ]
+}

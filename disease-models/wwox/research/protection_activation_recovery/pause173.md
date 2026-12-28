@@ -1,0 +1,31 @@
+# Cycle 173 · An interrupted interneuron can still respond to a new input
+
+[Discovery Loop 4](discovery_loop_4.md) · WWOX research · Public aggregate data · Strategy Lead, Keplero, SCI_CODEX and Galeno. Free assessment and Explore First 3.5. Targeted results, methods, legends and specified abstracts. No new complete reads.
+
+**Decision.** Ask separately whether PV recruitment is sufficient to produce a first spike, whether firing persists and whether its target receives inhibition. An increased SST/PVALB RNA ratio does not establish that SST cells drive a longer pause. Nor does an isolated spike exclude one. Test the first and second spike separately, inhibitory charge per command, later persistence and unintended events. Keep Kv3 support conditional on localization of the failed step.
+
+## 1 · What is actually shifting?
+
+**Tissue.** In [P17 Syn hippocampus](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158681), Sst/Pvalb is 7.323 times control. With Gad1+Gad2 as a shared denominator, Sst is 2.951 and Pvalb 0.403. [Syn cortex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158682) gives 2.068, 1.697 and 0.821. Cortical Pvalb relative to Kcnc1+Kcnc2+Syt2 is 1.091 (single omissions 0.931–1.300). [Human organoids](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243) yield 5.680, 1.076 and 0.189 for the first three estimates. PVALB relative to LHX6 instead reaches 1.423. Only two to eleven PVALB gene counts in the two WT samples. Do not equate any of these ratios with the number of active synapses.
+
+**Anatomy.** [PMID 30290271](https://pmc.ncbi.nlm.nih.gov/articles/PMC7104842/), Figs 1–2 and 5, reports 44% fewer PV-immunopositive hippocampal cells in a two-week constitutive knockout (seven mice per group), with a regional reduction in NPY staining. PV detectability can change during maturation. NPY labeling cannot identify compensating SST release. Neither model supplies an absolute measure of SST-mediated inhibition at an identified PV cell.
+
+**Mosaic.** Using the [published screen, PMID 42039528](https://pmc.ncbi.nlm.nih.gov/articles/PMC13108593/), 198 supported cortical inhibitory guide profiles across 54 mice give Sst 1.021 and Pvalb 1.003 without fixing subtype. The corresponding ratios of frequencies of predicted SST and PV identities are 1.254 and 0.948. Exact subtype matching forces those frequencies to agree and leaves 180 target profiles, Sst 1.171 (litter omissions 0.705–1.390) and Pvalb 1.076. Different support and partial targeting limit comparisons with the constitutive model. Identity classification may itself depend on residual gene expression.
+
+## 2 · Which cell could sustain a pause?
+
+**Channels.** In PV-labelled cortical profiles (96 targets across 44 mice), Kcna1+Kcna2+Kcna6 together give 1.007 (litter omissions 0.992–1.024), Kcna1 alone 1.053. In SST-labelled profiles (28 targets, 23 mice), the sum gives 0.891 and Kcna1 0.735 (89 target UMIs, litter omissions 0.696–0.794). SST Wwox itself is 0.924 (0.700–1.031). An association without reliable evidence of target engagement may be incidental. Check guides and reference arms before prioritizing it. No conductance or axonal location inferred.
+
+**Rival.** [PMID 38886063](https://pmc.ncbi.nlm.nih.gov/articles/PMC11236577/), Figs 7–8. Two model implementations diverged under injected noise, mean interruption 555.2 versus 3.4 ms for one comparison (ten noisy simulations per model). Slow inactivation could stabilize a pause whose restart threshold changes with delay. A strong inhibitory perturbation can also restart one model. Simulated durations cannot establish a disease interval.
+
+[Code](pause173.py) · [bulk](pause173bulk.tsv) · [matched cortical profiles](pause173.tsv). From repository root supply the three paths as in [cycle 150](identity150.md). Public feature hashes inherited from [convergence](convergence.sha256). Bulk geometric means and no offsets as in [cycle 172](stage172.md). Equal-mouse means of depth-normalized expression or identity indicators on shared support, against the mean of non-target and safe arms. Unfixed omits two annotation fields from exact matching. Intervals describe sensitivity to omitting one litter. No across-gene statistical screen or claim of replication. Both tables reproduced byte for byte.
+
+## 3 · Recruitment versus persistence
+
+**Restart.** [PMID 36787751](https://pmc.ncbi.nlm.nih.gov/articles/PMC10121938/), Figs 5A–G and 6G–J. In five mouse CA1 PV cells, a Schaffer collateral stimulus selected to be largely subthreshold at rest triggered an action potential on 4.7% of trials at rest versus 82.5% during interruption. The interrupted state was depolarized relative to rest. This comparison does not contrast two equally driven cells or measure restoration of normal sustained activity. In separate recordings the first spontaneously recovered spike was smaller (63.4 to 51.9 mV, 14 cells). Kv1-sensitive interruption decreased with dendrotoxin at matched initial rate. Only the simulation in Fig 7 and S6C separates the concurrent feedforward inhibitory component and finds sustained firing on its removal. See [earlier timing analysis](within.md).
+
+## 4 · Which pharmacological interpretation survives?
+
+**Function.** [PMID 40089466](https://pmc.ncbi.nlm.nih.gov/articles/PMC11910580/), Fig 10, behavioral results and Methods. The experimental Kv3 modulator AUT00201 improved a walking measure after mouse stroke while a precision grasp deficit persisted. The experimental GABA receptor modulator DDL-920 had a different task profile (12, 11 and eight post-stroke mice on AUT00201, DDL-920 and vehicle). The larger behavioral scope of one compound in this model does not establish superiority, shared brain exposure or a WWOX effect. AUT00201 is distinct from AUT00206. Neither result identifies the Baylor compound. Preserve a comparator for selective relief of tonic restraint, with stringent circuit and exposure checks.
+
+**Next four questions.** Does the SST Kcna1 contrast survive guide and reference substitution? Does preferential reduction of tonic inhibition on PV cells spare other cells? Can measured central exposure separate DDL-920 from a broader GABA effect? Is there a credible incremental pair to compare with Kv3 plus metabolic support?

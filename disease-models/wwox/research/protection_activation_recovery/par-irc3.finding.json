@@ -1,0 +1,27 @@
+{
+  "id": "par-irc3",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pause173.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-irm3"
+  ],
+  "context": "WWOX state transitions · cycle 173 · public evidence only",
+  "endpoint": "Kv1 transcripts",
+  "finding": "Kcna1 is lower in SST profiles with weak evidence of Wwox loss. PV Kv1 sum is near control.",
+  "limits": "Separate guide and control effects unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.76",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "ab302ae8372ded5f3bd6aff0f182f5c75b088e93",
+  "portfolio": "RP-082"
+}

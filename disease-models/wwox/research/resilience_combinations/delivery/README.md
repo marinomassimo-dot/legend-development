@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 173 · 2026-12-28 21:09:22 UTC
+
+[An interrupted interneuron can still respond to a new input](../../protection_activation_recovery/pause173.md) · [Paired review](2026-12-28.76.json)
+
+A motor effect from a distinct Kv3 modulator does not bridge AUT00206 or establish combined central exposure.
+
 ### Cycle 172 · 2026-12-28 21:02:37 UTC
 
 [Prior input can shape apparent recovery without a new command](../../protection_activation_recovery/stage172.md) · [Paired review](2026-12-28.75.json)

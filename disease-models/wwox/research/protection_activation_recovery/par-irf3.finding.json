@@ -1,0 +1,27 @@
+{
+  "id": "par-irf3",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pause173.md",
+  "line": 29,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-msr2"
+  ],
+  "context": "WWOX state transitions · cycle 173 · public evidence only",
+  "endpoint": "Specificity of motor output",
+  "finding": "Walking and precision tasks diverge under Kv3 modulation in a stroke model.",
+  "limits": "Different drug and model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.76",
+  "evidence_sets": [
+    "pmid-40089466"
+  ],
+  "show_limits": true,
+  "pmid": "40089466",
+  "source_blob": "ab302ae8372ded5f3bd6aff0f182f5c75b088e93",
+  "portfolio": "RP-082"
+}

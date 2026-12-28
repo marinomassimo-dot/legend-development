@@ -1,0 +1,27 @@
+{
+  "id": "par-irv3",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "pause173.md",
+  "line": 19,
+  "topics": [
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-irc3"
+  ],
+  "context": "WWOX state transitions · cycle 173 · public evidence only",
+  "endpoint": "Dependence on noise",
+  "finding": "Simulated pause duration is sensitive to intrinsic dynamics and noise.",
+  "limits": "Simulations only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.76",
+  "evidence_sets": [
+    "pmid-38886063"
+  ],
+  "show_limits": true,
+  "pmid": "38886063",
+  "source_blob": "ab302ae8372ded5f3bd6aff0f182f5c75b088e93",
+  "portfolio": "RP-082"
+}

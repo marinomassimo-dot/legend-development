@@ -1,0 +1,26 @@
+{
+  "id": "par-irt3",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pause173.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-msm2"
+  ],
+  "context": "WWOX state transitions · cycle 173 · public evidence only",
+  "endpoint": "SST versus PV",
+  "finding": "A large RNA ratio can reflect distinct changes in each component.",
+  "limits": "Cell numbers and inhibitory function unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.76",
+  "evidence_sets": [
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "ab302ae8372ded5f3bd6aff0f182f5c75b088e93",
+  "portfolio": "RP-082"
+}

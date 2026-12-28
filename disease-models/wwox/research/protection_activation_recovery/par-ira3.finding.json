@@ -1,0 +1,27 @@
+{
+  "id": "par-ira3",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pause173.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-irt3"
+  ],
+  "context": "WWOX state transitions · cycle 173 · public evidence only",
+  "endpoint": "PV staining",
+  "finding": "Less detectable hippocampal PV cannot establish greater SST input.",
+  "limits": "Different genotype and timing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.76",
+  "evidence_sets": [
+    "pmid-30290271"
+  ],
+  "show_limits": true,
+  "pmid": "30290271",
+  "source_blob": "ab302ae8372ded5f3bd6aff0f182f5c75b088e93",
+  "portfolio": "RP-082"
+}
