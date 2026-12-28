@@ -1,0 +1,27 @@
+{
+  "id": "par-rdperm",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdnull.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-rddiv"
+  ],
+  "context": "WWOX state transitions · cycle 148 · public evidence only",
+  "endpoint": "Matched label reassignment",
+  "finding": "Both Slc7a11 contrasts are too sparse to interpret.",
+  "limits": "Conditional exchangeability, selected family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.51",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "cf2c270d8aea47594fbe570225690f99afaa72b1",
+  "portfolio": "RP-082"
+}

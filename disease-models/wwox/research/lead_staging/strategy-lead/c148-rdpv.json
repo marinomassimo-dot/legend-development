@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "PV peroxide capacity may limit late inhibition",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 148 · targeted evidence. PMID 42039528 and PMID 10759548.",
+ "causal_statement": "A class-restricted peroxidase deficit could precede loss of inhibitory output.",
+ "falsifier": "Compare actual peroxidase activity with charge per spike across matched cortical classes. Preserved enzyme activity weakens this account.",
+ "transfer_limit": "Sparse post hoc association.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/rdnull.md) · RP-082"
+ ]
+}

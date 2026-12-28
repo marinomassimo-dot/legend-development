@@ -147,3 +147,7 @@ Cycle 146. Keep the redox comparison. Distinguish an almost restored pool from t
 ### [Cycle 147 · Antioxidant supply, recycling and demand can move apart](../protection_activation_recovery/redoxpanel.md)
 
 Cycle 147. Separate synthesis and recycling. No consistent direction across neuronal classes. Check conditional noise and mitochondrial versus cytosolic recovery.
+
+### [Cycle 148 · The PV peroxide signal survives omissions but remains exploratory](../protection_activation_recovery/rdnull.md)
+
+Cycle 148. Favor direct GPX1 measurement. Litter stability cannot establish a need for selenium. Match cortical classes from the same animals and distinguish mechanism from delivery.

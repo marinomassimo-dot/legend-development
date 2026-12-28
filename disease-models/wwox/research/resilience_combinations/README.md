@@ -916,3 +916,9 @@ Keep the redox comparison. Distinguish an almost restored pool from the capacity
 [Antioxidant supply, recycling and demand can move apart](../protection_activation_recovery/redoxpanel.md) · [Paired review](2026-12-28.50.json)
 
 Separate synthesis and recycling. No consistent direction across neuronal classes.
+
+### Cycle 148 · 2026-12-28 16:47:05 UTC
+
+[The PV peroxide signal survives omissions but remains exploratory](../protection_activation_recovery/rdnull.md) · [Paired review](2026-12-28.51.json)
+
+Favor direct GPX1 measurement. Litter stability cannot establish a need for selenium.
