@@ -5202,3 +5202,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Reconstituted transporter observations have no verified WWOX exposure bridge.
 - [Scientific comparison and replay](protection_activation_recovery/gverify.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-211 — Preserved inhibitory machinery can coexist with failed afferent drive
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 132 · targeted evidence. PMID 18245383 Figure 2, PMID 36070750 Figure 8. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c132-drive.json`.
+- **Causal statement:** A late normally facilitating inhibitory pathway could be lost despite intact isolated currents.
+- **Falsifying experiment / counter:** Match direct depolarization and afferent-evoked recruitment while retaining early and late readouts.
+- **Transfer limit to WWOX:** Generalization to WWOX is untested.
+- [Scientific comparison and replay](protection_activation_recovery/fixed.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-114 — A broader reduction can leave one subunit relatively prominent
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 132 · targeted evidence. PMID 42039528, same SST screen under fixed weights. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c132-mosaic.json`.
+- **Causal statement:** A change in cell-state composition might reduce Gria1 to Gria3 without increasing Gria4.
+- **Falsifying experiment / counter:** Apply finer cell calls independent of the endpoint when available and inspect other gene families.
+- **Transfer limit to WWOX:** No functional localization.
+- [Scientific comparison and replay](protection_activation_recovery/fixed.md) · RP-082
+- **Not medical advice.**
