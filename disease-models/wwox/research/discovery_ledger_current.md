@@ -4894,3 +4894,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Window summaries differ and cannot recover joint dynamics.
 - [Scientific comparison and replay](protection_activation_recovery/two_clock.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-196 — Transmitter availability may alter vesicle recycling independently of an ATP limitation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 118 · targeted evidence. PMID 24094108 and PMID 23486948 Figure 7. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c118-fill.json`.
+- **Causal statement:** A smaller cycling pool could reflect transmitter depletion, even when increasing energy supply adds little.
+- **Falsifying experiment / counter:** If restoring precursor at similar local ATP leaves content and cycling unchanged, lower this explanation. Check postsynaptic efficacy separately.
+- **Transfer limit to WWOX:** No demonstration of preserved terminal ATP in the cited supply studies.
+- [Scientific comparison and replay](protection_activation_recovery/spread.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-197 — A common cue may initiate a response with locally varying persistence
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 118 · targeted evidence. PMID 28509666 Figure 6 supplement 5 and PMID 34634460 Figure 2. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c118-sites.json`.
+- **Causal statement:** A widespread initial response may be followed by different local recovery times.
+- **Falsifying experiment / counter:** Reduce priority if matched windows and controlled input eliminate the difference. Disrupting the connection should reduce distant effects if cortical propagation is required.
+- **Transfer limit to WWOX:** Noise and common drive remain viable. No human WWOX inference.
+- [Scientific comparison and replay](protection_activation_recovery/spread.md) · RP-082
+- **Not medical advice.**
