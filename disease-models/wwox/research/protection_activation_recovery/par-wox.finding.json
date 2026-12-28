@@ -1,0 +1,28 @@
+{
+  "id": "par-wox",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 31,
+  "topics": [
+    "HCRTR2",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-wcr",
+    "finding:par-whold"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Sleep latency and performance",
+  "finding": "Adult infusion improved sleep latency and reaction time in idiopathic hypersomnia.",
+  "limits": "Off-infusion persistence and WOREE exposure unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-36883238"
+  ],
+  "show_limits": true,
+  "pmid": "36883238",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

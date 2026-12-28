@@ -1,0 +1,29 @@
+{
+  "id": "par-wdet",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "ADRB1",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-trjoint",
+    "finding:par-wpos"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Detection versus abundance",
+  "finding": "Adrb1 1.202 factors into 1.140 for detection and 1.054 for abundance among detected profiles.",
+  "limits": "Guide labels in one mosaic screen. Detection depends on sampling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

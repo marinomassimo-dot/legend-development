@@ -700,3 +700,9 @@ Maintain both rankings. Separate discharge offset from usable behavior, and regi
 [Entering and sustaining a responsive state](../protection_activation_recovery/transition.md) · [Paired review](2026-12-28.14.json)
 
 Entry and maintenance remain separate. The predicted spectral precursor failed. A thalamic RNA shift warrants a functional test. No change to either research order.
+
+### Cycle 112 · 2026-12-28 13:02:30 UTC
+
+[A longer current and a shorter response](../protection_activation_recovery/within.md) · [Paired review](2026-12-28.15.json)
+
+Keep the current research order. A long adrenergic current could coexist with short-lived performance. Require timing of inhibition alongside energy recovery.

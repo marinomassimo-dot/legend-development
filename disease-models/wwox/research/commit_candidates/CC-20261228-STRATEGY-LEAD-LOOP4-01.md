@@ -1,0 +1,9 @@
+# CC-20261228-STRATEGY-LEAD-LOOP4-01 · State transitions and conditional persistence
+
+**Actor** Strategy Lead · **target_wm_version** next after WM_v8.4_2026-12-19 subject to batch inventory · **Change class** MINOR, evidence boundary only. Pending adjudication.
+
+Qualification to the network interpretation around CLAIM 028. Keep the four canonical registries under batch control. Extend the [entry comparison](CC-20261228-STRATEGY-LEAD-STATE-01.md) through RP-082 and the append-only discovery ledger. Preserve the difference between behavior, ionic current, circuit activity and energy. Methods and primary locators are linked separately for each cycle. Check aliases and versions before consolidation. Targeted results only, no full-text credit or therapeutic change.
+
+### [Cycle 112 · A longer current and a shorter response](../protection_activation_recovery/within.md)
+
+Cycle 112. Keep the current research order. A long adrenergic current could coexist with short-lived performance. Require timing of inhibition alongside energy recovery. Resolve GABA-B and adrenergic modulation in relay cells and distinguish a prolonged current from a sustained accurate response.

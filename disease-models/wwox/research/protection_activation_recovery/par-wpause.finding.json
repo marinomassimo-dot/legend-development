@@ -1,0 +1,28 @@
+{
+  "id": "par-wpause",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 23,
+  "topics": [
+    "EEG",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-trfirst",
+    "finding:par-wcr"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Internal interruptions as a control",
+  "finding": "Recurrence after a pause tests the specificity of an apparent transition.",
+  "limits": "Requires timing independent of the test measure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-37404335"
+  ],
+  "show_limits": true,
+  "pmid": "37404335",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

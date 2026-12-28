@@ -1,0 +1,29 @@
+{
+  "id": "par-wrel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "within.md",
+  "line": 29,
+  "topics": [
+    "GABA",
+    "Timing",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-wpv",
+    "finding:par-trpv"
+  ],
+  "context": "WWOX state transitions · cycle 112 · public evidence only",
+  "endpoint": "Delayed release",
+  "finding": "Delayed inhibition reduced the reliability of target spikes after a train.",
+  "limits": "Small cortical sample. Independent of Baylor.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.15",
+  "evidence_sets": [
+    "pmid-20927409"
+  ],
+  "show_limits": true,
+  "pmid": "20927409",
+  "source_blob": "48e19966fdf9294d894759889b900e7c148d27cc",
+  "portfolio": "RP-082"
+}

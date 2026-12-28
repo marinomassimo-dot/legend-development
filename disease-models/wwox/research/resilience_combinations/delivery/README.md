@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 112 · 2026-12-28 13:02:30 UTC
+
+[A longer current and a shorter response](../../protection_activation_recovery/within.md) · [Paired review](2026-12-28.15.json)
+
+Danavorexton is an external adult comparator. No sustained off-infusion or pediatric combination evidence. Delivery order retained.
+
 ### Cycle 111 · 2026-12-28 12:20:15 UTC
 
 [Entering and sustaining a responsive state](../../protection_activation_recovery/transition.md) · [Paired review](2026-12-28.14.json)
