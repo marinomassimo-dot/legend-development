@@ -1,0 +1,27 @@
+{
+  "id": "par-accl",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "activity.md",
+  "line": 15,
+  "topics": [
+    "SLC12A5",
+    "SYN1"
+  ],
+  "related": [
+    "finding:par-acnuc",
+    "finding:par-ptden"
+  ],
+  "context": "WWOX state transitions · cycle 136 · public evidence only",
+  "endpoint": "Transcript transfer",
+  "finding": "Slc12a5 means span 0.967 to 1.095 across six specifications.",
+  "limits": "No transport inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.39",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "655bcb1018fde90011e05790d945b0a4c50e94e8",
+  "portfolio": "RP-082"
+}

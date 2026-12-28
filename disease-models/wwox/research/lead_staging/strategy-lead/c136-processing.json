@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Impaired post-activity chloride recovery could survive preserved Slc12a5 transcription",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 136 · targeted evidence. GSE158684 and PMID 25733865.",
+ "causal_statement": "Transporter regulation after activity could disconnect RNA from function.",
+ "falsifier": "Compare native reversal recovery after matched loading with surface protein and extracellular potassium.",
+ "transfer_limit": "No measurement of these dynamics in Wwox.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/activity.md) · RP-082"
+ ]
+}

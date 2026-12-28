@@ -117,3 +117,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 134 · Separate extracellular support from the response of the receiving cell](neighbor.md) · Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery.
 
 [Cycle 135 · A shared activity contrast and a conditional chloride signal across models](pairtime.md) · Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation.
+
+[Cycle 136 · The activity ratio survives cell matching while the chloride contrast separates](activity.md) · Drop the broad excitatory transcription premise. Keep stress-dependent functional tests of chloride transport.
