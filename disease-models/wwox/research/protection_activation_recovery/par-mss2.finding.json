@@ -1,0 +1,26 @@
+{
+  "id": "par-mss2",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "stage172.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-fgc1"
+  ],
+  "context": "WWOX state transitions · cycle 172 · public evidence only",
+  "endpoint": "Organoid receptor support",
+  "finding": "No small-count zero in GABRA5 or GABRD. The sign of each relative effect depends on marker panel.",
+  "limits": "Small cohort and uncertain cell composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.75",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "298ff9a48ad3bf0129261b7cd2eb4278786b36e0",
+  "portfolio": "RP-082"
+}

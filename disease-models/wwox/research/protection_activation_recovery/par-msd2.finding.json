@@ -1,0 +1,27 @@
+{
+  "id": "par-msd2",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "stage172.md",
+  "line": 19,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-fgt1"
+  ],
+  "context": "WWOX state transitions · cycle 172 · public evidence only",
+  "endpoint": "NMDA recruitment",
+  "finding": "Alpha5 inhibition can increase burst responses through NMDA recruitment in CA1.",
+  "limits": "No comparison of endogenous PV recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.75",
+  "evidence_sets": [
+    "pmid-30177704"
+  ],
+  "show_limits": true,
+  "pmid": "30177704",
+  "source_blob": "298ff9a48ad3bf0129261b7cd2eb4278786b36e0",
+  "portfolio": "RP-082"
+}

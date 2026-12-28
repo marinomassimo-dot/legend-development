@@ -191,3 +191,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 170 · How much tonic inhibition changes depends on the baseline and the target cell](tonic170.md) · Keep the tonic pair on hold. Require temporal function and region-specific controls.
 
 [Cycle 171 · A rising receptor ratio can hide two losses](field171.md) · Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful spike timing alone cannot select a direction.
+
+[Cycle 172 · Prior input can shape apparent recovery without a new command](stage172.md) · Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery.

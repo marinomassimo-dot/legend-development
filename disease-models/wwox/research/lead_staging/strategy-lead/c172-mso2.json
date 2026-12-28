@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Conditioning history could masquerade as restored output",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 172 · targeted evidence. PMID 40668033 experiment 3.",
+ "causal_statement": "Prior excitation can increase rebound, reducing the fraction of second responses attributable to a new command.",
+ "falsifier": "Preserved improvements above matched omission responses at different delays would weaken this account.",
+ "transfer_limit": "Optogenetic manipulation in anaesthetized mouse V1.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/stage172.md) · RP-082"
+ ]
+}
