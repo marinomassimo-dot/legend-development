@@ -5752,3 +5752,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No active Rab11 measurement.
 - [Scientific comparison and replay](protection_activation_recovery/shuttle156.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-237 — Cargo depletion could masquerade as adaptive recycling
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 157 · targeted evidence. GSE158681, GSE158682 and GSE156243 within-library sensitivity. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c157-mtcargo.json`.
+- **Causal statement:** A raised ratio could reflect a shortage of EAAT3 while active recycling stays constant.
+- **Falsifying experiment / counter:** Show increased active Rab11 together with accelerated return of internalized cargo at matched total transporter. A stable rate would retain the simpler explanation.
+- **Transfer limit to WWOX:** Bulk tissue and developmental contexts.
+- [Scientific comparison and replay](protection_activation_recovery/matched157.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-138 — Neuron and glial responses to the same regulator may oppose each other
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 157 · targeted evidence. PMID 29500411 Figs 3, 4, 6 and PMID 18167356 Table 1. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c157-mtgl.json`.
+- **Causal statement:** Rescuing neuronal uptake by lowering retention could reduce glial GLT-1 production.
+- **Falsifying experiment / counter:** If glial abundance and uptake are preserved under the same change then the putative trade-off weakens.
+- **Transfer limit to WWOX:** Different experimental backgrounds.
+- [Scientific comparison and replay](protection_activation_recovery/matched157.md) · RP-082
+- **Not medical advice.**
