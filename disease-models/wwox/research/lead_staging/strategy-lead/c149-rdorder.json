@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Reduced GPX1 could follow limited synthesis in active interneurons",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 149 · targeted evidence. PMID 39349423 and PMID 42039528.",
+ "causal_statement": "Substrate limitation and changed cell state could lower both markers.",
+ "falsifier": "Track de novo GSH and GPX1 activity in lineage-labelled cells. Early enzyme loss with intact synthesis weakens this account.",
+ "transfer_limit": "Rat intervention and mouse RNA.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/rdclass.md) · RP-082"
+ ]
+}

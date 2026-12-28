@@ -143,3 +143,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 147 · Antioxidant supply, recycling and demand can move apart](redoxpanel.md) · Separate synthesis and recycling. No consistent direction across neuronal classes.
 
 [Cycle 148 · The PV peroxide signal survives omissions but remains exploratory](rdnull.md) · Favor direct GPX1 measurement. Litter stability cannot establish a need for selenium.
+
+[Cycle 149 · Same-animal cortical comparisons change which redox question comes first](rdclass.md) · Test synthesis and recycling alongside inhibitory output. No selective mitochondrial or selenium attribution.
+
+[Loop 4 second window · Cycles 130–149](loop4_window2.md)

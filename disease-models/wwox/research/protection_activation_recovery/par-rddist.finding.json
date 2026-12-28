@@ -1,0 +1,27 @@
+{
+  "id": "par-rddist",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdclass.md",
+  "line": 25,
+  "topics": [
+    "Recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-rdchem"
+  ],
+  "context": "WWOX state transitions · cycle 149 · public evidence only",
+  "endpoint": "Exposure versus benefit",
+  "finding": "Tissue accumulation and memory benefit did not align across combined vitamin exposures.",
+  "limits": "Same evidence family as cycle 126.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.52",
+  "evidence_sets": [
+    "pmid-19761651"
+  ],
+  "show_limits": true,
+  "pmid": "19761651",
+  "source_blob": "9a3641d32f9a5da90786e1d90fd9c2ec18e6d0e5",
+  "portfolio": "RP-082"
+}

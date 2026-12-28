@@ -922,3 +922,9 @@ Separate synthesis and recycling. No consistent direction across neuronal classe
 [The PV peroxide signal survives omissions but remains exploratory](../protection_activation_recovery/rdnull.md) · [Paired review](2026-12-28.51.json)
 
 Favor direct GPX1 measurement. Litter stability cannot establish a need for selenium.
+
+### Cycle 149 · 2026-12-28 16:51:20 UTC
+
+[Same-animal cortical comparisons change which redox question comes first](../protection_activation_recovery/rdclass.md) · [Paired review](2026-12-28.52.json)
+
+Test synthesis and recycling alongside inhibitory output. No selective mitochondrial or selenium attribution.
