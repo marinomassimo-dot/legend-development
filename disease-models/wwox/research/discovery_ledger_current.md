@@ -6038,3 +6038,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Distinct preparations.
 - [Scientific comparison and replay](protection_activation_recovery/local169.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-151 — Region-specific receptor composition may shift the action of ambient GABA
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 170 · targeted evidence. PMID 42039528, current analysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c170-tnal.json`.
+- **Causal statement:** An apparent alpha5 versus delta change may reflect mixing of hippocampal subfields.
+- **Falsifying experiment / counter:** Repeat within subfields, then compare native tonic and train-evoked currents.
+- **Transfer limit to WWOX:** Sparse nuclear RNA.
+- [Scientific comparison and replay](protection_activation_recovery/tonic170.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-250 — Volume can alter inhibition independently of transporter reversal
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 170 · targeted evidence. PMID 43153515 Figs 2–5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c170-tnvo.json`.
+- **Causal statement:** Extracellular dilution could move tonic current without a transporter change.
+- **Falsifying experiment / counter:** Test current and measured local concentration while volume changes at fixed release.
+- **Transfer limit to WWOX:** Measurement and function in separate preparations.
+- [Scientific comparison and replay](protection_activation_recovery/tonic170.md) · RP-082
+- **Not medical advice.**
