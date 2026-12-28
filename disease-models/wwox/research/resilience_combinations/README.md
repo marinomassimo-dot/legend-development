@@ -814,3 +814,9 @@ Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory c
 [Test the scope of a vesicular GABA transport hypothesis](../protection_activation_recovery/vpack.md) · [Paired review](2026-12-28.33.json)
 
 Limit the loading hypothesis to experimentally distinguishable subgroups. Include postsynaptic calibration.
+
+### Cycle 131 · 2026-12-28 15:07:37 UTC
+
+[A guide-sensitive vesicle result and a more consistent relative receptor signal](../protection_activation_recovery/gverify.md) · [Paired review](2026-12-28.34.json)
+
+Limit the SST interpretation to relative receptor composition and separate target engagement from class assignment.

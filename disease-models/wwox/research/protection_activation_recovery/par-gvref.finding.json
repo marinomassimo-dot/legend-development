@@ -1,0 +1,30 @@
+{
+  "id": "par-gvref",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "gverify.md",
+  "line": 15,
+  "topics": [
+    "SLC32A1",
+    "GAD2",
+    "GAD1"
+  ],
+  "related": [
+    "finding:par-gvsplit",
+    "finding:par-vpww"
+  ],
+  "context": "WWOX state transitions · cycle 131 · public evidence only",
+  "endpoint": "Terminal markers",
+  "finding": "The sign depends on the selected inhibitory reference.",
+  "limits": "Inhibitory contact counts remain unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.34",
+  "evidence_sets": [
+    "gse158682",
+    "pmid-34576197"
+  ],
+  "show_limits": true,
+  "pmid": "34576197",
+  "source_blob": "8b052ce314c6e479bed3acf89c06afe90d7a0e09",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Pyruvate may affect the excitatory side of an inhibitory rescue comparison",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 131 · targeted evidence. PMID 20920794 Figure 3A.",
+ "causal_statement": "Changing glutamate per fusion might imitate greater inhibitory efficacy.",
+ "falsifier": "Evaluate quantal content at fixed fusion counts independently of pH.",
+ "transfer_limit": "Reconstituted transporter observations have no verified WWOX exposure bridge.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/gverify.md) · RP-082"
+ ]
+}

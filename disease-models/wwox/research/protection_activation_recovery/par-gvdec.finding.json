@@ -1,0 +1,30 @@
+{
+  "id": "par-gvdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "gverify.md",
+  "line": 5,
+  "topics": [
+    "SST",
+    "SLC32A1",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-gvguide",
+    "finding:par-gvrec",
+    "finding:par-vpdec"
+  ],
+  "context": "WWOX state transitions · cycle 131 · public evidence only",
+  "endpoint": "Guide-sensitive interpretation",
+  "finding": "The SST transporter signal changes sign on one omission. Relative Gria4 is steadier.",
+  "limits": "No causal inference from guide groups.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.34",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8b052ce314c6e479bed3acf89c06afe90d7a0e09",
+  "portfolio": "RP-082"
+}

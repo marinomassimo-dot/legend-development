@@ -1,0 +1,28 @@
+{
+  "id": "par-gvguide",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gverify.md",
+  "line": 21,
+  "topics": [
+    "SST",
+    "SLC32A1"
+  ],
+  "related": [
+    "finding:par-gvjoin",
+    "finding:par-vpctx"
+  ],
+  "context": "WWOX state transitions · cycle 131 · public evidence only",
+  "endpoint": "Guide dependence",
+  "finding": "SST Slc32a1 relative to Gad crosses unity when the first guide group is omitted.",
+  "limits": "Control support changes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.34",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8b052ce314c6e479bed3acf89c06afe90d7a0e09",
+  "portfolio": "RP-082"
+}

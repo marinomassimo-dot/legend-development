@@ -1,0 +1,28 @@
+{
+  "id": "par-gvrec",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gverify.md",
+  "line": 23,
+  "topics": [
+    "GRIA4",
+    "SST"
+  ],
+  "related": [
+    "finding:par-gvjoin",
+    "finding:par-gvguide"
+  ],
+  "context": "WWOX state transitions · cycle 131 · public evidence only",
+  "endpoint": "Relative AMPA composition",
+  "finding": "Gria4 relative to other transcripts rises with each guide. Pooled Gria4 itself is nearly unchanged.",
+  "limits": "Target engagement unclear.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.34",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "8b052ce314c6e479bed3acf89c06afe90d7a0e09",
+  "portfolio": "RP-082"
+}
