@@ -5004,3 +5004,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No spike-level synchrony measurement in the chosen files.
 - [Scientific comparison and replay](protection_activation_recovery/alignment.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-202 — Useful bursts can carry learned information independently of total output
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 123 · targeted evidence. PMID 42581298 Figures 1–3 and 6f, animal-level reanalysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c123-bursts.json`.
+- **Causal statement:** Reducing cue-specific bursts could impair discrimination despite sustained throughput.
+- **Falsifying experiment / counter:** Weaken if movement and choice explain the entire change under matched trial histories.
+- **Transfer limit to WWOX:** Somatosensory discrimination in mice, different from WWOX arousal.
+- [Scientific comparison and replay](protection_activation_recovery/relay.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-105 — Sparse CaV3.2 transcript detection could reflect a specific relay subpopulation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 123 · targeted evidence. PMID 42039528, thalamic matched secondary analysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c123-sparseca.json`.
+- **Causal statement:** A small subgroup might change rebound availability despite little change in the common channel.
+- **Falsifying experiment / counter:** Weaken if detection enrichment is nonspecific or disappears against comparable low-count markers.
+- **Transfer limit to WWOX:** Nuclear detection and RNA abundance cannot establish channel conductance.
+- [Scientific comparison and replay](protection_activation_recovery/relay.md) · RP-082
+- **Not medical advice.**
