@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Total glutathione may recover while reducing capacity still lags",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 146 · targeted evidence. PMID 31145451 Figure 2.",
+ "causal_statement": "A restored supply can leave disulfide recovery limited by available reducing equivalents.",
+ "falsifier": "Measure newly synthesized glutathione and disulfide clearance under matched work. Joint normalization weakens this split.",
+ "transfer_limit": "No sequential measurement in WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/pool_contrast.md) · RP-082"
+ ]
+}
