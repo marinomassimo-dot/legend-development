@@ -5598,3 +5598,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Not tested with a WWOX compound pair.
 - [Scientific comparison and replay](protection_activation_recovery/rdclass.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-230 — Cell selection may account for the putative recycling response
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 150 · targeted evidence. PMID 42039528, identity150.tsv. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c150-idbias.json`.
+- **Causal statement:** Altered state marker expression could select profiles high in Gsr.
+- **Falsifying experiment / counter:** Hold source, reference, depth and subtype constant as the inclusion rule changes. Persistence weakens selection bias.
+- **Transfer limit to WWOX:** No independent lineage label.
+- [Scientific comparison and replay](protection_activation_recovery/identity150.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-131 — Order-dependent chemical availability may alter an apparent redox interaction
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 150 · targeted evidence. PMID 26269198 Figure 5 and PMID 37584212 Figure 4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c150-idorder.json`.
+- **Causal statement:** Reversible thiol binding could change available sulforaphane at fixed nominal concentration.
+- **Falsifying experiment / counter:** Compare exposure-matched orders and recovered conjugates. An order effect at matched active exposure would redirect toward induction.
+- **Transfer limit to WWOX:** Macrophage and plasma precedents.
+- [Scientific comparison and replay](protection_activation_recovery/identity150.md) · RP-082
+- **Not medical advice.**
