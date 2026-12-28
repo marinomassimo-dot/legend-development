@@ -1,0 +1,32 @@
+{
+  "id": "par-cj",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "convergence.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "HCN2",
+    "ADRB1",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:par-cov",
+    "finding:par-csix",
+    "finding:par-cac",
+    "finding:par-whold"
+  ],
+  "context": "WWOX state transitions · cycle 113 · public evidence only",
+  "endpoint": "Coverage is a weak test of coupling",
+  "finding": "Four transcripts coincide near their expected frequency. Examine selectivity before inferring coupling.",
+  "limits": "Post hoc data in one public screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.16",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4d603ad2ebb98748a17853942b79cba55668f770",
+  "portfolio": "RP-082"
+}

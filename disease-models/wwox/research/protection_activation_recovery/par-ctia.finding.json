@@ -1,0 +1,29 @@
+{
+  "id": "par-ctia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "convergence.md",
+  "line": 29,
+  "topics": [
+    "GABA",
+    "Inhibition",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-cout",
+    "finding:par-wrel"
+  ],
+  "context": "WWOX state transitions · cycle 113 · public evidence only",
+  "endpoint": "Time-dependent inhibition",
+  "finding": "Tiagabine prolonged the silent period while early conditioned responses increased.",
+  "limits": "Adult cortex and indirect receptor attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.16",
+  "evidence_sets": [
+    "pmid-10332104"
+  ],
+  "show_limits": true,
+  "pmid": "10332104",
+  "source_blob": "4d603ad2ebb98748a17853942b79cba55668f770",
+  "portfolio": "RP-082"
+}

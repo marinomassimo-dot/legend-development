@@ -1,0 +1,30 @@
+{
+  "id": "par-cov",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "convergence.md",
+  "line": 9,
+  "topics": [
+    "ADRB1",
+    "HCN2",
+    "GABBR1",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:par-wpos",
+    "finding:par-csix"
+  ],
+  "context": "WWOX state transitions · cycle 113 · public evidence only",
+  "endpoint": "Conditional overlap",
+  "finding": "109 joint detections versus 108.77 expected from the two blocks within strata.",
+  "limits": "This tests excess RNA overlap only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.16",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4d603ad2ebb98748a17853942b79cba55668f770",
+  "portfolio": "RP-082"
+}

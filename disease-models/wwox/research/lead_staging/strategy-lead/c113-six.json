@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Joint receptor and potassium detection may mark a specific relay subgroup",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 113 · targeted evidence. PMID 42039528 reanalysis. PMID 17881477 subtype mapping.",
+ "causal_statement": "The excess of paired beta and channel detections with GABA-B and two potassium transcripts could mark a subset with different sensitivity to recent inhibition.",
+ "falsifier": "Downgrade specificity if depth and related comparators explain the excess, or if matched local responses remain unchanged.",
+ "transfer_limit": "One guide screen. Detection does not measure conductance.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/convergence.md) · RP-082"
+ ]
+}

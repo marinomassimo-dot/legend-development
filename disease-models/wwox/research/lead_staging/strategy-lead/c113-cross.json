@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Early and late maintenance can diverge",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 113 · targeted evidence. PMID 26446125 Figures 3–5. PMID 18274271 Figures 2–3.",
+ "causal_statement": "Transitions can appear more stable early even while prolonged useful performance becomes less likely.",
+ "falsifier": "Withdraw evidence for a distinct maintenance deficit if the difference disappears when short entries and prior wake history are retained.",
+ "transfer_limit": "Orexin loss in mice and adult narcolepsy are external comparisons.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/convergence.md) · RP-082"
+ ]
+}

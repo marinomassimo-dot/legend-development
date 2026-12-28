@@ -1,0 +1,5 @@
+# Cycle 113 · Questions before the additional columns
+
+Cycle 112 suggested an interaction between inhibitory history and relay current. Does the public guide-labelled group have detectable Gabbr1 and Gabbr2 together with Adrb1 and Hcn2? Quantify co-detection relative to the overlap expected at fixed marginal detections within depth band and subclass. An excess would prioritize joint profiling. Overlap near expectation permits a test without suggesting enrichment. Absence could be sampling loss. Compare the candidate Adcy2 or Adcy4 branch with Kcnj3 and Kcnj6. Neither coexpression nor the ratio of detections gives signaling direction.
+
+In parallel assess Kv1 coverage in cortical and hippocampal predicted PV nuclei, with no anatomical assignment from one group to the other. The functional alternative is an interruptible electrical state. It could alter failure timing even at stable transcript levels. Separate within-bout survival from total wake time in external evidence. Compare all attempts and those already successful. These follow-ups reuse the same screen and are exploratory.

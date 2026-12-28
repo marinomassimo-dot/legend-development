@@ -7,3 +7,7 @@ Qualification to the network interpretation around CLAIM 028. Keep the four cano
 ### [Cycle 112 · A longer current and a shorter response](../protection_activation_recovery/within.md)
 
 Cycle 112. Keep the current research order. A long adrenergic current could coexist with short-lived performance. Require timing of inhibition alongside energy recovery. Resolve GABA-B and adrenergic modulation in relay cells and distinguish a prolonged current from a sustained accurate response.
+
+### [Cycle 113 · Shared expression without selective coupling](../protection_activation_recovery/convergence.md)
+
+Cycle 113. Shared expression was expected. Prioritize specificity and early versus late inhibition. Retain the combination order. Compare the joint potassium signal with alternative transcript blocks and evaluate duration-dependent selection in independent data.
