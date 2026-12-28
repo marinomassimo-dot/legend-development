@@ -982,3 +982,9 @@ Shift the mechanistic focus to surface cargo and opposing glial effects. No co-t
 [Is the impaired step recycling, first delivery or release?](../protection_activation_recovery/cargo158.md) · [Paired review](2026-12-28.61.json)
 
 Lower the priority of a direct trafficking RNA mechanism. Preserve functional comparisons of spike arrival, calcium coupling and filling.
+
+### Cycle 159 · 2026-12-28 18:58:43 UTC
+
+[Separate glycan supply, first delivery and channel maturation](../protection_activation_recovery/glyco159.md) · [Paired review](2026-12-28.62.json)
+
+Keep presynaptic comparisons conditional on functional channels. Extend the investigation to postsynaptic maturation.

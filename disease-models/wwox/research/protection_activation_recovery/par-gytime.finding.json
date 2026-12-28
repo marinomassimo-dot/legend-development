@@ -1,0 +1,30 @@
+{
+  "id": "par-gytime",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "glyco159.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-gyww",
+    "finding:par-cgact"
+  ],
+  "context": "WWOX state transitions · cycle 159 · public evidence only",
+  "endpoint": "Initial versus returning cargo",
+  "finding": "Secretory and recycling reporters can disagree across cargoes.",
+  "limits": "No shared assay in WWOX neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.62",
+  "evidence_sets": [
+    "pmid-20679433",
+    "pmid-15623529",
+    "pmid-19158374"
+  ],
+  "show_limits": true,
+  "pmid": "20679433",
+  "source_blob": "50234f19e27b81910d1fdd8ea3078257560ce4fe",
+  "portfolio": "RP-082"
+}

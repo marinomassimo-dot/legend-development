@@ -1,0 +1,29 @@
+{
+  "id": "par-gybulk",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "glyco159.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-gydo",
+    "finding:par-mttr"
+  ],
+  "context": "WWOX state transitions · cycle 159 · public evidence only",
+  "endpoint": "Preparation specificity",
+  "finding": "The GMPPB contrast is strongest in Syn cortex while organoids show a clearer COG6 contrast.",
+  "limits": "Bulk denominators and mixed cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.62",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "50234f19e27b81910d1fdd8ea3078257560ce4fe",
+  "portfolio": "RP-082"
+}

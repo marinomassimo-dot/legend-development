@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 159 · 2026-12-28 18:58:43 UTC
+
+[Separate glycan supply, first delivery and channel maturation](../../protection_activation_recovery/glyco159.md) · [Paired review](2026-12-28.62.json)
+
+No evidence that a precursor plus a prenylation donor corrects two independent limitations in a relevant compartment.
+
 ### Cycle 158 · 2026-12-28 18:52:12 UTC
 
 [Is the impaired step recycling, first delivery or release?](../../protection_activation_recovery/cargo158.md) · [Paired review](2026-12-28.61.json)
