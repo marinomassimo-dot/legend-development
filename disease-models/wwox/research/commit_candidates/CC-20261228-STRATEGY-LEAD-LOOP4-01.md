@@ -27,3 +27,7 @@ Cycle 116. Add a discrimination control. The SST contrast survives denominator c
 ### [Cycle 117 · The larger voltage change did not identify the larger spike response](../protection_activation_recovery/two_clock.md)
 
 Cycle 117. Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional. Test the reverse perturbation, spread of the population response and transfer of the precursor counterexample at plausible exposure.
+
+### [Cycle 118 · Shared activation can give way to local recovery](../protection_activation_recovery/spread.md)
+
+Cycle 118. Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery. Compare precursor and reserve markers by cell type and distinguish chloride-dependent efficacy from a presynaptic supply defect.

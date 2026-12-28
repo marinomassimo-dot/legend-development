@@ -1,0 +1,30 @@
+{
+  "id": "par-pfill",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "spread.md",
+  "line": 27,
+  "topics": [
+    "GABA",
+    "Glutamine",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-zcmp",
+    "finding:par-tlate"
+  ],
+  "context": "WWOX state transitions · cycle 118 · public evidence only",
+  "endpoint": "Transmitter-dependent recycling",
+  "finding": "Transmitter loss can reduce the vesicle recycling pool.",
+  "limits": "Not a matched ATP comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.21",
+  "evidence_sets": [
+    "pmid-24094108",
+    "pmid-23486948"
+  ],
+  "show_limits": true,
+  "pmid": "24094108",
+  "source_blob": "656225a24b10ee9310dabb0cc20c5f7531158339",
+  "portfolio": "RP-082"
+}

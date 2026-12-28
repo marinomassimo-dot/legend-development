@@ -1,0 +1,29 @@
+{
+  "id": "par-pafter",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "spread.md",
+  "line": 15,
+  "topics": [
+    "Timing",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-pnear",
+    "finding:par-zlate"
+  ],
+  "context": "WWOX state transitions · cycle 118 · public evidence only",
+  "endpoint": "Short residual interval",
+  "finding": "Agreement between site signs declined from 12/12 to 7/12 under the PV comparison.",
+  "limits": "Different windows and noise near zero prevent causal interpretation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.21",
+  "evidence_sets": [
+    "pmid-28509666"
+  ],
+  "show_limits": true,
+  "pmid": "28509666",
+  "source_blob": "656225a24b10ee9310dabb0cc20c5f7531158339",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Transmitter availability may alter vesicle recycling independently of an ATP limitation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 118 · targeted evidence. PMID 24094108 and PMID 23486948 Figure 7.",
+ "causal_statement": "A smaller cycling pool could reflect transmitter depletion, even when increasing energy supply adds little.",
+ "falsifier": "If restoring precursor at similar local ATP leaves content and cycling unchanged, lower this explanation. Check postsynaptic efficacy separately.",
+ "transfer_limit": "No demonstration of preserved terminal ATP in the cited supply studies.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/spread.md) · RP-082"
+ ]
+}

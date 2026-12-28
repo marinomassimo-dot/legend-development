@@ -1,0 +1,29 @@
+{
+  "id": "par-prev",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "spread.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "SST",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-zmean",
+    "finding:par-pnear"
+  ],
+  "context": "WWOX state transitions · cycle 118 · public evidence only",
+  "endpoint": "Reverse manipulation",
+  "finding": "Both activation conditions strongly reduced voltage from Up starts and little from Down starts.",
+  "limits": "Limited available change at a low starting potential.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.21",
+  "evidence_sets": [
+    "pmid-28509666"
+  ],
+  "show_limits": true,
+  "pmid": "28509666",
+  "source_blob": "656225a24b10ee9310dabb0cc20c5f7531158339",
+  "portfolio": "RP-082"
+}

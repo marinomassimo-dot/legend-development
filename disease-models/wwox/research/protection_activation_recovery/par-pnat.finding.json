@@ -1,0 +1,31 @@
+{
+  "id": "par-pnat",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "spread.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "Timing",
+    "EEG"
+  ],
+  "related": [
+    "finding:par-pnear",
+    "finding:par-wpause"
+  ],
+  "context": "WWOX state transitions · cycle 118 · public evidence only",
+  "endpoint": "Regional specificity",
+  "finding": "Natural OFF periods can be local. In Wwox cortical bursts the leading layer depends on frequency.",
+  "limits": "Events and species differ. No direction of propagation established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.21",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-21525926",
+    "pmid-32541070"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "656225a24b10ee9310dabb0cc20c5f7531158339",
+  "portfolio": "RP-082"
+}
