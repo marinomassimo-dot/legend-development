@@ -95,3 +95,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 124 · A rare channel signal and two measures of a cue](sparse.md) · A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation.
 
 [Cycle 125 · Can antioxidant support also change the relay current?](headroom.md) · Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms.
+
+[Cycle 126 · A short burst can support a longer network state](history.md) · Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration.

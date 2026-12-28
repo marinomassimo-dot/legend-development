@@ -59,3 +59,7 @@ Cycle 124. A channel effect can accompany redox changes. Test actual exposure an
 ### [Cycle 125 · Can antioxidant support also change the relay current?](../protection_activation_recovery/headroom.md)
 
 Cycle 125. Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms. Check whether PV detection, repolarization and local metal sensitivity explain discordant functional endpoints.
+
+### [Cycle 126 · A short burst can support a longer network state](../protection_activation_recovery/history.md)
+
+Cycle 126. Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration. Challenge the mixed-class signal under subtype and guide sensitivity and compare SK recruitment with channel abundance.

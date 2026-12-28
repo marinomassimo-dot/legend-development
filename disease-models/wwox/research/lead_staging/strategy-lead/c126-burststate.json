@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Shorter individual bursts may sustain a longer rhythmic network state",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 126 · targeted evidence. PMID 23035101 Figures 2, 4 and 7–8.",
+ "causal_statement": "Repolarization can favor another rebound despite weaker individual inhibitory bursts.",
+ "falsifier": "Weaken if matching prior voltage has no influence on the transition or output in the relevant cells.",
+ "transfer_limit": "SK2 overexpression cannot predict an inverse effect of lower RNA.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/history.md) · RP-082"
+ ]
+}

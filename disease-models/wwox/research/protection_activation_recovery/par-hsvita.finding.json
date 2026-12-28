@@ -1,0 +1,29 @@
+{
+  "id": "par-hsvita",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 27,
+  "topics": [
+    "Ascorbate",
+    "Tocopherol"
+  ],
+  "related": [
+    "finding:par-hmdef",
+    "finding:par-hmmar"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "Joint exposure and function",
+  "finding": "An adverse planned comparison and a favorable separate experiment weaken a general functional prediction.",
+  "limits": "Different training and vitamin exposures, human functional benefit unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-22878647",
+    "pmid-19761651"
+  ],
+  "show_limits": true,
+  "pmid": "22878647",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}

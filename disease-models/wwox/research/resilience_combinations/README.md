@@ -784,3 +784,9 @@ A channel effect can accompany redox changes. Test actual exposure and cue speci
 [Can antioxidant support also change the relay current?](../protection_activation_recovery/headroom.md) · [Paired review](2026-12-28.28.json)
 
 Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms.
+
+### Cycle 126 · 2026-12-28 14:30:03 UTC
+
+[A short burst can support a longer network state](../protection_activation_recovery/history.md) · [Paired review](2026-12-28.29.json)
+
+Weaken the functional prediction for ascorbate plus tocopherol. Keep its value for testing joint delivery. Separate burst duration from state duration.

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 126 · 2026-12-28 14:30:03 UTC
+
+[A short burst can support a longer network state](../../protection_activation_recovery/history.md) · [Paired review](2026-12-28.29.json)
+
+Preserve the exposure tier. CSF evidence remains relevant while the contrast in behavior adds an explicit functional risk.
+
 ### Cycle 125 · 2026-12-28 14:24:37 UTC
 
 [Can antioxidant support also change the relay current?](../../protection_activation_recovery/headroom.md) · [Paired review](2026-12-28.28.json)

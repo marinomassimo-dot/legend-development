@@ -1,0 +1,30 @@
+{
+  "id": "par-hslab",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 23,
+  "topics": [
+    "PVALB",
+    "ACAN",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-hmov",
+    "finding:par-hspop"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "Detectability",
+  "finding": "PV detection and independently labeled cell numbers can diverge.",
+  "limits": "Partial reporter, different region and model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-21315745",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "21315745",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}

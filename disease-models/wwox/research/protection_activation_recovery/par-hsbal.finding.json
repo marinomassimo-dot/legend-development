@@ -1,0 +1,29 @@
+{
+  "id": "par-hsbal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "history.md",
+  "line": 17,
+  "topics": [
+    "PVALB",
+    "KCNN2",
+    "CACNA1I"
+  ],
+  "related": [
+    "finding:par-spdet",
+    "finding:par-hshist"
+  ],
+  "context": "WWOX state transitions · cycle 126 · public evidence only",
+  "endpoint": "RNA balance",
+  "finding": "Kcnn2 over Cacna1i was 0.815 with increased Pvalb in a mixed class.",
+  "limits": "Similar direction in excitatory thalamic profiles.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.29",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "bfa917d7ce5fab4c248777a670230a9c8aa07abf",
+  "portfolio": "RP-082"
+}
