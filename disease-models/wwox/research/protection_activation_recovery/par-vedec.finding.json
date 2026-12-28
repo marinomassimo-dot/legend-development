@@ -1,0 +1,30 @@
+{
+  "id": "par-vedec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "evoked.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Timing",
+    "CKB"
+  ],
+  "related": [
+    "finding:par-veeg",
+    "finding:par-vcl",
+    "finding:par-vck"
+  ],
+  "context": "WWOX state transitions · cycle 120 · public evidence only",
+  "endpoint": "Response persistence versus recruitment",
+  "finding": "Late spatial response fell in six recordings and early response also fell in five.",
+  "limits": "Mouse comparator, no WWOX or behavioral result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.23",
+  "evidence_sets": [
+    "pmid-37358562"
+  ],
+  "show_limits": true,
+  "pmid": "37358562",
+  "source_blob": "b941bbd18ac32807b08cba39a96fa501f3681160",
+  "portfolio": "RP-082"
+}

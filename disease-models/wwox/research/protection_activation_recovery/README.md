@@ -83,3 +83,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 118 · Shared activation can give way to local recovery](spread.md) · Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery.
 
 [Cycle 119 · Supply, release timing and the chloride gradient](supply.md) · Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA.
+
+[Cycle 120 · Late electrical response and local creatine kinase capacity](evoked.md) · Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test.

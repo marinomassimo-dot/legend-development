@@ -1,0 +1,29 @@
+{
+  "id": "par-vpool",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "evoked.md",
+  "line": 29,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-ucomponents"
+  ],
+  "context": "WWOX state transitions · cycle 120 · public evidence only",
+  "endpoint": "Energy pool versus exchange",
+  "finding": "Pool size and creatine kinase exchange can diverge.",
+  "limits": "Different genotypes and stresses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.23",
+  "evidence_sets": [
+    "pmid-12059977",
+    "pmid-11746413"
+  ],
+  "show_limits": true,
+  "pmid": "12059977",
+  "source_blob": "b941bbd18ac32807b08cba39a96fa501f3681160",
+  "portfolio": "RP-082"
+}
