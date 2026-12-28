@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Increasing recruitment may uncover a terminal replenishment limit",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 130 · targeted evidence. PMID 29562170 and PMID 36073542 Table 3.",
+ "causal_statement": "Late inhibitory charge per fusion may decline despite reliable spike initiation.",
+ "falsifier": "Hold fusion and receptor sensitivity constant and test recovery of charge per event.",
+ "transfer_limit": "No demonstration in WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/vpack.md) · RP-082"
+ ]
+}

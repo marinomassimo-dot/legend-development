@@ -75,3 +75,7 @@ Cycle 128. Compare initiation, later correctness and omissions independently. Th
 ### [Cycle 129 · A stronger calcium-buffer marker can coexist with weaker vesicle machinery](../protection_activation_recovery/animal.md)
 
 Cycle 129. Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory charge per verified spike. Compare vesicle transport, cell mixture and stimulus timing before attributing limited output to recruitment.
+
+### [Cycle 130 · Test the scope of a vesicular GABA transport hypothesis](../protection_activation_recovery/vpack.md)
+
+Cycle 130. Limit the loading hypothesis to experimentally distinguishable subgroups. Include postsynaptic calibration. Disaggregate bulk transcript estimates, check independent guide identity and calibrate vesicular pH against content.
