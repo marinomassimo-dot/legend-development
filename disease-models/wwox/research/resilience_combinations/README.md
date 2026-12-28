@@ -760,3 +760,9 @@ Measure early recruitment separately. Check CK localization in the cell handling
 [Matching initial power leaves a timing difference](../protection_activation_recovery/trajectory.md) · [Paired review](2026-12-28.24.json)
 
 Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation.
+
+### Cycle 122 · 2026-12-28 14:08:33 UTC
+
+[What survives alignment and a changing baseline?](../protection_activation_recovery/alignment.md) · [Paired review](2026-12-28.25.json)
+
+Require discrimination of a returning input and a prestimulus control for apparent alignment gains.

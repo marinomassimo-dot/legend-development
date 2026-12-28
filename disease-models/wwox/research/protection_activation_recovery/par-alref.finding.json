@@ -1,0 +1,28 @@
+{
+  "id": "par-alref",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "alignment.md",
+  "line": 9,
+  "topics": [
+    "EEG",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ydrift",
+    "finding:par-yover"
+  ],
+  "context": "WWOX state transitions · cycle 122 · public evidence only",
+  "endpoint": "Time window sensitivity",
+  "finding": "The late gap changed from minus 348 to minus 191 squared microvolts with a later reference.",
+  "limits": "Four mice and fixed state order.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.25",
+  "evidence_sets": [
+    "pmid-37358562"
+  ],
+  "show_limits": true,
+  "pmid": "37358562",
+  "source_blob": "e8dc9de776ae7a32a9313ca2212ad1bad123b32d",
+  "portfolio": "RP-082"
+}

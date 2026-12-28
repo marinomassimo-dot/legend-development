@@ -43,3 +43,7 @@ Cycle 120. Measure early recruitment separately. Check CK localization in the ce
 ### [Cycle 121 · Matching initial power leaves a timing difference](../protection_activation_recovery/trajectory.md)
 
 Cycle 121. Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation. Control elapsed time and latency alignment before ascribing a late deficit to reserve use.
+
+### [Cycle 122 · What survives alignment and a changing baseline?](../protection_activation_recovery/alignment.md)
+
+Cycle 122. Require discrimination of a returning input and a prestimulus control for apparent alignment gains. Check sensory discrimination and learning against burst mode, then challenge the mechanism in the Wwox screen.
