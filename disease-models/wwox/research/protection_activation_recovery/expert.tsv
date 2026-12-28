@@ -1,0 +1,4 @@
+condition	mice	reference	test	mean_diff	lower	omit_low	omit_high	tail	total
+Z944_DMSO	6	3.210142	2.024508	-1.185634	6	-1.338182	-1.016229	2	64
+DMSO_pre	6	2.758047	3.210142	0.452096	0	0.301023	0.538193	2	64
+Z944_pre	6	2.758047	2.024508	-0.733538	5	-0.992982	-0.578712	6	64

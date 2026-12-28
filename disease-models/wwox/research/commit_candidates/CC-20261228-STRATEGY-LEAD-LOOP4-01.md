@@ -47,3 +47,7 @@ Cycle 121. Keep the early time-locked control even after matching single-trial p
 ### [Cycle 122 · What survives alignment and a changing baseline?](../protection_activation_recovery/alignment.md)
 
 Cycle 122. Require discrimination of a returning input and a prestimulus control for apparent alignment gains. Check sensory discrimination and learning against burst mode, then challenge the mechanism in the Wwox screen.
+
+### [Cycle 123 · Input discrimination and thalamic channel availability](../protection_activation_recovery/relay.md)
+
+Cycle 123. Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction. Challenge the sparse thalamic signal against background and subtype variation, and audit the evidence for behavioral selectivity.

@@ -89,3 +89,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 121 · Matching initial power leaves a timing difference](trajectory.md) · Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation.
 
 [Cycle 122 · What survives alignment and a changing baseline?](alignment.md) · Require discrimination of a returning input and a prestimulus control for apparent alignment gains.
+
+[Cycle 123 · Input discrimination and thalamic channel availability](relay.md) · Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction.

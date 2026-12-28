@@ -1,0 +1,31 @@
+{
+  "id": "par-reldec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Timing",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-relex",
+    "finding:par-relrna",
+    "finding:par-relvol"
+  ],
+  "context": "WWOX state transitions · cycle 123 · public evidence only",
+  "endpoint": "Useful transmission",
+  "finding": "Keep discrimination and response duration separate when interpreting thalamic channel changes.",
+  "limits": "Different models and stimulation sites.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.26",
+  "evidence_sets": [
+    "pmid-42581298",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42581298",
+  "source_blob": "46dc29743a516a90cb3798227746a38fa0302dd1",
+  "portfolio": "RP-082"
+}

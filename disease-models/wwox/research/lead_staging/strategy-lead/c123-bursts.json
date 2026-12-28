@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Useful bursts can carry learned information independently of total output",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 123 · targeted evidence. PMID 42581298 Figures 1–3 and 6f, animal-level reanalysis.",
+ "causal_statement": "Reducing cue-specific bursts could impair discrimination despite sustained throughput.",
+ "falsifier": "Weaken if movement and choice explain the entire change under matched trial histories.",
+ "transfer_limit": "Somatosensory discrimination in mice, different from WWOX arousal.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/relay.md) · RP-082"
+ ]
+}
