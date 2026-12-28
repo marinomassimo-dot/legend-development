@@ -5510,3 +5510,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Cross-sectional category frequencies cannot identify transitions.
 - [Scientific comparison and replay](protection_activation_recovery/severity.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-226 — Total glutathione may recover while reducing capacity still lags
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 146 · targeted evidence. PMID 31145451 Figure 2. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c146-inventory.json`.
+- **Causal statement:** A restored supply can leave disulfide recovery limited by available reducing equivalents.
+- **Falsifying experiment / counter:** Measure newly synthesized glutathione and disulfide clearance under matched work. Joint normalization weakens this split.
+- **Transfer limit to WWOX:** No sequential measurement in WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/pool_contrast.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-127 — Adaptation and novelty response could dissociate after loss of WWOX
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 146 · targeted evidence. PMID 29247159. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c146-oddball.json`.
+- **Causal statement:** A network could suppress repeated signals while failing to prioritize changed input.
+- **Falsifying experiment / counter:** Compare matched rare predictable and unexpected events after the same preceding transition. Preserved novelty response would weaken this route.
+- **Transfer limit to WWOX:** No patient-level inference.
+- [Scientific comparison and replay](protection_activation_recovery/pool_contrast.md) · RP-082
+- **Not medical advice.**
