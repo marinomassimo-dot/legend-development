@@ -1,0 +1,27 @@
+{
+  "id": "par-tacal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tarp.md",
+  "line": 13,
+  "topics": [
+    "IQSEC2",
+    "CAMK2A"
+  ],
+  "related": [
+    "finding:par-iqend",
+    "finding:par-tatime"
+  ],
+  "context": "WWOX, synaptic plasticity and two types of interneuron recruitment.",
+  "endpoint": "Exchange activity and second potentiation",
+  "finding": "R359C increased basal exchange activity, compressed calcium regulation and limited subsequent potentiation.",
+  "limits": "Increasing train counts in a different mutation model. Functional equivalence with Wwox RNA is unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.03",
+  "evidence_sets": [
+    "pmid-37787765"
+  ],
+  "show_limits": true,
+  "pmid": "37787765",
+  "source_blob": "e4d5a032beafa274e1202f69ffb3e012fc9254b8"
+}

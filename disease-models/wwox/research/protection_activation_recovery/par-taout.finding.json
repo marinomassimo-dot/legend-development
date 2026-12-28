@@ -1,0 +1,30 @@
+{
+  "id": "par-taout",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "tarp.md",
+  "line": 39,
+  "topics": [
+    "PVALB",
+    "CACNG8",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igbaylor",
+    "finding:par-tadrug",
+    "finding:par-tain"
+  ],
+  "context": "WWOX, synaptic plasticity and two types of interneuron recruitment.",
+  "endpoint": "Recovery versus disinhibition",
+  "finding": "Useful repeat output should preserve precisely timed inhibition at matched first work.",
+  "limits": "Extra spontaneous activity or loss of inhibitory output argues against rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.03",
+  "evidence_sets": [
+    "pmid-27076426",
+    "pmid-32901915"
+  ],
+  "show_limits": true,
+  "pmid": "27076426",
+  "source_blob": "e4d5a032beafa274e1202f69ffb3e012fc9254b8"
+}

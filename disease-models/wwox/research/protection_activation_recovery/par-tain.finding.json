@@ -1,0 +1,30 @@
+{
+  "id": "par-tain",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tarp.md",
+  "line": 19,
+  "topics": [
+    "PVALB",
+    "CACNG2",
+    "CACNG8"
+  ],
+  "related": [
+    "finding:par-iqgain",
+    "finding:par-tabase",
+    "finding:par-taratio"
+  ],
+  "context": "WWOX, synaptic plasticity and two types of interneuron recruitment.",
+  "endpoint": "Input pathway and auxiliary proteins",
+  "finding": "PV feedback and feedforward potentiation can diverge. γ2 deletion left about 30% AMPA density at PV synapses in a separate study.",
+  "limits": "Deletion and acute block differ. Auxiliary protein distribution overlaps.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.03",
+  "evidence_sets": [
+    "pmid-27076426",
+    "pmid-23339172"
+  ],
+  "show_limits": true,
+  "pmid": "27076426",
+  "source_blob": "e4d5a032beafa274e1202f69ffb3e012fc9254b8"
+}
