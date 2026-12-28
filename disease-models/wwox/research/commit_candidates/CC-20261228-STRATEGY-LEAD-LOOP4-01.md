@@ -103,3 +103,7 @@ Cycle 135. Retain the P47T contrast as a history-sensitive observation. Reduce i
 ### [Cycle 136 · The activity ratio survives cell matching while the chloride contrast separates](../protection_activation_recovery/activity.md)
 
 Cycle 136. Drop the broad excitatory transcription premise. Keep stress-dependent functional tests of chloride transport. Resolve co-detection, subpopulation support and timed synaptic changes alongside native potassium and chloride measurements.
+
+### [Cycle 137 · Who carries the activity contrast and who bears the ionic cost?](../protection_activation_recovery/overlap.md)
+
+Cycle 137. Retain afferent-specific recruitment and simultaneous chloride and potassium recovery as distinct checks. Partition activity signals by stratum and check human transfer, state dependence and joint ion measurements.

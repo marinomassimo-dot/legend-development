@@ -1,0 +1,26 @@
+{
+  "id": "par-oco",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "overlap.md",
+  "line": 9,
+  "topics": [
+    "NPTX2",
+    "ARC"
+  ],
+  "related": [
+    "finding:par-acact"
+  ],
+  "context": "WWOX state transitions · cycle 137 · public evidence only",
+  "endpoint": "Dual detection",
+  "finding": "Six observed in each arm versus 7.30 and 6.08 expected under conditional independence.",
+  "limits": "Low sensitivity to sparse coexpression.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.40",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "af5471b43b77c5864a58c058c92ad189ec7f2bf8",
+  "portfolio": "RP-082"
+}

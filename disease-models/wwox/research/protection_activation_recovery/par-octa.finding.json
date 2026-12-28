@@ -1,0 +1,27 @@
+{
+  "id": "par-octa",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "overlap.md",
+  "line": 19,
+  "topics": [
+    "NPTX2",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-acsurf"
+  ],
+  "context": "WWOX state transitions · cycle 137 · public evidence only",
+  "endpoint": "Local connections",
+  "finding": "Nearby PV inputs can disconnect transiently without uniform loss of amplitude.",
+  "limits": "Juvenile visual cortex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.40",
+  "evidence_sets": [
+    "pmid-34508001"
+  ],
+  "show_limits": true,
+  "pmid": "34508001",
+  "source_blob": "af5471b43b77c5864a58c058c92ad189ec7f2bf8",
+  "portfolio": "RP-082"
+}

@@ -119,3 +119,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 135 · A shared activity contrast and a conditional chloride signal across models](pairtime.md) · Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation.
 
 [Cycle 136 · The activity ratio survives cell matching while the chloride contrast separates](activity.md) · Drop the broad excitatory transcription premise. Keep stress-dependent functional tests of chloride transport.
+
+[Cycle 137 · Who carries the activity contrast and who bears the ionic cost?](overlap.md) · Retain afferent-specific recruitment and simultaneous chloride and potassium recovery as distinct checks.

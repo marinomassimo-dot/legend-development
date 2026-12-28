@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 137 · 2026-12-28 15:49:10 UTC
+
+[Who carries the activity contrast and who bears the ionic cost?](../../protection_activation_recovery/overlap.md) · [Paired review](2026-12-28.40.json)
+
+A slice delay does not establish paired exposure or protection of late recruitment.
+
 ### Cycle 136 · 2026-12-28 15:41:37 UTC
 
 [The activity ratio survives cell matching while the chloride contrast separates](../../protection_activation_recovery/activity.md) · [Paired review](2026-12-28.39.json)
