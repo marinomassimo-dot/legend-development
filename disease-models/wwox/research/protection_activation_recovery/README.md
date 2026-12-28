@@ -147,3 +147,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 149 · Same-animal cortical comparisons change which redox question comes first](rdclass.md) · Test synthesis and recycling alongside inhibitory output. No selective mitochondrial or selenium attribution.
 
 [Loop 4 second window · Cycles 130–149](loop4_window2.md)
+
+[Cycle 150 · Test the cell definition before interpreting the recovery interval](identity150.md) · Reduce reliance on selective GSR induction. Keep the synthesis comparison open.

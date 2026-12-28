@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Cell selection may account for the putative recycling response",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 150 · targeted evidence. PMID 42039528, identity150.tsv.",
+ "causal_statement": "Altered state marker expression could select profiles high in Gsr.",
+ "falsifier": "Hold source, reference, depth and subtype constant as the inclusion rule changes. Persistence weakens selection bias.",
+ "transfer_limit": "No independent lineage label.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/identity150.md) · RP-082"
+ ]
+}

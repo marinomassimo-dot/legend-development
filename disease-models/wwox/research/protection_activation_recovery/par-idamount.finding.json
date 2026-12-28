@@ -1,0 +1,27 @@
+{
+  "id": "par-idamount",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity150.md",
+  "line": 25,
+  "topics": [
+    "NAC",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-idorder"
+  ],
+  "context": "WWOX state transitions · cycle 150 · public evidence only",
+  "endpoint": "Analytical recovery",
+  "finding": "Blocking thiols increased measured plasma sulforaphane about sixfold.",
+  "limits": "Analytical yield is not free brain exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.53",
+  "evidence_sets": [
+    "pmid-37584212"
+  ],
+  "show_limits": true,
+  "pmid": "37584212",
+  "source_blob": "ab1fee20d17696eebbae1f5aef0468b2adf5978b",
+  "portfolio": "RP-082"
+}

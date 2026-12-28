@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 150 · 2026-12-28 17:23:35 UTC
+
+[Test the cell definition before interpreting the recovery interval](../../protection_activation_recovery/identity150.md) · [Paired review](2026-12-28.53.json)
+
+Verify free and reversibly conjugated material separately across schedules.
+
 ### Cycle 149 · 2026-12-28 16:51:20 UTC
 
 [Same-animal cortical comparisons change which redox question comes first](../../protection_activation_recovery/rdclass.md) · [Paired review](2026-12-28.52.json)

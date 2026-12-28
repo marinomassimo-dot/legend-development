@@ -928,3 +928,9 @@ Favor direct GPX1 measurement. Litter stability cannot establish a need for sele
 [Same-animal cortical comparisons change which redox question comes first](../protection_activation_recovery/rdclass.md) · [Paired review](2026-12-28.52.json)
 
 Test synthesis and recycling alongside inhibitory output. No selective mitochondrial or selenium attribution.
+
+### Cycle 150 · 2026-12-28 17:23:35 UTC
+
+[Test the cell definition before interpreting the recovery interval](../protection_activation_recovery/identity150.md) · [Paired review](2026-12-28.53.json)
+
+Reduce reliance on selective GSR induction. Keep the synthesis comparison open.

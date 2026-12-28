@@ -155,3 +155,7 @@ Cycle 148. Favor direct GPX1 measurement. Litter stability cannot establish a ne
 ### [Cycle 149 · Same-animal cortical comparisons change which redox question comes first](../protection_activation_recovery/rdclass.md)
 
 Cycle 149. Test synthesis and recycling alongside inhibitory output. No selective mitochondrial or selenium attribution. Challenge the paired cortical result with independent lineage, functional and exposure evidence.
+
+### [Cycle 150 · Test the cell definition before interpreting the recovery interval](../protection_activation_recovery/identity150.md)
+
+Cycle 150. Reduce reliance on selective GSR induction. Keep the synthesis comparison open. Disentangle changed cell selection and directly challenge recruitment, enzyme activity and conjugate handling.
