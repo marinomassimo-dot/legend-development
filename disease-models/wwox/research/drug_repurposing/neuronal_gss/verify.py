@@ -28,7 +28,6 @@ with (root/'logic.tsv').open('w') as f:
  w.writerow(['single_failed_function',*inputs])
  for i,label in enumerate(chain):
   w.writerow([label,*[int(j>i) for j in inputs.values()]])
-print('All internal checks passed')
 # Allow external GSH to reduce external cystine to cysteine independently of GGT and peptide cleavage.
 with (root/'logic_exchange.tsv').open('w') as f:
  w=csv.writer(f,delimiter='\t',lineterminator='\n')
@@ -44,7 +43,7 @@ for label,n in [('Gss-201',91),('Gss-203',21)]:
  assert int(get('windows',label=label,nt=75)['unique_within_gene'])==n
 for panel in ['extended','gly','ox','buffer','use']:
  r=get('shuffle',panel=panel)
- assert abs(float(r['refined'])-float(get('state',match=panel)['fold']))<1e-6
+ assert abs(float(r['refined'])-float(get('maturity',match=panel)['fold']))<1e-6
  assert int(r['usable'])==2000
 for km in [.012,.025]:
  v=float(get('atp',Km_mM=km,ATP_mM=.7,capacity_vs_ref=1)['relative_rate'])
