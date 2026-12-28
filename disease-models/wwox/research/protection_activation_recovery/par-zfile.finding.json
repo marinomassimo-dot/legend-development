@@ -1,0 +1,28 @@
+{
+  "id": "par-zfile",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "two_clock.md",
+  "line": 9,
+  "topics": [
+    "Timing",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-zmean",
+    "finding:par-tlate"
+  ],
+  "context": "WWOX state transitions · cycle 117 · public evidence only",
+  "endpoint": "Source audit",
+  "finding": "The two workbooks provide window values without individual latency distributions.",
+  "limits": "The published latency comparison was not independently reconstructed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.20",
+  "evidence_sets": [
+    "pmid-28509666"
+  ],
+  "show_limits": true,
+  "pmid": "28509666",
+  "source_blob": "9e74ac3075bb8aec3fd5cc2deceb2bb446b1f625",
+  "portfolio": "RP-082"
+}

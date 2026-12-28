@@ -1,0 +1,29 @@
+{
+  "id": "par-zcr",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "two_clock.md",
+  "line": 32,
+  "topics": [
+    "Creatine",
+    "GABA",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-zcmp",
+    "finding:par-tc8"
+  ],
+  "context": "WWOX state transitions · cycle 117 · public evidence only",
+  "endpoint": "Precursor compatibility",
+  "finding": "High bath creatine reduced accumulation of GABA labelled from glutamine in rat slices.",
+  "limits": "No human neuronal target exposure or direct WWOX result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.20",
+  "evidence_sets": [
+    "pmid-1971006"
+  ],
+  "show_limits": true,
+  "pmid": "1971006",
+  "source_blob": "9e74ac3075bb8aec3fd5cc2deceb2bb446b1f625",
+  "portfolio": "RP-082"
+}

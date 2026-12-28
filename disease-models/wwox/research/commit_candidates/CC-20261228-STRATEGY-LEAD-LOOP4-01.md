@@ -23,3 +23,7 @@ Cycle 115. Keep the C10 pairs on hold. Distinguish inhibitory input from isolate
 ### [Cycle 116 · Late responses can rise when adaptation weakens](../protection_activation_recovery/sst.md)
 
 Cycle 116. Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations. Reanalyse the transition workbooks and test whether a response change is selective or shared with inappropriate output.
+
+### [Cycle 117 · The larger voltage change did not identify the larger spike response](../protection_activation_recovery/two_clock.md)
+
+Cycle 117. Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional. Test the reverse perturbation, spread of the population response and transfer of the precursor counterexample at plausible exposure.

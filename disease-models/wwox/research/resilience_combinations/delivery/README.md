@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 117 · 2026-12-28 13:34:41 UTC
+
+[The larger voltage change did not identify the larger spike response](../../protection_activation_recovery/two_clock.md) · [Paired review](2026-12-28.20.json)
+
+A high-concentration slice counterexample weakens assumed complementarity for glutamine plus creatine. The functional concern is recorded without extrapolating a human exposure. Hold unchanged.
+
 ### Cycle 116 · 2026-12-28 13:29:19 UTC
 
 [Late responses can rise when adaptation weakens](../../protection_activation_recovery/sst.md) · [Paired review](2026-12-28.19.json)

@@ -77,3 +77,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 115 · Which input fails before the response fades?](assembly.md) · Keep the C10 pairs on hold. Distinguish inhibitory input from isolated output and require absolute late responses.
 
 [Cycle 116 · Late responses can rise when adaptation weakens](sst.md) · Add a discrimination control. The SST contrast survives denominator checks but lacks independent target verification. Hold the C10 combinations.
+
+[Cycle 117 · The larger voltage change did not identify the larger spike response](two_clock.md) · Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional.
