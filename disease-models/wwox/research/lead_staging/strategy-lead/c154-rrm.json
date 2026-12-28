@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Baseline dependence may reflect shared measurement variability",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 154 · targeted evidence. PMID 34572976 Figure 4.",
+ "causal_statement": "Baseline subtraction can create an inverse trend despite a constant biological increment.",
+ "falsifier": "Test an independent baseline against randomized outcomes. A reproducible interaction challenges the constant shift.",
+ "transfer_limit": "Aggregate sensitivity only.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/reroute154.md) · RP-082"
+ ]
+}

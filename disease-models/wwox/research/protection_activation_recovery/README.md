@@ -155,3 +155,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 152 · Account for sparse counts and distinguish precursor supply from enzyme rescue](count152.md) · An early channel response may precede any new synthesis. Assess whether selection inflates marker representation.
 
 [Cycle 153 · Selection can mimic marker enrichment while leaving an RNA question open](sel153.md) · Discount fast-marker enrichment. Use NAC as an active comparator and check overlap at neuronal cysteine uptake.
+
+[Cycle 154 · Separate an uptake bypass from an enzyme bottleneck](reroute154.md) · Support a narrow uptake bypass by NAC. Require incremental synthesis and control of tonic currents before prioritizing the second ingredient.

@@ -1,0 +1,28 @@
+{
+  "id": "par-rrp",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "reroute154.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-rrs",
+    "finding:par-selr"
+  ],
+  "context": "WWOX state transitions · cycle 154 · public evidence only",
+  "endpoint": "Conditional contrast",
+  "finding": "All ten rules yield a central range covering the observed fast-marker share gap.",
+  "limits": "Conditional reallocation within complete PV strata.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.57",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "de1fb16a1206bc594c258f4b82e38ac5416ea3db",
+  "portfolio": "RP-082"
+}
