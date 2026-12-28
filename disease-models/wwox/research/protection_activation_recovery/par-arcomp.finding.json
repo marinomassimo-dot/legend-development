@@ -1,0 +1,29 @@
+{
+  "id": "par-arcomp",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "anchors.md",
+  "line": 15,
+  "topics": [
+    "RGS7BP",
+    "GPR158"
+  ],
+  "related": [
+    "finding:par-artissue",
+    "finding:par-gtkreg"
+  ],
+  "context": "WWOX state transitions · cycle 142 · public evidence only",
+  "endpoint": "Alternative reference",
+  "finding": "The low ratio to GPR158 does not generalize to P47T or acquired comparisons.",
+  "limits": "Regions and intervals are correlated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.45",
+  "evidence_sets": [
+    "gse215425",
+    "gse241219",
+    "gse319769"
+  ],
+  "show_limits": true,
+  "source_blob": "0595788a67f382516ffe7a2d88a855931aa3a3a6",
+  "portfolio": "RP-082"
+}

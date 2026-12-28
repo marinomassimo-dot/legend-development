@@ -880,3 +880,9 @@ Preserve the location-specific question and track prolonged inhibition independe
 [Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](../protection_activation_recovery/shutoff.md) · [Paired review](2026-12-28.44.json)
 
 Downweight direct inference from the short transcript. Separate R7BP expression and recovery after ligand removal.
+
+### Cycle 142 · 2026-12-28 16:15:50 UTC
+
+[A relative RGS7BP signal in organoids does not transfer uniformly](../protection_activation_recovery/anchors.md) · [Paired review](2026-12-28.45.json)
+
+Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset.

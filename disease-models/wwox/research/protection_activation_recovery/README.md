@@ -129,3 +129,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 140 · A relative GIRK2c shift without an increase in the longer isoform](tails.md) · Preserve the location-specific question and track prolonged inhibition independently of metabolic recovery.
 
 [Cycle 141 · Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](shutoff.md) · Downweight direct inference from the short transcript. Separate R7BP expression and recovery after ligand removal.
+
+[Cycle 142 · A relative RGS7BP signal in organoids does not transfer uniformly](anchors.md) · Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset.

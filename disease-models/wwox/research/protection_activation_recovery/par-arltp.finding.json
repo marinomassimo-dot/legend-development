@@ -1,0 +1,28 @@
+{
+  "id": "par-arltp",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchors.md",
+  "line": 25,
+  "topics": [
+    "RGS7",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-arco",
+    "finding:par-gtkkin"
+  ],
+  "context": "WWOX state transitions · cycle 142 · public evidence only",
+  "endpoint": "Endpoint choice",
+  "finding": "A delayed response can coexist with no detected loss of potentiation.",
+  "limits": "No equivalence test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.45",
+  "evidence_sets": [
+    "pmid-24755289"
+  ],
+  "show_limits": true,
+  "pmid": "24755289",
+  "source_blob": "0595788a67f382516ffe7a2d88a855931aa3a3a6",
+  "portfolio": "RP-082"
+}
