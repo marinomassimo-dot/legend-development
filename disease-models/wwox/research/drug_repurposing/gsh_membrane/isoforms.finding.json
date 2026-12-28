@@ -1,0 +1,27 @@
+{
+  "id": "gsh-membrane-isoforms",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "2fa94db657766074ffbd766c7eb97453ee586b33",
+  "line": 19,
+  "topics": [
+    "SLC13A3"
+  ],
+  "related": [
+    "finding:gsh-membrane-cortex",
+    "finding:gsh-membrane-regions",
+    "finding:gsh-membrane-decision"
+  ],
+  "context": "Mouse GRCm38 Ensembl 92, Q91Y63.",
+  "endpoint": "Coding forms",
+  "finding": "Slc13a3-201 matches the 600-residue reference. Slc13a3-202 lacks residues 263 to 304.",
+  "limits": "No assignment of GSH transport to either predicted product in this model.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}
