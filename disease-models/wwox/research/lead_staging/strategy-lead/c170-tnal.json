@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Region-specific receptor composition may shift the action of ambient GABA",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 170 · targeted evidence. PMID 42039528, current analysis.",
+ "causal_statement": "An apparent alpha5 versus delta change may reflect mixing of hippocampal subfields.",
+ "falsifier": "Repeat within subfields, then compare native tonic and train-evoked currents.",
+ "transfer_limit": "Sparse nuclear RNA.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/tonic170.md) · RP-082"
+ ]
+}

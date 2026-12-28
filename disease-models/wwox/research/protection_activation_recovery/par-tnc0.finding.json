@@ -1,0 +1,28 @@
+{
+  "id": "par-tnc0",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic170.md",
+  "line": 17,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-tnr0"
+  ],
+  "context": "WWOX state transitions · cycle 170 · public evidence only",
+  "endpoint": "Regional caution",
+  "finding": "Direct tonic enhancement does not resolve thalamic or recruitment consequences.",
+  "limits": "Separate rodent systems.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.73",
+  "evidence_sets": [
+    "pmid-31843812",
+    "pmid-19966779"
+  ],
+  "show_limits": true,
+  "pmid": "31843812",
+  "source_blob": "07dbecb0b9a79564e63738c8239cc4fbc33eda9c",
+  "portfolio": "RP-082"
+}

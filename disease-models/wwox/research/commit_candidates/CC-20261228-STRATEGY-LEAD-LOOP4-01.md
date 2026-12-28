@@ -235,3 +235,7 @@ Cycle 168. Add a held complex III control. Improved replenishment of glycogen al
 ### [Cycle 169 · Extracellular glutamate removal could protect and suppress at different times](../protection_activation_recovery/local169.md)
 
 Cycle 169. Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests. Separate dilution, transporter direction and receptor recruitment during recovery.
+
+### [Cycle 170 · How much tonic inhibition changes depends on the baseline and the target cell](../protection_activation_recovery/tonic170.md)
+
+Cycle 170. Keep the tonic pair on hold. Require temporal function and region-specific controls. Resolve regional receptor balance and separate transient termination from later recurrence.

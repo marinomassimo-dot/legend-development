@@ -1,0 +1,28 @@
+{
+  "id": "par-tnf0",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic170.md",
+  "line": 19,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-tnc0"
+  ],
+  "context": "WWOX state transitions · cycle 170 · public evidence only",
+  "endpoint": "Response latency",
+  "finding": "Behavioral slowing and oscillatory signatures must be evaluated separately.",
+  "limits": "Healthy adult intervention with secondary analysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.73",
+  "evidence_sets": [
+    "pmid-23361120",
+    "pmid-27273695"
+  ],
+  "show_limits": true,
+  "pmid": "23361120",
+  "source_blob": "07dbecb0b9a79564e63738c8239cc4fbc33eda9c",
+  "portfolio": "RP-082"
+}
