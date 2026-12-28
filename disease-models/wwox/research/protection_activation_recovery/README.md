@@ -133,3 +133,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 142 · A relative RGS7BP signal in organoids does not transfer uniformly](anchors.md) · Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset.
 
 [Cycle 143 · No common Rgs7bp decrease in the postnatal mosaic comparison](position.md) · Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission.
+
+[Cycle 144 · Categorical guide audit and direct Wwox evidence for pathway dependence](identity_check.md) · Retain afferent-specific recruitment and distinguish structural preservation from sustained functional gain.

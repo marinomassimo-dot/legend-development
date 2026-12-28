@@ -6,7 +6,7 @@ def run(cache,out):
     a=dict(expand(cache,'position.sha256',d))
     a['Wwox']=x[:,gs.index('Wwox')]
     age=np.c_[(a['Dcx']+a['Sox11'])>0,a['Calb1']>0]
-    gu=guide_meta(cache)[1]
+    gu=guide_meta(cache)[1]  # guide UMI count, not guide identity
     rows=[]
     for group,mask in [('hip',hip&exc),('ctx',ctx&exc),('pv',ctx&inh&pv),('th',th&exc)]:
         for mode,meta in [('base',cat),('state',np.c_[cat,age])]:
@@ -34,7 +34,7 @@ def run(cache,out):
                 raw=sum(a[g][ix[u==0]]) if g in a else 'NA'
                 rows.append(prefix+[g,raw,*V,fold(V),*bounds([lit[ix]!=k for k in set(lit[ix])]),
                                     *bounds([(u!=0)|(gu[ix]!=k) for k in set(gu[ix[u==0]])])])
-    save(out/'position.tsv','group mode guide non safe weight mice litters metric guide_umi guide_mean non_mean safe_mean fold litter_low litter_high guide_low guide_high',rows)
+    save(out/'position.tsv','group mode guide non safe weight mice litters metric guide_umi guide_mean non_mean safe_mean fold litter_low litter_high guide_umi_low guide_umi_high',rows)
 
 if __name__=='__main__':
     run(*map(Path,sys.argv[1:]))

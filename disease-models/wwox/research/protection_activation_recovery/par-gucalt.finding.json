@@ -1,0 +1,28 @@
+{
+  "id": "par-gucalt",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity_check.md",
+  "line": 21,
+  "topics": [
+    "GPR158",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-gucdir",
+    "finding:par-psnarch"
+  ],
+  "context": "WWOX state transitions · cycle 144 · public evidence only",
+  "endpoint": "Weak input and strong gain",
+  "finding": "A stable paired ratio can conceal smaller absolute currents.",
+  "limits": "Different genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.47",
+  "evidence_sets": [
+    "pmid-31749686"
+  ],
+  "show_limits": true,
+  "pmid": "31749686",
+  "source_blob": "71e8d501e7681977e1f5088fb98a86b6e5b0d442",
+  "portfolio": "RP-082"
+}

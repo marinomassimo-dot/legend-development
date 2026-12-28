@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Adaptive attenuation may obscure metabolic preservation during repeated stimulation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 144 · targeted evidence. PMID 33318177 and EP3364973A1.",
+ "causal_statement": "Recovery could restore a physiological change in amplitude rather than maximize the amplitude itself.",
+ "falsifier": "Compare healthy adaptation curves and absolute response on a new probe. Failure on the new probe argues against adaptive attenuation.",
+ "transfer_limit": "Retinal function may not generalize to WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/identity_check.md) · RP-082"
+ ]
+}

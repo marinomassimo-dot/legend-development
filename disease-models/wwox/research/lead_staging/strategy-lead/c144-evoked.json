@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Higher evoked population spikes could reflect compensatory gain at weaker inputs",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 144 · targeted evidence. PMID 34634460 and 31749686.",
+ "causal_statement": "Reduced drive could be partly offset by changed intrinsic recruitment.",
+ "falsifier": "Compare identified afferents and direct activation. Preserved afferent strength would weaken the compensation claim.",
+ "transfer_limit": "The mouse genotypes are different.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/identity_check.md) · RP-082"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-gucdir",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity_check.md",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-gucsub",
+    "finding:par-orgstate"
+  ],
+  "context": "WWOX state transitions · cycle 144 · public evidence only",
+  "endpoint": "Evoked recruitment",
+  "finding": "Wwox-associated population spike increase depends on recording direction.",
+  "limits": "Electrical recruitment and sparse pulses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.47",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "71e8d501e7681977e1f5088fb98a86b6e5b0d442",
+  "portfolio": "RP-082"
+}

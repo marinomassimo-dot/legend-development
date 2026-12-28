@@ -1,0 +1,27 @@
+{
+  "id": "par-gucsub",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity_check.md",
+  "line": 15,
+  "topics": [
+    "WWOX",
+    "RGS7BP"
+  ],
+  "related": [
+    "finding:par-gucjoin"
+  ],
+  "context": "WWOX state transitions · cycle 144 · public evidence only",
+  "endpoint": "CA3 support",
+  "finding": "Wwox 1.096 in 36 matched CA3 guide profiles.",
+  "limits": "No verified knockdown in this subset.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.47",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "71e8d501e7681977e1f5088fb98a86b6e5b0d442",
+  "portfolio": "RP-082"
+}

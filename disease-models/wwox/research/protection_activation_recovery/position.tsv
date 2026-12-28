@@ -1,4 +1,4 @@
-group	mode	guide	non	safe	weight	mice	litters	metric	guide_umi	guide_mean	non_mean	safe_mean	fold	litter_low	litter_high	guide_low	guide_high
+group	mode	guide	non	safe	weight	mice	litters	metric	guide_umi	guide_mean	non_mean	safe_mean	fold	litter_low	litter_high	guide_umi_low	guide_umi_high
 hip	base	101	1921	838	100	40	8	Rgs7bp	451	350.487079	293.159056	308.198072	1.165654	1.052654	1.222	1.045522	1.196671
 hip	base	101	1921	838	100	40	8	Rgs7	148	102.689066	114.541863	118.193842	0.882452	0.85075	0.919319	0.851828	0.910363
 hip	base	101	1921	838	100	40	8	Gpr158	314	202.417696	176.216761	177.331021	1.145066	1.117823	1.169102	1.106467	1.180916

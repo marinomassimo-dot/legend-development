@@ -1,0 +1,31 @@
+{
+  "id": "par-gucdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity_check.md",
+  "line": 5,
+  "topics": [
+    "RGS7BP",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-gucjoin",
+    "finding:par-gucdir",
+    "finding:par-psndec"
+  ],
+  "context": "WWOX state transitions · cycle 144 · public evidence only",
+  "endpoint": "What remains",
+  "finding": "Separate onset recruitment and sustained response. Narrow the scaffold interpretation.",
+  "limits": "No identified WWOX rate limitation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.47",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "71e8d501e7681977e1f5088fb98a86b6e5b0d442",
+  "portfolio": "RP-082"
+}

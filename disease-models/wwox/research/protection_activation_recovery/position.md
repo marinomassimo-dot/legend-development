@@ -12,7 +12,7 @@
 
 ## 2 · Does a partner move instead?
 
-**Partners.** Hippocampal Rgs7bp is 1.166 without the additional maturity indicators. After including them, ratios relative to Rgs7, Gnb5 and Gpr158 are 1.158, 0.825 and 0.916. The Rgs7-relative direction remains above one on each guide omission (1.086–1.186), opposite to [the human organoid result](anchors.md). Values are ratios of means within each arm, followed by equal control-arm averaging. Omission checks reuse the same support. No independent repetition of the perturbation screen.
+**Partners.** Hippocampal Rgs7bp is 1.166 without the additional maturity indicators. After including them, ratios relative to Rgs7, Gnb5 and Gpr158 are 1.158, 0.825 and 0.916. The Rgs7-relative direction remains above one on omission of each guide UMI count group (1.086–1.186). This is guide depth. See [cycle 144](identity_check.md) for a separate analysis by guide identity, opposite to [the human organoid result](anchors.md). Values are ratios of means within each arm, followed by equal control-arm averaging. Omission checks reuse the same support. No independent repetition of the perturbation screen.
 
 **Development.** [PMID 18248908](https://pmc.ncbi.nlm.nih.gov/articles/PMC2292831/), Figure 5. R7BP and Gβ5 rise postnatally in whole mouse brain. That comparison cannot specify the trajectory in one human cell type. [PMID 18842904](https://pmc.ncbi.nlm.nih.gov/articles/PMC2587022/), Figures 3–4. In retinal bipolar cells loss of R7BP can leave dendritic localization and much of the measured response intact. Compensation is circuit dependent. No visual phenotype is inferred.
 
