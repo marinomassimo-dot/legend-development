@@ -5686,3 +5686,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different neural preparations.
 - [Scientific comparison and replay](protection_activation_recovery/sel153.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-234 — EAAT3 loss may leave a precursor route through NAC provided GCL remains active
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 154 · targeted evidence. PMID 26572666 Figures 2 and 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c154-rrbypass.json`.
+- **Causal statement:** Precursor rescue could survive transporter loss but fail at GCL.
+- **Falsifying experiment / counter:** Verify labeled incorporation in relevant cells across both constraints. Rescue despite absent synthesis would redirect to a different mechanism.
+- **Transfer limit to WWOX:** Existing mouse model is not WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/reroute154.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-135 — Baseline dependence may reflect shared measurement variability
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 154 · targeted evidence. PMID 34572976 Figure 4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c154-rrm.json`.
+- **Causal statement:** Baseline subtraction can create an inverse trend despite a constant biological increment.
+- **Falsifying experiment / counter:** Test an independent baseline against randomized outcomes. A reproducible interaction challenges the constant shift.
+- **Transfer limit to WWOX:** Aggregate sensitivity only.
+- [Scientific comparison and replay](protection_activation_recovery/reroute154.md) · RP-082
+- **Not medical advice.**
