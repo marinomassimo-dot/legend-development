@@ -1,0 +1,29 @@
+{
+  "id": "par-dg178",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transfer178.md",
+  "line": 35,
+  "topics": [
+    "GGT1",
+    "GGT5",
+    "ABCC1"
+  ],
+  "related": [
+    "finding:par-sd177",
+    "finding:par-ex178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Divergent processing",
+  "finding": "Forebrain Ggt1 moves with Abcc1 in P47T. The ratio increases in cerebellum.",
+  "limits": "Different regional composition and genotype. No direct substrate processing measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "gse215425",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-081"
+}

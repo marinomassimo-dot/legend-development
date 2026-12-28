@@ -1,0 +1,31 @@
+{
+  "id": "par-cp178",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer178.md",
+  "line": 31,
+  "topics": [
+    "SLC38A5",
+    "SLC38A2",
+    "Serine",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-de177",
+    "finding:par-sh178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Competition",
+  "finding": "Excess glutamine can reduce brain serine in mouse WT with different effects in Slc38a5 loss.",
+  "limits": "Residual routes and exposure differences preclude prediction of WWOX effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "pmid-37812701",
+    "pmid-42756628"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-082",
+  "pmid": "37812701"
+}

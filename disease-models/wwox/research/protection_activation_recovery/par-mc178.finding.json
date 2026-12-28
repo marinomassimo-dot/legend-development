@@ -1,0 +1,32 @@
+{
+  "id": "par-mc178",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer178.md",
+  "line": 41,
+  "topics": [
+    "MCU",
+    "Creatine",
+    "ATP",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-mi177",
+    "finding:par-tp178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Coupled mechanisms",
+  "finding": "Mitochondrial calcium uptake can support ATP during demand. Glucose changed the retrieval readout under impaired uptake.",
+  "limits": "Separate excitatory, retinal and PV models. No direct Wwox combination result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "pmid-31862210",
+    "pmid-20445106",
+    "pmid-36882863"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-077",
+  "pmid": "31862210"
+}

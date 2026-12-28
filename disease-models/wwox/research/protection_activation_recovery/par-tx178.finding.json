@@ -1,0 +1,31 @@
+{
+  "id": "par-tx178",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer178.md",
+  "line": 15,
+  "topics": [
+    "WWOX",
+    "SCAR12",
+    "SLC38A5"
+  ],
+  "related": [
+    "finding:par-sp177",
+    "finding:par-rl178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Transfer test",
+  "finding": "Regional P47T comparisons preserve the distinction between forebrain tags and fewer cerebellar libraries.",
+  "limits": "P47T and P17 neuronal deletion differ in allele, sampling and preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "pmid-36828035",
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-081",
+  "pmid": "36828035"
+}

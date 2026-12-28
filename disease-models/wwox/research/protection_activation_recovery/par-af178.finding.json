@@ -1,0 +1,29 @@
+{
+  "id": "par-af178",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer178.md",
+  "line": 9,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-iw177",
+    "finding:par-ax178"
+  ],
+  "context": "WWOX · cycle 178 · public research",
+  "endpoint": "Afferent test",
+  "finding": "In Stxbp1 haploinsufficiency an afferent input recruited fewer PV spikes even though the direct single-spike comparison was inconclusive.",
+  "limits": "Different genotype. The Wwox conference abstract lacks subtype resolution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.81",
+  "evidence_sets": [
+    "pmid-38086378"
+  ],
+  "show_limits": true,
+  "source_blob": "81146cc997e4a3cf5f68e904a4fa6896fe27cd34",
+  "portfolio": "RP-082",
+  "pmid": "38086378"
+}
