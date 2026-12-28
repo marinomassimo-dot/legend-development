@@ -1,0 +1,30 @@
+{
+  "id": "par-lpdeg",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "lipid162.md",
+  "line": 15,
+  "topics": [
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-bksil"
+  ],
+  "context": "WWOX state transitions · cycle 162 · public evidence only",
+  "endpoint": "Sources of termination",
+  "finding": "Both neuronal and astroglial hydrolysis can affect CA1 recovery.",
+  "limits": "Region and stimulus matter.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.65",
+  "evidence_sets": [
+    "pmid-26212325",
+    "pmid-19501632",
+    "pmid-20657592",
+    "pmid-16452670"
+  ],
+  "show_limits": true,
+  "pmid": "26212325",
+  "source_blob": "df9fa7011c95804e4c468781aa01fa31e8810617",
+  "portfolio": "RP-082"
+}

@@ -1000,3 +1000,9 @@ Compare CCK and PV synapses against a common postsynaptic target. A glycan incre
 [An inhibitory input can be present yet temporarily silent](../protection_activation_recovery/basket161.md) · [Paired review](2026-12-28.64.json)
 
 Prioritize a connected-pair test distinguishing transient suppression from missing contacts. No therapeutic CB1 proposal.
+
+### Cycle 162 · 2026-12-28 19:43:26 UTC
+
+[The early and late effects of retrograde feedback can disagree](../protection_activation_recovery/lipid162.md) · [Paired review](2026-12-28.65.json)
+
+Prioritize time-resolved comparisons and preserve recurrent seizure restraint. No cannabinoid intervention earns a combination slot.

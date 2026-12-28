@@ -1,0 +1,28 @@
+{
+  "id": "par-lpmg",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "lipid162.md",
+  "line": 21,
+  "topics": [
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-lptm"
+  ],
+  "context": "WWOX state transitions · cycle 162 · public evidence only",
+  "endpoint": "Metabotropic effects",
+  "finding": "Group I receptors may alter recovery as well as initiation.",
+  "limits": "No direct energy measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.65",
+  "evidence_sets": [
+    "pmid-30355625",
+    "pmid-11918654"
+  ],
+  "show_limits": true,
+  "pmid": "30355625",
+  "source_blob": "df9fa7011c95804e4c468781aa01fa31e8810617",
+  "portfolio": "RP-082"
+}

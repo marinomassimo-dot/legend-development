@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Oxygen and rapid retrograde signalling could impose separate functional constraints",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 162 · targeted evidence. PMID 34352214 Figs 1 and 3.",
+ "causal_statement": "Interrupting downstream vasoconstriction might help recovery without removing seizure restraint.",
+ "falsifier": "If oxygen recovers without restoration of function at matched seizure burden, seek another downstream mediator.",
+ "transfer_limit": "No demonstration in WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/lipid162.md) · RP-082"
+ ]
+}

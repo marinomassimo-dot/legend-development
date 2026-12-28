@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Early suppression may underestimate late loss of inhibitory output",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 162 · targeted evidence. PMID 21940435 Fig 2.",
+ "causal_statement": "At lower initial suppression a longer time constant can produce more cumulative loss.",
+ "falsifier": "Test the sign of instantaneous and integrated effects at matched firing. Stable ordering across time would weaken this mechanism.",
+ "transfer_limit": "Group averages only.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/lipid162.md) · RP-082"
+ ]
+}
