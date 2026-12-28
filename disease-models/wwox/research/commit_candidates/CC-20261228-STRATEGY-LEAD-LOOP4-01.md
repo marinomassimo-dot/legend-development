@@ -55,3 +55,7 @@ Cycle 123. Retain the discrimination safeguard. The CaV3.1 source discrepancy ch
 ### [Cycle 124 · A rare channel signal and two measures of a cue](../protection_activation_recovery/sparse.md)
 
 Cycle 124. A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation. Distinguish extracellular redox effects on channels from intracellular antioxidant support before comparing pairs.
+
+### [Cycle 125 · Can antioxidant support also change the relay current?](../protection_activation_recovery/headroom.md)
+
+Cycle 125. Disentangle extracellular modulation from redox recycling. No combined efficacy prediction from channel mechanisms. Check whether PV detection, repolarization and local metal sensitivity explain discordant functional endpoints.

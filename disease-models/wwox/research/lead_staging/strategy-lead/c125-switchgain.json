@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Higher T-current after antioxidant rescue can coexist with little change in a state threshold",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 125 · targeted evidence. PMID 35079122 Figure 3.",
+ "causal_statement": "Parallel potassium conductance or voltage history might offset a change in calcium entry.",
+ "falsifier": "Weaken if matching starting voltage restores a monotonic relation between native current and transition threshold.",
+ "transfer_limit": "A developmental oxidative challenge, not WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/headroom.md) · RP-082"
+ ]
+}

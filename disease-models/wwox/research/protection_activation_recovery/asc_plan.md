@@ -1,0 +1,5 @@
+# Cycle 125 · Separating intracellular delivery and extracellular modulation
+
+Use prior three-arm matching. The primary transporter is Slc23a2. Compare thalamic excitatory and inhibitory, cortical excitatory, PV, SST and broad cortical non-neuronal support separately. A difference in transporter RNA must not be used to infer extracellular concentration. Report all, including inadequate coverage. Within thalamic excitatory profiles compare Slc23a2 on Cacna1h detection and reweight by common support across treatment and detection strata if possible. Check Slc2a1 and Slc2a3 as distinct transport routes, then Gsr, Gclc, Gclm, Gpx1 and Gss for a broad redox change. No multiplication of sparse contrasts. Determine if glutathione-linked markers or sodium-dependent entry give stronger reasons to question a combination.
+
+Evaluate bath concentration against free basal and incremental exposure as distinct quantities. Compare ascorbate with extracellular free cysteine and NAC separately. Re-check the context of existing ascorbate combinations including any adverse comparison with a constituent alone. Preserve the lack of WWOX-specific pharmacological evidence.

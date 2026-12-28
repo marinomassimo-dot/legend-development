@@ -1,0 +1,28 @@
+{
+  "id": "par-hmmar",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "headroom.md",
+  "line": 15,
+  "topics": [
+    "Ascorbate",
+    "CACNA1H"
+  ],
+  "related": [
+    "finding:par-hmexp",
+    "finding:par-spasc"
+  ],
+  "context": "WWOX state transitions · cycle 125 · public evidence only",
+  "endpoint": "Increment rather than nominal exposure",
+  "finding": "Two external fits predict less than one additional percentage point of inhibition from 400 to 500 micromolar.",
+  "limits": "Sensory cells and a human clone do not specify native thalamic response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.28",
+  "evidence_sets": [
+    "pmid-18003836"
+  ],
+  "show_limits": true,
+  "pmid": "18003836",
+  "source_blob": "c940df163221ff41cf1994b90f00f8ca422ffed0",
+  "portfolio": "RP-082"
+}
