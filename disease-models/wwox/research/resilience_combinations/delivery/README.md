@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 163 · 2026-12-28 19:50:27 UTC
+
+[Separate postictal oxygen from effective recovery](../../protection_activation_recovery/oxygen163.md) · [Paired review](2026-12-28.66.json)
+
+No human confirmation of postictal efficacy for the tested comparators. Distinguish exposure before and after the event.
+
 ### Cycle 162 · 2026-12-28 19:43:26 UTC
 
 [The early and late effects of retrograde feedback can disagree](../../protection_activation_recovery/lipid162.md) · [Paired review](2026-12-28.65.json)

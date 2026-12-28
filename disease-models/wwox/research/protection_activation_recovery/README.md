@@ -173,3 +173,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 161 · An inhibitory input can be present yet temporarily silent](basket161.md) · Prioritize a connected-pair test distinguishing transient suppression from missing contacts. No therapeutic CB1 proposal.
 
 [Cycle 162 · The early and late effects of retrograde feedback can disagree](lipid162.md) · Prioritize time-resolved comparisons and preserve recurrent seizure restraint. No cannabinoid intervention earns a combination slot.
+
+[Cycle 163 · Separate postictal oxygen from effective recovery](oxygen163.md) · Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incremental recovery.

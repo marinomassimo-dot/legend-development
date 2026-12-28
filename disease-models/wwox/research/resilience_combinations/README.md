@@ -1006,3 +1006,9 @@ Prioritize a connected-pair test distinguishing transient suppression from missi
 [The early and late effects of retrograde feedback can disagree](../protection_activation_recovery/lipid162.md) · [Paired review](2026-12-28.65.json)
 
 Prioritize time-resolved comparisons and preserve recurrent seizure restraint. No cannabinoid intervention earns a combination slot.
+
+### Cycle 163 · 2026-12-28 19:50:27 UTC
+
+[Separate postictal oxygen from effective recovery](../protection_activation_recovery/oxygen163.md) · [Paired review](2026-12-28.66.json)
+
+Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incremental recovery.

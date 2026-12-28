@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Local oxygen availability could constrain recovery beyond substrate supply",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 163 · targeted evidence. PMID 28093477 and PMID 43193831.",
+ "causal_statement": "Oxidative demand could exceed delivery after activity even with adequate substrate.",
+ "falsifier": "If response recovers equally at low and restored oxygen under matched work, lower this explanation.",
+ "transfer_limit": "Outside WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/oxygen163.md) · RP-082"
+ ]
+}

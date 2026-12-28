@@ -1,0 +1,27 @@
+{
+  "id": "par-oxc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "oxygen163.md",
+  "line": 19,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-oxr"
+  ],
+  "context": "WWOX state transitions · cycle 163 · public evidence only",
+  "endpoint": "Marginal gain",
+  "finding": "A complete protection endpoint leaves very little gain over one component.",
+  "limits": "No direct pair comparison uncertainty.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.66",
+  "evidence_sets": [
+    "pmid-27874832"
+  ],
+  "show_limits": true,
+  "pmid": "27874832",
+  "source_blob": "02f3a0f39ad917bdbab4f5bae41b9039639a8475",
+  "portfolio": "RP-082"
+}
