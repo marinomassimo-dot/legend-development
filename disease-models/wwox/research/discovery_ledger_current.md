@@ -6060,3 +6060,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Measurement and function in separate preparations.
 - [Scientific comparison and replay](protection_activation_recovery/tonic170.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-251 — Greater precision can conceal omissions
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 171 · targeted evidence. PMID 24399937 and PMID 22875944. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c171-fgp1.json`.
+- **Causal statement:** Increased tonic inhibition may narrow successful timing but lose weak responses.
+- **Falsifying experiment / counter:** Show greater command-level accuracy at equal drive without later spontaneous events.
+- **Transfer limit to WWOX:** Two different model systems.
+- [Scientific comparison and replay](protection_activation_recovery/field171.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-152 — Two shrinking receptor signals can mimic substitution
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 171 · targeted evidence. GSE158684 and GSE156243. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c171-fgr1.json`.
+- **Causal statement:** An elevated alpha5 to delta RNA ratio may reflect greater delta loss with reduced alpha5 function.
+- **Falsifying experiment / counter:** Within matched cells show increased surface alpha5 and restored inhibitory output despite low delta.
+- **Transfer limit to WWOX:** RNA and current are different measurements.
+- [Scientific comparison and replay](protection_activation_recovery/field171.md) · RP-082
+- **Not medical advice.**
