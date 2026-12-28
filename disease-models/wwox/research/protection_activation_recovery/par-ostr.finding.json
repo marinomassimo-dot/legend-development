@@ -1,0 +1,27 @@
+{
+  "id": "par-ostr",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "overlap.md",
+  "line": 15,
+  "topics": [
+    "PROX1",
+    "ARC"
+  ],
+  "related": [
+    "finding:par-oco",
+    "finding:par-acmat"
+  ],
+  "context": "WWOX state transitions · cycle 137 · public evidence only",
+  "endpoint": "State sensitivity",
+  "finding": "Arc directions differ across Prox1 detection strata despite higher Nptx2 in both.",
+  "limits": "Sparse detections and post hoc comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.40",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "af5471b43b77c5864a58c058c92ad189ec7f2bf8",
+  "portfolio": "RP-082"
+}

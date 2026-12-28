@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Local PV connections may recover before afferent drive",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 137 · targeted evidence. PMID 34508001 and 36598942.",
+ "causal_statement": "Local recovery may mask a persistent loss of recruitment from thalamus.",
+ "falsifier": "Measure pathway-specific responses through the same transition. Aligned recovery across both weakens the account.",
+ "transfer_limit": "Different cortical layers and no WWOX measurement.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/overlap.md) · RP-082"
+ ]
+}

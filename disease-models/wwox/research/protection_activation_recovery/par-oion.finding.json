@@ -1,0 +1,29 @@
+{
+  "id": "par-oion",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "overlap.md",
+  "line": 25,
+  "topics": [
+    "SLC12A5",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-oclc",
+    "finding:par-acproc"
+  ],
+  "context": "WWOX state transitions · cycle 137 · public evidence only",
+  "endpoint": "Ionic tradeoff",
+  "finding": "Follow chloride recovery and potassium release in the same interval.",
+  "limits": "Different blockers and preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.40",
+  "evidence_sets": [
+    "pmid-20211979",
+    "pmid-33239270"
+  ],
+  "show_limits": true,
+  "pmid": "20211979",
+  "source_blob": "af5471b43b77c5864a58c058c92ad189ec7f2bf8",
+  "portfolio": "RP-082"
+}

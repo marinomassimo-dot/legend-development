@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Chloride recovery may increase potassium burden under repeated drive",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 137 · targeted evidence. PMID 20211979 and 33239270.",
+ "causal_statement": "A recipient cell could improve chloride handling while neighboring neurons face a larger potassium transient.",
+ "falsifier": "At matched loading measure both trajectories and next-stimulus responses. Preserved potassium recovery weakens the proposed tradeoff.",
+ "transfer_limit": "Different models and pharmacological selectivity.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/overlap.md) · RP-082"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-ocode",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "overlap.md",
+  "line": 5,
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-oco",
+    "finding:par-ostr",
+    "finding:par-oion",
+    "finding:par-acdec"
+  ],
+  "context": "WWOX state transitions · cycle 137 · public evidence only",
+  "endpoint": "Separate inputs and ionic cost",
+  "finding": "No within-cell switch established by the high population contrast.",
+  "limits": "One pooled preparation per genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.40",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "af5471b43b77c5864a58c058c92ad189ec7f2bf8",
+  "portfolio": "RP-082"
+}

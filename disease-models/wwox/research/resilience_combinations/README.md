@@ -850,3 +850,9 @@ Retain the P47T contrast as a history-sensitive observation. Reduce its specific
 [The activity ratio survives cell matching while the chloride contrast separates](../protection_activation_recovery/activity.md) · [Paired review](2026-12-28.39.json)
 
 Drop the broad excitatory transcription premise. Keep stress-dependent functional tests of chloride transport.
+
+### Cycle 137 · 2026-12-28 15:49:10 UTC
+
+[Who carries the activity contrast and who bears the ionic cost?](../protection_activation_recovery/overlap.md) · [Paired review](2026-12-28.40.json)
+
+Retain afferent-specific recruitment and simultaneous chloride and potassium recovery as distinct checks.
