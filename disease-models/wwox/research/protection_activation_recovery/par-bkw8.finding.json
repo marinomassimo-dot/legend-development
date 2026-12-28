@@ -1,0 +1,26 @@
+{
+  "id": "par-bkw8",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "carbon168.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-srp7"
+  ],
+  "context": "WWOX state transitions · cycle 168 · public evidence only",
+  "endpoint": "Excitatory nuclear result",
+  "finding": "Excitatory Slc1a2 RNA does not establish a transporter deletion phenotype.",
+  "limits": "Single pools and compartment uncertainty.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.71",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "af7aa61d24ee4fb868493973bc62dd01d8302ca9",
+  "portfolio": "RP-082"
+}

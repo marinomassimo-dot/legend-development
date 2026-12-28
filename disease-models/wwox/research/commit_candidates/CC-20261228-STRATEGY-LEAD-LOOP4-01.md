@@ -227,3 +227,7 @@ Cycle 166. Measure demand before attributing an antioxidant gain to the pair. Wi
 ### [Cycle 167 · A regional signal fails transfer and a recovery bath hides a combination](../protection_activation_recovery/split167.md)
 
 Cycle 167. Withdraw the assumption of a general Gpd2 to Pgd shift. Require evidence of residual oxidation at matched demand. Reconstruct the controlled recovery background and isolate the first comparison worth running.
+
+### [Cycle 168 · A replenished pool can coexist with poor synaptic recovery](../protection_activation_recovery/carbon168.md)
+
+Cycle 168. Add a held complex III control. Improved replenishment of glycogen alone does not establish recovered function. Compare local glutamate transamination against supply and dilution using an independent functional endpoint.

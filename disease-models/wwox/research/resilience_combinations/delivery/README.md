@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 168 · 2026-12-28 20:31:59 UTC
+
+[A replenished pool can coexist with poor synaptic recovery](../../protection_activation_recovery/carbon168.md) · [Paired review](2026-12-28.71.json)
+
+The new mechanistic probe remains on hold. Brain total exposure is not a transferable free joint exposure.
+
 ### Cycle 167 · 2026-12-28 20:25:40 UTC
 
 [A regional signal fails transfer and a recovery bath hides a combination](../../protection_activation_recovery/split167.md) · [Paired review](2026-12-28.70.json)

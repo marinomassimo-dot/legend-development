@@ -1,0 +1,29 @@
+{
+  "id": "par-bkt8",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "carbon168.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-bkw8",
+    "finding:par-bkf8"
+  ],
+  "context": "WWOX state transitions · cycle 168 · public evidence only",
+  "endpoint": "PDH regulators",
+  "finding": "The elevated mouse Pdk2 to Pdp1 ratio does not recur in the organoid background.",
+  "limits": "Does not establish a common bottleneck.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.71",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "af7aa61d24ee4fb868493973bc62dd01d8302ca9",
+  "portfolio": "RP-082"
+}
