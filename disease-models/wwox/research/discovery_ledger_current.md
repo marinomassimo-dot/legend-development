@@ -5774,3 +5774,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different experimental backgrounds.
 - [Scientific comparison and replay](protection_activation_recovery/matched157.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-139 — Channel coupling may limit inhibition even when the transmitter pool is sufficient
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 158 · targeted evidence. PMID 17329622 abstract and PMID 33986433 Fig 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c158-cgdist.json`.
+- **Causal statement:** Lower terminal calcium could reduce release without less transmitter in each vesicle.
+- **Falsifying experiment / counter:** Preserved spike-triggered calcium and fusion with falling quantal content would redirect to filling.
+- **Transfer limit to WWOX:** Terminal identity is unresolved.
+- [Scientific comparison and replay](protection_activation_recovery/cargo158.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-238 — Impaired initial delivery could masquerade as recycling failure
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 158 · targeted evidence. PMID 42523332 Fig 5 and PMID 36604604 Figs 5–6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c158-cghold.json`.
+- **Causal statement:** A secretory maturation defect could reduce surface cargo despite normal return of prelabelled molecules.
+- **Falsifying experiment / counter:** Measure new mature delivery and return separately. Preserved maturation plus delayed return would redirect to recycling.
+- **Transfer limit to WWOX:** No direct WWOX neuronal flux.
+- [Scientific comparison and replay](protection_activation_recovery/cargo158.md) · RP-082
+- **Not medical advice.**
