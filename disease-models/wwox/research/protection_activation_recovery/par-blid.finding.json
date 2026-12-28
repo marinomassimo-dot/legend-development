@@ -1,0 +1,28 @@
+{
+  "id": "par-blid",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "balance.md",
+  "line": 17,
+  "topics": [
+    "KCNJ6",
+    "KCNJ3"
+  ],
+  "related": [
+    "finding:par-blfam"
+  ],
+  "context": "WWOX state transitions · cycle 139 · public evidence only",
+  "endpoint": "Isoform dependence",
+  "finding": "Distal inhibition may differ despite similar somatic current.",
+  "limits": "Distinct neural populations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.42",
+  "evidence_sets": [
+    "pmid-16339040",
+    "pmid-28487514"
+  ],
+  "show_limits": true,
+  "pmid": "16339040",
+  "source_blob": "0b51e369c39caf38969c65e3419b0b49e7392e4b",
+  "portfolio": "RP-082"
+}

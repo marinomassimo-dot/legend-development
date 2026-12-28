@@ -1,0 +1,27 @@
+{
+  "id": "par-blx",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "balance.md",
+  "line": 9,
+  "topics": [
+    "KCNJ6",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-orgref"
+  ],
+  "context": "WWOX state transitions · cycle 139 · public evidence only",
+  "endpoint": "Two preparations",
+  "finding": "Selected ratio 2.073 in organoids and 1.271 in matched mouse excitatory profiles.",
+  "limits": "One background and one mouse pool per condition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.42",
+  "evidence_sets": [
+    "gse156243",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "0b51e369c39caf38969c65e3419b0b49e7392e4b",
+  "portfolio": "RP-082"
+}

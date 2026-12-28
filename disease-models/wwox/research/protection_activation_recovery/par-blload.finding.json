@@ -1,0 +1,29 @@
+{
+  "id": "par-blload",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "balance.md",
+  "line": 25,
+  "topics": [
+    "GABA",
+    "Ganaxolone"
+  ],
+  "related": [
+    "finding:par-blreb",
+    "finding:par-acmod"
+  ],
+  "context": "WWOX state transitions · cycle 139 · public evidence only",
+  "endpoint": "Interneuron recruitment",
+  "finding": "Test slow inhibition of interneurons separately from tonic GABA-A potentiation.",
+  "limits": "Different exposure and drive.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.42",
+  "evidence_sets": [
+    "pmid-23637187",
+    "pmid-31843812"
+  ],
+  "show_limits": true,
+  "pmid": "23637187",
+  "source_blob": "0b51e369c39caf38969c65e3419b0b49e7392e4b",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Post-pause onset and sustained gain may respond to different constraints",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 139 · targeted evidence. PMID 41006064.",
+ "causal_statement": "The first interval could recover without durable recruitment if intrinsic recovery is brief.",
+ "falsifier": "Compare first spike latency and late train performance at matched starting voltage. Coupled normalization across independent perturbations weakens the distinction.",
+ "transfer_limit": "Mouse dopamine cell comparator only.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/balance.md) · RP-082"
+ ]
+}

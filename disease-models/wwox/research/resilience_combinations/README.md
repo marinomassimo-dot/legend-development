@@ -862,3 +862,9 @@ Retain afferent-specific recruitment and simultaneous chloride and potassium rec
 [An organoid activity contrast survives while gamma and chloride claims narrow](../protection_activation_recovery/organ_transfer.md) · [Paired review](2026-12-28.41.json)
 
 Preserve the relative activity result. Separate age-dependent rhythms and bidirectional ionic effects.
+
+### Cycle 139 · 2026-12-28 16:00:26 UTC
+
+[The GIRK2 to HCN2 contrast survives, but the channel-family prediction does not](../protection_activation_recovery/balance.md) · [Paired review](2026-12-28.42.json)
+
+The subunit-specific relative signal survives but a common family shift fails. Test post-pause timing separately.

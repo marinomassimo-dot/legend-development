@@ -1,0 +1,30 @@
+{
+  "id": "par-bldec",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "balance.md",
+  "line": 5,
+  "topics": [
+    "KCNJ6",
+    "HCN2",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-blx",
+    "finding:par-blfam",
+    "finding:par-orgref"
+  ],
+  "context": "WWOX state transitions · cycle 139 · public evidence only",
+  "endpoint": "Contrast scope",
+  "finding": "GIRK2 relative to HCN2 rises but the summed family contrast does not transfer.",
+  "limits": "No conductance attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.42",
+  "evidence_sets": [
+    "gse156243",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "0b51e369c39caf38969c65e3419b0b49e7392e4b",
+  "portfolio": "RP-082"
+}

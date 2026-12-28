@@ -111,3 +111,7 @@ Cycle 137. Retain afferent-specific recruitment and simultaneous chloride and po
 ### [Cycle 138 · An organoid activity contrast survives while gamma and chloride claims narrow](../protection_activation_recovery/organ_transfer.md)
 
 Cycle 138. Preserve the relative activity result. Separate age-dependent rhythms and bidirectional ionic effects. Test the relative HCN2 and KCNJ6 observation against cell composition, related subunits and coupling.
+
+### [Cycle 139 · The GIRK2 to HCN2 contrast survives, but the channel-family prediction does not](../protection_activation_recovery/balance.md)
+
+Cycle 139. The subunit-specific relative signal survives but a common family shift fails. Test post-pause timing separately. Test regional and acquired-model specificity and evaluate distinct annotated GIRK2 tails.

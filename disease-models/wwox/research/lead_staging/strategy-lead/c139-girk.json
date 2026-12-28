@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Distal GIRK2 recruitment may change despite an uninformative somatic current",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 139 · targeted evidence. PMID 28487514 and GSE158684.",
+ "causal_statement": "Preferential recruitment of a longer variant may alter distal slow inhibition.",
+ "falsifier": "Compare dendritic and somatic responses with equal surface abundance and identified variant. Uniform changes weaken this route.",
+ "transfer_limit": "No demonstrated isoform change in WWOX.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/balance.md) · RP-082"
+ ]
+}
