@@ -139,3 +139,7 @@ Cycle 144. Retain afferent-specific recruitment and distinguish structural prese
 ### [Cycle 145 · Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](../protection_activation_recovery/severity.md)
 
 Cycle 145. Keep the moderate-or-severe structural comparison. Weaken transfer across injury thresholds and require a functional increment. Separate adaptation from failed recovery and reassess the other top-ranked combination against its single components.
+
+### [Cycle 146 · Near restoration of a glutathione pool leaves the reset question open](../protection_activation_recovery/pool_contrast.md)
+
+Cycle 146. Keep the redox comparison. Distinguish an almost restored pool from the capacity to recycle after work. Compare precursor entry, glutathione production, reducing power and energy markers in matched Wwox populations.

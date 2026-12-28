@@ -1,0 +1,27 @@
+{
+  "id": "par-pooli",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "pool_contrast.md",
+  "line": 19,
+  "topics": [
+    "GSH",
+    "NAC"
+  ],
+  "related": [
+    "finding:par-sevbar"
+  ],
+  "context": "WWOX state transitions · cycle 146 · public evidence only",
+  "endpoint": "Pool accounting",
+  "finding": "Approximate glutathione equivalents rise from 18.56 on SFN to 27.70 on the joint schedule.",
+  "limits": "Read from chart, no flux and schedule differences.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.49",
+  "evidence_sets": [
+    "pmid-31145451"
+  ],
+  "show_limits": true,
+  "pmid": "31145451",
+  "source_blob": "8638c592df9a5f8ff291742f99f4a0bf670683d4",
+  "portfolio": "RP-082"
+}

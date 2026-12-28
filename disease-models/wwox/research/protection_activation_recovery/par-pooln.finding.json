@@ -1,0 +1,27 @@
+{
+  "id": "par-pooln",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pool_contrast.md",
+  "line": 13,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-poolt"
+  ],
+  "context": "WWOX state transitions · cycle 146 · public evidence only",
+  "endpoint": "Repetition and novelty",
+  "finding": "Regions with repetition suppression differed in the sign of deviant responses.",
+  "limits": "Multiunit recordings.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.49",
+  "evidence_sets": [
+    "pmid-29247159"
+  ],
+  "show_limits": true,
+  "pmid": "29247159",
+  "source_blob": "8638c592df9a5f8ff291742f99f4a0bf670683d4",
+  "portfolio": "RP-082"
+}

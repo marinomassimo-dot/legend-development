@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Adaptation and novelty response could dissociate after loss of WWOX",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 146 · targeted evidence. PMID 29247159.",
+ "causal_statement": "A network could suppress repeated signals while failing to prioritize changed input.",
+ "falsifier": "Compare matched rare predictable and unexpected events after the same preceding transition. Preserved novelty response would weaken this route.",
+ "transfer_limit": "No patient-level inference.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/pool_contrast.md) · RP-082"
+ ]
+}

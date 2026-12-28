@@ -904,3 +904,9 @@ Retain afferent-specific recruitment and distinguish structural preservation fro
 [Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](../protection_activation_recovery/severity.md) · [Paired review](2026-12-28.48.json)
 
 Keep the moderate-or-severe structural comparison. Weaken transfer across injury thresholds and require a functional increment.
+
+### Cycle 146 · 2026-12-28 16:35:48 UTC
+
+[Near restoration of a glutathione pool leaves the reset question open](../protection_activation_recovery/pool_contrast.md) · [Paired review](2026-12-28.49.json)
+
+Keep the redox comparison. Distinguish an almost restored pool from the capacity to recycle after work.
