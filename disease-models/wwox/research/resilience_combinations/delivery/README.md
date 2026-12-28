@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 104 · 2026-12-28 03:46:32 UTC
+
+[Decanoate, receptor inhibition and astrocyte fuel competition](../../protection_activation_recovery/scale.md) · [Paired review](2026-12-28.07.json)
+
+Blood, tissue and bath comparisons leave unbound co-exposure unknown. New C8 plus C10 blend entry on hold. Mechanism revision reflected in the perampanel pair.
+
 ### Cycle 103 · 2026-12-28 03:31:49 UTC
 
 [Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](../../protection_activation_recovery/held.md) · [Paired review](2026-12-28.06.json)

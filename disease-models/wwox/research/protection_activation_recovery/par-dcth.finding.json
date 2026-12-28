@@ -1,0 +1,27 @@
+{
+  "id": "par-dcth",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 25,
+  "topics": [
+    "GLUL",
+    "GAD1"
+  ],
+  "related": [
+    "finding:par-dcas",
+    "finding:par-dcbrain"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Dietary substrate contrast",
+  "finding": "Tridecanoin increased and trioctanoin lowered the seizure threshold in two mouse 6 Hz experiments.",
+  "limits": "Individual diet arms did not test a blend or the WWOX phenotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-27418037"
+  ],
+  "show_limits": true,
+  "pmid": "27418037",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

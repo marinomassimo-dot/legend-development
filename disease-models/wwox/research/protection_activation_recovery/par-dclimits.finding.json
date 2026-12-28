@@ -1,0 +1,27 @@
+{
+  "id": "par-dclimits",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 11,
+  "topics": [
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-dcpower",
+    "finding:par-hdhold"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Uncertainty in transfer",
+  "finding": "Marginal interval stress tests cannot assign precision to a four-arm interaction across slices.",
+  "limits": "Observation counts are not independent donors. Opposite corners are not confidence limits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-30324610"
+  ],
+  "show_limits": true,
+  "pmid": "30324610",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

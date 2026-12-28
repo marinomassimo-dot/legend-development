@@ -1,0 +1,5 @@
+group	mean_uV2	reported_low	reported_high	reported_n	percent_of_control
+vehicle	1690	1192	2191	21	100.0
+C10	1088	393	1782	8	64.3787
+perampanel	1621	681	2562	10	95.9172
+both	144.7	15.6	274	11	8.5621

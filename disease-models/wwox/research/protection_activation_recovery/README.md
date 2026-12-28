@@ -49,3 +49,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 102 · Two Gria2 editing sites and the cost of limiting calcium](editing.md) · Check channel composition and trafficking before invoking a widespread pore editing deficit. Compare pyruvate and creatine separately and require evidence of a residual deficit for their combination.
 
 [Cycle 103 · Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](held.md) · The positive R/G prediction failed on new reads. Lower its priority. Add decanoic acid plus perampanel (medicine) on hold. The pair directly affects receptors without establishing useful recovery.
+
+[Cycle 104 · Decanoate, receptor inhibition and astrocyte fuel competition](scale.md) · Weaken translation of C10 plus perampanel (medicine) within the hold. Add C8 plus C10 as a separate held substrate comparison.

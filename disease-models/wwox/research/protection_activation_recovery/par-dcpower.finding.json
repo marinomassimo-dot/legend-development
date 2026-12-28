@@ -1,0 +1,27 @@
+{
+  "id": "par-dcpower",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 9,
+  "topics": [
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-dcunit",
+    "finding:par-hdcombo"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Observed power against two null models",
+  "finding": "Reported power was 144.7 versus 1019 and 1043.58 under two descriptive combination models.",
+  "limits": "Induced activity. No demonstration of functional selectivity or a new factorial test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-30324610"
+  ],
+  "show_limits": true,
+  "pmid": "30324610",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-dcunit",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 7,
+  "topics": [
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-hdcombo",
+    "finding:par-hdexp"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Tissue exposure audit",
+  "finding": "Results and both figure labels support 0.5 micromolar perampanel despite a conflicting caption.",
+  "limits": "The nominal concentration is a conditional reading of one paper.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-30324610"
+  ],
+  "show_limits": true,
+  "pmid": "30324610",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}

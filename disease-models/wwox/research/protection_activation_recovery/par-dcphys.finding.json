@@ -1,0 +1,31 @@
+{
+  "id": "par-dcphys",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scale.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-axcirc",
+    "finding:par-edfeed",
+    "finding:par-dcpower"
+  ],
+  "context": "C10 in induced tissue activity, individual substrates and transfer to WWOX. Preclinical research only.",
+  "endpoint": "Baseline evoked responses",
+  "finding": "At 100 micromolar C10 reduced CA1 evoked excitatory currents by 17 percent. The GABA assay isolated inhibition with AMPA blockade.",
+  "limits": "Isolated currents do not test afferent recruitment in the combined condition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.07",
+  "evidence_sets": [
+    "pmid-26608744",
+    "pmid-22433907",
+    "pmid-41866772"
+  ],
+  "show_limits": true,
+  "pmid": "26608744",
+  "source_blob": "64bf87d746237dfca4ee08fac0fa1a5fa85a94f0"
+}
