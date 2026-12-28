@@ -1,0 +1,32 @@
+{
+  "id": "par-pmlag",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 52,
+  "topics": [
+    "ATP2B3",
+    "NPTN",
+    "PVALB",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:par-pmdelay",
+    "finding:par-pmfuel",
+    "finding:par-igcross"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Failed timing after firing recovers",
+  "finding": "Residual calcium could shift inhibition into the next response even when total release recovers.",
+  "limits": "Normal local calcium recovery with persistent delay would weaken the pump mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-20927409",
+    "pmid-42387534",
+    "aes-2026-1019"
+  ],
+  "show_limits": true,
+  "pmid": "20927409",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

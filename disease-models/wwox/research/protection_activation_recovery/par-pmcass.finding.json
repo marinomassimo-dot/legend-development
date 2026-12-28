@@ -1,0 +1,27 @@
+{
+  "id": "par-pmcass",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pump.md",
+  "line": 11,
+  "topics": [
+    "ATP2B3",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-igpaths",
+    "finding:par-pmshift"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "PMCA3 terminal coding paths",
+  "finding": "The 154-base cassette changes the annotated coding length from 1,220 to 1,173 amino acids.",
+  "limits": "An annotated protein sequence does not establish surface density.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}

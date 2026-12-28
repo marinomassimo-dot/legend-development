@@ -616,3 +616,9 @@ NAC plus creatine gains value as an independent comparison if monocarboxylate en
 [Inhibitory recruitment and the receiving cell](../protection_activation_recovery/ig1.md) · [Paired review](2026-12-27.97.json)
 
 Twelve focused reviews retain the order of all 67 combinations. Check the recipient response before adding a substrate to an interneuron intervention. Test the purine effect of probenecid separately from NAC retention.
+
+### Cycle 98 · 2026-12-28 00:16:24 UTC
+
+[Calcium clearance and the timing of inhibition](../protection_activation_recovery/pump.md) · [Paired review](2026-12-28.json)
+
+Test local fuel and surface pumps separately. The Atp2b3 cassette merits confirmation. The delivery comparison remains conditional.

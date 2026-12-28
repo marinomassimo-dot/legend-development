@@ -1,12 +1,17 @@
 """Count exact junction signatures in public P47T cerebral cortex read-one files.
-Usage: python3 junctions.py CACHE OUTPUT. Use --fetch to obtain public reads.
+Usage: python3 junctions.py CACHE OUTPUT. Use --pump for the cycle 98 panel. Use --fetch to obtain public reads.
 """
+import time
 import csv,gzip,hashlib,sys,concurrent.futures,urllib.request,itertools
 from pathlib import Path
 from collections import Counter
 cache,out=map(Path,sys.argv[1:3])
 out.mkdir(exist_ok=True,parents=True)
-targets={'Nptn':('ENSMUST00000177292',287,348),'Gabrg2':('ENSMUST00000070735',306+152+68+221+83+138+153+206,24)}
+pump='--pump' in sys.argv
+prefix='pump' if pump else 'ig1'
+if pump and '--second' in sys.argv:raise ValueError('Cycle 98 only uses the first technical set.')
+partname="pump_" if pump else ""
+targets={'Atp2b3':('ENSMUST00000114479',3711,154),'Nptn':('ENSMUST00000177292',287,348)} if pump else {'Nptn':('ENSMUST00000177292',287,348),'Gabrg2':('ENSMUST00000070735',306+152+68+221+83+138+153+206,24)}
 sequences={}
 def records():
     with gzip.open(cache/'Mus_musculus.GRCm38.cdna.all.fa.gz','rt') as f:
@@ -46,19 +51,21 @@ class Prefix:
         self.part=b''
     def read(self,n):
         if not self.part:
-            end=self.pos+48_000_000-1
-            for attempt in range(4):
+            size=8_000_000 if pump else 48_000_000
+            end=self.pos+size-1
+            for attempt in range(7):
                 try:
                     req=urllib.request.Request(self.url,headers={'Range':f'bytes={self.pos}-{end}'})
                     with urllib.request.urlopen(req,timeout=90) as fd:
                         if fd.status!=206 or not fd.headers.get('Content-Range','').startswith(f'bytes {self.pos}-'):
                             raise IOError('Range mismatch')
-                        chunk=fd.read(48_000_000)
+                        chunk=fd.read(size)
                         if not chunk:raise EOFError(self.url)
                         self.part=memoryview(chunk)
                         break
                 except (OSError, EOFError):
-                    if attempt==3:raise
+                    if attempt==6:raise
+                    time.sleep(2**attempt)
         part=bytes(self.part[:n])
         self.part=self.part[len(part):]
         self.pos+=len(part)
@@ -69,7 +76,7 @@ def scan(row):
     r=row['run_accession']
     url='https://'+row['fastq_ftp'].split(';')[0]
     assert url.startswith('https://ftp.sra.ebi.ac.uk/') and url.endswith('_1.fastq.gz')
-    dest=out/(r+'.txt')
+    dest=out/(partname+r+'.txt')
     if dest.exists():
         fields=dest.read_text().rstrip().split('\t')
         if len(fields)!=11 or fields[:4]!=[r,e,samples[e],'6000000']:
@@ -96,7 +103,7 @@ if '--fetch' in sys.argv:
         for job in concurrent.futures.as_completed([pool.submit(scan,r) for r in runs]):
             if job.exception():failures.append(repr(job.exception()))
     if failures:raise RuntimeError(failures)
-    assert all((out/(r['run_accession']+'.txt')).is_file() for r in runs)
+    assert all((out/(partname+r['run_accession']+'.txt')).is_file() for r in runs)
 if '--verify' in sys.argv:
     hits={k:[] for k in probes}
     for t,lines in records():
@@ -104,7 +111,7 @@ if '--verify' in sys.argv:
         for k,ps in probes.items():
             if any(p in seq for p in ps):hits[k].append(t)
     for k in hits:print(k,sorted(hits[k]))
-name='ig1_second.tsv' if '--second' in sys.argv else 'ig1_reads.tsv'
-if all((out/(r['run_accession']+'.txt')).exists() for r in runs):
+name=prefix+('_second.tsv' if '--second' in sys.argv else '_reads.tsv')
+if all((out/(partname+r['run_accession']+'.txt')).exists() for r in runs):
     (out/name).write_text('\t'.join(['run','experiment','group','read1_n','sha256_sequence_lines']+sorted(probes))+'\n'+
-      ''.join((out/(r['run_accession']+'.txt')).read_text() for r in runs))
+      ''.join((out/(partname+r['run_accession']+'.txt')).read_text() for r in runs))

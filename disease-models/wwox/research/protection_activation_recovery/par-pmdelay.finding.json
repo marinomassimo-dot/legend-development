@@ -1,0 +1,27 @@
+{
+  "id": "par-pmdelay",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump.md",
+  "line": 46,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-igbaylor",
+    "finding:par-pmsign"
+  ],
+  "context": "Calcium extrusion and timely inhibition in WWOX research. PMCA abundance, cassette usage and calcium kinetics are distinct.",
+  "endpoint": "Functional cost of delayed release",
+  "finding": "After intense fast-spiking interneuron activity, pyramidal spike reliability in the next 200 ms fell from 88.4 to 18.9% in paired recordings.",
+  "limits": "Small external experiment. No PMCA or WWOX manipulation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-20927409"
+  ],
+  "show_limits": true,
+  "pmid": "20927409",
+  "source_blob": "56e745b45e1a6ba46b7e2aafc54d119a350775a7"
+}
