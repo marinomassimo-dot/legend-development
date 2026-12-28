@@ -1,0 +1,28 @@
+{
+  "id": "par-psnres",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "position.md",
+  "line": 11,
+  "topics": [
+    "RGS7BP",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-psnscr",
+    "finding:par-arhum"
+  ],
+  "context": "WWOX state transitions · cycle 143 · public evidence only",
+  "endpoint": "External comparison",
+  "finding": "Mosaic PV and thalamic excitatory Rgs7bp ratios are 0.998 and 0.993.",
+  "limits": "Incomplete perturbation possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.46",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "fee599953f5483bb374f040f7a4c4901b209ddf0",
+  "portfolio": "RP-082"
+}

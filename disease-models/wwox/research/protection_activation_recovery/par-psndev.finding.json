@@ -1,0 +1,28 @@
+{
+  "id": "par-psndev",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "position.md",
+  "line": 17,
+  "topics": [
+    "RGS7BP",
+    "GNB5"
+  ],
+  "related": [
+    "finding:par-psnref"
+  ],
+  "context": "WWOX state transitions · cycle 143 · public evidence only",
+  "endpoint": "Postnatal dependence",
+  "finding": "Increasing expression during development does not establish a uniform requirement for localization.",
+  "limits": "Different circuits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.46",
+  "evidence_sets": [
+    "pmid-18248908",
+    "pmid-18842904"
+  ],
+  "show_limits": true,
+  "pmid": "18248908",
+  "source_blob": "fee599953f5483bb374f040f7a4c4901b209ddf0",
+  "portfolio": "RP-082"
+}

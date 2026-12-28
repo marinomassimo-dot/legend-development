@@ -127,3 +127,7 @@ Cycle 141. Downweight direct inference from the short transcript. Separate R7BP 
 ### [Cycle 142 · A relative RGS7BP signal in organoids does not transfer uniformly](../protection_activation_recovery/anchors.md)
 
 Cycle 142. Separate a human relative scaffold result from loss of the wider complex. Test development and effective reset. Test developmental and cell-state specificity and the alternative roles of GPR158.
+
+### [Cycle 143 · No common Rgs7bp decrease in the postnatal mosaic comparison](../protection_activation_recovery/position.md)
+
+Cycle 143. Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission. Resolve afferent composition, perturbation strength and implications for judging recovery.

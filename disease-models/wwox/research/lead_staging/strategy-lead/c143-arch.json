@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Different afferents may limit recovery even with similar receptor balance",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 143 · targeted evidence. PMID 30290982.",
+ "causal_statement": "Changing contact architecture could alter the apparent magnitude of recruitment.",
+ "falsifier": "Compare identified afferents to the same target at the same state. Uniform input preservation would weaken the account.",
+ "transfer_limit": "No direct contact measurement in Wwox loss.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/position.md) · RP-082"
+ ]
+}

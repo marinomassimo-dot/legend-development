@@ -1,0 +1,29 @@
+{
+  "id": "par-psnrate",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "position.md",
+  "line": 25,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-psnarch",
+    "finding:par-arltp"
+  ],
+  "context": "WWOX state transitions · cycle 143 · public evidence only",
+  "endpoint": "Relative versus absolute",
+  "finding": "Reduced relative depression can coexist with more failures.",
+  "limits": "Specialized auditory preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.46",
+  "evidence_sets": [
+    "pmid-12832501",
+    "pmid-23940376"
+  ],
+  "show_limits": true,
+  "pmid": "12832501",
+  "source_blob": "fee599953f5483bb374f040f7a4c4901b209ddf0",
+  "portfolio": "RP-082"
+}
