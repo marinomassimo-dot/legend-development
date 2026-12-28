@@ -4762,3 +4762,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No behavioral validation in CHB-MIT. Absence fragmentation and refractory seizures in another cohort do not establish episode type in WWOX.
 - [Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-187 — Brief inhibitory input may lengthen local adrenergic responsiveness
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 112 · targeted evidence. PMID 14678496 Figures 5 and 7. PMID 42039528 descriptive reanalysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c112-history.json`.
+- **Causal statement:** Inhibitory history could change the relation between state entry and persistence through local modulation of Ih.
+- **Falsifying experiment / counter:** Withdraw the relay explanation if history has no effect on matched adrenergic current or its time course. If only current changes, withdraw the behavioral extension.
+- **Transfer limit to WWOX:** No functional test of this coupling in WWOX. Pharmacology did not isolate beta1.
+- [Scientific comparison and replay](protection_activation_recovery/within.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-188 — Electrical interruption can precede metabolic failure in recruited interneurons
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 112 · targeted evidence. PMID 36787751 Figures 1 and 5. PMID 20927409 Figure 8. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c112-interrupt.json`.
+- **Causal statement:** An inhibitory input might temporarily stop a recruited neuron or shift release out of the useful timing window.
+- **Falsifying experiment / counter:** Reduce priority if matched axonal spikes and synchronous charge persist through failure and recovery follows terminal ATP instead.
+- **Transfer limit to WWOX:** CA1 and neocortical models are distinct. Neither tested the Baylor intervention.
+- [Scientific comparison and replay](protection_activation_recovery/within.md) · RP-082
+- **Not medical advice.**
