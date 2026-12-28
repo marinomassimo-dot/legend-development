@@ -5642,3 +5642,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Matching and detection remain coupled.
 - [Scientific comparison and replay](protection_activation_recovery/swap151.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-133 — Electrical improvement could precede replenishment of glutathione
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 152 · targeted evidence. PMID 35079122 Figure 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c152-cntred.json`.
+- **Causal statement:** Cell-surface redox changes could affect the first response directly.
+- **Falsifying experiment / counter:** Compare response, substrate incorporation and repeated inhibition over time. Late-only improvement weakens the rapid route.
+- **Transfer limit to WWOX:** No WWOX transfer established.
+- [Scientific comparison and replay](protection_activation_recovery/count152.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-232 — Requiring shared animals can induce apparent enrichment of fast profiles
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 152 · targeted evidence. PMID 42039528 and count152.tsv. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c152-cntsel.json`.
+- **Causal statement:** A sparse guide arm may have to pass a selection rule more often than abundant controls.
+- **Falsifying experiment / counter:** Reassign labels with and without the same eligibility condition. A persistent unexplained shift warrants a biological alternative.
+- **Transfer limit to WWOX:** Screen-specific sampling.
+- [Scientific comparison and replay](protection_activation_recovery/count152.md) · RP-082
+- **Not medical advice.**
