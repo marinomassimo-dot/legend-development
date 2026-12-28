@@ -44,3 +44,7 @@ The receiving neuron in [cycle 99](iqend.md) could have an adequate starting res
 2. Can auxiliary protein composition change sensitivity even when the γ8 transcript is unchanged?
 3. Does relatively preserved motor performance mask a cost in learning, vigilance or useful sensory processing?
 4. Is there a measured residual deficit after AMPA modulation that could justify a metabolic partner in WWOX?
+
+### Primary source locators
+
+[PMID 27667007](https://pubmed.ncbi.nlm.nih.gov/27667007/) · [PMID 23235828](https://pubmed.ncbi.nlm.nih.gov/23235828/) · [PMID 34634460](https://pubmed.ncbi.nlm.nih.gov/34634460/) · [PMID 37787765](https://pubmed.ncbi.nlm.nih.gov/37787765/) · [PMID 39772745](https://pubmed.ncbi.nlm.nih.gov/39772745/) · [PMID 27076426](https://pubmed.ncbi.nlm.nih.gov/27076426/) · [PMID 23339172](https://pubmed.ncbi.nlm.nih.gov/23339172/) · [PMID 42312676](https://pubmed.ncbi.nlm.nih.gov/42312676/) · [PMID 27820603](https://pubmed.ncbi.nlm.nih.gov/27820603/) · [PMID 35167014](https://pubmed.ncbi.nlm.nih.gov/35167014/) · [PMID 19136971](https://pubmed.ncbi.nlm.nih.gov/19136971/) · [PMID 31461895](https://pubmed.ncbi.nlm.nih.gov/31461895/) · [PMID 32901915](https://pubmed.ncbi.nlm.nih.gov/32901915/)
