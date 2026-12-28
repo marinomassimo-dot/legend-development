@@ -87,3 +87,7 @@ Cycle 131. Limit the SST interpretation to relative receptor composition and sep
 ### [Cycle 132 · Preserved relative GluA4 can coexist with a smaller AMPA transcript pool](../protection_activation_recovery/fixed.md)
 
 Cycle 132. Evaluate AMPA-dependent recruitment separately from inhibitory output. No selective GluA4 protection inferred. Resolve finer cell identities and broader receptor programs before localizing a late inhibitory deficit.
+
+### [Cycle 133 · Do neighboring cells and pathway identity matter more than a receptor ratio?](../protection_activation_recovery/families.md)
+
+Cycle 133. Require source and destination specificity. Restrict conclusions from relative AMPA abundance. Test the donor and recipient explanation alongside region-specific chloride regulation and reserve use.

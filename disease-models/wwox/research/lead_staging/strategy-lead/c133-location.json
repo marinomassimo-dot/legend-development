@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "The direction of chloride-dependent inhibition may differ across receiving cells",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 133 · targeted evidence. PMID 42039528 public profiles.",
+ "causal_statement": "Reduced Slc12a5 in an interneuron might act differently from a reduction in a principal neuron.",
+ "falsifier": "Compare native chloride behavior with functional spike suppression on both sides.",
+ "transfer_limit": "Sparse expression does not establish transporter activity.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/families.md) · RP-082"
+ ]
+}

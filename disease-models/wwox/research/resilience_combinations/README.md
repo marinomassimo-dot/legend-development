@@ -826,3 +826,9 @@ Limit the SST interpretation to relative receptor composition and separate targe
 [Preserved relative GluA4 can coexist with a smaller AMPA transcript pool](../protection_activation_recovery/fixed.md) · [Paired review](2026-12-28.35.json)
 
 Evaluate AMPA-dependent recruitment separately from inhibitory output. No selective GluA4 protection inferred.
+
+### Cycle 133 · 2026-12-28 15:23:19 UTC
+
+[Do neighboring cells and pathway identity matter more than a receptor ratio?](../protection_activation_recovery/families.md) · [Paired review](2026-12-28.36.json)
+
+Require source and destination specificity. Restrict conclusions from relative AMPA abundance.

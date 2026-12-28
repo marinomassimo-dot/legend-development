@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 133 · 2026-12-28 15:23:19 UTC
+
+[Do neighboring cells and pathway identity matter more than a receptor ratio?](../../protection_activation_recovery/families.md) · [Paired review](2026-12-28.36.json)
+
+Prior exposure boundaries remain. Recovery during exposure does not establish a therapeutic concentration.
+
 ### Cycle 132 · 2026-12-28 15:16:12 UTC
 
 [Preserved relative GluA4 can coexist with a smaller AMPA transcript pool](../../protection_activation_recovery/fixed.md) · [Paired review](2026-12-28.35.json)
