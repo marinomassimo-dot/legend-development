@@ -6126,3 +6126,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Feedforward component separated in simulation only.
 - [Scientific comparison and replay](protection_activation_recovery/pause173.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-254 — Reducing a tonic restraint may change activity differently across states
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 174 · targeted evidence. PMID 40204438 and PMID 24027099. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c174-dlt4.json`.
+- **Causal statement:** A gain in provoked inhibition could coexist with abnormal spontaneous activity during sleep.
+- **Falsifying experiment / counter:** Preserve late active inhibition and absence of new events in awake and sleeping states against the same controls.
+- **Transfer limit to WWOX:** Different cell populations and genetic perturbations.
+- [Scientific comparison and replay](protection_activation_recovery/recheck174.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-155 — Higher Gabrd in cortical PV profiles could reflect a broader receptor program
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 174 · targeted evidence. PMID 42039528 and same-source estimates. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c174-dlu4.json`.
+- **Causal statement:** An apparent increase in tonic receptor subunits might track other receptor changes without functional excess.
+- **Falsifying experiment / counter:** Test surface complexes, tonic conductance and command-specific recruitment within matched cells and regions.
+- **Transfer limit to WWOX:** Nuclear profiles and cell labels cannot demonstrate native currents.
+- [Scientific comparison and replay](protection_activation_recovery/recheck174.md) · RP-082
+- **Not medical advice.**
