@@ -1,0 +1,30 @@
+{
+  "id": "par-shq",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle156.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-clq",
+    "finding:par-shobs",
+    "finding:par-shflux"
+  ],
+  "context": "WWOX state transitions · cycle 156 · public evidence only",
+  "endpoint": "Delivery to surface",
+  "finding": "Retention and recycling signals can move together while carrier RNA stays stable.",
+  "limits": "No transport deficit inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.59",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-20357106"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "987ddc198b37dc82080a2f75e3d345810ba99fcd",
+  "portfolio": "RP-082"
+}

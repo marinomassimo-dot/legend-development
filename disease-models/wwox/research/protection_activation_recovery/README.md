@@ -159,3 +159,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 154 · Separate an uptake bypass from an enzyme bottleneck](reroute154.md) · Support a narrow uptake bypass by NAC. Require incremental synthesis and control of tonic currents before prioritizing the second ingredient.
 
 [Cycle 155 · Does glial induction add to precursor rescue?](clean155.md) · Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high.
+
+[Cycle 156 · Retention versus recycling at neuronal EAAT3](shuttle156.md) · Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA.

@@ -179,3 +179,7 @@ Cycle 154. Support a narrow uptake bypass by NAC. Require incremental synthesis 
 ### [Cycle 155 · Does glial induction add to precursor rescue?](../protection_activation_recovery/clean155.md)
 
 Cycle 155. Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high. Test neuronal transporter trafficking and terminal glutamate use with functional controls.
+
+### [Cycle 156 · Retention versus recycling at neuronal EAAT3](../protection_activation_recovery/shuttle156.md)
+
+Cycle 156. Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA. Contrast opposing retention and recycling signals across matched cell groups with ligand competition and glial effects.

@@ -1,0 +1,28 @@
+{
+  "id": "par-shflux",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle156.md",
+  "line": 15,
+  "topics": [
+    "SLC1A1",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-clx"
+  ],
+  "context": "WWOX state transitions · cycle 156 · public evidence only",
+  "endpoint": "High substrate",
+  "finding": "Modelled glutamate transport separates more at high substrate for two transporters.",
+  "limits": "Cotransfection and mean constants only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.59",
+  "evidence_sets": [
+    "pmid-18167356",
+    "pmid-11242046"
+  ],
+  "show_limits": true,
+  "pmid": "18167356",
+  "source_blob": "987ddc198b37dc82080a2f75e3d345810ba99fcd",
+  "portfolio": "RP-082"
+}
