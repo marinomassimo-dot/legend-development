@@ -5070,3 +5070,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** A developmental oxidative challenge, not WWOX.
 - [Scientific comparison and replay](protection_activation_recovery/headroom.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-205 — Shorter individual bursts may sustain a longer rhythmic network state
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 126 · targeted evidence. PMID 23035101 Figures 2, 4 and 7–8. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c126-burststate.json`.
+- **Causal statement:** Repolarization can favor another rebound despite weaker individual inhibitory bursts.
+- **Falsifying experiment / counter:** Weaken if matching prior voltage has no influence on the transition or output in the relevant cells.
+- **Transfer limit to WWOX:** SK2 overexpression cannot predict an inverse effect of lower RNA.
+- [Scientific comparison and replay](protection_activation_recovery/history.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-108 — PV detectability may change while inhibitory output is constrained
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 126 · targeted evidence. PMID 21315745 Figure 2 and PMID 42039528 mixed RT-ZI comparison. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c126-marker.json`.
+- **Causal statement:** Changing cellular marker intensity may obscure a functional transition defect.
+- **Falsifying experiment / counter:** Check independently labeled cell numbers, per-cell signal and firing after the same prior voltage.
+- **Transfer limit to WWOX:** Sparse mixed-class nuclear RNA with no direct firing readout.
+- [Scientific comparison and replay](protection_activation_recovery/history.md) · RP-082
+- **Not medical advice.**
