@@ -4828,3 +4828,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Wake labels lack behavioral information. No direct WWOX data.
 - [Scientific comparison and replay](protection_activation_recovery/specificity.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-191 — Loss of drive to inhibitory cells may precede apparent late failure
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 115 · targeted evidence. PMID 21857658 Figure 7 and PMID 36070750 Figure 8. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c115-afferent.json`.
+- **Causal statement:** Isolated inhibitory output could rise while an afferent input fails to recruit that output consistently.
+- **Falsifying experiment / counter:** If direct activation fails as much as cortical drive after matching early spikes, weaken an afferent-only interpretation.
+- **Transfer limit to WWOX:** Distinct receptor and pharmacological models. No direct WWOX response.
+- [Scientific comparison and replay](protection_activation_recovery/assembly.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-100 — The relative GluA4 signal may be more pronounced in cortical SST than PV profiles
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 115 · targeted evidence. PMID 42039528 guide reanalysis. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c115-sst.json`.
+- **Causal statement:** A receptor composition difference might shift the timing of recruitment in a separate inhibitory class.
+- **Falsifying experiment / counter:** Downweight the lead if litter, guide or denominator changes erase the difference. Require protein and synaptic confirmation.
+- **Transfer limit to WWOX:** Exploratory screen with 33 targeted SST profiles and shared controls.
+- [Scientific comparison and replay](protection_activation_recovery/assembly.md) · RP-082
+- **Not medical advice.**
