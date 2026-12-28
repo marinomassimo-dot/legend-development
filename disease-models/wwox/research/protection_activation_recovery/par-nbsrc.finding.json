@@ -1,0 +1,29 @@
+{
+  "id": "par-nbsrc",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 9,
+  "topics": [
+    "NPTX1",
+    "NPTX2",
+    "NPTXR"
+  ],
+  "related": [
+    "finding:par-faneigh",
+    "finding:par-nbmix"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Comparison in source classes",
+  "finding": "Excitatory Nptx2 is close to parity in two regions.",
+  "limits": "Source identity by projection not known.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

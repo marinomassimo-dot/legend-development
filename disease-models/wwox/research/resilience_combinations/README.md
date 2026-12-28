@@ -832,3 +832,9 @@ Evaluate AMPA-dependent recruitment separately from inhibitory output. No select
 [Do neighboring cells and pathway identity matter more than a receptor ratio?](../protection_activation_recovery/families.md) · [Paired review](2026-12-28.36.json)
 
 Require source and destination specificity. Restrict conclusions from relative AMPA abundance.
+
+### Cycle 134 · 2026-12-28 15:29:36 UTC
+
+[Separate extracellular support from the response of the receiving cell](../protection_activation_recovery/neighbor.md) · [Paired review](2026-12-28.37.json)
+
+Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery.

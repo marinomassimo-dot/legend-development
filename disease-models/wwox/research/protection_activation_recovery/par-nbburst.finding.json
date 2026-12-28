@@ -1,0 +1,27 @@
+{
+  "id": "par-nbburst",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 23,
+  "topics": [
+    "GABA",
+    "CACNA1I"
+  ],
+  "related": [
+    "finding:par-facl"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "State dependence",
+  "finding": "T current blockade prevented GABA-evoked reticular bursting in one preparation.",
+  "limits": "No subtype attribution for the antagonist.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-22674255"
+  ],
+  "show_limits": true,
+  "pmid": "22674255",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

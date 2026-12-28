@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Regional chloride loading could alter the sign of an otherwise preserved input",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 134 · targeted evidence. PMID 29273603 and PMID 22674255.",
+ "causal_statement": "The same GABA input could shunt or recruit a burst depending on prior voltage and recovery.",
+ "falsifier": "Measure spike probability with native chloride and controlled prestimulus state across destinations.",
+ "transfer_limit": "The expression subset is anatomically mixed.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/neighbor.md) · RP-082"
+ ]
+}

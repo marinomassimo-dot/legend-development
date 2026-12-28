@@ -1,0 +1,32 @@
+{
+  "id": "par-nbdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "neighbor.md",
+  "line": 5,
+  "topics": [
+    "NPTX2",
+    "SLC12A5",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-nbsrc",
+    "finding:par-nbcl",
+    "finding:par-nbtissue"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Source and recipient",
+  "finding": "Lower Nptx2 RNA in putative excitatory sources is not supported consistently.",
+  "limits": "No direct synaptic deposition data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

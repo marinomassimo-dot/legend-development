@@ -1,0 +1,29 @@
+{
+  "id": "par-nbtissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "neighbor.md",
+  "line": 11,
+  "topics": [
+    "NPTX2",
+    "NPTXR",
+    "ARC"
+  ],
+  "related": [
+    "finding:par-nbsrc",
+    "finding:par-gvsplit"
+  ],
+  "context": "WWOX state transitions · cycle 134 · public evidence only",
+  "endpoint": "Bulk versus mosaic",
+  "finding": "Nptx2 rises while the family sum falls in two P17 tissues.",
+  "limits": "Tissue mixtures and sampling times differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.37",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "de068f57c6acc6fa5005370ef9978d278dec0406",
+  "portfolio": "RP-082"
+}

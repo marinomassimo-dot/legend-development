@@ -91,3 +91,7 @@ Cycle 132. Evaluate AMPA-dependent recruitment separately from inhibitory output
 ### [Cycle 133 · Do neighboring cells and pathway identity matter more than a receptor ratio?](../protection_activation_recovery/families.md)
 
 Cycle 133. Require source and destination specificity. Restrict conclusions from relative AMPA abundance. Test the donor and recipient explanation alongside region-specific chloride regulation and reserve use.
+
+### [Cycle 134 · Separate extracellular support from the response of the receiving cell](../protection_activation_recovery/neighbor.md)
+
+Cycle 134. Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery. Test Nptx2 timing, chloride recovery and transcript transfer using a distinct genetic model.

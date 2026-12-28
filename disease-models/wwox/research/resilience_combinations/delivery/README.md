@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 134 · 2026-12-28 15:29:36 UTC
+
+[Separate extracellular support from the response of the receiving cell](../../protection_activation_recovery/neighbor.md) · [Paired review](2026-12-28.37.json)
+
+No change from a cross-circuit comparator. Keep free exposure and function separate.
+
 ### Cycle 133 · 2026-12-28 15:23:19 UTC
 
 [Do neighboring cells and pathway identity matter more than a receptor ratio?](../../protection_activation_recovery/families.md) · [Paired review](2026-12-28.36.json)

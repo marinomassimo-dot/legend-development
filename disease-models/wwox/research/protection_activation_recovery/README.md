@@ -113,3 +113,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 132 · Preserved relative GluA4 can coexist with a smaller AMPA transcript pool](fixed.md) · Evaluate AMPA-dependent recruitment separately from inhibitory output. No selective GluA4 protection inferred.
 
 [Cycle 133 · Do neighboring cells and pathway identity matter more than a receptor ratio?](families.md) · Require source and destination specificity. Restrict conclusions from relative AMPA abundance.
+
+[Cycle 134 · Separate extracellular support from the response of the receiving cell](neighbor.md) · Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery.
