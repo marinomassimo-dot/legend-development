@@ -1,0 +1,27 @@
+{
+  "id": "par-cntbl",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "count152.md",
+  "line": 27,
+  "topics": [
+    "GSH",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-cntmr"
+  ],
+  "context": "WWOX state transitions · cycle 152 · public evidence only",
+  "endpoint": "Peripheral caveat",
+  "finding": "The plasma ratio result is a within-arm contrast.",
+  "limits": "Different preparation and population.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.55",
+  "evidence_sets": [
+    "pmid-34034808"
+  ],
+  "show_limits": true,
+  "pmid": "34034808",
+  "source_blob": "6970fe2a8c3281d56c2bbff5ed1769a45763308e",
+  "portfolio": "RP-082"
+}

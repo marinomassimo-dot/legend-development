@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Requiring shared animals can induce apparent enrichment of fast profiles",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 152 · targeted evidence. PMID 42039528 and count152.tsv.",
+ "causal_statement": "A sparse guide arm may have to pass a selection rule more often than abundant controls.",
+ "falsifier": "Reassign labels with and without the same eligibility condition. A persistent unexplained shift warrants a biological alternative.",
+ "transfer_limit": "Screen-specific sampling.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/count152.md) · RP-082"
+ ]
+}

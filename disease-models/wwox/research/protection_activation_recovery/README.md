@@ -151,3 +151,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 150 · Test the cell definition before interpreting the recovery interval](identity150.md) · Reduce reliance on selective GSR induction. Keep the synthesis comparison open.
 
 [Cycle 151 · Separate marker selection from the contribution of neighboring cells](swap151.md) · Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis.
+
+[Cycle 152 · Account for sparse counts and distinguish precursor supply from enzyme rescue](count152.md) · An early channel response may precede any new synthesis. Assess whether selection inflates marker representation.

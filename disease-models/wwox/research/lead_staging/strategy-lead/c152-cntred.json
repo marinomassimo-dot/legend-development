@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Electrical improvement could precede replenishment of glutathione",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 152 · targeted evidence. PMID 35079122 Figure 3.",
+ "causal_statement": "Cell-surface redox changes could affect the first response directly.",
+ "falsifier": "Compare response, substrate incorporation and repeated inhibition over time. Late-only improvement weakens the rapid route.",
+ "transfer_limit": "No WWOX transfer established.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/count152.md) · RP-082"
+ ]
+}
