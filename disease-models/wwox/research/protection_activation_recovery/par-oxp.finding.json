@@ -1,0 +1,27 @@
+{
+  "id": "par-oxp",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "oxygen163.md",
+  "line": 9,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-lpad"
+  ],
+  "context": "WWOX state transitions · cycle 163 · public evidence only",
+  "endpoint": "Tissue oxygen",
+  "finding": "Human intracranial recordings document postictal local hypoxia.",
+  "limits": "Eight adults with multiple events.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.66",
+  "evidence_sets": [
+    "pmid-43193831"
+  ],
+  "show_limits": true,
+  "pmid": "43193831",
+  "source_blob": "02f3a0f39ad917bdbab4f5bae41b9039639a8475",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-oxf",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "oxygen163.md",
+  "line": 11,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-oxp"
+  ],
+  "context": "WWOX state transitions · cycle 163 · public evidence only",
+  "endpoint": "Flow and function",
+  "finding": "Flow measured later need not be abnormal in postictal deficits.",
+  "limits": "No simultaneous tissue oxygen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.66",
+  "evidence_sets": [
+    "pmid-30333164",
+    "pmid-39161097"
+  ],
+  "show_limits": true,
+  "pmid": "30333164",
+  "source_blob": "02f3a0f39ad917bdbab4f5bae41b9039639a8475",
+  "portfolio": "RP-082"
+}

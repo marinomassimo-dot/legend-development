@@ -207,3 +207,7 @@ Cycle 161. Prioritize a connected-pair test distinguishing transient suppression
 ### [Cycle 162 · The early and late effects of retrograde feedback can disagree](../protection_activation_recovery/lipid162.md)
 
 Cycle 162. Prioritize time-resolved comparisons and preserve recurrent seizure restraint. No cannabinoid intervention earns a combination slot. Test whether post-event oxygen limits functional recovery independently of early synaptic feedback.
+
+### [Cycle 163 · Separate postictal oxygen from effective recovery](../protection_activation_recovery/oxygen163.md)
+
+Cycle 163. Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incremental recovery. Contrast reserve loading during hypoxia with metabolic support after reoxygenation.

@@ -1,0 +1,29 @@
+{
+  "id": "par-oxh",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "oxygen163.md",
+  "line": 21,
+  "topics": [
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-oxc",
+    "finding:par-oxp"
+  ],
+  "context": "WWOX state transitions · cycle 163 · public evidence only",
+  "endpoint": "Transfer",
+  "finding": "Post-event oxygen and prophylactic functional benefit arise from different arms.",
+  "limits": "Different calcium antagonists in humans.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.66",
+  "evidence_sets": [
+    "pmid-27874832",
+    "pmid-39161097"
+  ],
+  "show_limits": true,
+  "pmid": "27874832",
+  "source_blob": "02f3a0f39ad917bdbab4f5bae41b9039639a8475",
+  "portfolio": "RP-082"
+}

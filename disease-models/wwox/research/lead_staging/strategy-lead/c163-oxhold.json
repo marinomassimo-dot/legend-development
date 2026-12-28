@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Performance may remain impaired after tissue oxygen normalizes",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 163 · targeted evidence. PMID 37726428 Figs 2–5.",
+ "causal_statement": "Prior hypoxia could impair later plasticity, dissociating baseline transmission and learning.",
+ "falsifier": "Compare delayed potentiation at equivalent current oxygen and seizure burden.",
+ "transfer_limit": "Interventions also affect neurons directly.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/oxygen163.md) · RP-082"
+ ]
+}
