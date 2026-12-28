@@ -1,0 +1,29 @@
+{
+  "id": "par-mo175",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch175.md",
+  "line": 37,
+  "topics": [
+    "WWOX",
+    "SLC38A1",
+    "MPC"
+  ],
+  "related": [
+    "finding:par-rd175",
+    "finding:par-si175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "Shared cortical sources",
+  "finding": "In 43 shared mouse sources, Slc38a1 folds were 1.077 in PV and 0.906 in excitatory profiles. Mpc2 sensitivity depends on class definition.",
+  "limits": "Guide assignment, nuclear expression and shared animals do not identify flux or connected cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

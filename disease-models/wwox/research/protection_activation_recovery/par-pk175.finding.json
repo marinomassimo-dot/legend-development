@@ -1,0 +1,34 @@
+{
+  "id": "par-pk175",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch175.md",
+  "line": 71,
+  "topics": [
+    "Glutamine",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-ck175",
+    "finding:par-ct175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "Exposure qualification",
+  "finding": "Separate adult CSF, brain tracer and total creatine observations cannot establish simultaneous neuronal exposure in pediatric WOREE.",
+  "limits": "Chemical species, compartments and routes differ. No paired pharmacokinetics established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "pmid-36334048",
+    "pmid-38114794",
+    "pmid-30639333",
+    "pmid-17997838",
+    "pmid-12142574",
+    "pmid-10484486"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-077",
+  "pmid": "36334048"
+}

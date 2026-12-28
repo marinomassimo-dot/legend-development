@@ -199,3 +199,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 174 · A cell-specific hypothesis for the next inhibitory response](recheck174.md) · Flag the PV-specific question for physiology. Record DDL-920 with pyruvate outside the ranking without advancing a pair.
 
 [Cycles 150–174 · Redox, recruitment and persistence](loop4_redox.md) · Four findings per cycle, ranking implications and research limits.
+
+[Cycle 175 · When a weaker excitatory input costs more inhibition](branch175.md) · Measure late inhibition per command and per arriving spike. The case for D-BHB plus creatine as a general bypass weakens. Keep the neuronal comparison conditional.

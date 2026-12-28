@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 175 · 2026-12-28 22:40:05 UTC
+
+[Paired delivery review](2026-12-28.78.json) · [Evidence and decision](../../protection_activation_recovery/branch175.md)
+
+Ten comparisons reviewed. No band changes. Separate exposure to creatine and ketones cannot establish recovery of astrocytic carbon supply. Intravenous pyruvate and adult CSF glutamine do not establish joint exposure in WOREE.
+
 ### Cycle 174 · 2026-12-28 21:17:51 UTC
 
 [A cell-specific hypothesis for the next inhibitory response](../../protection_activation_recovery/recheck174.md) · [Paired review](2026-12-28.77.json)

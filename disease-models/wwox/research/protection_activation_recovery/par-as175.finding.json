@@ -1,0 +1,28 @@
+{
+  "id": "par-as175",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch175.md",
+  "line": 13,
+  "topics": [
+    "MPC",
+    "Glutamine",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nadc3-decision",
+    "finding:par-fu175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "Astrocytic replenishment",
+  "finding": "In a preprint on astrocyte MPC2 loss, less glucose label entered glutamate. Oxidation assays showed no detected increase. Central glutamine did not prevent lethal seizures.",
+  "limits": "Different mouse model. Separate assays and no test of a combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "biorxiv-20260704-736458"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-082"
+}
