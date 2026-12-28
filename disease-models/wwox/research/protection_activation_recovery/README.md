@@ -161,3 +161,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 155 · Does glial induction add to precursor rescue?](clean155.md) · Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high.
 
 [Cycle 156 · Retention versus recycling at neuronal EAAT3](shuttle156.md) · Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA.
+
+[Cycle 157 · A higher trafficking ratio can mean different things](matched157.md) · Shift the mechanistic focus to surface cargo and opposing glial effects. No co-treatment benefit demonstrated.

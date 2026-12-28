@@ -1,0 +1,29 @@
+{
+  "id": "par-mtg",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "matched157.md",
+  "line": 31,
+  "topics": [
+    "SLC1A2",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-shflux",
+    "finding:par-mtc"
+  ],
+  "context": "WWOX state transitions · cycle 157 · public evidence only",
+  "endpoint": "Cellular sign",
+  "finding": "A glial preparation shows the opposite net direction from a cotransfection assay.",
+  "limits": "Uptake is not transporter specific.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.60",
+  "evidence_sets": [
+    "pmid-29500411",
+    "pmid-18167356"
+  ],
+  "show_limits": true,
+  "pmid": "29500411",
+  "source_blob": "20ddfb4d3fdeda536568c54859a00798264d8ff7",
+  "portfolio": "RP-082"
+}

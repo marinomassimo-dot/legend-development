@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Cargo depletion could masquerade as adaptive recycling",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 157 · targeted evidence. GSE158681, GSE158682 and GSE156243 within-library sensitivity.",
+ "causal_statement": "A raised ratio could reflect a shortage of EAAT3 while active recycling stays constant.",
+ "falsifier": "Show increased active Rab11 together with accelerated return of internalized cargo at matched total transporter. A stable rate would retain the simpler explanation.",
+ "transfer_limit": "Bulk tissue and developmental contexts.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/matched157.md) · RP-082"
+ ]
+}

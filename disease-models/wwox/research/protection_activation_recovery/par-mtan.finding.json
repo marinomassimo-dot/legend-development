@@ -1,0 +1,27 @@
+{
+  "id": "par-mtan",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "matched157.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-shid"
+  ],
+  "context": "WWOX state transitions · cycle 157 · public evidence only",
+  "endpoint": "Matching",
+  "finding": "Recompute both populations on identical mouse support.",
+  "limits": "Selected cell states.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.60",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "20ddfb4d3fdeda536568c54859a00798264d8ff7",
+  "portfolio": "RP-082"
+}
