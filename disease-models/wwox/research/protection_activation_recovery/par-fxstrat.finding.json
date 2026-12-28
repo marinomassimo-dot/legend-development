@@ -1,0 +1,29 @@
+{
+  "id": "par-fxstrat",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "fixed.md",
+  "line": 27,
+  "topics": [
+    "Perampanel",
+    "SST"
+  ],
+  "related": [
+    "finding:par-fxisol",
+    "finding:par-fxcomp"
+  ],
+  "context": "WWOX state transitions · cycle 132 · public evidence only",
+  "endpoint": "Circuit discrimination",
+  "finding": "Reduced drive could attenuate later inhibition despite preserved direct responses.",
+  "limits": "No incremental WWOX efficacy demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.35",
+  "evidence_sets": [
+    "pmid-18245383",
+    "pmid-26608744"
+  ],
+  "show_limits": true,
+  "pmid": "18245383",
+  "source_blob": "07b0e9f67c3811b185c9dc491e94434ae4ca11c1",
+  "portfolio": "RP-082"
+}

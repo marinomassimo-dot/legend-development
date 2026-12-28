@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Preserved inhibitory machinery can coexist with failed afferent drive",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 132 · targeted evidence. PMID 18245383 Figure 2, PMID 36070750 Figure 8.",
+ "causal_statement": "A late normally facilitating inhibitory pathway could be lost despite intact isolated currents.",
+ "falsifier": "Match direct depolarization and afferent-evoked recruitment while retaining early and late readouts.",
+ "transfer_limit": "Generalization to WWOX is untested.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/fixed.md) · RP-082"
+ ]
+}

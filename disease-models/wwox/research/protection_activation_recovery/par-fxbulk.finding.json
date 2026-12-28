@@ -1,0 +1,28 @@
+{
+  "id": "par-fxbulk",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "fixed.md",
+  "line": 17,
+  "topics": [
+    "GRIA4",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-fxcomp",
+    "finding:par-gvsplit"
+  ],
+  "context": "WWOX state transitions · cycle 132 · public evidence only",
+  "endpoint": "Regional transfer",
+  "finding": "All four omission ranges include one.",
+  "limits": "Bulk results lack inhibitory cell specificity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.35",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "07b0e9f67c3811b185c9dc491e94434ae4ca11c1",
+  "portfolio": "RP-082"
+}

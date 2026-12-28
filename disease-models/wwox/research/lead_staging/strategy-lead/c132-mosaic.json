@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "A broader reduction can leave one subunit relatively prominent",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 132 · targeted evidence. PMID 42039528, same SST screen under fixed weights.",
+ "causal_statement": "A change in cell-state composition might reduce Gria1 to Gria3 without increasing Gria4.",
+ "falsifier": "Apply finer cell calls independent of the endpoint when available and inspect other gene families.",
+ "transfer_limit": "No functional localization.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/fixed.md) · RP-082"
+ ]
+}

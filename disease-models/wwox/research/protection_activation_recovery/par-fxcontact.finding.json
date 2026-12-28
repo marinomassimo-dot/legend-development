@@ -1,0 +1,29 @@
+{
+  "id": "par-fxcontact",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "fixed.md",
+  "line": 19,
+  "topics": [
+    "GRIA4",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-fxbulk"
+  ],
+  "context": "WWOX state transitions · cycle 132 · public evidence only",
+  "endpoint": "Afferent identity",
+  "finding": "Receptor density per contact and afferent number can both change.",
+  "limits": "Current WWOX data do not separate the two.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.35",
+  "evidence_sets": [
+    "pmid-29311821",
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "pmid": "29311821",
+  "source_blob": "07b0e9f67c3811b185c9dc491e94434ae4ca11c1",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-fxcomp",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "fixed.md",
+  "line": 13,
+  "topics": [
+    "GRIA1",
+    "GRIA2",
+    "GRIA3",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-fxfix"
+  ],
+  "context": "WWOX state transitions · cycle 132 · public evidence only",
+  "endpoint": "Components of relative shift",
+  "finding": "Summed AMPA transcripts 0.825 and Gria4 1.017.",
+  "limits": "Uncertain depletion of Wwox in selected SST profiles.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.35",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "07b0e9f67c3811b185c9dc491e94434ae4ca11c1",
+  "portfolio": "RP-082"
+}

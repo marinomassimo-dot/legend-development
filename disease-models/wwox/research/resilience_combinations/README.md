@@ -820,3 +820,9 @@ Limit the loading hypothesis to experimentally distinguishable subgroups. Includ
 [A guide-sensitive vesicle result and a more consistent relative receptor signal](../protection_activation_recovery/gverify.md) · [Paired review](2026-12-28.34.json)
 
 Limit the SST interpretation to relative receptor composition and separate target engagement from class assignment.
+
+### Cycle 132 · 2026-12-28 15:16:12 UTC
+
+[Preserved relative GluA4 can coexist with a smaller AMPA transcript pool](../protection_activation_recovery/fixed.md) · [Paired review](2026-12-28.35.json)
+
+Evaluate AMPA-dependent recruitment separately from inhibitory output. No selective GluA4 protection inferred.
