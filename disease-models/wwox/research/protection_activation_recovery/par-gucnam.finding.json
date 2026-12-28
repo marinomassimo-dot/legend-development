@@ -1,0 +1,28 @@
+{
+  "id": "par-gucnam",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity_check.md",
+  "line": 25,
+  "topics": [
+    "NAM",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-gucalt",
+    "finding:par-arltp"
+  ],
+  "context": "WWOX state transitions · cycle 144 · public evidence only",
+  "endpoint": "Combination evidence",
+  "finding": "The combined structural precedent does not demonstrate repeated recruitment.",
+  "limits": "Glaucoma and possible source overlap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.47",
+  "evidence_sets": [
+    "pmid-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177",
+  "source_blob": "71e8d501e7681977e1f5088fb98a86b6e5b0d442",
+  "portfolio": "RP-082"
+}

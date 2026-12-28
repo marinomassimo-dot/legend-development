@@ -892,3 +892,9 @@ Separate a human relative scaffold result from loss of the wider complex. Test d
 [No common Rgs7bp decrease in the postnatal mosaic comparison](../protection_activation_recovery/position.md) · [Paired review](2026-12-28.46.json)
 
 Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission.
+
+### Cycle 144 · 2026-12-28 16:26:21 UTC
+
+[Categorical guide audit and direct Wwox evidence for pathway dependence](../protection_activation_recovery/identity_check.md) · [Paired review](2026-12-28.47.json)
+
+Retain afferent-specific recruitment and distinguish structural preservation from sustained functional gain.

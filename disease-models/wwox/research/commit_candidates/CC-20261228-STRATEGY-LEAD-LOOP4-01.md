@@ -131,3 +131,7 @@ Cycle 142. Separate a human relative scaffold result from loss of the wider comp
 ### [Cycle 143 · No common Rgs7bp decrease in the postnatal mosaic comparison](../protection_activation_recovery/position.md)
 
 Cycle 143. Remove the generalized Rgs7bp premise. Test actual input, signal decay and absolute transmission. Resolve afferent composition, perturbation strength and implications for judging recovery.
+
+### [Cycle 144 · Categorical guide audit and direct Wwox evidence for pathway dependence](../protection_activation_recovery/identity_check.md)
+
+Cycle 144. Retain afferent-specific recruitment and distinguish structural preservation from sustained functional gain. Audit the combination-specific functional contrast and adaptation under repeated stimulation.
