@@ -5488,3 +5488,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The mouse genotypes are different.
 - [Scientific comparison and replay](protection_activation_recovery/identity_check.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-225 — Useful adaptation could require response attenuation plus normal return
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 145 · targeted evidence. PMID 32605122. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c145-probe.json`.
+- **Causal statement:** Reduced response to a familiar input might spare recruitment for changed input.
+- **Falsifying experiment / counter:** Track absolute amplitude and timing on a changed probe then the original input. Failure on both despite preserved baseline challenges adaptive attenuation.
+- **Transfer limit to WWOX:** Retinal physiology and a single component.
+- [Scientific comparison and replay](protection_activation_recovery/severity.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-126 — Joint protection might act mainly at an early injury boundary
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 145 · targeted evidence. PMID 33318177 supplementary Figure S7. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c145-severity.json`.
+- **Causal statement:** An added substrate could reduce entry into moderate damage without reducing severe damage once established.
+- **Falsifying experiment / counter:** Compare longitudinal stage transitions under both single components and the pair. Equal benefit at all thresholds undermines this distinction.
+- **Transfer limit to WWOX:** Cross-sectional category frequencies cannot identify transitions.
+- [Scientific comparison and replay](protection_activation_recovery/severity.md) · RP-082
+- **Not medical advice.**
