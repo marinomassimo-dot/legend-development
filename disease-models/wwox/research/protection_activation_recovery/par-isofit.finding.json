@@ -1,0 +1,27 @@
+{
+  "id": "par-isofit",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "isobole.md",
+  "line": 19,
+  "topics": [
+    "GABRD",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-isorange",
+    "finding:par-isotable"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Log-probit consistency",
+  "finding": "Conventional probit five applied to printed equations does not reproduce the stated single-agent midpoints. The tonic thresholds closely match proportional scaling.",
+  "limits": "Requires original fits. Preserve reported values pending clarification.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "pmid-31843812"
+  ],
+  "show_limits": true,
+  "pmid": "31843812",
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}

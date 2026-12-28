@@ -1,0 +1,27 @@
+{
+  "id": "par-isorange",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "isobole.md",
+  "line": 17,
+  "topics": [
+    "GABRD",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-isotable",
+    "finding:par-isolimit"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Sensitivity of threshold ratio",
+  "finding": "The ratio of printed thresholds was 0.527 with a log-scale scenario range of 0.20 to 1.39 under independence.",
+  "limits": "Unknown covariance and no animal-level fit. This scenario is not a formal interaction test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "pmid-31843812"
+  ],
+  "show_limits": true,
+  "pmid": "31843812",
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}

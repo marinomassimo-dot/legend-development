@@ -1,0 +1,27 @@
+{
+  "id": "par-isotable",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "isobole.md",
+  "line": 7,
+  "topics": [
+    "GABRD",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-delprobe",
+    "finding:par-deldeci"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Published interaction reconstructed",
+  "finding": "Normalized component sums were 0.353 for tonic doubling and 0.526 for 6 Hz protection at equal relative potency fractions.",
+  "limits": "Single mouse study. Potency fractions are endpoint specific.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "pmid-31843812"
+  ],
+  "show_limits": true,
+  "pmid": "31843812",
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}

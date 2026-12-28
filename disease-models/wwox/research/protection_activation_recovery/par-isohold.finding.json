@@ -1,0 +1,32 @@
+{
+  "id": "par-isohold",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "isobole.md",
+  "line": 35,
+  "topics": [
+    "SLC6A1",
+    "GABRD",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-isoreg",
+    "finding:par-isodel",
+    "finding:par-isofit",
+    "finding:par-isogat"
+  ],
+  "context": "Direct interaction data outside WWOX. Distinguish relative potency labels from exposure. Research only.",
+  "endpoint": "Held interaction control",
+  "finding": "Combined enhancement could lower focal seizure expression while worsening a different network rhythm. Require regional sign and preserved repeat output.",
+  "limits": "The joint adverse effect remains hypothetical. No WOREE benefit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.10",
+  "evidence_sets": [
+    "pmid-31843812",
+    "pmid-19966779",
+    "pmid-38287860"
+  ],
+  "show_limits": true,
+  "pmid": "31843812",
+  "source_blob": "058f4d3fe0e5aecbc682493f370c213134d269d7"
+}

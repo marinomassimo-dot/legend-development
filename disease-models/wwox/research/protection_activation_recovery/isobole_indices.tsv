@@ -1,0 +1,7 @@
+endpoint	fractions	normalized_GX	normalized_TG	index	component_sum_vs_printed_total	total_ratio
+tonic_double	1:3	0.0904	0.270909	0.361309	1.0	0.361319
+tonic_double	1:1	0.1764	0.176364	0.352764	0.998795	0.353191
+tonic_double	3:1	0.5372	0.179091	0.716291	1.000576	0.715876
+six_Hz	1:3	0.233562	0.722222	0.955784	1.0	0.941634
+six_Hz	1:1	0.263699	0.262626	0.526325	1.0	0.527141
+six_Hz	3:1	0.684247	0.252525	0.936772	1.0	0.916157
