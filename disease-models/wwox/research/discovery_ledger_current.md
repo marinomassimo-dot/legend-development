@@ -5906,3 +5906,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Interventions also affect neurons directly.
 - [Scientific comparison and replay](protection_activation_recovery/oxygen163.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-244 — Reserve and recovery require distinct oxygen conditions
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 164 · targeted evidence. PMID 19362122 Fig 9 and PMID 39644170 Fig 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c164-fure.json`.
+- **Causal statement:** Preloading may spare initial work while oxidative supply limits recovery.
+- **Falsifying experiment / counter:** Compare the incremental second response after matched work and reoxygenation.
+- **Transfer limit to WWOX:** No direct combination comparison.
+- [Scientific comparison and replay](protection_activation_recovery/fuel164.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-145 — Cytosolic electron acceptance could precede energy recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 164 · targeted evidence. PMID 28768175 Fig 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c164-fush.json`.
+- **Causal statement:** Pyruvate reduction may support glycolysis under shuttle restriction.
+- **Falsifying experiment / counter:** Test whether labeling of lactate and redox improve while late function remains impaired.
+- **Transfer limit to WWOX:** Outside WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/fuel164.md) · RP-082
+- **Not medical advice.**
