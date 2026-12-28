@@ -47,3 +47,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 101 · AMPA receptor composition, functional costs and the limit of PV inference](aux.md) · A cell-enriched comparison changes the tissue interpretation. Preserve the two perampanel holds. ES-481 remains an experimental control until useful inhibition is demonstrated.
 
 [Cycle 102 · Two Gria2 editing sites and the cost of limiting calcium](editing.md) · Check channel composition and trafficking before invoking a widespread pore editing deficit. Compare pyruvate and creatine separately and require evidence of a residual deficit for their combination.
+
+[Cycle 103 · Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](held.md) · The positive R/G prediction failed on new reads. Lower its priority. Add decanoic acid plus perampanel (medicine) on hold. The pair directly affects receptors without establishing useful recovery.

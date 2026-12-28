@@ -1,0 +1,28 @@
+{
+  "id": "par-hdtrain",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "held.md",
+  "line": 19,
+  "topics": [
+    "GRIA1",
+    "GRIA2"
+  ],
+  "related": [
+    "finding:par-hdkin",
+    "finding:par-tareserve"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Short trains and maturation",
+  "finding": "Two R/G forms gave similar short-train responses in one comparison. Another experiment distinguished ER processing.",
+  "limits": "No evidence for synaptic receptor abundance or repeat recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "pmid-23141062",
+    "pmid-16815334"
+  ],
+  "show_limits": true,
+  "pmid": "23141062",
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}

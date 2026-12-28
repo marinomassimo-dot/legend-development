@@ -1,0 +1,30 @@
+{
+  "id": "par-hdhold",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "held.md",
+  "line": 33,
+  "topics": [
+    "GRIA1",
+    "GRIA2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-hdcombo",
+    "finding:par-hdexp",
+    "finding:par-hdcirc"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Hold pending useful inhibition",
+  "finding": "A partner that only amplifies blockade may spare energy through reduced activity.",
+  "limits": "Require a preserved physiological response and a joint target window.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "pmid-30324610",
+    "pmid-34729477"
+  ],
+  "show_limits": true,
+  "pmid": "30324610",
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-hdcirc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "held.md",
+  "line": 25,
+  "topics": [
+    "GRIA2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-hdtrain",
+    "finding:par-edfeed",
+    "finding:par-igbaylor"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Timing before partner choice",
+  "finding": "Test whether first and later inhibitory responses remain available when receptor composition changes.",
+  "limits": "Q/R sensitivity to perampanel cannot be extrapolated to linked R/G and splice states.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "pmid-32911258",
+    "pmid-23141062"
+  ],
+  "show_limits": true,
+  "pmid": "32911258",
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}

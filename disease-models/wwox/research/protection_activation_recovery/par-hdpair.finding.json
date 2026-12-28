@@ -1,0 +1,28 @@
+{
+  "id": "par-hdpair",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "held.md",
+  "line": 21,
+  "topics": [
+    "GRIA1",
+    "GRIA2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-hdkin",
+    "finding:par-edref"
+  ],
+  "context": "P47T cortex read replication within the same animals, P17 transcript sensitivity and external pharmacology.",
+  "endpoint": "Different P17 splice partners",
+  "finding": "Gria1 serine-path share fell by 8.28 and 7.79 percentage points in S hippocampus and cortex. It rose by 5.29 in whole knockout hippocampus.",
+  "limits": "Full-length TPM assignments conflate cassette and other transcript differences.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.06",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "862e2910ec86c5567bbfcafe66cc30a7d5a312a1"
+}
