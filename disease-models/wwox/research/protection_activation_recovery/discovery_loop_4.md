@@ -1,5 +1,7 @@
 # LEGEND Discovery Loop 4
 
+Short form: LEGEND Loop 4.
+
 Suggested request: “Run LEGEND Discovery Loop 4 for two hours, starting from the last four open questions.”
 
 This shorthand describes a time-limited research session when requested. It creates no scheduler, publication permission or standing assignment.

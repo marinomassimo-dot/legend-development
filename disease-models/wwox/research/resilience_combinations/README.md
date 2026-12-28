@@ -802,3 +802,9 @@ Withdraw the SK2 shortage interpretation. Retain the state-transition comparison
 [Separate who remains in the sample from how controls are weighted](../protection_activation_recovery/reweight.md) · [Paired review](2026-12-28.31.json)
 
 Compare initiation, later correctness and omissions independently. The adjusted channel ratio does not support a simple SK2 shortage.
+
+### Cycle 129 · 2026-12-28 14:52:04 UTC
+
+[A stronger calcium-buffer marker can coexist with weaker vesicle machinery](../protection_activation_recovery/animal.md) · [Paired review](2026-12-28.32.json)
+
+Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory charge per verified spike.

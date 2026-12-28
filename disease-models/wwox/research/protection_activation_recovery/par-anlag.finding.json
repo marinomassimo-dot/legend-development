@@ -1,0 +1,29 @@
+{
+  "id": "par-anlag",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "animal.md",
+  "line": 21,
+  "topics": [
+    "ATP",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-rwret",
+    "finding:par-anbr"
+  ],
+  "context": "WWOX state transitions · cycle 129 · public evidence only",
+  "endpoint": "Recovery order",
+  "finding": "Conduction and measured ATP can recover in different orders.",
+  "limits": "Different injury and measurement contexts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.32",
+  "evidence_sets": [
+    "pmid-2513729",
+    "pmid-28414271"
+  ],
+  "show_limits": true,
+  "pmid": "2513729",
+  "source_blob": "47601794de3b9d469a7a809039ee6e39063edf68",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-antask",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "animal.md",
+  "line": 29,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-anlag"
+  ],
+  "context": "WWOX state transitions · cycle 129 · public evidence only",
+  "endpoint": "Visual task",
+  "finding": "The glaucoma combination result lacks single-agent controls.",
+  "limits": "No neuronal WWOX inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.32",
+  "evidence_sets": [
+    "pmid-34792559"
+  ],
+  "show_limits": true,
+  "pmid": "34792559",
+  "source_blob": "47601794de3b9d469a7a809039ee6e39063edf68",
+  "portfolio": "RP-082"
+}
