@@ -1,0 +1,31 @@
+{
+  "id": "par-rx176",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 68,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-co176",
+    "finding:par-ox176",
+    "finding:par-pk176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Tissue antioxidant effect versus delivery",
+  "finding": "A corrected rat study supports an incremental tissue redox effect of the combination schedule. Parent SFN was quantifiable in 5 of 95 CSF samples in a separate adult study.",
+  "limits": "No identified inhibitory neuron benefit. Repeated samples and different exposures.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-39028412"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "31145451"
+}

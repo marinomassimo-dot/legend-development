@@ -1,0 +1,31 @@
+{
+  "id": "par-tr176",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 41,
+  "topics": [
+    "SLC38A1",
+    "Glutamine",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-si175",
+    "finding:par-ct175",
+    "finding:par-co176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Label in recipient cells",
+  "finding": "Slc38a1 loss lowered acetate-derived labeled GABA by a third. In a separate kainate model the hippocampal GABA/glutamine enrichment ratio fell from 0.14 to 0.01.",
+  "limits": "Label dilution, cell loss and altered turnover can change the ratio. No WWOX action established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-32668809",
+    "pmid-21522161"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "32668809"
+}

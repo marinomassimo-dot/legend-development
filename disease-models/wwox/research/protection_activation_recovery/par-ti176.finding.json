@@ -1,0 +1,29 @@
+{
+  "id": "par-ti176",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 11,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-alt175",
+    "finding:par-in175"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Recruitment versus successful latency",
+  "finding": "PV spike probability can fall without a detected change in latency among successes. Measure missed commands and timely inhibitory charge.",
+  "limits": "Mouse sensory deprivation. Separate intensity ranges and no direct Wwox timing distribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-29678876"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "29678876"
+}

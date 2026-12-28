@@ -1,0 +1,31 @@
+{
+  "id": "par-pv176",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "route176.md",
+  "line": 47,
+  "topics": [
+    "WWOX",
+    "GCLM",
+    "GABA",
+    "SLC38A1"
+  ],
+  "related": [
+    "finding:par-rd175",
+    "finding:par-dt176",
+    "finding:par-ox176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Redox relative to GABA markers",
+  "finding": "Wwox-guide Gclm over summed Gad folds are 0.718 and 0.703 in PV and alternate fast definitions. Gsr direction reverses.",
+  "limits": "Overlapping animals. Nuclear RNA cannot establish competition or replenishment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

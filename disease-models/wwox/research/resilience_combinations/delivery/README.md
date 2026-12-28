@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 176 · 2026-12-28 23:13:40 UTC
+
+[Paired delivery review](2026-12-28.79.json) · [Evidence and decision](../../protection_activation_recovery/route176.md)
+
+Ten combinations reviewed. Two changes in mechanistic rationale, no band changes. Maternal dipeptide exposure in a transporter model does not resolve free glutamine delivery to the inhibitory terminal.
+
 ### Cycle 175 · 2026-12-28 22:40:05 UTC
 
 [Paired delivery review](2026-12-28.78.json) · [Evidence and decision](../../protection_activation_recovery/branch175.md)

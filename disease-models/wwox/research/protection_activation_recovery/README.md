@@ -201,3 +201,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycles 150–174 · Redox, recruitment and persistence](loop4_redox.md) · Four findings per cycle, ranking implications and research limits.
 
 [Cycle 175 · When a weaker excitatory input costs more inhibition](branch175.md) · Measure late inhibition per command and per arriving spike. The case for D-BHB plus creatine as a general bypass weakens. Keep the neuronal comparison conditional.
+
+[Cycle 176 · Can an astrocyte retain what an interneuron needs?](route176.md) · Glutamine plus pyruvate gains value as a test of transfer versus replenishment. Pyruvate plus NAC loses support as a general remedy before transfer is verified. No change of position or exposure tier.

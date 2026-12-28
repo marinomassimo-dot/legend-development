@@ -1,0 +1,33 @@
+{
+  "id": "par-pk176",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 66,
+  "topics": [
+    "Glutamine",
+    "Creatine",
+    "Triheptanoin"
+  ],
+  "related": [
+    "finding:par-bl176",
+    "finding:par-pk175"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Delivery to the relevant compartment",
+  "finding": "CSF, regional total creatine and IV tracer studies cannot establish joint target exposures. Ketosis decreased in four of eight high-baseline participants with dietary C7.",
+  "limits": "Distinct indications. Ketogenic feeding is different from exogenous D-BHB.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-36334048",
+    "pmid-30639333",
+    "pmid-26572666",
+    "pmid-10484486",
+    "pmid-37268656"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "36334048"
+}

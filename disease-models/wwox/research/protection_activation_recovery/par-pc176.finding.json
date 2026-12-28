@@ -1,0 +1,31 @@
+{
+  "id": "par-pc176",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 33,
+  "topics": [
+    "MPC",
+    "Pcx",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-as175",
+    "finding:pcx-reserve-carrier",
+    "finding:par-gl176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Carbon entry versus carboxylation",
+  "finding": "Astrocytic carrier loss can lower glucose labeling despite higher Pcx. Neuronal bicarbonate labeling of released glutamate complicates assigning the source.",
+  "limits": "Non-Wwox data. Carboxylation does not establish the enzyme, glial flux or inhibitory rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-10662824",
+    "biorxiv-20260704-736458-v1"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "10662824"
+}

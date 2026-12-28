@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Glutathione turnover might return carbon to the inhibitory transmitter pool",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 176 · targeted results. PMID 21539809, PMID 30692251 and PMID 37543592.",
+ "causal_statement": "A transient diversion into new glutathione could be followed by return of glutamate to GABA after a delay.",
+ "falsifier": "Drop this explanation for the recovery window if verified turnover yields no detectable contribution to GABA after resolving free precursor label, dilution and glial transfer.",
+ "transfer_limit": "Excitatory cell experiments and regional pools do not measure GABA release from Wwox PV terminals.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/route176.md) · RP-082"
+ ]
+}

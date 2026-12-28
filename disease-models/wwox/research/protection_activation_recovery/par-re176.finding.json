@@ -1,0 +1,30 @@
+{
+  "id": "par-re176",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 43,
+  "topics": [
+    "Glutathione",
+    "Glutamate",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-co176",
+    "finding:par-car175"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Could glutathione return substrate?",
+  "finding": "Changing glutathione turnover changed glutamate availability and miniature excitatory events. A delayed return of carbon could coexist with diversion.",
+  "limits": "Related experiments. No direct tracing into released GABA in Wwox PV cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-21539809",
+    "pmid-30692251"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-082",
+  "pmid": "21539809"
+}

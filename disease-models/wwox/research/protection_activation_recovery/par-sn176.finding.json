@@ -1,0 +1,32 @@
+{
+  "id": "par-sn176",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "route176.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "SLC38A3",
+    "GLUL",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-mo175",
+    "finding:par-de176",
+    "finding:par-gl176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Transporter relative to synthetase",
+  "finding": "Slc38a3/Glul falls to 0.510 in S cortex and 0.539 in human bulk organoids, versus 1.065 in S hippocampus using coding mouse transcripts.",
+  "limits": "Same lab family for mouse preparations. Two WT organoid libraries. No direct flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-081"
+}

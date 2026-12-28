@@ -259,3 +259,7 @@ Cycle 174. Flag the PV-specific question for physiology. Record DDL-920 with pyr
 ### [Cycle 175 · When a weaker excitatory input costs more inhibition](../protection_activation_recovery/branch175.md)
 
 Measure late inhibition per command and per arriving spike. The case for D-BHB plus creatine as a general bypass weakens. Keep the neuronal comparison conditional. Separate failure of recruitment, glial replenishment, synthesis of GSH versus GABA and local transfer of energy. Proposed evidence qualification only. No causal link from a marker contrast to functional inhibition.
+
+### [Cycle 176 · Can an astrocyte retain what an interneuron needs?](../protection_activation_recovery/route176.md)
+
+Glutamine plus pyruvate gains value as a test of transfer versus replenishment. Pyruvate plus NAC loses support as a general remedy before transfer is verified. No change of position or exposure tier. Separate missed inhibitory windows, glutamine routes, return of carbon from GSH, and local ATP recovery at matched firing. Proposed evidence qualification only. No causal link from a marker contrast to functional inhibition.

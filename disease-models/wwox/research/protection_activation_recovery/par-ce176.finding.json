@@ -1,0 +1,33 @@
+{
+  "id": "par-ce176",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "route176.md",
+  "line": 29,
+  "topics": [
+    "WWOX",
+    "SLC38A5",
+    "Serine"
+  ],
+  "related": [
+    "finding:par-sn176",
+    "finding:par-bl176"
+  ],
+  "context": "WWOX glutamine transfer and inhibitory recovery · cycle 176 · public data",
+  "endpoint": "Alternative transport substrate",
+  "finding": "A reduced SLC38A5/GLUL RNA ratio cannot isolate glutamine compensation. Early endothelial serine transport matters in another mouse model.",
+  "limits": "Only 3 and 0 Slc38a5 UMIs in the two-marker astrocyte subsets.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.79",
+  "evidence_sets": [
+    "pmid-37812701",
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "bb6b90efde3c9c8ffaee7759ff01d910c52a15e5",
+  "portfolio": "RP-081",
+  "pmid": "37812701"
+}
