@@ -1,0 +1,30 @@
+{
+  "id": "par-ancq",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchor160.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-gyq",
+    "finding:par-ancr",
+    "finding:par-ancc"
+  ],
+  "context": "WWOX state transitions · cycle 160 · public evidence only",
+  "endpoint": "Target maintenance",
+  "finding": "Test the recipient neuron as a source of selective inhibitory vulnerability.",
+  "limits": "No WWOX synapse evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.63",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-27707967"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "963908463a67eca69793e7861d47300de128ce38",
+  "portfolio": "RP-082"
+}

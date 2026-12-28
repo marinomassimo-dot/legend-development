@@ -1,0 +1,29 @@
+{
+  "id": "par-anct",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "anchor160.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ancr",
+    "finding:par-gybulk"
+  ],
+  "context": "WWOX state transitions · cycle 160 · public evidence only",
+  "endpoint": "Enzyme over cargo",
+  "finding": "Hippocampal tissue and matched guide profiles have opposite FKRP over DAG1 directions.",
+  "limits": "Human bulk shows neither selective depletion nor activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.63",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "963908463a67eca69793e7861d47300de128ce38",
+  "portfolio": "RP-082"
+}

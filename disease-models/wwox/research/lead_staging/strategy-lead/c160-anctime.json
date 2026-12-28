@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Contact maintenance and initial formation may differ in timing",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 160 · targeted evidence. PMID 40473926 Fig 5.",
+ "causal_statement": "A delayed inhibitory deficit might reflect maintenance after initial contact formation.",
+ "falsifier": "Test restoring mature function after contacts are established. Failure to recover despite matched contacts would separate plasticity from restoration.",
+ "transfer_limit": "Deletion overlaps early development.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/anchor160.md) · RP-082"
+ ]
+}

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 160 · 2026-12-28 19:04:24 UTC
+
+[Can the target cell maintain inhibitory contacts?](../../protection_activation_recovery/anchor160.md) · [Paired review](2026-12-28.63.json)
+
+An adult and pediatric indication for a different disease does not establish neural coexposure with the exact NAD species.
+
 ### Cycle 159 · 2026-12-28 18:58:43 UTC
 
 [Separate glycan supply, first delivery and channel maturation](../../protection_activation_recovery/glyco159.md) · [Paired review](2026-12-28.62.json)

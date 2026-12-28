@@ -1,0 +1,27 @@
+{
+  "id": "par-ancc",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchor160.md",
+  "line": 15,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ancr"
+  ],
+  "context": "WWOX state transitions · cycle 160 · public evidence only",
+  "endpoint": "Contact identity",
+  "finding": "Pyramidal dystroglycan loss selectively affects CCK terminal markers in a separate model.",
+  "limits": "Marker proportions cannot certify release.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.63",
+  "evidence_sets": [
+    "pmid-27707967"
+  ],
+  "show_limits": true,
+  "pmid": "27707967",
+  "source_blob": "963908463a67eca69793e7861d47300de128ce38",
+  "portfolio": "RP-082"
+}

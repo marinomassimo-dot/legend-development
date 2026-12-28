@@ -1,0 +1,28 @@
+{
+  "id": "par-ancp",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchor160.md",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-anct",
+    "finding:par-gypair"
+  ],
+  "context": "WWOX state transitions · cycle 160 · public evidence only",
+  "endpoint": "Conditional increment",
+  "finding": "Ribitol plus NAD improved a glycan readout in a responsive muscle model only.",
+  "limits": "Other genotypes did not respond.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.63",
+  "evidence_sets": [
+    "pmid-33513091"
+  ],
+  "show_limits": true,
+  "pmid": "33513091",
+  "source_blob": "963908463a67eca69793e7861d47300de128ce38",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-ancx",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchor160.md",
+  "line": 17,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ancc"
+  ],
+  "context": "WWOX state transitions · cycle 160 · public evidence only",
+  "endpoint": "Glycan versus function",
+  "finding": "A preserved glycan signal can coexist with a functional deficit.",
+  "limits": "Recruitment is not isolated by carbachol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.63",
+  "evidence_sets": [
+    "pmid-38179984"
+  ],
+  "show_limits": true,
+  "pmid": "38179984",
+  "source_blob": "963908463a67eca69793e7861d47300de128ce38",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-ance",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "anchor160.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ancp"
+  ],
+  "context": "WWOX state transitions · cycle 160 · public evidence only",
+  "endpoint": "Transfer to brain",
+  "finding": "Ribitol plasma peak and cell culture concentration differ substantially.",
+  "limits": "No brain concentration threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.63",
+  "evidence_sets": [
+    "pmid-33513091",
+    "nda220905"
+  ],
+  "show_limits": true,
+  "pmid": "33513091",
+  "source_blob": "963908463a67eca69793e7861d47300de128ce38",
+  "portfolio": "RP-082"
+}
