@@ -1,0 +1,28 @@
+{
+  "id": "par-rsin",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shutoff.md",
+  "line": 25,
+  "topics": [
+    "GABBR1",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-rsspec",
+    "finding:par-gtkcomp"
+  ],
+  "context": "WWOX state transitions · cycle 141 · public evidence only",
+  "endpoint": "Reduced input",
+  "finding": "GABA-B1a-dependent depression can persist despite A1 blockade.",
+  "limits": "A different circuit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.44",
+  "evidence_sets": [
+    "pmid-19193888"
+  ],
+  "show_limits": true,
+  "pmid": "19193888",
+  "source_blob": "ad2e86500dab6b7b4edf19a1f007c5f3c88adf5c",
+  "portfolio": "RP-082"
+}

@@ -119,3 +119,7 @@ Cycle 139. The subunit-specific relative signal survives but a common family shi
 ### [Cycle 140 · A relative GIRK2c shift without an increase in the longer isoform](../protection_activation_recovery/tails.md)
 
 Cycle 140. Preserve the location-specific question and track prolonged inhibition independently of metabolic recovery. Compare the hippocampal variant result across deletion types, audit transcript leverage and assess regulators of termination.
+
+### [Cycle 141 · Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](../protection_activation_recovery/shutoff.md)
+
+Cycle 141. Downweight direct inference from the short transcript. Separate R7BP expression and recovery after ligand removal. Test the Rgs7bp signal across model families and evaluate alternative receptor anchors.

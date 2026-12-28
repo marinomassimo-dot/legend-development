@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 141 · 2026-12-28 16:11:17 UTC
+
+[Weak support for a GIRK2 splice call and a separate candidate for delayed shutoff](../../protection_activation_recovery/shutoff.md) · [Paired review](2026-12-28.44.json)
+
+No verified modulation of R7BP by a ranked combination.
+
 ### Cycle 140 · 2026-12-28 16:06:29 UTC
 
 [A relative GIRK2c shift without an increase in the longer isoform](../../protection_activation_recovery/tails.md) · [Paired review](2026-12-28.43.json)

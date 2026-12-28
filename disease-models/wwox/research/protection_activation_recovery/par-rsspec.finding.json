@@ -1,0 +1,27 @@
+{
+  "id": "par-rsspec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shutoff.md",
+  "line": 21,
+  "topics": [
+    "RGS7",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:par-rsdose"
+  ],
+  "context": "WWOX state transitions · cycle 141 · public evidence only",
+  "endpoint": "Separate ligands",
+  "finding": "Adenosine response did not track the GABA-B change after RGS7 deletion.",
+  "limits": "Agonist and receptor dependence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.44",
+  "evidence_sets": [
+    "pmid-39542413"
+  ],
+  "show_limits": true,
+  "pmid": "39542413",
+  "source_blob": "ad2e86500dab6b7b4edf19a1f007c5f3c88adf5c",
+  "portfolio": "RP-082"
+}

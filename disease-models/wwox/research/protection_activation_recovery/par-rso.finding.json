@@ -1,0 +1,29 @@
+{
+  "id": "par-rso",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "shutoff.md",
+  "line": 5,
+  "topics": [
+    "RGS7BP",
+    "KCNJ6",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-rsseq",
+    "finding:par-rsanc",
+    "finding:par-gtkdec"
+  ],
+  "context": "WWOX state transitions · cycle 141 · public evidence only",
+  "endpoint": "Shift the test",
+  "finding": "Reduce reliance on the short transcript and separate termination across receptors.",
+  "limits": "No evidence of functional impairment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.44",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "ad2e86500dab6b7b4edf19a1f007c5f3c88adf5c",
+  "portfolio": "RP-082"
+}
