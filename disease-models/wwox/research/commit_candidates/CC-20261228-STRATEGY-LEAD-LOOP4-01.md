@@ -247,3 +247,7 @@ Cycle 171. Retain the hold on joint tonic GABA enhancement. Receptor ratios and 
 ### [Cycle 172 · Prior input can shape apparent recovery without a new command](../protection_activation_recovery/stage172.md)
 
 Cycle 172. Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery. Test whether SST abundance or PV state could alter pause and restart independently of energy.
+
+### [Cycle 173 · An interrupted interneuron can still respond to a new input](../protection_activation_recovery/pause173.md)
+
+Cycle 173. Separate a high first-spike probability from sustained PV output. Retain the current conditional comparisons. Test SST guide specificity and selective relief of tonic restraint against exposure and output.

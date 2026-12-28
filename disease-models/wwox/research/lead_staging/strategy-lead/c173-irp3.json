@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Preserved recruitment may coexist with a second interruption",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 173 · targeted evidence. PMID 36787751 Figs 6 and 7.",
+ "causal_statement": "Afferent input could elicit the first PV spike but renew inhibition before sustained output.",
+ "falsifier": "Test first spike, continued firing, delivered inhibition and false positives with matched afferent drive.",
+ "transfer_limit": "Feedforward component separated in simulation only.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/pause173.md) · RP-082"
+ ]
+}

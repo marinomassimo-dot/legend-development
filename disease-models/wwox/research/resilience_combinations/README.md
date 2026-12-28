@@ -1066,3 +1066,9 @@ Retain the hold on joint tonic GABA enhancement. Receptor ratios and successful 
 [Prior input can shape apparent recovery without a new command](../protection_activation_recovery/stage172.md) · [Paired review](2026-12-28.75.json)
 
 Measure response above omission trials across conditioning strengths before reinterpreting a larger burst as recovery.
+
+### Cycle 173 · 2026-12-28 21:09:22 UTC
+
+[An interrupted interneuron can still respond to a new input](../protection_activation_recovery/pause173.md) · [Paired review](2026-12-28.76.json)
+
+Separate a high first-spike probability from sustained PV output. Retain the current conditional comparisons.
