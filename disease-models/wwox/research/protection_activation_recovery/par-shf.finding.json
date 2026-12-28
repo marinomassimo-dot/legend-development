@@ -1,0 +1,27 @@
+{
+  "id": "par-shf",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle165.md",
+  "line": 13,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-shm"
+  ],
+  "context": "WWOX state transitions · cycle 165 · public evidence only",
+  "endpoint": "Field and oxygen",
+  "finding": "An increase in summed evoked response can coincide with higher oxygen consumption.",
+  "limits": "Neonatal preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.68",
+  "evidence_sets": [
+    "pmid-21602909"
+  ],
+  "show_limits": true,
+  "pmid": "21602909",
+  "source_blob": "553eaec6add9e83d8c50e0a616fb5b6a9c4436a8",
+  "portfolio": "RP-082"
+}

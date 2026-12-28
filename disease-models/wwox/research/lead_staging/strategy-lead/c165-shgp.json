@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Alternate transfer of cytosolic reducing equivalents under load",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 165 · targeted evidence. PMID 42039528, new shared animal contrast.",
+ "causal_statement": "A regional LDH contrast might coexist with mitochondrial glycerol phosphate shuttle use.",
+ "falsifier": "Lower priority if the difference disappears on common animal support or flux does not change.",
+ "transfer_limit": "Transcript data alone.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shuttle165.md) · RP-082"
+ ]
+}

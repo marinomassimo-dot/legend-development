@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Local glutathione cost could remain despite low bulk demand",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 165 · targeted evidence. PMID 25854456 Fig 3, prior cost note.",
+ "causal_statement": "Rapid local depletion might outpace terminal synthesis and reducing supply.",
+ "falsifier": "Test local synthesis flux against recycling and recovery at equal workload.",
+ "transfer_limit": "Resting ratios do not set a maximum.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shuttle165.md) · RP-082"
+ ]
+}

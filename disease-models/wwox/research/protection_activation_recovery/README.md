@@ -177,3 +177,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 163 · Separate postictal oxygen from effective recovery](oxygen163.md) · Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incremental recovery.
 
 [Cycle 164 · When oxygen falls, preserve the distinction between reserve and refill](fuel164.md) · Lower confidence in acute oxygen-independent rescue. Preserve a post-load comparison with glucose.
+
+[Cycle 165 · Test cytosolic rescue before adding a third substrate](shuttle165.md) · Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone.
