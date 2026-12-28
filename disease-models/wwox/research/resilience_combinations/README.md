@@ -622,3 +622,9 @@ Twelve focused reviews retain the order of all 67 combinations. Check the recipi
 [Calcium clearance and the timing of inhibition](../protection_activation_recovery/pump.md) · [Paired review](2026-12-28.json)
 
 Test local fuel and surface pumps separately. The Atp2b3 cassette merits confirmation. The delivery comparison remains conditional.
+
+### Cycle 99 · 2026-12-28 00:50:57 UTC
+
+[IQSEC2 transcript ends and excitation of inhibitory neurons](../protection_activation_recovery/iqend.md) · [Paired review](2026-12-28.02.json)
+
+The coding paths suggest different protein tails. A specific splice mechanism is unresolved. The demand-reduction rationale for perampanel plus ubiquinol weakens while the combination remains held.

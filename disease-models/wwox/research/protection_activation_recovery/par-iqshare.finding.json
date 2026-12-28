@@ -1,0 +1,27 @@
+{
+  "id": "par-iqshare",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "iqend.md",
+  "line": 13,
+  "topics": [
+    "IQSEC2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-iqassign",
+    "finding:par-pmshift"
+  ],
+  "context": "WWOX mouse exon paths, IQSEC2 products and recruitment of inhibitory responses.",
+  "endpoint": "Path share in both S regions",
+  "finding": "Estimated included shares fell by 23.73 and 28.99 points in S cortex and hippocampus.",
+  "limits": "Global loss hippocampus showed only a 3.81 point difference. One family of studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.02",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "4f79365f7cb3fe8ecf48b21f82a9e7279f9e149c"
+}

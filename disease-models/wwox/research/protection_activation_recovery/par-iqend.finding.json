@@ -1,0 +1,27 @@
+{
+  "id": "par-iqend",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "iqend.md",
+  "line": 9,
+  "topics": [
+    "IQSEC2",
+    "ATP2B3"
+  ],
+  "related": [
+    "finding:par-pmnear",
+    "finding:par-iqassign"
+  ],
+  "context": "WWOX mouse exon paths, IQSEC2 products and recruitment of inhibitory responses.",
+  "endpoint": "Coding products",
+  "finding": "The Iqsec2 included products end in STVV and the skipped products end in GVCY. Stops reside in the final exon.",
+  "limits": "Predicted termini do not prove degradation, stability or expression of these proteins.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.02",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "4f79365f7cb3fe8ecf48b21f82a9e7279f9e149c"
+}
