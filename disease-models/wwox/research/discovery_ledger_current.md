@@ -5422,3 +5422,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Deletion of RGS7 and loss of its anchor are distinct.
 - [Scientific comparison and replay](protection_activation_recovery/shutoff.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-222 — Baseline RGS7 distribution may set subsequent response timing
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 142 · targeted evidence. PMID 30315127 and GSE156243. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c142-partition.json`.
+- **Causal statement:** An altered partner balance could limit receptor-specific termination.
+- **Falsifying experiment / counter:** Measure membrane complexes and evoked decay after verified ligand removal. Unchanged complexes and kinetics weaken this route.
+- **Transfer limit to WWOX:** One organoid background and different preparations.
+- [Scientific comparison and replay](protection_activation_recovery/anchors.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-123 — Adaptation to changing input may fail despite preserved potentiation
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 142 · targeted evidence. PMID 24755289. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c142-reset.json`.
+- **Causal statement:** Prolonged deactivation could impair resetting without blocking initial learning.
+- **Falsifying experiment / counter:** Measure retention and reversal under comparable initial responses. Normal reversal despite slowed deactivation would weaken this mechanism.
+- **Transfer limit to WWOX:** External mouse deletion only.
+- [Scientific comparison and replay](protection_activation_recovery/anchors.md) · RP-082
+- **Not medical advice.**
