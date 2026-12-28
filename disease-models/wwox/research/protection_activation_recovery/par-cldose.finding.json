@@ -1,0 +1,27 @@
+{
+  "id": "par-cldose",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "clean155.md",
+  "line": 21,
+  "topics": [
+    "NAC",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-clx"
+  ],
+  "context": "WWOX state transitions · cycle 155 · public evidence only",
+  "endpoint": "Regional sign",
+  "finding": "Acute excitatory responses changed sign across nominal NAC concentrations.",
+  "limits": "Rat accumbens.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.58",
+  "evidence_sets": [
+    "pmid-22137594"
+  ],
+  "show_limits": true,
+  "pmid": "22137594",
+  "source_blob": "246e1ed549e12be155aa84d98df27509b526e1cd",
+  "portfolio": "RP-082"
+}

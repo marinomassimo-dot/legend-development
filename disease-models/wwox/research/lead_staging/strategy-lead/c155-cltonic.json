@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "The effect of NAC on excitation could depend on local speciation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 155 · targeted evidence. PMID 22137594 Figs 2–4.",
+ "causal_statement": "A different mix of parent and cysteine could reverse a synaptic response.",
+ "falsifier": "Compare measured free species at the bouton with exchange disabled and uptake matched. A stable sign challenges this mechanism.",
+ "transfer_limit": "Adult CSF values do not identify local exposures.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/clean155.md) · RP-082"
+ ]
+}

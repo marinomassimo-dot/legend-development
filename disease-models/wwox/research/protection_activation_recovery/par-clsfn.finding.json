@@ -1,0 +1,28 @@
+{
+  "id": "par-clsfn",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "clean155.md",
+  "line": 13,
+  "topics": [
+    "NAC",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-rri"
+  ],
+  "context": "WWOX state transitions · cycle 155 · public evidence only",
+  "endpoint": "Endpoint overlap",
+  "finding": "Glial induction and NAC can both prevent injury in an immature neural paradigm.",
+  "limits": "No comparison of second responses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.58",
+  "evidence_sets": [
+    "pmid-20855618",
+    "pmid-12716947"
+  ],
+  "show_limits": true,
+  "pmid": "20855618",
+  "source_blob": "246e1ed549e12be155aa84d98df27509b526e1cd",
+  "portfolio": "RP-082"
+}

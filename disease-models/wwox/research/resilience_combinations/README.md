@@ -958,3 +958,9 @@ Discount fast-marker enrichment. Use NAC as an active comparator and check overl
 [Separate an uptake bypass from an enzyme bottleneck](../protection_activation_recovery/reroute154.md) · [Paired review](2026-12-28.57.json)
 
 Support a narrow uptake bypass by NAC. Require incremental synthesis and control of tonic currents before prioritizing the second ingredient.
+
+### Cycle 155 · 2026-12-28 18:11:16 UTC
+
+[Does glial induction add to precursor rescue?](../protection_activation_recovery/clean155.md) · [Paired review](2026-12-28.58.json)
+
+Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high.

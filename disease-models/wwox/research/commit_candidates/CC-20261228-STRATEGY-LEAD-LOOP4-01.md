@@ -175,3 +175,7 @@ Cycle 153. Discount fast-marker enrichment. Use NAC as an active comparator and 
 ### [Cycle 154 · Separate an uptake bypass from an enzyme bottleneck](../protection_activation_recovery/reroute154.md)
 
 Cycle 154. Support a narrow uptake bypass by NAC. Require incremental synthesis and control of tonic currents before prioritizing the second ingredient. Exclude conflicting labels. Identify whether the second compound adds substrate, enzyme capacity or a change in neuronal demand.
+
+### [Cycle 155 · Does glial induction add to precursor rescue?](../protection_activation_recovery/clean155.md)
+
+Cycle 155. Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high. Test neuronal transporter trafficking and terminal glutamate use with functional controls.

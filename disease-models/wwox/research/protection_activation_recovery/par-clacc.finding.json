@@ -1,0 +1,29 @@
+{
+  "id": "par-clacc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "clean155.md",
+  "line": 25,
+  "topics": [
+    "NAC",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-cldose"
+  ],
+  "context": "WWOX state transitions · cycle 155 · public evidence only",
+  "endpoint": "CSF bridge",
+  "finding": "Published CSF means leave synaptic sign unresolved.",
+  "limits": "Parent and free concentrations differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.58",
+  "evidence_sets": [
+    "pmid-25765302",
+    "pmid-26572666",
+    "pmid-28686657"
+  ],
+  "show_limits": true,
+  "pmid": "25765302",
+  "source_blob": "246e1ed549e12be155aa84d98df27509b526e1cd",
+  "portfolio": "RP-082"
+}
