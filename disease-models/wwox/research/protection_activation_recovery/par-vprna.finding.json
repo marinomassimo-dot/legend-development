@@ -1,0 +1,28 @@
+{
+  "id": "par-vprna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vpack.md",
+  "line": 24,
+  "topics": [
+    "SLC32A1",
+    "GAD1",
+    "SYN1"
+  ],
+  "related": [
+    "finding:par-vpnuc"
+  ],
+  "context": "WWOX state transitions · cycle 130 · public evidence only",
+  "endpoint": "Tissue and annotation",
+  "finding": "Hippocampal transporter relative to Gad changes sign under coding restriction.",
+  "limits": "No protein or within-cell inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.33",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "2bcce8ae41ec246ccbe9af720e84d48af01207c1",
+  "portfolio": "RP-082"
+}

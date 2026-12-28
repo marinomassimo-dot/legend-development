@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Slc32a1 direction could follow subtype and transcript composition",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 130 · targeted evidence. Public guide screen and GSE158681 to GSE158684 contrasts.",
+ "causal_statement": "A lower tissue ratio may coexist with a preserved within-cell signal.",
+ "falsifier": "Challenge with different inhibitory markers and transcript classes.",
+ "transfer_limit": "Mixed tissue and sparse pooled nuclei.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/vpack.md) · RP-082"
+ ]
+}

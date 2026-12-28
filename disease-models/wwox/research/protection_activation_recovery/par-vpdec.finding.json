@@ -1,0 +1,31 @@
+{
+  "id": "par-vpdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "vpack.md",
+  "line": 5,
+  "topics": [
+    "SLC32A1",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-anvsl",
+    "finding:par-vpctx",
+    "finding:par-vpnuc"
+  ],
+  "context": "WWOX state transitions · cycle 130 · public evidence only",
+  "endpoint": "Transporter specificity",
+  "finding": "The same direction does not extend across inhibitory populations.",
+  "limits": "No direct estimate of vesicle content.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.33",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "2bcce8ae41ec246ccbe9af720e84d48af01207c1",
+  "portfolio": "RP-082"
+}

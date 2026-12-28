@@ -808,3 +808,9 @@ Compare initiation, later correctness and omissions independently. The adjusted 
 [A stronger calcium-buffer marker can coexist with weaker vesicle machinery](../protection_activation_recovery/animal.md) · [Paired review](2026-12-28.32.json)
 
 Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory charge per verified spike.
+
+### Cycle 130 · 2026-12-28 14:58:35 UTC
+
+[Test the scope of a vesicular GABA transport hypothesis](../protection_activation_recovery/vpack.md) · [Paired review](2026-12-28.33.json)
+
+Limit the loading hypothesis to experimentally distinguishable subgroups. Include postsynaptic calibration.

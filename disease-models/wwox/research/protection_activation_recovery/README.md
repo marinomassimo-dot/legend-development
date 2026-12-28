@@ -105,3 +105,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [First window · cycles 112 to 129](loop4_window1.md)
 
 [Cycle 129 · A stronger calcium-buffer marker can coexist with weaker vesicle machinery](animal.md) · Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory charge per verified spike.
+
+[Cycle 130 · Test the scope of a vesicular GABA transport hypothesis](vpack.md) · Limit the loading hypothesis to experimentally distinguishable subgroups. Include postsynaptic calibration.

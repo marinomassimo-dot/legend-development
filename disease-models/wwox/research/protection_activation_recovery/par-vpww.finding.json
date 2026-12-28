@@ -1,0 +1,30 @@
+{
+  "id": "par-vpww",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "vpack.md",
+  "line": 28,
+  "topics": [
+    "WWOX",
+    "GAD1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-vpquant"
+  ],
+  "context": "WWOX state transitions · cycle 130 · public evidence only",
+  "endpoint": "WWOX functional boundary",
+  "finding": "Tissue GAD and current changes cannot identify filling.",
+  "limits": "No paired terminal counts and vesicular content.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.33",
+  "evidence_sets": [
+    "pmid-30290271",
+    "pmid-34268881",
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "pmid": "30290271",
+  "source_blob": "2bcce8ae41ec246ccbe9af720e84d48af01207c1",
+  "portfolio": "RP-082"
+}

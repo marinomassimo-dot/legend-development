@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 130 · 2026-12-28 14:58:35 UTC
+
+[Test the scope of a vesicular GABA transport hypothesis](../../protection_activation_recovery/vpack.md) · [Paired review](2026-12-28.33.json)
+
+No improved delivery evidence from transporter mutations or nominal bath exposure.
+
 ### Cycle 129 · 2026-12-28 14:52:04 UTC
 
 [A stronger calcium-buffer marker can coexist with weaker vesicle machinery](../../protection_activation_recovery/animal.md) · [Paired review](2026-12-28.32.json)

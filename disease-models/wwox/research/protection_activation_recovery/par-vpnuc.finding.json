@@ -1,0 +1,26 @@
+{
+  "id": "par-vpnuc",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vpack.md",
+  "line": 26,
+  "topics": [
+    "SLC32A1",
+    "GAD2"
+  ],
+  "related": [
+    "finding:par-vpww"
+  ],
+  "context": "WWOX state transitions · cycle 130 · public evidence only",
+  "endpoint": "Pooled inhibitory profiles",
+  "finding": "Two transporter-independent gates give opposing evidence to a common deficit.",
+  "limits": "Sparse counts and one pool per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.33",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "2bcce8ae41ec246ccbe9af720e84d48af01207c1",
+  "portfolio": "RP-082"
+}
