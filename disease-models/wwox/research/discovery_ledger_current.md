@@ -5840,3 +5840,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Deletion overlaps early development.
 - [Scientific comparison and replay](protection_activation_recovery/anchor160.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-142 — Excitatory neuronal Dag1 may diverge from the tissue average
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 161 · targeted evidence. GSE158684 and PMID 42039528 matched profiles. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c161-bkpres.json`.
+- **Causal statement:** Recipient rather than presynaptic identity may explain part of inhibitory vulnerability.
+- **Falsifying experiment / counter:** Compare protein and functional glycan per excitatory cell with matched glial abundance. Preserved recipient markers would weaken this route.
+- **Transfer limit to WWOX:** Sparse guide profiles and pooled nuclei.
+- [Scientific comparison and replay](protection_activation_recovery/basket161.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-241 — Transient feedback may make anatomically intact contacts appear absent
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 161 · targeted evidence. PMID 16452670 Fig 2 and PMID 26157003 Figs 1–2. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c161-bkton.json`.
+- **Causal statement:** Depolarization could switch off connected CCK input despite adequate recruitment.
+- **Falsifying experiment / counter:** If antagonism reverses a positive control but not the deficit and actual contact number is reduced, favor structural loss.
+- **Transfer limit to WWOX:** Direct WWOX comparison missing.
+- [Scientific comparison and replay](protection_activation_recovery/basket161.md) · RP-082
+- **Not medical advice.**
