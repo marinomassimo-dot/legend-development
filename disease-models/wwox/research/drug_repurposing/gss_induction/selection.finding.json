@@ -1,0 +1,27 @@
+{
+  "id": "gss-induction-selection",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "9777754b078b7c4b851ce5911f6b17bf7a97bc21",
+  "line": 11,
+  "topics": [
+    "PRKCE",
+    "GSS"
+  ],
+  "related": [
+    "finding:gss-induction-availability",
+    "finding:gss-induction-decision",
+    "finding:neuronal-gss-selection"
+  ],
+  "context": "P17 neuronal deletion, 100 control and 86 loss nuclei sharing exact Prkce support.",
+  "endpoint": "Selection sensitivity",
+  "finding": "Gss ratio 0.970 with state weights and 0.839 with exact Prkce weights on the same restricted subset.",
+  "limits": "Just 11 and 8 Gss UMIs. Selection changes the contrast and cannot identify mediation.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

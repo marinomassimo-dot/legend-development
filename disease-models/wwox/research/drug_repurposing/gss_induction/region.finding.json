@@ -1,0 +1,30 @@
+{
+  "id": "gss-induction-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "9777754b078b7c4b851ce5911f6b17bf7a97bc21",
+  "line": 15,
+  "topics": [
+    "NRF2",
+    "GSS",
+    "PRKCE"
+  ],
+  "related": [
+    "finding:gss-induction-availability",
+    "finding:gss-induction-scaling",
+    "finding:neuronal-gss-bulk"
+  ],
+  "context": "P17 mouse hippocampus and cortex, week 15 human organoids.",
+  "endpoint": "Shared response genes",
+  "finding": "Lower Nfe2l2 RNA in three bulk contrasts accompanied a lower six-gene response summary only in hippocampus.",
+  "limits": "Mixed populations, alternative regulators and different species. No drug challenge.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}

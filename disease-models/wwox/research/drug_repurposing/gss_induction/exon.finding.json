@@ -1,0 +1,28 @@
+{
+  "id": "gss-induction-exon",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "9777754b078b7c4b851ce5911f6b17bf7a97bc21",
+  "line": 27,
+  "topics": [
+    "GSS"
+  ],
+  "related": [
+    "finding:gss-induction-assay",
+    "finding:gss-induction-scaling",
+    "finding:neuronal-gss-resolution",
+    "finding:neuronal-gss-product"
+  ],
+  "context": "P17 mouse hippocampal bulk Syn contrast, Ensembl 92.",
+  "endpoint": "Exon ambiguity",
+  "finding": "Four transcripts include the 135 nt exon. Their sum has ratio 0.515 versus 0.021 for Gss-201 alone.",
+  "limits": "Estimated abundances, no direct junction or protein evidence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "ensembl-mouse-92"
+  ],
+  "show_limits": true
+}

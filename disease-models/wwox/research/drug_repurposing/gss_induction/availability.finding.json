@@ -1,0 +1,31 @@
+{
+  "id": "gss-induction-availability",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "9777754b078b7c4b851ce5911f6b17bf7a97bc21",
+  "line": 9,
+  "topics": [
+    "PRKCE",
+    "NRF2",
+    "GSS",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:gss-induction-selection",
+    "finding:gss-induction-glia",
+    "finding:gss-induction-region",
+    "finding:gss-induction-pathway",
+    "finding:neuronal-gss-state"
+  ],
+  "context": "P17 mouse hippocampus, neuronal Wwox deletion, matched excitatory-enriched nuclei.",
+  "endpoint": "Upstream availability",
+  "finding": "Prkce RNA ratio 1.104 and Gss 0.394 in 313 control and 208 loss nuclei.",
+  "limits": "Only 5 and 2 Nfe2l2 UMIs, one pool per arm. Inducibility is unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}
