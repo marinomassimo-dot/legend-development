@@ -5994,3 +5994,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different preparations.
 - [Scientific comparison and replay](protection_activation_recovery/split167.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-149 — External consumption of glutamate may change the apparent substrate response
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 168 · targeted evidence. PMID 35035352 Fig 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c168-bken.json`.
+- **Causal statement:** Pyruvate may support extracellular glutamate consumption instead of solely mitochondrial function.
+- **Falsifying experiment / counter:** Match pyruvate and tonicity, measure early local exposure and a later response.
+- **Transfer limit to WWOX:** Mouse slicing injury.
+- [Scientific comparison and replay](protection_activation_recovery/carbon168.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-248 — Reducing a specific oxidative liability may precede testing a partner
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 168 · targeted evidence. PMID 39193789 Figs 4–7. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c168-bkle.json`.
+- **Causal statement:** A residual failure could remain even when stores are replenished.
+- **Falsifying experiment / counter:** Require additional late function beyond each component with no lower respiratory capacity.
+- **Transfer limit to WWOX:** No factorial pair.
+- [Scientific comparison and replay](protection_activation_recovery/carbon168.md) · RP-082
+- **Not medical advice.**
