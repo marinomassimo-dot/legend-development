@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "A relative receptor shift can outlast an unstable inhibitory transporter result",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 131 · targeted evidence. Public mouse screen PMID 42039528 with animal and guide sensitivities.",
+ "causal_statement": "A broad change of other receptor subunits can make Gria4 relatively prominent.",
+ "falsifier": "Compare with complete receptor sums at fixed support and functional cell-type recruitment.",
+ "transfer_limit": "One public study with uncertain target engagement.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/gverify.md) · RP-082"
+ ]
+}

@@ -79,3 +79,7 @@ Cycle 129. Do not infer more inhibitory output from higher Pvalb. Measure late i
 ### [Cycle 130 · Test the scope of a vesicular GABA transport hypothesis](../protection_activation_recovery/vpack.md)
 
 Cycle 130. Limit the loading hypothesis to experimentally distinguishable subgroups. Include postsynaptic calibration. Disaggregate bulk transcript estimates, check independent guide identity and calibrate vesicular pH against content.
+
+### [Cycle 131 · A guide-sensitive vesicle result and a more consistent relative receptor signal](../protection_activation_recovery/gverify.md)
+
+Cycle 131. Limit the SST interpretation to relative receptor composition and separate target engagement from class assignment. Assess matched receptor composition at fixed control support before selecting any receptor intervention.

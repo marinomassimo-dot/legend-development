@@ -1,0 +1,28 @@
+{
+  "id": "par-gvsplit",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gverify.md",
+  "line": 9,
+  "topics": [
+    "GAD1",
+    "GAD2",
+    "SLC32A1"
+  ],
+  "related": [
+    "finding:par-vprna",
+    "finding:par-gvprod"
+  ],
+  "context": "WWOX state transitions · cycle 131 · public evidence only",
+  "endpoint": "Transcript contributions",
+  "finding": "Gad rather than Slc32a1 drives annotation sensitivity in hippocampus.",
+  "limits": "Transcripts are estimates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.34",
+  "evidence_sets": [
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "8b052ce314c6e479bed3acf89c06afe90d7a0e09",
+  "portfolio": "RP-082"
+}

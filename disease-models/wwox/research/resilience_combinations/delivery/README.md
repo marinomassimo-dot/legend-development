@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 131 · 2026-12-28 15:07:37 UTC
+
+[A guide-sensitive vesicle result and a more consistent relative receptor signal](../../protection_activation_recovery/gverify.md) · [Paired review](2026-12-28.34.json)
+
+Assess pyruvate against both glutamate and GABA transfer without assuming brain exposure at a transporter-active level.
+
 ### Cycle 130 · 2026-12-28 14:58:35 UTC
 
 [Test the scope of a vesicular GABA transport hypothesis](../../protection_activation_recovery/vpack.md) · [Paired review](2026-12-28.33.json)
