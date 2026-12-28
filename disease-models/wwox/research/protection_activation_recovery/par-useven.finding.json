@@ -1,0 +1,30 @@
+{
+  "id": "par-useven",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "supply.md",
+  "line": 9,
+  "topics": [
+    "SLC38A1",
+    "SLC6A8",
+    "SLC12A5",
+    "SYT2"
+  ],
+  "related": [
+    "finding:par-tpanel",
+    "finding:par-pfill"
+  ],
+  "context": "WWOX state transitions · cycle 119 · public evidence only",
+  "endpoint": "Seven marker contrasts",
+  "finding": "The smallest absolute-log shuffle fraction across seven comparisons was 0.222.",
+  "limits": "One screen with correlated markers and conditional exchangeability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.22",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "25713dafe7179ec8555c716ca9254f3cad374f11",
+  "portfolio": "RP-082"
+}

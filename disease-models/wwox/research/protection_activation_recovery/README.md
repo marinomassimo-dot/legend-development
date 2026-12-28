@@ -81,3 +81,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 117 · The larger voltage change did not identify the larger spike response](two_clock.md) · Use stimulus precision and absolute late firing. Glutamine plus creatine weakens as a precursor comparison and stays on hold. Glutamine plus pyruvate remains conditional.
 
 [Cycle 118 · Shared activation can give way to local recovery](spread.md) · Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery.
+
+[Cycle 119 · Supply, release timing and the chloride gradient](supply.md) · Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA.

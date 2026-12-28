@@ -1,0 +1,30 @@
+{
+  "id": "par-urev",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "supply.md",
+  "line": 37,
+  "topics": [
+    "GABA",
+    "SLC12A5",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-ushunt",
+    "finding:par-wpv"
+  ],
+  "context": "WWOX state transitions · cycle 119 · public evidence only",
+  "endpoint": "Efficacy of inhibition",
+  "finding": "During intense activity delivery of GABA and effective inhibition may diverge.",
+  "limits": "Afterdischarges and physiological activity require separate tests.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.22",
+  "evidence_sets": [
+    "pmid-25392490",
+    "pmid-20211979"
+  ],
+  "show_limits": true,
+  "pmid": "25392490",
+  "source_blob": "25713dafe7179ec8555c716ca9254f3cad374f11",
+  "portfolio": "RP-082"
+}

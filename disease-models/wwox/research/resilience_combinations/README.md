@@ -742,3 +742,9 @@ Use stimulus precision and absolute late firing. Glutamine plus creatine weakens
 [Shared activation can give way to local recovery](../protection_activation_recovery/spread.md) · [Paired review](2026-12-28.21.json)
 
 Keep the high-exposure creatine warning restricted to its assay. The combination remains unresolved on hold. Separate local and distant recovery.
+
+### Cycle 119 · 2026-12-28 13:48:25 UTC
+
+[Supply, release timing and the chloride gradient](../protection_activation_recovery/supply.md) · [Paired review](2026-12-28.22.json)
+
+Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA.

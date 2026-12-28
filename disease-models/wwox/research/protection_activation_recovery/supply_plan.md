@@ -1,0 +1,5 @@
+# Cycle 119 · Within-cell-class alternatives
+
+A loss of transmitter supply, phosphocreatine buffering or rapid release could all mimic a brief activation. A fourth branch is chloride recovery in the receiving population. Reuse the public mosaic guide arms. Primary descriptive checks in cortical PV and SST are Slc38a1 relative to Gad1 plus Gad2, Slc6a8 relative to Ckb plus Ckmt1 and Syt2 relative to Syt1. In cortical excitatory profiles check Slc12a5 relative to Atp1a3, then inspect each component and Slc12a2. These are marker contrasts between roles. They do not measure transport, enzymatic flux, stoichiometry or a chloride gradient. Compare alternative references and delete one litter. Lower supply or reserve would motivate functional verification. Weak or opposite RNA does not exclude protein defects.
+
+Use within-stratum profile shuffling only to calibrate how unusual the relative shifts are in this sample. Compare the full set of seven contrasts rather than selecting on the most interesting observed tail. Independent verification remains essential. Auxiliary markers are descriptive. No use of private measurements.
