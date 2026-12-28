@@ -4729,3 +4729,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No relay tissue or isolated thalamic current in the reanalysis. Sparse Hcn4 nuclear counts. No mechanism for clinical motor preservation established.
 - [Scientific comparison and replay](protection_activation_recovery/arousal.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-097 — Thalamic adrenergic gain may differ from the pooled forebrain HCN prediction
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 111 · targeted results and public data. PMID 42039528. Cycle 111 guide-label reanalysis, 63 mice and eight litters on five-band support. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c111-gain.json`.
+- **Causal statement:** A change in thalamic beta-adrenergic responsiveness may alter state entry. Higher Adrb1 RNA could also compensate for a weaker response. A ratio shift alone cannot specify function.
+- **Falsifying experiment / counter:** Retire the proposed increase in beta sensitivity if verified Wwox loss leaves matched beta-sensitive cAMP and channel responses unchanged or reduced in independently identified relay cells.
+- **Transfer limit to WWOX:** Post hoc shared-control comparisons with guide labels. The rare joint contrast is not a probability, and P47T, cell type and perturbation are not interchangeable.
+- [Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-185 — State entry and persistence may have different determinants
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 111 · targeted results and public data. Setzer et al. PMID 36114170, Figure 6 source workbook. PMID 32826310, Figures 5–6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c111-hold.json`.
+- **Causal statement:** A transient response could follow preserved entry into an active state, with failure to maintain subsequent appropriate responses. A common cause of discharge termination and activation remains possible.
+- **Falsifying experiment / counter:** If the late thalamic difference vanishes after matching the early response and subsequent movement, withdraw it as a specific persistence marker. Compare ordinary arousals and internal pauses.
+- **Transfer limit to WWOX:** Healthy sleep and postictal rats do not establish benefit from seizures, a WWOX arousal defect or a treatment.
+- [Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-186 — Lasting state changes should distinguish true discharge ends from internal pauses
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 111 · targeted results and public data. Cycle 111 continuing seizure contrast, CHB-MIT DOI 10.13026/C2K01R. PMID 37404335 Figures 5–6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c111-pause.json`.
+- **Causal statement:** If a shared upstream process precedes termination and sustained response it should distinguish true endings from pauses followed by resumed discharges. The proposed generic gamma relative to delta increase failed.
+- **Falsifying experiment / counter:** Withdraw a candidate state marker if matched pauses show the same change, or if the first appropriate response is explained entirely by movement or stimulus-response time windows crossing offset.
+- **Transfer limit to WWOX:** No behavioral validation in CHB-MIT. Absence fragmentation and refractory seizures in another cohort do not establish episode type in WWOX.
+- [Timing, thalamus and controls](protection_activation_recovery/transition.md) · RP-082
+- **Not medical advice.**
