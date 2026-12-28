@@ -69,3 +69,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [LEGEND Discovery Loop 4](discovery_loop_4.md) · Reusable instructions for a time-limited series of complete research cycles.
 
 [Cycle 112 · A longer current and a shorter response](within.md) · Keep the current research order. A long adrenergic current could coexist with short-lived performance. Require timing of inhibition alongside energy recovery.
+
+[Cycle 113 · Shared expression without selective coupling](convergence.md) · Shared expression was expected. Prioritize specificity and early versus late inhibition. Retain the combination order.

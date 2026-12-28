@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 113 · 2026-12-28 13:09:24 UTC
+
+[Shared expression without selective coupling](../../protection_activation_recovery/convergence.md) · [Paired review](2026-12-28.16.json)
+
+Early and late responses can diverge under tiagabine. No verified pediatric joint exposure supports advancing the pair.
+
 ### Cycle 112 · 2026-12-28 13:02:30 UTC
 
 [A longer current and a shorter response](../../protection_activation_recovery/within.md) · [Paired review](2026-12-28.15.json)

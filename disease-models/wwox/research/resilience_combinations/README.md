@@ -706,3 +706,9 @@ Entry and maintenance remain separate. The predicted spectral precursor failed. 
 [A longer current and a shorter response](../protection_activation_recovery/within.md) · [Paired review](2026-12-28.15.json)
 
 Keep the current research order. A long adrenergic current could coexist with short-lived performance. Require timing of inhibition alongside energy recovery.
+
+### Cycle 113 · 2026-12-28 13:09:24 UTC
+
+[Shared expression without selective coupling](../protection_activation_recovery/convergence.md) · [Paired review](2026-12-28.16.json)
+
+Shared expression was expected. Prioritize specificity and early versus late inhibition. Retain the combination order.

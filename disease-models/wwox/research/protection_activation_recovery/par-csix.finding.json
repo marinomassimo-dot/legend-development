@@ -1,0 +1,30 @@
+{
+  "id": "par-csix",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "convergence.md",
+  "line": 11,
+  "topics": [
+    "KCNJ3",
+    "KCNJ6",
+    "GABBR2",
+    "ADRB1"
+  ],
+  "related": [
+    "finding:par-cov",
+    "finding:par-wdet"
+  ],
+  "context": "WWOX state transitions · cycle 113 · public evidence only",
+  "endpoint": "Candidate potassium branch",
+  "finding": "92 joint detections versus 83.73 expected in the guide arm.",
+  "limits": "Composition and marginal detection shifts remain alternatives.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.16",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4d603ad2ebb98748a17853942b79cba55668f770",
+  "portfolio": "RP-082"
+}

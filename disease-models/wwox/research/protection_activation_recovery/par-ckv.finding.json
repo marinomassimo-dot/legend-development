@@ -1,0 +1,29 @@
+{
+  "id": "par-ckv",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "convergence.md",
+  "line": 27,
+  "topics": [
+    "PVALB",
+    "KCNA1",
+    "KCNA2"
+  ],
+  "related": [
+    "finding:par-wpv",
+    "finding:par-wrel"
+  ],
+  "context": "WWOX state transitions · cycle 113 · public evidence only",
+  "endpoint": "Electrical pause comparison",
+  "finding": "Both Kv1 transcripts were detected in all 98 cortical PV guide profiles on support.",
+  "limits": "Five hippocampal profiles cannot establish generality. No protein assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.16",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4d603ad2ebb98748a17853942b79cba55668f770",
+  "portfolio": "RP-082"
+}
