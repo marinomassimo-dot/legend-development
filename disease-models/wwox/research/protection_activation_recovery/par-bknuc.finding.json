@@ -1,0 +1,26 @@
+{
+  "id": "par-bknuc",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "basket161.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-anct"
+  ],
+  "context": "WWOX state transitions · cycle 161 · public evidence only",
+  "endpoint": "Nuclear versus tissue",
+  "finding": "P17 hippocampal excitatory Dag1 is lower while Fkrp is higher.",
+  "limits": "One pooled library per genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.64",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3f9ce74785a95db0895b3156544571be2fbd1829",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-bksil",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "basket161.md",
+  "line": 21,
+  "topics": [
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-bkrec",
+    "finding:par-bkalt"
+  ],
+  "context": "WWOX state transitions · cycle 161 · public evidence only",
+  "endpoint": "Conditional failure",
+  "finding": "Some connected pairs recover transmission during a faster train.",
+  "limits": "Small samples and separate studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.64",
+  "evidence_sets": [
+    "pmid-16452670",
+    "pmid-16908411",
+    "pmid-38179984"
+  ],
+  "show_limits": true,
+  "pmid": "16452670",
+  "source_blob": "3f9ce74785a95db0895b3156544571be2fbd1829",
+  "portfolio": "RP-082"
+}

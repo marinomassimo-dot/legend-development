@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Transient feedback may make anatomically intact contacts appear absent",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 161 · targeted evidence. PMID 16452670 Fig 2 and PMID 26157003 Figs 1–2.",
+ "causal_statement": "Depolarization could switch off connected CCK input despite adequate recruitment.",
+ "falsifier": "If antagonism reverses a positive control but not the deficit and actual contact number is reduced, favor structural loss.",
+ "transfer_limit": "Direct WWOX comparison missing.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/basket161.md) · RP-082"
+ ]
+}
