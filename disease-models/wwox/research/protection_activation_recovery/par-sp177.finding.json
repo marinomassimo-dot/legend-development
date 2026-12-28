@@ -1,0 +1,31 @@
+{
+  "id": "par-sp177",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "profiles177.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "SLC38A5",
+    "SLC38A3"
+  ],
+  "related": [
+    "finding:par-sn176",
+    "finding:par-xc177",
+    "finding:par-rp177"
+  ],
+  "context": "WWOX · cycle 177 · public research",
+  "endpoint": "Specificity",
+  "finding": "The cortical coding Slc38a5 fold is 0.294 relative to 50 genes matched for expression and cell profile, versus 0.700 in hippocampus.",
+  "limits": "Retrospective panel and very few libraries. Brain substrate levels remain unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.80",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "d4935211bf3175a2c4b30b6aaf67351c9c1d5632",
+  "portfolio": "RP-081"
+}

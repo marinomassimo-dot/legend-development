@@ -1,0 +1,32 @@
+{
+  "id": "par-rp177",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "profiles177.md",
+  "line": 15,
+  "topics": [
+    "SLC38A5",
+    "SLC38A2",
+    "Serine"
+  ],
+  "related": [
+    "finding:par-sn176",
+    "finding:par-sp177"
+  ],
+  "context": "WWOX · cycle 177 · public research",
+  "endpoint": "Reference profiles",
+  "finding": "Slc38a5 is enriched in endothelial samples in the reference. Two developmental endothelial routes can supply serine.",
+  "limits": "Purified reference expression cannot assign the origin of a tissue change.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.80",
+  "evidence_sets": [
+    "pmid-25186741",
+    "pmid-37812701",
+    "pmid-42756628",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "d4935211bf3175a2c4b30b6aaf67351c9c1d5632",
+  "portfolio": "RP-081",
+  "pmid": "25186741"
+}

@@ -263,3 +263,7 @@ Measure late inhibition per command and per arriving spike. The case for D-BHB p
 ### [Cycle 176 · Can an astrocyte retain what an interneuron needs?](../protection_activation_recovery/route176.md)
 
 Glutamine plus pyruvate gains value as a test of transfer versus replenishment. Pyruvate plus NAC loses support as a general remedy before transfer is verified. No change of position or exposure tier. Separate missed inhibitory windows, glutamine routes, return of carbon from GSH, and local ATP recovery at matched firing. Proposed evidence qualification only. No causal link from a marker contrast to functional inhibition.
+
+### [Cycle 177 · What reaches the interneuron?](../protection_activation_recovery/profiles177.md)
+
+Prioritize developmental substrate delivery and distinguish donor export from extracellular processing. Hold both combination orders. Separate recruitment from release, compare P47T transport and glutathione routes, and distinguish calcium effects from energy buffering. Proposed evidence qualification only.

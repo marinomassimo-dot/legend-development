@@ -1,0 +1,27 @@
+{
+  "id": "par-xc177",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "profiles177.md",
+  "line": 30,
+  "topics": [
+    "SLC38A5",
+    "WWOX",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-sp177"
+  ],
+  "context": "WWOX · cycle 177 · public research",
+  "endpoint": "Chromosome check",
+  "finding": "The cortical total Slc38a5 fold is lower than every other jointly detected X gene included.",
+  "limits": "Small exploratory strata by RNA detection do not establish sex or remove confounding.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.80",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "d4935211bf3175a2c4b30b6aaf67351c9c1d5632",
+  "portfolio": "RP-081"
+}

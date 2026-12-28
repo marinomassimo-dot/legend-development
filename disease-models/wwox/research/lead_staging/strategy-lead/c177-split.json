@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is glutathione export or extracellular processing limiting?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 177 · targeted results. PMID 9880576 and PMID 16539673.",
+ "causal_statement": "In a subset of recovery failures neuronal precursor delivery could fall despite preserved extracellular glutathione if processing is limiting.",
+ "falsifier": "Preserved extracellular cleavage and neuronal precursor incorporation during the deficit disfavor this explanation.",
+ "transfer_limit": "The mouse expression contrasts do not measure transport. Donor retention and recipient failure can coexist.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/profiles177.md) · RP-082"
+ ]
+}

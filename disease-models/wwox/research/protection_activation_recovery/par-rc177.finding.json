@@ -1,0 +1,30 @@
+{
+  "id": "par-rc177",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "profiles177.md",
+  "line": 36,
+  "topics": [
+    "GSH",
+    "GGT1",
+    "Cysteine"
+  ],
+  "related": [
+    "finding:par-ox176",
+    "finding:par-sd177"
+  ],
+  "context": "WWOX · cycle 177 · public research",
+  "endpoint": "Recipient failure",
+  "finding": "Blocking extracellular processing removed a neuronal GSH gain despite higher extracellular glutathione.",
+  "limits": "Cell culture. No demonstrated GABA or WWOX effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.80",
+  "evidence_sets": [
+    "pmid-9880576",
+    "pmid-11746430"
+  ],
+  "show_limits": true,
+  "source_blob": "d4935211bf3175a2c4b30b6aaf67351c9c1d5632",
+  "portfolio": "RP-082",
+  "pmid": "9880576"
+}
