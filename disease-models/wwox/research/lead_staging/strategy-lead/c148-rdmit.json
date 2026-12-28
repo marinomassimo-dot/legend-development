@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Compartmental redox trajectories may cancel in whole-cell readouts",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 148 · targeted evidence. PMID 32786310 Figure 4.",
+ "causal_statement": "A persistent matrix cost could coexist with cytosolic reduction.",
+ "falsifier": "Test both trajectories in the same neuron. Concordant recovery challenges cancellation.",
+ "transfer_limit": "Reporter and pH dependence.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/rdnull.md) · RP-082"
+ ]
+}

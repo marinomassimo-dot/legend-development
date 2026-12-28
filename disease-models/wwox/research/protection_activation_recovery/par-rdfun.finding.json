@@ -1,0 +1,27 @@
+{
+  "id": "par-rdfun",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdnull.md",
+  "line": 15,
+  "topics": [
+    "GPX1",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-rdvote"
+  ],
+  "context": "WWOX state transitions · cycle 148 · public evidence only",
+  "endpoint": "Hypoxic recovery",
+  "finding": "GPX1 overexpression improved post-hypoxia CA1 excitatory responses.",
+  "limits": "No PV-specific inhibition test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.51",
+  "evidence_sets": [
+    "pmid-10759548"
+  ],
+  "show_limits": true,
+  "pmid": "10759548",
+  "source_blob": "cf2c270d8aea47594fbe570225690f99afaa72b1",
+  "portfolio": "RP-082"
+}

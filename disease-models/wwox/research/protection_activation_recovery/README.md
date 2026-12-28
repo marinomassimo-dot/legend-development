@@ -141,3 +141,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 146 · Near restoration of a glutathione pool leaves the reset question open](pool_contrast.md) · Keep the redox comparison. Distinguish an almost restored pool from the capacity to recycle after work.
 
 [Cycle 147 · Antioxidant supply, recycling and demand can move apart](redoxpanel.md) · Separate synthesis and recycling. No consistent direction across neuronal classes.
+
+[Cycle 148 · The PV peroxide signal survives omissions but remains exploratory](rdnull.md) · Favor direct GPX1 measurement. Litter stability cannot establish a need for selenium.

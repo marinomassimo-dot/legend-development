@@ -1,0 +1,28 @@
+{
+  "id": "par-rdchem",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "rdnull.md",
+  "line": 23,
+  "topics": [
+    "NAC",
+    "GPX1"
+  ],
+  "related": [
+    "finding:par-rdex"
+  ],
+  "context": "WWOX state transitions · cycle 148 · public evidence only",
+  "endpoint": "Pair-specific chemistry",
+  "finding": "NAC raises different exposure or viability concerns with each partner.",
+  "limits": "Non-neural systems, no clinical inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.51",
+  "evidence_sets": [
+    "pmid-22594686",
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "pmid": "22594686",
+  "source_blob": "cf2c270d8aea47594fbe570225690f99afaa72b1",
+  "portfolio": "RP-082"
+}
