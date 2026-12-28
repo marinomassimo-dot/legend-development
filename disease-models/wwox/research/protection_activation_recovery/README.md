@@ -85,3 +85,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 119 · Supply, release timing and the chloride gradient](supply.md) · Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA.
 
 [Cycle 120 · Late electrical response and local creatine kinase capacity](evoked.md) · Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test.
+
+[Cycle 121 · Matching initial power leaves a timing difference](trajectory.md) · Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation.

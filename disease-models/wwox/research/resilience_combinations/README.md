@@ -754,3 +754,9 @@ Keep the current order. Measure temporal precision, filling and native chloride 
 [Late electrical response and local creatine kinase capacity](../protection_activation_recovery/evoked.md) · [Paired review](2026-12-28.23.json)
 
 Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test.
+
+### Cycle 121 · 2026-12-28 14:02:54 UTC
+
+[Matching initial power leaves a timing difference](../protection_activation_recovery/trajectory.md) · [Paired review](2026-12-28.24.json)
+
+Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation.

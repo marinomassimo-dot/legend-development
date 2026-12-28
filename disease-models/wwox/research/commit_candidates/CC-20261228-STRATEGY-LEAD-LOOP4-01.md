@@ -39,3 +39,7 @@ Cycle 119. Keep the current order. Measure temporal precision, filling and nativ
 ### [Cycle 120 · Late electrical response and local creatine kinase capacity](../protection_activation_recovery/evoked.md)
 
 Cycle 120. Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test. Check input matching and within-epoch trajectories, then kinase specificity and direct functional transfer.
+
+### [Cycle 121 · Matching initial power leaves a timing difference](../protection_activation_recovery/trajectory.md)
+
+Cycle 121. Keep the early time-locked control even after matching single-trial power. No promotion from a post hoc kinase observation. Control elapsed time and latency alignment before ascribing a late deficit to reserve use.

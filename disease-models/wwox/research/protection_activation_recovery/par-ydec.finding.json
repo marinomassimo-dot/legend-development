@@ -1,0 +1,30 @@
+{
+  "id": "par-ydec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "trajectory.md",
+  "line": 5,
+  "topics": [
+    "EEG",
+    "Timing",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-yover",
+    "finding:par-ydrift",
+    "finding:par-yguide"
+  ],
+  "context": "WWOX state transitions · cycle 121 · public evidence only",
+  "endpoint": "Initial response matching",
+  "finding": "Single-trial power matching left unequal time-locked recruitment.",
+  "limits": "Residual selection, state and time confounding.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.24",
+  "evidence_sets": [
+    "pmid-37358562"
+  ],
+  "show_limits": true,
+  "pmid": "37358562",
+  "source_blob": "18518af367d595496d95d6765f80b1b035a24660",
+  "portfolio": "RP-082"
+}

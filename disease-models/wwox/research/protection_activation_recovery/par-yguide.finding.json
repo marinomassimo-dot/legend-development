@@ -1,0 +1,29 @@
+{
+  "id": "par-yguide",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "trajectory.md",
+  "line": 23,
+  "topics": [
+    "SST",
+    "CKB",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:par-vck",
+    "finding:par-yrev"
+  ],
+  "context": "WWOX state transitions · cycle 121 · public evidence only",
+  "endpoint": "Guide abundance sensitivity",
+  "finding": "SST kinase ratio 0.616 but Wwox RNA 1.046 with guide abundance added.",
+  "limits": "Post hoc, no confirmation of target loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.24",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "18518af367d595496d95d6765f80b1b035a24660",
+  "portfolio": "RP-082"
+}

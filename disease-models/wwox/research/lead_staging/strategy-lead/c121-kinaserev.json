@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Reduced cytosolic kinase capacity may be secondary to abnormal activity",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 121 · targeted evidence. PMID 20979657 Figure 1 and PMID 42039528 secondary contrast.",
+ "causal_statement": "Abnormal activity could change kinase availability after the primary network problem.",
+ "falsifier": "Weaken if neuronal protein and exchange differ before seizure exposure at matched development.",
+ "transfer_limit": "Astrocytic rat protein is a different endpoint from SST guide RNA.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/trajectory.md) · RP-082"
+ ]
+}

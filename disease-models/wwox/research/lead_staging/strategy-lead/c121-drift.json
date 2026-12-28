@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Reference drift could inflate an apparent deficit in late recovery",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 121 · targeted evidence. PMID 37358562 DANDI 000458 four recording subset.",
+ "causal_statement": "Familiarity or technical drift might reduce the reference even within wakefulness.",
+ "falsifier": "Check whether a local time-matched awake reference preserves the effect and its magnitude.",
+ "transfer_limit": "A separate counterbalanced session would be needed for causal attribution.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/trajectory.md) · RP-082"
+ ]
+}

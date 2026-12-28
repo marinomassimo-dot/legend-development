@@ -1,0 +1,28 @@
+{
+  "id": "par-yover",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "trajectory.md",
+  "line": 9,
+  "topics": [
+    "EEG",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-veeg",
+    "finding:par-ycv"
+  ],
+  "context": "WWOX state transitions · cycle 121 · public evidence only",
+  "endpoint": "Trial overlap",
+  "finding": "Four recordings retained 142 trial pairs with similar early power. Three retained a lower early time-locked response.",
+  "limits": "Conditioning on an outcome can change the population.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.24",
+  "evidence_sets": [
+    "pmid-37358562"
+  ],
+  "show_limits": true,
+  "pmid": "37358562",
+  "source_blob": "18518af367d595496d95d6765f80b1b035a24660",
+  "portfolio": "RP-082"
+}
