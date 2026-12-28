@@ -5862,3 +5862,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Direct WWOX comparison missing.
 - [Scientific comparison and replay](protection_activation_recovery/basket161.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-143 — Early suppression may underestimate late loss of inhibitory output
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 162 · targeted evidence. PMID 21940435 Fig 2. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c162-lparea.json`.
+- **Causal statement:** At lower initial suppression a longer time constant can produce more cumulative loss.
+- **Falsifying experiment / counter:** Test the sign of instantaneous and integrated effects at matched firing. Stable ordering across time would weaken this mechanism.
+- **Transfer limit to WWOX:** Group averages only.
+- [Scientific comparison and replay](protection_activation_recovery/lipid162.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-242 — Oxygen and rapid retrograde signalling could impose separate functional constraints
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 162 · targeted evidence. PMID 34352214 Figs 1 and 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c162-lpoxy.json`.
+- **Causal statement:** Interrupting downstream vasoconstriction might help recovery without removing seizure restraint.
+- **Falsifying experiment / counter:** If oxygen recovers without restoration of function at matched seizure burden, seek another downstream mediator.
+- **Transfer limit to WWOX:** No demonstration in WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/lipid162.md) · RP-082
+- **Not medical advice.**
