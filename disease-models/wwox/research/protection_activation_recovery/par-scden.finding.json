@@ -1,0 +1,28 @@
+{
+  "id": "par-scden",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "splicecheck.md",
+  "line": 7,
+  "topics": [
+    "CACNA1G",
+    "CACNA1I",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-rerna",
+    "finding:par-retrans"
+  ],
+  "context": "P17 public Wwox RNA and independent physiology. Gene and circuit effects remain distinct.",
+  "endpoint": "Transcript scope and incomplete coding ends",
+  "finding": "Dropping incomplete CDS annotations reduced the hippocampal gene ratio from 3.855 to 2.530 and cortical ratio from 1.526 to 1.466.",
+  "limits": "Annotation sensitivity. Translation and cell specificity are unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.12",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "24b603713c87a6d29b305f402889d5407602d180"
+}

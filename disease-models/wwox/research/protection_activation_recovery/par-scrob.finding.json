@@ -1,0 +1,26 @@
+{
+  "id": "par-scrob",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "splicecheck.md",
+  "line": 17,
+  "topics": [
+    "CACNA1G"
+  ],
+  "related": [
+    "finding:par-scsite",
+    "finding:par-rerna"
+  ],
+  "context": "P17 public Wwox RNA and independent physiology. Gene and circuit effects remain distinct.",
+  "endpoint": "Sensitivity to omissions and weights",
+  "finding": "After effective length weighting the two contrasts were plus 16.53 and minus 22.02 points.",
+  "limits": "Exploratory post hoc comparison with only two hippocampal controls. No formal region interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.12",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "24b603713c87a6d29b305f402889d5407602d180"
+}

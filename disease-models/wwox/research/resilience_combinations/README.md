@@ -682,3 +682,9 @@ Add ganaxolone (medicine) and tiagabine (medicine) on hold. The experimental int
 [Rebound timing, ATP sensitivity and the circuit that actually drives events](../protection_activation_recovery/rebound.md) · [Paired review](2026-12-28.11.json)
 
 Check whether energy recovery improves the commanded response or increases uncommanded rebound. No combination promotion from T-channel RNA.
+
+### Cycle 109 · 2026-12-28 05:07:21 UTC
+
+[A regional splice reversal, HCN timing and the cost of suppressing useful bursts](../protection_activation_recovery/splicecheck.md) · [Paired review](2026-12-28.12.json)
+
+Check conditional splice estimates against local junction evidence. Require more correctly timed responses before escalating a combination.

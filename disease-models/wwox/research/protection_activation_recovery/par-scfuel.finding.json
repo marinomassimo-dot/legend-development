@@ -1,0 +1,29 @@
+{
+  "id": "par-scfuel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "splicecheck.md",
+  "line": 33,
+  "topics": [
+    "SLC2A1",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:par-retest",
+    "finding:par-tocarbon"
+  ],
+  "context": "P17 public Wwox RNA and independent physiology. Gene and circuit effects remain distinct.",
+  "endpoint": "State-dependent spontaneous activity",
+  "finding": "After a glucose and ketone switch, inhibitory event frequency doubled from baseline in GLUT1-deficient cells and fell 54 percent in controls.",
+  "limits": "Both fuels changed. Spontaneous events do not prove correctly timed recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.12",
+  "evidence_sets": [
+    "pmid-36197967",
+    "pmid-7698281",
+    "pmid-18541342"
+  ],
+  "show_limits": true,
+  "pmid": "36197967",
+  "source_blob": "24b603713c87a6d29b305f402889d5407602d180"
+}

@@ -59,3 +59,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 107 · Ganaxolone and tiagabine across tonic current, seizures and regional exposure](isobole.md) · Add ganaxolone (medicine) and tiagabine (medicine) on hold. The experimental interaction is endpoint-specific and can reverse its functional sign across circuits.
 
 [Cycle 108 · Rebound timing, ATP sensitivity and the circuit that actually drives events](rebound.md) · Check whether energy recovery improves the commanded response or increases uncommanded rebound. No combination promotion from T-channel RNA.
+
+[Cycle 109 · A regional splice reversal, HCN timing and the cost of suppressing useful bursts](splicecheck.md) · Check conditional splice estimates against local junction evidence. Require more correctly timed responses before escalating a combination.
