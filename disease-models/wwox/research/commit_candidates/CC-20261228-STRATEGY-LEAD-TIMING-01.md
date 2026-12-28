@@ -1,0 +1,11 @@
+# CC-20261228-STRATEGY-LEAD-TIMING-01 · Separate cortical activation from functional recovery
+
+**Actor** Strategy Lead · **target_wm_version** next after WM_v8.4_2026-12-19, subject to batch inventory · **Change class** MINOR, evidence-boundary candidate. Pending adjudication. No current record modified by this proposal.
+
+**Scope.** The [comparison and replay](../protection_activation_recovery/arousal.md) connects RP-077, RP-079, RP-081 and RP-082. [Cycle 97](../protection_activation_recovery/ig1.md) distinguished recipient efficacy from interneuron recruitment. [Cycle 103](../protection_activation_recovery/held.md) withdrew a directional technical prediction on independent read positions within the same animals. Preserve this negative evidence. Selection of regional HCN4 was exploratory.
+
+**Proposed qualification for PAPER 031 and the network interpretation around CLAIM 028.** In the neuronal knockout, pyramidal voltage sag at a fixed current and input resistance both increased. These measures cannot assign the responsible channel, establish an ATP shortage or show that more activity improves timed performance. Compare voltage-matched current and the first correct repeated response separately. Check Table 1 and Fig. 6 of PMID 34634460 against the existing entry and FT-058. CORPUS P210 and PAPER 031 share this identifier and count once. Preserve all prior dispositions and avoid a duplicate paper. If already covered, retain the cross-link only.
+
+**Literature review candidates.** Registry lookup by PMID on 98743de9fc3a did not resolve 42996074, 42856211 or 31045576. Reconcile aliases, preprint status and later versions before adding entries to the literature tracking log or paper registry. The first two reports concern other epilepsies and different windows. The third is a channel model. All three are leads from targeted reading, with no new full-text credit. No efficacy or mechanism promotion requested.
+
+**Working model.** Leave direction of noradrenergic modulation and postictal behavioral gain open. A neural state that predicts termination and correct performance under matched vigilance would justify reconsideration. An isolated spectral change would not. The four controlled files require a separate batch with an authorized candidate inventory.

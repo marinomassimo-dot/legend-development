@@ -1,0 +1,29 @@
+{
+  "id": "par-oftime",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "arousal.md",
+  "line": 9,
+  "topics": [
+    "EEG",
+    "Arousal",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:par-ofbefore",
+    "finding:par-ofsign"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Resolution at offset",
+  "finding": "In 232 absences among 55 people, mean delta and gamma power rose by 1.15 and 1.34 dB in the post-event comparison.",
+  "limits": "Preprint. Event clustering, temporal smoothing and no paired behavioral improvement above baseline.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "pmid-42996074"
+  ],
+  "show_limits": true,
+  "pmid": "42996074",
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

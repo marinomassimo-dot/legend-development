@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does the transition precede the end of the discharge?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 110 · targeted passages and public reanalysis. Sharma preprint PMID 42996074 and pediatric MEG PMID 34759883. CHB-MIT 1.0.0 aggregate reanalysis.",
+ "causal_statement": "A state transition could help end a discharge or follow it. An early joint delta and gamma rise also appears at shifted control times.",
+ "falsifier": "Reject the predictive version if clean pre-offset measures fail to separate imminent termination from state- and duration-matched continuation with adequate precision. Score behavioral recovery separately.",
+ "transfer_limit": "The public EEG stress test does not identify WWOX or isolate absences. Power is sensitive to movement. No inference about awareness.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/arousal.md) · RP-082"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-ofalpha",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "arousal.md",
+  "line": 19,
+  "topics": [
+    "Noradrenaline",
+    "HCN2",
+    "CACNA1G"
+  ],
+  "related": [
+    "finding:par-schcn",
+    "finding:par-oflc",
+    "finding:par-ofsub"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Parallel adrenergic mechanisms",
+  "finding": "Alpha-dependent discrimination and beta-sensitive Ih provide competing routes to a change in timing.",
+  "limits": "Different preparations. Neither demonstration identifies HCN2-dependent recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "pmid-30559472",
+    "pmid-1712844"
+  ],
+  "show_limits": true,
+  "pmid": "30559472",
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

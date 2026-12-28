@@ -1,0 +1,13 @@
+montage	criterion	event_yes	control_yes	only_event	only_control	two_sided_exact
+full	both_up	13	10	8	5	0.581055
+full	both_up_early_only	1	0	1	0	1.0
+full	early_both_above_late	6	2	6	2	0.289062
+full	gamma_exceeds_high_band	2	6	1	5	0.21875
+full	delta_alone_positive_regardless_gamma	19	13	8	2	0.109375
+full	gamma_alone_positive_regardless_delta	15	10	9	4	0.266846
+central	both_up	11	7	8	4	0.387695
+central	both_up_early_only	1	0	1	0	1.0
+central	early_both_above_late	4	3	3	2	1.0
+central	gamma_exceeds_high_band	1	7	1	7	0.070312
+central	delta_alone_positive_regardless_gamma	17	13	8	4	0.387695
+central	gamma_alone_positive_regardless_delta	15	9	10	4	0.179565

@@ -1,0 +1,29 @@
+{
+  "id": "par-ofbefore",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "arousal.md",
+  "line": 11,
+  "topics": [
+    "EEG",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:par-oftime",
+    "finding:par-ofwhen"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Before versus after",
+  "finding": "Gamma network redistribution during termination and recovery of behavioral performance have distinct timing.",
+  "limits": "MEG connectivity differs from scalp power. Possible sample overlap across reports.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "pmid-34759883",
+    "pmid-20427649"
+  ],
+  "show_limits": true,
+  "pmid": "34759883",
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

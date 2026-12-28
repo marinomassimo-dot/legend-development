@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Regional HCN2 to HCN4 balance may reflect different processes in Wwox models",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 110 · targeted passages and public reanalysis. Public GSE158681, GSE158682, GSE158684, GSE215425 and GSE156243. Channel context PMID 31045576 and PMID 30877792.",
+ "causal_statement": "A regional shift in HCN4 contribution could alter the timing of the next response. The prefrontal P47T change largely reflects Hcn4 RNA. A cortical neuronal deletion comparison instead implicates Hcn2.",
+ "falsifier": "Drop the neuronal compensation account if the shift resolves after matching cell state or if altered transcript ratios leave channel contribution and response timing unchanged.",
+ "transfer_limit": "No relay tissue or isolated thalamic current in the reanalysis. Sparse Hcn4 nuclear counts. No mechanism for clinical motor preservation established.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/arousal.md) · RP-082"
+ ]
+}

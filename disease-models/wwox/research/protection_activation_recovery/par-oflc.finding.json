@@ -1,0 +1,28 @@
+{
+  "id": "par-oflc",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "arousal.md",
+  "line": 17,
+  "topics": [
+    "Noradrenaline",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-ofwhen",
+    "finding:par-ofalpha"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Local release versus brainstem activity",
+  "finding": "In Dravet mice, somatic locus coeruleus activity fell while dentate noradrenaline increased in separate seizure measurements.",
+  "limits": "Preprint. Ictal signals in another disease cannot determine postictal human responsiveness.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "pmid-42856211"
+  ],
+  "show_limits": true,
+  "pmid": "42856211",
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}
