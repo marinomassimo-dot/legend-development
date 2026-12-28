@@ -1,0 +1,28 @@
+{
+  "id": "par-fup",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel164.md",
+  "line": 11,
+  "topics": [
+    "Recovery",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-oxs"
+  ],
+  "context": "WWOX state transitions · cycle 164 · public evidence only",
+  "endpoint": "Oxygen withdrawal",
+  "finding": "Glucose and pyruvate substitution differ in recovery after oxygen deprivation.",
+  "limits": "Does not test pyruvate as add-on.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.67",
+  "evidence_sets": [
+    "pmid-19362122",
+    "pmid-10926637"
+  ],
+  "show_limits": true,
+  "pmid": "19362122",
+  "source_blob": "f1c6c15610dfa128d7631daeeb804aeb3dddddaa",
+  "portfolio": "RP-082"
+}

@@ -1012,3 +1012,9 @@ Prioritize time-resolved comparisons and preserve recurrent seizure restraint. N
 [Separate postictal oxygen from effective recovery](../protection_activation_recovery/oxygen163.md) · [Paired review](2026-12-28.66.json)
 
 Separate oxygen and fuel limitations. A ceiling on hypoxia reduction is not incremental recovery.
+
+### Cycle 164 · 2026-12-28 20:00:14 UTC
+
+[When oxygen falls, preserve the distinction between reserve and refill](../protection_activation_recovery/fuel164.md) · [Paired review](2026-12-28.67.json)
+
+Lower confidence in acute oxygen-independent rescue. Preserve a post-load comparison with glucose.
