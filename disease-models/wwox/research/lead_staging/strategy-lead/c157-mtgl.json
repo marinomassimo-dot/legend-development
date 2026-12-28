@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Neuron and glial responses to the same regulator may oppose each other",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 157 · targeted evidence. PMID 29500411 Figs 3, 4, 6 and PMID 18167356 Table 1.",
+ "causal_statement": "Rescuing neuronal uptake by lowering retention could reduce glial GLT-1 production.",
+ "falsifier": "If glial abundance and uptake are preserved under the same change then the putative trade-off weakens.",
+ "transfer_limit": "Different experimental backgrounds.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/matched157.md) · RP-082"
+ ]
+}

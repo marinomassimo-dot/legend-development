@@ -1,0 +1,27 @@
+{
+  "id": "par-mti",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "matched157.md",
+  "line": 27,
+  "topics": [
+    "GABA",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-shinh"
+  ],
+  "context": "WWOX state transitions · cycle 157 · public evidence only",
+  "endpoint": "Circuit specificity",
+  "finding": "Reported blocker sensitivity differs by genotype at one connection with no detected contrast at PV to D1.",
+  "limits": "Limited circuit and precision.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.60",
+  "evidence_sets": [
+    "pmid-37435808"
+  ],
+  "show_limits": true,
+  "pmid": "37435808",
+  "source_blob": "20ddfb4d3fdeda536568c54859a00798264d8ff7",
+  "portfolio": "RP-082"
+}

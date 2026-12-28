@@ -970,3 +970,9 @@ Reduce the expectation of an automatic increment from NAC in glial protection. K
 [Retention versus recycling at neuronal EAAT3](../protection_activation_recovery/shuttle156.md) · [Paired review](2026-12-28.59.json)
 
 Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA.
+
+### Cycle 157 · 2026-12-28 18:46:12 UTC
+
+[A higher trafficking ratio can mean different things](../protection_activation_recovery/matched157.md) · [Paired review](2026-12-28.60.json)
+
+Shift the mechanistic focus to surface cargo and opposing glial effects. No co-treatment benefit demonstrated.

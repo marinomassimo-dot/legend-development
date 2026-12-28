@@ -183,3 +183,7 @@ Cycle 155. Reduce the expectation of an automatic increment from NAC in glial pr
 ### [Cycle 156 · Retention versus recycling at neuronal EAAT3](../protection_activation_recovery/shuttle156.md)
 
 Cycle 156. Prioritize a contrast between substrate delivery and transporter localization over selecting another partner from regulator RNA. Contrast opposing retention and recycling signals across matched cell groups with ligand competition and glial effects.
+
+### [Cycle 157 · A higher trafficking ratio can mean different things](../protection_activation_recovery/matched157.md)
+
+Cycle 157. Shift the mechanistic focus to surface cargo and opposing glial effects. No co-treatment benefit demonstrated. Resolve recycling signal specificity and determine whether EAAT3 or calcium channel cargo better predicts inhibition.

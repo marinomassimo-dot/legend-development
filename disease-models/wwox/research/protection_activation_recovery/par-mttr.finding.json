@@ -1,0 +1,28 @@
+{
+  "id": "par-mttr",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "matched157.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "SLC1A1"
+  ],
+  "related": [
+    "finding:par-mtspec"
+  ],
+  "context": "WWOX state transitions · cycle 157 · public evidence only",
+  "endpoint": "Tissue denominator",
+  "finding": "Higher RAB11A to SLC1A1 appears in three series with different numerator and denominator patterns.",
+  "limits": "No human transfer of carrier loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.60",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "20ddfb4d3fdeda536568c54859a00798264d8ff7",
+  "portfolio": "RP-082"
+}
