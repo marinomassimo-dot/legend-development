@@ -5158,3 +5158,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External injury models differ from developmental loss.
 - [Scientific comparison and replay](protection_activation_recovery/animal.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-112 — Slc32a1 direction could follow subtype and transcript composition
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 130 · targeted evidence. Public guide screen and GSE158681 to GSE158684 contrasts. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c130-mixed.json`.
+- **Causal statement:** A lower tissue ratio may coexist with a preserved within-cell signal.
+- **Falsifying experiment / counter:** Challenge with different inhibitory markers and transcript classes.
+- **Transfer limit to WWOX:** Mixed tissue and sparse pooled nuclei.
+- [Scientific comparison and replay](protection_activation_recovery/vpack.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-209 — Increasing recruitment may uncover a terminal replenishment limit
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 130 · targeted evidence. PMID 29562170 and PMID 36073542 Table 3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c130-perfusion.json`.
+- **Causal statement:** Late inhibitory charge per fusion may decline despite reliable spike initiation.
+- **Falsifying experiment / counter:** Hold fusion and receptor sensitivity constant and test recovery of charge per event.
+- **Transfer limit to WWOX:** No demonstration in WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/vpack.md) · RP-082
+- **Not medical advice.**
