@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 170 · 2026-12-28 20:46:44 UTC
+
+[How much tonic inhibition changes depends on the baseline and the target cell](../../protection_activation_recovery/tonic170.md) · [Paired review](2026-12-28.73.json)
+
+A central drug signal does not establish a joint window with preserved timing and alertness.
+
 ### Cycle 169 · 2026-12-28 20:38:17 UTC
 
 [Extracellular glutamate removal could protect and suppress at different times](../../protection_activation_recovery/local169.md) · [Paired review](2026-12-28.72.json)

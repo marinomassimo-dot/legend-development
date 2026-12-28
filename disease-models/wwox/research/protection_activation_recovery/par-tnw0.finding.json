@@ -1,0 +1,28 @@
+{
+  "id": "par-tnw0",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic170.md",
+  "line": 15,
+  "topics": [
+    "GABA",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-tnr0",
+    "finding:par-gqw9"
+  ],
+  "context": "WWOX state transitions · cycle 170 · public evidence only",
+  "endpoint": "Receptor balance",
+  "finding": "Subfield composition may explain an apparent alpha5 versus delta receptor contrast.",
+  "limits": "No assembly or membrane data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.73",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "07dbecb0b9a79564e63738c8239cc4fbc33eda9c",
+  "portfolio": "RP-082"
+}

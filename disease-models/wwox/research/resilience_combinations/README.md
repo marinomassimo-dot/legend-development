@@ -1048,3 +1048,9 @@ Add a held complex III control. Improved replenishment of glycogen alone does no
 [Extracellular glutamate removal could protect and suppress at different times](../protection_activation_recovery/local169.md) · [Paired review](2026-12-28.72.json)
 
 Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests.
+
+### Cycle 170 · 2026-12-28 20:46:44 UTC
+
+[How much tonic inhibition changes depends on the baseline and the target cell](../protection_activation_recovery/tonic170.md) · [Paired review](2026-12-28.73.json)
+
+Keep the tonic pair on hold. Require temporal function and region-specific controls.

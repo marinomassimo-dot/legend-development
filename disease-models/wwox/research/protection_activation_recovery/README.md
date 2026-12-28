@@ -187,3 +187,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 168 · A replenished pool can coexist with poor synaptic recovery](carbon168.md) · Add a held complex III control. Improved replenishment of glycogen alone does not establish recovered function.
 
 [Cycle 169 · Extracellular glutamate removal could protect and suppress at different times](local169.md) · Hold a newly identified enzyme–substrate comparison. Functional preservation after washout and acute suppression require separate tests.
+
+[Cycle 170 · How much tonic inhibition changes depends on the baseline and the target cell](tonic170.md) · Keep the tonic pair on hold. Require temporal function and region-specific controls.

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Volume can alter inhibition independently of transporter reversal",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 170 · targeted evidence. PMID 43153515 Figs 2–5.",
+ "causal_statement": "Extracellular dilution could move tonic current without a transporter change.",
+ "falsifier": "Test current and measured local concentration while volume changes at fixed release.",
+ "transfer_limit": "Measurement and function in separate preparations.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/tonic170.md) · RP-082"
+ ]
+}

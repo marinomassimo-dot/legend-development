@@ -1,0 +1,27 @@
+{
+  "id": "par-tne0",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic170.md",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-gqv9"
+  ],
+  "context": "WWOX state transitions · cycle 170 · public evidence only",
+  "endpoint": "Osmotic challenge",
+  "finding": "An osmotic effect remains with transporters inhibited.",
+  "limits": "Different preparations for geometry and current.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.73",
+  "evidence_sets": [
+    "pmid-43153515"
+  ],
+  "show_limits": true,
+  "pmid": "43153515",
+  "source_blob": "07dbecb0b9a79564e63738c8239cc4fbc33eda9c",
+  "portfolio": "RP-082"
+}
