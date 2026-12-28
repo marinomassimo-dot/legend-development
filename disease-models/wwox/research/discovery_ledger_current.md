@@ -4872,3 +4872,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** A larger ratio alone cannot show increased work. No direct WWOX drug result.
 - [Scientific comparison and replay](protection_activation_recovery/sst.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-194 — Creatine loading might conflict with glutamine-derived inhibitory transmitter supply
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 117 · targeted evidence. PMID 1971006 abstract and PMID 17290782 abstract. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c117-creatine.json`.
+- **Causal statement:** The proposed buffer could reduce the available GABA increment when the partner supplies precursor.
+- **Falsifying experiment / counter:** Remove the concern for the tested exposure if new GABA and correctly timed inhibition are maintained after verified loading across matched substrate conditions.
+- **Transfer limit to WWOX:** High-concentration rat slice exposure. No clinical or WWOX effect inferred.
+- [Scientific comparison and replay](protection_activation_recovery/two_clock.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-195 — Initial membrane response and timed spiking could dissociate
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 117 · targeted evidence. PMID 28509666 Figures 4 and 5 source workbooks, PMID 36371511 Figure 4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c117-decouple.json`.
+- **Causal statement:** A maintained voltage response could coexist with impaired temporal selectivity.
+- **Falsifying experiment / counter:** Weaken this alternative if matched time windows show that sustained voltage predicts accurate late firing and rejection of non-targets within recorded cells.
+- **Transfer limit to WWOX:** Window summaries differ and cannot recover joint dynamics.
+- [Scientific comparison and replay](protection_activation_recovery/two_clock.md) · RP-082
+- **Not medical advice.**
