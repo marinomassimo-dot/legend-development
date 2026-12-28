@@ -5180,3 +5180,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No demonstration in WWOX.
 - [Scientific comparison and replay](protection_activation_recovery/vpack.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-113 — A relative receptor shift can outlast an unstable inhibitory transporter result
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 131 · targeted evidence. Public mouse screen PMID 42039528 with animal and guide sensitivities. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c131-receptor.json`.
+- **Causal statement:** A broad change of other receptor subunits can make Gria4 relatively prominent.
+- **Falsifying experiment / counter:** Compare with complete receptor sums at fixed support and functional cell-type recruitment.
+- **Transfer limit to WWOX:** One public study with uncertain target engagement.
+- [Scientific comparison and replay](protection_activation_recovery/gverify.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-210 — Pyruvate may affect the excitatory side of an inhibitory rescue comparison
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 131 · targeted evidence. PMID 20920794 Figure 3A. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c131-transport.json`.
+- **Causal statement:** Changing glutamate per fusion might imitate greater inhibitory efficacy.
+- **Falsifying experiment / counter:** Evaluate quantal content at fixed fusion counts independently of pH.
+- **Transfer limit to WWOX:** Reconstituted transporter observations have no verified WWOX exposure bridge.
+- [Scientific comparison and replay](protection_activation_recovery/gverify.md) · RP-082
+- **Not medical advice.**
