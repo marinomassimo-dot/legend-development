@@ -1,0 +1,31 @@
+{
+  "id": "pcx-reserve-activity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 40,
+  "topics": [
+    "PCX",
+    "ATP",
+    "Biotin"
+  ],
+  "related": [
+    "finding:pcx-reserve-biotin",
+    "finding:pcx-reserve-workload",
+    "finding:pcx-reserve-detection",
+    "finding:pcx-reserve-decision"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype.",
+  "endpoint": "Illustrative flux threshold",
+  "finding": "With full RNA to protein transfer the threshold for retained use is 40% or 76% across two definitions.",
+  "limits": "No occupancy or activity estimated.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "pmid36283412",
+    "pmid22123817"
+  ],
+  "show_limits": true
+}

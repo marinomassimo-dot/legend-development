@@ -1,0 +1,31 @@
+{
+  "id": "pcx-reserve-workload",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 26,
+  "topics": [
+    "ATP",
+    "PCX",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pcx-reserve-nuclei",
+    "finding:pcx-reserve-decision",
+    "finding:pcx-reserve-activity",
+    "finding:nadc3-reserve"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype. External workload counterexamples.",
+  "endpoint": "Energy reserve",
+  "finding": "ATP synthase transcripts rise but respiratory markers vary. Matrix ATP during work remains open.",
+  "limits": "Neither resting fly brain ATP nor slice cytosolic ATP resolves the question.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "pmc5816174",
+    "doifcag385"
+  ],
+  "show_limits": true
+}

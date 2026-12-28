@@ -1,0 +1,30 @@
+{
+  "id": "pcx-reserve-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 9,
+  "topics": [
+    "PCX",
+    "Astrocytes",
+    "MPC1"
+  ],
+  "related": [
+    "finding:pcx-reserve-detection",
+    "finding:pcx-reserve-biotin",
+    "finding:pcx-reserve-comparison",
+    "finding:pcx-reserve-workload",
+    "finding:nadc3-reserve"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype.",
+  "endpoint": "Astrocyte marker thresholds",
+  "finding": "Pcx ratio 2.49 in the original gate and 1.32 after relaxing exclusions. Mpc2 direction changes.",
+  "limits": "One pool per group, no cell-autonomous inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

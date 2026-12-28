@@ -1,0 +1,31 @@
+{
+  "id": "pcx-reserve-counter",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 36,
+  "topics": [
+    "SLC38A3",
+    "SLC1A3",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:pcx-reserve-handoff",
+    "finding:pcx-reserve-comparison",
+    "finding:pcx-reserve-decision",
+    "compound:l_glutamine"
+  ],
+  "context": "Separate glial systems, external evidence.",
+  "endpoint": "Production versus release",
+  "finding": "Test whether lower SNAT3 RNA limits release or higher glutamate uptake sustains transport.",
+  "limits": "Glial transfer and network benefit not measured in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "pmid15390112",
+    "pmid23418736",
+    "doi10.64898/2026.07.04.736458"
+  ],
+  "show_limits": true
+}

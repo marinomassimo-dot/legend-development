@@ -1,0 +1,30 @@
+{
+  "id": "pcx-reserve-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a782d198c37e3fc23915385c29db0cee03139127",
+  "line": 22,
+  "topics": [
+    "SLC5A6",
+    "Biotin"
+  ],
+  "related": [
+    "finding:pcx-reserve-biotin",
+    "finding:pcx-reserve-tissue",
+    "finding:pcx-reserve-decision",
+    "compound:d_biotin"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype. Mixed regional tissue.",
+  "endpoint": "Biotin entry",
+  "finding": "Slc5a6 coding RNA 0.41 in hippocampus and 0.57 in cortex. Vascular-enriched nuclear support is four vs ten UMIs.",
+  "limits": "Cell origin and net barrier flux unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}
