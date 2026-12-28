@@ -1,0 +1,28 @@
+{
+  "id": "par-ofsign",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "arousal.md",
+  "line": 58,
+  "topics": [
+    "EEG",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-oftime",
+    "finding:par-ofpower",
+    "finding:par-ofwhen"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Early delta and gamma co-increase",
+  "finding": "In the CHB-MIT stress test the joint sign occurred for 13 of 22 events and 10 earlier controls. Eight versus five discordant pairs.",
+  "limits": "No WWOX, behavioral or absence-specific inference. Time-shift controls are not state matched.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "chbmit-1-0-0"
+  ],
+  "show_limits": true,
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-ofsag",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "arousal.md",
+  "line": 46,
+  "topics": [
+    "WWOX",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-ofsub",
+    "finding:par-igbaylor",
+    "finding:par-ofpv"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Sag and current are different measurements",
+  "finding": "Pyramidal sag increased at matched injected current while resistance also rose. Compare matched voltage before assigning the current.",
+  "limits": "Mixed interneuron sample. No isolated channel measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

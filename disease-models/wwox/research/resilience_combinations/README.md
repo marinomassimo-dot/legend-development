@@ -688,3 +688,9 @@ Check whether energy recovery improves the commanded response or increases uncom
 [A regional splice reversal, HCN timing and the cost of suppressing useful bursts](../protection_activation_recovery/splicecheck.md) · [Paired review](2026-12-28.12.json)
 
 Check conditional splice estimates against local junction evidence. Require more correctly timed responses before escalating a combination.
+
+### Cycle 110 · 2026-12-28 09:59:28 UTC
+
+[Arousal at seizure offset, regional HCN composition and reliable inhibitory timing](../protection_activation_recovery/arousal.md) · [Paired review](2026-12-28.13.json)
+
+Maintain both rankings. Separate discharge offset from usable behavior, and regional HCN balance from a uniform channel loss.

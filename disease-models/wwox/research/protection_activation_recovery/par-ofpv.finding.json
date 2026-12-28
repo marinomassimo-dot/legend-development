@@ -1,0 +1,31 @@
+{
+  "id": "par-ofpv",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "arousal.md",
+  "line": 48,
+  "topics": [
+    "PVALB",
+    "ATP",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ofsag",
+    "finding:par-igrecv",
+    "finding:par-ofgal"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "From recruited spikes to effective inhibition",
+  "finding": "A metabolic partner must improve late inhibition and correctly timed output at comparable recruited work.",
+  "limits": "Baylor molecule undisclosed. Transfer from other preparations is conditional.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "pmid-32653807",
+    "pmid-21905124"
+  ],
+  "show_limits": true,
+  "pmid": "32653807",
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

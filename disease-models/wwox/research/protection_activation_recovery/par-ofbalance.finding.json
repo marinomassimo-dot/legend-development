@@ -1,0 +1,32 @@
+{
+  "id": "par-ofbalance",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "arousal.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "HCN2",
+    "HCN4"
+  ],
+  "related": [
+    "finding:par-ofref",
+    "finding:par-ofregion",
+    "finding:par-ofcell"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Decompose the channel ratio",
+  "finding": "Prefrontal P47T Hcn2/Hcn4 fold 0.314 with Hcn2 0.981 and Hcn4 3.125. Neuronal deletion cortex shows a different decomposition.",
+  "limits": "Bulk tissue. Exploratory and development-sensitive.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "gse215425",
+    "gse156243",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

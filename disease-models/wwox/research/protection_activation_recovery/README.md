@@ -61,3 +61,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 108 · Rebound timing, ATP sensitivity and the circuit that actually drives events](rebound.md) · Check whether energy recovery improves the commanded response or increases uncommanded rebound. No combination promotion from T-channel RNA.
 
 [Cycle 109 · A regional splice reversal, HCN timing and the cost of suppressing useful bursts](splicecheck.md) · Check conditional splice estimates against local junction evidence. Require more correctly timed responses before escalating a combination.
+
+[Cycle 110 · Arousal at seizure offset, regional HCN composition and reliable inhibitory timing](arousal.md) · Maintain both rankings. Separate discharge offset from usable behavior, and regional HCN balance from a uniform channel loss.

@@ -1,0 +1,28 @@
+{
+  "id": "par-ofregion",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "arousal.md",
+  "line": 40,
+  "topics": [
+    "HCN4",
+    "HCN2",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-ofbalance",
+    "finding:par-delmotor"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Regional exception",
+  "finding": "Across seven common tags the cerebellum versus forebrain Hcn2/Hcn4 contrast was 3.324, largely driven by Hcn4.",
+  "limits": "One mutant male. Unconfirmed animal linkage. No motor attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}

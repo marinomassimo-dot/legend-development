@@ -1,0 +1,31 @@
+{
+  "id": "par-ofref",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "arousal.md",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "HCN2",
+    "HCN1"
+  ],
+  "related": [
+    "finding:par-ofbalance",
+    "finding:par-scdeci"
+  ],
+  "context": "Public cross-model analysis. Separate absence epilepsy, other refractory seizures, Wwox RNA and experimental circuit physiology.",
+  "endpoint": "Uniform reduction challenged",
+  "finding": "P47T Hcn2/Hcn1 differed across regions with folds of 0.715 in parietal cortex and 1.301 in cerebellum.",
+  "limits": "Organoid direction depends on reference. Not a thalamic measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.13",
+  "evidence_sets": [
+    "gse215425",
+    "gse156243",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "5e9a9f26ad439fb5b71c3a0a02cfdd63071c1260",
+  "portfolio": "RP-082"
+}
