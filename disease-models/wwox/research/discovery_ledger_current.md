@@ -5884,3 +5884,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No demonstration in WWOX.
 - [Scientific comparison and replay](protection_activation_recovery/lipid162.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-144 — Local oxygen availability could constrain recovery beyond substrate supply
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 163 · targeted evidence. PMID 28093477 and PMID 43193831. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c163-oxfu.json`.
+- **Causal statement:** Oxidative demand could exceed delivery after activity even with adequate substrate.
+- **Falsifying experiment / counter:** If response recovers equally at low and restored oxygen under matched work, lower this explanation.
+- **Transfer limit to WWOX:** Outside WWOX.
+- [Scientific comparison and replay](protection_activation_recovery/oxygen163.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-243 — Performance may remain impaired after tissue oxygen normalizes
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 163 · targeted evidence. PMID 37726428 Figs 2–5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c163-oxhold.json`.
+- **Causal statement:** Prior hypoxia could impair later plasticity, dissociating baseline transmission and learning.
+- **Falsifying experiment / counter:** Compare delayed potentiation at equivalent current oxygen and seizure burden.
+- **Transfer limit to WWOX:** Interventions also affect neurons directly.
+- [Scientific comparison and replay](protection_activation_recovery/oxygen163.md) · RP-082
+- **Not medical advice.**
