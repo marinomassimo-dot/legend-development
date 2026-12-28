@@ -1,0 +1,29 @@
+{
+  "id": "nadc3-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 39,
+  "topics": [
+    "SLC13A3",
+    "ASPA",
+    "NAT8L"
+  ],
+  "related": [
+    "finding:nadc3-balance",
+    "finding:nadc3-decision",
+    "finding:gsh-membrane-cross"
+  ],
+  "context": "Whole week 15 organoids and older P47T hippocampus.",
+  "endpoint": "Cross-model check",
+  "finding": "SLC13A3 ratios 0.990 and 1.805, respectively. Neither repeats the large juvenile cortical drop.",
+  "limits": "Organoid ASPA below one mean CPM. Age, region and allele differ.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "nadc3-sensitivity",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 35,
+  "topics": [
+    "ASPA",
+    "NAT8L",
+    "NAA"
+  ],
+  "related": [
+    "finding:nadc3-balance",
+    "finding:nadc3-protection",
+    "finding:nadc3-decision"
+  ],
+  "context": "P17 mouse neuronal Wwox deletion, cortex and hippocampus. Conditional single-pool illustration.",
+  "endpoint": "Clearance assumption",
+  "finding": "RNA-scaled pool rises only above an assumed ASPA share of 0.752 in cortex and 0.698 in hippocampus.",
+  "limits": "Neither share nor coupling of RNA to clearance is known. No prediction of actual concentration.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

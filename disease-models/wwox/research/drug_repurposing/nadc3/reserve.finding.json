@@ -1,0 +1,31 @@
+{
+  "id": "nadc3-reserve",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 37,
+  "topics": [
+    "SLC13A3",
+    "PCX",
+    "ATP1A2",
+    "MPC1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nadc3-pyruvate",
+    "finding:nadc3-odd",
+    "finding:nadc3-decision",
+    "finding:gsh-membrane-pools"
+  ],
+  "context": "P17 hippocampus, one pool per genotype.",
+  "endpoint": "Carbon and sodium alternatives",
+  "finding": "Matched astrocyte-enriched Pcx ratio 2.489 and Atp1a2 ratio 0.623. Mpc1 changes sign excluding Ttr detection.",
+  "limits": "Nuclei are subsamples. No cortical cell match, metabolic flux or pump activity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

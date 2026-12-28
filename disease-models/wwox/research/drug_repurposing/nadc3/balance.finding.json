@@ -1,0 +1,33 @@
+{
+  "id": "nadc3-balance",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "56c27e37f95e3831c345c7e42d2d8067f8b9585b",
+  "line": 15,
+  "topics": [
+    "SLC13A3",
+    "NAT8L",
+    "ASPA",
+    "NAA"
+  ],
+  "related": [
+    "finding:nadc3-composition",
+    "finding:nadc3-sensitivity",
+    "finding:nadc3-oligo",
+    "finding:nadc3-decision",
+    "finding:gsh-membrane-cortex",
+    "finding:gsh-membrane-regions"
+  ],
+  "context": "P17 mouse neuronal Wwox deletion, cortex and hippocampus.",
+  "endpoint": "NAA pathway coding RNA",
+  "finding": "Both production and disposal transcripts fall. Mean within-library Nat8l/Aspa rises 1.36-fold in cortex and 3.05-fold in hippocampus.",
+  "limits": "RNA is not a flux ratio. No metabolite measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}
