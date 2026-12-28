@@ -1,0 +1,34 @@
+{
+  "id": "ggc-reserve-carrier",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "d661e5a7c685a808497da3c25e5a09872921289e",
+  "line": 33,
+  "topics": [
+    "SLC25A39",
+    "Mitochondria",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:ggc-reserve-turnover",
+    "finding:ggc-reserve-development",
+    "finding:ggc-reserve-direct",
+    "finding:ggc-reserve-decision"
+  ],
+  "context": "Bulk juvenile brain and human organoids with external protein data.",
+  "endpoint": "Mitochondrial GSH access",
+  "finding": "Slc25a39 RNA is lower in juvenile hippocampus and cortex. Adult P47T gives the opposite sign.",
+  "limits": "GSH depletion can stabilize the carrier. Neither reduced GSH transport nor peptide entry was measured in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-28.1",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse215425-p47t-regions",
+    "pmc10981497",
+    "pmc11170550"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,7 @@
+group	reduced_GC_nmol_mg	GSH_nmol_mg	dimer_pmol_mg	GC_to_GSH_pct	only_GC_one_pass_H2O2_nmol_mg	GSH_one_pass_H2O2_nmol_mg
+HEK_control	0.32	23.5		1.3617021	0.16	11.75
+HEK_siGSS	0.37	13.3		2.7819549	0.185	6.65
+HEK_siGSS_mitoGCL	0.41	13.9		2.9496403	0.205	6.95
+mouse_brain	0.26	24.2	1.46	1.0743802	0.13	12.1
+mouse_liver	0.41	63.9	10.63	0.6416275	0.205	31.95
+mouse_kidney	1.66	20.7	1.14	8.0193237	0.83	10.35
