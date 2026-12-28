@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Order-dependent chemical availability may alter an apparent redox interaction",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 150 · targeted evidence. PMID 26269198 Figure 5 and PMID 37584212 Figure 4.",
+ "causal_statement": "Reversible thiol binding could change available sulforaphane at fixed nominal concentration.",
+ "falsifier": "Compare exposure-matched orders and recovered conjugates. An order effect at matched active exposure would redirect toward induction.",
+ "transfer_limit": "Macrophage and plasma precedents.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/identity150.md) · RP-082"
+ ]
+}

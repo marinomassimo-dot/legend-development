@@ -1,0 +1,27 @@
+{
+  "id": "par-idbase",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity150.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-rdsplit"
+  ],
+  "context": "WWOX state transitions · cycle 150 · public evidence only",
+  "endpoint": "Confidence filter",
+  "finding": "High annotation confidence retains the original Gsr contrast.",
+  "limits": "Same biological samples.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.53",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "ab1fee20d17696eebbae1f5aef0468b2adf5978b",
+  "portfolio": "RP-082"
+}
