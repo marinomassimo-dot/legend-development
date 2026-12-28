@@ -95,3 +95,7 @@ Cycle 133. Require source and destination specificity. Restrict conclusions from
 ### [Cycle 134 · Separate extracellular support from the response of the receiving cell](../protection_activation_recovery/neighbor.md)
 
 Cycle 134. Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery. Test Nptx2 timing, chloride recovery and transcript transfer using a distinct genetic model.
+
+### [Cycle 135 · A shared activity contrast and a conditional chloride signal across models](../protection_activation_recovery/pairtime.md)
+
+Cycle 135. Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation. Resolve P17 cell composition and kinetics of extracellular persistence separately from gene-level induction.

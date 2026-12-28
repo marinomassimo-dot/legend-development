@@ -115,3 +115,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 133 · Do neighboring cells and pathway identity matter more than a receptor ratio?](families.md) · Require source and destination specificity. Restrict conclusions from relative AMPA abundance.
 
 [Cycle 134 · Separate extracellular support from the response of the receiving cell](neighbor.md) · Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery.
+
+[Cycle 135 · A shared activity contrast and a conditional chloride signal across models](pairtime.md) · Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation.

@@ -1,0 +1,28 @@
+{
+  "id": "par-ptden",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pairtime.md",
+  "line": 36,
+  "topics": [
+    "SLC12A5",
+    "SYN1"
+  ],
+  "related": [
+    "finding:par-nbcl",
+    "finding:par-pttime"
+  ],
+  "context": "WWOX state transitions · cycle 135 · public evidence only",
+  "endpoint": "Reference sensitivity",
+  "finding": "After kainate the relative direction can reverse with a different neuronal reference.",
+  "limits": "No activity inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.38",
+  "evidence_sets": [
+    "gse215425",
+    "gse319769"
+  ],
+  "show_limits": true,
+  "source_blob": "e481de1d8f8ce883979d5d1b377121e5a9a740da",
+  "portfolio": "RP-082"
+}

@@ -838,3 +838,9 @@ Require source and destination specificity. Restrict conclusions from relative A
 [Separate extracellular support from the response of the receiving cell](../protection_activation_recovery/neighbor.md) · [Paired review](2026-12-28.37.json)
 
 Separate synaptic deposition from transcription and identify the GABA recipient before interpreting recovery.
+
+### Cycle 135 · 2026-12-28 15:36:02 UTC
+
+[A shared activity contrast and a conditional chloride signal across models](../protection_activation_recovery/pairtime.md) · [Paired review](2026-12-28.38.json)
+
+Retain the P47T contrast as a history-sensitive observation. Reduce its specificity for motor preservation.
