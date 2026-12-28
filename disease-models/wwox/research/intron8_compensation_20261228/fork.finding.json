@@ -1,0 +1,29 @@
+{
+  "id": "h-rs-03-fork",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 43,
+  "topics": [
+    "H-RS-03",
+    "NAC",
+    "Nucleosides",
+    "Replication stress"
+  ],
+  "related": [
+    "finding:h-rs-03-nac",
+    "finding:h-rs-03-local"
+  ],
+  "context": "Non-neural cellular stress models, Figure 1h and Results describing supplementary Figure 1n.",
+  "endpoint": "Replication fork speed under different stressors.",
+  "finding": "NAC countered oxidative slowing but had little effect when nucleotide depletion dominated. Nucleosides partly restored speed in that setting and failed to restore speed after peroxide exposure.",
+  "limits": "Stressors and genetic backgrounds differ from neural WWOX loss. Speed and symmetry can dissociate. Neither establishes daughter-genome integrity.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-36997515"
+  ],
+  "show_limits": true,
+  "pmid": "36997515",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

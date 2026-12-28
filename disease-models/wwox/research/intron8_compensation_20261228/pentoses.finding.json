@@ -1,0 +1,31 @@
+{
+  "id": "h-rs-03-pentoses",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "line": 67,
+  "topics": [
+    "H-RS-03",
+    "WWOX",
+    "GSE156243",
+    "Replication stress",
+    "TKT"
+  ],
+  "related": [
+    "finding:h-rs-03-rna",
+    "finding:h-rs-03-internal",
+    "finding:h-rs-03-fork"
+  ],
+  "context": "[GSE156243](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243), WiBR3 week 15 bulk organoids, four KO and two WT libraries after exclusion of two WT samples.",
+  "endpoint": "KO to WT geometric mean ratios of transketolase RNA.",
+  "finding": "TKT was 0.781 by library total and 0.741 relative to cycling markers. The ratio rose to 1.096 relative to synaptic markers.",
+  "limits": "Same samples as the intronic RNA checks. Cell composition can shift ratios. Bulk RNA cannot demonstrate reduced pentose flux, nucleotide shortage or ribose benefit.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

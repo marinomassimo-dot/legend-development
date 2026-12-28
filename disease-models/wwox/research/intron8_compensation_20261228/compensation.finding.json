@@ -1,0 +1,46 @@
+{
+  "id": "h-rs-03-compensation",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 91,
+  "topics": [
+    "H-RS-03",
+    "WWOX",
+    "FRA16D",
+    "Neural progenitors",
+    "Replication stress",
+    "NAC",
+    "Nucleosides"
+  ],
+  "related": [
+    "finding:h-rs-03-local",
+    "finding:h-rs-03-cycling",
+    "finding:h-rs-03-fragility",
+    "finding:h-rs-03-fork",
+    "finding:h-rs-03-nac",
+    "finding:h-rs-03-nucleosides",
+    "finding:h-rs-03-ascorbate",
+    "finding:h-rs-03-ribose",
+    "finding:h-rs-03-pentoses"
+  ],
+  "context": "Prospective interpretation across distinct public model systems. No combined efficacy dataset.",
+  "endpoint": "Can a protein-null progenitor keep dividing and yield functional neurons while local lesions decrease?",
+  "finding": "If oxidative slowing or nucleotide shortage contributes to intron 8 lesions, NAC and nucleosides could separate those mechanisms in a protein-null background.",
+  "limits": "No direct rescue demonstrated. Reject apparent protection accompanied by arrest, selection, senescence, failed segregation, altered cell fate or loss of evoked function.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "steinberg-organoids-34268881",
+    "gse156243-week15-cerebral-organoids",
+    "pmid-20413351",
+    "pmid-37897534",
+    "pmid-36997515",
+    "pmid-32413278",
+    "pmid-28943252",
+    "pmid-42551423"
+  ],
+  "show_limits": true,
+  "pmid": "36997515",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

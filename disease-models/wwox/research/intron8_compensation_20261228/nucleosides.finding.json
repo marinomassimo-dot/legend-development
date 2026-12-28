@@ -1,0 +1,28 @@
+{
+  "id": "h-rs-03-nucleosides",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 51,
+  "topics": [
+    "H-RS-03",
+    "Nucleosides",
+    "Replication stress"
+  ],
+  "related": [
+    "finding:h-rs-03-fork",
+    "finding:h-rs-03-cycling"
+  ],
+  "context": "Human pluripotent cells, Figures 3 and 4. Adenosine, guanosine, cytidine, uridine and thymidine.",
+  "endpoint": "Neutral comet signal, mitotic errors and mitotic entry after plating.",
+  "finding": "With added nucleosides, neutral comet damage and mitotic errors decreased. In MIFF1, 79% versus 68% of attached cells entered mitosis.",
+  "limits": "Attachment conditions the denominator. No WWOX-null, intron-specific or cortical fate test. Mixtures vary between studies.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-32413278"
+  ],
+  "show_limits": true,
+  "pmid": "32413278",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

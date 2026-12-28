@@ -1,0 +1,31 @@
+{
+  "id": "h-rs-03-fragility",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 27,
+  "topics": [
+    "H-RS-03",
+    "FRA16D",
+    "Replication stress",
+    "Betulinic acid",
+    "Camptothecin"
+  ],
+  "related": [
+    "finding:h-rs-03-probe",
+    "finding:fra16d-mus81",
+    "finding:h-rs-03-local"
+  ],
+  "context": "UML-49 lymphoblastoid cells under aphidicolin stress, Figures 1B, 3A–B, 6 and 7.",
+  "endpoint": "Chromosome gaps and breaks at common fragile sites.",
+  "finding": "Betulinic acid reduced cytogenetic breakage at FRA16D. The authors report a three- to fourfold reduction across FRA3B and FRA16D. Camptothecin reduced FRA16D expression sixfold by G-banding.",
+  "limits": "No neural or WWOX-null comparison. The spontaneous FRA16D contrast under ATR depletion was unresolved. Fewer visible gaps do not establish complete replication or intact daughter genomes.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-20413351"
+  ],
+  "show_limits": true,
+  "pmid": "20413351",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

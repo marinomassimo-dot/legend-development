@@ -1,0 +1,28 @@
+{
+  "id": "h-rs-03-h9",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "line": 75,
+  "topics": [
+    "H-RS-03",
+    "Neural progenitors",
+    "WWOX",
+    "TKT"
+  ],
+  "related": [
+    "finding:h-rs-03-pentoses"
+  ],
+  "context": "[GSE126075](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126075), H9 neural stem cells with WWOX silencing versus native expression, one CAGE column per condition.",
+  "endpoint": "Initiation signal of pentose pathway genes in progenitors.",
+  "finding": "TKT was 0.832 relative to control, but TALDO1 and RPE rose to 2.266 and 1.432. TKT relative to progenitor markers was 1.996.",
+  "limits": "No replicated estimate. WWOX initiation signal was 1.154, which does not establish protein loss. This contrast cannot confirm a common metabolic deficit.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "gse126075-hnpc-shwwox-cage"
+  ],
+  "show_limits": true,
+  "pmid": "31543760",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

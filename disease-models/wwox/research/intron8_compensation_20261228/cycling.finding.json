@@ -1,0 +1,30 @@
+{
+  "id": "h-rs-03-cycling",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 11,
+  "topics": [
+    "H-RS-03",
+    "WWOX",
+    "Neural progenitors",
+    "DNA repair"
+  ],
+  "related": [
+    "finding:h-rs-03-rescue",
+    "finding:h-rs-03-local",
+    "finding:repair-foci"
+  ],
+  "context": "Week 10 human cerebral organoids, EV2D and EV2F. Recalculation of published group averages following the LEGEND SCI_CODEX comparison.",
+  "endpoint": "Can an increase in the cycling fraction alone explain more double-positive signal?",
+  "finding": "Ki67 relative to SOX2 falls from 51.83% to 27.09% while Ki67 with gamma-H2AX relative to SOX2 rises from 11.9% to 18.6%. The ratio of fold changes is 2.99.",
+  "limits": "Separate stains and potentially different cell populations. This ratio cannot estimate lesions per division, localize damage or establish drug response.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "steinberg-organoids-34268881"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}

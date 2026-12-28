@@ -1,0 +1,29 @@
+{
+  "id": "h-rs-03-probe",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "line": 19,
+  "topics": [
+    "H-RS-03",
+    "FRA16D",
+    "WWOX"
+  ],
+  "related": [
+    "finding:h-rs-03-local",
+    "finding:fra16d-region"
+  ],
+  "context": "The FRA16D fluorescence probe in Methods was RP11-264L1. The original drug study did not compare WWOX genotypes.",
+  "endpoint": "Does the assembled part of the probe overlap the mouse-syntenic interval?",
+  "finding": "The 124,688 bp assembled portion lies in intron 8. Its right boundary is 398,921 bp before the human window corresponding to the mouse region.",
+  "limits": "Positions describe reference intervals. Adjacent breaks were scored too. Neither the probe nor the interval identifies a specific damaged base.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-28",
+  "evidence_sets": [
+    "pmid-20413351",
+    "hg38-agp-ac046158"
+  ],
+  "show_limits": true,
+  "pmid": "20413351",
+  "source_blob": "a2f9d2097289c60fd5bf33734d13464c7c0e3078"
+}
