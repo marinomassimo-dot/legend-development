@@ -1,0 +1,27 @@
+{
+  "id": "par-iqx",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "iqend.md",
+  "line": 17,
+  "topics": [
+    "IQSEC2",
+    "ATP2B3"
+  ],
+  "related": [
+    "finding:par-iqshare",
+    "finding:par-pmnear"
+  ],
+  "context": "WWOX mouse exon paths, IQSEC2 products and recruitment of inhibitory responses.",
+  "endpoint": "X-linked background",
+  "finding": "Among 26 other eligible X-linked genes none had median decreases of 20 points in both regions.",
+  "limits": "Post hoc selection. Sex effects at particular genes remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.02",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "4f79365f7cb3fe8ecf48b21f82a9e7279f9e149c"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-iqtail",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "iqend.md",
+  "line": 19,
+  "topics": [
+    "IQSEC2",
+    "ATP2B3",
+    "HOMER1",
+    "DLG4"
+  ],
+  "related": [
+    "finding:par-pmwt",
+    "finding:par-iqend"
+  ],
+  "context": "WWOX mouse exon paths, IQSEC2 products and recruitment of inhibitory responses.",
+  "endpoint": "Opposite terminal changes",
+  "finding": "Altered targeting of a receptor regulator could coexist with redistribution of a calcium pump.",
+  "limits": "No shared binding site or compensatory competition established. Require resolved proteins and localization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.02",
+  "evidence_sets": [
+    "pmid-27009485",
+    "pmid-16554037"
+  ],
+  "show_limits": true,
+  "pmid": "27009485",
+  "source_blob": "4f79365f7cb3fe8ecf48b21f82a9e7279f9e149c"
+}

@@ -1,0 +1,5 @@
+group	min_tpm	genes	ctx_median	hip_median	both_negative	both_minus20
+X	1	26	0.001291	0.0156727	6	0
+X	10	8	0.0435641	0.0137533	2	0
+autosomes	1	719	-0.0036838	-0.0073709	241	5
+autosomes	10	248	-0.0077515	-0.0077465	99	0

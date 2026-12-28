@@ -1,0 +1,29 @@
+{
+  "id": "par-iqrank",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "iqend.md",
+  "line": 33,
+  "topics": [
+    "GRIA2",
+    "AIFM2",
+    "IQSEC2"
+  ],
+  "related": [
+    "finding:par-iqpmp",
+    "finding:par-iqgain"
+  ],
+  "context": "WWOX mouse exon paths, IQSEC2 products and recruitment of inhibitory responses.",
+  "endpoint": "Combined benefit requires timely output",
+  "finding": "A lower lipid injury signal at the cost of recruitment would fail the functional comparison.",
+  "limits": "No co-treatment demonstration and no second independent weight for the same rat study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.02",
+  "evidence_sets": [
+    "pmid-32901915",
+    "pmid-31978606"
+  ],
+  "show_limits": true,
+  "pmid": "32901915",
+  "source_blob": "4f79365f7cb3fe8ecf48b21f82a9e7279f9e149c"
+}

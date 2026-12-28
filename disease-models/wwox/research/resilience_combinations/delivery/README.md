@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 99 · 2026-12-28 00:50:57 UTC
+
+[IQSEC2 transcript ends and excitation of inhibitory neurons](../../protection_activation_recovery/iqend.md) · [Paired review](2026-12-28.02.json)
+
+The perampanel plus ubiquinol mechanism weakens within the held group. Nominal concentrations in rat tissue do not establish free synaptic exposure. Other tiers unchanged.
+
 ### Cycle 98 · 2026-12-28 00:16:24 UTC
 
 [Calcium clearance and the timing of inhibition](../../protection_activation_recovery/pump.md) · [Paired review](2026-12-28.json)

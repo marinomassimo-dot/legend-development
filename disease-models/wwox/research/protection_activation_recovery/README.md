@@ -39,3 +39,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 **Trace.** Atlas 091d9809e, topic Baylor and finding coupling-circuit directed the review to AES 1.019. The vigilance search led to a [prior review](../drug_repurposing/continuous_compounds/amantadine/exposure_and_vigilance_20261126.md) on state composition. We retained its denominator caution and separated entry, time awake and correct responses. The comparison above uses public conference summaries, abstracts, selected published results and the prior Kim dossier. No new complete paper read, individual observations, clinical inference or intervention.
 
 [Cycle 98 · Calcium clearance and the timing of inhibition](pump.md) · Test local fuel and surface pumps separately. The Atp2b3 cassette merits confirmation. The delivery comparison remains conditional.
+
+[Cycle 99 · IQSEC2 transcript ends and excitation of inhibitory neurons](iqend.md) · The coding paths suggest different protein tails. A specific splice mechanism is unresolved. The demand-reduction rationale for perampanel plus ubiquinol weakens while the combination remains held.
