@@ -157,3 +157,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 153 · Selection can mimic marker enrichment while leaving an RNA question open](sel153.md) · Discount fast-marker enrichment. Use NAC as an active comparator and check overlap at neuronal cysteine uptake.
 
 [Cycle 154 · Separate an uptake bypass from an enzyme bottleneck](reroute154.md) · Support a narrow uptake bypass by NAC. Require incremental synthesis and control of tonic currents before prioritizing the second ingredient.
+
+[Cycle 155 · Does glial induction add to precursor rescue?](clean155.md) · Reduce the expectation of an automatic increment from NAC in glial protection. Keep factorial value high.

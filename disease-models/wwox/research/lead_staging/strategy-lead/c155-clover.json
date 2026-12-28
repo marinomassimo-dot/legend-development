@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Astrocyte support could overlap direct precursor rescue",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 155 · targeted evidence. PMID 20855618 Fig 2C and PMID 34638900 Fig 2.",
+ "causal_statement": "At matched neuronal GSH the glial contribution may cease to add to NAC.",
+ "falsifier": "An independent late gain at matched precursor and product would retain another glial route.",
+ "transfer_limit": "Different injury models.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/clean155.md) · RP-082"
+ ]
+}

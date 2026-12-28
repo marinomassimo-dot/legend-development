@@ -1,0 +1,28 @@
+{
+  "id": "par-clx",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "clean155.md",
+  "line": 19,
+  "topics": [
+    "NAC",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:par-rrnmda"
+  ],
+  "context": "WWOX state transitions · cycle 155 · public evidence only",
+  "endpoint": "Challenge dependence",
+  "finding": "xCT can contribute to sensitization in one challenge.",
+  "limits": "Formal interaction and transfer remain open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.58",
+  "evidence_sets": [
+    "pmid-21490221",
+    "pmid-37116249"
+  ],
+  "show_limits": true,
+  "pmid": "21490221",
+  "source_blob": "246e1ed549e12be155aa84d98df27509b526e1cd",
+  "portfolio": "RP-082"
+}
