@@ -4938,3 +4938,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Awake shunting and epileptic afterdischarges are distinct conditions.
 - [Scientific comparison and replay](protection_activation_recovery/supply.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-199 — Creatine kinase could constrain effective inhibition in a specific receiving cell
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 120 · targeted evidence. PMID 16336223 abstract and PMID 42039528 post hoc marker contrast. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c120-cklocal.json`.
+- **Causal statement:** Local energy exchange may influence restoration of GABA driving force separately from total ATP.
+- **Falsifying experiment / counter:** Weaken if CK disruption leaves native chloride recovery and effective inhibition unchanged at matched activity.
+- **Transfer limit to WWOX:** Cell-type localization and transfer to WWOX remain open.
+- [Scientific comparison and replay](protection_activation_recovery/evoked.md) · RP-082
+- **Not medical advice.**
+
+### DL-BIO-102 — Persistence may change disproportionately to early recruitment in an electrical state comparison
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 120 · targeted evidence. PMID 37358562 DANDI 000458 six aggregate comparisons. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c120-evoked.json`.
+- **Causal statement:** The late component may depend on recurrent activity even after the initial response is held fixed.
+- **Falsifying experiment / counter:** Downgrade if multiple input levels explain the apparent state difference through the initial signal alone.
+- **Transfer limit to WWOX:** Electrical mouse stimulation, anesthetic state and a selected recording subset.
+- [Scientific comparison and replay](protection_activation_recovery/evoked.md) · RP-082
+- **Not medical advice.**
