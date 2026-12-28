@@ -1,0 +1,28 @@
+{
+  "id": "par-dmv",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared166.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-shs",
+    "finding:par-dmn"
+  ],
+  "context": "WWOX state transitions · cycle 166 · public evidence only",
+  "endpoint": "Support dependence",
+  "finding": "The Pvalb LDH ratio changes on common animal support.",
+  "limits": "Sparse profiles.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.69",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "a932a26b049e7638c87d3fee562862715a4106fe",
+  "portfolio": "RP-082"
+}

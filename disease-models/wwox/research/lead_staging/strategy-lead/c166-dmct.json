@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Multiple constraints can reveal a hidden reserve route",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 166 · targeted evidence. PMID 35999055 Fig 6 and PMID 24587137 Fig 8.",
+ "causal_statement": "Glycerol phosphate transfer may contribute preferentially during combined failure.",
+ "falsifier": "No selective deficit on matched late output weakens the interpretation.",
+ "transfer_limit": "Compartment and model differences.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/shared166.md) · RP-082"
+ ]
+}

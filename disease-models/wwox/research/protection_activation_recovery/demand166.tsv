@@ -1,0 +1,5 @@
+fuel	H2O2_no_ADP	H2O2_ADP	respiration_no_ADP	respiration_ADP	peroxide_fold	respiration_fold	pmol_per_nmol_no_ADP	pmol_per_nmol_ADP	drop_factor
+malate_pyruvate	143	55	15.2	140.2	0.384615	9.223684	9.407895	0.392297	23.981579
+succinate_glutamate	1748	142	52	242.4	0.081236	4.661538	33.615385	0.585809	57.382882
+glycerol3phosphate	1308	124	29.1	82.5	0.094801	2.835052	44.948454	1.50303	29.905221
+succinate	1137	134	48.7	186.8	0.117854	3.835729	23.347023	0.717345	32.546446

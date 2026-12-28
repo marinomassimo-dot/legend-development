@@ -1024,3 +1024,9 @@ Lower confidence in acute oxygen-independent rescue. Preserve a post-load compar
 [Test cytosolic rescue before adding a third substrate](../protection_activation_recovery/shuttle165.md) · [Paired review](2026-12-28.68.json)
 
 Hold the pair for recovery. Reduce support for adding NAC on an ATP-cost rationale alone.
+
+### Cycle 166 · 2026-12-28 20:17:50 UTC
+
+[The alternative shuttle may matter when other routes fail](../protection_activation_recovery/shared166.md) · [Paired review](2026-12-28.69.json)
+
+Measure demand before attributing an antioxidant gain to the pair. Withdraw the premise of consistently low Pvalb LDH balance.

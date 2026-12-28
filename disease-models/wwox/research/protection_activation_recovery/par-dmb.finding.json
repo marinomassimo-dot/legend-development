@@ -1,0 +1,28 @@
+{
+  "id": "par-dmb",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared166.md",
+  "line": 19,
+  "topics": [
+    "Recovery",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-dmt",
+    "finding:par-dms"
+  ],
+  "context": "WWOX state transitions · cycle 166 · public evidence only",
+  "endpoint": "Masking",
+  "finding": "Preserving firing under ATP synthase inhibition does not show energy recovery.",
+  "limits": "No WWOX result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.69",
+  "evidence_sets": [
+    "pmid-35999055"
+  ],
+  "show_limits": true,
+  "pmid": "35999055",
+  "source_blob": "a932a26b049e7638c87d3fee562862715a4106fe",
+  "portfolio": "RP-082"
+}

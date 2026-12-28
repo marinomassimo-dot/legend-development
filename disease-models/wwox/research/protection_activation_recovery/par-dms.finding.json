@@ -1,0 +1,28 @@
+{
+  "id": "par-dms",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared166.md",
+  "line": 11,
+  "topics": [
+    "ATP",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-shm",
+    "finding:par-dmn"
+  ],
+  "context": "WWOX state transitions · cycle 166 · public evidence only",
+  "endpoint": "Alternative shuttle",
+  "finding": "Dependence on the alternative route emerges during additional perturbations.",
+  "limits": "Culture model, pharmacological specificity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.69",
+  "evidence_sets": [
+    "pmid-35999055"
+  ],
+  "show_limits": true,
+  "pmid": "35999055",
+  "source_blob": "a932a26b049e7638c87d3fee562862715a4106fe",
+  "portfolio": "RP-082"
+}
