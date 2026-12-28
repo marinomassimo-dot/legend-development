@@ -940,3 +940,9 @@ Reduce reliance on selective GSR induction. Keep the synthesis comparison open.
 [Separate marker selection from the contribution of neighboring cells](../protection_activation_recovery/swap151.md) · [Paired review](2026-12-28.54.json)
 
 Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis.
+
+### Cycle 152 · 2026-12-28 17:43:17 UTC
+
+[Account for sparse counts and distinguish precursor supply from enzyme rescue](../protection_activation_recovery/count152.md) · [Paired review](2026-12-28.55.json)
+
+An early channel response may precede any new synthesis. Assess whether selection inflates marker representation.

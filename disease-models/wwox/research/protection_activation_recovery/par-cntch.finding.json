@@ -1,0 +1,27 @@
+{
+  "id": "par-cntch",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "count152.md",
+  "line": 21,
+  "topics": [
+    "Timing",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-rdtrans"
+  ],
+  "context": "WWOX state transitions · cycle 152 · public evidence only",
+  "endpoint": "Surface effect",
+  "finding": "Current modulation and a difference in threshold need separate tests by age.",
+  "limits": "Different groups and times.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.55",
+  "evidence_sets": [
+    "pmid-35079122"
+  ],
+  "show_limits": true,
+  "pmid": "35079122",
+  "source_blob": "6970fe2a8c3281d56c2bbff5ed1769a45763308e",
+  "portfolio": "RP-082"
+}

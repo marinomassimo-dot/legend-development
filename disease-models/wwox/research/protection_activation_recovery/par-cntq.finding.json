@@ -1,0 +1,30 @@
+{
+  "id": "par-cntq",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "count152.md",
+  "line": 5,
+  "topics": [
+    "GSH",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-swapq",
+    "finding:par-cntp",
+    "finding:par-cntch"
+  ],
+  "context": "WWOX state transitions · cycle 152 · public evidence only",
+  "endpoint": "Resolve rapid and delayed effects",
+  "finding": "Require incorporation and late output independently of early channel effects.",
+  "limits": "Mixed models.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.55",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-35079122"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "6970fe2a8c3281d56c2bbff5ed1769a45763308e",
+  "portfolio": "RP-082"
+}

@@ -163,3 +163,7 @@ Cycle 150. Reduce reliance on selective GSR induction. Keep the synthesis compar
 ### [Cycle 151 · Separate marker selection from the contribution of neighboring cells](../protection_activation_recovery/swap151.md)
 
 Cycle 151. Withdraw the general GSR interpretation. Distinguish partial glial support from intrinsic synthesis. Resolve the excluded subset, exported substrates and functional target engagement.
+
+### [Cycle 152 · Account for sparse counts and distinguish precursor supply from enzyme rescue](../protection_activation_recovery/count152.md)
+
+Cycle 152. An early channel response may precede any new synthesis. Assess whether selection inflates marker representation. Challenge eligibility, alternate cysteine supply and early versus delayed effects.
