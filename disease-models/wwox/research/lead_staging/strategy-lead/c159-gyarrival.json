@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Two WWOX partners may distinguish the initial and return trips of cargo",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 159 · targeted evidence. PMID 30619736 Fig 3 and PMID 19158374 Fig 8.",
+ "causal_statement": "A selective delay might affect just one transit step.",
+ "falsifier": "Measure new and prelabelled cargo in the same relevant cells. Parallel slowing without specificity weakens a selective assignment.",
+ "transfer_limit": "No confirmation for the SCAR12 variant.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/glyco159.md) · RP-082"
+ ]
+}

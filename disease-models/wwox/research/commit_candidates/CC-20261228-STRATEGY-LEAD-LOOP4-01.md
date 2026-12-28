@@ -191,3 +191,7 @@ Cycle 157. Shift the mechanistic focus to surface cargo and opposing glial effec
 ### [Cycle 158 · Is the impaired step recycling, first delivery or release?](../protection_activation_recovery/cargo158.md)
 
 Cycle 158. Lower the priority of a direct trafficking RNA mechanism. Preserve functional comparisons of spike arrival, calcium coupling and filling. Distinguish first-pass secretory maturation from recycling and substrate delivery at a release-relevant cargo.
+
+### [Cycle 159 · Separate glycan supply, first delivery and channel maturation](../protection_activation_recovery/glyco159.md)
+
+Cycle 159. Keep presynaptic comparisons conditional on functional channels. Extend the investigation to postsynaptic maturation. Follow a glycosylated postsynaptic contact across cell type, developmental state and compound dependence.

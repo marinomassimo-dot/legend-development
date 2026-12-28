@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "An excitatory cell defect could destabilize the inhibition it receives",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 159 · targeted evidence. PMID 42039528 cortical comparison and GSE158682.",
+ "causal_statement": "A donor or processing defect in the target could impair inhibitory contacts despite preserved presynaptic GABA.",
+ "falsifier": "Preserved target glycan and contacts at matched excitatory maturity would weaken this route.",
+ "transfer_limit": "No measured neural glycan.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/glyco159.md) · RP-082"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-gypair",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "glyco159.md",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-gybulk",
+    "finding:par-gymat"
+  ],
+  "context": "WWOX state transitions · cycle 159 · public evidence only",
+  "endpoint": "Transfer limitation",
+  "finding": "Donor and secretion rescue in different contexts cannot establish a complementary pair.",
+  "limits": "No combined exposure or WWOX test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.62",
+  "evidence_sets": [
+    "pmid-21949237",
+    "pmid-39994996",
+    "pmid-43169041"
+  ],
+  "show_limits": true,
+  "pmid": "21949237",
+  "source_blob": "50234f19e27b81910d1fdd8ea3078257560ce4fe",
+  "portfolio": "RP-082"
+}
