@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "PV marker changes can diverge from vesicle filling",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 129 · targeted evidence. PMID 42039528 mixed RT-ZI profiles under equal litter weighting.",
+ "causal_statement": "A larger buffer signal might coexist with restricted vesicular transmitter supply.",
+ "falsifier": "Compare Slc32a1 protein and transmitter per vesicle within independently identified interneurons.",
+ "transfer_limit": "Pooled inhibitory subclasses may account for the difference.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/animal.md) · RP-082"
+ ]
+}

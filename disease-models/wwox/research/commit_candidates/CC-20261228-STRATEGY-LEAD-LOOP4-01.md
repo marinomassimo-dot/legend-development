@@ -71,3 +71,7 @@ Cycle 127. Withdraw the SK2 shortage interpretation. Retain the state-transition
 ### [Cycle 128 · Separate who remains in the sample from how controls are weighted](../protection_activation_recovery/reweight.md)
 
 Cycle 128. Compare initiation, later correctness and omissions independently. The adjusted channel ratio does not support a simple SK2 shortage. Check equal animal weighting, independent marker replication and a common test for the leading pairs.
+
+### [Cycle 129 · A stronger calcium-buffer marker can coexist with weaker vesicle machinery](../protection_activation_recovery/animal.md)
+
+Cycle 129. Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory charge per verified spike. Compare vesicle transport, cell mixture and stimulus timing before attributing limited output to recruitment.

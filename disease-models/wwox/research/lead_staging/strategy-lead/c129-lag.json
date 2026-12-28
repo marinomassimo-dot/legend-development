@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Functional delay can outlast an initiating energetic change",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 129 · targeted evidence. PMID 22864185 Figures 4 and 5, PMID 28414271 Figure 3.",
+ "causal_statement": "A delayed inhibitory signal could prolong functional recovery in viable circuits.",
+ "falsifier": "Compare local ATP and adenosine trajectories with the second response while separating permanent injury.",
+ "transfer_limit": "External injury models differ from developmental loss.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/animal.md) · RP-082"
+ ]
+}

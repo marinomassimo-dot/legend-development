@@ -1,0 +1,29 @@
+{
+  "id": "par-anmit",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "animal.md",
+  "line": 27,
+  "topics": [
+    "NAC",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:par-rwmed",
+    "finding:par-antask"
+  ],
+  "context": "WWOX state transitions · cycle 129 · public evidence only",
+  "endpoint": "Incremental mitochondrial signal",
+  "finding": "The combination changed mitochondrial potential more than singles in culture.",
+  "limits": "High exposure and unmatched functional readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.32",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-26572666"
+  ],
+  "show_limits": true,
+  "pmid": "31145451",
+  "source_blob": "47601794de3b9d469a7a809039ee6e39063edf68",
+  "portfolio": "RP-082"
+}

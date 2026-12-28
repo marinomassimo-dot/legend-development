@@ -1,0 +1,27 @@
+{
+  "id": "par-ancom",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "animal.md",
+  "line": 17,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-anpv"
+  ],
+  "context": "WWOX state transitions · cycle 129 · public evidence only",
+  "endpoint": "Postsynaptic target",
+  "finding": "PV connectivity can change selectively with no detected reporter count increase.",
+  "limits": "Different genetic model and site.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.32",
+  "evidence_sets": [
+    "pmid-26261347"
+  ],
+  "show_limits": true,
+  "pmid": "26261347",
+  "source_blob": "47601794de3b9d469a7a809039ee6e39063edf68",
+  "portfolio": "RP-082"
+}

@@ -101,3 +101,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 127 · A stable marker and an unstable channel balance](cosk.md) · Withdraw the SK2 shortage interpretation. Retain the state-transition comparison and the independent coupling endpoint.
 
 [Cycle 128 · Separate who remains in the sample from how controls are weighted](reweight.md) · Compare initiation, later correctness and omissions independently. The adjusted channel ratio does not support a simple SK2 shortage.
+
+[First window · cycles 112 to 129](loop4_window1.md)
+
+[Cycle 129 · A stronger calcium-buffer marker can coexist with weaker vesicle machinery](animal.md) · Do not infer more inhibitory output from higher Pvalb. Measure late inhibitory charge per verified spike.

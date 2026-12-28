@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 129 · 2026-12-28 14:52:04 UTC
+
+[A stronger calcium-buffer marker can coexist with weaker vesicle machinery](../../protection_activation_recovery/animal.md) · [Paired review](2026-12-28.32.json)
+
+Keep access qualification distinct from the strength of the physiological comparison.
+
 ### Cycle 128 · 2026-12-28 14:43:11 UTC
 
 [Separate who remains in the sample from how controls are weighted](../../protection_activation_recovery/reweight.md) · [Paired review](2026-12-28.31.json)
