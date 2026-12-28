@@ -1,0 +1,31 @@
+{
+  "id": "par-fadec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "families.md",
+  "line": 5,
+  "topics": [
+    "SST",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-fares",
+    "finding:par-faneigh",
+    "finding:par-fatime"
+  ],
+  "context": "WWOX state transitions · cycle 133 · public evidence only",
+  "endpoint": "Pathway and context",
+  "finding": "The relative receptor signal weakens after fine matching. Presynaptic history could matter.",
+  "limits": "No causal inference about WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.36",
+  "evidence_sets": [
+    "pmid-42039528",
+    "pmid-20729843"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7520634403dea674c90442443219e045581bc448",
+  "portfolio": "RP-082"
+}

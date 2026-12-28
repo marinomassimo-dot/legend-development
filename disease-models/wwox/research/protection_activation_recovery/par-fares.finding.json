@@ -1,0 +1,28 @@
+{
+  "id": "par-fares",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "families.md",
+  "line": 9,
+  "topics": [
+    "SST",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-fxfix",
+    "finding:par-fapan"
+  ],
+  "context": "WWOX state transitions · cycle 133 · public evidence only",
+  "endpoint": "Fine cell matching",
+  "finding": "Stricter matching moves the ratio from 1.274 to 1.103.",
+  "limits": "The target population also changes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.36",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "7520634403dea674c90442443219e045581bc448",
+  "portfolio": "RP-082"
+}

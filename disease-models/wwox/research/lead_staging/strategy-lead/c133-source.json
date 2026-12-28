@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Presynaptic pentraxin supply could influence the postsynaptic PV phenotype",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 133 · targeted evidence. PMID 20729843 Figure 5.",
+ "causal_statement": "A source-cell effect could operate despite near-normal receptor transcript abundance in the recipient.",
+ "falsifier": "Measure extracellular deposition at identified contacts and recipient currents at fixed prior activity.",
+ "transfer_limit": "Different gene and hippocampal cultures.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/families.md) · RP-082"
+ ]
+}
