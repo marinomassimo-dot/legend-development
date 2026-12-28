@@ -51,3 +51,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 103 · Testing the editing contrast on new reads and separating receptor blockade from metabolic rescue](held.md) · The positive R/G prediction failed on new reads. Lower its priority. Add decanoic acid plus perampanel (medicine) on hold. The pair directly affects receptors without establishing useful recovery.
 
 [Cycle 104 · Decanoate, receptor inhibition and astrocyte fuel competition](scale.md) · Weaken translation of C10 plus perampanel (medicine) within the hold. Add C8 plus C10 as a separate held substrate comparison.
+
+[Cycle 105 · Glial GABA, adenosine and the receiver during recovery](tonic.md) · Check delta-sensitive tone, release per axonal spike and recruitment separately. Preserve the current ordering.

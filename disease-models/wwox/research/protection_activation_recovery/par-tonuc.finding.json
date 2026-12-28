@@ -1,0 +1,27 @@
+{
+  "id": "par-tonuc",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tonic.md",
+  "line": 25,
+  "topics": [
+    "GABRD",
+    "GABRA5",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:par-todelta",
+    "finding:par-toa1"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Matched nuclear receiver comparisons",
+  "finding": "P17 hippocampal excitatory-enriched Gabrd was 0.327, Gabra5 0.872 and Adora1 0.524 of control.",
+  "limits": "Weighted nuclear RNA means. Inhibitory common support too small to assign a subtype effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}

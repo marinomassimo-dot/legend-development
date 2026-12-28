@@ -1,0 +1,27 @@
+{
+  "id": "par-tostain",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic.md",
+  "line": 7,
+  "topics": [
+    "MAOB",
+    "ABAT"
+  ],
+  "related": [
+    "finding:par-dcas",
+    "finding:par-todiet"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Intracellular GABA after C10",
+  "finding": "Selegiline attenuated increased GABA staining after prolonged exposure to decanoate in cultured astrocytes.",
+  "limits": "No extracellular GABA or tonic conductance measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "pmid-30429646"
+  ],
+  "show_limits": true,
+  "pmid": "30429646",
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}

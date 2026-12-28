@@ -1,0 +1,30 @@
+{
+  "id": "par-toglia",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tonic.md",
+  "line": 21,
+  "topics": [
+    "SLC6A11",
+    "MAOB",
+    "GLUL",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-todir",
+    "finding:par-tocarbon"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Coexisting production and uptake RNA changes",
+  "finding": "Astrocyte-enriched P17 matched nuclear Slc6a11 and Maob estimates were 0.632 and 0.550 of control. Glul was 1.284.",
+  "limits": "One pool per group. Tissue comparison depends on reference markers. No net flux direction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}

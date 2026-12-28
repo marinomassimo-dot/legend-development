@@ -658,3 +658,9 @@ The positive R/G prediction failed on new reads. Lower its priority. Add decanoi
 [Decanoate, receptor inhibition and astrocyte fuel competition](../protection_activation_recovery/scale.md) · [Paired review](2026-12-28.07.json)
 
 Weaken translation of C10 plus perampanel (medicine) within the hold. Add C8 plus C10 as a separate held substrate comparison.
+
+### Cycle 105 · 2026-12-28 04:02:13 UTC
+
+[Glial GABA, adenosine and the receiver during recovery](../protection_activation_recovery/tonic.md) · [Paired review](2026-12-28.08.json)
+
+Check delta-sensitive tone, release per axonal spike and recruitment separately. Preserve the current ordering.

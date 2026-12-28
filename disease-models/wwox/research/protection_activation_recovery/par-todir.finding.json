@@ -1,0 +1,27 @@
+{
+  "id": "par-todir",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tonic.md",
+  "line": 15,
+  "topics": [
+    "SLC6A11",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-toa1",
+    "finding:par-todiet"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Activity and transporter direction",
+  "finding": "Under reduced magnesium and Schaffer activation a GAT2/3 inhibitor reduced holding current from 68.8 to 49.3 pA.",
+  "limits": "Pharmacology and stimulation context limit attribution to GAT3 during recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "pmid-22420899"
+  ],
+  "show_limits": true,
+  "pmid": "22420899",
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}

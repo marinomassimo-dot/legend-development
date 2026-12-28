@@ -1,0 +1,27 @@
+{
+  "id": "par-toorg",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tonic.md",
+  "line": 27,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-todelta",
+    "finding:par-tonuc"
+  ],
+  "context": "Exploratory Wwox public RNA and independent physiology. The same animal and culture families recur.",
+  "endpoint": "Human organoid counterdirection",
+  "finding": "In one human line the knockout GABRD to GABRG2 RNA ratio was 1.770 of control.",
+  "limits": "Two control libraries, four knockouts. Developmental and cellular composition unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.08",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "2d09cb32868eb79c0930608d96ceeffa7ac4e4a1"
+}
