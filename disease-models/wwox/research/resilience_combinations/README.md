@@ -1090,3 +1090,9 @@ Measure late inhibition per command and per arriving spike. The case for D-BHB p
 [Can an astrocyte retain what an interneuron needs?](../protection_activation_recovery/route176.md) · [Paired review](2026-12-28.79.json)
 
 Glutamine plus pyruvate gains value as a test of transfer versus replenishment. Pyruvate plus NAC loses support as a general remedy before transfer is verified. No change of position or exposure tier.
+
+### Cycle 177 · 2026-12-28 23:42:54 UTC
+
+[What reaches the interneuron?](../protection_activation_recovery/profiles177.md) · [Paired review](2026-12-28.80.json)
+
+Prioritize developmental substrate delivery and distinguish donor export from extracellular processing. Hold both combination orders.

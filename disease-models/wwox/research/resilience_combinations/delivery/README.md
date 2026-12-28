@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 177 · 2026-12-28 23:42:54 UTC
+
+[Paired delivery review](2026-12-28.80.json) · [Evidence and decision](../../protection_activation_recovery/profiles177.md)
+
+Plasma labelling is a poor proxy for interstitial glutamine enrichment. No evidence that either pair reaches the relevant compartment together.
+
 ### Cycle 176 · 2026-12-28 23:13:40 UTC
 
 [Paired delivery review](2026-12-28.79.json) · [Evidence and decision](../../protection_activation_recovery/route176.md)

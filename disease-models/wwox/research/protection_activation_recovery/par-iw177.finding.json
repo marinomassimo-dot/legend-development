@@ -1,0 +1,30 @@
+{
+  "id": "par-iw177",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "profiles177.md",
+  "line": 11,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ti176",
+    "finding:par-mi177"
+  ],
+  "context": "WWOX · cycle 177 · public research",
+  "endpoint": "Input window",
+  "finding": "The timing of the inhibitory window depends on which interneurons are recruited.",
+  "limits": "Few cells and a different circuit. Record misses separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.80",
+  "evidence_sets": [
+    "pmid-25855185",
+    "pmid-31021319"
+  ],
+  "show_limits": true,
+  "source_blob": "d4935211bf3175a2c4b30b6aaf67351c9c1d5632",
+  "portfolio": "RP-082",
+  "pmid": "25855185"
+}
