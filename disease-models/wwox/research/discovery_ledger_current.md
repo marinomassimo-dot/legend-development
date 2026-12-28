@@ -6016,3 +6016,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No factorial pair.
 - [Scientific comparison and replay](protection_activation_recovery/carbon168.md) · RP-082
 - **Not medical advice.**
+
+### DL-BIO-150 — Tonic inhibition may decline as extracellular space expands
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 169 · targeted evidence. PMID 43153515 Figs 2–3. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c169-gqto.json`.
+- **Causal statement:** Expanding space could reduce ambient receptor occupancy and perturb inhibition.
+- **Falsifying experiment / counter:** Compare tonic and phasic currents at matched local exposure and chloride.
+- **Transfer limit to WWOX:** No WWOX verification.
+- [Scientific comparison and replay](protection_activation_recovery/local169.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-249 — Transient clearance support could cost later transmission
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-28 · Strategy Lead · cycle 169 · targeted evidence. PMID 35035352 Fig 6 and PMID 35059716 Fig 7. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c169-gqwa.json`.
+- **Causal statement:** Reducing transmitter spillover may protect during injury and weaken subsequent responses during continued exposure.
+- **Falsifying experiment / counter:** Compare effects during exposure and after washout at equal activity.
+- **Transfer limit to WWOX:** Distinct preparations.
+- [Scientific comparison and replay](protection_activation_recovery/local169.md) · RP-082
+- **Not medical advice.**
