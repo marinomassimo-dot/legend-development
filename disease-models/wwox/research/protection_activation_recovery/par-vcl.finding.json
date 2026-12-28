@@ -1,0 +1,30 @@
+{
+  "id": "par-vcl",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "evoked.md",
+  "line": 27,
+  "topics": [
+    "CKB",
+    "SLC12A5",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ushunt",
+    "finding:par-vpool"
+  ],
+  "context": "WWOX state transitions · cycle 120 · public evidence only",
+  "endpoint": "Chloride handling",
+  "finding": "Interfering with CK shifted reversal potential in external cell models.",
+  "limits": "Neither a creatine rescue nor an identified neuronal subtype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.23",
+  "evidence_sets": [
+    "pmid-16336223",
+    "pmid-23715059"
+  ],
+  "show_limits": true,
+  "pmid": "16336223",
+  "source_blob": "b941bbd18ac32807b08cba39a96fa501f3681160",
+  "portfolio": "RP-082"
+}

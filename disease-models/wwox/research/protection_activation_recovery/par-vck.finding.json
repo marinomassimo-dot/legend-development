@@ -1,0 +1,30 @@
+{
+  "id": "par-vck",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "evoked.md",
+  "line": 21,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "SST",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-ucomponents",
+    "finding:par-vref"
+  ],
+  "context": "WWOX state transitions · cycle 120 · public evidence only",
+  "endpoint": "Population ratios",
+  "finding": "Guide versus comparison Ckb/Ckmt1 was 1.128 in PV and 0.639 in SST.",
+  "limits": "Post hoc from the discovery dataset, no protein or flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.23",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b941bbd18ac32807b08cba39a96fa501f3681160",
+  "portfolio": "RP-082"
+}

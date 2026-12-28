@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Creatine kinase could constrain effective inhibition in a specific receiving cell",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 120 · targeted evidence. PMID 16336223 abstract and PMID 42039528 post hoc marker contrast.",
+ "causal_statement": "Local energy exchange may influence restoration of GABA driving force separately from total ATP.",
+ "falsifier": "Weaken if CK disruption leaves native chloride recovery and effective inhibition unchanged at matched activity.",
+ "transfer_limit": "Cell-type localization and transfer to WWOX remain open.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/evoked.md) · RP-082"
+ ]
+}

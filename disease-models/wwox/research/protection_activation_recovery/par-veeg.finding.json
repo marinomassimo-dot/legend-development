@@ -1,0 +1,29 @@
+{
+  "id": "par-veeg",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "evoked.md",
+  "line": 9,
+  "topics": [
+    "EEG",
+    "Thalamus",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-vem",
+    "finding:par-verob"
+  ],
+  "context": "WWOX state transitions · cycle 120 · public evidence only",
+  "endpoint": "Early and late response at fixed current",
+  "finding": "Five of six mice lost proportionally more late signal under anesthesia.",
+  "limits": "No matched initial response or role for energy established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.23",
+  "evidence_sets": [
+    "pmid-37358562"
+  ],
+  "show_limits": true,
+  "pmid": "37358562",
+  "source_blob": "b941bbd18ac32807b08cba39a96fa501f3681160",
+  "portfolio": "RP-082"
+}

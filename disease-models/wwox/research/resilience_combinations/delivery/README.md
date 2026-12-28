@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 120 · 2026-12-28 13:58:00 UTC
+
+[Late electrical response and local creatine kinase capacity](../../protection_activation_recovery/evoked.md) · [Paired review](2026-12-28.23.json)
+
+No verified dual exposure or rescue. Maintain existing tiers.
+
 ### Cycle 119 · 2026-12-28 13:48:25 UTC
 
 [Supply, release timing and the chloride gradient](../../protection_activation_recovery/supply.md) · [Paired review](2026-12-28.22.json)

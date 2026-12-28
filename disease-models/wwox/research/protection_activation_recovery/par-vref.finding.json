@@ -1,0 +1,29 @@
+{
+  "id": "par-vref",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "evoked.md",
+  "line": 23,
+  "topics": [
+    "CKB",
+    "SLC12A5",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:par-vcl",
+    "finding:par-vpool"
+  ],
+  "context": "WWOX state transitions · cycle 120 · public evidence only",
+  "endpoint": "Choice of reference",
+  "finding": "Lower SST Ckb relative to glycolytic markers and lower PV Ckmt1 relative to mitochondrial markers involve different cell populations.",
+  "limits": "No proof of local energy shortage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.23",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b941bbd18ac32807b08cba39a96fa501f3681160",
+  "portfolio": "RP-082"
+}

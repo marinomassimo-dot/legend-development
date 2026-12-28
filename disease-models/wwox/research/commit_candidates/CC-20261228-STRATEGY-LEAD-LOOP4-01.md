@@ -35,3 +35,7 @@ Cycle 118. Keep the high-exposure creatine warning restricted to its assay. The 
 ### [Cycle 119 · Supply, release timing and the chloride gradient](../protection_activation_recovery/supply.md)
 
 Cycle 119. Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA. Challenge the kinase finding and compare the late evoked response at matched input across cortical states.
+
+### [Cycle 120 · Late electrical response and local creatine kinase capacity](../protection_activation_recovery/evoked.md)
+
+Cycle 120. Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test. Check input matching and within-epoch trajectories, then kinase specificity and direct functional transfer.

@@ -748,3 +748,9 @@ Keep the high-exposure creatine warning restricted to its assay. The combination
 [Supply, release timing and the chloride gradient](../protection_activation_recovery/supply.md) · [Paired review](2026-12-28.22.json)
 
 Keep the current order. Measure temporal precision, filling and native chloride efficacy before inferring a shortage from RNA.
+
+### Cycle 120 · 2026-12-28 13:58:00 UTC
+
+[Late electrical response and local creatine kinase capacity](../protection_activation_recovery/evoked.md) · [Paired review](2026-12-28.23.json)
+
+Measure early recruitment separately. Check CK localization in the cell handling chloride before a combined test.
