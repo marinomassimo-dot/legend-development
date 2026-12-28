@@ -1,0 +1,28 @@
+{
+  "id": "par-sevfat",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "severity.md",
+  "line": 21,
+  "topics": [
+    "NAM",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-sevper",
+    "finding:par-psnrate"
+  ],
+  "context": "WWOX state transitions · cycle 145 · public evidence only",
+  "endpoint": "Physiological attenuation",
+  "finding": "A preserved absolute response can coexist with greater adaptation.",
+  "limits": "Single agent in a different mouse comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.48",
+  "evidence_sets": [
+    "pmid-32605122"
+  ],
+  "show_limits": true,
+  "pmid": "32605122",
+  "source_blob": "e913da484a9eb13cc9ff81f77ad9cfe3ff842309",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Joint protection might act mainly at an early injury boundary",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 145 · targeted evidence. PMID 33318177 supplementary Figure S7.",
+ "causal_statement": "An added substrate could reduce entry into moderate damage without reducing severe damage once established.",
+ "falsifier": "Compare longitudinal stage transitions under both single components and the pair. Equal benefit at all thresholds undermines this distinction.",
+ "transfer_limit": "Cross-sectional category frequencies cannot identify transitions.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/severity.md) · RP-082"
+ ]
+}

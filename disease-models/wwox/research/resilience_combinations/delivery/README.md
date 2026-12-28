@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 145 · 2026-12-28 16:30:50 UTC
+
+[Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](../../protection_activation_recovery/severity.md) · [Paired review](2026-12-28.48.json)
+
+Retain delivery position. The adult study and its reanalysis provide no pediatric paired CNS concentrations.
+
 ### Cycle 144 · 2026-12-28 16:26:21 UTC
 
 [Categorical guide audit and direct Wwox evidence for pathway dependence](../../protection_activation_recovery/identity_check.md) · [Paired review](2026-12-28.47.json)

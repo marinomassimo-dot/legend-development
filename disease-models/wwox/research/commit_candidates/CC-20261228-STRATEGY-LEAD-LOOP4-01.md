@@ -135,3 +135,7 @@ Cycle 143. Remove the generalized Rgs7bp premise. Test actual input, signal deca
 ### [Cycle 144 · Categorical guide audit and direct Wwox evidence for pathway dependence](../protection_activation_recovery/identity_check.md)
 
 Cycle 144. Retain afferent-specific recruitment and distinguish structural preservation from sustained functional gain. Audit the combination-specific functional contrast and adaptation under repeated stimulation.
+
+### [Cycle 145 · Nicotinamide plus pyruvate depends on the injury threshold and on what recovery means](../protection_activation_recovery/severity.md)
+
+Cycle 145. Keep the moderate-or-severe structural comparison. Weaken transfer across injury thresholds and require a functional increment. Separate adaptation from failed recovery and reassess the other top-ranked combination against its single components.
