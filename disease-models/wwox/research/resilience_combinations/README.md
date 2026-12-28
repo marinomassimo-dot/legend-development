@@ -1078,3 +1078,9 @@ Separate a high first-spike probability from sustained PV output. Retain the cur
 [A cell-specific hypothesis for the next inhibitory response](../protection_activation_recovery/recheck174.md) · [Paired review](2026-12-28.77.json)
 
 Flag the PV-specific question for physiology. Record DDL-920 with pyruvate outside the ranking without advancing a pair.
+
+### Cycle 175 · 2026-12-28 22:40:05 UTC
+
+[When a weaker excitatory input costs more inhibition](../protection_activation_recovery/branch175.md) · [Paired review](2026-12-28.78.json)
+
+Measure late inhibition per command and per arriving spike. The case for D-BHB plus creatine as a general bypass weakens. Keep the neuronal comparison conditional.

@@ -1,0 +1,27 @@
+{
+  "id": "par-si175",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch175.md",
+  "line": 23,
+  "topics": [
+    "GABA",
+    "SLC38A1"
+  ],
+  "related": [
+    "finding:par-in175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "GABA content and firing",
+  "finding": "Slc38a1 deletion lowered hippocampal vesicular GABA labeling but increased spontaneous firing of putative inhibitory units in visual cortex.",
+  "limits": "Distinct regions in one model, with no paired PV output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "pmid-31050701"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-082",
+  "pmid": "31050701"
+}

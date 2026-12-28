@@ -1,0 +1,35 @@
+{
+  "id": "par-alt175",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch175.md",
+  "line": 59,
+  "topics": [
+    "WWOX",
+    "GABA",
+    "Glutamate",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-in175",
+    "finding:par-ou175",
+    "finding:par-mo175",
+    "finding:par-dlq4",
+    "finding:par-kv175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "Input or effective inhibition",
+  "finding": "A common fall in afferent excitation could impair recruitment of inhibition disproportionately. Matched input replay and direct spikes separate this from poor output.",
+  "limits": "Proposed mechanism. Preserved recruitment with weak output would redirect the comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "pmid-32375833",
+    "pmid-32653807",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-082",
+  "pmid": "32375833"
+}

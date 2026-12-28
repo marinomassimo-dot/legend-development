@@ -1,0 +1,29 @@
+{
+  "id": "par-rd175",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch175.md",
+  "line": 53,
+  "topics": [
+    "WWOX",
+    "GCLM",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-sh175",
+    "finding:par-mo175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "Redox contrast between classes",
+  "finding": "The PV to excitatory Gclm ratio of folds is 0.567 and 0.562 with an alternative marker definition. The corresponding Gclc contrast weakens.",
+  "limits": "Reuses cycle 150 biological sources. No selective enzymatic deficit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

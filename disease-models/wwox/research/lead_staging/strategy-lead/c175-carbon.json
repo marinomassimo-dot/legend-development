@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Impaired glial replenishment could mimic diversion of glutamate into neuronal oxidation",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 175 · targeted results. PMID 28254829, PMID 42039528 and preprint 10.64898/2026.07.04.736458.",
+ "causal_statement": "A low pool can arise when astrocytic replenishment falls despite preserved consumption. A different redox reserve in PV and excitatory cells could alter the cost of restoring activity.",
+ "falsifier": "Reject failed supply as the driver if tracer-resolved replenishment is preserved and increased neuronal oxidation explains the deficit at matched delivery.",
+ "transfer_limit": "A separate preprint on astrocyte Mpc2 loss and exploratory Wwox guide profiles cannot prove direction or treatment response.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/branch175.md) · RP-082"
+ ]
+}

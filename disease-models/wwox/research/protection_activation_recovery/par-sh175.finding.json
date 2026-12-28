@@ -1,0 +1,27 @@
+{
+  "id": "par-sh175",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "branch175.md",
+  "line": 55,
+  "topics": [
+    "WWOX",
+    "GCLM"
+  ],
+  "related": [
+    "finding:par-rd175"
+  ],
+  "context": "WWOX recruitment and transmitter supply · cycle 175 · public data",
+  "endpoint": "Matched reassignment",
+  "finding": "62 of 1,999 stratified label reassignments yielded at least one of 17 marker contrasts as extreme as Gclm.",
+  "limits": "Exploratory conditional comparison. No adjustment for earlier marker selection or guide effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.78",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "59a34faf09c2b9611ef3b5dec6bc2147895312a0",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

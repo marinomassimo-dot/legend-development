@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "A common loss of excitatory drive could suppress inhibitory recruitment disproportionately",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 175 · targeted results. PMID 32375833 and PMID 32653807.",
+ "causal_statement": "In Wwox a reduced excitatory input may cross the recruitment threshold of inhibitory cells before silencing the principal cell.",
+ "falsifier": "Withdraw this account of the deficit if afferent input is preserved or matched input replay cannot restore recruitment and downstream inhibition.",
+ "transfer_limit": "Non-Wwox physiology, small separate cell sets and no measurement of metabolic diversion at PV contacts.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/branch175.md) · RP-082"
+ ]
+}
