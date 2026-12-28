@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 124 · 2026-12-28 14:18:43 UTC
+
+[A rare channel signal and two measures of a cue](../../protection_activation_recovery/sparse.md) · [Paired review](2026-12-28.27.json)
+
+No new pair. Both ascorbate combinations retain their exposure tiers pending compartment-specific evidence.
+
 ### Cycle 123 · 2026-12-28 14:13:39 UTC
 
 [Input discrimination and thalamic channel availability](../../protection_activation_recovery/relay.md) · [Paired review](2026-12-28.26.json)

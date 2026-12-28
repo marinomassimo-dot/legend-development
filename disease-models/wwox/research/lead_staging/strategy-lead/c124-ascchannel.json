@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Ascorbate can change firing without replenishing antioxidant reserves first",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 124 · targeted evidence. PMID 19357270 Figures 2 and 6.",
+ "causal_statement": "Extracellular channel modulation may alter responses independently of global redox reserve.",
+ "falsifier": "Weaken if relevant free concentration has no channel effect in the identified population.",
+ "transfer_limit": "Post-status midline thalamus, no WWOX pharmacokinetics.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/sparse.md) · RP-082"
+ ]
+}

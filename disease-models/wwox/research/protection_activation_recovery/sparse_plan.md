@@ -1,0 +1,5 @@
+# Cycle 124 · Stress tests of sparse expression and unit selection
+
+Post hoc follow-up. For Cacna1h in the existing thalamic glutamatergic support, test detection and average among detected profiles separately. Determine if excluding any detected Slc32a1, Gad1 and Gad2, and requiring Slc17a6, destabilizes the contrast. Compare against thalamic inhibitory support and expression in other regions. Perform within-stratum shuffles for the three CaV3 transcripts and the primary Cacna1g/Hcn2 contrast. This checks scale under a conditional exchangeability assumption without implying significance after feature selection. Analyze the both-HCN and neither subgroups separately if detected numbers permit.
+
+The workbook labels Figure 6i as overall burstiness, 6j as narrow and wide burst PSTHs and a histogram of mean burst indices. Compare directions in the full unit list and in the restricted subgroup if labels coincide and meanings permit. Keep mouse-level behavior separate from units. Contrast inference based on increased cue specificity and inference based solely on a reduction in bursts. No combined efficacy prediction.

@@ -1,0 +1,31 @@
+{
+  "id": "par-spdec",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sparse.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "CACNA1H",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-spdet",
+    "finding:par-spmis",
+    "finding:par-spbnd"
+  ],
+  "context": "WWOX state transitions · cycle 124 · public evidence only",
+  "endpoint": "Three burst endpoints",
+  "finding": "Overall burstiness, frequency of directional preference and mean cue effects need separate checks.",
+  "limits": "Selected units and incomplete paired observations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.27",
+  "evidence_sets": [
+    "pmid-42581298",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42581298",
+  "source_blob": "10a04552960fdb085fb9e66d24061266e230d592",
+  "portfolio": "RP-082"
+}

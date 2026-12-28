@@ -1,0 +1,28 @@
+{
+  "id": "par-spscale",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sparse.md",
+  "line": 11,
+  "topics": [
+    "CACNA1G",
+    "HCN2",
+    "CACNA1H"
+  ],
+  "related": [
+    "finding:par-relrna"
+  ],
+  "context": "WWOX state transitions · cycle 124 · public evidence only",
+  "endpoint": "Conditional scale check",
+  "finding": "Within-stratum shuffle fractions 0.117 for Cacna1h and 0.0374 for Cacna1g over Hcn2.",
+  "limits": "Exploratory panel and correlated cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.27",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "10a04552960fdb085fb9e66d24061266e230d592",
+  "portfolio": "RP-082"
+}

@@ -51,3 +51,7 @@ Cycle 122. Require discrimination of a returning input and a prestimulus control
 ### [Cycle 123 · Input discrimination and thalamic channel availability](../protection_activation_recovery/relay.md)
 
 Cycle 123. Retain the discrimination safeguard. The CaV3.1 source discrepancy changes magnitude without reversing the direction. Challenge the sparse thalamic signal against background and subtype variation, and audit the evidence for behavioral selectivity.
+
+### [Cycle 124 · A rare channel signal and two measures of a cue](../protection_activation_recovery/sparse.md)
+
+Cycle 124. A channel effect can accompany redox changes. Test actual exposure and cue specificity before attributing preservation. Distinguish extracellular redox effects on channels from intracellular antioxidant support before comparing pairs.

@@ -1,0 +1,28 @@
+{
+  "id": "par-spmis",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sparse.md",
+  "line": 23,
+  "topics": [
+    "Thalamus",
+    "Learning"
+  ],
+  "related": [
+    "finding:par-spbnd",
+    "finding:par-relrule"
+  ],
+  "context": "WWOX state transitions · cycle 124 · public evidence only",
+  "endpoint": "Direction of cue contrast",
+  "finding": "At most 77 of 140 under Z944 versus 89 on vehicle preferred wide by sign.",
+  "limits": "Descriptive signs, not significance or behavior.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.27",
+  "evidence_sets": [
+    "pmid-42581298"
+  ],
+  "show_limits": true,
+  "pmid": "42581298",
+  "source_blob": "10a04552960fdb085fb9e66d24061266e230d592",
+  "portfolio": "RP-082"
+}

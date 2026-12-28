@@ -1,0 +1,29 @@
+{
+  "id": "par-spctx",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sparse.md",
+  "line": 29,
+  "topics": [
+    "Thalamus",
+    "Seizure"
+  ],
+  "related": [
+    "finding:par-relex",
+    "finding:par-spcirc"
+  ],
+  "context": "WWOX state transitions · cycle 124 · public evidence only",
+  "endpoint": "Task and disease model",
+  "finding": "Recognition improved under Z944 in a genetic absence model.",
+  "limits": "No comparable exposure across studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-28.27",
+  "evidence_sets": [
+    "pmid-27282256",
+    "pmid-42581298"
+  ],
+  "show_limits": true,
+  "pmid": "27282256",
+  "source_blob": "10a04552960fdb085fb9e66d24061266e230d592",
+  "portfolio": "RP-082"
+}

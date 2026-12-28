@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Fewer units with positive cue contrast may coexist with a stable average contrast",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 124 · targeted evidence. PMID 42581298 Figure 6j source values.",
+ "causal_statement": "Redistribution across units could change the relation of bursting to sensory decisions.",
+ "falsifier": "Challenge by obtaining complete units linked to animal, choice and firing rate.",
+ "transfer_limit": "The direction of the mean shift remains partially identified.",
+ "links": [
+  "[Scientific comparison and replay](protection_activation_recovery/sparse.md) · RP-082"
+ ]
+}
