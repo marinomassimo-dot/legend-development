@@ -1,0 +1,29 @@
+{
+  "id": "pump-reserve-repeat",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P3.md",
+  "source_blob": "a0b0bb437656cf12f2216b1e36171b7de99402f1",
+  "line": 15,
+  "topics": [
+    "ATP",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:pump-reserve-ceiling",
+    "finding:pump-reserve-increment",
+    "finding:pump-reserve-trap",
+    "finding:nbc-ph-trains"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "When does energy help both ions?",
+  "finding": "Conditional paired support has a larger median effect during reduced refill than during reduced alpha2 capacity.",
+  "limits": "Neither support is a measured compound effect. Assumes compensated resting flux.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

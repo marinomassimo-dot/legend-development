@@ -1,0 +1,29 @@
+{
+  "id": "pump-reserve-reversal",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P5.md",
+  "source_blob": "624bbb3189253bcb92071b4ede005dbb0e367952",
+  "line": 17,
+  "topics": [
+    "ATP1A1",
+    "ATP1A2",
+    "ATP1B2",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-replacement",
+    "finding:pump-reserve-sensitivity",
+    "finding:pump-reserve-split"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "Which partner handles K-rich bouts?",
+  "finding": "For alpha1 beta1 versus alpha2 beta2 the paired K burden contrast changes sign between native and own baselines on the same 1082 profiles.",
+  "limits": "Load sensitivity under assumed kinetics.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

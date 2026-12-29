@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-neuronal",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P7.md",
+  "source_blob": "9833cdf24eef6f8c74599f9720a06ed7bb16c970",
+  "line": 7,
+  "topics": [
+    "ATP1A3",
+    "ATP1B1",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-phase-proof",
+    "finding:pump-reserve-subunits",
+    "finding:pump-reserve-phases"
+  ],
+  "context": "Excitatory-enriched profiles in the same pooled mouse hippocampi.",
+  "endpoint": "Does the neuronal alternative show a relative shift?",
+  "finding": "Atp1a3 relative to Atp1b1 is 0.542 in strict and 0.802 in wider adjusted profiles. Atp1a3 alone crosses 1.",
+  "limits": "Predominantly higher beta1. No inference on neuronal pump activity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pump-reserve-functional",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "P6.md",
+  "source_blob": "d697e3df87ee575e5d73feade5c02a0b8bfeb645",
+  "line": 19,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "SLC1A2",
+    "ATP"
+  ],
+  "related": [
+    "finding:pump-reserve-decision",
+    "finding:pump-reserve-work",
+    "finding:pump-reserve-phase-proof"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "What should gate an energy combination?",
+  "finding": "Require preserved evoked responses and tested glutamate clearance at matched release in addition to ion and energy recovery over singles.",
+  "limits": "No existing WWOX test of the pair under these conditions.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

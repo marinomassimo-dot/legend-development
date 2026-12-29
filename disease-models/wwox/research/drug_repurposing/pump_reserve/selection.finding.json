@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-selection",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P2.md",
+  "source_blob": "7b90257b90e6f54376df4c1a531d4e80a6b9c900",
+  "line": 25,
+  "topics": [
+    "ATP1A2",
+    "ATP1B2",
+    "Depth"
+  ],
+  "related": [
+    "finding:pump-reserve-subunits",
+    "finding:pump-reserve-regulator",
+    "finding:pump-reserve-background"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "How much depends on depth eligibility?",
+  "finding": "Same 55 and 74 deep nuclei give alpha2 near 1.025 and ratios to beta2 near 0.61 across redraw depths.",
+  "limits": "Deep nuclei are selected, technical sensitivity only.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

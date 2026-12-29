@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-basal",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P4.md",
+  "source_blob": "1a36077bf5a7368236dcac79f786ed9705f60040",
+  "line": 7,
+  "topics": [
+    "ATP",
+    "ATP1A2",
+    "Sodium",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-trap",
+    "finding:pump-reserve-rest-load"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "What if the resting influx stays unchanged?",
+  "finding": "With reduced alpha2 the simulated resting Na and K increase by median 1.93 and 0.20 mM. Resting ATP rises to 1.048 times reference.",
+  "limits": "Alternate sinks and assumed feedback can hold energy high.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

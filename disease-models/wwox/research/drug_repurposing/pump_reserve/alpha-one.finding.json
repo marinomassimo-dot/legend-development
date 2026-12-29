@@ -1,0 +1,27 @@
+{
+  "id": "pump-reserve-alpha-one",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P5.md",
+  "source_blob": "624bbb3189253bcb92071b4ede005dbb0e367952",
+  "line": 7,
+  "topics": [
+    "ATP1A1",
+    "ATP1A2",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pump-reserve-subunits",
+    "finding:pump-reserve-replacement"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "Does alpha1 compensate?",
+  "finding": "After rematching profiles without several neuronal indicators only 3 control and 5 loss Atp1a1 UMI remain.",
+  "limits": "Sparse selection and no direct surface readout.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pump-reserve-output",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer.md",
+  "source_blob": "7d275ae93076ffb414fc44e5c514c6c0fbdb6d44",
+  "line": 9,
+  "topics": [
+    "Lactate",
+    "Sodium",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pump-reserve-supply",
+    "finding:nhe-load-decision"
+  ],
+  "context": "Hippocampal slices with metabolic inhibition.",
+  "endpoint": "Does substrate use in neurons guarantee glial transport?",
+  "finding": "Lactate brought neuronal sodium recovery toward the glucose-free comparator. Astrocyte recovery remained slower.",
+  "limits": "Different substrate. No formal cell-class interaction inferred.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc4594511"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "pump-reserve-state",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P1.md",
+  "source_blob": "2fd57c6bd158eb69a4e23d2354841c5869bb6427",
+  "line": 31,
+  "topics": [
+    "ATP1A2",
+    "ATP1B2",
+    "FXYD1"
+  ],
+  "related": [
+    "finding:pump-reserve-alternative",
+    "finding:pump-reserve-regulator",
+    "finding:nhe-load-state"
+  ],
+  "context": "Mouse cortical development and hippocampal kainate.",
+  "endpoint": "Can a low alpha2 to beta2 ratio recur?",
+  "finding": "Ratio 0.581 after kainate in astrocyte RiboTag RNA. Fxyd1 relative to alpha2 goes in the opposite direction to Wwox nuclei.",
+  "limits": "Three pooled samples per arm. Compartments differ.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse272573",
+    "gse237321"
+  ],
+  "show_limits": true
+}

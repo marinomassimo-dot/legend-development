@@ -90,6 +90,8 @@ Include the [silent closing reflection](.claude/skills/legend-session-takeaways/
 
 For target exposure or pediatric feasibility, use [`$galeno` v2.0](.agents/skills/galeno/SKILL.md) and its [fresh-reader brief](.agents/skills/galeno/references/hybrid.md#copyable-brief-for-a-fresh-reader). Resolve the checked-in entry point on the reader's host at the assigned revision, even when a personal copy exists. Include that path, version, revision, question, permitted inputs, blind stages, limits and return channel. The reader verifies access independently and retains their own attribution. The method grants no identity or authority. Keep the initial judgment separate from prior rankings and integrate only the attributed proposal.
 
+**Optional Explore First.** For open discovery, tell the reader whether a separately authorized `$explore-first` is in scope. The reader checks their own catalog, resolves the actual path and reports the loaded version against the [3.5 Experimental inventory and rights note](THIRD_PARTY_NOTICES.md#explore-first-35-experimental). Never transfer the sender's copy. If unavailable, continue with the assigned method alone and disclose the gap. If the task requires that exact version, leave only that comparison open. [Clean-profile check](docs/galeno-portability.md).
+
 ## Codex queue
 
 This route also works for an authorized consultation outside a timed run. Follow the [cross-session protocol](framework/protocols/cross_session_transport.md). The task record carries the evidence.

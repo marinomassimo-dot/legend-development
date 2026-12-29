@@ -1,0 +1,356 @@
+{
+  "TASK_ID": "LL4-PUMP-20261229",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "operator",
+  "ACTOR_ID": "SCI_CODEX",
+  "lead": "Lavoisier",
+  "assigned_on": "2026-12-29",
+  "OBJECTIVE": "LEGEND Loop 4. WWOX astrocyte Na pump availability, energy reserve and useful recovery across repeated activity. Time-limited public research. No individual data, release, recurring work or lab restart.",
+  "branch": "task/sci-pump",
+  "start": "2026-12-29T12:20:03+00:00",
+  "deadline": "2026-12-29T16:20:03+00:00",
+  "base": "aefb1fc055520fbe6bb3292e48eff1db0cd93335",
+  "source": "User-selected extension of finding:nhe-load-decision, contextual overlap with RP-082 cycle 241, 08:20:42 UTC. Independent P series within pump_reserve.",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
+  "AUTHORISED_QUEUE": {
+    "OBJ_1": {
+      "order": 1,
+      "title": "Is astrocytic pump availability reduced?",
+      "steps": [
+        {
+          "step": "Is alpha2 consistently low relative to beta2 beyond selection?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/challenge.tsv and P1.md Imbalance"
+        },
+        {
+          "step": "Does FXYD1 support a particular functional sign?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P1.md Regulator and Regulatory sign"
+        },
+        {
+          "step": "What evidence supports active membrane pairs or local redistribution?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P1.md Pairing and Contradiction"
+        },
+        {
+          "step": "Does increased CKB identify substrate-responsive cells?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P1.md Loading and Marginals"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P1.md Comparison review and Next four"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "title": "Alternative causes and spatial controls",
+      "steps": [
+        {
+          "step": "Test injury and seizure models across samples, keeping pools separate.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/quality.tsv"
+        },
+        {
+          "step": "Evaluate high-depth selection versus Ttr sensitivity.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/external.tsv"
+        },
+        {
+          "step": "Challenge expression normalization and cell mixture without target genes.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/normalization.tsv"
+        },
+        {
+          "step": "Separate positional versus kinetic explanations and consequences for fuel.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P2.md"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "title": "Functional reserve under matched work",
+      "steps": [
+        {
+          "step": "Bound attainable ATP-driven recovery at fixed ion loads.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/ceiling.tsv"
+        },
+        {
+          "step": "Test partner and sodium dependence of capacity.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/pairing.tsv"
+        },
+        {
+          "step": "Separate finite buffering from repeated refill during equal work.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/effects.tsv"
+        },
+        {
+          "step": "Check false recovery due to less pump work.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/trap.tsv"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "title": "Independent challenge to baseline compensation",
+      "steps": [
+        {
+          "step": "Find viable resting solutions at fixed absolute basal work.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/equilibria.tsv"
+        },
+        {
+          "step": "Check false energetic reassurance under that load.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/rest_trap.tsv"
+        },
+        {
+          "step": "Challenge the benefit of storage at equal common starting reference.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/rest_increment.tsv"
+        },
+        {
+          "step": "Determine which functional measurement could distinguish the rival limitations.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/predictors.tsv"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "title": "Can another alpha partner compensate?",
+      "steps": [
+        {
+          "step": "Challenge alpha1 compensation across astrocyte selection and cohorts.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/alpha1.tsv"
+        },
+        {
+          "step": "Hold total active capacity constant and swap alpha1 for missing alpha2.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/swap.tsv"
+        },
+        {
+          "step": "Test beta partner and demand specificity.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/swap_diff.tsv"
+        },
+        {
+          "step": "Determine when energy before membrane comparisons is justified.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/bridge.tsv"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "title": "Can less work mimic functional recovery?",
+      "steps": [
+        {
+          "step": "Challenge the endpoint with a reduced train.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/mimics.tsv"
+        },
+        {
+          "step": "Keep release and vary uptake-related Na load.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/mimics.tsv"
+        },
+        {
+          "step": "Account for K countertransport.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/mimic_switch.tsv"
+        },
+        {
+          "step": "Specify an incremental functional comparison with counterevidence.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/mimic_single.tsv"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "title": "Which phase is informative?",
+      "steps": [
+        {
+          "step": "Compare neuronal alpha3 and beta1.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/neuronal.tsv"
+        },
+        {
+          "step": "Separate K peak and decay with lost alpha2.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/phases.tsv"
+        },
+        {
+          "step": "Measure discordance under energetic gains.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/phases.tsv"
+        },
+        {
+          "step": "Update atlas and registry, identify the single most discriminating comparison.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P7.md"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "title": "Matched gains and final synthesis",
+      "steps": [
+        {
+          "step": "Compare first ATP with equal fractional gains.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/equal.tsv"
+        },
+        {
+          "step": "Compare late Na and K under the singles.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/equal_hits.tsv"
+        },
+        {
+          "step": "Test addition of reserve to refill under mixed restriction.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P8.md"
+        },
+        {
+          "step": "Check gain sensitivity, finalize the Atlas and bilateral ranking check.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/equal_hits.tsv and pump_reserve/paired.tsv"
+        },
+        {
+          "step": "Close the cycle, review both comparison orders, record four successors.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P8.md"
+        }
+      ]
+    },
+    "MANDATE_STATE": "COMPLETE"
+  },
+  "CHECKPOINT": {
+    "last_verified_result": "504e77f6f67cba0869a556e352ca9ec973fce051. Atlas decision found, 46 findings and 135 links checked. Interactive map 71 views, 272 directed connections, 320 calculator checks. Public-source analysis only. Local delivery, no publication.",
+    "first_incomplete_work": "None in this window. Four unstarted questions in pump_reserve/P8.md. A separate mandate is required to start another window."
+  },
+  "handoffs": {
+    "PB01": {
+      "role": "masked independent reader",
+      "question": "Audit inference from de-identified matched counts",
+      "cycle": 1,
+      "status": "received",
+      "budget": "fresh default model required by host, high review or medium producer, focused reading 10k or less, 18k warning, brief return",
+      "evidence": "Blinded to outcome interpretation, partial prior model familiarity. Separate detection from intensity and test joint excess under conditional independence. See pump_reserve/challenge.py."
+    },
+    "PF01": {
+      "role": "independent physiology reader",
+      "question": "Test surface, assembly and FXYD sign beyond expression",
+      "cycle": 1,
+      "status": "received",
+      "budget": "fresh default model required by host, high review or medium producer, focused reading 10k or less, 18k warning, brief return",
+      "evidence": "PF01 targeted passages PMC4967947 Fig 5, PMC5108912 Fig 4, PMID 17991751. Separate surface composition, turnover and late function."
+    },
+    "PG01": {
+      "role": "fresh Galeno method delegate",
+      "question": "Creatine loading and local substrate availability in astrocytes",
+      "cycle": 1,
+      "status": "received",
+      "budget": "host default model, medium, targeted reading 15k, 25k warning",
+      "evidence": "PG01 Galeno 2.0 verified at aefb1fc05. PMID 37855866 extra PCr in culture. Test loading before benefit. Keep pyruvate alone comparator."
+    },
+    "PB03": {
+      "role": "Fresh equation review. No numerical results, implementation or forecast. Reader reported earlier WWOX conversation visible. Partial blinding.",
+      "question": "Identify a structural trap in using positive excess ion burdens as matched-work readouts. Recommend one minimal orthogonal counterexample.",
+      "cycle": 3,
+      "status": "received",
+      "budget": "fresh default model required by host, high, 4k target 8k limit, no lookups or outputs except short review",
+      "evidence": "Potential hidden compensation of basal flux when V changes with baseline clamped. Test common absolute basal ion and ATP loads, allow rest to vary, include no work and screen feasibility."
+    }
+  },
+  "WAVE_1_RESULT": "P1 lower alpha2 relative to beta2 and uptake machinery. No coordinated loss. Absolute Fxyd1 and triple co-detection not robust. No release.",
+  "WAVE_2_RESULT": "P2 full cross-time mimic failed. Eligibility alone erases the alpha2 decline. Ratio persists but is not consistently exceptional. Fxyd6 is a post hoc rival only. Both orders held, no release. Next four at pump_reserve/P2.md.",
+  "WAVE_3_RESULT": "P3 kinetic sensitivity. Energetic rescue can coexist with greater residual ion loads. Increment over both singles is small within the main model. Signed recovery forecast rejected. Both orders held, no release. Next four at pump_reserve/P3.md.",
+  "WAVE_4_RESULT": "P4 shared basal input weakens conditional benefits. Ion reference matters. Both orders held, no release. Next four at pump_reserve/P4.md.",
+  "WAVE_5_RESULT": "P5 alpha1 compensation indeterminate. Partner advantage reverses by reference. Conditional energy-only and maximum-only responses diverge. Both orders held, no release. Next four at pump_reserve/P5.md.",
+  "WAVE_6_RESULT": "P6 less work can mimic rescue. Require matched release and direct uptake with preserved responses. Both orders held, no release. Next four at pump_reserve/P6.md.",
+  "WAVE_7_RESULT": "P7 alpha3 to beta1 also shifts but alpha3 alone changes sign. Peak and decay dissociate even in the one-domain model. Both orders held, no release. Next four at pump_reserve/P7.md.",
+  "WAVE_8_RESULT": "P8 equal fractional gains favor reserve early and supply late in eight blocks. No measured WWOX treatment response, no release. Both orders held, 73 reconciled per cycle. Next four at pump_reserve/P8.md.",
+  "closed_utc": "2026-12-29T16:20:14+00:00",
+  "review": "Masked reviews changed detection and basal assumptions. Prior familiarity limits blindness. See pump_reserve/README.md. Recheck assumptions on independent function before any compound claim."
+}

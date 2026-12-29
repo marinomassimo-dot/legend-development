@@ -1,0 +1,26 @@
+{
+  "id": "pump-reserve-background",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P2.md",
+  "source_blob": "7b90257b90e6f54376df4c1a531d4e80a6b9c900",
+  "line": 35,
+  "topics": [
+    "ATP1A2",
+    "ATP1B2"
+  ],
+  "related": [
+    "finding:pump-reserve-selection",
+    "finding:pump-reserve-subunits"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "Does the pair stand apart from comparable genes?",
+  "finding": "Only 498 of 1024 split-control checks meet both tails.",
+  "limits": "Post hoc. Repeated use of the loss pool. No inference across animals.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}
