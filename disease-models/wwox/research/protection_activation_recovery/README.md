@@ -327,3 +327,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 237 · A reproducible ratio can hide two different mechanisms](balance237.md) · Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex.
 
 [Cycle 238 · Is the astrocyte signal secondary to neuronal loss?](cell238.md) · Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles.
+
+[Cycle 239 · Can another perturbation reproduce the astrocyte pump contrast?](pump239.md) · Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test.

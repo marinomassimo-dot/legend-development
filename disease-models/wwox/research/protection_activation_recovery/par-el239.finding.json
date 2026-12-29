@@ -1,0 +1,30 @@
+{
+  "id": "par-el239",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump239.md",
+  "line": 3,
+  "topics": [
+    "Astrocyte",
+    "WWOX",
+    "Sampling"
+  ],
+  "related": [
+    "finding:par-sd238",
+    "finding:par-cs227",
+    "finding:par-ac239"
+  ],
+  "context": "WWOX · cycle 239 · public research",
+  "endpoint": "Eligibility before transfer",
+  "finding": "Only six labelled isocortical profiles support both controls. No hippocampal astrocyte targets.",
+  "limits": "Neuronal enrichment with glial exclusions. Browser labels alone insufficient.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.61",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "de6a948a3067c4bde80818e3e8c0213c1d669f72",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

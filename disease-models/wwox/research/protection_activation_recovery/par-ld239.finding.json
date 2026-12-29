@@ -1,0 +1,31 @@
+{
+  "id": "par-ld239",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump239.md",
+  "line": 9,
+  "topics": [
+    "ATP1A2",
+    "Sodium",
+    "Clearance"
+  ],
+  "related": [
+    "finding:par-tb239",
+    "finding:par-mp234",
+    "finding:par-rt239"
+  ],
+  "context": "WWOX · cycle 239 · public research",
+  "endpoint": "Local demand",
+  "finding": "Local sodium support and surface abundance are both credible determinants of recovery.",
+  "limits": "External genetic and culture models, no direct WWOX validation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.61",
+  "evidence_sets": [
+    "pmid-27354390",
+    "pmid-24901986"
+  ],
+  "show_limits": true,
+  "source_blob": "de6a948a3067c4bde80818e3e8c0213c1d669f72",
+  "portfolio": "RP-082",
+  "pmid": "27354390"
+}

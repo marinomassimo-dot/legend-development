@@ -243,3 +243,7 @@ Prioritize the selective SLC1A2 component and test whether a separate GSR respon
 ### [Cycle 238 · Is the astrocyte signal secondary to neuronal loss?](../protection_activation_recovery/cell238.md)
 
 Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles. Challenge pump versus transporter RNA in other models, then test the direction of local gradient limitation separately from global activity. Proposed evidence qualification only.
+
+### [Cycle 239 · Can another perturbation reproduce the astrocyte pump contrast?](../protection_activation_recovery/pump239.md)
+
+Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test. Audit repeated regions jointly and test whether a shared transporter shift or pump-specific burden survives denominator changes. Proposed evidence qualification only.

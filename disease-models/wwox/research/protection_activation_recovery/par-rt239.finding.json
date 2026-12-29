@@ -1,0 +1,31 @@
+{
+  "id": "par-rt239",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump239.md",
+  "line": 11,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ld239",
+    "finding:par-fc237"
+  ],
+  "context": "WWOX · cycle 239 · public research",
+  "endpoint": "Reserve test",
+  "finding": "Separate reserve and ATP observations do not establish matched-load clearance benefit.",
+  "limits": "Different models. Creatine result abstract only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.61",
+  "evidence_sets": [
+    "pmid-38341839",
+    "pmid-26039160",
+    "pmid-37855866"
+  ],
+  "show_limits": true,
+  "source_blob": "de6a948a3067c4bde80818e3e8c0213c1d669f72",
+  "portfolio": "RP-077",
+  "pmid": "38341839"
+}

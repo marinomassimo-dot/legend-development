@@ -1,0 +1,16 @@
+label	bins	targets	groups	litters	Wwox	non_target	safe_target	weight
+ctxE	5	427	334	8	407	12089	5126	406
+ctxE	1	427	239	8	423	25584	10755	423
+ctxE	10	427	344	8	378	7361	3153	377
+HIP_E	5	117	89	8	101	1921	838	100
+HIP_E	1	117	79	8	112	4328	1916	112
+HIP_E	10	117	83	8	88	1046	456	88
+hipAstro	5	0	0	0	0	0	0	0
+hipAstro	1	0	0	0	0	0	0	0
+hipAstro	10	0	0	0	0	0	0	0
+ctxAstro	5	11	6	5	6	66	25	6
+ctxAstro	1	11	11	7	11	198	75	11
+ctxAstro	10	11	6	5	6	47	17	6
+ctxMG	5	0	0	0	0	0	0	0
+ctxMG	1	0	0	0	0	0	0	0
+ctxMG	10	0	0	0	0	0	0	0

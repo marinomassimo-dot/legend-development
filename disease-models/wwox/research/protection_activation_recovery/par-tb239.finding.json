@@ -1,0 +1,32 @@
+{
+  "id": "par-tb239",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pump239.md",
+  "line": 7,
+  "topics": [
+    "ATP1A2",
+    "SLC1A2",
+    "Region"
+  ],
+  "related": [
+    "finding:par-tp238",
+    "finding:par-ac239",
+    "finding:par-ld239"
+  ],
+  "context": "WWOX · cycle 239 · public research",
+  "endpoint": "Tissue comparison",
+  "finding": "Bulk mouse ratios are closer to one. The human organoid contrast reverses direction.",
+  "limits": "Region dependence and one human line.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.61",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "de6a948a3067c4bde80818e3e8c0213c1d669f72",
+  "portfolio": "RP-082"
+}
