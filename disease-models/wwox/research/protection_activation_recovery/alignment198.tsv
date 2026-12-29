@@ -1,0 +1,28 @@
+study	freq	level	cap_n	atp_n	ratio_n	best	runner	unique	positions
+glucose	16	10 mM Glc	5	5	5	1.1e-06	0.0008105	1	1,2,3,4,5
+glucose	16	3.3 mM Glc	5	5	5	1.3e-06	0.0155432	1	1,2,3,4,5
+glucose	16	2 mM Glc	4	4	4	1.3e-06	0.0042506	1	1,2,3,4
+glucose	50	10 mM Glc	5	5	5	8e-07	0.0028014	1	1,2,3,4,5
+glucose	50	3.3 mM Glc	5	5	5	1e-06	0.007318	1	1,2,3,4,5
+glucose	50	2 mM Glc	4	4	4	7e-07	0.041603	1	1,2,3,4
+glucose	100	10 mM Glc	5	5	5	1.5e-06	0.0003874	1	1,2,3,4,5
+glucose	100	3.3 mM Glc	5	5	5	1.2e-06	0.0068429	1	1,2,3,4,5
+glucose	100	2 mM Glc	4	4	4	8e-07	0.0070366	1	1,2,3,4
+replaced	16	10 mM Glc	5	5	5	0.0003183	0.0009002	1	1,2,3,4,5
+replaced	16	10 mM Lac	3	3	3	0.0003538	0.0121141	1	1,2,3
+replaced	16	10 mM Pyr	3	3	3	0.0003574	0.0621465	1	1,2,3
+replaced	50	10 mM Glc	5	5	5	0.0002201	0.0028	1	1,2,3,4,5
+replaced	50	10 mM Lac	3	3	3	0.000415	0.0004542	0	NA
+replaced	50	10 mM Pyr	3	3	3	0.0003402	0.0830715	1	1,2,3
+replaced	100	10 mM Glc	5	5	5	0.0004034	0.0007914	1	1,2,3,4,5
+replaced	100	10 mM Lac	3	3	3	0.0004166	0.0138594	1	1,2,3
+replaced	100	10 mM Pyr	3	3	3	0.0004942	0.0845497	1	1,2,3
+inhibited	16	3.3 mM Glc	5	5	5	8e-07	0.015543	1	1,2,3,4,5
+inhibited	16	+D-Lac	6	5	5	4e-07	0.0114927	1	1,2,4,5,6
+inhibited	16	+AR-C-155858	6	5	5	8e-07	0.0007675	1	2,3,4,5,6
+inhibited	50	3.3 mM Glc	5	5	5	6e-07	0.007318	1	1,2,3,4,5
+inhibited	50	+D-Lac	6	5	5	5e-07	0.00159	1	1,2,4,5,6
+inhibited	50	+AR-C-155858	6	5	5	9e-07	0.0175761	1	2,3,4,5,6
+inhibited	100	3.3 mM Glc	5	5	5	5e-07	0.0068426	1	1,2,3,4,5
+inhibited	100	+D-Lac	6	5	5	7e-07	0.000798	1	1,2,4,5,6
+inhibited	100	+AR-C-155858	6	5	5	3e-07	0.0019582	1	2,3,4,5,6

@@ -1216,3 +1216,9 @@ The cortical included fraction rises mainly as the estimated skipped pool falls.
 [The same junction totals admit opposite assignments to a carrier isoform](../protection_activation_recovery/assignment197.md) · [Paired review](2026-12-29.19.json)
 
 Keep the aggregate skipped pool open. Weaken attribution to one start pair and compare functional output against reserve at the same rate.
+
+### Cycle 198 · 2026-12-29 03:59:10 UTC
+
+[Recovery order can reverse across models and endpoints](../protection_activation_recovery/reversal198.md) · [Paired review](2026-12-29.20.json)
+
+Separate onset from sustained half-recovery. The ATP and conduction order reverses at the latter endpoint in a myelin model.

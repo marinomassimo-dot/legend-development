@@ -1,0 +1,9 @@
+panel	group	time_points	trajectories	quant_panel	summary_n	max_mean_error	start	end
+3A	control	132	5	3B	6	0.0	-5.0951188	17.6614324
+3A	null	132	5	3B	5	0.0	-5.0951188	17.6614324
+3C	control	562	6	3D	7	0.0	-5.0091527	17.6715416
+3C	null	562	5	3D	5	0.0	-5.0091527	17.6715416
+4A	control	403	5	4D	5	0.0	-10.0716576	59.7594773
+4A	null	403	4	4D	5	0.0	-10.0716576	59.7594773
+4E	control	421	6	4H	5	0.0	-10.0814063	59.9193236
+4E	null	421	5	4H	5	0.0	-10.0814063	59.9193236

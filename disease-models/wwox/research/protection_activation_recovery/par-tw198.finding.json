@@ -1,0 +1,29 @@
+{
+  "id": "par-tw198",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reversal198.md",
+  "line": 9,
+  "topics": [
+    "ATP",
+    "Conduction",
+    "MCT2"
+  ],
+  "related": [
+    "finding:par-od197",
+    "finding:par-st198"
+  ],
+  "context": "WWOX · cycle 198 · public research",
+  "endpoint": "Two readouts",
+  "finding": "At 50 Hz with MCT1/2 blockade, ATP sensor change is minus 35.67 points and CAP change minus 3.51.",
+  "limits": "Relative signals from optic nerve. No evidence of equivalent output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.20",
+  "evidence_sets": [
+    "pmid-28414271"
+  ],
+  "show_limits": true,
+  "source_blob": "d6a487a674d21ab0580710bb923db94898777045",
+  "portfolio": "RP-077",
+  "pmid": "28414271"
+}
