@@ -726,6 +726,8 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 **Bicarbonate and pH between bursts.** [NBCe1 and carbonic anhydrases](../nbc_buffer/README.md) separate intracellular recovery, extracellular buffering and sodium cost. No ranking change.
 
+**NHE1 and sodium handling.** [Acid recovery versus glutamate uptake](../nhe_load/README.md) retires the earlier 3.76× magnitude and tests a state-dependent burden. No ranking change.
+
 ## Research priorities by question
 
 This editorial shortlist puts the next WWOX research decisions in order, drawing on the comparisons below. Lead with comparisons that can resolve a specific mechanism or change the next experiment. Update the list when new evidence changes that choice. The compound is a probe or comparator for the question, and its individual dossier supplies the evidence and limitations.

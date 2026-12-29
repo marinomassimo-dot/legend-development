@@ -1,0 +1,29 @@
+{
+  "id": "nhe-load-drive",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 46,
+  "topics": [
+    "SLC1A2",
+    "Sodium",
+    "pH"
+  ],
+  "related": [
+    "finding:nhe-load-budget",
+    "finding:nhe-load-decision",
+    "finding:a2-ph-gradient"
+  ],
+  "context": "EAAT coupled transport, fixed voltage and K ratio.",
+  "endpoint": "Can pH protection offset the sodium cost?",
+  "finding": "A 0.10 pH gradient improvement offsets about an 8% sodium ratio rise for relative drive.",
+  "limits": "Thermodynamic sensitivity, not a rate.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "nhe-budget-v1",
+    "pmid9822723"
+  ],
+  "show_limits": true
+}

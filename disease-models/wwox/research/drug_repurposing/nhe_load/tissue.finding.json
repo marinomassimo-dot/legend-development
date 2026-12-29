@@ -1,0 +1,28 @@
+{
+  "id": "nhe-load-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 28,
+  "topics": [
+    "SLC9A1",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:nhe-load-burden",
+    "finding:nhe-load-rival",
+    "finding:a2-ph-regional"
+  ],
+  "context": "Juvenile mouse hippocampus and cortex.",
+  "endpoint": "Is the exchanger transcript higher in tissue?",
+  "finding": "Slc9a1 is 0.92x in both regions but relative to Atp1a2 it is 1.53x and 1.45x.",
+  "limits": "Same study family as nuclear profiles. Different mixtures.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true
+}

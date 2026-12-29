@@ -1,0 +1,30 @@
+{
+  "id": "nhe-load-state",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 22,
+  "topics": [
+    "SLC9A1",
+    "GFAP",
+    "Reactivity"
+  ],
+  "related": [
+    "finding:nhe-load-contacts",
+    "finding:nhe-load-weights",
+    "finding:nhe-load-peers",
+    "finding:nhe-load-rival",
+    "finding:nhe-load-decision"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "Does marker status matter?",
+  "finding": "Slc9a1 ratio 2.45 with reactivity markers and 0.745 without them in common strata.",
+  "limits": "Post hoc. Only four positive controls in the first subgroup. Strict gate undefined.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

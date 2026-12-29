@@ -1,0 +1,31 @@
+{
+  "id": "nhe-load-rival",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 30,
+  "topics": [
+    "ATP1A2",
+    "SLC9A1"
+  ],
+  "related": [
+    "finding:nhe-load-tissue",
+    "finding:nhe-load-peers",
+    "finding:nhe-load-state",
+    "finding:nbc-ph-boundary"
+  ],
+  "context": "Older variant, whole human organoids and non-WWOX controls.",
+  "endpoint": "Does the imbalance generalize?",
+  "finding": "Slc9a1/Atp1a2 is 1.01x in P47T hippocampus and 0.51x in human organoids. Immaturity and kainate can mimic an increase.",
+  "limits": "Different models and developmental stages.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse215425",
+    "gse156243",
+    "gse272573",
+    "gse237321"
+  ],
+  "show_limits": true
+}
