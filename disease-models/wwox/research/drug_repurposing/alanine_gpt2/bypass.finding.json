@@ -1,0 +1,31 @@
+{
+  "id": "ala-gpt2-bypass",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "eb1f955273746f77ec57142692f0c09f16253ca0",
+  "line": 28,
+  "topics": [
+    "Alanine",
+    "MPC1",
+    "GPT2"
+  ],
+  "related": [
+    "finding:ala-gpt2-route",
+    "finding:ala-gpt2-disposal",
+    "finding:ala-gpt2-paired",
+    "finding:ala-gpt2-excursion",
+    "finding:astro-carbon-recovery"
+  ],
+  "context": "Conditional glial balance with active PC, two bouts, 2,048 settings per condition.",
+  "endpoint": "Does the result survive equal carbon?",
+  "finding": "With limited MPC, the count falls from 2048 to 1808 under the original carbon budget. Blocking oxidative GDH leaves 128.",
+  "limits": "Model constraints are assumed. No functional WWOX response.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ala-gpt2-bouts-v1"
+  ],
+  "show_limits": true
+}

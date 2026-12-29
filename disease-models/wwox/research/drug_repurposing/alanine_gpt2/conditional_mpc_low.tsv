@@ -1,0 +1,17 @@
+capacity	constraint	settings	feasible	gain_vs_background	retained_gain	lost_gain	new_vs_forward
+mpc_low	background	2048	128	0	0	0	0
+mpc_low	forward	2048	2048	1920	1920	0	0
+mpc_low	carbon	2048	1808	1680	1680	240	0
+mpc_low	carbon_no_oxidation	2048	128	0	0	1920	0
+mpc_low	background_no_forward	2048	0	0	0	1920	0
+mpc_low	background_no_oxidation	2048	128	0	0	1920	0
+mpc_low	no_forward	2048	0	0	0	1920	0
+mpc_low	reverse_only	2048	0	0	0	1920	0
+mpc_low	no_gpt1	2048	2048	1920	1920	0	0
+mpc_low	limited	2048	608	480	480	1440	0
+mpc_low	no_oxidation	2048	128	0	0	1920	0
+mpc_low	no_ammonia_out	2048	2048	1920	1920	0	0
+mpc_low	no_N_in	2048	384	360	360	1560	0
+mpc_low	no_matrix_exit	2048	0	0	0	1920	0
+mpc_low	extra_drain	2048	2048	1920	1920	0	0
+mpc_low	extra_capture	2048	1772	1644	1644	276	0
