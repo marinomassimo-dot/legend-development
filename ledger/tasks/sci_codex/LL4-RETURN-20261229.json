@@ -1,0 +1,151 @@
+{
+  "TASK_ID": "LL4-RETURN-20261229",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "operator",
+  "ACTOR_ID": "SCI_CODEX",
+  "lead": "Lavoisier",
+  "assigned_on": "2026-12-29",
+  "OBJECTIVE": "LEGEND Loop 4. Eight hybrid hours, four mechanisms of recovery of inhibition after intense activity in WWOX. Test alternatives and update Atlas, Map, research registers and both rankings.",
+  "branch": "task/sci-ll4-return",
+  "start": "2026-12-29T23:22:48+00:00",
+  "deadline": "2026-12-30T07:22:48+00:00",
+  "base": "837f600c1b52031d6f82f0bdbf23bc19d119dd3e",
+  "source": "Operator-selected follow-up LL4-274-LA, expanding Q2 at 93f5de138 lag273. Independent local series IR, no overlap in numbering with RP-082.",
+  "CURRENT_STATE": "ACTIVE",
+  "MANDATE_STATE": "ACTIVE",
+  "AUTHORISED_QUEUE": {
+    "OBJ_1": {
+      "order": 1,
+      "title": "IR1 Localize the first failed step",
+      "steps": [
+        {
+          "step": "At matched weak input, does loss affect firing or axonal invasion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 1 recruitment"
+        },
+        {
+          "step": "Does terminal release fall per arriving spike, independent of recruitment?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 2 sparse measurements and First return"
+        },
+        {
+          "step": "Does native target chloride recover independently of pH and bicarbonate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 3 native anions"
+        },
+        {
+          "step": "Does a shunt explain weak voltage with preserved inhibition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 4 membrane conductance"
+        },
+        {
+          "step": "Reconcile functional and delivery comparisons, rank review, Atlas links and next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md Decision and next four"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "title": "IR2 Matched counterexamples",
+      "steps": [
+        {
+          "step": "Check axon and channel signals in mosaic PV cells",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 1 mosaic profiles"
+        },
+        {
+          "step": "Challenge fast-release denominators and measure recovery on identical sweeps",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 2 guide background and pulse audit"
+        },
+        {
+          "step": "Cortical versus hippocampal chloride transport proxy",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 3 target gradients"
+        },
+        {
+          "step": "Challenge A1 and K coupling and alternative sites",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 4 A1 potassium"
+        },
+        {
+          "step": "Ranking review and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md Pulse audit and next questions"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "title": "IR3 Absolute response",
+      "steps": [
+        {
+          "step": "Control somatic waveform",
+          "status": "IN_PROGRESS",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Compare absolute vs position-matched output and gaps",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Model matched input and target gain",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Check glutamine and energy supply",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Review rankings, Atlas and next questions",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        }
+      ]
+    }
+  },
+  "CHECKPOINT": {
+    "last_verified_result": "IR2.md. Released aggregates reproduced across all eligible nominal-bin records in reproduce.tsv. See IR3-design.md.",
+    "first_incomplete_work": "Control somatic waveform"
+  },
+  "handoffs": {
+    "IR-K1": {
+      "role": "Kepler",
+      "question": "Independent terminal output contrast and denominator",
+      "state": "queue accepted, response pending"
+    },
+    "IR-G1": {
+      "role": "Galeno",
+      "question": "Exposure and delivery alternatives at recovery",
+      "state": "queue accepted, response pending"
+    },
+    "IR-F1": {
+      "role": "Fresh reader",
+      "question": "Competing direction from neutral four-mechanism brief",
+      "state": "received. Context-free proposal, compare native recruitment and imposed spikes for target veto, add bouton invasion. No new empirical observations."
+    },
+    "IR-F2": {
+      "role": "fresh pharmacological reader",
+      "state": "Proposal received, prior discussion visible to reader. Glutamine vs creatine and direct postsynaptic rivals. No blind claim.",
+      "question": "Test workarounds to simultaneous mitochondrial import and phosphagen transfer limits with glucose intact. No prior rankings."
+    }
+  },
+  "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
+  "WAVE_1_RESULT": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
+  "WAVE_2_RESULT": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held."
+}
