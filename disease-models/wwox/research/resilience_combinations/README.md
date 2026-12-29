@@ -1630,3 +1630,9 @@ Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibit
 [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](../protection_activation_recovery/independent266.md) · [Paired review](2026-12-29.88.json)
 
 Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.
+
+### Cycle 267 · 2026-12-29 19:35:40 UTC
+
+[Cycle 267 · Could a small cortical acid tail change a potassium brake?](../protection_activation_recovery/current267.md) · [Paired review](2026-12-29.89.json)
+
+Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.

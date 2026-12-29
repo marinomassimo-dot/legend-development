@@ -101,3 +101,7 @@ Same-cell recordings in motor cortex distinguish current threshold and first-spi
 ### [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](../protection_activation_recovery/independent266.md)
 
 The motor latency association survives grid adjustments but fails a new warm visual cortex comparison in 161 animals with the requested response. Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity. Unrelated mouse preparations, recording grids and separate Wwox nuclear expression. See DL-MECH-350.
+
+### [Cycle 267 · Could a small cortical acid tail change a potassium brake?](../protection_activation_recovery/current267.md)
+
+Transfer the recorded acid tail to two voltage-dependent M-current scenarios and ask when changing potassium or voltage changes direction. Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart. Cross-preparation current scenarios, specialized terminals and different interventions. No WWOX flux measurement. See DL-MECH-351.

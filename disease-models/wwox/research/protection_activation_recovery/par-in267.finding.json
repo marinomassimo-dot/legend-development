@@ -1,0 +1,27 @@
+{
+  "id": "par-in267",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "current267.md",
+  "line": 5,
+  "topics": [
+    "SLC4A4",
+    "pH"
+  ],
+  "related": [
+    "finding:par-ch266"
+  ],
+  "context": "WWOX · cycle 267 · public research",
+  "endpoint": "Observed input",
+  "finding": "The same mouse traces retain a negative 30 to 50 s difference.",
+  "limits": "Animal averages in a separate model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.89",
+  "evidence_sets": [
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "721d1594fdde1157237eb036e9dc1546f1a6010d",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

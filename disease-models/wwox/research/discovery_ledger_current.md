@@ -7206,3 +7206,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Unrelated mouse preparations, recording grids and separate Wwox nuclear expression.
 - [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](protection_activation_recovery/independent266.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-351 — Does the extracellular acid tail predict the sign of a functional potassium brake?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 267 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Both projections give modest outward current changes at fixed voltage. Voltage tracking can reverse a potassium offset. Native redox signaling may sustain firing.
+- **Falsifying experiment / counter:** Revisit if local pH, potassium and voltage predict the response with cell-specific current and arrival measurements.
+- **Transfer limit to WWOX:** Cross-preparation current scenarios, specialized terminals and different interventions. No WWOX flux measurement.
+- [Cycle 267 · Could a small cortical acid tail change a potassium brake?](protection_activation_recovery/current267.md) · RP-082
+- **Not medical advice.**

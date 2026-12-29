@@ -1,0 +1,30 @@
+{
+  "id": "par-ph267",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "current267.md",
+  "line": 9,
+  "topics": [
+    "KCNQ2",
+    "KCNQ3",
+    "SLC4A4"
+  ],
+  "related": [
+    "finding:par-in267",
+    "finding:par-vo267"
+  ],
+  "context": "WWOX · cycle 267 · public research",
+  "endpoint": "Two projections",
+  "finding": "Outward Kv7.2/3 changes by minus 1.34 or 1.52 baseline percentage points at fixed minus 60 mV.",
+  "limits": "Two calculations reuse the same measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.89",
+  "evidence_sets": [
+    "pmid-33033238",
+    "pmid-14638935"
+  ],
+  "show_limits": true,
+  "source_blob": "721d1594fdde1157237eb036e9dc1546f1a6010d",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

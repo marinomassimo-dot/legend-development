@@ -391,3 +391,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 265 · First-spike timing and current threshold can select different explanations](recruitment265.md) · Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.
 
 [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](independent266.md) · Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.
+
+[Cycle 267 · Could a small cortical acid tail change a potassium brake?](current267.md) · Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
