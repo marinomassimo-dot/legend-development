@@ -31,7 +31,7 @@ def run(path):
                 hits=np.array([raw[k]>0 for k in term.split()])
                 frac=np.array([np.bincount(code,weights=h*cell)/np.maximum(mass,1e-10) for h in hits])
                 allpos=hits.all(axis=0)
-                co.append(hdr+[term.replace(' ','+'),(allpos&use).sum(),round(cell@allpos,4),round(mass@frac.prod(axis=0),4)])
+                co.append(hdr+[term.replace(' ','+'),(allpos&use).sum(),round(cell@allpos,4),round(mass @ frac.prod(axis=0),4)])
     emit('capture','group arm retained mass feature UMI nuclei detected_mass cpm',rows)
     emit('capture_joint','group arm retained mass panel nuclei detected_mass expected_mass',co)
 if __name__=='__main__':run(Path(sys.argv[1]))
