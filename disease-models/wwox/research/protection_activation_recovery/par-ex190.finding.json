@@ -1,0 +1,30 @@
+{
+  "id": "par-ex190",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "onset190.md",
+  "line": 21,
+  "topics": [
+    "Cacna1g",
+    "Kcnc2",
+    "Ckb",
+    "Ckmt1"
+  ],
+  "related": [
+    "finding:par-wi189",
+    "finding:par-rs189",
+    "finding:par-al190"
+  ],
+  "context": "WWOX · cycle 190 · public research",
+  "endpoint": "Expression limit",
+  "finding": "The one-event allocation bounds allow both signs for individual kinase ratios and selected channel slopes.",
+  "limits": "Identification range at fixed design.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.12",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "d6af1b9248ca39fa91fcc9beaebe311bb9cc2a1e",
+  "portfolio": "RP-077"
+}

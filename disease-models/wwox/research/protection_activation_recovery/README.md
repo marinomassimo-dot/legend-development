@@ -229,3 +229,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 188 · Testing kinase and channel predictors of firing adaptation](predict188.md) · The kinase ratio loses predictive value after accounting for class. Kv3.2 prediction varies by region. Check SST Cacna1g within types before considering a mechanistic shift.
 
 [Cycle 189 · Cell-level adaptation and denominator sensitivity](motor189.md) · The SST type association does not generalize to individual half-window ratios. Resolve a one-spike counting discrepancy before using them to judge persistence. No pair moves.
+
+[Cycle 190 · A one-event bound and a direct check of current-dependent failure](onset190.md) · The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves.

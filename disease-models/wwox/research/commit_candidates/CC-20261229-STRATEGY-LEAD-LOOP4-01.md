@@ -47,3 +47,7 @@ The kinase ratio loses predictive value after accounting for class. Kv3.2 predic
 ### [Cycle 189 · Cell-level adaptation and denominator sensitivity](../protection_activation_recovery/motor189.md)
 
 The SST type association does not generalize to individual half-window ratios. Resolve a one-spike counting discrepancy before using them to judge persistence. No pair moves. Audit the raw timing, onset and absolute late firing at comparable input. Proposed evidence qualification only.
+
+### [Cycle 190 · A one-event bound and a direct check of current-dependent failure](../protection_activation_recovery/onset190.md)
+
+The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves. Separate loss of crossings from attenuation and test whether a scaffold deficit contributes. Proposed evidence qualification only.

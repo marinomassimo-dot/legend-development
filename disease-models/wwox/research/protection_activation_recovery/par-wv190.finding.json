@@ -1,0 +1,28 @@
+{
+  "id": "par-wv190",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "onset190.md",
+  "line": 27,
+  "topics": [
+    "PV",
+    "Repolarization",
+    "Width"
+  ],
+  "related": [
+    "finding:par-in190",
+    "finding:par-sc190"
+  ],
+  "context": "WWOX · cycle 190 · public research",
+  "endpoint": "Waveform",
+  "finding": "At the selected maximum 18/18 evaluable PV cells broadened, with lower late peaks on average.",
+  "limits": "Conditional on paired events, method-dependent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.12",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "d6af1b9248ca39fa91fcc9beaebe311bb9cc2a1e",
+  "portfolio": "RP-082"
+}

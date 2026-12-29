@@ -1,0 +1,31 @@
+{
+  "id": "par-sc190",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "onset190.md",
+  "line": 31,
+  "topics": [
+    "ANK1",
+    "Kv3",
+    "PNN",
+    "PV"
+  ],
+  "related": [
+    "finding:par-wv190",
+    "finding:par-rp188",
+    "finding:par-pr190"
+  ],
+  "context": "WWOX · cycle 190 · public research",
+  "endpoint": "Scaffold rival",
+  "finding": "Ankyrin-R loss can shorten latency yet increase block and amplitude loss.",
+  "limits": "Separate model and altered extracellular organization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.12",
+  "evidence_sets": [
+    "pmid-34180393"
+  ],
+  "show_limits": true,
+  "source_blob": "d6af1b9248ca39fa91fcc9beaebe311bb9cc2a1e",
+  "portfolio": "RP-082",
+  "pmid": "34180393"
+}

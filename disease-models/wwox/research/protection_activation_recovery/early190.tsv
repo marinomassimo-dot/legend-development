@@ -1,0 +1,7 @@
+family	expected	cells	latency_ms	current_pA	early	late	direct	published	difference	onset_below_3ms
+Pvalb	all	3	3.32	520.0	33.0	28.0	0.82857	0.82857	0.0	1
+Pvalb	one	17	2.32	560.0	46.0	40.0	0.91935	0.92105	0.01507	15
+Sst	all	17	8.04	240.0	14.0	11.0	0.71429	0.75	0.0	0
+Sst	one	3	3.4	240.0	18.0	12.0	0.66667	0.7	0.03922	1
+combined	all	20	7.56	260.0	16.5	12.5	0.76235	0.75735	0.0	1
+combined	one	20	2.4	540.0	44.0	38.5	0.90909	0.90918	0.01651	16
