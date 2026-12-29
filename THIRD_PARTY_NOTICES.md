@@ -18,6 +18,7 @@ records, and derived assets remain subject to their original terms.
 | DisMech | BSD-3-Clause declared by the public repository | PUBLIC — citation/audit only |
 | Drug-repurposing module sources (DGIdb claim sources, ChEMBL, Guide to PHARMACOLOGY, ClinPGx, openFDA, MATRIX drug list, UniChem, others) | per source; see `DATA_SOURCES.md` and `disease-models/wwox/research/drug_repurposing/catalog/README.md` ("Licence reconciliation") | MIXED — share-alike (ChEMBL CC BY-SA 3.0, GtoPdb ODbL / CC BY-SA 4.0, ClinPGx CC BY-SA 4.0) and non-commercial (DTC, CKB-CORE, CGI and others, inside DGIdb rows) terms apply to parts of the tracked data; the MIT licence does not cover those parts |
 | Public GEO series, iLINCS / LINCS L1000, ClinicalTrials.gov raw pages, NCBI RefSeq record NM_016373.4, PRISM and Drug Repurposing Hub tags, OmniPath-derived network edge tables | per source; see the section "Added components of the drug-repurposing and analysis work" below | MIXED — derived statistics and identifiers only, except the raw ClinicalTrials.gov pages, one RefSeq record and the share-alike edge tables, each described below |
+| SciPy 1.18.1 | BSD-3-Clause | PUBLIC — release-analysis dependency, installed separately |
 | NumPy 1.26.4 / 2.0.2 | BSD-3-Clause | PUBLIC — optional MD / release-analysis dependency, not redistributed |
 | OpenMM 8.1.1 | MIT for most source; LGPL for CUDA/OpenCL platforms; additional bundled notices may apply | MIXED — optional dependency, not redistributed |
 | PDBFixer 1.12 | MIT in the retained package metadata | PUBLIC — optional dependency, not redistributed |
@@ -153,6 +154,9 @@ previously working exploratory environment. It does not vendor these packages.
   (`requirements-analysis.txt`) — BSD-3-Clause:
   <https://github.com/numpy/numpy/tree/v1.26.4>
   and <https://github.com/numpy/numpy/tree/v2.0.2>
+- SciPy 1.18.1 (`requirements-analysis.txt`) provides numerical optimization and statistics.
+  The [SciPy license](https://github.com/scipy/scipy/blob/v1.18.1/LICENSE.txt) is BSD-3-Clause.
+  Binary distributions include separate notices for bundled libraries.
 - OpenMM 8.1.1 — most source is MIT; CUDA/OpenCL platforms are LGPL, with
   additional component notices:
   <https://github.com/openmm/openmm/releases/tag/8.1.1>

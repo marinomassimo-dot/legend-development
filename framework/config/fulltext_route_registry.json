@@ -1,5 +1,6 @@
 {
   ".claude/agents/fulltext-dossier.md": "complete_analysis",
+  ".claude/agents/legend-blind-reviewer.md": "not_applicable",
   ".claude/agents/legend-deepdive.md": "complete_analysis",
   ".claude/agents/legend-delegate.md": "not_applicable",
   ".claude/agents/legend-strategic-advisor.md": "not_applicable",

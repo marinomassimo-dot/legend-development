@@ -67,7 +67,7 @@ def run():
                 for key in ['Atp1a2 Atp1b2','Atp1a2 Atp1b1','Atp1a2 Fxyd1','Atp1a2 Atp1b2 Fxyd1','Atp1a1 Atp1b2','Atp1a2 Atp1b2 Ckb','Atp1a2 Atp1b2 Slc6a8']:
                     both=np.all([z[g]>0 for g in key.split()],axis=0)
                     rates=w@both
-                    co.append([policy,name,key,*n.sum(axis=1),*(n@both.astype(int)),*np.round(rates,5)])
+                    co.append([policy,name,key,*n.sum(axis=1),*(n @ both.astype(int)),*np.round(rates,5)])
     def out(file,cols,values):
         with (P/(file+'.tsv')).open('w') as stream:
             writer=csv.writer(stream,delimiter='\t',lineterminator='\n');writer.writerow(cols.split());writer.writerows(values)

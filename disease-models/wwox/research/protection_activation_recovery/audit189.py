@@ -36,7 +36,7 @@ def calc(cache,out):
                 for model in ['type_mouse_qc','exact']:
                     if model=='exact':
                         G=codes(joint)
-                        keep2=(G@G.sum(0))>=2
+                        keep2=(G @ G.sum(0))>=2
                         G=G[keep2]
                     else:
                         keep2=np.ones(mask.sum(),bool)
