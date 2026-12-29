@@ -1,0 +1,30 @@
+{
+  "id": "par-ea241",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 21,
+  "topics": [
+    "GJB6",
+    "Kv7",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-cm216",
+    "finding:par-ip241",
+    "finding:par-rs241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Electrical alternative",
+  "finding": "The same 40 Cx30 reference measurements occur twice across field-response panels. Coupling increases and basal output falls.",
+  "limits": "External gain of expression. Dye spread cannot identify metabolic transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-37040348"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-082",
+  "pmid": "37040348"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-di241",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery241.md",
+  "line": 13,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "ATP1A2",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-cd241",
+    "finding:par-co240",
+    "finding:par-ip241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Direction within pools",
+  "finding": "Main within-pool detection contrasts run opposite to the apparent linkage between genotype means.",
+  "limits": "One mutant sensitivity crosses unity. Sparse signals and developmental state could explain the pattern.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-tc241",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 29,
+  "topics": [
+    "Recruitment",
+    "Precision"
+  ],
+  "related": [
+    "finding:par-rt210",
+    "finding:par-ip241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Timing check",
+  "finding": "At equal event count, broader electrode participation raises the early fraction in 21 recordings and lowers it in 20.",
+  "limits": "Spontaneous organoid recordings. Reweighting changes the balance. No evoked WWOX response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-082",
+  "pmid": "43149623"
+}

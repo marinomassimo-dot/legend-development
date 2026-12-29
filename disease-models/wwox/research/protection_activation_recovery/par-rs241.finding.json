@@ -1,0 +1,31 @@
+{
+  "id": "par-rs241",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 7,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-wh240",
+    "finding:par-jc240",
+    "finding:par-ju241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Regional split",
+  "finding": "The lower relative Gja1 signal in three adult forebrain regions does not transfer to cerebellum, where Gjb6 drives the ratio.",
+  "limits": "Overlapping tags, bulk cell composition and regional pathology constrain extrapolation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-36828035",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-081",
+  "pmid": "36828035"
+}

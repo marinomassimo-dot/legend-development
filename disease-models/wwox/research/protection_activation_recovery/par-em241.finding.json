@@ -1,0 +1,31 @@
+{
+  "id": "par-em241",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 25,
+  "topics": [
+    "GJB6",
+    "KCNQ",
+    "Kv7"
+  ],
+  "related": [
+    "finding:par-ip241",
+    "finding:par-vo241",
+    "finding:par-km241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Endpoint mismatch",
+  "finding": "Near-reference afterhyperpolarization duration can coexist with partial recovery of field strength across separate cohorts.",
+  "limits": "Sample counts differ from the legend. KCNQ evidence in disconnection is abstract only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-37040348",
+    "pmid-38722742"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-082",
+  "pmid": "37040348"
+}

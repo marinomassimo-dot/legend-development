@@ -1474,3 +1474,9 @@ Reject the mosaic as an independent astrocyte validation. Preserve the pump-vers
 [Which signal survives joint regional testing?](../protection_activation_recovery/shared240.md) · [Paired review](2026-12-29.62.json)
 
 Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.
+
+### Cycle 241 · 2026-12-29 08:20:42 UTC
+
+[When would an energy gain improve glutamate handling?](../protection_activation_recovery/recovery241.md) · [Paired review](2026-12-29.63.json)
+
+Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold.

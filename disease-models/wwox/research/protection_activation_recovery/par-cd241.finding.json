@@ -1,0 +1,30 @@
+{
+  "id": "par-cd241",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery241.md",
+  "line": 11,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "ATP1A2",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-co240",
+    "finding:par-ju241",
+    "finding:par-di241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Co-detection challenge",
+  "finding": "Balancing both connexin detection states leaves the juvenile pump-to-transporter RNA ratio at 0.457 times control.",
+  "limits": "Post hoc overlap check. Detection cannot substitute for protein proximity or activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-081"
+}
