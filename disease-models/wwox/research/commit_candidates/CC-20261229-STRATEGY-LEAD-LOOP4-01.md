@@ -231,3 +231,7 @@ Retain paired priority. Test whether redox recovery changes the fraction recruit
 ### [Cycle 235 · Can excess firing coexist with poor recruitment?](../protection_activation_recovery/silence235.md)
 
 Keep the activation hypothesis separate from excess firing. Report all candidates, responders and rate conditional on response. Test tissue-level redox transfer and glial attribution against matched cell populations and regions. Proposed evidence qualification only.
+
+### [Cycle 236 · Is the astrocyte ion signature shared across genetic epilepsies?](../protection_activation_recovery/transfer236.md)
+
+Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence. Separate cell composition, regional effects and glutathione supply from recycling before selecting partners. Proposed evidence qualification only.

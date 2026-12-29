@@ -1444,3 +1444,9 @@ Retain paired priority. Test whether redox recovery changes the fraction recruit
 [Can excess firing coexist with poor recruitment?](../protection_activation_recovery/silence235.md) · [Paired review](2026-12-29.57.json)
 
 Keep the activation hypothesis separate from excess firing. Report all candidates, responders and rate conditional on response.
+
+### Cycle 236 · 2026-12-29 07:13:17 UTC
+
+[Is the astrocyte ion signature shared across genetic epilepsies?](../protection_activation_recovery/transfer236.md) · [Paired review](2026-12-29.58.json)
+
+Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence.

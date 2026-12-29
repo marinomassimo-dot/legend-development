@@ -1,0 +1,31 @@
+{
+  "id": "par-gs236",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "transfer236.md",
+  "line": 7,
+  "topics": [
+    "GSR",
+    "SLC1A2",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:par-xt236",
+    "finding:par-wa215",
+    "finding:par-rg236"
+  ],
+  "context": "WWOX · cycle 236 · public research",
+  "endpoint": "Specific exception",
+  "finding": "Three selected contrasts separate GSR from SLC1A2 while ATP1A2 changes sign.",
+  "limits": "Post hoc bulk ratio. Composition and region remain rival explanations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.58",
+  "evidence_sets": [
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f63ce07bc9274b7559bebd37f01bdd52747f4c94",
+  "portfolio": "RP-082"
+}

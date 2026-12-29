@@ -1,0 +1,30 @@
+{
+  "id": "par-sc236",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer236.md",
+  "line": 5,
+  "topics": [
+    "ALDH7A1",
+    "Astrocyte",
+    "Control"
+  ],
+  "related": [
+    "finding:par-xt236"
+  ],
+  "context": "WWOX · cycle 236 · public research",
+  "endpoint": "Self-check",
+  "finding": "Global cortex versus conditional astrocyte profiles correlate only 0.231 in the originating model.",
+  "limits": "Library preparation and deletion type differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.58",
+  "evidence_sets": [
+    "pmid-42525741",
+    "gse328106",
+    "gse329414"
+  ],
+  "show_limits": true,
+  "source_blob": "f63ce07bc9274b7559bebd37f01bdd52747f4c94",
+  "portfolio": "RP-081",
+  "pmid": "42525741"
+}

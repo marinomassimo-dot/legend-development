@@ -321,3 +321,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 234 · Which aspect of activity recovers when astrocyte redox balance improves?](activity234.md) · Retain paired priority. Test whether redox recovery changes the fraction recruited independently of rate in active cells.
 
 [Cycle 235 · Can excess firing coexist with poor recruitment?](silence235.md) · Keep the activation hypothesis separate from excess firing. Report all candidates, responders and rate conditional on response.
+
+[Cycle 236 · Is the astrocyte ion signature shared across genetic epilepsies?](transfer236.md) · Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence.
