@@ -1252,3 +1252,9 @@ The thalamic experiment does not identify a selective benefit of BHB. Retain the
 [A C5 relay can consume the cofactor it might restore](../protection_activation_recovery/donor203.md) · [Paired review](2026-12-29.25.json)
 
 Weaken the immediate donor rationale for triheptanoin with D-BHB. Preserve exploratory position for a delayed or direct route. A new Pcca to Pccb subunit question remains.
+
+### Cycle 204 · 2026-12-29 04:37:44 UTC
+
+[Separate a subunit ratio from reduced carboxylase activity](../protection_activation_recovery/subunits204.md) · [Paired review](2026-12-29.26.json)
+
+Pcca relative to Pccb remains lower across annotation choices. Higher relative Pccb accounts for much of the cortex contrast. Hold thiamine with biotin, retain the C7 qualification.

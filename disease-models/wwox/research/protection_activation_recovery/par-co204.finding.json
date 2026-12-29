@@ -1,0 +1,30 @@
+{
+  "id": "par-co204",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunits204.md",
+  "line": 23,
+  "topics": [
+    "SLC5A6",
+    "HLCS",
+    "Biotin"
+  ],
+  "related": [
+    "finding:par-ts204",
+    "finding:par-pa204",
+    "finding:par-pr204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Cofactor fork",
+  "finding": "The lower Hlcs point estimate disappears on restricting coding completeness. Slc5a6 remains lower.",
+  "limits": "No uptake, ligase function or cofactor occupancy measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-pr204",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "subunits204.md",
+  "line": 39,
+  "topics": [
+    "Biotin",
+    "SLC5A6",
+    "Triheptanoin"
+  ],
+  "related": [
+    "finding:par-pr203",
+    "finding:par-co204",
+    "finding:par-as204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Priority",
+  "finding": "Trans-endothelial delivery and cofactor occupancy remain unresolved. Keep biotin on hold.",
+  "limits": "Endothelial uptake is an intermediate endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "pmid-25809983",
+    "pmid-540014"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-077",
+  "pmid": "25809983"
+}

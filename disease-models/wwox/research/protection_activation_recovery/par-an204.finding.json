@@ -1,0 +1,29 @@
+{
+  "id": "par-an204",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunits204.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "PCCA",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-sa203",
+    "finding:par-ts204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Annotation",
+  "finding": "Complete coding Pcca relative to Pccb falls to 0.574 and 0.600 across S hippocampus and cortex.",
+  "limits": "Transcript estimates. No inference to mature protein.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-081"
+}

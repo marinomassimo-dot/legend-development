@@ -1,0 +1,31 @@
+{
+  "id": "par-pa204",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "subunits204.md",
+  "line": 25,
+  "topics": [
+    "MCCC1",
+    "MCCC2",
+    "PCCA",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-co204",
+    "finding:par-ru204",
+    "finding:par-as204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Parallel pair",
+  "finding": "Both carboxylase subunit ratios could share a composition cause. The second contrast depends on scope.",
+  "limits": "No protein stoichiometry from bulk transcript ratios.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-081"
+}

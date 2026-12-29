@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 204 · 2026-12-29 04:37:44 UTC
+
+[Paired delivery review](2026-12-29.26.json) · [Evidence and decision](../../protection_activation_recovery/subunits204.md)
+
+Endothelial uptake and intracellular cofactor availability are separate. No evidence that biotin reverses an inferred WWOX subunit imbalance. No tier movement.
+
 ### Cycle 203 · 2026-12-29 04:30:41 UTC
 
 [Paired delivery review](2026-12-29.25.json) · [Evidence and decision](../../protection_activation_recovery/donor203.md)

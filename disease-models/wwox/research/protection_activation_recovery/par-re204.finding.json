@@ -1,0 +1,30 @@
+{
+  "id": "par-re204",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "subunits204.md",
+  "line": 29,
+  "topics": [
+    "PCCA",
+    "PCCB",
+    "Myelin"
+  ],
+  "related": [
+    "finding:par-ts204",
+    "finding:par-ru204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Reference envelope",
+  "finding": "The range of Pcca to Pccb ratios in sorted populations permits a large shift. Removing only low-ratio myelinating cells would raise the ratio in most mixtures.",
+  "limits": "The most extreme compositions may be unrealistic.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "pmid-25186741",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-081",
+  "pmid": "25186741"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-ar204",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "subunits204.md",
+  "line": 37,
+  "topics": [
+    "GABA",
+    "PCCA",
+    "Propionate"
+  ],
+  "related": [
+    "finding:par-fp203",
+    "finding:par-pr204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Alternative route",
+  "finding": "Failed neuronal use of propionate can accompany PCC expression. GABA can change through an alternative mechanism.",
+  "limits": "Propionate is not a surrogate for all C5 or C7 substrates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "pmid-17286595",
+    "pmid-29339464"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-077",
+  "pmid": "17286595"
+}
