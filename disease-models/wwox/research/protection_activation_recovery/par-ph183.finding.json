@@ -1,0 +1,33 @@
+{
+  "id": "par-ph183",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing183.md",
+  "line": 28,
+  "topics": [
+    "GRIN1",
+    "GRIN2D",
+    "Kinetics"
+  ],
+  "related": [
+    "finding:par-ca183",
+    "finding:par-ph181",
+    "finding:par-ta183",
+    "finding:par-op183"
+  ],
+  "context": "WWOX · cycle 183 · public research",
+  "endpoint": "Phase counterexample",
+  "finding": "A fixed-peak GluN2D sensitivity reverses sign when coupling between N1 and the four receptor tails is varied at fixed marginals.",
+  "limits": "Pure receptor assumptions. No actual WWOX current estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.05",
+  "evidence_sets": [
+    "pmid-22641781",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "b607c2e99edf40f63ac5ce04e18696503fa1eba0",
+  "portfolio": "RP-082",
+  "pmid": "22641781"
+}

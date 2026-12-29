@@ -1,0 +1,30 @@
+{
+  "id": "par-cd183",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing183.md",
+  "line": 49,
+  "topics": [
+    "Lactate",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-du183",
+    "finding:par-op183",
+    "finding:par-mc181"
+  ],
+  "context": "WWOX · cycle 183 · public research",
+  "endpoint": "Compound decision",
+  "finding": "A change in early excitability could masquerade as better late energy recovery. Require late output per spike as well as local utilization.",
+  "limits": "No exposure or functional evidence for an incremental pair in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.05",
+  "evidence_sets": [
+    "pmid-30926749"
+  ],
+  "show_limits": true,
+  "source_blob": "b607c2e99edf40f63ac5ce04e18696503fa1eba0",
+  "portfolio": "RP-077",
+  "pmid": "30926749"
+}

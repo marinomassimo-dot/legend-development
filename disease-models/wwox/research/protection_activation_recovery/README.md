@@ -215,3 +215,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 181 · Receptor conditioning and enzyme availability](subunits181.md) · Separate delayed receptor gain from metabolic recovery. Full coding paths change the interpretation of hippocampal Srr RNA.
 
 [Cycle 182 · A two-cassette check of cell composition and conditioning](mixture182.md) · The adult mixture misses both P17 deletion levels and predicts the wrong hippocampal C1 direction. Keep cell identity, age and activity separate.
+
+[Cycle 183 · Receptor kinetics and the handover between inhibitory populations](timing183.md) · The Pvalb splice contrast reproduces in two cortical areas. The sign of a modeled current change depends on molecular phase. Preserve early and late inhibition as separate endpoints.

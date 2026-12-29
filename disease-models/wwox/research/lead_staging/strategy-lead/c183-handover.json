@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could loss of sustained inhibition coexist with precise first-spike timing?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 183 · targeted results. PMID 18245383, PMID 36075962, PMID 40592329 and GSE115746.",
+ "causal_statement": "Fast inhibitory recruitment may be preserved while later Sst-associated temporal integration fails. Strengthening early responses could then miss the limiting process.",
+ "falsifier": "Preserved Sst integration and late recruitment with reduced charge per verified spike would redirect attention to release or postsynaptic efficacy.",
+ "transfer_limit": "External cortical results. Receptor isoform shifts, synaptic plasticity and pathways are distinct. No direct WWOX subclass assignment.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/timing183.md) · RP-082"
+ ]
+}

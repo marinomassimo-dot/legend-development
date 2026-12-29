@@ -1,0 +1,30 @@
+{
+  "id": "par-rf183",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing183.md",
+  "line": 9,
+  "topics": [
+    "GRIN1",
+    "SRR",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-ra182",
+    "finding:par-sc183"
+  ],
+  "context": "WWOX · cycle 183 · public research",
+  "endpoint": "Independent reference",
+  "finding": "Matched 28,613 matrix columns and identified 22,625 labelled QC-passing cortical neurons for junction analysis.",
+  "limits": "Unperturbed mouse. A different assay from visual RiboTag.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.05",
+  "evidence_sets": [
+    "pmid-30382198",
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "b607c2e99edf40f63ac5ce04e18696503fa1eba0",
+  "portfolio": "RP-081",
+  "pmid": "30382198"
+}
