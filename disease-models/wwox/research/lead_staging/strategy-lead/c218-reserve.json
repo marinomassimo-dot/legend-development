@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does lower uptake capacity modify the timing response to a second intervention?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 218 · targeted results. PMID 43132334 and PMID 42039528.",
+ "causal_statement": "A loss of transport reserve could reduce the incremental change in evoked responses to GAT1 inhibition.",
+ "falsifier": "Unaltered incremental response timing despite lower uptake would challenge this mechanism.",
+ "transfer_limit": "The pharmacological evidence is from Slc6a1 disease. Wwox mosaic hippocampus has little common support.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/transport218.md) · RP-082"
+ ]
+}

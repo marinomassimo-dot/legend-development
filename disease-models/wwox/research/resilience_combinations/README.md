@@ -1336,3 +1336,9 @@ Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 ri
 [When one GABA transporter changes two feedback signals](../protection_activation_recovery/feedback217.md) · [Paired review](2026-12-29.39.json)
 
 Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test.
+
+### Cycle 218 · 2026-12-29 05:49:16 UTC
+
+[A common transporter ratio conceals three different numerators](../protection_activation_recovery/transport218.md) · [Paired review](2026-12-29.40.json)
+
+Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold.

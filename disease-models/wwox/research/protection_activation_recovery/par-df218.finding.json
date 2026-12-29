@@ -1,0 +1,29 @@
+{
+  "id": "par-df218",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transport218.md",
+  "line": 12,
+  "topics": [
+    "GAD1",
+    "GAD2",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-at218",
+    "finding:par-mc218"
+  ],
+  "context": "WWOX · cycle 218 · public research",
+  "endpoint": "Different mechanisms",
+  "finding": "One human WT library has very few of all three inhibitory markers. P17 cortex differs according to the Gad denominator.",
+  "limits": "These ratios cannot identify cell number.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.40",
+  "evidence_sets": [
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "d32fdfe770dd5affc5b81513e33d1fad0f5a60f5",
+  "portfolio": "RP-081"
+}

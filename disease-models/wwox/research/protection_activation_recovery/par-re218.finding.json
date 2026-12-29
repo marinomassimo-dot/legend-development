@@ -1,0 +1,28 @@
+{
+  "id": "par-re218",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transport218.md",
+  "line": 16,
+  "topics": [
+    "WWOX",
+    "Hippocampus",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-mc218",
+    "finding:par-ct218"
+  ],
+  "context": "WWOX · cycle 218 · public research",
+  "endpoint": "Regional exception",
+  "finding": "Hippocampal inhibitory Slc6a1 ratios are lower than in cortex.",
+  "limits": "Only 18 or 9 matched target cells. Same study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.40",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "d32fdfe770dd5affc5b81513e33d1fad0f5a60f5",
+  "portfolio": "RP-081"
+}

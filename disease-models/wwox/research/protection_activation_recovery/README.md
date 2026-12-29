@@ -285,3 +285,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 216 · Which component drives the cross-region connexin ratio?](tag216.md) · Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 rise. No evidence yet for a channel-directed pair.
 
 [Cycle 217 · When one GABA transporter changes two feedback signals](feedback217.md) · Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test.
+
+[Cycle 218 · A common transporter ratio conceals three different numerators](transport218.md) · Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold.
