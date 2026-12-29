@@ -6326,3 +6326,575 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External mouse type averages, selective inclusion and differing protocols. No established WWOX effect.
 - [Comparison and replay](protection_activation_recovery/predict188.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-271 — Does threshold timing create an apparent class difference in adaptation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 189 · targeted results. PMID 33184512 and PMID 24285899. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c189-window.json`.
+- **Causal statement:** Preferential loss of early spikes in one class could increase late/early ratios without preserving absolute late output.
+- **Falsifying experiment / counter:** If direct spike timing including the first response yields the same contrast across current levels and detection rules, lower the priority of counting bias.
+- **Transfer limit to WWOX:** Motor cortex features are external to WWOX. Integer compatibility does not locate the spike.
+- [Comparison and replay](protection_activation_recovery/motor189.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-272 — Could earlier recruitment narrow the useful operating range?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 190 · targeted results. PMID 34180393 and PMID 33184512. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c190-span.json`.
+- **Causal statement:** A membrane organization defect could make earlier spike initiation coexist with loss of late inhibitory firing on stronger input.
+- **Falsifying experiment / counter:** Equivalent late amplitude and preserved absolute inhibitory output across matched current and relative recruitment would lower this explanation.
+- **Transfer limit to WWOX:** Unperturbed mouse M1 and independent ankyrin-R perturbation. No WWOX-specific intervention.
+- [Comparison and replay](protection_activation_recovery/onset190.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-273 — Could membrane delivery of long Kv3.1 matter more than total Ank1?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 191 · targeted results. PMID 34180393 and PMID 42039528. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c191-tail.json`.
+- **Causal statement:** A compartment-specific change in channel anchoring could compromise late output without a decrease in PV gene-level RNA.
+- **Falsifying experiment / counter:** Preserved perisomatic AnkR, surface Kv3.1b and axonal output in independently identified Wwox PV cells would weaken the localization explanation.
+- **Transfer limit to WWOX:** External ankyrin perturbation. Public Wwox samples lack direct channel localization.
+- [Comparison and replay](protection_activation_recovery/scaffold191.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-274 — Can a tail shift affect anchoring and kinase sensitivity in opposite directions?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 192 · targeted results. PMID 34180393 and PMID 12598601. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c192-opposite.json`.
+- **Causal statement:** A lower proportion of Kv3.1b could reduce channel retention but preserve a greater fraction of available current under phosphorylation.
+- **Falsifying experiment / counter:** No corresponding protein shift, or an unchanged phosphorylation response at the same membrane channel density, would weaken this trade-off.
+- **Transfer limit to WWOX:** P17 RNA from a single family and channel data in other systems.
+- [Comparison and replay](protection_activation_recovery/tails192.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-275 — Could a shifted Kv3 subtype balance change neuromodulatory sensitivity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 193 · targeted results. PMID 10903572 and PMID 20705896. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c193-balance.json`.
+- **Causal statement:** A fall in the Kv3.1b pool relative to Kv3.2 could leave a modulator response while altering susceptibility to kinase-dependent loss of reliable firing.
+- **Falsifying experiment / counter:** Matched perisomatic channel balance and unaltered kinase-sensitive current in identified Wwox interneurons would oppose this mechanism.
+- **Transfer limit to WWOX:** Mouse cortical RNA and unrelated receptor and channel comparisons. No assignment to the Baylor intervention.
+- [Comparison and replay](protection_activation_recovery/development193.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-276 — Is a time-limited splicing deviation shared by multiple cortical cell classes?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 194 · targeted results. PMID 29875359 and PMID 34634460. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c194-stage.json`.
+- **Causal statement:** A partial shift towards earlier splicing states could reduce effective inhibition without a uniform change in first-spike properties.
+- **Falsifying experiment / counter:** Loss of age alignment on independent cell-resolved, composition-adjusted comparisons or unaltered inhibitory output at equivalent maturity would weaken this account.
+- **Transfer limit to WWOX:** Small bulk RNA series and age references from different preparations.
+- [Comparison and replay](protection_activation_recovery/interval194.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-277 — Could apparent mitochondrial protection coexist with poorer local calcium clearance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 195 · targeted results. PMID 30080851 and PMID 20510449. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c195-local.json`.
+- **Causal statement:** A change in calcium-sensitive ATP exchange could preserve matrix ATP while local cytosolic supply lags during repeated input.
+- **Falsifying experiment / counter:** Synchronous recovery of matrix and local ATP at matched demand, without residual local calcium or response delay, would weaken this dissociation.
+- **Transfer limit to WWOX:** No established neuronal flux direction or assignment of the splice event to the affected compartment.
+- [Comparison and replay](protection_activation_recovery/classes195.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-278 — Does loss of the estimated skipped Slc25a25 pool precede a change in nucleotide reserve?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 196 · targeted results. GSE158681, GSE158682, PMID 30080851. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c196-pools.json`.
+- **Causal statement:** Reduced contribution of a cassette-negative carrier could alter recovery even if inclusion-positive abundance is stable.
+- **Falsifying experiment / counter:** Preserved skipped protein, or unchanged calcium-dependent reserve recovery with verified loss of that form, would weaken this mechanism.
+- **Transfer limit to WWOX:** Estimated path assignment depends on annotation. Mouse tissue gives no direction of human transport.
+- [Comparison and replay](protection_activation_recovery/carrier196.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-279 — Is there a range of demand over which a reserve change precedes transmission failure?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 197 · targeted results. PMID 28414271, PMID 33196637, PMID 40916622. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c197-window.json`.
+- **Causal statement:** A change in fuel access could alter the reserve available for later work before first-pass conduction separates.
+- **Falsifying experiment / counter:** If the reserve difference persists across comparable demand yet cannot predict any later loss of transmission or recovery, the functional link weakens.
+- **Transfer limit to WWOX:** Isolated optic nerve and cerebellar preparations have different substrates and output measures.
+- [Comparison and replay](protection_activation_recovery/assignment197.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-280 — Can the order of ATP and electrical recovery change within a single recovery episode?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 198 · targeted results. PMID 33196637 and PMID 28414271. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c198-phase.json`.
+- **Causal statement:** Delayed onset of ATP recovery could coexist with ATP crossing a later threshold first when transmission recovery is disproportionately slow.
+- **Falsifying experiment / counter:** Persistence of the same order across onset, later thresholds and sustained work in matched fibers despite a measurable recovery delay would weaken the phase-specific claim.
+- **Transfer limit to WWOX:** Plp-null model. Different trace counts and a relative sensor cannot establish an axonal mechanism or WWOX transfer.
+- [Comparison and replay](protection_activation_recovery/reversal198.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-281 — Does timing dispersion contribute to the Wwox evoked response deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 199 · targeted results. PMID 33914858 and PMID 32000863. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c199-jitter.json`.
+- **Causal statement:** Less synchronous arrival may reduce measured peak output even when some recruited axons still conduct.
+- **Falsifying experiment / counter:** An unchanged arrival distribution and proportionate loss of successful spikes after a broad detection window would favor failure of recruitment or conduction.
+- **Transfer limit to WWOX:** Whole motor evoked responses include peripheral contributions. Analytical examples do not identify the cause in Wwox.
+- [Comparison and replay](protection_activation_recovery/baseline199.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-282 — Could nutrient transfer fall through loss of myelin area while transporter density is preserved?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 200 · targeted results. PMID 38267524, GSE158681 and GSE158682. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c200-surface.json`.
+- **Causal statement:** Reduced myelinated contact area may lower absolute metabolic transfer even with preserved or increased transporters per remaining surface.
+- **Falsifying experiment / counter:** Unchanged local transfer after matching demand and accounting for available membrane, or a clear density loss explaining the entire reduction, would weaken the area account.
+- **Transfer limit to WWOX:** Relative expression against myelin markers cannot give the direction of local protein density or transport.
+- [Comparison and replay](protection_activation_recovery/glial200.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-283 — Can a glial handoff fail despite preserved substrate entry?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 201 · targeted results. GSE158684, PMID 23637189 and PMID 33472059. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c201-handoff.json`.
+- **Causal statement:** A structural or conductive failure at the astrocyte to oligodendrocyte interface could limit local fuel transfer during activity even with adequate upstream supply.
+- **Falsifying experiment / counter:** Preserved recipient transfer and functional recovery with comparable contact area and demand despite the RNA contrast weaken this route.
+- **Transfer limit to WWOX:** P17 nuclear labels and heterologous coupling studies cannot determine transfer in WWOX.
+- [Comparison and replay](protection_activation_recovery/sources201.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-284 — Can higher spontaneous inhibition coexist with worse late recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 202 · targeted results. PMID 36197967, PMID 17409226 and PMID 33536056. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c202-frequency.json`.
+- **Causal statement:** A fuel-sensitive shift in release probability may preferentially increase early output while impaired spike recruitment limits late inhibition.
+- **Falsifying experiment / counter:** At fixed glucose, increased charge per command with intact late timing, preserved axonal recruitment and matched work weakens this account.
+- **Transfer limit to WWOX:** The thalamic spontaneous and hippocampal evoked comparisons do not test the same population or intervention.
+- [Comparison and replay](protection_activation_recovery/baseline202.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-285 — Could a C5 relay transiently compete for a CoA transfer before providing propionyl carbon?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 203 · targeted results. PMID 19666922 and PMID 23072752. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c203-debt.json`.
+- **Causal statement:** When activation requires succinyl-CoA, direct net donation to another ketone may require turnover or an alternative route.
+- **Falsifying experiment / counter:** An immediate increase in C4 use explained by independent net succinyl-CoA supply through the same relay, or an activation route without SCOT, would weaken this account.
+- **Transfer limit to WWOX:** The direct one-pass constraint is not the balance of a cycling mitochondrial system.
+- [Comparison and replay](protection_activation_recovery/donor203.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-286 — Is the shared subunit contrast compatible with one cellular mixture change?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 204 · targeted results. GSE52564 and GSE158681/2. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c204-pcc.json`.
+- **Causal statement:** Differences in the contribution of endothelial cells and glial maturation could lower both carboxylase ratios and the Slc5a6 signal.
+- **Falsifying experiment / counter:** Failure of compatible mixtures under separate markers followed by persistent imbalances in cell-resolved observations would weaken the composition account.
+- **Transfer limit to WWOX:** RNA ratios do not specify amount of assembled protein or activity.
+- [Comparison and replay](protection_activation_recovery/subunits204.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-287 — Could seizure-associated vascular development change apparent nutrient access?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 205 · targeted results. PMID 33914858, PMID 24305053 and GSE158682. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c205-vascular.json`.
+- **Causal statement:** Reduced growth of the vascular bed after early network abnormalities could lower delivery even at preserved transporter density.
+- **Falsifying experiment / counter:** An early drop in transport per unit vascular area with intact vascular development would oppose this specific account.
+- **Transfer limit to WWOX:** Marker multipliers do not measure angiogenesis, flux or causal timing.
+- [Comparison and replay](protection_activation_recovery/mixture205.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-288 — Does a Pvalb-specific change of the beta subunit precede a failure of inhibitory persistence?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 206 · targeted results. PMID 42039528 and GSE158684. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c206-pvalb.json`.
+- **Causal statement:** Pccb could increase in surviving Pvalb cells, moving the RNA ratio without loss of Pcca and without improving late recruitment.
+- **Falsifying experiment / counter:** Comparable changes in disjoint matched classes or a sign reversal on robust normalization would undermine specificity.
+- **Transfer limit to WWOX:** A mosaic subgroup is not an enzyme assay and is not an independent early knockout replication.
+- [Comparison and replay](protection_activation_recovery/cofactor206.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-289 — Does late inhibition lose its timing despite axonal recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 207 · targeted results. PMID 28099850 and PMID 38266642. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c207-latency.json`.
+- **Causal statement:** A release delay could limit repeated inhibition after energetic recovery.
+- **Falsifying experiment / counter:** Normal timing and charge per arriving spike despite reduced recruitment would refute a release-delay explanation.
+- **Transfer limit to WWOX:** No cortical Wwox late-charge data in these comparisons.
+- [Comparison and replay](protection_activation_recovery/specificity207.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-290 — Does a rise in GABA predict sustained inhibitory output beyond a parallel rise in controls?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 208 · targeted results. PMID 37620341 and PMID 34634460. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c208-pool.json`.
+- **Causal statement:** A precursor could enlarge the detectable GABA pool in both groups without specifically restoring late inhibition.
+- **Falsifying experiment / counter:** A selective improvement versus treated controls in late inhibitory charge at matched recruitment and timing would challenge a pool-only effect.
+- **Transfer limit to WWOX:** PCCB knockdown organoids have no WWOX-specific functional rescue measurement.
+- [Comparison and replay](protection_activation_recovery/pool208.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-291 — Does restored coordination survive conditioning on observation coverage and firing rate?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 209 · targeted results. PMID 37620341 and PMID 25339742. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c209-coverage.json`.
+- **Causal statement:** The chance of an observable organized response could change separately from the timing of detected events.
+- **Falsifying experiment / counter:** A change persisting with the same channels, work, latency and denominators would weaken a sampling-only explanation.
+- **Transfer limit to WWOX:** No cross-model equivalence of timing indices or wells.
+- [Comparison and replay](protection_activation_recovery/observability209.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-292 — Is the sign of a rate–coordination association repeatable within a neural preparation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 210 · targeted results. PMID 43149623 and PMID 25339742. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c210-timing.json`.
+- **Causal statement:** A stable coupling phenotype could persist in subsequent time windows under the same channel support.
+- **Falsifying experiment / counter:** Opposite or near-random concordance of the signs in later windows would weaken its use as a stable marker.
+- **Transfer limit to WWOX:** Spontaneous organoids do not assay stimulus recovery and are not WWOX-specific.
+- [Comparison and replay](protection_activation_recovery/coordination210.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-293 — Is a stable timing component concealed by fluctuations in shared burst rate?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 211 · targeted results. PMID 43149623 and PMID 25339742. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c211-timescale.json`.
+- **Causal statement:** The broad population envelope could account for apparent repeatable precision at high firing.
+- **Falsifying experiment / counter:** Short-lag coincidence that survives local count-preserving timing controls would weaken an envelope-only explanation.
+- **Transfer limit to WWOX:** Spontaneous activity in non-WWOX organoids, without evoked input.
+- [Comparison and replay](protection_activation_recovery/stability211.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-294 — Could apparent precision improve simply by eliminating off-time discharge?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 212 · targeted results. PMID 43149623 and PMID 34539351. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c212-fraction.json`.
+- **Causal statement:** Removing off-time spikes can raise relative coincidence despite a lower absolute number of timely events.
+- **Falsifying experiment / counter:** A simultaneous gain in absolute timely output at equal stimulation and no excess delayed activity would oppose simple suppression.
+- **Transfer limit to WWOX:** Spontaneous data and a different Kv3 compound do not establish benefit in WWOX.
+- [Comparison and replay](protection_activation_recovery/precision212.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-295 — Can intact late absolute output be distinguished from deletion of off-time events?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 213 · targeted results. PMID 43149623 and PMID 34539351. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c213-reserve.json`.
+- **Causal statement:** A treatment might improve a normalized timing measure across multiple electrodes solely by removing activity.
+- **Falsifying experiment / counter:** More absolute timely responses per command without a larger pathological burden would challenge deletion alone.
+- **Transfer limit to WWOX:** The constructed selector is illustrative. The recording set is spontaneous and lacks WWOX labels.
+- [Comparison and replay](protection_activation_recovery/fraction213.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-296 — Is an apparent failure of visual persistence inherited from earlier in the relay?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 214 · targeted results. PMID 33914858, PMID 34747138 and PMID 36779245. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c214-relay.json`.
+- **Causal statement:** Dispersion upstream of cortex could weaken a subsequent cortical peak even with normal local recovery.
+- **Falsifying experiment / counter:** Preserved ganglion output and optic arrival time with a cortical decrement conditional on that input would weaken an upstream-only explanation.
+- **Transfer limit to WWOX:** No validated paired timing evidence in the reviewed WOREE aggregate cohorts.
+- [Comparison and replay](protection_activation_recovery/relay214.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-297 — Does the same Cx43 to Cx30 ratio reflect different glial responses across regions?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 215 · targeted results. GSE215425 and PMID 23637189. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c215-switch.json`.
+- **Causal statement:** A persistent ratio shift could reflect lower astrocyte Cx43 in forebrain but higher Cx30 in cerebellum.
+- **Falsifying experiment / counter:** Loss of this contrast with matched animal tags and alternative astrocyte references would weaken a regional response.
+- **Transfer limit to WWOX:** Gja1 and Gjb6 RNA do not establish channel content or a specific metabolic deficit.
+- [Comparison and replay](protection_activation_recovery/junction215.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-298 — Does reduced GAT3 modify the duration of a glial feedback signal after demand?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 216 · targeted results. GSE215425 and PMID 37040348. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c216-gat.json`.
+- **Causal statement:** Astrocytic GABA transport could change feedback even without a rise in Cx30.
+- **Falsifying experiment / counter:** Preserved transport and feedback kinetics at matched release would undermine this explanation.
+- **Transfer limit to WWOX:** Slc6a11 emerged from one post hoc peer comparison. The direction of flux is unmeasured.
+- [Comparison and replay](protection_activation_recovery/tag216.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-299 — Can GABA retention coexist with weaker delayed A1 feedback?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 217 · targeted results. PMID 27886179, PMID 22420899 and GSE215425. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c217-split.json`.
+- **Causal statement:** Less inward GAT3 could prolong ambient GABA while reducing delayed A1-linked suppression.
+- **Falsifying experiment / counter:** Intact delayed suppression and adenosine timing despite reduced uptake at matched release would oppose this model.
+- **Transfer limit to WWOX:** Transport direction depends on region and ionic state. Adult P47T RNA cannot decide it.
+- [Comparison and replay](protection_activation_recovery/feedback217.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-300 — Does lower uptake capacity modify the timing response to a second intervention?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 218 · targeted results. PMID 43132334 and PMID 42039528. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c218-reserve.json`.
+- **Causal statement:** A loss of transport reserve could reduce the incremental change in evoked responses to GAT1 inhibition.
+- **Falsifying experiment / counter:** Unaltered incremental response timing despite lower uptake would challenge this mechanism.
+- **Transfer limit to WWOX:** The pharmacological evidence is from Slc6a1 disease. Wwox mosaic hippocampus has little common support.
+- [Comparison and replay](protection_activation_recovery/transport218.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-301 — Is the cortical GAD65 shift a useful reserve or a response to demand?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 219 · targeted results. GSE158682, PMID 42039528 and PMID 20664610. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c219-gad.json`.
+- **Causal statement:** A shift to GAD65 could help maintain directly synthesized terminal GABA during intense activity.
+- **Falsifying experiment / counter:** Loss of the shift within comparable interneurons or unchanged late release after accounting for initial recruitment would weaken this model.
+- **Transfer limit to WWOX:** Bulk and mosaic samples differ. The shift is reversed in human organoids.
+- [Comparison and replay](protection_activation_recovery/regional219.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-302 — Can one inhibitory composition explain the two GABA ratios and predict another feature?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 220 · targeted results. GSE77243 and GSE158682. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c220-mixture.json`.
+- **Causal statement:** A higher SST contribution at the expense of PV could alter both synthesis and transporter ratios.
+- **Falsifying experiment / counter:** A third independent feature inconsistent with any mixture fitting both ratios would reject the fixed reference model.
+- **Transfer limit to WWOX:** Adult RiboTag constraints cannot exclude a different juvenile mixture.
+- [Comparison and replay](protection_activation_recovery/identity220.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-303 — Is a within-cell expression change needed beyond adult reference contributions?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 221 · targeted results. GSE77243 and GSE158682. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c221-holdout.json`.
+- **Causal statement:** A fixed adult mixture may fail because juvenile cells alter GAD balance independently of Pvalb or Kcnc1.
+- **Falsifying experiment / counter:** A mixture of developmentally matched profiles fitting independent markers as well as both selected ratios would weaken the requirement.
+- **Transfer limit to WWOX:** The grid is finite and shared markers can fail together.
+- [Comparison and replay](protection_activation_recovery/mixture221.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-304 — Do juvenile and adult Wwox models retain different imbalances after mixture adjustment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 222 · targeted results. GSE77243, GSE158682 and GSE215425. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c222-diverge.json`.
+- **Causal statement:** Synthesis balance could be more altered in P17 deletion while uptake relative to packaging could be more altered in P47T.
+- **Falsifying experiment / counter:** An independent age and source matched reference reproducing each ratio without a residual would undermine this interpretation.
+- **Transfer limit to WWOX:** Reference and genotype differ together. No causal age gradient has been estimated.
+- [Comparison and replay](protection_activation_recovery/continuous222.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-305 — Does redistribution of the non-PV non-SST non-VIP contribution explain adult P47T RNA?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 223 · targeted results. GSE115746, GSE215425 and PMID 25120439. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c223-extra.json`.
+- **Causal statement:** A lower relative contribution of Lamp5-rich input could account for low uptake RNA relative to packaging.
+- **Falsifying experiment / counter:** An incompatible direction for additional independently selected markers would argue against the fixed four-class explanation.
+- **Transfer limit to WWOX:** Profiles are from different regions and captured cells. Slc6a1 also has non-neuronal sources.
+- [Comparison and replay](protection_activation_recovery/expanded223.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-306 — Does impaired maintenance coexist with preserved access to a new response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 224 · targeted results. PMID 19403750, PMID 24062646 and PMID 42589596. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c224-window.json`.
+- **Causal statement:** A mechanism limiting ongoing activity could spare the initial afferent response to a subsequent input.
+- **Falsifying experiment / counter:** Uniform loss of early recruitment and longer refractory time accounting for late failures would weaken selective loss of maintenance.
+- **Transfer limit to WWOX:** Published experiments involve different compounds and intact non-WWOX preparations.
+- [Comparison and replay](protection_activation_recovery/markers224.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-307 — Is increased motion driven by easier initiation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 225 · targeted results. GSE215425, PMID 24747358 and PMID 30295716. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c225-init.json`.
+- **Causal statement:** A regional change in Gpr6 signalling may modify initiation without altering maintained output.
+- **Falsifying experiment / counter:** Equivalent starts and more sustained output at matched input would redirect the inference.
+- **Transfer limit to WWOX:** Tissue and mosaic comparisons disagree on cellular origin. No WWOX intervention.
+- [Comparison and replay](protection_activation_recovery/source225.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-308 — Does a cortical Pdxk/Pdxp shift survive common cellular support?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 226 · targeted results. GSE158682, GSE52564 and PMID 3989538. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c226-balance.json`.
+- **Causal statement:** Kinase expression relative to phosphatase may fall in specific cells even with stable PNPO.
+- **Falsifying experiment / counter:** Loss or reversal of the contrast within classes would deprioritize a shared cell-intrinsic explanation.
+- **Transfer limit to WWOX:** One P17 region and post hoc selection. Expression cannot establish net PLP.
+- [Comparison and replay](protection_activation_recovery/capacity226.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-309 — Is the kinase ratio specifically shifted within shared hippocampal sources?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 227 · targeted results. PMID 42039528 and PMID 38856179. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c227-kinase.json`.
+- **Causal statement:** Region-specific adaptation could lower Pdxk relative to Pdxp in hippocampal excitatory neurons.
+- **Falsifying experiment / counter:** Loss under common animal weighting, subclass restriction or isolated UMI sensitivity would weaken the localization.
+- **Transfer limit to WWOX:** Postnatal perturbation, sparse counts and no indication of PLP occupancy.
+- [Comparison and replay](protection_activation_recovery/balance227.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-310 — Does the regional signal reflect altered coagonist-dependent plasticity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 228 · targeted results. PMID 42039528, PMID 33158959 and PMID 9892700. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c228-plasticity.json`.
+- **Causal statement:** Lower cofactor-dependent D-serine production could impair excitatory plasticity without a primary GABA deficit.
+- **Falsifying experiment / counter:** Preserved coagonist production and plasticity at comparable recruitment despite low available PLP argue against this route.
+- **Transfer limit to WWOX:** Exploratory regional RNA and a different genetic model of serine racemase loss.
+- [Comparison and replay](protection_activation_recovery/contrast228.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-311 — Does the rise in a cofactor ratio persist as useful inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 229 · targeted results. PMID 38856179 and PMID 23567067. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c229-occupancy.json`.
+- **Causal statement:** Pyridoxal depletion may produce a ratio change with little new occupied GAD.
+- **Falsifying experiment / counter:** Demonstrated new occupied enzyme and late inhibitory output despite an unchanged total pool would support redistribution.
+- **Transfer limit to WWOX:** Different assays and two opposing WT numerator changes. No relevant WWOX exposure demonstrated.
+- [Comparison and replay](protection_activation_recovery/chem229.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-312 — Does a shift of the GABA shunt differ by inhibitory subclass?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 230 · targeted results. PMID 42039528, PMID 32584476 and PMID 12612025. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c230-disposal.json`.
+- **Causal statement:** Abat relative to downstream Aldh5a1 may increase in cortical Pvalb-labelled neurons and decline in other inhibitory cells.
+- **Falsifying experiment / counter:** Loss on matched source weighting or lack of a GABA carbon difference at equivalent uptake weakens this account.
+- **Transfer limit to WWOX:** Post hoc bulk and mosaic contrasts. GABA pool size does not establish phasic release.
+- [Comparison and replay](protection_activation_recovery/peer230.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-313 — Does a non-PV population account for the downstream shunt signal?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 231 · targeted results. PMID 42039528 and PMID 20570675. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c231-comparison.json`.
+- **Causal statement:** Higher Aldh5a1 may localize to a subset of non-Pvalb isocortical targets.
+- **Falsifying experiment / counter:** Disappearance after shared-animal and subtype restriction challenges a specific downstream adaptation.
+- **Transfer limit to WWOX:** Exploratory pooled nuclear RNA. No evidence of increased enzyme turnover.
+- [Comparison and replay](protection_activation_recovery/mito231.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-314 — Does higher Lamp5 Aldh5a1 coexist with greater or lower shunt activity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 232 · targeted results. PMID 42039528, PMID 19300440 and PMID 41032616. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c232-sign.json`.
+- **Causal statement:** The RNA rise could reflect inactive oxidized enzyme or accelerated disposal that reduces synaptic availability.
+- **Falsifying experiment / counter:** Preserved enzyme activity and GABA flux at matched uptake with no change in late output would weaken both functional interpretations.
+- **Transfer limit to WWOX:** Targeted mosaic labels and external work in another genotype. No direct protein data.
+- [Comparison and replay](protection_activation_recovery/local232.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-315 — Could astrocyte redox control neuronal activity independently of a PLP sink?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 233 · targeted results. PMID 42525741, GSE158681 and GSE158682. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c233-glia.json`.
+- **Causal statement:** A persistent glial response may curtail spontaneous or evoked activity without tracking seizure threshold.
+- **Falsifying experiment / counter:** Absent glial redox and ion phenotypes despite reduced activity would weaken this route.
+- **Transfer limit to WWOX:** ALDH7A1 deficiency is distinct from WWOX. No WWOX astrocyte protein or P6C measurement here.
+- [Comparison and replay](protection_activation_recovery/lys233.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-316 — Does redox support recruit previously silent neurons?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 234 · targeted results. PMID 42525741 Fig. 4 and Table S1. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c234-recruitment.json`.
+- **Causal statement:** An astrocyte response could change the fraction recruited separately from event rate in already active cells.
+- **Falsifying experiment / counter:** A control-adjusted gain confined to active-cell frequency with unchanged recruitment would weaken re-entry.
+- **Transfer limit to WWOX:** Aldh7a1 loss is a separate model. Spontaneous events do not identify useful output.
+- [Comparison and replay](protection_activation_recovery/activity234.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-317 — Could high spontaneous rates mask poor recruitment in Wwox?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 235 · targeted results. PMID 34747138 Fig. 3 and PMID 42525741 Fig. 4. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c235-denom.json`.
+- **Causal statement:** A small active fraction could coexist with rapidly firing recruited neurons.
+- **Falsifying experiment / counter:** Similar or higher participation with temporally precise responses would weaken the recruitment explanation.
+- **Transfer limit to WWOX:** A first-spike requirement omits failures. No all-cell WWOX estimate is implied.
+- [Comparison and replay](protection_activation_recovery/silence235.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-318 — Does astrocytic support diverge from glutamate handling?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 236 · targeted results. GSE158682, GSE215425, GSE156243 and PMID 42525741. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c236-divergence.json`.
+- **Causal statement:** GSR and SLC1A2 may separate across some WWOX models even if a broader ion signature fails.
+- **Falsifying experiment / counter:** A shift explained by composition or region or absence of altered functional recovery would weaken this route.
+- **Transfer limit to WWOX:** Exploratory gene selection and mixed tissue do not establish coupling.
+- [Comparison and replay](protection_activation_recovery/transfer236.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-319 — Can shared GSR to SLC1A2 shifts reflect different limiting functions?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 237 · targeted results. GSE158681, GSE158682, GSE156243, GSE215425 and PMID 27585449. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c237-distinct.json`.
+- **Causal statement:** Reduced clearance in early loss and glial redox adaptation in a missense cortex may create a similar bulk ratio.
+- **Falsifying experiment / counter:** Concordant cell-resolved uptake and recycling changes despite a contrasting bulk pattern would weaken this distinction.
+- **Transfer limit to WWOX:** Gene ratio selected after inspection. Age, region and cell composition differ.
+- [Comparison and replay](protection_activation_recovery/balance237.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-320 — Is the astrocyte pump-to-transporter contrast a response to neuron activity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 238 · targeted results. GSE158684 and PMID 33914858. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c238-attribution.json`.
+- **Causal statement:** An astrocyte response to altered input could leave extra transporter RNA relative to pump RNA without faster local removal.
+- **Falsifying experiment / counter:** Failure to transfer with neuronal state at matched glial genotype or evidence of independent glial deletion would weaken this account.
+- **Transfer limit to WWOX:** Extreme nuclear RNA depletion reaches multiple lineages in single pools. Mature oligodendrocyte protein was reported preserved.
+- [Comparison and replay](protection_activation_recovery/cell238.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-321 — Could first-pulse and cumulative transporter deficits coexist?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 239 · targeted results. PMID 27354390, PMID 24901986 and PMID 42039528. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c239-demand.json`.
+- **Causal statement:** Reduced surface abundance may lower initial clearance while sodium burden further slows a later response.
+- **Falsifying experiment / counter:** Preserved gradients and constant relative delay under matched demand would weaken the extra load component.
+- **Transfer limit to WWOX:** Another ATP1A2 genotype supplies the precedent. No adequate glial mosaic comparison.
+- [Comparison and replay](protection_activation_recovery/pump239.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-322 — Does regional connexin organization predict residual transport capacity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 240 · targeted results. GSE215425, PMID 36828035 and PMID 30963115. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c240-regional.json`.
+- **Causal statement:** Variation in astrocyte connexin balance might alter how local load affects glutamate removal and precision.
+- **Falsifying experiment / counter:** Absence of the association at matched cell state and no local coupling or clearance change would weaken this route.
+- **Transfer limit to WWOX:** Exploratory tag-level contrast in one cohort. Tissue expression does not establish astrocyte coupling.
+- [Comparison and replay](protection_activation_recovery/shared240.md) · RP-082
+- **Not medical advice.**
