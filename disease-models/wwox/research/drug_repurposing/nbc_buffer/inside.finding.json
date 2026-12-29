@@ -1,0 +1,31 @@
+{
+  "id": "nbc-ph-inside",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 42,
+  "topics": [
+    "CA2",
+    "SLC4A4",
+    "pH"
+  ],
+  "related": [
+    "finding:nbc-ph-joint",
+    "finding:nbc-ph-transfer",
+    "finding:nbc-ph-outside",
+    "finding:nbc-ph-trains"
+  ],
+  "context": "Non-WWOX cultures and slices.",
+  "endpoint": "Does CAII control both sides equally?",
+  "finding": "CAII loss slowed recovery from intracellular alkalosis in culture. Extracellular alkaline shifts in slices were similar.",
+  "limits": "Different preparations and workloads.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc4560583",
+    "pmid25820238",
+    "pmid10878599"
+  ],
+  "show_limits": true
+}

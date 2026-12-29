@@ -1,0 +1,28 @@
+{
+  "id": "nbc-ph-joint",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 17,
+  "topics": [
+    "SLC4A4",
+    "CA2",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nbc-ph-rna",
+    "finding:nbc-ph-mixture",
+    "finding:nbc-ph-inside"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "Is CAII lower alongside Slc4a4?",
+  "finding": "Joint detection in 38/227 controls and 20/191 loss profiles. Car2 changes sign with selection.",
+  "limits": "Sparse RNA. No proof of a coupled loss.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

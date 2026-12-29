@@ -1,0 +1,27 @@
+{
+  "id": "nbc-ph-cost",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 46,
+  "topics": [
+    "SLC4A4",
+    "ATP"
+  ],
+  "related": [
+    "finding:nbc-ph-alternate",
+    "finding:nbc-ph-switch",
+    "finding:ck-glul-peak"
+  ],
+  "context": "Non-WWOX neocortical slices under metabolic inhibition.",
+  "endpoint": "Could better pH recovery cost ATP?",
+  "finding": "NBCe1 loss worsened cellular acidification. NBC blockade attenuated ATP reporter decline in another comparison.",
+  "limits": "Chemical ischemia and activity are different challenges.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc10705779"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "nbc-ph-mixture",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 30,
+  "topics": [
+    "CA2",
+    "Myelin",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nbc-ph-joint",
+    "finding:nbc-ph-tissue",
+    "finding:nbc-ph-membrane"
+  ],
+  "context": "Mouse cortex reference fractions and juvenile Wwox tissue.",
+  "endpoint": "Can tissue CAII be assigned to astrocytes?",
+  "finding": "Car2 is also abundant in myelinating cells. Relative to mature myelin transcripts its ratio is 1.77x in hippocampus and 1.02x in cortex.",
+  "limits": "Denominators are disease sensitive.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse52564"
+  ],
+  "show_limits": true
+}

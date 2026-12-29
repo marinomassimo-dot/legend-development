@@ -1,0 +1,27 @@
+{
+  "id": "nbc-ph-transfer",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 40,
+  "topics": [
+    "SLC4A4",
+    "Bicarbonate"
+  ],
+  "related": [
+    "finding:nbc-ph-inside",
+    "finding:nbc-ph-switch",
+    "finding:nbc-ph-decision"
+  ],
+  "context": "Non-WWOX mouse somatosensory cortex.",
+  "endpoint": "Can partial NBCe1 loss affect pH?",
+  "finding": "Partial astrocyte knockdown exposed extracellular acidification during sensory activation.",
+  "limits": "No quantitative calibration for WWOX or repeated seizures.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc7545092"
+  ],
+  "show_limits": true
+}

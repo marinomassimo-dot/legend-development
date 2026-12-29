@@ -1,0 +1,29 @@
+{
+  "id": "nbc-ph-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 19,
+  "topics": [
+    "SLC4A4",
+    "Cortex"
+  ],
+  "related": [
+    "finding:nbc-ph-rna",
+    "finding:nbc-ph-boundary",
+    "finding:nbc-ph-mixture",
+    "finding:nbc-ph-rival"
+  ],
+  "context": "Juvenile mouse tissue, neuronal deletion.",
+  "endpoint": "Which region survives marker changes?",
+  "finding": "Cortical Slc4a4 relative to two panels is 0.65x and 0.63x. Hippocampal ratios straddle one.",
+  "limits": "No pH or protein measurements. Same family as nuclear data.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "nbc-ph-outside",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 44,
+  "topics": [
+    "CA4",
+    "CA14",
+    "pH"
+  ],
+  "related": [
+    "finding:nbc-ph-membrane",
+    "finding:nbc-ph-inside",
+    "finding:nbc-ph-decision"
+  ],
+  "context": "Non-WWOX mouse hippocampal slices.",
+  "endpoint": "What reveals CA IV and XIV redundancy?",
+  "finding": "Only double deletion clearly enlarged evoked extracellular alkalinization, 0.14 vs 0.04 pH units.",
+  "limits": "Distinct from late acid accumulation.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc1283849"
+  ],
+  "show_limits": true
+}

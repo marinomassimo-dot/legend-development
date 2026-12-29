@@ -1,0 +1,28 @@
+{
+  "id": "nbc-ph-boundary",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 28,
+  "topics": [
+    "SLC4A4",
+    "WWOX"
+  ],
+  "related": [
+    "finding:nbc-ph-tissue",
+    "finding:nbc-ph-decision",
+    "finding:a2-ph-transfer"
+  ],
+  "context": "Human organoids and older mouse variant.",
+  "endpoint": "Does the reduction transfer?",
+  "finding": "Week 15 organoid SLC4A4 is 2.07x and 0.97x relative to eight markers. P47T hippocampus is 0.82x relative to those markers.",
+  "limits": "Stage and genotype differ. No cell resolution.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true
+}
