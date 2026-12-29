@@ -65,6 +65,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.64.json"
         }
       ]
+    },
+    "OBJ_243": {
+      "order": 243,
+      "steps": [
+        {
+          "step": "Does the late extracellular acid shift occur in most animals or reflect subset and drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Does K clearance reduce a metabolic signal while reducing sodium load?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Separate Kv7 protection in somata from conduction under high potassium.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Separate pH-sensitive ATP and glutamate signals from real energy gain and determine which pairs merit testing.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.65.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -96,9 +126,9 @@
       "updated": "2026-12-29T12:26:39Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 242",
-  "UPDATED_UTC": "2026-12-29T12:31:31Z",
-  "LAST_VERIFIED_BASE": "aefb1fc05",
+  "CURRENT_STATE": "Closed cycle 243",
+  "UPDATED_UTC": "2026-12-29T12:39:50Z",
+  "LAST_VERIFIED_BASE": "f3959d23e",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -106,5 +136,13 @@
     "decision": "Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold. Separate exposures preserve existing bands. Brain ketone concentration and blood pH cannot establish local channel engagement.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T12:31:31Z"
+  },
+  "WAVE_243_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/phase243.md#next-four",
+    "review": "2026-12-29.65",
+    "decision": "Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question. Keep exposure bands unchanged. The slice ketone concentration differs from the MRS range and compartment.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:39:50Z"
   }
 }

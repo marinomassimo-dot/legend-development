@@ -1486,3 +1486,9 @@ Keep the two leading comparisons conditional. Retigabine plus BHB weakens if aft
 [Does an astrocyte protect pH at the expense of weak recruitment?](../protection_activation_recovery/state242.md) · [Paired review](2026-12-29.64.json)
 
 Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.
+
+### Cycle 243 · 2026-12-29 12:39:50 UTC
+
+[Which part of the extracellular pH response persists?](../protection_activation_recovery/phase243.md) · [Paired review](2026-12-29.65.json)
+
+Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.

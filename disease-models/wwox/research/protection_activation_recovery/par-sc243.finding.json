@@ -1,0 +1,29 @@
+{
+  "id": "par-sc243",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "phase243.md",
+  "line": 21,
+  "topics": [
+    "Kv7",
+    "Redox",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ox242",
+    "finding:par-vc243"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Stress comparison",
+  "finding": "Peroxide raised sympathetic firing threshold. Kv7 opening reduced injury in a separate hippocampal deprivation comparison.",
+  "limits": "Different cohorts, tissues and control groups.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-17024175"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "17024175"
+}

@@ -6920,3 +6920,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The time course comes from induced transporter reduction in a separate mouse model. The RNA comparisons cannot assign its sign in WWOX.
 - [Does an astrocyte protect pH at the expense of weak recruitment?](protection_activation_recovery/state242.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-325 — Does a transient overlap of acid and potassium shifts change the sign of a weak-input response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 243 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** During early recovery the same current may suppress somatic firing while preserving axonal conduction under load.
+- **Falsifying experiment / counter:** No phase-by-compartment divergence after matching potassium, voltage, input, pH and release would weaken this explanation.
+- **Transfer limit to WWOX:** The trajectories, channel assays and train recordings come from different preparations.
+- [Which part of the extracellular pH response persists?](protection_activation_recovery/phase243.md) · RP-082
+- **Not medical advice.**
