@@ -65,6 +65,10 @@ Use the smallest authorized team that covers the questions. Separate the initial
 
 For fresh Codex readers use `fork_turns="none"`. Inherit history only when entirely public and materially useful. Fresh context does not isolate a shared filesystem. Exclude private files and pass only public, de-identified material. Keep background messages inside the agent team. Count each study family once across readers.
 
+### Galeno v2.0
+
+For target exposure or pediatric feasibility, use [`$galeno` v2.0](.agents/skills/galeno/SKILL.md) and its [fresh-reader brief](.agents/skills/galeno/references/hybrid.md#copyable-brief-for-a-fresh-reader). Resolve the checked-in entry point on the reader's host at the assigned revision, even when a personal copy exists. Include that path, version, revision, question, permitted inputs, blind stages, limits and return channel. The reader verifies access independently and retains their own attribution. The method grants no identity or authority. Keep the initial judgment separate from prior rankings and integrate only the attributed proposal.
+
 ## Codex queue
 
 This route also works for an authorized consultation outside a timed run. Follow the [cross-session protocol](framework/protocols/cross_session_transport.md). The task record carries the evidence.

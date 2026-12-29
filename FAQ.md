@@ -12,7 +12,7 @@ describing it exists. The vocabulary — **BUNDLED**, **IMPLEMENTED**,
 
 ## 1. What can you actually do?
 
-LEGEND is not a chatbot with a bibliography attached. It is **26 composable
+LEGEND is not a chatbot with a bibliography attached. It is **27 composable
 skills** and **5 subagents** operating over a set of versioned Markdown state
 files, with gates between the stages. Five families:
 
@@ -83,9 +83,9 @@ success criterion and a `KEEP` / `DISCARD` / `INCONCLUSIVE` / `CRASH` verdict.
 
 ## 3. How do I start it?
 
-Open the cloned repository in an agent runtime that reads instruction files —
-the skills are authored for [Claude Code](https://claude.com/claude-code), which
-discovers them from `.claude/skills/` automatically — and say what you want:
+Open the cloned repository in a runtime that reads instruction files. Use the
+[skill catalogue](SKILLS.md) to find the exact package if automatic discovery is
+unavailable. Example requests follow.
 
 ```text
 "start a LEGEND session"           → selects context for the task, runs LINT, declares READY or BLOCK

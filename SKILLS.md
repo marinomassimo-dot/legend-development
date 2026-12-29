@@ -1,10 +1,10 @@
 # Skills & agents — what this system can actually do
 
-The reasoning power of LEGEND does not live in one big prompt. It lives in **26 composable skills** and **5 reusable subagents** that call each other in a defined order, each with its own gate, its own output contract and — where it exists — its own runnable code.
+The reasoning power of LEGEND does not live in one big prompt. It lives in **27 composable skills** and **5 reusable subagents** that call each other in a defined order, each with its own gate, its own output contract and — where it exists — its own runnable code.
 
 This page is the catalogue. It exists because a skill is only useful if you can find it.
 
-> **What is a skill here?** A `SKILL.md` is an executable specification: a named capability with a trigger, a procedure, an output contract and a stop condition. Any agent runtime that reads instruction files can execute one; they are authored for [Claude Code](https://claude.com/claude-code), which discovers them automatically from `.claude/skills/`. Nothing in this repository *requires* an agent runtime — the LINT, the release gate, the analysis pipeline and every regression suite run as plain Python.
+> **What is a skill here?** A `SKILL.md` is an executable specification: a named capability with a trigger, a procedure, an output contract and a stop condition. Any agent runtime that reads instruction files can execute one; the catalogue links each package under `.claude/skills/` or `.agents/skills/`. Nothing in this repository *requires* an agent runtime — the LINT, the release gate, the analysis pipeline and every regression suite run as plain Python.
 
 ## Maturity vocabulary — read this before believing anything below
 
@@ -87,6 +87,7 @@ The dotted arrow is the point of the whole system: a batch does not only add kno
 
 | Skill | What it does | Status |
 |---|---|---|
+| [`galeno`](.agents/skills/galeno/SKILL.md) | Independent assessment of target exposure, pediatric feasibility and barriers to testing combinations. Includes the v2.0 mandate, evidence recovery, assessment form and [hybrid brief](LEGEND_LOOP_4.md#galeno-v20). | **BUNDLED** |
 | [`legend-gene-compass`](.claude/skills/legend-gene-compass/SKILL.md) | Gene Compass 2.1 preserves the 2.0 directional RNA screen and adds chemical identity checks, product lookup and endpoint-specific pharmacology review. | **BUNDLED** |
 | [`legend-hypothesis-forge`](.claude/skills/legend-hypothesis-forge/SKILL.md) | The co-scientist loop: generate → critique → rank → evolve, producing scored candidate therapeutic hypotheses — as many mechanistically distinct ones as the explanatory space holds, each with a discriminating test — with a mandatory epistemic tag and a safety gate. Ships a knowledge-graph slice builder, [`kg_thin_slice.py`](.claude/skills/legend-hypothesis-forge/scripts/kg_thin_slice.py) (queries Monarch/DGIdb, so it needs network), and a [ranking rubric](.claude/skills/legend-hypothesis-forge/references/ranking_rubric.md). | IMPLEMENTED · online |
 | [`legend-safety-triage`](.claude/skills/legend-safety-triage/SKILL.md) | The BLOCK-1 gate for candidate molecules: ADMET prediction and drug-likeness/structural alerts, with blood–brain-barrier penetration treated as decisive for a CNS target. Predictions are hypotheses in silico, never validation. | EXTERNAL · ADMET-AI / medchem |

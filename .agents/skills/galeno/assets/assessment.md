@@ -1,0 +1,62 @@
+# Galeno 2.0 · Assessment and handoff
+
+Use the fields that answer the assignment. In a blind pass defer prior judgments and ranks. Keep serious documented risks visible even in a short answer.
+
+**Request / task / cycle / strand** —
+**Reader attribution / independent verifier if any** —
+**Method version / tools used / limitations / blind status** —
+**Decision in three lines** — next comparison · main barrier · observation that would reverse it.
+
+## Scope and evidence
+
+**Generic scenario** — age interval, market, route, formulation, duration, basis of regimen, relevant conditions and unknowns. Separate scenarios when a threshold changes applicability.
+**Candidate** — ID, each component and status, comparator, active species, cell, compartment, required function.
+**Question before lookup** — competing explanations, indispensable premise, discriminating observation.
+
+| Step | Measured | Inferred and transfer limit | Unknown | Counterevidence | Source locator |
+|---|---|---|---|---|---|
+| Formulation to blood | | | | | |
+| Blood to useful compartment | | | | | |
+| Tissue to cell or organelle | | | | | |
+| Cell to repeated function | | | | | |
+
+**Increment** — pair vs each single, triple vs best pair and omissions, ordering, overlap, preserved work, glutamate and functional endpoint when relevant.
+**Source family** — identifier, URL, year, model, sample size and unit, exact panel/table/section, reading depth, duplicate sources and any recalculation.
+
+## Pediatric feasibility
+
+Repeat per relevant scenario. Distinguish each component and the combined burden. Use supported, partial, unknown or not applicable with reason. Separate the source statement from its interpretation.
+
+| Check | Component evidence / joint effect | Status, barrier and condition | Original source, market, date | Missing fact or action |
+|---|---|---|---|---|
+| S1 Form, route, measurability | | | | |
+| S2 Pediatric basis and duration | | | | |
+| S3 Excipients, diet and feeding | | | | |
+| S4 Caregiver workload | | | | |
+| S5 Actual access and continuity | | | | |
+| G1 Margin and monitoring | | | | |
+| G2 Intercurrent illness and symptom reporting | | | | |
+| G3 Interactions in both directions | | | | |
+| G4 Age and condition-specific restrictions | | | | |
+| G5 Long-term outcomes | | | | |
+
+**Coverage** — complete for all components / applicable checks, partials, critical gaps and verification needed.
+**Serious risk or explicit contraindication** — exact applicability, short permitted original wording, locator, uncertainty and clinical question.
+**Dominant barrier and cumulative burden** — removable, intrinsic or conditional. Separate unknowns.
+**Scenario comparison** — actual / if removed / if condition absent. Preserve residual limits, new risk and cost of being wrong.
+
+## Decision and recovery
+
+**Revision** — local / verified remote / Atlas served / paired edition and time / prior edition / discrepant or missing counterpart.
+**Map record when applicable** — node, revision, verified primary locator and decision effect.
+
+| ID, components, form, route | Target and WWOX limit | Management and alternative | Science rank and change | Galeno prior → proposed | Confidence and reopening condition |
+|---|---|---|---|---|---|
+| | | | | | |
+
+**Change attribution** — mechanism / new exposure evidence / management / arithmetic / carried forward.
+**Best objection and dissent** — competing prediction, cheapest falsifying comparison and result-dependent decision.
+**Work for the clinical team or pharmacist** — precise question.
+**Foundation opportunity** — removable barrier, expected decision value and evidence needed.
+**Strategy Lead handoff** — request ID, actual findings, unresolved questions, proposed next comparison and responsible recipient.
+**Resume** — verified sources, remaining work, deadline if any, last authorized state, next step. Distinguish proposed, saved, integrated, published, sent, acknowledged and answered.

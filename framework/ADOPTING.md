@@ -35,11 +35,11 @@ flowchart LR
     style DIS fill:#5f3a1f,stroke:#a7703a,color:#fff
 ```
 
-**Genuinely reusable without modification:** the instruction core, the epistemic discipline, all seven protocols, the LINT engine, the batch-commit machinery, the learned-gates registry, both manuals, and 18 of the 26 skills.
+**Genuinely reusable without modification:** the instruction core, the epistemic discipline, all seven protocols, the LINT engine, the batch-commit machinery, the learned-gates registry, both manuals, and 18 of the 27 skills.
 
 **Reusable after retuning one JSON file:** the priority matrix.
 
-**Disease-specific by construction:** three skills (`legend-aso-designer`, and the WWOX framing inside `legend-hypothesis-forge` and `legend-safety-triage`), the entire `disease-models/` layer, and the analysis pipeline.
+**Disease-specific by construction:** four skills (`galeno`, `legend-aso-designer`, and the WWOX framing inside `legend-hypothesis-forge` and `legend-safety-triage`), the entire `disease-models/` layer, and the analysis pipeline.
 
 ---
 

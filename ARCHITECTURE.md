@@ -67,7 +67,7 @@ The public edition is organized into three layers. The layering is itself the pr
 | `.claude/agents/` | The 5 reusable subagent prompts the skills dispatch to (full-text dossier, deep dive, research-group analyst, intake triage, literature scout). |
 | `.claude/settings.json.example` | Allow-list template for running the autopilot without a prompt on every step. Read its security note: it does **not** enable `bypassPermissions`, which belongs in an isolated container or VM. |
 
-### `.claude/skills/` — the operational skills
+### Operational skills
 
 > Full catalogue with maturity status, inputs, outputs and shipped code: **[`SKILLS.md`](SKILLS.md)**.
 
@@ -97,6 +97,7 @@ The operational capability set, genericized:
 | `legend-dream` | Light reconsider-connect-deliver pass over recent work (called from self-eval) |
 | `legend-harness-scout` | Weekly harness radar (GitHub, Hugging Face, Nature portfolio) for the Junior Harness Engineer; candidates implemented at T0 by Harness Engineering |
 | `legend-strategic-advisor` | Strategic perspective: consulted (Stage A independent, Stage B dialogue) or, in an operator-authorised campaign, proactive (Stage P, scheduled, drafts assignments); read-only analysis, never gates |
+| [`galeno`](.agents/skills/galeno/SKILL.md) | Independent exposure and pediatric feasibility assessment in foreground and hybrid Loop 4 |
 | `legend-session-takeaways` | Compact end-of-session synthesis |
 | `legend-commit` | Executes a batch commit end-to-end with LINT gate + snapshot/restore |
 | `legend-lint-repair-plan` | Turns LINT output into a safe repair plan |
