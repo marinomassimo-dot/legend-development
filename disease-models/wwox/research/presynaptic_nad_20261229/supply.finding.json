@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-supply",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle1.md",
+  "source_blob": "d5579f80e689e7fd9270e63ef40297156f3b7ce1",
+  "line": 9,
+  "topics": [
+    "NAMPT",
+    "NAT-5r",
+    "NMN",
+    "NMNAT2",
+    "NAD+"
+  ],
+  "related": [
+    "finding:terminal-nad-flux",
+    "finding:terminal-nad-release",
+    "finding:nadpath-decision"
+  ],
+  "context": "NAMPT activators tested in biochemical assays and non-neural cells.",
+  "endpoint": "Does increased flux through NAMPT establish new terminal NAD?",
+  "finding": "NAT-5r binding supports a production probe. The cellular tracer pooled NMN and NAD. Separate labeled products and assess distal NMNAT capacity before pairing with a consumption inhibitor.",
+  "limits": "Whole nerve NAD and conduction cannot resolve terminal synthesis. Local capacity after WWOX loss is unknown.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-35459935",
+    "pmid-31324777"
+  ],
+  "show_limits": true,
+  "pmid": "35459935"
+}
