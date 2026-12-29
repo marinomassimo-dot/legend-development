@@ -1,0 +1,31 @@
+{
+  "id": "par-lc182",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture182.md",
+  "line": 39,
+  "topics": [
+    "Lactate",
+    "Pyruvate",
+    "GRIN2B"
+  ],
+  "related": [
+    "finding:par-ds182",
+    "finding:par-su181",
+    "finding:par-kc182"
+  ],
+  "context": "WWOX · cycle 182 · public research",
+  "endpoint": "Lactate comparison",
+  "finding": "The lactate peak effect at 2 mM overlaps the scale of waking adult extracellular measurements. Decay is uncertain.",
+  "limits": "The endogenous range does not demonstrate a useful increment from oral delivery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.04",
+  "evidence_sets": [
+    "pmid-41811234",
+    "pmid-10981758"
+  ],
+  "show_limits": true,
+  "source_blob": "65e93073f7536972a623d08ae9ce2c4fcfd08ec3",
+  "portfolio": "RP-077",
+  "pmid": "41811234"
+}

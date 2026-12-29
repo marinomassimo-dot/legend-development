@@ -213,3 +213,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 180 · Serine racemase and the risk of overcorrecting](coagonist180.md) · Keep the P17 nuclear Srr contrast. A generalized shortage loses support in the independent mosaic and organoid comparisons. Retain combination positions.
 
 [Cycle 181 · Receptor conditioning and enzyme availability](subunits181.md) · Separate delayed receptor gain from metabolic recovery. Full coding paths change the interpretation of hippocampal Srr RNA.
+
+[Cycle 182 · A two-cassette check of cell composition and conditioning](mixture182.md) · The adult mixture misses both P17 deletion levels and predicts the wrong hippocampal C1 direction. Keep cell identity, age and activity separate.
