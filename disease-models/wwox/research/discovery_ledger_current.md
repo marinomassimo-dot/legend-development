@@ -7250,3 +7250,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Unrelated mouse studies with different preparations, ages, drives, denominators and endpoints.
 - [Cycle 270 · More fuel and less access can coexist](protection_activation_recovery/access270.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-355 — Is the positive lactate effect under established drive consistent within cells and specific to KATP?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 271 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Increased firing is reliable across the selected rows. A direct WT versus KO comparison is substantially less decisive.
+- **Falsifying experiment / counter:** Reconsider with animal-level substrate interaction, preserved initial access and paired functional recovery.
+- **Transfer limit to WWOX:** Repeated cortical recordings and an unlinked genotype series without absolute starting rates.
+- [Cycle 271 · Entry into activity and sustaining a driven response are different questions](protection_activation_recovery/firing271.md) · RP-082
+- **Not medical advice.**

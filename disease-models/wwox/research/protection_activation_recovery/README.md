@@ -399,3 +399,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](exchange269.md) · Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.
 
 [Cycle 270 · More fuel and less access can coexist](access270.md) · Retain lactate as a state-dependent control and require first and second absolute responses.
+
+[Cycle 271 · Entry into activity and sustaining a driven response are different questions](firing271.md) · Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.

@@ -1,0 +1,29 @@
+{
+  "id": "par-de271",
+  "classification": "EXPANSION",
+  "reading_depth": "dataset_only",
+  "source": "firing271.md",
+  "line": 21,
+  "topics": [
+    "Lactate",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-py271",
+    "finding:par-gr271"
+  ],
+  "context": "WWOX · cycle 271 · public research",
+  "endpoint": "Decision",
+  "finding": "Use initial access and matched late response as distinct outcomes.",
+  "limits": "No evidence for clinical or paired WWOX benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.93",
+  "evidence_sets": [
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "05a0118a72c17db87d4e1b5f90bedd691db242e5",
+  "portfolio": "RP-082",
+  "pmid": "34766906"
+}

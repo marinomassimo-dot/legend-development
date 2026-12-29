@@ -1654,3 +1654,9 @@ Reject the directional transfer of the dentate pattern and the predicted cortica
 [Cycle 270 · More fuel and less access can coexist](../protection_activation_recovery/access270.md) · [Paired review](2026-12-29.92.json)
 
 Retain lactate as a state-dependent control and require first and second absolute responses.
+
+### Cycle 271 · 2026-12-29 20:05:26 UTC
+
+[Cycle 271 · Entry into activity and sustaining a driven response are different questions](../protection_activation_recovery/firing271.md) · [Paired review](2026-12-29.93.json)
+
+Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.

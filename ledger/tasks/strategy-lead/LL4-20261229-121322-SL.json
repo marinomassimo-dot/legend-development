@@ -905,6 +905,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.92.json"
         }
       ]
+    },
+    "OBJ_271": {
+      "order": 271,
+      "steps": [
+        {
+          "step": "Quantify lactate response in depolarized cortex",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Evaluate the Kcnj11 comparison including single omissions",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Audit stimulus, denominators, overlap and subgroup clues",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Bound what would move a paired priority",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.93.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -1168,11 +1198,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "delivery269 Galeno 2.0 at bc3c5f2ea. Targeted results and abstracts. Atlas unavailable, local cycle 241 after first judgment. Keep creatine plus pyruvate as first of two lab comparisons, lactate active comparator. No paired delivery improvement. PMID 37634883, 24477453, 17997838, 35247821, 23951229.",
       "updated": "2026-12-29T19:52:55Z"
+    },
+    "271-blind": {
+      "method": "Blind Reviewer method, blank comparative reader",
+      "question": "Audit of two masked normalized response groups before using the difference to select a mechanism.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T20:01:46Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind271 first pass with identity and inference withheld, no recognition. Difference 0.348 independent Welch interval approx -0.47 to 1.16, no exclusive mechanism identified. Require matched baseline and donor-level contrast.",
+      "updated": "2026-12-29T20:03:27Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 270",
-  "UPDATED_UTC": "2026-12-29T20:00:15Z",
-  "LAST_VERIFIED_BASE": "36673d605",
+  "CURRENT_STATE": "Closed cycle 271",
+  "UPDATED_UTC": "2026-12-29T20:05:27Z",
+  "LAST_VERIFIED_BASE": "08eb072f7",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1404,5 +1443,13 @@
     "decision": "Retain lactate as a state-dependent control and require first and second absolute responses. No new paired delivery result or pediatric inference.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T20:00:15Z"
+  },
+  "WAVE_271_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/firing271.md#next-four",
+    "review": "2026-12-29.93",
+    "decision": "Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional. No oral inference from selected high substrate conditions.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:05:27Z"
   }
 }

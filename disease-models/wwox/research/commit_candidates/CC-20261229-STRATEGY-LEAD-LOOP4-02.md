@@ -117,3 +117,7 @@ Compare sodium proton exchange by inhibitory subclass, then test the apparent di
 ### [Cycle 270 · More fuel and less access can coexist](../protection_activation_recovery/access270.md)
 
 Separate the need for transport in low glucose from a benefit of adding lactate, then audit how recruitment was measured. Retain lactate as a state-dependent control and require first and second absolute responses. Unrelated mouse studies with different preparations, ages, drives, denominators and endpoints. See DL-MECH-354.
+
+### [Cycle 271 · Entry into activity and sustaining a driven response are different questions](../protection_activation_recovery/firing271.md)
+
+Audit paired lactate firing data and whether the genotype comparison supports a uniquely KATP-dependent response. Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional. Repeated cortical recordings and an unlinked genotype series without absolute starting rates. See DL-MECH-355.
