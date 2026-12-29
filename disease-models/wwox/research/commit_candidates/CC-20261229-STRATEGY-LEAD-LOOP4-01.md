@@ -203,3 +203,7 @@ The lower cortical ratio fails to transfer. Investigate the exploratory hippocam
 ### [Cycle 228 · Regional Pdxk to Pdxp contrast on the same mice](../protection_activation_recovery/contrast228.md)
 
 Keep a regional PDXK to PDXP question with modest specificity. No evidence of a shared GABA mechanism. Audit PLP fractions, chemical response, denominator and physiological relevance. Proposed evidence qualification only.
+
+### [Cycle 229 · A cofactor ratio can rise even when active cofactor falls](../protection_activation_recovery/chem229.md)
+
+Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory function. Challenge synthesis against GABA disposal, coupled energy, synaptic output and chemical evidence. Proposed evidence qualification only.

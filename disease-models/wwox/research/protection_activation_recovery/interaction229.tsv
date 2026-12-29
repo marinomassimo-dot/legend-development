@@ -1,0 +1,9 @@
+measurement	scale	WT_minus_KO	extreme	allocations	block_extreme	block_allocations
+PLP	relative	0.0778379	56	70	10	12
+PLP	absolute	40.8083436	60	70	12	12
+PL	relative	-0.2561314	16	70	4	12
+PL	absolute	-17.5066479	20	70	5	12
+reported_ratio	relative	0.3199523	2	70	1	12
+reported_ratio	absolute	1.5130964	2	70	1	12
+ratio_of_dish_means	relative	0.3339693	2	70	1	12
+ratio_of_dish_means	absolute	1.560703	2	70	1	12

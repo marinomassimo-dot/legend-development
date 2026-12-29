@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does the rise in a cofactor ratio persist as useful inhibition?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 229 · targeted results. PMID 38856179 and PMID 23567067.",
+ "causal_statement": "Pyridoxal depletion may produce a ratio change with little new occupied GAD.",
+ "falsifier": "Demonstrated new occupied enzyme and late inhibitory output despite an unchanged total pool would support redistribution.",
+ "transfer_limit": "Different assays and two opposing WT numerator changes. No relevant WWOX exposure demonstrated.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/chem229.md) · RP-082"
+ ]
+}
