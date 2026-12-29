@@ -1,0 +1,28 @@
+{
+  "id": "par-te180",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coagonist180.md",
+  "line": 11,
+  "topics": [
+    "SRR",
+    "WWOX",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-st180",
+    "finding:par-bu180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Technical checks",
+  "finding": "Only one of 100 comparable genes is as low as Srr in the primary two-marker analysis. Expected equal-depth detection remains lower.",
+  "limits": "Neither marker matching nor read thinning resolves between-sample confounding.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-ag180",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coagonist180.md",
+  "line": 31,
+  "topics": [
+    "SRR",
+    "GRIN1",
+    "Plasticity"
+  ],
+  "related": [
+    "finding:par-lo180",
+    "finding:par-ia179"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Age dependence",
+  "finding": "Later potentiation can look preserved despite lower NMDA current after sparse deletion.",
+  "limits": "Plasticity does not establish restored inhibitory connectivity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "pmid-33158959",
+    "pmid-23729812"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-082",
+  "pmid": "33158959"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-st180",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coagonist180.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "SRR",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-se179",
+    "finding:par-te180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "State sensitivity",
+  "finding": "The P17 Srr nuclear contrast is 0.529 on a seven-indicator excitatory match and retains its sign across 768 definitions.",
+  "limits": "One pool per genotype. Inhibitory estimates are sensitive to marker criteria.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-081"
+}

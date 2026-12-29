@@ -1,0 +1,28 @@
+{
+  "id": "par-sc180",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coagonist180.md",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "SRR",
+    "Mosaic"
+  ],
+  "related": [
+    "finding:par-mo180",
+    "finding:par-bg180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Selection challenge",
+  "finding": "On identical hippocampal targets the five- versus ten-bin contrast narrows to 0.848 versus 0.816.",
+  "limits": "Matched control sets and selected target support differ. The narrower contrast is not a replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-bg180",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coagonist180.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "SRR",
+    "Mosaic"
+  ],
+  "related": [
+    "finding:par-sc180",
+    "finding:par-st180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Background check",
+  "finding": "308 of 790 comparably represented background perturbations give hippocampal Srr no higher than Wwox in the base match.",
+  "limits": "Active biological perturbations and shared controls. A background position is not a significance test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-081"
+}

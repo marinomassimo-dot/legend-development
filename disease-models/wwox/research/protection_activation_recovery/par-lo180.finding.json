@@ -1,0 +1,31 @@
+{
+  "id": "par-lo180",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coagonist180.md",
+  "line": 27,
+  "topics": [
+    "SRR",
+    "D-serine",
+    "NMDA"
+  ],
+  "related": [
+    "finding:par-nc179",
+    "finding:par-gr180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Local supply",
+  "finding": "Adult neuronal deletion reduced hippocampal dialysate D-serine more than tissue D-serine. Clearance may modify the net result.",
+  "limits": "Independent mouse studies. Wwox extracellular measurements are missing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "pmid-25782690",
+    "pmid-15536068",
+    "pmid-32661027"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-082",
+  "pmid": "25782690"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-bu180",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coagonist180.md",
+  "line": 17,
+  "topics": [
+    "SRR",
+    "WWOX",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-st180",
+    "finding:par-mo180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Bulk comparison",
+  "finding": "Bulk median-centered Srr is near one in P17 deletion and human knockout organoids. P47T hippocampus is 0.889.",
+  "limits": "RNA preparation and denominator matter. Organoids derive from one background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-081"
+}
