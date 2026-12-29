@@ -1,0 +1,31 @@
+{
+  "id": "par-re215",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "junction215.md",
+  "line": 16,
+  "topics": [
+    "GJA1",
+    "GJC2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-cr215",
+    "finding:par-wa215"
+  ],
+  "context": "WWOX · cycle 215 · public research",
+  "endpoint": "Reference challenge",
+  "finding": "Sixteen reference pairs retain the opposite cortical directions in neuronal KO versus P47T. Hippocampus is sensitive.",
+  "limits": "Human organoid primary comparison missing because of zeros.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.37",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "364f8ad1d5d0f42064f51cd132a9f71fbc852660",
+  "portfolio": "RP-081"
+}

@@ -147,3 +147,7 @@ A relative gain reached a held-out electrode in 35/42 recordings under construct
 ### [Cycle 214 · Which signal reaches the visual cortex?](../protection_activation_recovery/relay214.md)
 
 Require a measured retinal and optic input before interpreting visual cortical persistence. No ranking changes from ocular data. Challenge structural and substrate roles of glial connexins before selecting metabolic bypasses. Proposed evidence qualification only.
+
+### [Cycle 215 · Different glial junction partners in Wwox models](../protection_activation_recovery/junction215.md)
+
+The apparent threefold Cx43/Cx47 shift depends on lineage references. Lower Gja1/Gjb6 merits a separate repeated-tag check. Test the cross-region dependence and direction of Gja1 and Gjb6 separately, including age and type references. Proposed evidence qualification only.

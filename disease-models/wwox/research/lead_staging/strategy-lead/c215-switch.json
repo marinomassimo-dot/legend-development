@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does the same Cx43 to Cx30 ratio reflect different glial responses across regions?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 215 · targeted results. GSE215425 and PMID 23637189.",
+ "causal_statement": "A persistent ratio shift could reflect lower astrocyte Cx43 in forebrain but higher Cx30 in cerebellum.",
+ "falsifier": "Loss of this contrast with matched animal tags and alternative astrocyte references would weaken a regional response.",
+ "transfer_limit": "Gja1 and Gjb6 RNA do not establish channel content or a specific metabolic deficit.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/junction215.md) · RP-082"
+ ]
+}
