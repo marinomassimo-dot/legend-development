@@ -1,0 +1,29 @@
+{
+  "id": "par-tl192",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tails192.md",
+  "line": 7,
+  "topics": [
+    "KCNC1",
+    "ANK1",
+    "Kv3.1"
+  ],
+  "related": [
+    "finding:par-op191",
+    "finding:par-rg192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Tail identity",
+  "finding": "The shorter coding cDNA predicts the longer protein with the AnkR motif and Ser503.",
+  "limits": "Mouse release 92 sequence capability only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "pmid-34180393"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-082",
+  "pmid": "34180393"
+}

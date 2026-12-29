@@ -1180,3 +1180,9 @@ The class gap survives the one-event bound. Fixed current amplifies apparent lat
 [Voltage detection, input scale and the ankyrin alternative](../protection_activation_recovery/scaffold191.md) · [Paired review](2026-12-29.13.json)
 
 The simple PV Ank1 shortage loses support. Verify isoform localization and net structure. Retain the current channel pair holds.
+
+### Cycle 192 · 2026-12-29 03:07:20 UTC
+
+[Two Kv3.1 tails and a constraint on cell mixture](../protection_activation_recovery/tails192.md) · [Paired review](2026-12-29.14.json)
+
+Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce weight on the Acan and Sptb pair. Hold the three Kv3 combinations.

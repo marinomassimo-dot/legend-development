@@ -1,0 +1,29 @@
+{
+  "id": "par-rg192",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails192.md",
+  "line": 9,
+  "topics": [
+    "KCNC1",
+    "WWOX",
+    "PV"
+  ],
+  "related": [
+    "finding:par-tl192",
+    "finding:par-md192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Regional signal",
+  "finding": "Long-protein path share falls 6.20 and 14.07 points in P17 S cortex and hippocampus.",
+  "limits": "One study family, TPM inference, no direct Wwox junctions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-082"
+}

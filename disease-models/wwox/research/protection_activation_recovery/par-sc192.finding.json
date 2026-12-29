@@ -1,0 +1,30 @@
+{
+  "id": "par-sc192",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "tails192.md",
+  "line": 38,
+  "topics": [
+    "ACAN",
+    "SPTB",
+    "PV"
+  ],
+  "related": [
+    "finding:par-nl192",
+    "finding:par-op191"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Scaffold counterexamples",
+  "finding": "Strong WFA loss with preserved tested firing lowers confidence in sufficiency of a net change.",
+  "limits": "Initial segment findings leave perisomatic channel retention open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "pmid-39837996",
+    "pmid-32425157"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-082",
+  "pmid": "39837996"
+}

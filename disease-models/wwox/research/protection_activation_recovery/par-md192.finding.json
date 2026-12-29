@@ -1,0 +1,29 @@
+{
+  "id": "par-md192",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "tails192.md",
+  "line": 22,
+  "topics": [
+    "PVALB",
+    "Composition",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-cx192",
+    "finding:par-hp192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Two-source constraint",
+  "finding": "A path cannot fall further than its sole decreasing source in a fixed-background mixture.",
+  "limits": "Pvalb RNA does not give the true cell count.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-081"
+}

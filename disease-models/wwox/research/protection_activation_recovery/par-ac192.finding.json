@@ -1,0 +1,29 @@
+{
+  "id": "par-ac192",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tails192.md",
+  "line": 32,
+  "topics": [
+    "ACAN",
+    "SPTB",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-pa191",
+    "finding:par-nl192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Expanded support",
+  "finding": "At 98 targeted PV nuclei Acan is 0.993 and Sptb 0.924 relative to controls.",
+  "limits": "Matched support changes. SST perturbation uncertain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

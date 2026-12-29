@@ -233,3 +233,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 190 · A one-event bound and a direct check of current-dependent failure](onset190.md) · The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves.
 
 [Cycle 191 · Voltage detection, input scale and the ankyrin alternative](scaffold191.md) · The simple PV Ank1 shortage loses support. Verify isoform localization and net structure. Retain the current channel pair holds.
+
+[Cycle 192 · Two Kv3.1 tails and a constraint on cell mixture](tails192.md) · Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce weight on the Acan and Sptb pair. Hold the three Kv3 combinations.

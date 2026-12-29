@@ -1,0 +1,28 @@
+{
+  "id": "par-hp192",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails192.md",
+  "line": 26,
+  "topics": [
+    "PVALB",
+    "KCNC1",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-rg192",
+    "finding:par-md192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Hippocampus",
+  "finding": "All three full S contrasts allow Pvalb-scaled attrition as an explanation.",
+  "limits": "Feasible under strong assumptions. Not every omission fits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-081"
+}

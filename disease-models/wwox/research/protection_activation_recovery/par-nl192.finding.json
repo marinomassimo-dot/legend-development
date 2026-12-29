@@ -1,0 +1,28 @@
+{
+  "id": "par-nl192",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails192.md",
+  "line": 34,
+  "topics": [
+    "SPTB",
+    "ACAN",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-ac192",
+    "finding:par-sc192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Pair calibration",
+  "finding": "832 of 1945 backgrounds achieve as small a conditional joint tail in the two-control comparison.",
+  "limits": "Shared controls, exploratory pair selection and conditional exchangeability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-081"
+}
