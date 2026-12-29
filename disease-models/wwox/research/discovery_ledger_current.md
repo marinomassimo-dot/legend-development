@@ -7085,3 +7085,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Estimated RNA in a single mouse cohort. The complementary neuronal localization study and delivery studies did not model WWOX loss.
 - [Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](protection_activation_recovery/tails257.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-340 — Can local chemical buffering change functional output while RNA and a bulk electrode miss the mechanism?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 258 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A later test response may include excess spikes despite a normal field pH trace. Local regulation and neuronal access should be distinguished from amplitude.
+- **Falsifying experiment / counter:** Unchanged command fidelity and surface current under relevant pH excursions would weaken the local-buffer candidate.
+- **Transfer limit to WWOX:** Healthy cell assignments share one source. No direct Wwox junction support, causal variant attribution or selective functional effect of a combination.
+- [Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](protection_activation_recovery/resolution258.md) · RP-082
+- **Not medical advice.**

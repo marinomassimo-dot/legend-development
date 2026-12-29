@@ -65,3 +65,7 @@ Dentate-like excitatory Slc4a4 has a larger loss than outside the gate and survi
 ### [Cycle 257 · Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md)
 
 Dentate Slc4a4 has independent expression support. B/C terminal estimates diverge in cortex. Sodium recovery may affect late transport direction. Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison. Estimated RNA in a single mouse cohort. The complementary neuronal localization study and delivery studies did not model WWOX loss. See DL-MECH-339.
+
+### [Cycle 258 · Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md)
+
+Healthy cortical tail location is credible but terminal capture is asymmetric. Similar coding-path contrasts occur in other genes. Sensitivity to local buffering can be invisible in bulk. Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons. Healthy cell assignments share one source. No direct Wwox junction support, causal variant attribution or selective functional effect of a combination. See DL-MECH-340.

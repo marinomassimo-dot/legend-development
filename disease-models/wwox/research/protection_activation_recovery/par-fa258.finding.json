@@ -1,0 +1,30 @@
+{
+  "id": "par-fa258",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resolution258.md",
+  "line": 35,
+  "topics": [
+    "ASIC1",
+    "pH",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-ps258",
+    "finding:par-cb257"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Fast alternative",
+  "finding": "Average cleft alkalinization and proton-dependent maintenance of evoked transmission are compatible at different time and spatial scales.",
+  "limits": "No direct local pulse in WWOX. Distinct calyx preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-31964719",
+    "pmid-28159907"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "31964719"
+}

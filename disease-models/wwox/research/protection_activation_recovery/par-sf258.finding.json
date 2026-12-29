@@ -1,0 +1,29 @@
+{
+  "id": "par-sf258",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resolution258.md",
+  "line": 27,
+  "topics": [
+    "SLC4A4",
+    "SNX27",
+    "PPP3CA"
+  ],
+  "related": [
+    "finding:par-jo258",
+    "finding:par-cs258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Surface counterexample",
+  "finding": "Differential surface and activity responses in heterologous cells require simultaneous measurement in matched media.",
+  "limits": "No proof of recruitment or C-specific transport in mouse brain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "bpbreports-2-7",
+    "bpbreports-9-170"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082"
+}

@@ -365,3 +365,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 256 · Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](source256.md) · Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
 
 [Cycle 257 · Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](tails257.md) · Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
+
+[Cycle 258 · Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](resolution258.md) · Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.

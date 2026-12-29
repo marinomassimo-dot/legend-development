@@ -1576,3 +1576,9 @@ Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve unc
 [Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md) · [Paired review](2026-12-29.79.json)
 
 Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
+
+### Cycle 258 · 2026-12-29 15:57:58 UTC
+
+[Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md) · [Paired review](2026-12-29.80.json)
+
+Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.

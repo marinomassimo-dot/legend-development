@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 258 · 2026-12-29 15:57:58 UTC
+
+[Paired delivery review](2026-12-29.80.json) · [Evidence and decision](../../protection_activation_recovery/resolution258.md)
+
+The enzymatic and spike data do not establish brain exposure. Distinct rat regimens and endpoints leave co-exposure and any incremental functional effect unverified.
+
 ### Cycle 257 · 2026-12-29 15:11:51 UTC
 
 [Paired delivery review](2026-12-29.79.json) · [Evidence and decision](../../protection_activation_recovery/tails257.md)

@@ -1,0 +1,29 @@
+{
+  "id": "par-tc258",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 19,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-lr258",
+    "finding:par-ca257"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Tissue ceiling",
+  "finding": "P14 matrix contrasts cannot generate a 2.619-fold change by two fixed sources alone. P21 constrains rather than excludes this explanation.",
+  "limits": "Does not hold under changing capture, additional sources or regulation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-38594596",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "38594596"
+}

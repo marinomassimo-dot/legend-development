@@ -515,6 +515,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.79.json"
         }
       ]
+    },
+    "OBJ_258": {
+      "order": 258,
+      "steps": [
+        {
+          "step": "Can independent cell-specific reads discriminate the cortical tail contrast and resolve which cell type carries C?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "Can carbonic anhydrase or surface redistribution mimic abundance changes and change extracellular timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "Where can local pH change exceed the chemical bound or alter transmission by a faster route?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "What separates dose-specific chemical loss from biological gain in the paired comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.80.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -643,11 +673,29 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "delivery257 verified Galeno v2.0 e1b5ebe25, full public mandate, no ranks. SFN-NAC reversible but no proof of joint delivery. PMC8508668 Fig2A-B mixed vs single, PMID31145451 Fig3 redox advantage.",
       "updated": "2026-12-29T15:05:58Z"
+    },
+    "258-buffer": {
+      "method": "fresh Explore First 3.5 reader",
+      "question": "Distinguish extracellular carbonic anhydrase versus NBCe1 surface delivery under physiological activity with primary evidence. Public only.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T15:13:41Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "buffer258 targeted public primary. CA inhibition can invert the extracellular sign (Lamsa Fig 5A) and dissociate signal from carrier current (PMC10103014 Fig2, renal form). No WWOX inference.",
+      "updated": "2026-12-29T15:20:20Z"
+    },
+    "258-bounds": {
+      "method": "independent blind methods reviewer",
+      "question": "Masked competing molecular counts and two class coverage, healthy labels and effect withheld. Ask under which calibration an observed inclusion contrast would identify a source. No data lookups.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T15:33:03Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind258 reported no recognition. Masked gene, identities, other samples and verdict. 19.25x vs 8.22x observation sensitivity in first library, five informative flanked comparator units. Use local common exons with known mixtures.",
+      "updated": "2026-12-29T15:33:55Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 257",
-  "UPDATED_UTC": "2026-12-29T15:11:51Z",
-  "LAST_VERIFIED_BASE": "24f558b16",
+  "CURRENT_STATE": "Closed cycle 258",
+  "UPDATED_UTC": "2026-12-29T15:57:59Z",
+  "LAST_VERIFIED_BASE": "a5c3c4ec9",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -775,5 +823,13 @@
     "decision": "Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison. Disposition weakens for simultaneous exposure. Reversible conversion and sparse adult CSF quantification leave use in the same neural compartment unverified.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T15:11:51Z"
+  },
+  "WAVE_258_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/resolution258.md#next-four",
+    "review": "2026-12-29.80",
+    "decision": "Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons. The enzymatic and spike data do not establish brain exposure. Distinct rat regimens and endpoints leave co-exposure and any incremental functional effect unverified.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T15:57:59Z"
   }
 }
