@@ -24,4 +24,4 @@ class Test(unittest.TestCase):
     ids={json.loads(f.read_text())['id'] for folder in [P,P.parent/'alanine_gpt2',P.parent/'astro_carbon'] for f in folder.glob('*.finding.json')}
     for f in P.glob('*.finding.json'):
         for link in json.loads(f.read_text())['related']:self.assertIn(link.split(':')[1],ids)
-if __name__=='__main__':unittest.main()
+if __name__=='__main__':unittest.main(verbosity=2)

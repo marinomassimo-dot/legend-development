@@ -109,6 +109,8 @@ laboratory. When in doubt, read first.
    human-in-the-loop, and it happens once.
 6. **Receive each actor's registration**: ACTOR_ID, session reference, declared capabilities.
    Each actor reads its own contract in `roles/` first.
+   For an established laboratory, route declarations and capability checks to the
+   [permanent Registrar](roles/plan.md#permanent-registrar).
 7. **L1 — messaging smoke.** Every actor answers: presence, routing, the `from` reference copied
    correctly, and a declaration of ACTOR_ID, role, chain of command and
    `Governance version loaded: 3.1.1`.

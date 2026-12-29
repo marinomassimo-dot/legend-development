@@ -1,0 +1,30 @@
+{
+  "id": "pump-reserve-subunits",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P1.md",
+  "source_blob": "2fd57c6bd158eb69a4e23d2354841c5869bb6427",
+  "line": 9,
+  "topics": [
+    "ATP1A2",
+    "ATP1B2",
+    "ATP1B1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pump-reserve-signal",
+    "finding:pump-reserve-selection",
+    "finding:nhe-load-burden",
+    "finding:a2-ph-rna"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "Does loss extend to the beta partners?",
+  "finding": "Atp1a2 is 0.719, Atp1b2 1.409 and Atp1b1 1.322 after matching 195 control and 168 loss profiles.",
+  "limits": "Sparse nuclear RNA. Cannot infer flux or biological replication.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

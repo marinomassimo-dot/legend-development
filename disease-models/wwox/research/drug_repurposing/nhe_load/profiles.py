@@ -43,7 +43,7 @@ def main(cell,policy):
             loo.append(fold(w,a,depth))
         def peak(x):
             return np.divide((wt*x).max(axis=1),wt@x,out=np.full(2,np.nan),where=wt@x>0)
-        out=[*np.sum(nz,axis=1),*(nz@hit.astype(int)),*(1/(wt*wt).sum(axis=1)),*peak(a),fold(wt,a,depth),
+        out=[*np.sum(nz,axis=1),*(nz @ hit.astype(int)),*(1/(wt*wt).sum(axis=1)),*peak(a),fold(wt,a,depth),
              fold(wt,hit,np.ones(len(y))),fold(wt,a,p),fold(wt,p,depth),fold(wt,a,e2),fold(wt,a,e1),fold(wt,a,b),
              min(loo,default=np.nan),max(loo,default=np.nan)]
         r.writerow([cell,policy,method,*np.round(out,5)])

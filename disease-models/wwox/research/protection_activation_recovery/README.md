@@ -334,6 +334,10 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 [Cycle 241 · When would an energy gain improve glutamate handling?](recovery241.md) · Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold. [Replay](replay241.md)
 
+## Linked analysis · astrocyte pump reserve
+
+[ATP1A2, ATP1B2 and FXYD1](../drug_repurposing/pump_reserve/README.md) · Follow-up to cycle 241. Retain the joint comparison of local ATP, sodium, potassium and glutamate at matched release and evoked work. The P series has separate numbering. No delivery or functional promotion.
+
 [Cycle 242 · Does an astrocyte protect pH at the expense of weak recruitment?](state242.md) · Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.
 
 [Cycle 243 · Which part of the extracellular pH response persists?](phase243.md) · Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.

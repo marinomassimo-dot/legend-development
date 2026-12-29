@@ -1,0 +1,30 @@
+{
+  "id": "pump-reserve-sensitivity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P3.md",
+  "source_blob": "a0b0bb437656cf12f2216b1e36171b7de99402f1",
+  "line": 11,
+  "topics": [
+    "ATP1A2",
+    "ATP1B1",
+    "ATP1B2",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-partners",
+    "finding:pump-reserve-ceiling"
+  ],
+  "context": "Two separate oocyte preparations.",
+  "endpoint": "Can partner effects change with the load?",
+  "finding": "The modeled response to a K rise favors alpha2 beta2. A Na rise at 12 mM internal Na favors alpha2 beta1.",
+  "limits": "Separate ion-response curves multiplied. Voltage and partner assignment unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229",
+    "pmc5108912",
+    "pmc4302754"
+  ],
+  "show_limits": true
+}

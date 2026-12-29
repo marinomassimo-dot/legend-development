@@ -6910,7 +6910,18 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Input comparison and replay](protection_activation_recovery/recovery241.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-324 — Can the extracellular pH response outlast the need for energy support?
+### DL-MECH-324 — Conditional use of extra ATP by the perisynaptic astrocyte pump pool
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · SCI_CODEX, LL4-PUMP-20261229, GSE158684 and conditional workload models in disease-models/wwox/research/drug_repurposing/pump_reserve/README.md. Appended by `discovery_lead.py`.
+- **Causal statement:** Reduced active local sodium pump reserve could leave high ATP and impaired ion clearance together, especially when reduced glutamate transport lowers the sodium load.
+- **Falsifying experiment / counter:** Normal local maximal flux and normal ion and glutamate recovery at matched release, repeated evoked output and energetic state would remove the proposed local pump bottleneck.
+- **Transfer limit to WWOX:** One hippocampal pool per group, neuronal deletion, no observed pump substitution. Transport and energetic inputs in the model are assumed.
+- [Decision and replay](drug_repurposing/pump_reserve/README.md)
+- **Not medical advice.**
+
+### DL-MECH-325 — Can the extracellular pH response outlast the need for energy support?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6921,7 +6932,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Does an astrocyte protect pH at the expense of weak recruitment?](protection_activation_recovery/state242.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-325 — Does a transient overlap of acid and potassium shifts change the sign of a weak-input response?
+### DL-MECH-326 — Does a transient overlap of acid and potassium shifts change the sign of a weak-input response?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6932,7 +6943,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Which part of the extracellular pH response persists?](protection_activation_recovery/phase243.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-326 — Does a glial state shift change ketone sensitivity independently of neuronal ketone oxidation?
+### DL-MECH-327 — Does a glial state shift change ketone sensitivity independently of neuronal ketone oxidation?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6943,7 +6954,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Does the glial pH signal survive matching and where is the ketone receptor?](protection_activation_recovery/program244.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-327 — Can substrate replacement hide an early deficit behind preserved integrated output?
+### DL-MECH-328 — Can substrate replacement hide an early deficit behind preserved integrated output?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6954,7 +6965,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Can bulk glial changes and ketone responses be assigned to one mechanism?](protection_activation_recovery/contrast245.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-328 — Does patterned activation recruit a purinergic limitation despite higher adenine nucleotide availability?
+### DL-MECH-329 — Does patterned activation recruit a purinergic limitation despite higher adenine nucleotide availability?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6965,7 +6976,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [When do stronger inputs reveal two different pH responses?](protection_activation_recovery/split246.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-329 — Can bicarbonate flux reverse within a single astrocyte before its electrical coupling fails?
+### DL-MECH-330 — Can bicarbonate flux reverse within a single astrocyte before its electrical coupling fails?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6976,7 +6987,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Can bicarbonate move in opposite directions within one astrocyte?](protection_activation_recovery/local247.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-330 — Does redox stress amplify an inhibitory-cell Kv7.5 constraint while Kv7.2 and Kv7.3 RNA remain stable?
+### DL-MECH-331 — Does redox stress amplify an inhibitory-cell Kv7.5 constraint while Kv7.2 and Kv7.3 RNA remain stable?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6987,7 +6998,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](protection_activation_recovery/redox248.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-331 — Does a higher relative change in Pvalb cells identify an excessive inhibitory-cell Kv7.5 brake?
+### DL-MECH-332 — Does a higher relative change in Pvalb cells identify an excessive inhibitory-cell Kv7.5 brake?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -6998,7 +7009,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 249 · A larger relative increase need not identify the affected interneuron](protection_activation_recovery/subunit249.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-332 — Can an energetic recovery process itself temporarily limit PV axon transmission?
+### DL-MECH-333 — Can an energetic recovery process itself temporarily limit PV axon transmission?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7009,7 +7020,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](protection_activation_recovery/search250.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-333 — Can renewed pump work limit a weak second response before ion gradients reach baseline?
+### DL-MECH-334 — Can renewed pump work limit a weak second response before ion gradients reach baseline?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7020,7 +7031,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 251 · An effective recovery process can temporarily make firing harder](protection_activation_recovery/pump251.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-334 — Could rapid glial clearance remove compensation for electrogenic pump recovery?
+### DL-MECH-335 — Could rapid glial clearance remove compensation for electrogenic pump recovery?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7031,7 +7042,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](protection_activation_recovery/boundary252.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-335 — Does restoring energy return timed inhibitory transmission when propagation remains incomplete?
+### DL-MECH-336 — Does restoring energy return timed inhibitory transmission when propagation remains incomplete?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7042,7 +7053,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 253 · A slower successful spike and a failed spike need different denominators](protection_activation_recovery/arrival253.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-336 — Does restoring energy support initial access or only performance after recruitment?
+### DL-MECH-337 — Does restoring energy support initial access or only performance after recruitment?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7053,7 +7064,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 254 · Potassium can modify performance without identifying the pH signal](protection_activation_recovery/state254.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-337 — Which state transition would explain different activity while energy is still available?
+### DL-MECH-338 — Which state transition would explain different activity while energy is still available?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7064,7 +7075,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 255 · When occupied time changes, check the denominator for staying and entering](protection_activation_recovery/duration255.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-338 — Could neuronal bicarbonate handling and glial redox supply change in parallel without a common glial transport defect?
+### DL-MECH-339 — Could neuronal bicarbonate handling and glial redox supply change in parallel without a common glial transport defect?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7075,7 +7086,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](protection_activation_recovery/source256.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-339 — Can cortical terminal usage diverge while hippocampal Slc4a4 changes without a terminal shift?
+### DL-MECH-340 — Can cortical terminal usage diverge while hippocampal Slc4a4 changes without a terminal shift?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7086,7 +7097,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](protection_activation_recovery/tails257.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-340 — Can local chemical buffering change functional output while RNA and a bulk electrode miss the mechanism?
+### DL-MECH-341 — Can local chemical buffering change functional output while RNA and a bulk electrode miss the mechanism?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7097,7 +7108,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](protection_activation_recovery/resolution258.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-341 — Could shifts in cellular contribution mimic a selective bicarbonate route while energy remains present but unusable?
+### DL-MECH-342 — Could shifts in cellular contribution mimic a selective bicarbonate route while energy remains present but unusable?
 
 - **Tag:** IPOTESI
 - **Status:** open

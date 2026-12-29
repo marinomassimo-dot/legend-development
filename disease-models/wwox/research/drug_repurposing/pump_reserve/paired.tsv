@@ -1,0 +1,585 @@
+cycle	input_utc	id	mechanism	delivery	delta_mechanism	delta_delivery	test_order	exposure_reason
+P1	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	aut00206-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	ov350-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	gln-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	creatine-ala			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	nv354-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	tatbck-creatine			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P1	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P1	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	RNA and conditional co-detection do not demonstrate functional reserve.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	aut00206-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	ov350-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	gln-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	creatine-ala			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	nv354-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	tatbck-creatine			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P2	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P2	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	Cross-model state and selection do not establish WWOX-specific rescue.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	aut00206-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	ov350-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	gln-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	creatine-ala			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	nv354-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	tatbck-creatine			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P3	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P3	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	Finite buffer and faster supply are hypothetical perturbations. No measured incremental recovery.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	aut00206-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	ov350-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	gln-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	creatine-ala			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	nv354-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	tatbck-creatine			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P4	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P4	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	Common basal demand reduces the modeled increment.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	aut00206-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	ov350-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	gln-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	creatine-ala			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	nv354-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	tatbck-creatine			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P5	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P5	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	Alpha1 substitution lacks surface confirmation.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	aut00206-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	ov350-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	gln-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	creatine-ala			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	nv354-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	tatbck-creatine			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P6	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P6	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	Reduced work can mimic improvement.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	aut00206-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	ov350-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	gln-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	creatine-ala			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	nv354-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	tatbck-creatine			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P7	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P7	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	K peak and decay are separable.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nam-pyruvate	1	9	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nac-sfn	1	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	creatine-pyruvate	3	9	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	b2-ubiquinol	3	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	pyruvate-nac	3	9	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nam-creatine	6	1	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	creatine-coq	6	3	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	b2-naca	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nac-probenecid	6	3	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	ascorbate-tocopherol	6	1	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	omaveloxolone-aebsf	6	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	pyruvate-dca	6	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nac-creatine	13	3	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nr-pyruvate	13	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nr-creatine	13	9	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	alcar-creatine	13	9	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	pyruvate-sfn	13	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	thiamine-pyruvate	13	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	bhb-creatine	13	3	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nam-pyruvate-coq	20	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	b2-ubiquinol-creatine	20	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	creatine-pyruvate-nac	20	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	lactate-pyruvate	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nam-nac	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	pyruvate-ag1	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nam-my9b	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	pyruvate-az67	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	pyruvate-s1qel	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	creatine-lactate	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	ag1-gsk2795039	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	tic-nac	23	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	sfn-creatine	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nac-ascorbate	23	9	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	gln-pyruvate	23	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	creatine-lactate-pyruvate	35	16	0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	c7-bhb	35	16	0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	b2-ascorbate			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	b2-coq			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	b2-idebenone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	b2-vatiquinone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nac-ceftriaxone			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	thiamine-biotin			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nadph-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nam-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nam-pyruvate-sfn			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	pyruvate-nb4746			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	aut00206-pyruvate			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	aut00206-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	aut00206-pyruvate-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	perampanel-ubiquinol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	ov350-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nac-sfn-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	selenite-nac			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	selenite-tocopherol			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nac-sb3ct			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	gln-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	gln-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	creatine-ala			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	nv354-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	tatbck-creatine			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	ggc-sfn			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nac-dmf			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	sfn-selenite			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	nac-jnj54175446			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	bbp671-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	retigabine-bhb			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	b5-pz2891			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	c10-perampanel			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	c8-c10			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	ganaxolone-tiagabine			0	0	No direct new observation of this combination.	No additional exposure measurement.
+P8	2026-12-29T08:20:42Z	pyruvate-s3qel2			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	pyruvate-gpt			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
+P8	2026-12-29T08:20:42Z	pyruvate-ddl920			0	0	Equal fold perturbations do not establish achievable delivery.	Local loading and usable supply remain unverified.
