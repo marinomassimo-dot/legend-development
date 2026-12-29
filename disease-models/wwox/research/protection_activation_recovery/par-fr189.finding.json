@@ -1,0 +1,29 @@
+{
+  "id": "par-fr189",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "motor189.md",
+  "line": 29,
+  "topics": [
+    "Burst",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-vo189",
+    "finding:par-au189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "False rescue",
+  "finding": "T-channel blockade raised a thalamic paired ratio by suppressing the first burst alone.",
+  "limits": "Different cells. No WWOX inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-24285899"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-082",
+  "pmid": "24285899"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-ex189",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "motor189.md",
+  "line": 31,
+  "topics": [
+    "TTA-A2",
+    "Thalamus",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-fr189",
+    "finding:par-vo189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Exposure",
+  "finding": "Rat total brain greatly exceeds CSF concentration. A mixed T-type probe can calibrate measurement of onset.",
+  "limits": "Free SST exposure and pair advantage unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-19451696",
+    "pmid-20682849",
+    "pmid-9634550"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-082",
+  "pmid": "19451696"
+}

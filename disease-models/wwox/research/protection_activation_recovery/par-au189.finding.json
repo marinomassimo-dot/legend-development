@@ -1,0 +1,28 @@
+{
+  "id": "par-au189",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "motor189.md",
+  "line": 17,
+  "topics": [
+    "PV",
+    "SST",
+    "Spike timing"
+  ],
+  "related": [
+    "finding:par-fe189",
+    "finding:par-fr189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Counting check",
+  "finding": "231 of 289 PV and 57 of 270 SST ratios require one fewer spike under the partition model.",
+  "limits": "Compatibility cannot time an omitted event.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-082"
+}

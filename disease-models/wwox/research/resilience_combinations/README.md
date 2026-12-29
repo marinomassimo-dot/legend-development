@@ -1162,3 +1162,9 @@ A rare SST pattern coexists with clearer PV target RNA depletion. Total charge c
 [Testing kinase and channel predictors of firing adaptation](../protection_activation_recovery/predict188.md) · [Paired review](2026-12-29.10.json)
 
 The kinase ratio loses predictive value after accounting for class. Kv3.2 prediction varies by region. Check SST Cacna1g within types before considering a mechanistic shift.
+
+### Cycle 189 · 2026-12-29 02:33:09 UTC
+
+[Cell-level adaptation and denominator sensitivity](../protection_activation_recovery/motor189.md) · [Paired review](2026-12-29.11.json)
+
+The SST type association does not generalize to individual half-window ratios. Resolve a one-spike counting discrepancy before using them to judge persistence. No pair moves.

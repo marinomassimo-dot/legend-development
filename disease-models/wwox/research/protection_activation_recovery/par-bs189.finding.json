@@ -1,0 +1,28 @@
+{
+  "id": "par-bs189",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "motor189.md",
+  "line": 19,
+  "topics": [
+    "Kcnc2",
+    "PV",
+    "Burst"
+  ],
+  "related": [
+    "finding:par-ch188",
+    "finding:par-wi189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Burst sensitivity",
+  "finding": "The adjusted PV Kcnc2 correlation with burstiness changes sign on confidence restriction.",
+  "limits": "Rare events, sparse exact matches and post-selection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-081"
+}
