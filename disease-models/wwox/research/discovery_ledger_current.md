@@ -6942,3 +6942,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** P47T is partial loss in older tissue. Juvenile nuclei cannot resolve the receptor.
 - [Does the glial pH signal survive matching and where is the ketone receptor?](protection_activation_recovery/program244.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-327 — Can substrate replacement hide an early deficit behind preserved integrated output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 245 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Initial recruitment may fall while later responses compensate. Weak access can dissociate from reserve.
+- **Falsifying experiment / counter:** If glucose-matched additive fuel leaves weak and late recruitment unchanged, discount the substitution result.
+- **Transfer limit to WWOX:** External field data do not establish an effect in juvenile WWOX tissue.
+- [Can bulk glial changes and ketone responses be assigned to one mechanism?](protection_activation_recovery/contrast245.md) · RP-082
+- **Not medical advice.**

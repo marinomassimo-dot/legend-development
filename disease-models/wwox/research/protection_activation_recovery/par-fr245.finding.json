@@ -1,0 +1,29 @@
+{
+  "id": "par-fr245",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast245.md",
+  "line": 23,
+  "topics": [
+    "Pyruvate",
+    "Recruitment",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-dr245",
+    "finding:par-cl244"
+  ],
+  "context": "WWOX · cycle 245 · public research",
+  "endpoint": "First response",
+  "finding": "During fuel substitution the single-pulse field integral decreased 31 percent with no detected difference in cumulative train integral.",
+  "limits": "No additive comparison. Neuronal pH cannot identify astrocyte or extracellular pH.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.67",
+  "evidence_sets": [
+    "pmid-24326389"
+  ],
+  "show_limits": true,
+  "source_blob": "ad95e022e30e044a00f9ddffa4446ee57bb6bf99",
+  "portfolio": "RP-082",
+  "pmid": "24326389"
+}

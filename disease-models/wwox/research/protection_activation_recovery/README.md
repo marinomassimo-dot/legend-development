@@ -339,3 +339,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 243 · Which part of the extracellular pH response persists?](phase243.md) · Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.
 
 [Cycle 244 · Does the glial pH signal survive matching and where is the ketone receptor?](program244.md) · Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects.
+
+[Cycle 245 · Can bulk glial changes and ketone responses be assigned to one mechanism?](contrast245.md) · Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.

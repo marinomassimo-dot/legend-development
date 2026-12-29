@@ -1498,3 +1498,9 @@ Prioritize the early recovery interval. BHB plus creatine weakens for low-input 
 [Does the glial pH signal survive matching and where is the ketone receptor?](../protection_activation_recovery/program244.md) · [Paired review](2026-12-29.66.json)
 
 Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects.
+
+### Cycle 245 · 2026-12-29 12:59:04 UTC
+
+[Can bulk glial changes and ketone responses be assigned to one mechanism?](../protection_activation_recovery/contrast245.md) · [Paired review](2026-12-29.67.json)
+
+Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.

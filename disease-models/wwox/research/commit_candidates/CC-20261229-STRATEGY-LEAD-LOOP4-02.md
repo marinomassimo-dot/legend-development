@@ -13,3 +13,7 @@ The robust pH contrast is near the end of activation. Late signs occur in the sa
 ### [Cycle 244 · Does the glial pH signal survive matching and where is the ketone receptor?](../protection_activation_recovery/program244.md)
 
 Slc4a4 and Gja1 stay low across matched references in P47T. Hippocampal Hcar2 is higher in bulk, with unresolved cell origin. Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects. P47T is partial loss in older tissue. Juvenile nuclei cannot resolve the receptor. See DL-MECH-326.
+
+### [Cycle 245 · Can bulk glial changes and ketone responses be assigned to one mechanism?](../protection_activation_recovery/contrast245.md)
+
+Hippocampal Hcar2 survives library normalization in P47T. Little usable juvenile coverage. Gja1 and Slc4a4 covariance depends on reference. Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs. External field data do not establish an effect in juvenile WWOX tissue. See DL-MECH-327.

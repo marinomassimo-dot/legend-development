@@ -125,6 +125,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.66.json"
         }
       ]
+    },
+    "OBJ_245": {
+      "order": 245,
+      "steps": [
+        {
+          "step": "Normalize Hcar2 and test transfer",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Separate shared glial state and genotype",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Ketone receptor versus fuel",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Pyruvate controls for pH, peroxide and work",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.67.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -165,9 +195,9 @@
       "updated": "2026-12-29T12:48:47Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 244",
-  "UPDATED_UTC": "2026-12-29T12:51:56Z",
-  "LAST_VERIFIED_BASE": "c14056be9",
+  "CURRENT_STATE": "Closed cycle 245",
+  "UPDATED_UTC": "2026-12-29T12:59:04Z",
+  "LAST_VERIFIED_BASE": "9abde9d60",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -191,5 +221,13 @@
     "decision": "Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects. BHB plus creatine remains in B. Glyceride, monoester and free ketone measurements are not interchangeable.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T12:51:56Z"
+  },
+  "WAVE_245_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/contrast245.md#next-four",
+    "review": "2026-12-29.67",
+    "decision": "Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs. Exposure tiers preserved. Pyruvate substitution and excess drug in buffer cannot define paired brain exposure.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:59:04Z"
   }
 }
