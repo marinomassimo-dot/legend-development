@@ -1,0 +1,33 @@
+{
+  "id": "par-wp179",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange179.md",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "SLC7A5",
+    "SLC38A2",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-sh178",
+    "finding:par-dr179",
+    "finding:par-ag179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Transcriptome context",
+  "finding": "The opposing transporter contrast is unusual among ordered solute carrier pairs across the five primary tissue comparisons.",
+  "limits": "Post hoc relative ranks with dependent comparisons. They cannot establish a shared cellular event.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-081"
+}

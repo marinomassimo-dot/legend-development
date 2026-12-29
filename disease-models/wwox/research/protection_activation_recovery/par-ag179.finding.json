@@ -1,0 +1,28 @@
+{
+  "id": "par-ag179",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange179.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "SLC38A2",
+    "SLC7A5"
+  ],
+  "related": [
+    "finding:par-ca179",
+    "finding:par-ml179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Alternate gates",
+  "finding": "The endothelial relative ratio stays below one under 65 of 68 eligible four-marker choices.",
+  "limits": "Reused nuclei. An alternative barrier panel changes direction when aggregated by pooled counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-081"
+}

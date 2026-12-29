@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 179 · 2026-12-29 00:14:50 UTC
+
+[Paired delivery review](2026-12-29.json) · [Evidence and decision](../../protection_activation_recovery/exchange179.md)
+
+Retain ranks and tiers. Glutamine can influence coagonist availability on both sides of the barrier. A targeted precursor explanation weakens without evidence of reduced access.
+
 ### Cycle 178 · 2026-12-28 23:49:53 UTC
 
 [Paired delivery review](2026-12-28.81.json) · [Evidence and decision](../../protection_activation_recovery/transfer178.md)

@@ -1102,3 +1102,9 @@ Prioritize developmental substrate delivery and distinguish donor export from ex
 [Which substrate signal transfers to P47T?](../protection_activation_recovery/transfer178.md) · [Paired review](2026-12-28.81.json)
 
 The Slc38a5 contrast is regional. Slc38a2 falls more consistently but lacks panel-level separation. Add a serine competition check to glutamine comparisons and retain both orders.
+
+### Cycle 179 · 2026-12-29 00:14:50 UTC
+
+[Does the transporter contrast occur in the same cells?](../protection_activation_recovery/exchange179.md) · [Paired review](2026-12-29.json)
+
+Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its experimental position. The tissue contrast reverses in most endothelial enrichments and neuronal glutamine can change NMDA recruitment.

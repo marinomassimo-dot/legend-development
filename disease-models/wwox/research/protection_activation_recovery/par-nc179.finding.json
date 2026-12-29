@@ -1,0 +1,32 @@
+{
+  "id": "par-nc179",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "exchange179.md",
+  "line": 37,
+  "topics": [
+    "Glutamine",
+    "D-serine",
+    "SLC38A2",
+    "NMDA"
+  ],
+  "related": [
+    "finding:par-cp178",
+    "finding:par-bb179",
+    "finding:par-ia179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Neuronal competition",
+  "finding": "Glutamine can raise synaptic coagonist action through competition for neuronal uptake, while systemic exposure can lower tissue serine in another model.",
+  "limits": "Neither co-occurrence nor the net sign in WWOX is known.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-32661027",
+    "pmid-37812701"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-082",
+  "pmid": "32661027"
+}

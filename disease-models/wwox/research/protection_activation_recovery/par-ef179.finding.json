@@ -1,0 +1,31 @@
+{
+  "id": "par-ef179",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "exchange179.md",
+  "line": 9,
+  "topics": [
+    "SLC7A5",
+    "SLC38A2",
+    "SLC3A2"
+  ],
+  "related": [
+    "finding:par-sh178",
+    "finding:par-bb179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Exchange",
+  "finding": "Transport systems A and L can interact via a substrate gradient. The LAT1 structural partner is CD98hc.",
+  "limits": "Oocytes and structural work. No evidence for a LAT1–SNAT2 physical pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-19622785",
+    "pmid-31160781",
+    "pmid-27912058"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-082",
+  "pmid": "19622785"
+}

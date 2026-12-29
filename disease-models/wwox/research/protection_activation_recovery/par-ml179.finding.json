@@ -1,0 +1,29 @@
+{
+  "id": "par-ml179",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange179.md",
+  "line": 29,
+  "topics": [
+    "Composition",
+    "WWOX",
+    "SLC38A2",
+    "SLC7A5"
+  ],
+  "related": [
+    "finding:par-ca179",
+    "finding:par-se179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Mixture",
+  "finding": "The hippocampal nuclear Slc38a2 difference persists within coarse cell and depth strata. Slc7a5 is more composition-sensitive.",
+  "limits": "Class definitions, unmeasured subtypes and sample quality remain material.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-081"
+}
