@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 205 · 2026-12-29 04:45:14 UTC
+
+[Paired delivery review](2026-12-29.27.json) · [Evidence and decision](../../protection_activation_recovery/mixture205.md)
+
+Do not infer tissue uptake or combination complementarity from shared transporter RNA. Record reciprocal competition in rat barrier studies as a context limit only.
+
 ### Cycle 204 · 2026-12-29 04:37:44 UTC
 
 [Paired delivery review](2026-12-29.26.json) · [Evidence and decision](../../protection_activation_recovery/subunits204.md)

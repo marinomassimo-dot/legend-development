@@ -1,0 +1,31 @@
+{
+  "id": "par-tr205",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "mixture205.md",
+  "line": 29,
+  "topics": [
+    "SLC5A6",
+    "Biotin",
+    "Pantothenate"
+  ],
+  "related": [
+    "finding:par-co204",
+    "finding:par-pr205"
+  ],
+  "context": "WWOX · cycle 205 · public research",
+  "endpoint": "Transport competition",
+  "finding": "Rat barrier experiments support reciprocal competition between pantothenate and biotin under the tested conditions.",
+  "limits": "Distinct assays, uncertain net delivery in WWOX. No inference to thiamine competition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.27",
+  "evidence_sets": [
+    "pmid-3734807",
+    "pmid-3098919",
+    "pmid-25809983"
+  ],
+  "show_limits": true,
+  "source_blob": "218589fe675cc0e56c4df7146696c450b8cfbc32",
+  "portfolio": "RP-077",
+  "pmid": "3734807"
+}

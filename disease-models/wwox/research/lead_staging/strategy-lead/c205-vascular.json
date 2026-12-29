@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could seizure-associated vascular development change apparent nutrient access?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 205 · targeted results. PMID 33914858, PMID 24305053 and GSE158682.",
+ "causal_statement": "Reduced growth of the vascular bed after early network abnormalities could lower delivery even at preserved transporter density.",
+ "falsifier": "An early drop in transport per unit vascular area with intact vascular development would oppose this specific account.",
+ "transfer_limit": "Marker multipliers do not measure angiogenesis, flux or causal timing.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/mixture205.md) · RP-082"
+ ]
+}

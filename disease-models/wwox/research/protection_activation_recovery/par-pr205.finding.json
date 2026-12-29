@@ -1,0 +1,31 @@
+{
+  "id": "par-pr205",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture205.md",
+  "line": 33,
+  "topics": [
+    "PANK2",
+    "SLC5A6",
+    "Biotin"
+  ],
+  "related": [
+    "finding:par-pr204",
+    "finding:par-tr205",
+    "finding:par-va205"
+  ],
+  "context": "WWOX · cycle 205 · public research",
+  "endpoint": "Priority",
+  "finding": "Keep cofactor comparisons on hold. Separate uptake from a later block in conversion to CoA.",
+  "limits": "The comparative brain increment has not been resolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.27",
+  "evidence_sets": [
+    "pmid-30352999",
+    "pmid-25809983"
+  ],
+  "show_limits": true,
+  "source_blob": "218589fe675cc0e56c4df7146696c450b8cfbc32",
+  "portfolio": "RP-077",
+  "pmid": "30352999"
+}

@@ -1258,3 +1258,9 @@ Weaken the immediate donor rationale for triheptanoin with D-BHB. Preserve explo
 [Separate a subunit ratio from reduced carboxylase activity](../protection_activation_recovery/subunits204.md) · [Paired review](2026-12-29.26.json)
 
 Pcca relative to Pccb remains lower across annotation choices. Higher relative Pccb accounts for much of the cortex contrast. Hold thiamine with biotin, retain the C7 qualification.
+
+### Cycle 205 · 2026-12-29 04:45:14 UTC
+
+[Test cell composition against bounded changes in tissue RNA](../protection_activation_recovery/mixture205.md) · [Paired review](2026-12-29.27.json)
+
+The fixed marker shifts do not account for the carboxylase result. Relaxing them permits the Pcca/Pccb changes. Keep the cofactor comparisons on hold.

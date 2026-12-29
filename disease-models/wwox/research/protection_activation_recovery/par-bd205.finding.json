@@ -1,0 +1,27 @@
+{
+  "id": "par-bd205",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "mixture205.md",
+  "line": 15,
+  "topics": [
+    "Composition",
+    "Cell types"
+  ],
+  "related": [
+    "finding:par-fm205",
+    "finding:par-ca205"
+  ],
+  "context": "WWOX · cycle 205 · public research",
+  "endpoint": "Bound",
+  "finding": "For a fixed positive marker model, the global extrema of a mixture ratio change are attained on edges or vertices.",
+  "limits": "This mathematical bound is conditional on the supplied profiles and multipliers.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.27",
+  "evidence_sets": [
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "218589fe675cc0e56c4df7146696c450b8cfbc32",
+  "portfolio": "RP-081"
+}

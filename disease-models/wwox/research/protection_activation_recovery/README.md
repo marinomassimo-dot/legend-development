@@ -259,3 +259,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 203 · A C5 relay can consume the cofactor it might restore](donor203.md) · Weaken the immediate donor rationale for triheptanoin with D-BHB. Preserve exploratory position for a delayed or direct route. A new Pcca to Pccb subunit question remains.
 
 [Cycle 204 · Separate a subunit ratio from reduced carboxylase activity](subunits204.md) · Pcca relative to Pccb remains lower across annotation choices. Higher relative Pccb accounts for much of the cortex contrast. Hold thiamine with biotin, retain the C7 qualification.
+
+[Cycle 205 · Test cell composition against bounded changes in tissue RNA](mixture205.md) · The fixed marker shifts do not account for the carboxylase result. Relaxing them permits the Pcca/Pccb changes. Keep the cofactor comparisons on hold.
