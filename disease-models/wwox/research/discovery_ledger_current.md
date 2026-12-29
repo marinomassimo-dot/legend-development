@@ -7151,3 +7151,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Healthy motor cortex reassessment with a fixed sweep order. External uptake and timing studies in other regions.
 - [Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](protection_activation_recovery/excursion262.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-346 — What if astrocyte pH looks better because inward bicarbonate transport has spent a limiting sodium gradient?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 263 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Physiological sign depends on local compartment, timing and coupled gradients. The same cell comparison also distinguishes excursion from voltage.
+- **Falsifying experiment / counter:** Improved uptake despite an unfavorable calculated shift would point to active kinetic or release effects. No elevation in a biochemical surrogate suffices.
+- **Transfer limit to WWOX:** Time-unaligned ischemia peaks, non-Wwox cortex and a separate injury model.
+- [Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](protection_activation_recovery/trade263.md) · RP-082
+- **Not medical advice.**

@@ -665,6 +665,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.84.json"
         }
       ]
+    },
+    "OBJ_263": {
+      "order": 263,
+      "steps": [
+        {
+          "step": "Common support under voltage and excursion",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "History versus pulse order and channel inference",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "Glial voltage and afferent feedback",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "Redox versus glial voltage protection",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.85.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -865,11 +895,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Masked no known outcome. Reserved weak steps for R, pooled median excursion, same cells, joint cluster resampling. Shared extrema and fixed order limit inference.",
       "updated": "2026-12-29T17:48:51Z"
+    },
+    "263-delivery": {
+      "method": "Galeno v2.0 fresh method reader, no counterpart access, neutral public pair",
+      "question": "Would NAC plus ceftriaxone be a credible exposure-matched transport control? Compare selective support, counterevidence and assay linkage for early cortical or afferent output.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:07:17Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Galeno v2.0 method b45c98bb9, partial independent. Separate single exposure reports, no paired WWOX. Rat SCI claim needs source and over-both confirmation. Require GSH and matching decay with maintained first response.",
+      "updated": "2026-12-29T18:11:54Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 262",
-  "UPDATED_UTC": "2026-12-29T18:05:51Z",
-  "LAST_VERIFIED_BASE": "a72a418fe",
+  "CURRENT_STATE": "Closed cycle 263",
+  "UPDATED_UTC": "2026-12-29T18:15:47Z",
+  "LAST_VERIFIED_BASE": "76920d516",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1037,5 +1076,13 @@
     "decision": "Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks. Sustained central exposure in a juvenile rat study does not demonstrate suitable exposure in WWOX. No delivery upgrade.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T18:05:51Z"
+  },
+  "WAVE_263_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/trade263.md#next-four",
+    "review": "2026-12-29.85",
+    "decision": "Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake. Separate striatal exposure and neuronal GSH results do not demonstrate pair co-engagement.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:15:47Z"
   }
 }

@@ -1606,3 +1606,9 @@ Match voltage history and measure weak recruitment. No channel pairing advanced 
 [Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md) · [Paired review](2026-12-29.84.json)
 
 Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
+
+### Cycle 263 · 2026-12-29 18:15:47 UTC
+
+[Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md) · [Paired review](2026-12-29.85.json)
+
+Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.

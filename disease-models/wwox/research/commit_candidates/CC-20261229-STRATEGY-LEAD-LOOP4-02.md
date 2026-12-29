@@ -85,3 +85,7 @@ Using common channel gating in a countermodel predicts 2.31 mV of the 2.57 mV Ww
 ### [Cycle 262 · Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md)
 
 Healthy mouse voltage traces show method dependence. Changes in uptake can move spontaneous and input-linked excitation apart. Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks. Healthy motor cortex reassessment with a fixed sweep order. External uptake and timing studies in other regions. See DL-MECH-345.
+
+### [Cycle 263 · Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md)
+
+Intracellular pH protection may spend a sodium gradient needed for glutamate uptake. The direction flips with modest voltage offsets. Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake. Time-unaligned ischemia peaks, non-Wwox cortex and a separate injury model. See DL-MECH-346.

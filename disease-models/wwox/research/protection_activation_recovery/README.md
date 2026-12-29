@@ -379,3 +379,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 261 · Cycle 261 · When a doubling of voltage sag needs little change in channel gain](voltage261.md) · Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
 
 [Cycle 262 · Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](excursion262.md) · Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
+
+[Cycle 263 · Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](trade263.md) · Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.

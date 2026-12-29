@@ -1,0 +1,29 @@
+{
+  "id": "par-dc263",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "trade263.md",
+  "line": 35,
+  "topics": [
+    "SLC1A1",
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-pa263"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Delivery check",
+  "finding": "Rat striatal ceftriaxone exposure and mouse neuronal glutathione response are separate observations.",
+  "limits": "No paired site engagement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-8593009",
+    "pmid-26572666"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "8593009"
+}
