@@ -55,15 +55,16 @@ At 20, independently compare a sample of runs (including silent ones when availa
 
 ## Hybrid collaboration
 
-**LEGEND Hybrid Delegation** works inside and outside timed runs. Any authorized requester can use it. If you can settle the question yourself, do so. Otherwise choose the smallest contribution that could change the decision. For routine work the actor running the task dispatches directly. These routes are alternatives.
+**LEGEND Hybrid Delegation** works inside and outside timed runs. The authorized requester can dispatch a background reader directly whenever useful. Choose the smallest contribution that meets the need.
 
 | What is missing? | Who to ask |
 |---|---|
-| An independent check, calculation or alternative explanation | **Independent reader.** Give a fresh reader the question and permitted evidence. When masking matters, request a [blind review](#blind-reviewer). |
+| An independent check, calculation or alternative explanation | **Independent reader.** Give a fresh reader the question and permitted evidence. |
+| A judgment free from the current answer or ranking | **[Blind Reviewer](#blind-reviewer).** Request a blind pass whenever useful, even to check an apparent consensus. No prediction of a decision change is required, including when contacting the Blind Reviewer directly. Verify blindness for each item. |
 | A specialist's method that another reader can apply | **Specialist delegate.** The requester briefs a fresh reader directly with the relevant public method. Use the [WWOX examples](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md#specialist-contacts) or the equivalent for your project. |
 | First-hand continuity, unresolved disagreement or a decision that needs the specialist's own judgment | **Persistent specialist.** Use the [verified chat](#codex-queue). Ask what changed since a dated decision. Respect a named request for the person. |
 
-**Protect ongoing work.** Contact a persistent specialist when their input could change the decision or the operator requests them. Group routine follow-ups for the next natural break. A specialist receiving one during a cycle can finish the current comparison first. Flag an issue for immediate attention if it could invalidate work in progress or change a decision due before that break. Operator instructions and stops take precedence. Continue independent work while replies are pending. If a reader is unavailable, handle what you can and label the gap.
+**Protect ongoing work.** For specialist advice, choose the persistent chat over a background delegate when you need first-hand continuity, the specialist's own judgment could change the decision, or the operator requests them. This criterion applies only to that choice. Group routine follow-ups for the next natural break. A specialist receiving one during a cycle can finish the current comparison first. Flag an issue for immediate attention if it could invalidate work in progress or change a decision due before that break. Operator instructions and stops take precedence. Continue independent work while replies are pending. If a reader is unavailable, handle what you can and label the gap.
 
 **The requester owns the handoff.** Follow the existing [delegation budget](framework/protocols/delegation_budget.md). For background work use a fresh context (`fork_turns="none"` in Codex), public inputs and the relevant method at the assigned revision. Never forward a parent transcript. A delegate contributes under their own attribution, without the specialist's identity, authority or private memory. The requester reconciles the result once in the existing task, preserving dissent and counting each evidence family once. If both readings matter, collect the independent view before sharing prior judgments.
 
