@@ -80,7 +80,7 @@ Three facts bind before you have finished reading anything else:
 
 | You need | Read |
 |---|---|
-| An operator requests **LEGEND Loop 4** for a duration, or asks to resume it | [Timed cycles and recovery from the task record](LEGEND_LOOP_4.md) |
+| An operator requests **LEGEND Loop 4** for a duration, including “X ore ibride con discontinuità intellettuale”, or asks to resume it | [Timed cycles and recovery](LEGEND_LOOP_4.md) · [Fresh strategic and pharmacological perspectives](LEGEND_LOOP_4.md#fresh-perspectives-during-the-run) |
 | Any agent requesting or receiving help, including a blind review, inside or outside Loop 4 | [LEGEND Hybrid Delegation](LEGEND_LOOP_4.md#hybrid-collaboration) · [Codex queue and reply verification](LEGEND_LOOP_4.md#codex-queue) |
 | First run, chats to open, qualification, lease | [`BOOTSTRAP.md`](BOOTSTRAP.md) |
 | The constitution: body + annexes A–J | [`governance/`](governance/) → [`ANNEX_INDEX.md`](governance/ANNEX_INDEX.md) |
