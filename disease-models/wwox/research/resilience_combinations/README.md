@@ -1294,3 +1294,9 @@ Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel c
 [Faster spontaneous activity can coexist with weaker temporal coordination](../protection_activation_recovery/coordination210.md) · [Paired review](2026-12-29.32.json)
 
 Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.
+
+### Cycle 211 · 2026-12-29 05:17:08 UTC
+
+[Stable overall firing does not imply a repeatable response to higher activity](../protection_activation_recovery/stability211.md) · [Paired review](2026-12-29.33.json)
+
+Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.

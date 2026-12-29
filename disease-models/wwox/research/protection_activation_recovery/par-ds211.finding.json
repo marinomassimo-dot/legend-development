@@ -1,0 +1,28 @@
+{
+  "id": "par-ds211",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "stability211.md",
+  "line": 3,
+  "topics": [
+    "STTC",
+    "Organoid"
+  ],
+  "related": [
+    "finding:par-wr210",
+    "finding:par-lv211"
+  ],
+  "context": "WWOX · cycle 211 · public research",
+  "endpoint": "Design",
+  "finding": "24 records supply three nonoverlapping intervals with stable channel support.",
+  "limits": "The records come from the same archive, with 11 source labels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.33",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "320016ab1311750e8b155b22f3a89fd0d75ca8b7",
+  "portfolio": "RP-082",
+  "pmid": "43149623"
+}

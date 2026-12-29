@@ -1,0 +1,27 @@
+{
+  "id": "par-lv211",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "stability211.md",
+  "line": 5,
+  "topics": [
+    "STTC",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-ds211",
+    "finding:par-rs211"
+  ],
+  "context": "WWOX · cycle 211 · public research",
+  "endpoint": "Levels",
+  "finding": "Initial firing rank correlations with two later intervals are 0.964 and 0.950. Timing levels correlate more modestly.",
+  "limits": "Repeatability within one session.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.33",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "320016ab1311750e8b155b22f3a89fd0d75ca8b7",
+  "portfolio": "RP-082"
+}

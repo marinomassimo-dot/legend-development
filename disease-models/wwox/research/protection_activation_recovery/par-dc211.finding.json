@@ -1,0 +1,28 @@
+{
+  "id": "par-dc211",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "stability211.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rs211",
+    "finding:par-tr209"
+  ],
+  "context": "WWOX · cycle 211 · public research",
+  "endpoint": "Direct comparison",
+  "finding": "Repeated pathological recruitment in Wwox rats uses varying denominators.",
+  "limits": "Latency in selected responders cannot establish a typical within-animal loss of sustained activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.33",
+  "evidence_sets": [
+    "pmid-19500159"
+  ],
+  "show_limits": true,
+  "source_blob": "320016ab1311750e8b155b22f3a89fd0d75ca8b7",
+  "portfolio": "RP-082",
+  "pmid": "19500159"
+}

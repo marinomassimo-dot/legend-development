@@ -271,3 +271,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 209 · Counting spikes twice and losing observability](observability209.md) · 168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.
 
 [Cycle 210 · Faster spontaneous activity can coexist with weaker temporal coordination](coordination210.md) · Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.
+
+[Cycle 211 · Stable overall firing does not imply a repeatable response to higher activity](stability211.md) · Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.
