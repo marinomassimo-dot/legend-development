@@ -1,0 +1,37 @@
+{
+  "id": "nbc-ph-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 54,
+  "topics": [
+    "SLC4A4",
+    "CA2",
+    "CA4",
+    "CA14",
+    "pH"
+  ],
+  "related": [
+    "finding:nbc-ph-boundary",
+    "finding:nbc-ph-alternate",
+    "finding:nbc-ph-rival",
+    "finding:nbc-ph-transfer",
+    "finding:nbc-ph-outside",
+    "finding:nbc-ph-trains",
+    "finding:a2-ph-decision"
+  ],
+  "context": "Prospective juvenile Wwox comparison.",
+  "endpoint": "Which pH measurement changes priority?",
+  "finding": "Measure residuals on both membrane sides at matched work, alongside late inhibition, ATP and sodium.",
+  "limits": "Preserved function and pH on both sides would lower priority.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681",
+    "gse158682",
+    "nbc-cycle-v1"
+  ],
+  "show_limits": true
+}

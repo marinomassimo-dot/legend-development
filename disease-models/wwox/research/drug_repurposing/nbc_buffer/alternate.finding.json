@@ -1,0 +1,33 @@
+{
+  "id": "nbc-ph-alternate",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 34,
+  "topics": [
+    "SLC4A7",
+    "SLC9A1",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:nbc-ph-rna",
+    "finding:nbc-ph-cost",
+    "finding:nbc-ph-decision",
+    "finding:a2-ph-alternative"
+  ],
+  "context": "Mouse tissue and glial profiles.",
+  "endpoint": "Could sodium-coupled acid extrusion compensate?",
+  "finding": "Slc4a7 doubles in hippocampal tissue. Its astrocyte direction is unstable. Slc9a1 is sparse.",
+  "limits": "Neuronal expression can contribute. Compensation unverified.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681",
+    "gse158682",
+    "pmid15013953",
+    "pmid32620847"
+  ],
+  "show_limits": true
+}

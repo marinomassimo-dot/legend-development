@@ -1,0 +1,27 @@
+{
+  "id": "nbc-ph-rival",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0f4b0bea4e07f8cf0527b4cf6c93b1aa31fcc3d2",
+  "line": 36,
+  "topics": [
+    "SLC4A4",
+    "Reactivity"
+  ],
+  "related": [
+    "finding:nbc-ph-tissue",
+    "finding:nbc-ph-decision"
+  ],
+  "context": "Other age and kainate models.",
+  "endpoint": "Is reactivity sufficient?",
+  "finding": "Kainate astrocytic RiboTag Slc4a4 is lower relative to Aldh1l1 and higher relative to Slc1a3.",
+  "limits": "Different assays and stages.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse237321",
+    "gse272573"
+  ],
+  "show_limits": true
+}

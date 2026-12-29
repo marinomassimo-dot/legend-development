@@ -1,0 +1,17 @@
+gate	condition	n	NBC	CA2	CA4	CA14	NBC_CA2	NBC_CA2_CA4	NBC_CA2_CA14	all_four
+full	control	227	190	40	4	4	38	1	0	0
+full	loss	191	145	25	3	1	20	0	0	0
+clean	control	106	91	21	1	1	20	0	0	0
+clean	loss	92	73	8	1	0	8	0	0	0
+wide	control	421	266	70	11	8	52	1	0	0
+wide	loss	363	208	33	9	2	23	0	0	0
+basic	control	227	190	40	4	4	38	1	0	0
+basic	loss	191	145	25	3	1	20	0	0	0
+noTtr	control	24	21	3	0	0	3	0	0	0
+noTtr	loss	166	126	22	3	1	18	0	0	0
+ex	control	302	151	29	28	2	9	0	0	0
+ex	loss	191	72	18	10	0	6	2	0	0
+vascular	control	60	8	8	18	0	1	0	0	0
+vascular	loss	85	9	5	25	3	0	0	0	0
+oligo	control	24	1	7	2	3	0	0	0	0
+oligo	loss	28	4	3	3	2	0	0	0	0
