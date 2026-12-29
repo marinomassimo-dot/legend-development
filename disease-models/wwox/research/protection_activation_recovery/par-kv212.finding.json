@@ -1,0 +1,30 @@
+{
+  "id": "par-kv212",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "precision212.md",
+  "line": 22,
+  "topics": [
+    "AUT00206",
+    "Kv3",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-cx212",
+    "finding:par-tr207",
+    "finding:par-cc209"
+  ],
+  "context": "WWOX · cycle 212 · public research",
+  "endpoint": "Kv3 comparator",
+  "finding": "A distinct Kv3 comparator increased a synchrony index as population activity fell.",
+  "limits": "No paired recovery measure or evidence for the three AUT00206 combinations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.34",
+  "evidence_sets": [
+    "pmid-34539351"
+  ],
+  "show_limits": true,
+  "source_blob": "f18bc7a8737227ee60becc26f176de106a18927b",
+  "portfolio": "RP-082",
+  "pmid": "34539351"
+}

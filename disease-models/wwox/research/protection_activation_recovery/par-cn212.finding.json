@@ -1,0 +1,28 @@
+{
+  "id": "par-cn212",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "precision212.md",
+  "line": 16,
+  "topics": [
+    "Timing",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-ce212",
+    "finding:par-ts212",
+    "finding:par-cx212"
+  ],
+  "context": "WWOX · cycle 212 · public research",
+  "endpoint": "Concentration",
+  "finding": "At ±1 ms central exclusion reduces positive medians from 34/43 to 23/43.",
+  "limits": "A nominal discrete grid is a sensitivity only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.34",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "f18bc7a8737227ee60becc26f176de106a18927b",
+  "portfolio": "RP-082"
+}

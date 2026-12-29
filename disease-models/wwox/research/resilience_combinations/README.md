@@ -1300,3 +1300,9 @@ Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work 
 [Stable overall firing does not imply a repeatable response to higher activity](../protection_activation_recovery/stability211.md) · [Paired review](2026-12-29.33.json)
 
 Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.
+
+### Cycle 212 · 2026-12-29 05:21:13 UTC
+
+[Is there a narrow temporal signal after local rate control?](../protection_activation_recovery/precision212.md) · [Paired review](2026-12-29.34.json)
+
+The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone.

@@ -1,0 +1,7 @@
+# Do coincidences require millisecond precision?
+Use the same 43 initial records and primary stable channels from cycle 210. Coincidence statistic and joint windows in this plan are new. No intervention or WWOX identity in these records.
+
+1. For each eligible electrode pair count every pair of events with absolute time difference up to 10 ms. Expected count under independent uniform timing preserving each electrode's events in each fixed 50 ms interval is given by the within-bin triangular area and two adjacent-bin terms. Contrast 20, 200 and 1000 ms, and half-bin origin shift. Include ±1, 2 and 5 ms.
+2. Count exactly simultaneous and very-near (≤100 μs) pairs. Exclude the central ±100 μs from observed AND expected values as a sensitivity. Do not equate central exclusion with removing all shared events. Distinguish a few dense pairs from changes in the median pair.
+3. Aggregate excess per 1,000 geometric-mean events per pair and take median within record. Verify against direct simulation. Ask if a within-unit association repeats in 24 records with common channels across all three consecutive 600 s intervals. Assess group-level changes descriptively with source dependence explicit.
+4. Distinguish shared biological drive, electrical coupling, and event spread across electrodes. Keep a molecular interpretation open only if discriminating evidence exists. Assess relevance to Kv3 comparisons.

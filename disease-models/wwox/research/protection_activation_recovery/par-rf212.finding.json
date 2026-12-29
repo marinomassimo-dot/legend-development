@@ -1,0 +1,30 @@
+{
+  "id": "par-rf212",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "precision212.md",
+  "line": 3,
+  "topics": [
+    "STTC",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-tc210",
+    "finding:par-rs211",
+    "finding:par-ts212"
+  ],
+  "context": "WWOX · cycle 212 · public research",
+  "endpoint": "Reference",
+  "finding": "Local count conditioning separates slowly shared changes from pair coincidences.",
+  "limits": "Within-bin timing must be conditionally independent and uniform under this reference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.34",
+  "evidence_sets": [
+    "pmid-43149623",
+    "pmid-22031767"
+  ],
+  "show_limits": true,
+  "source_blob": "f18bc7a8737227ee60becc26f176de106a18927b",
+  "portfolio": "RP-082",
+  "pmid": "43149623"
+}

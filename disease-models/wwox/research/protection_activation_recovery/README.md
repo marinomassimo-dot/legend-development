@@ -273,3 +273,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 210 · Faster spontaneous activity can coexist with weaker temporal coordination](coordination210.md) · Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.
 
 [Cycle 211 · Stable overall firing does not imply a repeatable response to higher activity](stability211.md) · Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.
+
+[Cycle 212 · Is there a narrow temporal signal after local rate control?](precision212.md) · The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone.

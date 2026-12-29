@@ -1,0 +1,28 @@
+{
+  "id": "par-ts212",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "precision212.md",
+  "line": 7,
+  "topics": [
+    "Firing",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ce212",
+    "finding:par-cn212",
+    "finding:par-rp212"
+  ],
+  "context": "WWOX · cycle 212 · public research",
+  "endpoint": "Timing scale",
+  "finding": "Positive preparation medians at ±10 ms fall from 42/43 to 20/43 with local bin width 1 s to 20 ms.",
+  "limits": "A tight reference also conditions out real signals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.34",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "f18bc7a8737227ee60becc26f176de106a18927b",
+  "portfolio": "RP-082"
+}
