@@ -57,3 +57,7 @@ Assigned potassium shifts late monoamine levels and fixed-speed performance in s
 ### [Cycle 255 · Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md)
 
 In a public mouse vigilance experiment, segment-weighted persistence is more stable to missing linkage than entry rate. Pooled Wwox RNA also shows opposing redox directions. Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal. Two-hour non-WWOX summaries and separate pooled mouse nuclear data. No attribution to a clinical event. See DL-MECH-337.
+
+### [Cycle 256 · Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md)
+
+Dentate-like excitatory Slc4a4 has a larger loss than outside the gate and survives a conditional contamination bound. Glial Gsr and Gclc rise while Slc7a11 falls. Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure. One mouse pool per condition. Restricted mixture assumptions, no confirmed neuronal surface isoform or interaction. See DL-MECH-338.

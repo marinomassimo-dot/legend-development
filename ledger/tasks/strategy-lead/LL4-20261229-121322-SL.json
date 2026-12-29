@@ -455,6 +455,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.77.json"
         }
       ]
+    },
+    "OBJ_256": {
+      "order": 256,
+      "steps": [
+        {
+          "step": "Extend prior Wwox lineage controls to mature oligodendroglia and gene-length comparisons.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Challenge Slc4a4 source in excitatory neurons and test alternative explanations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Audit Gsr and Gclc as part of a coherent antioxidant pathway against cell state.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Identify tests of protection and recruitment that survive omission of the pooled RNA.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.78.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -565,11 +595,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Fresh blinded method reader blind255, concealed labels and verdict, no recognition. W maps to V conditional on complete accounting. Bounds are necessary only and per-state risk times are missing. No peer ID or independent dataset.",
       "updated": "2026-12-29T14:35:23Z"
+    },
+    "256-bic": {
+      "method": "Independent focused review, fresh context",
+      "question": "Resolve the strongest evidence for and against neuronal NBCe1 in growing hippocampus and consequences for interpreting nuclear RNA.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:47:16Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Bic256 independent physiology, public targeted results. PMID 21562261 verified via PMC3135169. Quantify neuronal NBCe1 versus extracellular and astrocyte pH without inferring chloride rescue from protein. Contrasts in PMID 37881493.",
+      "updated": "2026-12-29T14:55:11Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 255",
-  "UPDATED_UTC": "2026-12-29T14:45:52Z",
-  "LAST_VERIFIED_BASE": "090cd9d9c",
+  "CURRENT_STATE": "Closed cycle 256",
+  "UPDATED_UTC": "2026-12-29T14:56:55Z",
+  "LAST_VERIFIED_BASE": "6af199e32",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -681,5 +720,13 @@
     "decision": "Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal. Neither a shift in wake occupancy nor a nuclear transcript can improve a joint exposure estimate.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T14:45:52Z"
+  },
+  "WAVE_256_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/source256.md#next-four",
+    "review": "2026-12-29.78",
+    "decision": "Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure. No effective paired neuronal concentrations were established. Changes in EPSCs crossed direction in a non-WWOX circuit.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:56:55Z"
   }
 }

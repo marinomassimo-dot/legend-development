@@ -1,0 +1,27 @@
+{
+  "id": "par-ol256",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "source256.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "Myelin"
+  ],
+  "related": [
+    "finding:par-sp256"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Maturity",
+  "finding": "Only seven equivalent profiles remain after a late oligodendroglial gate and depth matching.",
+  "limits": "Insufficient for contradiction of CC1 protein findings.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "gse158684",
+    "pmid-33914858"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

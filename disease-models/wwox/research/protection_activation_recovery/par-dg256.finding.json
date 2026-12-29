@@ -1,0 +1,28 @@
+{
+  "id": "par-dg256",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source256.md",
+  "line": 13,
+  "topics": [
+    "SLC4A4",
+    "PROX1",
+    "SLC9A1"
+  ],
+  "related": [
+    "finding:par-cp255",
+    "finding:par-sp256"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Dentate contrast",
+  "finding": "Slc4a4 loss/control 0.47 in dentate-like excitatory profiles vs 0.90 outside that group.",
+  "limits": "Separate strata, one library each and no interaction test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

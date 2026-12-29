@@ -7063,3 +7063,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Two-hour non-WWOX summaries and separate pooled mouse nuclear data. No attribution to a clinical event.
 - [Cycle 255 · When occupied time changes, check the denominator for staying and entering](protection_activation_recovery/duration255.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-338 — Could neuronal bicarbonate handling and glial redox supply change in parallel without a common glial transport defect?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 256 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** An excitatory subtype may have a load-dependent pH response even if resting pH and chloride extrusion are preserved.
+- **Falsifying experiment / counter:** A replicated normal subtype-specific NBCe1-dependent pH response at matched physiological load would weaken this route.
+- **Transfer limit to WWOX:** One mouse pool per condition. Restricted mixture assumptions, no confirmed neuronal surface isoform or interaction.
+- [Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](protection_activation_recovery/source256.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,29 @@
+{
+  "id": "par-pa256",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "source256.md",
+  "line": 27,
+  "topics": [
+    "Glutathione",
+    "NAC",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:par-su256",
+    "finding:par-fc256"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Protection versus access",
+  "finding": "Sulforaphane tissue protection and bidirectional NAC effects on evoked currents motivate separate endpoints.",
+  "limits": "Separate challenges and regions. No combination or WWOX rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "pmid-34829573",
+    "pmid-22137594"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

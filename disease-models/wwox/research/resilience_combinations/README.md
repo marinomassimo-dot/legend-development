@@ -1564,3 +1564,9 @@ Separate entry, duration and accuracy. Record neuronal and astroglial pH separat
 [Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md) · [Paired review](2026-12-29.77.json)
 
 Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
+
+### Cycle 256 · 2026-12-29 14:56:54 UTC
+
+[Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md) · [Paired review](2026-12-29.78.json)
+
+Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
