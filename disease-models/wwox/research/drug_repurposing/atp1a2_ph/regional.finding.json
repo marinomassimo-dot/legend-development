@@ -1,0 +1,28 @@
+{
+  "id": "a2-ph-regional",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0d438a2210c54c48305b4e0c34cba049b0e57902",
+  "line": 23,
+  "topics": [
+    "ATP1A2",
+    "SLC1A3",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:a2-ph-rna",
+    "finding:a2-ph-transfer"
+  ],
+  "context": "Juvenile mouse hippocampus and cortex.",
+  "endpoint": "What survives in tissue?",
+  "finding": "Atp1a2 relative to Slc1a3 falls in both regions. Relative to Slc1a2 single omissions cross one.",
+  "limits": "Tissue composition. Same study family.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true
+}

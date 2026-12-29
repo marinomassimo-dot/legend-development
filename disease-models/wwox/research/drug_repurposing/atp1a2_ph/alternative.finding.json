@@ -1,0 +1,27 @@
+{
+  "id": "a2-ph-alternative",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0d438a2210c54c48305b4e0c34cba049b0e57902",
+  "line": 19,
+  "topics": [
+    "ATP1A1",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:a2-ph-rna",
+    "finding:a2-ph-decision",
+    "finding:ck-glul-peak"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "Can alpha1 compensate?",
+  "finding": "Atp1a1 increases in 326 and 302 of 512 technical draws at two depths.",
+  "limits": "Sparse counts. Local replacement capacity unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}
