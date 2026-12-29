@@ -1366,3 +1366,9 @@ The two-class model fits the selected GABA ratios and overstates the fall in mar
 [Which GABA contrast remains unexplained after allowing continuous mixtures?](../protection_activation_recovery/continuous222.md) · [Paired review](2026-12-29.44.json)
 
 Split the follow-up by model. The pooled reference points to a different residual in P17 versus P47T. Neither establishes the limiting pathway.
+
+### Cycle 223 · 2026-12-29 06:12:48 UTC
+
+[A fourth contribution removes the adult transport conflict in two cortical references](../protection_activation_recovery/expanded223.md) · [Paired review](2026-12-29.45.json)
+
+Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile fits P47T in both areas. The juvenile GAD contrast remains unexplained.

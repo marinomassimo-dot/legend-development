@@ -1,0 +1,30 @@
+{
+  "id": "par-rr223",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "expanded223.md",
+  "line": 18,
+  "topics": [
+    "NDNF",
+    "SST",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-ti223",
+    "finding:par-ou222"
+  ],
+  "context": "WWOX · cycle 223 · public research",
+  "endpoint": "Recruitment rival",
+  "finding": "GABA signalling can modulate recruited inhibition upstream of terminal energy failure.",
+  "limits": "Distinct manipulations and no paired treatment test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.45",
+  "evidence_sets": [
+    "pmid-23222912",
+    "pmid-39841147"
+  ],
+  "show_limits": true,
+  "source_blob": "6f3d6387837a0a8fd4623767691359e396c66d95",
+  "portfolio": "RP-082",
+  "pmid": "23222912"
+}

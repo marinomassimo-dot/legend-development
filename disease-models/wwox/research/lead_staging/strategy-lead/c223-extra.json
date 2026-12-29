@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does redistribution of the non-PV non-SST non-VIP contribution explain adult P47T RNA?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 223 · targeted results. GSE115746, GSE215425 and PMID 25120439.",
+ "causal_statement": "A lower relative contribution of Lamp5-rich input could account for low uptake RNA relative to packaging.",
+ "falsifier": "An incompatible direction for additional independently selected markers would argue against the fixed four-class explanation.",
+ "transfer_limit": "Profiles are from different regions and captured cells. Slc6a1 also has non-neuronal sources.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/expanded223.md) · RP-082"
+ ]
+}

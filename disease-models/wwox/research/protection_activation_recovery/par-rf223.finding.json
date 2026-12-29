@@ -1,0 +1,30 @@
+{
+  "id": "par-rf223",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "expanded223.md",
+  "line": 3,
+  "topics": [
+    "Pvalb",
+    "SST",
+    "Lamp5"
+  ],
+  "related": [
+    "finding:par-mp222",
+    "finding:par-ct223"
+  ],
+  "context": "WWOX · cycle 223 · public research",
+  "endpoint": "New reference",
+  "finding": "An independent cortical reference includes 5,743 visual and 3,799 motor inhibitory neurons.",
+  "limits": "The two areas belong to one series.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.45",
+  "evidence_sets": [
+    "pmid-30382198",
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "6f3d6387837a0a8fd4623767691359e396c66d95",
+  "portfolio": "RP-081",
+  "pmid": "30382198"
+}
