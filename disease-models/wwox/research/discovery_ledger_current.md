@@ -6271,3 +6271,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External cortical results. Receptor isoform shifts, synaptic plasticity and pathways are distinct. No direct WWOX subclass assignment.
 - [Comparison and replay](protection_activation_recovery/timing183.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-266 — Do reserve and gating separate early from late inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 184 · targeted results. GSE115746, PMID 42039528 and PMID 29311610. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c184-enzymes.json`.
+- **Causal statement:** A cell-dependent change of creatine kinase balance could alter inhibitory endurance even when recruitment improves.
+- **Falsifying experiment / counter:** Loss of specificity against other targets, or normal reserve dynamics at comparable demand with falling postsynaptic efficacy, would weaken this mechanism.
+- **Transfer limit to WWOX:** Target engagement uncertain in SST. The channels and enzymes are RNA observations and reference physiology is external.
+- [Comparison and replay](protection_activation_recovery/partners184.md) · RP-082
+- **Not medical advice.**
