@@ -1,0 +1,29 @@
+{
+  "id": "par-ju241",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery241.md",
+  "line": 9,
+  "topics": [
+    "Astrocyte",
+    "GJA1",
+    "GJB6"
+  ],
+  "related": [
+    "finding:par-sd238",
+    "finding:par-rs241",
+    "finding:par-cd241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Juvenile comparison",
+  "finding": "Gja1/Gjb6 is 0.536 times control in the P17 astrocyte-enriched comparison. All 24 specifications are below one.",
+  "limits": "Two pooled nuclear matrices. Neither RNA localization nor dye coupling was measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-081"
+}

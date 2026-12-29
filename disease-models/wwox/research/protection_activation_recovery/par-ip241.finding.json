@@ -1,0 +1,31 @@
+{
+  "id": "par-ip241",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 23,
+  "topics": [
+    "GJB6",
+    "Kv7",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ea241",
+    "finding:par-cm216",
+    "finding:par-em241",
+    "finding:par-tc241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Input dependence",
+  "finding": "Kv7 blockade after Cx30 gain closes 40.4% of the mean field deficit. The largest gain is at the strongest input.",
+  "limits": "No complete field-response interaction. Slice omissions cannot replace animal-level inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-37040348"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-082",
+  "pmid": "37040348"
+}

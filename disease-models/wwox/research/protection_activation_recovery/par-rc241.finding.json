@@ -1,0 +1,30 @@
+{
+  "id": "par-rc241",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 37,
+  "topics": [
+    "Pyruvate",
+    "ATP",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-tp241",
+    "finding:par-vo241",
+    "finding:par-rx241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Release confound",
+  "finding": "Partial energy recovery may increase presynaptic release enough to complicate a glutamate clearance comparison.",
+  "limits": "Stressed isolated terminals. The direction of net clearance with a combination remains open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-20633346"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-077",
+  "pmid": "20633346"
+}

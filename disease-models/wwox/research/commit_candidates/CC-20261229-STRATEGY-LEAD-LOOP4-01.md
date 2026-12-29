@@ -251,3 +251,7 @@ Reject the mosaic as an independent astrocyte validation. Preserve the pump-vers
 ### [Cycle 240 · Which signal survives joint regional testing?](../protection_activation_recovery/shared240.md)
 
 Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders. Challenge connexin localization in another glial dataset, sodium versus surface transport, recruitment with precision and matched paired increment. Proposed evidence qualification only.
+
+### [Cycle 241 · When would an energy gain improve glutamate handling?](../protection_activation_recovery/recovery241.md)
+
+Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold. Check regional coupling, spatial spread versus ionic decay, timed recruitment after redox recovery and the input dependence of energy rescue. Proposed evidence qualification only.

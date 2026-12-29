@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can weak-input recruitment fail after restoration of local energetic capacity?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 241 · GSE158684, GSE215425 and selected results and data of PMID 37040348.",
+ "causal_statement": "Glial control of neuronal afterhyperpolarization could limit weak responses even after uptake and energy have recovered.",
+ "falsifier": "Preserved low-input recruitment despite prolonged afterhyperpolarization, or response timing that tracks only the restored ionic gradient, would weaken this account.",
+ "transfer_limit": "Juvenile nuclear RNA, adult tissue and external Cx30 gain cannot establish Kv7 direction in WOREE.",
+ "links": [
+  "[Input comparison and replay](protection_activation_recovery/recovery241.md) · RP-082"
+ ]
+}

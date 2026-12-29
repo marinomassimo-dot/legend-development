@@ -331,3 +331,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 239 · Can another perturbation reproduce the astrocyte pump contrast?](pump239.md) · Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test.
 
 [Cycle 240 · Which signal survives joint regional testing?](shared240.md) · Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.
+
+[Cycle 241 · When would an energy gain improve glutamate handling?](recovery241.md) · Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold. [Replay](replay241.md)

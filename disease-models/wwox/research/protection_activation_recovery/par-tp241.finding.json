@@ -1,0 +1,29 @@
+{
+  "id": "par-tp241",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery241.md",
+  "line": 17,
+  "topics": [
+    "SLC1A2",
+    "NKCC1",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-ac240",
+    "finding:par-vo241"
+  ],
+  "context": "WWOX · cycle 241 · public research",
+  "endpoint": "Transporter position",
+  "finding": "After potentiation, spatial spread increases under matched test uncaging in hippocampal slices.",
+  "limits": "Separate imaging tests and possible ionic effects. No WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.63",
+  "evidence_sets": [
+    "pmid-32976770"
+  ],
+  "show_limits": true,
+  "source_blob": "7490f1e5be47bc91847462485f298d6f9023bceb",
+  "portfolio": "RP-082",
+  "pmid": "32976770"
+}
