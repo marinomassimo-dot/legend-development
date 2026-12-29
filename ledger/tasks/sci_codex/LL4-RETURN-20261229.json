@@ -93,13 +93,15 @@
       "steps": [
         {
           "step": "Control somatic waveform",
-          "status": "IN_PROGRESS",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md section 1"
         },
         {
           "step": "Compare absolute vs position-matched output and gaps",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md section 2"
         },
         {
           "step": "Model matched input and target gain",
@@ -108,8 +110,9 @@
         },
         {
           "step": "Check glutamine and energy supply",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md section 4"
         },
         {
           "step": "Review rankings, Atlas and next questions",
@@ -120,19 +123,19 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR2.md. Released aggregates reproduced across all eligible nominal-bin records in reproduce.tsv. See IR3-design.md.",
-    "first_incomplete_work": "Control somatic waveform"
+    "last_verified_result": "IR3 sections 1, 2 and 4 checked. Stable presynaptic waveform, depressed reference and split late vs during-train evidence.",
+    "first_incomplete_work": "IR3 section 3. Finish the full MC stress grid and independent step check. See veto_design.md."
   },
   "handoffs": {
     "IR-K1": {
       "role": "Kepler",
       "question": "Independent terminal output contrast and denominator",
-      "state": "queue accepted, response pending"
+      "state": "Initial message accepted. Latest accessible turn interrupted, same-ID recovery message accepted with resume at 23:53 UTC. Awaiting substantive reply."
     },
     "IR-G1": {
       "role": "Galeno",
       "question": "Exposure and delivery alternatives at recovery",
-      "state": "queue accepted, response pending"
+      "state": "Received and checked. Galeno 2.0, Explore First 3.5. Native reversal vs direct response before changing exposure priorities. No blinded comparison."
     },
     "IR-F1": {
       "role": "Fresh reader",

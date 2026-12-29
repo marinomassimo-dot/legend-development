@@ -35,7 +35,7 @@ def aggregate(small,cache):
             for group,key,values in [(a9,'stp_recovery_single',v[a9,8]-v[a9,0]),(a12,'stp_recovery',np.median(v[a12,8:]-v[a12,:4],axis=1))]:
                 if group.sum()>=2:
                     by_delay[p,t,key,cell].append((int(group.sum()),float(np.median(values))))
-        for lab,ix,column in [('same',all12,0),('single',one,0),('fit',one,8),('noise',one,2),('slope',one,5)]:
+        for lab,ix,column in [('same',all12,0),('single',one,0),('fit',one,8),('noise',one,2),('slope',one&(b[:,:,12]==1).all(1)&(b[:,:,5]>0).all(1),5)]:
             use=ix&np.isfinite(b[:,:,column]).all(1)
             if use.sum()<2:continue
             u=b[use,:,column]
@@ -48,7 +48,7 @@ def aggregate(small,cache):
                 if use.sum()<cut:continue
                 vals=[specimen,use.sum(),np.median(first),np.median(sustained),np.median(first)-np.median(sustained),
                       np.median(late),np.mean(first),np.mean(late),np.median(first-late),
-                      np.median(first)*abs(scale)*1000 if column!=5 else np.nan]
+                      np.median(first)*abs(scale)*1000 if column!=5 else float('nan')]
                 stats[cell,t,lab,cut].append(vals)
                 if cut==3:
                     curves[cell,t,lab].append([specimen,*np.median(z,axis=0)])

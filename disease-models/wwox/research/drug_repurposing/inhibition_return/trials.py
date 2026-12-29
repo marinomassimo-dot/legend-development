@@ -6,11 +6,12 @@ import sys
 from synphys import connect,folds,DELAYS
 SQL="""
 SELECT pr.recording_id, sp.pulse_number+1, f.dec_fit_reconv_amp, mp.recovery_delay,
-       sp.n_spikes, f.baseline_dec_fit_reconv_amp, sp.id, ss.peak_value, ss.max_slope, pc.baseline_potential, tp.input_resistance, f.fit_amp, sp.onset_time, sp.first_spike_time, pc.baseline_noise_stdev
+       sp.n_spikes, f.baseline_dec_fit_reconv_amp, sp.id, ss.peak_value, ss.max_slope, pc.baseline_potential, tp.input_resistance, f.fit_amp, sp.onset_time, sp.first_spike_time, pc.baseline_noise_stdev, (prepc.clamp_mode='ic'), prepc.baseline_potential, prepc.qc_pass, pc.qc_pass
 FROM pulse_response pr
 JOIN pulse_response_fit f ON f.pulse_response_id=pr.id
 JOIN stim_pulse sp ON sp.id=pr.stim_pulse_id
 JOIN patch_clamp_recording pc ON pc.recording_id=pr.recording_id
+JOIN patch_clamp_recording prepc ON prepc.recording_id=sp.recording_id
 JOIN multi_patch_probe mp ON mp.patch_clamp_recording_id=pc.id
 LEFT JOIN stim_spike ss ON ss.stim_pulse_id=sp.id AND sp.n_spikes=1
 LEFT JOIN test_pulse tp ON tp.id=pc.nearest_test_pulse_id
@@ -31,7 +32,7 @@ def extract(path,out):
             if delay is None:continue
             t=min(DELAYS,key=lambda v:abs(delay*1000-v))
             if abs(delay*1000-t)>5.00001 or not 1<=pulse<=12:continue
-            a=recs.setdefault((rec,t,delay),np.full((12,12),np.nan))
+            a=recs.setdefault((rec,t,delay),np.full((12,16),np.nan))
             assert np.isnan(a[pulse-1,0])
             a[pulse-1]=[amp,spikes,noise,stim,*extra]
         for (rec,t,delay),a in recs.items():
