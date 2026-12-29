@@ -6,3 +6,5 @@ numpy==2.0.2
 # reproduce a declared SHA-256; reacquire.py names that EXTRACTOR_DRIFT rather than TAMPERED.
 # Pinned to what is installed and measured here, not to the receipt-era version.
 PyMuPDF==1.28.2
+# Numerical optimization and statistics used by the carbon and reserve regression suites.
+scipy==1.18.1

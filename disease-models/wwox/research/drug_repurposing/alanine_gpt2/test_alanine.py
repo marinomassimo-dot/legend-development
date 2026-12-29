@@ -37,4 +37,4 @@ class Test(unittest.TestCase):
             if r['denominator']=='depth' and k in ref:self.assertEqual(r['ratio'],ref[k])
         for r in read('coincidence'):
             self.assertLessEqual(int(r['both']),min(int(r['gpt2']),int(r['glud1'])))
-if __name__=='__main__':unittest.main()
+if __name__=='__main__':unittest.main(verbosity=2)
