@@ -1,0 +1,29 @@
+{
+  "id": "astro-carbon-sharing",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 32,
+  "topics": [
+    "MMAA",
+    "MMUT",
+    "Isoforms"
+  ],
+  "related": [
+    "finding:astro-carbon-mutase",
+    "finding:astro-carbon-carrier",
+    "finding:astro-carbon-release"
+  ],
+  "context": "Juvenile Wwox mouse brain, bulk regional libraries.",
+  "endpoint": "Assignment stress test",
+  "finding": "A shift of 18.2% toward extreme alternative assignments erases the hippocampal Mmaa/Mut difference for modeled 100-base fragments.",
+  "limits": "Constructed sensitivity, not empirical assignment error.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

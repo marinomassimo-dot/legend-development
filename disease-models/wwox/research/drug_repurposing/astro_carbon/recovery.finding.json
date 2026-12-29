@@ -1,0 +1,32 @@
+{
+  "id": "astro-carbon-recovery",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 74,
+  "topics": [
+    "PCX",
+    "PCCA",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:astro-carbon-odd",
+    "finding:astro-carbon-even",
+    "finding:astro-carbon-alanine",
+    "finding:astro-carbon-malate",
+    "finding:astro-carbon-exhaustion",
+    "finding:astro-carbon-energy",
+    "finding:astro-carbon-decision"
+  ],
+  "context": "Conditional glial carbon balance, no fitted WWOX rates.",
+  "endpoint": "Repayment of stores",
+  "finding": "With imposed low PC and extra demand, 928 C8 and 1936 alanine settings out of 2048 meet work before repayment and none after. C7 retains 1600.",
+  "limits": "Conditional feasibility counts. Pure cycling changes the comparison.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1"
+  ],
+  "show_limits": true
+}

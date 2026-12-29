@@ -1,0 +1,30 @@
+{
+  "id": "astro-carbon-delivery",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 78,
+  "topics": [
+    "Malate",
+    "Triheptanoin",
+    "Octanoate"
+  ],
+  "related": [
+    "finding:astro-carbon-recovery",
+    "finding:astro-carbon-site",
+    "finding:astro-carbon-malate",
+    "finding:astro-carbon-even",
+    "finding:astro-carbon-decision"
+  ],
+  "context": "Conditional glial carbon balance, no fitted WWOX rates.",
+  "endpoint": "Matched fuel access",
+  "finding": "A C7-only advantage over C8 occurs in 0 of 4096 reference settings with matched availability and 290 with restricted C8.",
+  "limits": "No biological exposure rates fitted. A C7 response does not diagnose PC deficiency.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1"
+  ],
+  "show_limits": true
+}

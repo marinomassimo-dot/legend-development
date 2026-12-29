@@ -1,0 +1,31 @@
+{
+  "id": "astro-carbon-carrier",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 28,
+  "topics": [
+    "MPC1",
+    "MPC2",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:astro-carbon-sampling",
+    "finding:astro-carbon-alanine",
+    "finding:astro-carbon-delivery",
+    "finding:pcx-reserve-tissue",
+    "compound:sodium_pyruvate"
+  ],
+  "context": "Juvenile Wwox mouse brain, bulk regional libraries.",
+  "endpoint": "Transcript compatibility",
+  "finding": "Hippocampal Mpc1 changes from 0.80 to 1.12 with peptide matching. Mpc2 is 0.38 under both definitions.",
+  "limits": "Heterogeneous tissue. Functional carrier amount unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

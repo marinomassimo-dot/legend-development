@@ -1,0 +1,32 @@
+{
+  "id": "astro-carbon-proteins",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 44,
+  "topics": [
+    "MMUT",
+    "GPT2",
+    "MPC1",
+    "PCCA",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astro-carbon-odd",
+    "finding:astro-carbon-mutase",
+    "finding:astro-carbon-delivery",
+    "finding:astro-carbon-alanine"
+  ],
+  "context": "Wild-type mouse reporter preparations.",
+  "endpoint": "Mitochondrial detection",
+  "finding": "Tandem-MS support for PC, GPT2, PCCA/B, MMAA and MMUT groups across six paired captures per region.",
+  "limits": "Detection is not selective enrichment, activity or rescue in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pxd010781-astrocyte-mitochondria",
+    "pmc9132937"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "astro-carbon-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 36,
+  "topics": [
+    "GPT2",
+    "MMAA",
+    "MMUT"
+  ],
+  "related": [
+    "finding:astro-carbon-mutase",
+    "finding:astro-carbon-alanine",
+    "finding:astro-carbon-rival"
+  ],
+  "context": "Mouse Wwox models and week-15 human organoids.",
+  "endpoint": "Cross-model RNA",
+  "finding": "GPT2 rises to 1.25 in organoids and is 1.03 in older hippocampus versus 0.55 and 0.77 in juvenile regions.",
+  "limits": "Different stages, mixtures and alleles. No direction of net flux.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true
+}

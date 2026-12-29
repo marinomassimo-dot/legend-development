@@ -1,0 +1,30 @@
+{
+  "id": "astro-carbon-exhaustion",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 76,
+  "topics": [
+    "MMUT",
+    "Glutamine",
+    "GABA"
+  ],
+  "related": [
+    "finding:astro-carbon-mutase",
+    "finding:astro-carbon-odd",
+    "finding:astro-carbon-recovery",
+    "finding:astro-carbon-gaba",
+    "finding:astro-carbon-decision"
+  ],
+  "context": "Conditional glial carbon balance, no fitted WWOX rates.",
+  "endpoint": "Persistence of carbon conversion",
+  "finding": "At low PC, declining propionyl conversion eliminates 1600 C7 successes. Enabling early storage restores 896.",
+  "limits": "Decline and capacity to store extra glutamine are hypothetical.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1"
+  ],
+  "show_limits": true
+}
