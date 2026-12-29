@@ -1,0 +1,29 @@
+{
+  "id": "par-en194",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 13,
+  "topics": [
+    "Splicing",
+    "Prediction",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-ag194",
+    "finding:par-so194"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Sensitivity envelope",
+  "finding": "187 of 213 coding settings are positive. Allowing the best setting gives 2 of 35 allocations at least as large.",
+  "limits": "Analysis choices correlated, many earlier comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-082"
+}

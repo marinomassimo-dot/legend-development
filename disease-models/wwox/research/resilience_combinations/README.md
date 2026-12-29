@@ -1192,3 +1192,9 @@ Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce we
 [A cortical developmental comparison with two reversible exceptions](../protection_activation_recovery/development193.md) · [Paired review](2026-12-29.15.json)
 
 Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 exceptions share one influential library. Keep the Kv3 pairs and triple on hold.
+
+### Cycle 194 · 2026-12-29 03:21:47 UTC
+
+[A developmental signature with a limited time window](../protection_activation_recovery/interval194.md) · [Paired review](2026-12-29.16.json)
+
+Increase interest in a restricted age-related component. Withhold an age estimate and retain separate inhibitory and energy tests.

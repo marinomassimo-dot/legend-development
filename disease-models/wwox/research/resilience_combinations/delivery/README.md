@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 194 · 2026-12-29 03:21:47 UTC
+
+[Paired delivery review](2026-12-29.16.json) · [Evidence and decision](../../protection_activation_recovery/interval194.md)
+
+Hold the ganaxolone interaction control and energy pairs. Development-dependent drug sensitivity and a different GAT-1 blocker do not establish joint exposure.
+
 ### Cycle 193 · 2026-12-29 03:14:58 UTC
 
 [Paired delivery review](2026-12-29.15.json) · [Evidence and decision](../../protection_activation_recovery/development193.md)

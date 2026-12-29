@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is a time-limited splicing deviation shared by multiple cortical cell classes?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 194 · targeted results. PMID 29875359 and PMID 34634460.",
+ "causal_statement": "A partial shift towards earlier splicing states could reduce effective inhibition without a uniform change in first-spike properties.",
+ "falsifier": "Loss of age alignment on independent cell-resolved, composition-adjusted comparisons or unaltered inhibitory output at equivalent maturity would weaken this account.",
+ "transfer_limit": "Small bulk RNA series and age references from different preparations.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/interval194.md) · RP-082"
+ ]
+}

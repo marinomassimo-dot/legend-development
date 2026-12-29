@@ -1,0 +1,29 @@
+{
+  "id": "par-so194",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 17,
+  "topics": [
+    "PVALB",
+    "SST",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-en194",
+    "finding:par-li193"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Source controls",
+  "finding": "Restricting adult class differences to ten points across four types leaves 21 of 36 earlier-like genes.",
+  "limits": "Only adult neuronal classes and no direct correction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "gse158682",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-081"
+}
