@@ -22,4 +22,3 @@ def calc(o):
     dump(o/'sources258.tsv','age mouse criterion all astro excit other macrophage_subset fraction_other',out)
     dump(o/'layers258.tsv','age mouse subclass skip include own_fraction rest_exc_fraction astro_fraction astro_minus_rest',leaves)
 if __name__=='__main__':calc(Path(sys.argv[1]))
-

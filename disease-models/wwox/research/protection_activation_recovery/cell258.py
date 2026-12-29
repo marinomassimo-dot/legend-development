@@ -25,7 +25,7 @@ def topology(source,out):
     with Path(__file__).with_name('paths257.tsv').open()as f:
         for i in csv.DictReader(f,delimiter='\t'):
             assert ids[i['symbol']]==i['ensembl']
-            assert i['CDS_GRCm38_92']==','.join('%d-%d'%v for v in sorted(cds[i['symbol']]))
+            assert i['CDS_GRCm38_92']==(','.join('%d-%d'%v for v in sorted(cds[i['symbol']])) or 'NA')
     assert lists[89228987,89234797]==['Slc4a4-208']
     assert set(lists[89234876,89235507])=={'Slc4a4-207','Slc4a4-208'}
     dump(out/'joins258.tsv','donor_end acceptor_start n models',[[l,r,len(k),','.join(sorted(k))] for (l,r),k in sorted(lists.items())])

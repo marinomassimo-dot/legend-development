@@ -7118,3 +7118,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External untreated mouse references. One pooled hippocampal nuclear preparation per genotype, bulk estimates with uncertain paths and heterogeneous acid challenges.
 - [Cycle 259 · When available glucose and active glucose use diverge](protection_activation_recovery/origin259.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-343 — Can ionic recovery and access to inhibitory substrate separate when sodium redistributes before the pH signal decays?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 260 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Depending on the local glutamine pool and acid retention, Na spread might limit local export while increasing drive at another site.
+- **Falsifying experiment / counter:** Rising usable glutamine at matched work without improved late inhibition weakens a supply-first account. Preserved local flux despite separation of Na and pH weakens transport reversal.
+- **Transfer limit to WWOX:** Conditional transport calculations and cross-model studies. One mouse nuclear pool per arm and sparse glial support in a separate mosaic resource.
+- [Cycle 260 · Can a sodium signal change who receives glutamine?](protection_activation_recovery/boundary260.md) · RP-082
+- **Not medical advice.**

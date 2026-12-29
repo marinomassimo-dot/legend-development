@@ -68,4 +68,3 @@ def run(src,cache,o):
         for g in sorted(set(targets)-done):out.append([g,'NA',label,*['NA']*9])
     dump(o/'sorted259.tsv','gene id layer '+' '.join(known)+' mean_ctrl mean_cKO cKO_over_ctrl',out)
 if __name__=='__main__':run(*map(Path,sys.argv[1:]))
-

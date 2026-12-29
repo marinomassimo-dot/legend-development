@@ -1,0 +1,27 @@
+{
+  "id": "par-re260",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 7,
+  "topics": [
+    "SLC38A3",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-tf259"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Reference distinction",
+  "finding": "EAAT activation reduced an influx-associated glutamine response. The relative efflux components are model results.",
+  "limits": "Different anatomy and activation. No direct terminal glutamine concentration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-28272791"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "28272791"
+}

@@ -50,4 +50,3 @@ def collate(src,o,region='VIS',cycle=258):
     dump(o/f'decisive{cycle}.tsv','age mouse lineage total informative coverage skip fraction flanked flanked_skip flanked_fraction lower upper matrix_C_BC matrix_C_all',output)
     dump(o/f'odds{cycle}.tsv','age mouse comparator restriction astro_skip astro_include other_skip other_include fraction_difference observed_OR required_inverse_length_gap_per_kb',test)
 if __name__=='__main__':collate(Path(sys.argv[1]),Path(sys.argv[2]),*sys.argv[3:])
-

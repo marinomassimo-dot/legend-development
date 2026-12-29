@@ -1,0 +1,29 @@
+{
+  "id": "par-pr260",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "boundary260.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "SLC38A1",
+    "ATP1A3",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-al260",
+    "finding:par-rt259"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Presynaptic balance",
+  "finding": "Cortical Pvalb Slc38a1 relative to Atp1a3 remained close to one with both control arms.",
+  "limits": "Mosaic perturbation, shared target cells, no terminal uptake readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082"
+}

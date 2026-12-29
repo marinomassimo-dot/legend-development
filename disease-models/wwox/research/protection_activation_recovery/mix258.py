@@ -82,4 +82,3 @@ if __name__=='__main__':
     d=Path(__file__).parent
     src,o=map(Path,sys.argv[1:])
     historical(src,o);bound(d,o)
-

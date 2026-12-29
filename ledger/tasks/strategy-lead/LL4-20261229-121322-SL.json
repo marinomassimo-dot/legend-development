@@ -575,6 +575,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.81.json"
         }
       ]
+    },
+    "OBJ_260": {
+      "order": 260,
+      "steps": [
+        {
+          "step": "Does the pH and sodium profile oppose glutamine supply or uptake?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Which K and sodium conditions would couple Cx exchange to actual pump work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Could a receiving cell limitation imitate reduced interneuron recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Which energy or redox combinations have a separable residual substrate target?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.82.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -748,11 +778,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Fresh masked first sample, no recognition. Predicted lower aggregate for both path and matrix representations with fixed class fractions and recovery. Challenged sparse reference by reassigning three CA observations. Numerical limits checked by mixture259.py.",
       "updated": "2026-12-29T16:24:08Z"
+    },
+    "260-eq": {
+      "method": "Blind Reviewer compact independent physics audit",
+      "question": "Predict ideal reversal without source equation, interpretation or results. Test impact of occupancy and proton coupling.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T17:14:30Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh masked transport audit, no recognition. Predicted 6.38 then 5.05 mM ideal, dependence on chemical activities. Check detailed balance against model kinetics.",
+      "updated": "2026-12-29T17:15:16Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 259",
-  "UPDATED_UTC": "2026-12-29T17:10:41Z",
-  "LAST_VERIFIED_BASE": "4ac4884dc",
+  "CURRENT_STATE": "Closed cycle 260",
+  "UPDATED_UTC": "2026-12-29T17:29:55Z",
+  "LAST_VERIFIED_BASE": "750dfa2f5",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -896,5 +935,13 @@
     "decision": "Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure. Blood pH can shift without a detectable pyruvate rise. Muscle loading can dissociate from brain phosphocreatine. No paired pediatric target access demonstrated.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T17:10:41Z"
+  },
+  "WAVE_260_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/boundary260.md#next-four",
+    "review": "2026-12-29.82",
+    "decision": "Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input. CSF, plasma and interstitial concentrations cannot substitute for one another. Keep the delivery tier conditional.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T17:29:55Z"
   }
 }

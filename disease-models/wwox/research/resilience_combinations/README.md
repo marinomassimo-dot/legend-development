@@ -1588,3 +1588,9 @@ Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specifi
 [Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md) · [Paired review](2026-12-29.81.json)
 
 Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
+
+### Cycle 260 · 2026-12-29 17:29:55 UTC
+
+[Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md) · [Paired review](2026-12-29.82.json)
+
+Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.

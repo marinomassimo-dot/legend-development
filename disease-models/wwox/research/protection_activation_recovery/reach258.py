@@ -51,4 +51,3 @@ def support(cache,o):
 if __name__=='__main__':
     source,cache,out=map(Path,sys.argv[1:])
     sensitivity(geometry(source,out),out);support(cache,out)
-

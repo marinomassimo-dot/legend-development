@@ -83,4 +83,3 @@ def run(src,o):
     dump(o/'reference258.tsv','family genes n max_distance positive median higher lower_reflected target comparable median_aggregate higher_aggregate lower_reflected_aggregate target_aggregate',partial)
     dump(o/'layouts258.tsv','control_columns observed geometric aggregate',perm)
 if __name__=='__main__':run(*map(Path,sys.argv[1:]))
-

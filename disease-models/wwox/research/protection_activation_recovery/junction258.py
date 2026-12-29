@@ -95,4 +95,3 @@ def run(o,arg):
     print(name,stream.hash.hexdigest(),stream.n,n,len(s),flush=True)
 if __name__=='__main__':
     for arg in sys.argv[2:]:run(Path(sys.argv[1]),arg)
-

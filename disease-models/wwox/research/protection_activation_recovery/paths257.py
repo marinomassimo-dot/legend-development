@@ -26,7 +26,7 @@ def run(src,o):
         paths[k]=path
         first=min((a for a,b in i['start_codon']),default=0);last=max((b for a,b in i['stop_codon']),default=0)
         tags[k]=topo.get(bases/3,'short') if first and last else 'incomplete'
-        ann.append([k,*names[k],len(i['exon']),bases,first,last,tags[k],','.join('%d-%d'%v for v in path)])
+        ann.append([k,*names[k],len(i['exon']),bases,first,last,tags[k],','.join('%d-%d'%v for v in path) or 'NA'])
     dump(o/'paths257.tsv','ensembl symbol type exons CDS_bases start5 stop3 topology CDS_GRCm38_92',ann)
     assert sorted(b for b in tags.values() if len(b)==1)==list('ABCE')
     m=[];s=[]

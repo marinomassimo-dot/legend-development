@@ -373,3 +373,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 258 · Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](resolution258.md) · Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
 
 [Cycle 259 · Cycle 259 · When available glucose and active glucose use diverge](origin259.md) · Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
+
+[Cycle 260 · Cycle 260 · Can a sodium signal change who receives glutamine?](boundary260.md) · Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.

@@ -73,3 +73,7 @@ Healthy cortical tail location is credible but terminal capture is asymmetric. S
 ### [Cycle 259 · Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md)
 
 A healthy hippocampal lineage contrast is strong among informative paths. Its transfer to mixed tissue and the proposed common splicing program are weak. Substrate accumulation can coexist with failed activation. Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure. External untreated mouse references. One pooled hippocampal nuclear preparation per genotype, bulk estimates with uncertain paths and heterogeneous acid challenges. See DL-MECH-342.
+
+### [Cycle 260 · Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md)
+
+At the same imposed concentrations, a published saturation model and the passive tight-coupling bound can predict opposite glutamine flow. Astrocyte sodium spread could relocate supply. Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input. Conditional transport calculations and cross-model studies. One mouse nuclear pool per arm and sparse glial support in a separate mosaic resource. See DL-MECH-343.
