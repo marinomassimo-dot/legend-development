@@ -85,7 +85,7 @@ def run(ig,out):
                         if estimand=='aggregate':
                             t=2**np.stack([y[g[q]]for q in mark.ravel()]).reshape(7,24,len(sel))
                             def contrast(a):
-                                return np.log2((a@np.maximum(w,0).T)/(a@np.maximum(-w,0).T))
+                                return np.log2((a @ np.maximum(w,0).T)/(a @ np.maximum(-w,0).T))
                             v=contrast(t)
                             r=2**np.median(v if run==0 else v[:,run-1::3],axis=1).T
                         else:r=mult
