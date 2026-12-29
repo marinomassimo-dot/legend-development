@@ -1,0 +1,31 @@
+{
+  "id": "par-sp185",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "selection185.md",
+  "line": 25,
+  "topics": [
+    "CKB",
+    "Mitochondria",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:par-om185",
+    "finding:par-ks185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Spatial rival",
+  "finding": "Local mitochondrial access may condition dependence on CK.",
+  "limits": "Retina and developmental loss differ from inhibitory cortex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-20445106",
+    "pmid-15341516",
+    "pmid-15639173"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-077",
+  "pmid": "20445106"
+}

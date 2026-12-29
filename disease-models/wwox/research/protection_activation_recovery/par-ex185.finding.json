@@ -1,0 +1,28 @@
+{
+  "id": "par-ex185",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection185.md",
+  "line": 17,
+  "topics": [
+    "KATP",
+    "CKB",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-jo185",
+    "finding:par-se185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Exchange test",
+  "finding": "The fixed pattern is infrequent under reassignment against either control.",
+  "limits": "Conditional exchangeability among survivors unproven.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-081"
+}

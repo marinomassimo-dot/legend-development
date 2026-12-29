@@ -1,0 +1,29 @@
+{
+  "id": "par-ks185",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection185.md",
+  "line": 11,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "SST"
+  ],
+  "related": [
+    "finding:par-oe184",
+    "finding:par-bg185",
+    "finding:par-se185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Kinase split",
+  "finding": "Two of 425 size-matched backgrounds reach the opposing kinase interaction ratio.",
+  "limits": "SST accounts for much of the contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-077"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-jo185",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection185.md",
+  "line": 15,
+  "topics": [
+    "KCNJ11",
+    "ABCC8",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-ga184",
+    "finding:par-ks185",
+    "finding:par-ex185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Conjunction",
+  "finding": "Four of 1,922 backgrounds meet both kinase and channel conditions.",
+  "limits": "Direction and targets chosen after inspection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-082"
+}

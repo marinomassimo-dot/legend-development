@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 185 · 2026-12-29 01:51:42 UTC
+
+[Paired delivery review](2026-12-29.07.json) · [Evidence and decision](../../protection_activation_recovery/selection185.md)
+
+Sodium-dependent neuronal creatine uptake adds a delivery condition to all three comparisons. Galeno positions unchanged pending actual paired terminal exposure.
+
 ### Cycle 184 · 2026-12-29 01:42:52 UTC
 
 [Paired delivery review](2026-12-29.06.json) · [Evidence and decision](../../protection_activation_recovery/partners184.md)

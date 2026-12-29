@@ -1,0 +1,29 @@
+{
+  "id": "par-de185",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "selection185.md",
+  "line": 31,
+  "topics": [
+    "SLC6A8",
+    "Creatine",
+    "Sodium"
+  ],
+  "related": [
+    "finding:par-ra184",
+    "finding:par-rv185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Delivery",
+  "finding": "Distinguish sodium-dependent uptake from loading and recharge.",
+  "limits": "Cultured rat neurons. No paired exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-20731764"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-077",
+  "pmid": "20731764"
+}

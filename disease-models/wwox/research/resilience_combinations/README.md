@@ -1138,3 +1138,9 @@ The Pvalb splice contrast reproduces in two cortical areas. The sign of a modele
 [Interneuron recruitment, energy access and late inhibitory output](../protection_activation_recovery/partners184.md) · [Paired review](2026-12-29.06.json)
 
 Both creatine kinase transcripts and both KATP partners distinguish cell contexts. The Wwox RNA reduction is unresolved in SST. Maintain the supply comparison and exposure holds.
+
+### Cycle 185 · 2026-12-29 01:51:42 UTC
+
+[Testing the kinase and KATP contrast against alternative perturbations](../protection_activation_recovery/selection185.md) · [Paired review](2026-12-29.07.json)
+
+The fixed four-gene contrast is uncommon. Flexible marker selection and weak evidence of Wwox depletion in SST limit specificity. Keep reserve comparisons conditional.

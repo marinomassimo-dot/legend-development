@@ -1,0 +1,28 @@
+{
+  "id": "par-om185",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection185.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "SST",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-tc184",
+    "finding:par-ks185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Omissions",
+  "finding": "The kinase split survives individual deletions but SST target engagement is unresolved.",
+  "limits": "RNA is not verified loss of protein.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-081"
+}

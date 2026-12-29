@@ -1,0 +1,30 @@
+{
+  "id": "par-co185",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "selection185.md",
+  "line": 33,
+  "topics": [
+    "Creatine",
+    "KATP",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-rv185",
+    "finding:par-de185",
+    "finding:par-cd184"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Comparison",
+  "finding": "Local nucleotide recovery could change inhibitory output even if bulk ATP is preserved.",
+  "limits": "Requires measured local engagement and conserved demand.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-11729098",
+    "pmid-20445106"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-077"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-se185",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection185.md",
+  "line": 19,
+  "topics": [
+    "CKMT1",
+    "Selection",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-ex185",
+    "finding:par-ks185"
+  ],
+  "context": "WWOX · cycle 185 · public research",
+  "endpoint": "Search flexibility",
+  "finding": "Choosing any marker pair permits a spread as large in 401 of 425 backgrounds. The restricted set gives 69.",
+  "limits": "Different searches. No exact multiplicity adjustment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.07",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "75187596d0f28b48fe29873f443c1b97a7f2c4f3",
+  "portfolio": "RP-081"
+}

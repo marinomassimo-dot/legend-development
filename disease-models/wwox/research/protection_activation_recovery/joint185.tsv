@@ -1,0 +1,9 @@
+setting	group	eligible	kinase	channel_max	kinase_ge	both_channels_le	joint	joint_either_direction
+main	all	1922	1.909151	0.755752	54	95	4	16
+main	matched	425	1.909151	0.755752	2	19	0	0
+low	all	1922	1.894748	0.769587	53	99	2	11
+low	matched	447	1.894748	0.769587	5	23	0	0
+high	all	1918	1.933827	0.725731	57	78	4	15
+high	matched	496	1.933827	0.725731	3	13	0	1
+guide	all	1918	1.780212	0.778755	85	120	8	36
+guide	matched	382	1.780212	0.778755	5	19	0	1
