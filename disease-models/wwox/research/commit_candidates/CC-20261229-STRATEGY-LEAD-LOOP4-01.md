@@ -23,3 +23,7 @@ The adult mixture misses both P17 deletion levels and predicts the wrong hippoca
 ### [Cycle 183 · Receptor kinetics and the handover between inhibitory populations](../protection_activation_recovery/timing183.md)
 
 The Pvalb splice contrast reproduces in two cortical areas. The sign of a modeled current change depends on molecular phase. Preserve early and late inhibition as separate endpoints. Determine which receptor partners and energy routes are represented in each cell type and whether Wwox perturbation changes that pattern. Proposed evidence qualification only.
+
+### [Cycle 184 · Interneuron recruitment, energy access and late inhibitory output](../protection_activation_recovery/partners184.md)
+
+Both creatine kinase transcripts and both KATP partners distinguish cell contexts. The Wwox RNA reduction is unresolved in SST. Maintain the supply comparison and exposure holds. Compare the kinase and channel interactions with other perturbations, sampling controls and functional counterexamples. Proposed evidence qualification only.

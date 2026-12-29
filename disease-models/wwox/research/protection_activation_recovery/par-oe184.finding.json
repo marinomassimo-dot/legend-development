@@ -1,0 +1,28 @@
+{
+  "id": "par-oe184",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "partners184.md",
+  "line": 25,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "SST"
+  ],
+  "related": [
+    "finding:par-tc184",
+    "finding:par-ra184"
+  ],
+  "context": "WWOX · cycle 184 · public research",
+  "endpoint": "Opposing enzymes",
+  "finding": "PV versus SST interaction ratios are 1.371 and 0.718.",
+  "limits": "Exploratory and heavily driven by SST.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.06",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "210f12f794ebe71701cdb68b7e9e2677e6d3a3e8",
+  "portfolio": "RP-077"
+}

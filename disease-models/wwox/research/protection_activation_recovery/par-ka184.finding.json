@@ -1,0 +1,29 @@
+{
+  "id": "par-ka184",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "partners184.md",
+  "line": 19,
+  "topics": [
+    "KCNJ11",
+    "ABCC8",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-ra184",
+    "finding:par-ga184"
+  ],
+  "context": "WWOX · cycle 184 · public research",
+  "endpoint": "Channel availability",
+  "finding": "Motor Abcc8 near parity contrasts with Kcnj11 enrichment.",
+  "limits": "No assembled current measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.06",
+  "evidence_sets": [
+    "gse115746",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "210f12f794ebe71701cdb68b7e9e2677e6d3a3e8",
+  "portfolio": "RP-082"
+}

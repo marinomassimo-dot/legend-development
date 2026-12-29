@@ -1,0 +1,29 @@
+{
+  "id": "par-ga184",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "partners184.md",
+  "line": 27,
+  "topics": [
+    "KATP",
+    "KCNJ11",
+    "ABCC8",
+    "MPC2"
+  ],
+  "related": [
+    "finding:par-tc184",
+    "finding:par-ka184"
+  ],
+  "context": "WWOX · cycle 184 · public research",
+  "endpoint": "Gating alternative",
+  "finding": "Both KATP partner interactions near 0.75 could reflect sampling of a shared SST state.",
+  "limits": "Perturbation and channel effects are unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.06",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "210f12f794ebe71701cdb68b7e9e2677e6d3a3e8",
+  "portfolio": "RP-082"
+}

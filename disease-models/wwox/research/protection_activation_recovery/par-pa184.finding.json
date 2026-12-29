@@ -1,0 +1,28 @@
+{
+  "id": "par-pa184",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "partners184.md",
+  "line": 11,
+  "topics": [
+    "GRIN1",
+    "GRIN2D",
+    "PV"
+  ],
+  "related": [
+    "finding:par-sc183",
+    "finding:par-ch184"
+  ],
+  "context": "WWOX · cycle 184 · public research",
+  "endpoint": "Partner contrast",
+  "finding": "Higher N1 inclusion in PV coexists with lower overall Grin1 and little motor Grin2d difference.",
+  "limits": "RNA does not identify a surface assembly.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.06",
+  "evidence_sets": [
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "210f12f794ebe71701cdb68b7e9e2677e6d3a3e8",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-ch184",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "partners184.md",
+  "line": 13,
+  "topics": [
+    "GRIN2D",
+    "GRIN2A",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-pa184",
+    "finding:par-ph183"
+  ],
+  "context": "WWOX · cycle 184 · public research",
+  "endpoint": "Channel check",
+  "finding": "Changes in receptor amplitude and decay can dissociate across perturbations.",
+  "limits": "Different species, afferents and preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.06",
+  "evidence_sets": [
+    "pmid-37004850",
+    "pmid-34326063"
+  ],
+  "show_limits": true,
+  "source_blob": "210f12f794ebe71701cdb68b7e9e2677e6d3a3e8",
+  "portfolio": "RP-082",
+  "pmid": "37004850"
+}
