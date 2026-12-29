@@ -1,0 +1,29 @@
+{
+  "id": "par-ai214",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay214.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Vision",
+    "Optic nerve"
+  ],
+  "related": [
+    "finding:par-cd214",
+    "finding:par-da214"
+  ],
+  "context": "WWOX · cycle 214 · public research",
+  "endpoint": "Alternative input",
+  "finding": "A second series reports severe optic atrophy across 13 WWOX-DEE participants.",
+  "limits": "No pooled prevalence. No retinal and cortical timing contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.36",
+  "evidence_sets": [
+    "pmid-36779245"
+  ],
+  "show_limits": true,
+  "source_blob": "100a476c9958a5816d5a3a606fbc1662e5234e19",
+  "portfolio": "RP-082",
+  "pmid": "36779245"
+}

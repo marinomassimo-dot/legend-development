@@ -1,0 +1,31 @@
+{
+  "id": "par-da214",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay214.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "Myelin",
+    "Optic nerve"
+  ],
+  "related": [
+    "finding:par-ai214",
+    "finding:par-de199",
+    "finding:par-fc214"
+  ],
+  "context": "WWOX · cycle 214 · public research",
+  "endpoint": "Direct anatomy",
+  "finding": "Optic nerve counts in Wwox models implicate a structural bottleneck. A reported evoked N1 is callosal.",
+  "limits": "No direct recovery of optic conduction demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.36",
+  "evidence_sets": [
+    "pmid-33914858",
+    "pmid-34747138"
+  ],
+  "show_limits": true,
+  "source_blob": "100a476c9958a5816d5a3a606fbc1662e5234e19",
+  "portfolio": "RP-082",
+  "pmid": "33914858"
+}

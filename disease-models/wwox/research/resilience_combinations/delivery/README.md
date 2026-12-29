@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 214 · 2026-12-29 05:28:22 UTC
+
+[Paired delivery review](2026-12-29.36.json) · [Evidence and decision](../../protection_activation_recovery/relay214.md)
+
+Adult topical CoQ10 plus vitamin E provides no bridge to paired brain exposure in WOREE.
+
 ### Cycle 213 · 2026-12-29 05:24:21 UTC
 
 [Paired delivery review](2026-12-29.35.json) · [Evidence and decision](../../protection_activation_recovery/fraction213.md)

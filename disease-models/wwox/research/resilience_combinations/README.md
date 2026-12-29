@@ -1312,3 +1312,9 @@ The millisecond result depends on local rate conditioning and central-event hand
 [A better fraction can survive a held-out electrode despite lost output](../protection_activation_recovery/fraction213.md) · [Paired review](2026-12-29.35.json)
 
 A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output.
+
+### Cycle 214 · 2026-12-29 05:28:22 UTC
+
+[Which signal reaches the visual cortex?](../protection_activation_recovery/relay214.md) · [Paired review](2026-12-29.36.json)
+
+Require a measured retinal and optic input before interpreting visual cortical persistence. No ranking changes from ocular data.

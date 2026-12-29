@@ -1,0 +1,29 @@
+{
+  "id": "par-ls214",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay214.md",
+  "line": 11,
+  "topics": [
+    "CoQ10",
+    "Retina",
+    "Vision"
+  ],
+  "related": [
+    "finding:par-fc214",
+    "finding:par-pr214"
+  ],
+  "context": "WWOX · cycle 214 · public research",
+  "endpoint": "Latency subtraction",
+  "finding": "An ocular comparison has a smaller latency contrast once the retinal timing change is subtracted.",
+  "limits": "A rendered six-month inconsistency prevents its use. No causal inference from subtraction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.36",
+  "evidence_sets": [
+    "pmid-25079307"
+  ],
+  "show_limits": true,
+  "source_blob": "100a476c9958a5816d5a3a606fbc1662e5234e19",
+  "portfolio": "RP-082",
+  "pmid": "25079307"
+}

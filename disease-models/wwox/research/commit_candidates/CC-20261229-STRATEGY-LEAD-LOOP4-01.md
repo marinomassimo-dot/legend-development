@@ -143,3 +143,7 @@ The millisecond result depends on local rate conditioning and central-event hand
 ### [Cycle 213 · A better fraction can survive a held-out electrode despite lost output](../protection_activation_recovery/fraction213.md)
 
 A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output. Separate sensory recruitment, conduction and cortical persistence in direct WWOX measurements. Proposed evidence qualification only.
+
+### [Cycle 214 · Which signal reaches the visual cortex?](../protection_activation_recovery/relay214.md)
+
+Require a measured retinal and optic input before interpreting visual cortical persistence. No ranking changes from ocular data. Challenge structural and substrate roles of glial connexins before selecting metabolic bypasses. Proposed evidence qualification only.

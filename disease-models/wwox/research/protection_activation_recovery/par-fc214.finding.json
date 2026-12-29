@@ -1,0 +1,29 @@
+{
+  "id": "par-fc214",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay214.md",
+  "line": 9,
+  "topics": [
+    "Vision",
+    "Timing",
+    "Selectivity"
+  ],
+  "related": [
+    "finding:par-da214",
+    "finding:par-ls214"
+  ],
+  "context": "WWOX · cycle 214 · public research",
+  "endpoint": "Functional counterexample",
+  "finding": "Juvenile retinal degeneration can increase evoked amplitude while cortical tuning is impaired.",
+  "limits": "Different disease. No WWOX amplitude direction inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.36",
+  "evidence_sets": [
+    "pmid-35701168"
+  ],
+  "show_limits": true,
+  "source_blob": "100a476c9958a5816d5a3a606fbc1662e5234e19",
+  "portfolio": "RP-082",
+  "pmid": "35701168"
+}

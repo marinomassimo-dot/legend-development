@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is an apparent failure of visual persistence inherited from earlier in the relay?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 214 · targeted results. PMID 33914858, PMID 34747138 and PMID 36779245.",
+ "causal_statement": "Dispersion upstream of cortex could weaken a subsequent cortical peak even with normal local recovery.",
+ "falsifier": "Preserved ganglion output and optic arrival time with a cortical decrement conditional on that input would weaken an upstream-only explanation.",
+ "transfer_limit": "No validated paired timing evidence in the reviewed WOREE aggregate cohorts.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/relay214.md) · RP-082"
+ ]
+}
