@@ -1,0 +1,2 @@
+# Is there a selective loss of cofactor machinery?
+Test whether Pnpo decreases in neuronal deletion hippocampus and cortex after centering coding RNA and relative to Rfk and Pdxk. Expect the same direction in independent organoid and P47T cortex assays for a general deficit. Compare Pdxp and PLP-binding protein as rivals. Do not mix abundance and ratios to Gad2. Characterize cell contribution using GSE115746 and GSE52564. Check PLP dependence at the synapse and available evidence for the riboflavin link. No inference from transcript contrasts to PLP saturation.

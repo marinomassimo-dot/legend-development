@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is the shared subunit contrast compatible with one cellular mixture change?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 204 · targeted results. GSE52564 and GSE158681/2.",
+ "causal_statement": "Differences in the contribution of endothelial cells and glial maturation could lower both carboxylase ratios and the Slc5a6 signal.",
+ "falsifier": "Failure of compatible mixtures under separate markers followed by persistent imbalances in cell-resolved observations would weaken the composition account.",
+ "transfer_limit": "RNA ratios do not specify amount of assembled protein or activity.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/subunits204.md) · RP-082"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-sc199",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline199.md",
+  "line": 9,
+  "topics": [
+    "ATP",
+    "Conduction",
+    "Measurement"
+  ],
+  "related": [
+    "finding:par-ct198",
+    "finding:par-sg198",
+    "finding:par-fl199"
+  ],
+  "context": "WWOX · cycle 199 · public research",
+  "endpoint": "Scale challenge",
+  "finding": "At equal CAP scale changing the assumed ATP sensor range ratio from 0.80 to 0.75 reverses order at a shared half-reference.",
+  "limits": "Unknown signal ranges. No calibrated ATP estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.21",
+  "evidence_sets": [
+    "pmid-33196637"
+  ],
+  "show_limits": true,
+  "source_blob": "910eec203f4aef287b329d745599bd80d0313fe6",
+  "portfolio": "RP-077",
+  "pmid": "33196637"
+}

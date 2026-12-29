@@ -1,0 +1,31 @@
+{
+  "id": "par-sp235",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "silence235.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "Spikes",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-dd234",
+    "finding:par-rc211",
+    "finding:par-ef235"
+  ],
+  "context": "WWOX · cycle 235 · public research",
+  "endpoint": "Direct Wwox result",
+  "finding": "The first spike gates entry to the direct Wwox firing study.",
+  "limits": "Three mice per group and silent-cell denominator unavailable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.57",
+  "evidence_sets": [
+    "pmid-34747138",
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "a1c6c08df5422aa99896bd4ee2b7a1fb19af8f78",
+  "portfolio": "RP-082",
+  "pmid": "34747138"
+}

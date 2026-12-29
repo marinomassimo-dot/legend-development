@@ -1,0 +1,19 @@
+study	freq	level	subsets	min_change_gap	max_change_gap
+glucose	16	3.3 mM Glc	1	0.038778	0.038778
+glucose	16	2 mM Glc	1	-0.0725693	-0.0725693
+glucose	50	3.3 mM Glc	1	-0.062792	-0.062792
+glucose	50	2 mM Glc	1	-0.2327553	-0.2327553
+glucose	100	3.3 mM Glc	1	-0.1235844	-0.1235844
+glucose	100	2 mM Glc	1	-0.114526	-0.114526
+replaced	16	10 mM Lac	1	0.0048774	0.0048774
+replaced	16	10 mM Pyr	1	-0.0397589	-0.0397589
+replaced	50	10 mM Lac	1	-0.0966335	-0.0966335
+replaced	50	10 mM Pyr	1	-0.1521928	-0.1521928
+replaced	100	10 mM Lac	1	-0.1489067	-0.1489067
+replaced	100	10 mM Pyr	1	-0.139	-0.139
+inhibited	16	+D-Lac	6	-0.1295282	-0.1018932
+inhibited	16	+AR-C-155858	6	-0.1234607	-0.1065247
+inhibited	50	+D-Lac	6	-0.2988402	-0.2104774
+inhibited	50	+AR-C-155858	6	-0.3463006	-0.2926194
+inhibited	100	+D-Lac	6	-0.1974456	-0.1003394
+inhibited	100	+AR-C-155858	6	-0.3313218	-0.2562068

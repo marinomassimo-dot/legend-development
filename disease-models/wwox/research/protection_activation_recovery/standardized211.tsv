@@ -1,0 +1,2 @@
+n	sources	rho_sttc12	rho_sttc13	rho_rate12	rho_rate13	rho_delta12	rho_delta13	same12	opposite12	tied12	same13	opposite13	tied13	always_lower	always_higher	expected	lowersrc	highersrc	expsrc	min_excess_drop	max_excess_drop
+24	11	0.6878261	0.5217391	0.9643478	0.9486957	0.333913	0.3026087	13	11	0	14	10	0	4	4	6.0	2	3	2.9090909	0.5714286	2.8095238

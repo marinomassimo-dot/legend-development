@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could apparent precision improve simply by eliminating off-time discharge?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 212 · targeted results. PMID 43149623 and PMID 34539351.",
+ "causal_statement": "Removing off-time spikes can raise relative coincidence despite a lower absolute number of timely events.",
+ "falsifier": "A simultaneous gain in absolute timely output at equal stimulation and no excess delayed activity would oppose simple suppression.",
+ "transfer_limit": "Spontaneous data and a different Kv3 compound do not establish benefit in WWOX.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/precision212.md) · RP-082"
+ ]
+}

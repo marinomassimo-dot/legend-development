@@ -1,0 +1,28 @@
+{
+  "id": "par-fr225",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source225.md",
+  "line": 9,
+  "topics": [
+    "Gpr6",
+    "WWOX",
+    "Lamp5"
+  ],
+  "related": [
+    "finding:par-sc225",
+    "finding:par-mo225"
+  ],
+  "context": "WWOX · cycle 225 · public research",
+  "endpoint": "Sign reversal",
+  "finding": "The sign reverses with control choice in the postnatal Lamp5-labelled group.",
+  "limits": "Only 15 target UMIs. Litter stability is insufficient.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.47",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "02e6a036d06dbe3f9775f4c273e28a9ef269c22b",
+  "portfolio": "RP-081"
+}

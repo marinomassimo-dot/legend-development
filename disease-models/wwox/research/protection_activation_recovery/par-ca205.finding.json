@@ -1,0 +1,31 @@
+{
+  "id": "par-ca205",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mixture205.md",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "PCCA",
+    "Cell types"
+  ],
+  "related": [
+    "finding:par-bd205",
+    "finding:par-ro205",
+    "finding:par-va205"
+  ],
+  "context": "WWOX · cycle 205 · public research",
+  "endpoint": "Calibration",
+  "finding": "Twofold independent multiplier error can admit both Pcca/Pccb changes. Around half the paired controls violate their own fixed intervals, fewer than 4% as strongly.",
+  "limits": "Contextual background comparisons, not probabilities or independent tests.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.27",
+  "evidence_sets": [
+    "gse52564",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "218589fe675cc0e56c4df7146696c450b8cfbc32",
+  "portfolio": "RP-081"
+}

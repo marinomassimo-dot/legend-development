@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does threshold timing create an apparent class difference in adaptation?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 189 · targeted results. PMID 33184512 and PMID 24285899.",
+ "causal_statement": "Preferential loss of early spikes in one class could increase late/early ratios without preserving absolute late output.",
+ "falsifier": "If direct spike timing including the first response yields the same contrast across current levels and detection rules, lower the priority of counting bias.",
+ "transfer_limit": "Motor cortex features are external to WWOX. Integer compatibility does not locate the spike.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/motor189.md) · RP-082"
+ ]
+}

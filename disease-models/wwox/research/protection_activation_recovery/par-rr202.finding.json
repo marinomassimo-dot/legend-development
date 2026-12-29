@@ -1,0 +1,32 @@
+{
+  "id": "par-rr202",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline202.md",
+  "line": 31,
+  "topics": [
+    "Ketones",
+    "Creatine",
+    "Triheptanoin"
+  ],
+  "related": [
+    "finding:par-pr201",
+    "finding:par-id202",
+    "finding:par-di202",
+    "finding:par-ls202"
+  ],
+  "context": "WWOX · cycle 202 · public research",
+  "endpoint": "Review",
+  "finding": "Keep conditional BHB assessment separate from C5 evidence.",
+  "limits": "No direct WWOX change or joint exposure evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.24",
+  "evidence_sets": [
+    "pmid-36197967",
+    "pmid-21070829"
+  ],
+  "show_limits": true,
+  "source_blob": "265d2843174ef48da18505974d9bc0f28522b95f",
+  "portfolio": "RP-082",
+  "pmid": "36197967"
+}

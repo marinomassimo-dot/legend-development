@@ -1,0 +1,5 @@
+# GAT1 or the GABA denominator?
+1. Check if Slc6a1 alone is consistently lower with within-model median normalization. Compare Gad1, Gad2 and Slc32a1 individually as well as Syn1/Snap25/Syt1/Map2, and other inhibitory markers where expressed. Display the individual observations for human organoids. Treat very small counts as fragile. Compare cortical P47T repeated tags to P17 KO as distinct designs.
+2. In the postnatal mosaic, require the same direction in Wwox versus both controls for matched cortical inhibitory cells, comparing Slc6a1 RNA itself and its relation to each of the three GABA markers. Ask whether it survives exclusion of each litter. Report thalamus only if supported. Separate PV from other cortical GABA cells.
+3. Is less transport sufficient to predict current direction or usable function? Look for direct target and functional evidence in distinct models.
+4. Would impaired reuptake make tiagabine redundant, amplify inhibition or alter response timing? Revisit the held pair without assuming intact exposure or equivalent baseline function.

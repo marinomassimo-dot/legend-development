@@ -1,0 +1,31 @@
+{
+  "id": "par-ca226",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "capacity226.md",
+  "line": 9,
+  "topics": [
+    "PNPO",
+    "GABA",
+    "PDXK"
+  ],
+  "related": [
+    "finding:par-rv226",
+    "finding:par-op226"
+  ],
+  "context": "WWOX · cycle 226 · public research",
+  "endpoint": "Causal boundary",
+  "finding": "Cell-directed PNPO restoration changes a fly discharge readout. A mouse chemical comparator has additional actions.",
+  "limits": "Distinct causes and endpoints.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.48",
+  "evidence_sets": [
+    "pmid-41296493",
+    "pmid-33318193",
+    "pmid-1988566"
+  ],
+  "show_limits": true,
+  "source_blob": "7b4134e17573f5bae7a6af292dc2d6a3c92bec74",
+  "portfolio": "RP-082",
+  "pmid": "41296493"
+}

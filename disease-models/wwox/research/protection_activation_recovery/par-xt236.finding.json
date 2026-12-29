@@ -1,0 +1,32 @@
+{
+  "id": "par-xt236",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer236.md",
+  "line": 3,
+  "topics": [
+    "ALDH7A1",
+    "WWOX",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-mc234",
+    "finding:par-sc236"
+  ],
+  "context": "WWOX · cycle 236 · public research",
+  "endpoint": "Cross-model test",
+  "finding": "Across 289 shared genes, P17 and P47T cortex correlate weakly with the external astrocyte contrast.",
+  "limits": "Post-selected pathways, age and cell sources differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.58",
+  "evidence_sets": [
+    "pmid-42525741",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f63ce07bc9274b7559bebd37f01bdd52747f4c94",
+  "portfolio": "RP-081",
+  "pmid": "42525741"
+}

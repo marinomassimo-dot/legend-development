@@ -1,0 +1,30 @@
+{
+  "id": "par-po196",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carrier196.md",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "Slc25a25",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-de196",
+    "finding:par-ca196",
+    "finding:par-cb196"
+  ],
+  "context": "WWOX · cycle 196 · public research",
+  "endpoint": "Separate pools",
+  "finding": "Cortical included TPM ratio 1.04 and skipped 0.32 for complete paths. No stable increase in included RNA.",
+  "limits": "Estimated relative abundance only. Skipped hippocampal signal depends on annotation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.18",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9d2b051066e4ca6ce72995640eda4820071d80c1",
+  "portfolio": "RP-081"
+}

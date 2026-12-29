@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can a tail shift affect anchoring and kinase sensitivity in opposite directions?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 192 · targeted results. PMID 34180393 and PMID 12598601.",
+ "causal_statement": "A lower proportion of Kv3.1b could reduce channel retention but preserve a greater fraction of available current under phosphorylation.",
+ "falsifier": "No corresponding protein shift, or an unchanged phosphorylation response at the same membrane channel density, would weaken this trade-off.",
+ "transfer_limit": "P17 RNA from a single family and channel data in other systems.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/tails192.md) · RP-082"
+ ]
+}

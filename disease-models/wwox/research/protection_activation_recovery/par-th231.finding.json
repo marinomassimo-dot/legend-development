@@ -1,0 +1,32 @@
+{
+  "id": "par-th231",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mito231.md",
+  "line": 5,
+  "topics": [
+    "AASS",
+    "PCCA",
+    "ALDH7A1"
+  ],
+  "related": [
+    "finding:par-mc231",
+    "finding:par-cs207"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Threshold instability",
+  "finding": "The non-index names change completely with transcript definition in the nine-contrast comparison.",
+  "limits": "Reused cerebellar result and selected genes. No direct flux evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "mitocarta-3",
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-077"
+}

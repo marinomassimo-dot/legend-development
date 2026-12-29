@@ -1,0 +1,29 @@
+{
+  "id": "par-co195",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "classes195.md",
+  "line": 7,
+  "topics": [
+    "Cell type",
+    "Maturation",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-so194",
+    "finding:par-cl195"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Coverage",
+  "finding": "Only 16 of 177 panel events have paired P14 and P21 support in both visual neuronal classes.",
+  "limits": "Mouse exon estimates from aggregated cell types.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-081",
+  "pmid": "38594596"
+}

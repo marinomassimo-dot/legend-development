@@ -1,0 +1,32 @@
+{
+  "id": "par-mc191",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "scaffold191.md",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "Acan",
+    "Sptb",
+    "Matrix"
+  ],
+  "related": [
+    "finding:par-op191",
+    "finding:par-tc191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Model conflict",
+  "finding": "Whole tissue Acan is higher in two models, opposite to the postnatal PV contrast.",
+  "limits": "Changing cohorts and compartments preclude localization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-081"
+}

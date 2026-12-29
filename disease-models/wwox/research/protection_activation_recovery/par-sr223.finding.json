@@ -1,0 +1,31 @@
+{
+  "id": "par-sr223",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "expanded223.md",
+  "line": 14,
+  "topics": [
+    "Lamp5",
+    "SLC6A1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-rf223",
+    "finding:par-ci223",
+    "finding:par-ti223"
+  ],
+  "context": "WWOX · cycle 223 · public research",
+  "endpoint": "Source",
+  "finding": "Lamp5 accounts for approximately 39% of Slc6a1 reads among sampled inhibitory cells in each reference area.",
+  "limits": "RNA does not assign the uptake site. The ultrastructural result is separate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.45",
+  "evidence_sets": [
+    "pmid-25120439",
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "6f3d6387837a0a8fd4623767691359e396c66d95",
+  "portfolio": "RP-081",
+  "pmid": "25120439"
+}

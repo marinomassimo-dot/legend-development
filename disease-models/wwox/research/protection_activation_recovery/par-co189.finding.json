@@ -1,0 +1,30 @@
+{
+  "id": "par-co189",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "motor189.md",
+  "line": 9,
+  "topics": [
+    "SST",
+    "Pvalb",
+    "Patch-seq"
+  ],
+  "related": [
+    "finding:par-li188",
+    "finding:par-wi189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Cohort",
+  "finding": "271 SST and 289 PV cells linked to the M1 electrophysiology tables.",
+  "limits": "Same motor family as the prior type-level work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-33184512",
+    "pmid-42894700"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-081",
+  "pmid": "33184512"
+}

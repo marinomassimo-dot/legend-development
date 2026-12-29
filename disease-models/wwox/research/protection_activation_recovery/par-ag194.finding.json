@@ -1,0 +1,30 @@
+{
+  "id": "par-ag194",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "interval194.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "Splicing",
+    "Development"
+  ],
+  "related": [
+    "finding:par-jt193",
+    "finding:par-bi194"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Panel",
+  "finding": "Additional P17 S cortical coding events show a +2.53 point median aligned with earlier cortex across 158 genes.",
+  "limits": "Two age libraries per stage, seven Wwox study libraries. No age calibration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "pmid-29875359",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-082",
+  "pmid": "29875359"
+}

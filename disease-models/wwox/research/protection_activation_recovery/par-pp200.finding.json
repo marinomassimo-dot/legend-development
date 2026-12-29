@@ -1,0 +1,29 @@
+{
+  "id": "par-pp200",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "glial200.md",
+  "line": 11,
+  "topics": [
+    "Glucose",
+    "Lactate",
+    "Myelin"
+  ],
+  "related": [
+    "finding:par-pc200",
+    "finding:par-rt200",
+    "finding:par-tc200"
+  ],
+  "context": "WWOX · cycle 200 · public research",
+  "endpoint": "Pair specificity",
+  "finding": "The access pair averages 0.833 in Kir loss. Its low abundance-adjusted neighborhood rank is unusual.",
+  "limits": "Dependent comparisons and prior knowledge. No individual multiplicity correction by pooling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.22",
+  "evidence_sets": [
+    "pmid-38267524"
+  ],
+  "show_limits": true,
+  "source_blob": "b6048e2ab933fe6179b894c2ca85ba0738c98b91",
+  "portfolio": "RP-081"
+}

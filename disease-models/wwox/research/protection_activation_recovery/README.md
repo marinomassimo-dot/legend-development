@@ -227,3 +227,107 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 187 · Separating late inhibition, delayed release and transmitter clearance](timing187.md) · A rare SST pattern coexists with clearer PV target RNA depletion. Total charge cannot identify restored timing. Retain the timing and interaction controls.
 
 [Cycle 188 · Testing kinase and channel predictors of firing adaptation](predict188.md) · The kinase ratio loses predictive value after accounting for class. Kv3.2 prediction varies by region. Check SST Cacna1g within types before considering a mechanistic shift.
+
+[Cycle 189 · Cell-level adaptation and denominator sensitivity](motor189.md) · The SST type association does not generalize to individual half-window ratios. Resolve a one-spike counting discrepancy before using them to judge persistence. No pair moves.
+
+[Cycle 190 · A one-event bound and a direct check of current-dependent failure](onset190.md) · The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves.
+
+[Cycle 191 · Voltage detection, input scale and the ankyrin alternative](scaffold191.md) · The simple PV Ank1 shortage loses support. Verify isoform localization and net structure. Retain the current channel pair holds.
+
+[Cycle 192 · Two Kv3.1 tails and a constraint on cell mixture](tails192.md) · Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce weight on the Acan and Sptb pair. Hold the three Kv3 combinations.
+
+[Cycle 193 · A cortical developmental comparison with two reversible exceptions](development193.md) · Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 exceptions share one influential library. Keep the Kv3 pairs and triple on hold.
+
+[Cycle 194 · A developmental signature with a limited time window](interval194.md) · Increase interest in a restricted age-related component. Withhold an age estimate and retain separate inhibitory and energy tests.
+
+[Cycle 195 · A cell-resolved developmental reference changes the interpretation](classes195.md) · The strongest interpretable Nptn and Gabrg2 developmental comparison is in excitatory layers. No direct assignment to PV cells. Keep energy and GABA comparisons conditional.
+
+[Cycle 196 · A calcium-sensitive carrier can change its apparent isoform balance through selective loss](carrier196.md) · The cortical included fraction rises mainly as the estimated skipped pool falls. Preserve the reserve comparison without inferring calcium gain.
+
+[Cycle 197 · The same junction totals admit opposite assignments to a carrier isoform](assignment197.md) · Keep the aggregate skipped pool open. Weaken attribution to one start pair and compare functional output against reserve at the same rate.
+
+[Cycle 198 · Recovery order can reverse across models and endpoints](reversal198.md) · Separate onset from sustained half-recovery. The ATP and conduction order reverses at the latter endpoint in a myelin model.
+
+[Cycle 199 · A lower starting signal changes the meaning of early recovery](baseline199.md) · Keep the Wwox delay. Separate synchrony and recruitment and require a common reference before inferring an energetic lead.
+
+[Cycle 200 · A transport phenotype in Kir4.1 deficiency does not transfer as a single Wwox signature](glial200.md) · Weaken the shared transporter rationale for creatine plus lactate. Distinguish reduced myelin amount from impaired delivery at the remaining surface.
+
+[Cycle 201 · Which cells account for substrate transfer signals?](sources201.md) · The strongest new lead is glial coupling in hippocampus. Two nuclear classifiers support lower astrocyte Gja1, while oligodendroglial Gjc2 depends on selection. Leave mechanistic and delivery positions in place.
+
+[Cycle 202 · Separate ketone rescue from glucose withdrawal and altered firing](baseline202.md) · The thalamic experiment does not identify a selective benefit of BHB. Retain the three paired positions and distinguish the C5 intervention from BHB.
+
+[Cycle 203 · A C5 relay can consume the cofactor it might restore](donor203.md) · Weaken the immediate donor rationale for triheptanoin with D-BHB. Preserve exploratory position for a delayed or direct route. A new Pcca to Pccb subunit question remains.
+
+[Cycle 204 · Separate a subunit ratio from reduced carboxylase activity](subunits204.md) · Pcca relative to Pccb remains lower across annotation choices. Higher relative Pccb accounts for much of the cortex contrast. Hold thiamine with biotin, retain the C7 qualification.
+
+[Cycle 205 · Test cell composition against bounded changes in tissue RNA](mixture205.md) · The fixed marker shifts do not account for the carboxylase result. Relaxing them permits the Pcca/Pccb changes. Keep the cofactor comparisons on hold.
+
+[Cycle 206 · Separate a cell-specific denominator change from a cofactor deficit](cofactor206.md) · The bulk ratio does not carry into all hippocampal nuclei. A smaller Pvalb ratio in later cortical mosaic cells is driven by higher Pccb. Compare directly with other inhibitory cells before assigning specificity.
+
+[Cycle 207 · A change of comparator changes the Pvalb population](specificity207.md) · Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel comparisons on hold.
+
+[Cycle 208 · Which GABA deficit closes?](pool208.md) · α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established.
+
+[Cycle 209 · Counting spikes twice and losing observability](observability209.md) · 168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.
+
+[Cycle 210 · Faster spontaneous activity can coexist with weaker temporal coordination](coordination210.md) · Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.
+
+[Cycle 211 · Stable overall firing does not imply a repeatable response to higher activity](stability211.md) · Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.
+
+[Cycle 212 · Is there a narrow temporal signal after local rate control?](precision212.md) · The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone.
+
+[Cycle 213 · A better fraction can survive a held-out electrode despite lost output](fraction213.md) · A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output.
+
+[Cycle 214 · Which signal reaches the visual cortex?](relay214.md) · Require a measured retinal and optic input before interpreting visual cortical persistence. No ranking changes from ocular data.
+
+[Cycle 215 · Different glial junction partners in Wwox models](junction215.md) · The apparent threefold Cx43/Cx47 shift depends on lineage references. Lower Gja1/Gjb6 merits a separate repeated-tag check.
+
+[Cycle 216 · Which component drives the cross-region connexin ratio?](tag216.md) · Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 rise. No evidence yet for a channel-directed pair.
+
+[Cycle 217 · When one GABA transporter changes two feedback signals](feedback217.md) · Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test.
+
+[Cycle 218 · A common transporter ratio conceals three different numerators](transport218.md) · Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold.
+
+[Cycle 219 · Is GABA reserve preferentially altered in hippocampus?](regional219.md) · Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve.
+
+[Cycle 220 · GAD balance follows cell identity more strongly than the sampled light states](identity220.md) · Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed.
+
+[Cycle 221 · Two GABA ratios fit. The withheld cortical markers challenge the fit](mixture221.md) · The two-class model fits the selected GABA ratios and overstates the fall in markers. Adding VIP does not yield a simultaneous fit on the primary grid.
+
+[Cycle 222 · Which GABA contrast remains unexplained after allowing continuous mixtures?](continuous222.md) · Split the follow-up by model. The pooled reference points to a different residual in P17 versus P47T. Neither establishes the limiting pathway.
+
+[Cycle 223 · A fourth contribution removes the adult transport conflict in two cortical references](expanded223.md) · Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile fits P47T in both areas. The juvenile GAD contrast remains unexplained.
+
+[Cycle 224 · A five-gene sum passes a test that several components fail](markers224.md) · Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers.
+
+[Cycle 225 · Which cells supply the apparent Gpr6 signal?](source225.md) · The source of the Gpr6 change is unresolved. Retain the timing question.
+
+[Cycle 226 · PNPO abundance does not track the GAD65 contrast](capacity226.md) · Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate.
+
+[Cycle 227 · Control choice and anatomical reversal of the kinase contrast](balance227.md) · The lower cortical ratio fails to transfer. Investigate the exploratory hippocampal contrast.
+
+[Cycle 228 · Regional Pdxk to Pdxp contrast on the same mice](contrast228.md) · Keep a regional PDXK to PDXP question with modest specificity. No evidence of a shared GABA mechanism.
+
+[Cycle 229 · A cofactor ratio can rise even when active cofactor falls](chem229.md) · Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory function.
+
+[Cycle 230 · GABA disposal is a rival to precursor failure](peer230.md) · Keep GABA disposal separate from production. An elevated pool need not improve inhibition.
+
+[Cycle 231 · A shunt ratio separates cortical classes mainly through the comparator](mito231.md) · The subclass contrast warrants localization outside Pvalb. Withhold an inference of mitochondrial rescue.
+
+[Cycle 232 · Lamp5 comparison reveals a possible cost of restoring the shunt](local232.md) · The Lamp5 contrast strengthens as a localization question. Net enzyme activity and sign remain open.
+
+[Cycle 233 · Do the lysine branches support an unrecognized PLP sink?](lys233.md) · Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte and activation result.
+
+[Cycle 234 · Which aspect of activity recovers when astrocyte redox balance improves?](activity234.md) · Retain paired priority. Test whether redox recovery changes the fraction recruited independently of rate in active cells.
+
+[Cycle 235 · Can excess firing coexist with poor recruitment?](silence235.md) · Keep the activation hypothesis separate from excess firing. Report all candidates, responders and rate conditional on response.
+
+[Cycle 236 · Is the astrocyte ion signature shared across genetic epilepsies?](transfer236.md) · Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence.
+
+[Cycle 237 · A reproducible ratio can hide two different mechanisms](balance237.md) · Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex.
+
+[Cycle 238 · Is the astrocyte signal secondary to neuronal loss?](cell238.md) · Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles.
+
+[Cycle 239 · Can another perturbation reproduce the astrocyte pump contrast?](pump239.md) · Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test.
+
+[Cycle 240 · Which signal survives joint regional testing?](shared240.md) · Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.

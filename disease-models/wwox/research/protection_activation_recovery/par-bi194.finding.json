@@ -1,0 +1,29 @@
+{
+  "id": "par-bi194",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 9,
+  "topics": [
+    "Splicing",
+    "Cortex",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-ag194",
+    "finding:par-wt194"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Bidirectional check",
+  "finding": "Age-rising and age-falling exons show earlier-like medians. A single event per gene gives +2.43 points.",
+  "limits": "Repeated public samples rather than independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-082"
+}

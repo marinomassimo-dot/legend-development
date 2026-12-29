@@ -1,0 +1,30 @@
+{
+  "id": "par-pv197",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "assignment197.md",
+  "line": 11,
+  "topics": [
+    "Pvalb",
+    "Slc25a25",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-ra182",
+    "finding:par-mi197"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Class direction",
+  "finding": "Direct visual cortex junction support gives 83.5% PV versus 27.6% Emx inclusion across five conditions.",
+  "limits": "Sparse counts and adult RiboTag RNA. No Wwox loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "pmid-26958833",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-081",
+  "pmid": "26958833"
+}

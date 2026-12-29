@@ -1,0 +1,29 @@
+{
+  "id": "par-do196",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "carrier196.md",
+  "line": 11,
+  "topics": [
+    "SLC25A25",
+    "Calcium",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-pc196",
+    "finding:par-cb196"
+  ],
+  "context": "WWOX · cycle 196 · public research",
+  "endpoint": "Domain",
+  "finding": "A conserved replacement maps to the predicted third EF-hand interval.",
+  "limits": "No demonstrated calcium ligation at this site.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.18",
+  "evidence_sets": [
+    "pmid-15054102"
+  ],
+  "show_limits": true,
+  "source_blob": "9d2b051066e4ca6ce72995640eda4820071d80c1",
+  "portfolio": "RP-082",
+  "pmid": "15054102"
+}

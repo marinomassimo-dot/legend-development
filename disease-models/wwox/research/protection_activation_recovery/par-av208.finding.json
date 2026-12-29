@@ -1,0 +1,31 @@
+{
+  "id": "par-av208",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "pool208.md",
+  "line": 22,
+  "topics": [
+    "Glutamine",
+    "Alpha-ketoglutarate",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ww208",
+    "finding:par-en208",
+    "finding:par-pr206"
+  ],
+  "context": "WWOX · cycle 208 · public research",
+  "endpoint": "Availability",
+  "finding": "A carbon precursor can reach glutamate faster than GABA in terminal preparations.",
+  "limits": "Bath access does not establish a neuronal exposure margin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.30",
+  "evidence_sets": [
+    "pmid-6699641",
+    "pmid-6126832"
+  ],
+  "show_limits": true,
+  "source_blob": "5a63d71fee49b1b09c73c9fa362a520ef96e4602",
+  "portfolio": "RP-077",
+  "pmid": "6699641"
+}

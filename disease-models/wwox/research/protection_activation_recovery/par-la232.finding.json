@@ -1,0 +1,29 @@
+{
+  "id": "par-la232",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "local232.md",
+  "line": 3,
+  "topics": [
+    "Lamp5",
+    "Pvalb",
+    "ALDH5A1"
+  ],
+  "related": [
+    "finding:par-sa231",
+    "finding:par-dc231",
+    "finding:par-cw232"
+  ],
+  "context": "WWOX · cycle 232 · public research",
+  "endpoint": "Localization",
+  "finding": "PV to Lamp5 shunt ratio interactions of 1.849 and 1.772 on 27 shared mice.",
+  "limits": "Distinct Sst support, pooled predicted labels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.54",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "f3cd03e0c453c9562f1fd74965e9ac99579d54dc",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-dc207",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "specificity207.md",
+  "line": 20,
+  "topics": [
+    "PCCB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-pv206",
+    "finding:par-co207",
+    "finding:par-pr207"
+  ],
+  "context": "WWOX · cycle 207 · public research",
+  "endpoint": "Direction check",
+  "finding": "Organoid PCCB reduction is directionally distinct from the PV observation.",
+  "limits": "No transfer of a GABA deficit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.29",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "45cc9e50afd08aa94931a29af01fe9dd46d97e95",
+  "portfolio": "RP-082",
+  "pmid": "37620341"
+}

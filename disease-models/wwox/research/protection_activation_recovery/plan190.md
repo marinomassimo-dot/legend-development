@@ -1,0 +1,11 @@
+# Pulse timing audit before opening population traces
+
+Cycle 190 · Public data from Scala et al. [PMID 33184512](https://pmc.ncbi.nlm.nih.gov/articles/PMC8113357/). Existing summary tables, DANDI metadata and one file for field layout consulted. Cell-level correlations with reported features are known. This is a prospective remeasurement choice within an explored study, not a blinded study.
+
+**Rival explanations.** The short count in [cycle 189](motor189.md) could reflect an early spike whose rising phase starts before command onset, a threshold exactly on the midpoint or one late spike outside the selected window. An earlier threshold in PV cells at high current is plausible. A mismatch between deposited features and sweeps could explain the entire effect.
+
+**Selection.** All non-excluded PV or SST cells linked to the public features in [000008](https://doi.org/10.48324/dandi.000008/0.211014.0809) and [000035](https://doi.org/10.48324/dandi.000035/0.211014.0808) with complete source files. Keep the two temperature studies separate. Start with a deterministic hash-ordered feasibility subset of up to 20 per class at room temperature. Report misses and transfer problems. The subset is part of the full sample.
+
+**Outcomes.** Independent upward crossings at two voltage levels with refractory filtering and a local peak requirement, plotting or enumerating spike times relative to the actual command. For the first clean sweep with maximal count, compare the released first/second partition to removing one early spike, one late spike and none. Estimate from raw maxima separately from released-count-compatible sweeps. Inspect relative and absolute half counts and within-pulse voltage waveform. No substitution of paired stimulation or energy measurements. Before interpreting transcript associations compare cell family, temperature and relative recruitment.
+
+**Decision.** If the missing event is preferentially early, downstream estimates should preserve it and check how sensitive results are to counting rules. Otherwise retain all rival explanations. A late deficit only at higher drive is compatible with ordinary recruitment or waveform changes. Neither condition establishes a WWOX-specific lesion.

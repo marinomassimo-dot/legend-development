@@ -1,0 +1,28 @@
+{
+  "id": "par-ac219",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "regional219.md",
+  "line": 9,
+  "topics": [
+    "GAD1",
+    "GAD2",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-sy219",
+    "finding:par-pa217"
+  ],
+  "context": "WWOX · cycle 219 · public research",
+  "endpoint": "Adult contrast",
+  "finding": "A pooled inverse correlation of synthesis and transport ratios is weak within P47T.",
+  "limits": "Only five mutant tags. Selection was post hoc.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.41",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a24fe213e7591bfa6c7a1d6fe02e3d2060905c71",
+  "portfolio": "RP-082"
+}

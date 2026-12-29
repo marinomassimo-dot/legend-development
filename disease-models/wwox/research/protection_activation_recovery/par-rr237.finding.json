@@ -1,0 +1,31 @@
+{
+  "id": "par-rr237",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "balance237.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "GSR",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-gs236",
+    "finding:par-dc237"
+  ],
+  "context": "WWOX · cycle 237 · public research",
+  "endpoint": "Four comparisons",
+  "finding": "The GSR to SLC1A2 ratio rises through all single omissions across four selected contrasts.",
+  "limits": "Regions and gene selection are dependent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.59",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "3ab346c26c7b62924465ae0bc75bd3c81303a341",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does timing dispersion contribute to the Wwox evoked response deficit?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 199 · targeted results. PMID 33914858 and PMID 32000863.",
+ "causal_statement": "Less synchronous arrival may reduce measured peak output even when some recruited axons still conduct.",
+ "falsifier": "An unchanged arrival distribution and proportionate loss of successful spikes after a broad detection window would favor failure of recruitment or conduction.",
+ "transfer_limit": "Whole motor evoked responses include peripheral contributions. Analytical examples do not identify the cause in Wwox.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/baseline199.md) · RP-082"
+ ]
+}

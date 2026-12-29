@@ -1,0 +1,28 @@
+{
+  "id": "par-mi195",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "classes195.md",
+  "line": 33,
+  "topics": [
+    "ATP2B3",
+    "SLC25A25",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-an195",
+    "finding:par-ci194"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Missing support",
+  "finding": "Sparse terminal path counts and missing exon estimates prevent a joint three-gene age claim.",
+  "limits": "Unobserved ratios do not imply an absent isoform.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-082"
+}

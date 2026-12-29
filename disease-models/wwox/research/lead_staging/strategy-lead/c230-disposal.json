@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does a shift of the GABA shunt differ by inhibitory subclass?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 230 · targeted results. PMID 42039528, PMID 32584476 and PMID 12612025.",
+ "causal_statement": "Abat relative to downstream Aldh5a1 may increase in cortical Pvalb-labelled neurons and decline in other inhibitory cells.",
+ "falsifier": "Loss on matched source weighting or lack of a GABA carbon difference at equivalent uptake weakens this account.",
+ "transfer_limit": "Post hoc bulk and mosaic contrasts. GABA pool size does not establish phasic release.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/peer230.md) · RP-082"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is a within-cell expression change needed beyond adult reference contributions?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 221 · targeted results. GSE77243 and GSE158682.",
+ "causal_statement": "A fixed adult mixture may fail because juvenile cells alter GAD balance independently of Pvalb or Kcnc1.",
+ "falsifier": "A mixture of developmentally matched profiles fitting independent markers as well as both selected ratios would weaken the requirement.",
+ "transfer_limit": "The grid is finite and shared markers can fail together.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/mixture221.md) · RP-082"
+ ]
+}

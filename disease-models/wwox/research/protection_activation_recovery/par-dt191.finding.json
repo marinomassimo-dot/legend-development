@@ -1,0 +1,29 @@
+{
+  "id": "par-dt191",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scaffold191.md",
+  "line": 9,
+  "topics": [
+    "Voltage",
+    "SST",
+    "PV"
+  ],
+  "related": [
+    "finding:par-in190",
+    "finding:par-pl191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Detector disagreement",
+  "finding": "Two thresholds disagree in 8 of 17 SST and 2 of 3 PV cases previously lacking a qualifying late event.",
+  "limits": "Forty mouse recordings only. Neither detector verifies terminal output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

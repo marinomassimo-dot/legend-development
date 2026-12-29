@@ -1,0 +1,31 @@
+{
+  "id": "par-fn229",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "chem229.md",
+  "line": 13,
+  "topics": [
+    "7,8-DHF",
+    "GABA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-bc229",
+    "finding:par-re229",
+    "finding:par-ps228"
+  ],
+  "context": "WWOX · cycle 229 · public research",
+  "endpoint": "Functional counterexample",
+  "finding": "Evoked inhibition falls at the same nominal concentration in a separate preparation.",
+  "limits": "Anatomical and temporal differences. No PDXP mediation established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.51",
+  "evidence_sets": [
+    "pmid-23567067",
+    "pmid-38856179"
+  ],
+  "show_limits": true,
+  "source_blob": "e3c8a4b5892b606e05d7441d16c214ab220a2aa4",
+  "portfolio": "RP-082",
+  "pmid": "23567067"
+}

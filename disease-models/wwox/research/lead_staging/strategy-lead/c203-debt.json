@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could a C5 relay transiently compete for a CoA transfer before providing propionyl carbon?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 203 · targeted results. PMID 19666922 and PMID 23072752.",
+ "causal_statement": "When activation requires succinyl-CoA, direct net donation to another ketone may require turnover or an alternative route.",
+ "falsifier": "An immediate increase in C4 use explained by independent net succinyl-CoA supply through the same relay, or an activation route without SCOT, would weaken this account.",
+ "transfer_limit": "The direct one-pass constraint is not the balance of a cycling mitochondrial system.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/donor203.md) · RP-082"
+ ]
+}

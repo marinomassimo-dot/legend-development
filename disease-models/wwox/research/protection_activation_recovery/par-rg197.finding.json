@@ -1,0 +1,28 @@
+{
+  "id": "par-rg197",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "assignment197.md",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "Slc25a25",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-ce197",
+    "finding:par-pa196"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Read geometry",
+  "finding": "The first four directly discriminating junction patterns appear at 217 bases in this positional model.",
+  "limits": "Ends can still contribute via 870 wholly exonic patterns at 75 bases. Idealized support only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-081"
+}

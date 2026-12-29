@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could earlier recruitment narrow the useful operating range?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 190 · targeted results. PMID 34180393 and PMID 33184512.",
+ "causal_statement": "A membrane organization defect could make earlier spike initiation coexist with loss of late inhibitory firing on stronger input.",
+ "falsifier": "Equivalent late amplitude and preserved absolute inhibitory output across matched current and relative recruitment would lower this explanation.",
+ "transfer_limit": "Unperturbed mouse M1 and independent ankyrin-R perturbation. No WWOX-specific intervention.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/onset190.md) · RP-082"
+ ]
+}

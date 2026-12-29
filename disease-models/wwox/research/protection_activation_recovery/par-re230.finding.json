@@ -1,0 +1,30 @@
+{
+  "id": "par-re230",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "peer230.md",
+  "line": 7,
+  "topics": [
+    "ABAT",
+    "ALDH5A1",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-ge230",
+    "finding:par-dr216",
+    "finding:par-ct227"
+  ],
+  "context": "WWOX · cycle 230 · public research",
+  "endpoint": "Anatomical exception",
+  "finding": "The cerebellum-to-cortex interaction weakens with a downstream shunt denominator. Mosaic subtypes may diverge.",
+  "limits": "Sex and dissection uncertainty. No PV interaction established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.52",
+  "evidence_sets": [
+    "gse215425",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "23350cdaf09de645ad2c8dda7a9f6a3da08764b9",
+  "portfolio": "RP-081"
+}

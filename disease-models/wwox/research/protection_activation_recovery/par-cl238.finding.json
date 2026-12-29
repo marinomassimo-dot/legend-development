@@ -1,0 +1,31 @@
+{
+  "id": "par-cl238",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cell238.md",
+  "line": 11,
+  "topics": [
+    "GSR",
+    "SLC1A2",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-tp238",
+    "finding:par-rg236"
+  ],
+  "context": "WWOX · cycle 238 · public research",
+  "endpoint": "Alternative cellular route",
+  "finding": "Altered neuronal input may reshape both Gsr and transporter abundance.",
+  "limits": "Separate models allow a primary glial contribution too.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.60",
+  "evidence_sets": [
+    "pmid-25122895",
+    "pmid-30043519",
+    "pmid-23396537"
+  ],
+  "show_limits": true,
+  "source_blob": "1f9f14d4d45b987b5ff13800fffbce27261ada4f",
+  "portfolio": "RP-082",
+  "pmid": "25122895"
+}

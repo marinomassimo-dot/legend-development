@@ -1,0 +1,27 @@
+{
+  "id": "par-tu206",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cofactor206.md",
+  "line": 9,
+  "topics": [
+    "SLC5A6",
+    "PANK2"
+  ],
+  "related": [
+    "finding:par-pn206",
+    "finding:par-tc206"
+  ],
+  "context": "WWOX · cycle 206 · public research",
+  "endpoint": "Transport and utilization",
+  "finding": "P17 excitatory Pank2 estimates remain low across three class gates. Endothelial Slc5a6 is sparse.",
+  "limits": "No direct uptake or catalytic measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.28",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "6863e0dd9a6a093ce9fcc3275d61c402eca6f92c",
+  "portfolio": "RP-081"
+}

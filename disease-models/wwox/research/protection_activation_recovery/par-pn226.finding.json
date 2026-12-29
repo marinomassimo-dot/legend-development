@@ -1,0 +1,30 @@
+{
+  "id": "par-pn226",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "capacity226.md",
+  "line": 3,
+  "topics": [
+    "PNPO",
+    "GAD2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-cd220",
+    "finding:par-cf220",
+    "finding:par-or226"
+  ],
+  "context": "WWOX · cycle 226 · public research",
+  "endpoint": "Predeclared check",
+  "finding": "Pnpo/Gad2 is lower in both P17 regions despite discordant Pnpo.",
+  "limits": "Bulk coding RNA cannot measure intracellular PLP.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.48",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "7b4134e17573f5bae7a6af292dc2d6a3c92bec74",
+  "portfolio": "RP-082"
+}

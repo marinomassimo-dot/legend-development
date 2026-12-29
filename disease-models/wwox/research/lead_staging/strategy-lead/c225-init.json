@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is increased motion driven by easier initiation?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 225 · targeted results. GSE215425, PMID 24747358 and PMID 30295716.",
+ "causal_statement": "A regional change in Gpr6 signalling may modify initiation without altering maintained output.",
+ "falsifier": "Equivalent starts and more sustained output at matched input would redirect the inference.",
+ "transfer_limit": "Tissue and mosaic comparisons disagree on cellular origin. No WWOX intervention.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/source225.md) · RP-082"
+ ]
+}

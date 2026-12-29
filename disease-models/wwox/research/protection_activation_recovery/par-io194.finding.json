@@ -1,0 +1,29 @@
+{
+  "id": "par-io194",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 23,
+  "topics": [
+    "GRIN1",
+    "Cortex",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-dp193",
+    "finding:par-ag194"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Influence",
+  "finding": "The influential third loss library has fewer large deviations in relatively stable events than the second loss.",
+  "limits": "No unique quality failure demonstrated. Both retained.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-mo225",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "source225.md",
+  "line": 11,
+  "topics": [
+    "GPR6",
+    "Movement",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-tm224",
+    "finding:par-fr225",
+    "finding:par-ex225"
+  ],
+  "context": "WWOX · cycle 225 · public research",
+  "endpoint": "Motor alternative",
+  "finding": "Lower cAMP and more locomotion can coexist in a knockout.",
+  "limits": "No inference about WWOX function or duration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.47",
+  "evidence_sets": [
+    "pmid-24747358"
+  ],
+  "show_limits": true,
+  "source_blob": "02e6a036d06dbe3f9775f4c273e28a9ef269c22b",
+  "portfolio": "RP-082",
+  "pmid": "24747358"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-at218",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transport218.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "SLC6A1",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-tr217",
+    "finding:par-df218"
+  ],
+  "context": "WWOX · cycle 218 · public research",
+  "endpoint": "Attribution",
+  "finding": "A common low marker ratio hides reduced P17, near-unit P47T and higher organoid Slc6a1.",
+  "limits": "Compositional and developmental differences remain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.40",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "d32fdfe770dd5affc5b81513e33d1fad0f5a60f5",
+  "portfolio": "RP-081"
+}

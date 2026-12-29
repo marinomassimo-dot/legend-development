@@ -1,0 +1,17 @@
+s	events	rule	n	evaluated	active_n_diff	membership_diff	opposite	ties	same
+20	1	per_window	45	45	20	24	5	0	40
+20	1	shared	45	45	20	24	1	1	43
+20	2	per_window	45	44	19	26	2	0	42
+20	2	shared	45	44	19	26	1	0	43
+60	1	per_window	45	45	15	15	4	0	41
+60	1	shared	45	45	15	15	0	0	45
+60	6	per_window	45	44	15	17	2	0	42
+60	6	shared	45	44	15	17	0	0	44
+200	1	per_window	44	44	5	6	1	0	43
+200	1	shared	44	44	5	6	0	0	44
+200	20	per_window	44	44	19	19	5	0	39
+200	20	shared	44	44	19	19	0	0	44
+300	1	per_window	43	43	6	6	1	0	42
+300	1	shared	43	43	6	6	0	0	43
+300	30	per_window	43	43	15	15	2	0	41
+300	30	shared	43	43	15	15	0	0	43

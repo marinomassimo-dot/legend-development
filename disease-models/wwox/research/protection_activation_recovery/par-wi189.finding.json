@@ -1,0 +1,29 @@
+{
+  "id": "par-wi189",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "motor189.md",
+  "line": 11,
+  "topics": [
+    "SST",
+    "Cacna1g",
+    "Adaptation"
+  ],
+  "related": [
+    "finding:par-sa188",
+    "finding:par-co189",
+    "finding:par-fe189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Within type",
+  "finding": "Cacna1g partial r with late/early count is +0.015 in 270 SST cells and +0.009 in 102 exact matches.",
+  "limits": "Different endpoint, sample and filters from type-level analysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-081"
+}

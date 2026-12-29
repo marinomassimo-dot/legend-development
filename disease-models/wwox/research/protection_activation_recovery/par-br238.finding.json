@@ -1,0 +1,28 @@
+{
+  "id": "par-br238",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cell238.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Astrocyte",
+    "Oligodendrocyte"
+  ],
+  "related": [
+    "finding:par-sd238",
+    "finding:par-ex238"
+  ],
+  "context": "WWOX · cycle 238 · public research",
+  "endpoint": "Unexpected breadth",
+  "finding": "Wwox is uniquely low across three enriched classes among 3769 eligible features.",
+  "limits": "Single pools. Nuclear RNA depletion cannot identify cell-specific gene deletion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.60",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1f9f14d4d45b987b5ff13800fffbce27261ada4f",
+  "portfolio": "RP-081"
+}

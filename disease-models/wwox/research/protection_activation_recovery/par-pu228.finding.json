@@ -1,0 +1,30 @@
+{
+  "id": "par-pu228",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "contrast228.md",
+  "line": 11,
+  "topics": [
+    "P2X2",
+    "PLP",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-ps228",
+    "finding:par-pk227"
+  ],
+  "context": "WWOX · cycle 228 · public research",
+  "endpoint": "Extracellular rival",
+  "finding": "Extracellular PLP can block P2X channels in a cell assay.",
+  "limits": "Adult CSF is not the local exposure of a neuron in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.50",
+  "evidence_sets": [
+    "pmid-24593783",
+    "pmid-24808484"
+  ],
+  "show_limits": true,
+  "source_blob": "0f84b4cac6d7fd28b08ad98f86af7464593628c6",
+  "portfolio": "RP-082",
+  "pmid": "24593783"
+}

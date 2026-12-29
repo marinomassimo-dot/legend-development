@@ -1,0 +1,29 @@
+{
+  "id": "par-pc196",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carrier196.md",
+  "line": 9,
+  "topics": [
+    "Slc25a25",
+    "Splicing",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-tr195",
+    "finding:par-do196"
+  ],
+  "context": "WWOX · cycle 196 · public research",
+  "endpoint": "Coding pairs",
+  "finding": "Two pairs of mouse coding sequences differ only by a net twelve residues at the cassette.",
+  "limits": "End sequences differ and three partial models lack full end annotation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.18",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9d2b051066e4ca6ce72995640eda4820071d80c1",
+  "portfolio": "RP-082"
+}

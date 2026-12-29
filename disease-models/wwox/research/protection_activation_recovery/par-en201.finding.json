@@ -1,0 +1,32 @@
+{
+  "id": "par-en201",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sources201.md",
+  "line": 9,
+  "topics": [
+    "SLC16A1",
+    "SLC2A1",
+    "Endothelium"
+  ],
+  "related": [
+    "finding:par-nu201",
+    "finding:par-pe201"
+  ],
+  "context": "WWOX · cycle 201 · public research",
+  "endpoint": "Age and access",
+  "finding": "Both targets are strongly endothelial in the sorted juvenile reference. Postnatal endothelial MCT1 varies with age.",
+  "limits": "Different species and cell isolation ages. No net flux measured in Wwox.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.23",
+  "evidence_sets": [
+    "pmid-25186741",
+    "pmid-9520480",
+    "pmid-10064873",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "d3d52f80b9f69f4aa099f96019894863a66237c4",
+  "portfolio": "RP-081",
+  "pmid": "25186741"
+}

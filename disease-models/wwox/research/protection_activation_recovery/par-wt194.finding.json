@@ -1,0 +1,30 @@
+{
+  "id": "par-wt194",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 11,
+  "topics": [
+    "Maturation",
+    "Cortex",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-bi194",
+    "finding:par-ag193"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Window test",
+  "finding": "The P15-to-P30 comparison gives −1.06 points. P7 to P15 cortical scores transfer in direction to three hippocampal models.",
+  "limits": "Genes and regions vary. Shared family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-082"
+}

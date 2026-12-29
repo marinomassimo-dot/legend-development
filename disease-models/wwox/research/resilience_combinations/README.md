@@ -1162,3 +1162,315 @@ A rare SST pattern coexists with clearer PV target RNA depletion. Total charge c
 [Testing kinase and channel predictors of firing adaptation](../protection_activation_recovery/predict188.md) · [Paired review](2026-12-29.10.json)
 
 The kinase ratio loses predictive value after accounting for class. Kv3.2 prediction varies by region. Check SST Cacna1g within types before considering a mechanistic shift.
+
+### Cycle 189 · 2026-12-29 02:33:09 UTC
+
+[Cell-level adaptation and denominator sensitivity](../protection_activation_recovery/motor189.md) · [Paired review](2026-12-29.11.json)
+
+The SST type association does not generalize to individual half-window ratios. Resolve a one-spike counting discrepancy before using them to judge persistence. No pair moves.
+
+### Cycle 190 · 2026-12-29 02:39:56 UTC
+
+[A one-event bound and a direct check of current-dependent failure](../protection_activation_recovery/onset190.md) · [Paired review](2026-12-29.12.json)
+
+The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves.
+
+### Cycle 191 · 2026-12-29 02:46:58 UTC
+
+[Voltage detection, input scale and the ankyrin alternative](../protection_activation_recovery/scaffold191.md) · [Paired review](2026-12-29.13.json)
+
+The simple PV Ank1 shortage loses support. Verify isoform localization and net structure. Retain the current channel pair holds.
+
+### Cycle 192 · 2026-12-29 03:07:20 UTC
+
+[Two Kv3.1 tails and a constraint on cell mixture](../protection_activation_recovery/tails192.md) · [Paired review](2026-12-29.14.json)
+
+Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce weight on the Acan and Sptb pair. Hold the three Kv3 combinations.
+
+### Cycle 193 · 2026-12-29 03:14:58 UTC
+
+[A cortical developmental comparison with two reversible exceptions](../protection_activation_recovery/development193.md) · [Paired review](2026-12-29.15.json)
+
+Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 exceptions share one influential library. Keep the Kv3 pairs and triple on hold.
+
+### Cycle 194 · 2026-12-29 03:21:47 UTC
+
+[A developmental signature with a limited time window](../protection_activation_recovery/interval194.md) · [Paired review](2026-12-29.16.json)
+
+Increase interest in a restricted age-related component. Withhold an age estimate and retain separate inhibitory and energy tests.
+
+### Cycle 195 · 2026-12-29 03:30:57 UTC
+
+[A cell-resolved developmental reference changes the interpretation](../protection_activation_recovery/classes195.md) · [Paired review](2026-12-29.17.json)
+
+The strongest interpretable Nptn and Gabrg2 developmental comparison is in excitatory layers. No direct assignment to PV cells. Keep energy and GABA comparisons conditional.
+
+### Cycle 196 · 2026-12-29 03:41:53 UTC
+
+[A calcium-sensitive carrier can change its apparent isoform balance through selective loss](../protection_activation_recovery/carrier196.md) · [Paired review](2026-12-29.18.json)
+
+The cortical included fraction rises mainly as the estimated skipped pool falls. Preserve the reserve comparison without inferring calcium gain.
+
+### Cycle 197 · 2026-12-29 03:49:47 UTC
+
+[The same junction totals admit opposite assignments to a carrier isoform](../protection_activation_recovery/assignment197.md) · [Paired review](2026-12-29.19.json)
+
+Keep the aggregate skipped pool open. Weaken attribution to one start pair and compare functional output against reserve at the same rate.
+
+### Cycle 198 · 2026-12-29 03:59:10 UTC
+
+[Recovery order can reverse across models and endpoints](../protection_activation_recovery/reversal198.md) · [Paired review](2026-12-29.20.json)
+
+Separate onset from sustained half-recovery. The ATP and conduction order reverses at the latter endpoint in a myelin model.
+
+### Cycle 199 · 2026-12-29 04:05:29 UTC
+
+[A lower starting signal changes the meaning of early recovery](../protection_activation_recovery/baseline199.md) · [Paired review](2026-12-29.21.json)
+
+Keep the Wwox delay. Separate synchrony and recruitment and require a common reference before inferring an energetic lead.
+
+### Cycle 200 · 2026-12-29 04:11:27 UTC
+
+[A transport phenotype in Kir4.1 deficiency does not transfer as a single Wwox signature](../protection_activation_recovery/glial200.md) · [Paired review](2026-12-29.22.json)
+
+Weaken the shared transporter rationale for creatine plus lactate. Distinguish reduced myelin amount from impaired delivery at the remaining surface.
+
+### Cycle 201 · 2026-12-29 04:20:20 UTC
+
+[Which cells account for substrate transfer signals?](../protection_activation_recovery/sources201.md) · [Paired review](2026-12-29.23.json)
+
+The strongest new lead is glial coupling in hippocampus. Two nuclear classifiers support lower astrocyte Gja1, while oligodendroglial Gjc2 depends on selection. Leave mechanistic and delivery positions in place.
+
+### Cycle 202 · 2026-12-29 04:25:12 UTC
+
+[Separate ketone rescue from glucose withdrawal and altered firing](../protection_activation_recovery/baseline202.md) · [Paired review](2026-12-29.24.json)
+
+The thalamic experiment does not identify a selective benefit of BHB. Retain the three paired positions and distinguish the C5 intervention from BHB.
+
+### Cycle 203 · 2026-12-29 04:30:41 UTC
+
+[A C5 relay can consume the cofactor it might restore](../protection_activation_recovery/donor203.md) · [Paired review](2026-12-29.25.json)
+
+Weaken the immediate donor rationale for triheptanoin with D-BHB. Preserve exploratory position for a delayed or direct route. A new Pcca to Pccb subunit question remains.
+
+### Cycle 204 · 2026-12-29 04:37:44 UTC
+
+[Separate a subunit ratio from reduced carboxylase activity](../protection_activation_recovery/subunits204.md) · [Paired review](2026-12-29.26.json)
+
+Pcca relative to Pccb remains lower across annotation choices. Higher relative Pccb accounts for much of the cortex contrast. Hold thiamine with biotin, retain the C7 qualification.
+
+### Cycle 205 · 2026-12-29 04:45:14 UTC
+
+[Test cell composition against bounded changes in tissue RNA](../protection_activation_recovery/mixture205.md) · [Paired review](2026-12-29.27.json)
+
+The fixed marker shifts do not account for the carboxylase result. Relaxing them permits the Pcca/Pccb changes. Keep the cofactor comparisons on hold.
+
+### Cycle 206 · 2026-12-29 04:51:18 UTC
+
+[Separate a cell-specific denominator change from a cofactor deficit](../protection_activation_recovery/cofactor206.md) · [Paired review](2026-12-29.28.json)
+
+The bulk ratio does not carry into all hippocampal nuclei. A smaller Pvalb ratio in later cortical mosaic cells is driven by higher Pccb. Compare directly with other inhibitory cells before assigning specificity.
+
+### Cycle 207 · 2026-12-29 05:00:56 UTC
+
+[A change of comparator changes the Pvalb population](../protection_activation_recovery/specificity207.md) · [Paired review](2026-12-29.29.json)
+
+Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel comparisons on hold.
+
+### Cycle 208 · 2026-12-29 05:05:08 UTC
+
+[Which GABA deficit closes?](../protection_activation_recovery/pool208.md) · [Paired review](2026-12-29.30.json)
+
+α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established.
+
+### Cycle 209 · 2026-12-29 05:10:07 UTC
+
+[Counting spikes twice and losing observability](../protection_activation_recovery/observability209.md) · [Paired review](2026-12-29.31.json)
+
+168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.
+
+### Cycle 210 · 2026-12-29 05:13:10 UTC
+
+[Faster spontaneous activity can coexist with weaker temporal coordination](../protection_activation_recovery/coordination210.md) · [Paired review](2026-12-29.32.json)
+
+Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.
+
+### Cycle 211 · 2026-12-29 05:17:08 UTC
+
+[Stable overall firing does not imply a repeatable response to higher activity](../protection_activation_recovery/stability211.md) · [Paired review](2026-12-29.33.json)
+
+Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.
+
+### Cycle 212 · 2026-12-29 05:21:13 UTC
+
+[Is there a narrow temporal signal after local rate control?](../protection_activation_recovery/precision212.md) · [Paired review](2026-12-29.34.json)
+
+The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone.
+
+### Cycle 213 · 2026-12-29 05:24:21 UTC
+
+[A better fraction can survive a held-out electrode despite lost output](../protection_activation_recovery/fraction213.md) · [Paired review](2026-12-29.35.json)
+
+A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output.
+
+### Cycle 214 · 2026-12-29 05:28:22 UTC
+
+[Which signal reaches the visual cortex?](../protection_activation_recovery/relay214.md) · [Paired review](2026-12-29.36.json)
+
+Require a measured retinal and optic input before interpreting visual cortical persistence. No ranking changes from ocular data.
+
+### Cycle 215 · 2026-12-29 05:32:41 UTC
+
+[Different glial junction partners in Wwox models](../protection_activation_recovery/junction215.md) · [Paired review](2026-12-29.37.json)
+
+The apparent threefold Cx43/Cx47 shift depends on lineage references. Lower Gja1/Gjb6 merits a separate repeated-tag check.
+
+### Cycle 216 · 2026-12-29 05:35:48 UTC
+
+[Which component drives the cross-region connexin ratio?](../protection_activation_recovery/tag216.md) · [Paired review](2026-12-29.38.json)
+
+Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 rise. No evidence yet for a channel-directed pair.
+
+### Cycle 217 · 2026-12-29 05:45:06 UTC
+
+[When one GABA transporter changes two feedback signals](../protection_activation_recovery/feedback217.md) · [Paired review](2026-12-29.39.json)
+
+Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test.
+
+### Cycle 218 · 2026-12-29 05:49:16 UTC
+
+[A common transporter ratio conceals three different numerators](../protection_activation_recovery/transport218.md) · [Paired review](2026-12-29.40.json)
+
+Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold.
+
+### Cycle 219 · 2026-12-29 05:52:55 UTC
+
+[Is GABA reserve preferentially altered in hippocampus?](../protection_activation_recovery/regional219.md) · [Paired review](2026-12-29.41.json)
+
+Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve.
+
+### Cycle 220 · 2026-12-29 05:57:16 UTC
+
+[GAD balance follows cell identity more strongly than the sampled light states](../protection_activation_recovery/identity220.md) · [Paired review](2026-12-29.42.json)
+
+Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed.
+
+### Cycle 221 · 2026-12-29 06:01:52 UTC
+
+[Two GABA ratios fit. The withheld cortical markers challenge the fit](../protection_activation_recovery/mixture221.md) · [Paired review](2026-12-29.43.json)
+
+The two-class model fits the selected GABA ratios and overstates the fall in markers. Adding VIP does not yield a simultaneous fit on the primary grid.
+
+### Cycle 222 · 2026-12-29 06:07:58 UTC
+
+[Which GABA contrast remains unexplained after allowing continuous mixtures?](../protection_activation_recovery/continuous222.md) · [Paired review](2026-12-29.44.json)
+
+Split the follow-up by model. The pooled reference points to a different residual in P17 versus P47T. Neither establishes the limiting pathway.
+
+### Cycle 223 · 2026-12-29 06:12:48 UTC
+
+[A fourth contribution removes the adult transport conflict in two cortical references](../protection_activation_recovery/expanded223.md) · [Paired review](2026-12-29.45.json)
+
+Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile fits P47T in both areas. The juvenile GAD contrast remains unexplained.
+
+### Cycle 224 · 2026-12-29 06:19:18 UTC
+
+[A five-gene sum passes a test that several components fail](../protection_activation_recovery/markers224.md) · [Paired review](2026-12-29.46.json)
+
+Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers.
+
+### Cycle 225 · 2026-12-29 06:26:05 UTC
+
+[Which cells supply the apparent Gpr6 signal?](../protection_activation_recovery/source225.md) · [Paired review](2026-12-29.47.json)
+
+The source of the Gpr6 change is unresolved. Retain the timing question.
+
+### Cycle 226 · 2026-12-29 06:29:48 UTC
+
+[PNPO abundance does not track the GAD65 contrast](../protection_activation_recovery/capacity226.md) · [Paired review](2026-12-29.48.json)
+
+Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate.
+
+### Cycle 227 · 2026-12-29 06:33:56 UTC
+
+[Control choice and anatomical reversal of the kinase contrast](../protection_activation_recovery/balance227.md) · [Paired review](2026-12-29.49.json)
+
+The lower cortical ratio fails to transfer. Investigate the exploratory hippocampal contrast.
+
+### Cycle 228 · 2026-12-29 06:38:43 UTC
+
+[Regional Pdxk to Pdxp contrast on the same mice](../protection_activation_recovery/contrast228.md) · [Paired review](2026-12-29.50.json)
+
+Keep a regional PDXK to PDXP question with modest specificity. No evidence of a shared GABA mechanism.
+
+### Cycle 229 · 2026-12-29 06:42:57 UTC
+
+[A cofactor ratio can rise even when active cofactor falls](../protection_activation_recovery/chem229.md) · [Paired review](2026-12-29.51.json)
+
+Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory function.
+
+### Cycle 230 · 2026-12-29 06:46:40 UTC
+
+[GABA disposal is a rival to precursor failure](../protection_activation_recovery/peer230.md) · [Paired review](2026-12-29.52.json)
+
+Keep GABA disposal separate from production. An elevated pool need not improve inhibition.
+
+### Cycle 231 · 2026-12-29 06:51:00 UTC
+
+[A shunt ratio separates cortical classes mainly through the comparator](../protection_activation_recovery/mito231.md) · [Paired review](2026-12-29.53.json)
+
+The subclass contrast warrants localization outside Pvalb. Withhold an inference of mitochondrial rescue.
+
+### Cycle 232 · 2026-12-29 06:55:22 UTC
+
+[Lamp5 comparison reveals a possible cost of restoring the shunt](../protection_activation_recovery/local232.md) · [Paired review](2026-12-29.54.json)
+
+The Lamp5 contrast strengthens as a localization question. Net enzyme activity and sign remain open.
+
+### Cycle 233 · 2026-12-29 06:59:24 UTC
+
+[Do the lysine branches support an unrecognized PLP sink?](../protection_activation_recovery/lys233.md) · [Paired review](2026-12-29.55.json)
+
+Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte and activation result.
+
+### Cycle 234 · 2026-12-29 07:06:06 UTC
+
+[Which aspect of activity recovers when astrocyte redox balance improves?](../protection_activation_recovery/activity234.md) · [Paired review](2026-12-29.56.json)
+
+Retain paired priority. Test whether redox recovery changes the fraction recruited independently of rate in active cells.
+
+### Cycle 235 · 2026-12-29 07:09:28 UTC
+
+[Can excess firing coexist with poor recruitment?](../protection_activation_recovery/silence235.md) · [Paired review](2026-12-29.57.json)
+
+Keep the activation hypothesis separate from excess firing. Report all candidates, responders and rate conditional on response.
+
+### Cycle 236 · 2026-12-29 07:13:17 UTC
+
+[Is the astrocyte ion signature shared across genetic epilepsies?](../protection_activation_recovery/transfer236.md) · [Paired review](2026-12-29.58.json)
+
+Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence.
+
+### Cycle 237 · 2026-12-29 07:16:51 UTC
+
+[A reproducible ratio can hide two different mechanisms](../protection_activation_recovery/balance237.md) · [Paired review](2026-12-29.59.json)
+
+Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex.
+
+### Cycle 238 · 2026-12-29 07:20:22 UTC
+
+[Is the astrocyte signal secondary to neuronal loss?](../protection_activation_recovery/cell238.md) · [Paired review](2026-12-29.60.json)
+
+Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles.
+
+### Cycle 239 · 2026-12-29 07:23:38 UTC
+
+[Can another perturbation reproduce the astrocyte pump contrast?](../protection_activation_recovery/pump239.md) · [Paired review](2026-12-29.61.json)
+
+Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test.
+
+### Cycle 240 · 2026-12-29 07:27:51 UTC
+
+[Which signal survives joint regional testing?](../protection_activation_recovery/shared240.md) · [Paired review](2026-12-29.62.json)
+
+Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.

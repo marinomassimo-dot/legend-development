@@ -1,0 +1,28 @@
+{
+  "id": "par-tc210",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "coordination210.md",
+  "line": 11,
+  "topics": [
+    "STTC",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-rt210",
+    "finding:par-wr210",
+    "finding:par-fl210"
+  ],
+  "context": "WWOX · cycle 210 · public research",
+  "endpoint": "Timing control",
+  "finding": "42/43 exceed the median after rotation within channels.",
+  "limits": "Shared slow modulation and common detection remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.32",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "04c505f8cc9eaab4c99f78db5845f2e10e50b50d",
+  "portfolio": "RP-082"
+}

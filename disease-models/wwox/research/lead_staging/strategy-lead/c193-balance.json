@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could a shifted Kv3 subtype balance change neuromodulatory sensitivity?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 193 · targeted results. PMID 10903572 and PMID 20705896.",
+ "causal_statement": "A fall in the Kv3.1b pool relative to Kv3.2 could leave a modulator response while altering susceptibility to kinase-dependent loss of reliable firing.",
+ "falsifier": "Matched perisomatic channel balance and unaltered kinase-sensitive current in identified Wwox interneurons would oppose this mechanism.",
+ "transfer_limit": "Mouse cortical RNA and unrelated receptor and channel comparisons. No assignment to the Baylor intervention.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/development193.md) · RP-082"
+ ]
+}

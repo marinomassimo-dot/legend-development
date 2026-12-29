@@ -1,0 +1,30 @@
+{
+  "id": "par-pr215",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "junction215.md",
+  "line": 24,
+  "topics": [
+    "KCNJ10",
+    "GJA1",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-rt215",
+    "finding:par-wa215",
+    "finding:par-pr201"
+  ],
+  "context": "WWOX · cycle 215 · public research",
+  "endpoint": "Priority",
+  "finding": "Potassium handling and substrate transfer might dissociate in repeated activation.",
+  "limits": "No WWOX combination result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.37",
+  "evidence_sets": [
+    "pmid-29490274",
+    "pmid-33472059"
+  ],
+  "show_limits": true,
+  "source_blob": "364f8ad1d5d0f42064f51cd132a9f71fbc852660",
+  "portfolio": "RP-077"
+}

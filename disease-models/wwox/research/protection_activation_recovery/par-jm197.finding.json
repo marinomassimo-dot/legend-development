@@ -1,0 +1,28 @@
+{
+  "id": "par-jm197",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "assignment197.md",
+  "line": 17,
+  "topics": [
+    "Slc25a25",
+    "Splicing",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-de196",
+    "finding:par-ce197"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Assignment",
+  "finding": "All 15 annotated junctions could identify complete aggregate inclusion in an ideal additive model.",
+  "limits": "Local junctions and starts alone cannot do this.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-081"
+}

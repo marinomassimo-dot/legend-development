@@ -1,0 +1,30 @@
+{
+  "id": "par-cx212",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "precision212.md",
+  "line": 20,
+  "topics": [
+    "GJD2",
+    "Cx36",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-cn212",
+    "finding:par-rp212",
+    "finding:par-kv212"
+  ],
+  "context": "WWOX · cycle 212 · public research",
+  "endpoint": "Cx36",
+  "finding": "Cortical fast-spiking synchrony can be observed without Cx36.",
+  "limits": "No proof of preserved synchrony or molecular identity from coincidence alone.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.34",
+  "evidence_sets": [
+    "pmid-26180200"
+  ],
+  "show_limits": true,
+  "source_blob": "f18bc7a8737227ee60becc26f176de106a18927b",
+  "portfolio": "RP-082",
+  "pmid": "26180200"
+}

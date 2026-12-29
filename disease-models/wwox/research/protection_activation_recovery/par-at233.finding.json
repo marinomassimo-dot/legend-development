@@ -1,0 +1,32 @@
+{
+  "id": "par-at233",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "lys233.md",
+  "line": 5,
+  "topics": [
+    "AASS",
+    "Astrocyte",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-ly233",
+    "finding:par-pr232",
+    "finding:par-ca233"
+  ],
+  "context": "WWOX · cycle 233 · public research",
+  "endpoint": "Anatomical challenge",
+  "finding": "The upstream to downstream contrast reverses in astrocyte-enriched profiles and other systems.",
+  "limits": "Sparse counts and unexpected glial Wwox signal warrant an attribution check.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.55",
+  "evidence_sets": [
+    "gse158684",
+    "gse215425",
+    "gse156243",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "fa0a815a1a4c2e8dd3660de0e0b0c9dd23db9e08",
+  "portfolio": "RP-081"
+}

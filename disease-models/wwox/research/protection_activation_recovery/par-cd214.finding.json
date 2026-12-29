@@ -1,0 +1,29 @@
+{
+  "id": "par-cd214",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay214.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "Vision",
+    "Retina"
+  ],
+  "related": [
+    "finding:par-mo213",
+    "finding:par-ai214"
+  ],
+  "context": "WWOX · cycle 214 · public research",
+  "endpoint": "Clinical denominators",
+  "finding": "At least five with limited eye contact must overlap the group without an abnormal measured fundus under either reported numerator.",
+  "limits": "Aggregate bounds only. No localization of function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.36",
+  "evidence_sets": [
+    "pmid-30356099"
+  ],
+  "show_limits": true,
+  "source_blob": "100a476c9958a5816d5a3a606fbc1662e5234e19",
+  "portfolio": "RP-081",
+  "pmid": "30356099"
+}

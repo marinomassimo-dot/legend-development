@@ -1,0 +1,28 @@
+{
+  "id": "par-ne208",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pool208.md",
+  "line": 18,
+  "topics": [
+    "PCCB",
+    "GABA",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-se208",
+    "finding:par-ww208"
+  ],
+  "context": "WWOX · cycle 208 · public research",
+  "endpoint": "Network",
+  "finding": "Mean relative firing rises and synchrony falls in both lines.",
+  "limits": "Later samples without a demonstrated network rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.30",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "5a63d71fee49b1b09c73c9fa362a520ef96e4602",
+  "portfolio": "RP-082"
+}

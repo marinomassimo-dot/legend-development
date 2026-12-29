@@ -1,0 +1,28 @@
+{
+  "id": "par-md206",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cofactor206.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "Development"
+  ],
+  "related": [
+    "finding:par-va205",
+    "finding:par-tc206"
+  ],
+  "context": "WWOX · cycle 206 · public research",
+  "endpoint": "Mosaic design",
+  "finding": "Later RNA from sparse perturbations provides a different question from early neuronal loss.",
+  "limits": "Assignment does not certify target loss or adequate sampling of glia.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.28",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "6863e0dd9a6a093ce9fcc3275d61c402eca6f92c",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

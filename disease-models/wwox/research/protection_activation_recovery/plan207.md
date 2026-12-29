@@ -1,0 +1,8 @@
+# Is the cortical Pvalb subunit contrast distinct?
+
+The prior cycle selected Pcca/Pccb in Pvalb cells from a larger set of features. This follow-up compares the same material. None of the analyses are independent replication. Prioritize a contrast of contrasts. An isolated within-PV difference is insufficient.
+
+1. Estimate how Pcca/Pccb differs in cortical Pvalb-labelled inhibitory cells and the disjoint set of remaining cortical GABAergic cells. Compare with cortical glutamatergic cells. Use exact source and batch support, plus within-type pooled depth quintiles for target and control overlap. Use non-target and safe-target references. Repeat with no depth strata, deciles, alternative source weighting and pooled counts. Distinguish shared mice from all available labels. Report leave-one-litter sensitivity.
+2. Check if within-class Pccb tracks the alpha partner, other biotin enzymes, mitochondrial or broad neuronal features. Preserve raw counts. Permute targeted versus control labels within matched groups as an exploratory reference only. Test if other control splits generate a similar ratio with the same target count. Do not treat individual cells as independent animals or editing as verified.
+3. Examine a separate measurement family for recruitment and release (Kcnc1/2, Pvalb, Syt2, Cplx1, Gad1, Gad2, Slc32a1). Look at both the numerator and the denominator. Do not select a combination from one coexpression direction.
+4. Distinguish channel-dependent excitability from a failure to deliver precisely timed inhibition despite arrival of a spike. Check exposure and counterexamples before changing the status of any research comparison.

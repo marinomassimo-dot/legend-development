@@ -1,0 +1,31 @@
+{
+  "id": "par-ci223",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "expanded223.md",
+  "line": 12,
+  "topics": [
+    "SLC6A1",
+    "GAD2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-ct223",
+    "finding:par-df222",
+    "finding:par-sr223"
+  ],
+  "context": "WWOX · cycle 223 · public research",
+  "endpoint": "Changed interpretation",
+  "finding": "Adult uptake attribution weakens while juvenile synthesis remains an unresolved contrast.",
+  "limits": "A weight is not a cell count. Feasible weights may be implausible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.45",
+  "evidence_sets": [
+    "gse115746",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6f3d6387837a0a8fd4623767691359e396c66d95",
+  "portfolio": "RP-082"
+}

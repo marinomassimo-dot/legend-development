@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could nutrient transfer fall through loss of myelin area while transporter density is preserved?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 200 · targeted results. PMID 38267524, GSE158681 and GSE158682.",
+ "causal_statement": "Reduced myelinated contact area may lower absolute metabolic transfer even with preserved or increased transporters per remaining surface.",
+ "falsifier": "Unchanged local transfer after matching demand and accounting for available membrane, or a clear density loss explaining the entire reduction, would weaken the area account.",
+ "transfer_limit": "Relative expression against myelin markers cannot give the direction of local protein density or transport.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/glial200.md) · RP-082"
+ ]
+}

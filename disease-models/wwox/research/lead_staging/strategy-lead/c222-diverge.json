@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Do juvenile and adult Wwox models retain different imbalances after mixture adjustment?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 222 · targeted results. GSE77243, GSE158682 and GSE215425.",
+ "causal_statement": "Synthesis balance could be more altered in P17 deletion while uptake relative to packaging could be more altered in P47T.",
+ "falsifier": "An independent age and source matched reference reproducing each ratio without a residual would undermine this interpretation.",
+ "transfer_limit": "Reference and genotype differ together. No causal age gradient has been estimated.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/continuous222.md) · RP-082"
+ ]
+}

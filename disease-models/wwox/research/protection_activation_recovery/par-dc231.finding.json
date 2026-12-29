@@ -1,0 +1,28 @@
+{
+  "id": "par-dc231",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "mito231.md",
+  "line": 9,
+  "topics": [
+    "Pvalb",
+    "ALDH5A1",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-sa231",
+    "finding:par-ti231"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Decomposition",
+  "finding": "Higher Aldh5a1 in non-PV targets explains much of the difference.",
+  "limits": "Non-PV is heterogeneous. No evidence of increased PV flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-jj192",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails192.md",
+  "line": 28,
+  "topics": [
+    "PV",
+    "SST",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-tl192",
+    "finding:par-cx192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Independent junctions",
+  "finding": "The relative support for two b-related junctions changes order across preparations.",
+  "limits": "External mice. No quantitative transfer to the P17 Wwox source.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "gse115746",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-082"
+}

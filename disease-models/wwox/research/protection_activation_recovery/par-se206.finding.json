@@ -1,0 +1,27 @@
+{
+  "id": "par-se206",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "cofactor206.md",
+  "line": 32,
+  "topics": [
+    "Firing",
+    "Survival"
+  ],
+  "related": [
+    "finding:par-fc206",
+    "finding:par-pr206"
+  ],
+  "context": "WWOX · cycle 206 · public research",
+  "endpoint": "Selection counterexample",
+  "finding": "The reported survival and firing proportions permit differential selection without any within-cell recovery.",
+  "limits": "Algebraic sensitivity under unverified common sampling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.28",
+  "evidence_sets": [
+    "pmid-27516453"
+  ],
+  "show_limits": true,
+  "source_blob": "6863e0dd9a6a093ce9fcc3275d61c402eca6f92c",
+  "portfolio": "RP-077"
+}

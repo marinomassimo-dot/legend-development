@@ -1,0 +1,7 @@
+family	group	Nfits	exact	minus_one	both	neither
+Sst	reads	270	213	62	5	0
+Sst	no_backstep	258	201	61	4	0
+Sst	backstep	12	12	1	1	0
+Pvalb	reads	289	58	232	1	0
+Pvalb	no_backstep	259	48	212	1	0
+Pvalb	backstep	30	10	20	0	0

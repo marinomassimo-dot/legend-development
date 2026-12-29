@@ -1,0 +1,27 @@
+{
+  "id": "par-mr211",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "stability211.md",
+  "line": 9,
+  "topics": [
+    "STTC",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-rs211",
+    "finding:par-rc211"
+  ],
+  "context": "WWOX · cycle 211 · public research",
+  "endpoint": "Marginal reference",
+  "finding": "Six stable directions compare with 6.17 expected from the observed marginal counts.",
+  "limits": "An assignment reference assumes unrestricted exchangeability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.33",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "320016ab1311750e8b155b22f3a89fd0d75ca8b7",
+  "portfolio": "RP-082"
+}

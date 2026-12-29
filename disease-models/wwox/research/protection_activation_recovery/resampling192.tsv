@@ -1,0 +1,3 @@
+case	comparator	valid	wwox_low	acan_low	sptb_low	both_low	geometric_low	any_pair_low
+0.0	1.0	20000.0	414.0	10300.0	1841.0	1003.0	4818.0	17092.0
+0.0	2.0	20000.0	379.0	9177.0	6881.0	3195.0	7608.0	16583.0

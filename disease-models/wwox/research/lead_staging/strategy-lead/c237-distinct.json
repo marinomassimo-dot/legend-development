@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can shared GSR to SLC1A2 shifts reflect different limiting functions?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 237 · targeted results. GSE158681, GSE158682, GSE156243, GSE215425 and PMID 27585449.",
+ "causal_statement": "Reduced clearance in early loss and glial redox adaptation in a missense cortex may create a similar bulk ratio.",
+ "falsifier": "Concordant cell-resolved uptake and recycling changes despite a contrasting bulk pattern would weaken this distinction.",
+ "transfer_limit": "Gene ratio selected after inspection. Age, region and cell composition differ.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/balance237.md) · RP-082"
+ ]
+}

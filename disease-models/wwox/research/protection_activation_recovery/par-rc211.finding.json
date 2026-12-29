@@ -1,0 +1,28 @@
+{
+  "id": "par-rc211",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "stability211.md",
+  "line": 11,
+  "topics": [
+    "STTC",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-rs211",
+    "finding:par-mr211",
+    "finding:par-dc211"
+  ],
+  "context": "WWOX · cycle 211 · public research",
+  "endpoint": "Rate conditioning",
+  "finding": "Count matching gives eight stable directions vs six expected. A weak component remains possible.",
+  "limits": "Event thinning alters timing as well as counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.33",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "320016ab1311750e8b155b22f3a89fd0d75ca8b7",
+  "portfolio": "RP-082"
+}

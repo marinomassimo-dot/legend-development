@@ -1,0 +1,29 @@
+{
+  "id": "par-ly233",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "lys233.md",
+  "line": 3,
+  "topics": [
+    "ALDH7A1",
+    "AASS",
+    "PIPOX"
+  ],
+  "related": [
+    "finding:par-th231",
+    "finding:par-at233"
+  ],
+  "context": "WWOX · cycle 233 · public research",
+  "endpoint": "Upstream test",
+  "finding": "Both upstream and downstream RNA decrease at P17. The relative shift fails single omissions.",
+  "limits": "Two regions in one study family and low Pipox abundance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.55",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "fa0a815a1a4c2e8dd3660de0e0b0c9dd23db9e08",
+  "portfolio": "RP-082"
+}

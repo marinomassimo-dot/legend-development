@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can the order of ATP and electrical recovery change within a single recovery episode?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 198 · targeted results. PMID 33196637 and PMID 28414271.",
+ "causal_statement": "Delayed onset of ATP recovery could coexist with ATP crossing a later threshold first when transmission recovery is disproportionately slow.",
+ "falsifier": "Persistence of the same order across onset, later thresholds and sustained work in matched fibers despite a measurable recovery delay would weaken the phase-specific claim.",
+ "transfer_limit": "Plp-null model. Different trace counts and a relative sensor cannot establish an axonal mechanism or WWOX transfer.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/reversal198.md) · RP-082"
+ ]
+}

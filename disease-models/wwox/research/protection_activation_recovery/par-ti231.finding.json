@@ -1,0 +1,31 @@
+{
+  "id": "par-ti231",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mito231.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "ALDH5A1",
+    "GABAB"
+  ],
+  "related": [
+    "finding:par-dc231",
+    "finding:par-fn230",
+    "finding:par-fu231"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Timing",
+  "finding": "Downstream loss can reduce slow cortical inhibition despite a preserved paired ratio.",
+  "limits": "Full loss and regional differences. Multiple candidate ligands.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "pmid-20570675",
+    "pmid-21526163"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-082",
+  "pmid": "20570675"
+}

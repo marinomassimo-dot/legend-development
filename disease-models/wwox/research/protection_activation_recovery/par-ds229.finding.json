@@ -1,0 +1,29 @@
+{
+  "id": "par-ds229",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "chem229.md",
+  "line": 5,
+  "topics": [
+    "PDXP",
+    "PLP",
+    "Replication"
+  ],
+  "related": [
+    "finding:par-re229",
+    "finding:par-nu229"
+  ],
+  "context": "WWOX · cycle 229 · public research",
+  "endpoint": "Unresolved discrepancy",
+  "finding": "KO source means fall by 7.55%. The stated one percent increase could not be reproduced.",
+  "limits": "Four preparations. No inference of significant decrease.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.51",
+  "evidence_sets": [
+    "pmid-38856179"
+  ],
+  "show_limits": true,
+  "source_blob": "e3c8a4b5892b606e05d7441d16c214ab220a2aa4",
+  "portfolio": "RP-082",
+  "pmid": "38856179"
+}

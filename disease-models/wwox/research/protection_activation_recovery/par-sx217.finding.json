@@ -1,0 +1,28 @@
+{
+  "id": "par-sx217",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "feedback217.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "GJA1",
+    "SLC6A11"
+  ],
+  "related": [
+    "finding:par-pp216",
+    "finding:par-pa217"
+  ],
+  "context": "WWOX · cycle 217 · public research",
+  "endpoint": "Selection",
+  "finding": "Forebrain tags were aggregated before comparison.",
+  "limits": "Peer selection was post hoc.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.39",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "c9988e3fd8d2fee34783c138b9aaac0a46abdc7d",
+  "portfolio": "RP-081"
+}

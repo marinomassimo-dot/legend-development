@@ -1,0 +1,31 @@
+{
+  "id": "par-ct223",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "expanded223.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "WWOX",
+    "SST"
+  ],
+  "related": [
+    "finding:par-at222",
+    "finding:par-rf223",
+    "finding:par-ci223"
+  ],
+  "context": "WWOX · cycle 223 · public research",
+  "endpoint": "Continuous recheck",
+  "finding": "Four-profile P47T fits exist under all twelve reference settings. Three classes fail and both models fail at P17.",
+  "limits": "Settings vary within one reference study. The same test samples recur.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.45",
+  "evidence_sets": [
+    "gse115746",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6f3d6387837a0a8fd4623767691359e396c66d95",
+  "portfolio": "RP-081"
+}

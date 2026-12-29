@@ -1,0 +1,29 @@
+{
+  "id": "par-ed235",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "silence235.md",
+  "line": 9,
+  "topics": [
+    "Organoid",
+    "Spikes",
+    "Sampling"
+  ],
+  "related": [
+    "finding:par-rs211",
+    "finding:par-ce235"
+  ],
+  "context": "WWOX · cycle 235 · public research",
+  "endpoint": "Empirical challenge",
+  "finding": "Sign reversals occur in 1/44 or 5/44 records at two different inclusion rules over 200 seconds.",
+  "limits": "Repurposed spontaneous electrodes and no WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.57",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "a1c6c08df5422aa99896bd4ee2b7a1fb19af8f78",
+  "portfolio": "RP-082",
+  "pmid": "43149623"
+}

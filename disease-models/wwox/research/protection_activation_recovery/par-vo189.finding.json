@@ -1,0 +1,30 @@
+{
+  "id": "par-vo189",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "motor189.md",
+  "line": 27,
+  "topics": [
+    "SST",
+    "Cacna1g",
+    "Rebound"
+  ],
+  "related": [
+    "finding:par-wi189",
+    "finding:par-fr189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Voltage",
+  "finding": "Voltage-dependent cortical bursts and thalamic suppression suggest separating state from reserve.",
+  "limits": "Cortical CaV3.1 necessity unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-15146046",
+    "pmid-15677322"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-082",
+  "pmid": "15146046"
+}

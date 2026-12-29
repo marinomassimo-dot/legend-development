@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can a glial handoff fail despite preserved substrate entry?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 201 · targeted results. GSE158684, PMID 23637189 and PMID 33472059.",
+ "causal_statement": "A structural or conductive failure at the astrocyte to oligodendrocyte interface could limit local fuel transfer during activity even with adequate upstream supply.",
+ "falsifier": "Preserved recipient transfer and functional recovery with comparable contact area and demand despite the RNA contrast weaken this route.",
+ "transfer_limit": "P17 nuclear labels and heterologous coupling studies cannot determine transfer in WWOX.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/sources201.md) · RP-082"
+ ]
+}

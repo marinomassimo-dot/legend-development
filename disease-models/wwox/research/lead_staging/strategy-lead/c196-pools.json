@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does loss of the estimated skipped Slc25a25 pool precede a change in nucleotide reserve?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 196 · targeted results. GSE158681, GSE158682, PMID 30080851.",
+ "causal_statement": "Reduced contribution of a cassette-negative carrier could alter recovery even if inclusion-positive abundance is stable.",
+ "falsifier": "Preserved skipped protein, or unchanged calcium-dependent reserve recovery with verified loss of that form, would weaken this mechanism.",
+ "transfer_limit": "Estimated path assignment depends on annotation. Mouse tissue gives no direction of human transport.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/carrier196.md) · RP-082"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-as204",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "subunits204.md",
+  "line": 35,
+  "topics": [
+    "Biotin",
+    "PCCA",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-an204",
+    "finding:par-pr204"
+  ],
+  "context": "WWOX · cycle 204 · public research",
+  "endpoint": "Assembly",
+  "finding": "Protein assembly and biotin responsiveness are separable in external cell models.",
+  "limits": "No direct WWOX activity estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.26",
+  "evidence_sets": [
+    "pmid-38204914",
+    "pmid-540014"
+  ],
+  "show_limits": true,
+  "source_blob": "1cffa19c1ab2239c89884f11a4017f7ee844eb33",
+  "portfolio": "RP-082",
+  "pmid": "38204914"
+}

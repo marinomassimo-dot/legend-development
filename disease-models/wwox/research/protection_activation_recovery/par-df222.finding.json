@@ -1,0 +1,31 @@
+{
+  "id": "par-df222",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "continuous222.md",
+  "line": 7,
+  "topics": [
+    "GAD2",
+    "SLC6A1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-at222",
+    "finding:par-mp222",
+    "finding:par-ac219"
+  ],
+  "context": "WWOX · cycle 222 · public research",
+  "endpoint": "Different conflicts",
+  "finding": "With at least 5% per class and full data, relaxing synthesis alone suffices at P17. Transport alone suffices in P47T.",
+  "limits": "Removing libraries weakens the P17 attribution. The models differ by more than age.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.44",
+  "evidence_sets": [
+    "gse77243",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "3d69f088680b66c974015d107af323bbcc5c1a96",
+  "portfolio": "RP-082"
+}

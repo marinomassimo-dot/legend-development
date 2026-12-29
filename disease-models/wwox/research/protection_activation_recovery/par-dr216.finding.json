@@ -1,0 +1,28 @@
+{
+  "id": "par-dr216",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tag216.md",
+  "line": 7,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-tg216",
+    "finding:par-nm216"
+  ],
+  "context": "WWOX · cycle 216 · public research",
+  "endpoint": "Direct region contrast",
+  "finding": "Cerebellum relative to forebrain gives 1.090 in seven shared tags.",
+  "limits": "The sample supports only 18 sex-matched assignments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.38",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a73fbedb2bd30655064fac84aa45d3e50ffe9f7b",
+  "portfolio": "RP-081"
+}

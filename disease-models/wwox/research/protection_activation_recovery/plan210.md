@@ -1,0 +1,6 @@
+# Is more spontaneous firing accompanied by more coordination?
+Public spike data of Itatani and Zavaglia, Zenodo 22755004. No WWOX labels and no compound in this contrast. Only the dataset description, archive size and first file names were checked before this note.
+1. Use the first 600 seconds for common coverage if possible. Define a pair eligible when each channel contributes at least 60 spikes in 600 seconds. Report coverage before selecting any channel and sensitivity at 6 and 300 spikes. Avoid weighting organoids by how many pairs pass.
+2. Contrast higher versus lower spontaneous rate across units with the slope inside units. For the latter compare higher with lower total spike count in two fixed 300 second halves with the same channels when eligible. Preserve ties. Report the proportion of units with discordant change, clustered by chip if available.
+3. Primary coordination estimate median across eligible pairs of STTC at 10 ms. Assess 2, 5 and 50 ms sensitivity. Compare with rate dependence of raw co-occurrence and time-shifted or jitter controls. Identify common-mode spike detection as a rival before inferring communication.
+4. Distinguish spontaneous coactivity and response to demand. Check applicability to WWOX and metabolic pairs. Keep dependent outcomes separate from new tests. More spontaneous synchrony need not be desirable.

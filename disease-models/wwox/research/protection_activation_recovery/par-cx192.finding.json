@@ -1,0 +1,28 @@
+{
+  "id": "par-cx192",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails192.md",
+  "line": 24,
+  "topics": [
+    "PVALB",
+    "KCNC1",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-rg192",
+    "finding:par-md192"
+  ],
+  "context": "WWOX · cycle 192 · public research",
+  "endpoint": "Cortex",
+  "finding": "No arithmetic single-omission fit in 21 combinations of library and normalizer.",
+  "limits": "Only one restricted model fails. Multi-source changes remain viable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.14",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "320d85596490a4f8dddb953924af3e7b0a6941fe",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-od197",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "assignment197.md",
+  "line": 29,
+  "topics": [
+    "ATP",
+    "Conduction",
+    "MCT2",
+    "Myelin"
+  ],
+  "related": [
+    "finding:par-mt196",
+    "finding:par-re197"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Opposite dissociations",
+  "finding": "ATP loss and conduction loss can diverge under transport blockade or abnormal myelin.",
+  "limits": "Lack of statistical separation is inconclusive. Neither experiment measures native PV matrix ATP.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "pmid-28414271",
+    "pmid-33196637"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-077",
+  "pmid": "28414271"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-de195",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "classes195.md",
+  "line": 39,
+  "topics": [
+    "Calcium",
+    "ATP",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-tr195",
+    "finding:par-pmshift"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Local demand",
+  "finding": "Matrix recovery and cytosolic ATP availability at calcium pumps could diverge.",
+  "limits": "External Purkinje experiment, no Wwox drug result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-20510449"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-077",
+  "pmid": "20510449"
+}

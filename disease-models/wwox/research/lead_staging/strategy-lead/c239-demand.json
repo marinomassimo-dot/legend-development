@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could first-pulse and cumulative transporter deficits coexist?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 239 · targeted results. PMID 27354390, PMID 24901986 and PMID 42039528.",
+ "causal_statement": "Reduced surface abundance may lower initial clearance while sodium burden further slows a later response.",
+ "falsifier": "Preserved gradients and constant relative delay under matched demand would weaken the extra load component.",
+ "transfer_limit": "Another ATP1A2 genotype supplies the precedent. No adequate glial mosaic comparison.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/pump239.md) · RP-082"
+ ]
+}

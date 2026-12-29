@@ -1,0 +1,29 @@
+{
+  "id": "par-me195",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "classes195.md",
+  "line": 25,
+  "topics": [
+    "NPTN",
+    "Composition",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-la195",
+    "finding:par-ca195"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Mixture envelope",
+  "finding": "An Nptn-only mixture using the two P14 neuronal values would require a 27.35 point source redistribution.",
+  "limits": "Gene contribution weights only. Gabrg2 control falls outside the corresponding range.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-38594596",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-rl219",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "regional219.md",
+  "line": 11,
+  "topics": [
+    "GAD2",
+    "GAD1",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-sy219",
+    "finding:par-pc219"
+  ],
+  "context": "WWOX · cycle 219 · public research",
+  "endpoint": "Release under load",
+  "finding": "The requirement for GAD65 in sustained inhibition varies by preparation.",
+  "limits": "The engineered human comparison does not approximate all native demands.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.41",
+  "evidence_sets": [
+    "pmid-12097476",
+    "pmid-10536022",
+    "pmid-41249058"
+  ],
+  "show_limits": true,
+  "source_blob": "a24fe213e7591bfa6c7a1d6fe02e3d2060905c71",
+  "portfolio": "RP-082",
+  "pmid": "12097476"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-cr215",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "junction215.md",
+  "line": 3,
+  "topics": [
+    "GJA1",
+    "GJC2",
+    "Myelin"
+  ],
+  "related": [
+    "finding:par-ke201",
+    "finding:par-da214",
+    "finding:par-re215"
+  ],
+  "context": "WWOX · cycle 215 · public research",
+  "endpoint": "Cross-model contrast",
+  "finding": "A roughly threefold bulk Gja1/Gjc2 change approaches one in two hippocampal analyses after lineage-associated reference adjustment.",
+  "limits": "A marker panel cannot correct for cell counts or establish pairing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.37",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "364f8ad1d5d0f42064f51cd132a9f71fbc852660",
+  "portfolio": "RP-081"
+}

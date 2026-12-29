@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could membrane delivery of long Kv3.1 matter more than total Ank1?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 191 · targeted results. PMID 34180393 and PMID 42039528.",
+ "causal_statement": "A compartment-specific change in channel anchoring could compromise late output without a decrease in PV gene-level RNA.",
+ "falsifier": "Preserved perisomatic AnkR, surface Kv3.1b and axonal output in independently identified Wwox PV cells would weaken the localization explanation.",
+ "transfer_limit": "External ankyrin perturbation. Public Wwox samples lack direct channel localization.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/scaffold191.md) · RP-082"
+ ]
+}

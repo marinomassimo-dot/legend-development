@@ -1,0 +1,31 @@
+{
+  "id": "par-ge230",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "peer230.md",
+  "line": 5,
+  "topics": [
+    "ABAT",
+    "GAD2",
+    "Specificity"
+  ],
+  "related": [
+    "finding:par-ga230",
+    "finding:par-re230"
+  ],
+  "context": "WWOX · cycle 230 · public research",
+  "endpoint": "Counterfactual genes",
+  "finding": "9740 of 12131 symbols reproduce four downward signs against Gad2. Only 304 reach the observed magnitudes.",
+  "limits": "Reused threshold. Correlated transcripts and uncertain orthology.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.52",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "23350cdaf09de645ad2c8dda7a9f6a3da08764b9",
+  "portfolio": "RP-081"
+}

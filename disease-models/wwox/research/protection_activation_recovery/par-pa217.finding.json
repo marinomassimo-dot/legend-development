@@ -1,0 +1,29 @@
+{
+  "id": "par-pa217",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "feedback217.md",
+  "line": 5,
+  "topics": [
+    "SLC6A11",
+    "GJA1",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-sx217",
+    "finding:par-dp217",
+    "finding:par-tg216"
+  ],
+  "context": "WWOX · cycle 217 · public research",
+  "endpoint": "Parallel changes",
+  "finding": "GAT3/Cx43 is 0.993 of control in P47T forebrain and 1.369 in cerebellum.",
+  "limits": "Relative RNA shifts cannot establish equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.39",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "c9988e3fd8d2fee34783c138b9aaac0a46abdc7d",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-ia191",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "scaffold191.md",
+  "line": 15,
+  "topics": [
+    "Drive",
+    "PV",
+    "SST"
+  ],
+  "related": [
+    "finding:par-pl191",
+    "finding:par-rt191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Input alignment",
+  "finding": "At four times detected threshold, two of 20 in each group lacked late events by both criteria.",
+  "limits": "Response burdens are not matched by normalizing the current.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-082"
+}

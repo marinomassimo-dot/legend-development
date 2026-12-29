@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does the regional signal reflect altered coagonist-dependent plasticity?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 228 · targeted results. PMID 42039528, PMID 33158959 and PMID 9892700.",
+ "causal_statement": "Lower cofactor-dependent D-serine production could impair excitatory plasticity without a primary GABA deficit.",
+ "falsifier": "Preserved coagonist production and plasticity at comparable recruitment despite low available PLP argue against this route.",
+ "transfer_limit": "Exploratory regional RNA and a different genetic model of serine racemase loss.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/contrast228.md) · RP-082"
+ ]
+}

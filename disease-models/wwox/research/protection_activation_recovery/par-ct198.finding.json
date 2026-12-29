@@ -1,0 +1,30 @@
+{
+  "id": "par-ct198",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reversal198.md",
+  "line": 25,
+  "topics": [
+    "ATP",
+    "Conduction",
+    "Myelin"
+  ],
+  "related": [
+    "finding:par-br198",
+    "finding:par-sg198",
+    "finding:par-wh198"
+  ],
+  "context": "WWOX · cycle 198 · public research",
+  "endpoint": "Crossing order",
+  "finding": "Sustained half-baseline ATP minus CAP time is +3.79 min in control and minus 2.13 in Plp-null.",
+  "limits": "Mean curves, different group sizes and no within-fiber inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.20",
+  "evidence_sets": [
+    "pmid-33196637"
+  ],
+  "show_limits": true,
+  "source_blob": "d6a487a674d21ab0580710bb923db94898777045",
+  "portfolio": "RP-077",
+  "pmid": "33196637"
+}

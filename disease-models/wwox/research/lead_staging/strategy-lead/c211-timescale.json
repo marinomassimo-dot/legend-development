@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is a stable timing component concealed by fluctuations in shared burst rate?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 211 · targeted results. PMID 43149623 and PMID 25339742.",
+ "causal_statement": "The broad population envelope could account for apparent repeatable precision at high firing.",
+ "falsifier": "Short-lag coincidence that survives local count-preserving timing controls would weaken an envelope-only explanation.",
+ "transfer_limit": "Spontaneous activity in non-WWOX organoids, without evoked input.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/stability211.md) · RP-082"
+ ]
+}

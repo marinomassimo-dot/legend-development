@@ -1,0 +1,30 @@
+{
+  "id": "par-app224",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "markers224.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Lamp5",
+    "Gpr6"
+  ],
+  "related": [
+    "finding:par-sc224",
+    "finding:par-fl224",
+    "finding:par-ci223"
+  ],
+  "context": "WWOX · cycle 224 · public research",
+  "endpoint": "Apparent confirmation",
+  "finding": "Both summed marker folds are compatible with individual four-class fits.",
+  "limits": "A new set of weights can be chosen for each marker sum.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.46",
+  "evidence_sets": [
+    "gse115746",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "436801709ddfb0fae4d87621e389f9b59fd62957",
+  "portfolio": "RP-081"
+}

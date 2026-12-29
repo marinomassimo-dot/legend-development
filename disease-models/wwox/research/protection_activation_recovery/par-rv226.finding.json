@@ -1,0 +1,31 @@
+{
+  "id": "par-rv226",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "capacity226.md",
+  "line": 7,
+  "topics": [
+    "PDXK",
+    "PDXP",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-pn226",
+    "finding:par-or226",
+    "finding:par-ca226"
+  ],
+  "context": "WWOX · cycle 226 · public research",
+  "endpoint": "Rival",
+  "finding": "The kinase to phosphatase contrast may have a cortical cell source.",
+  "limits": "Dissimilar expression across reference cells can mimic a functional deficit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.48",
+  "evidence_sets": [
+    "gse158682",
+    "gse52564",
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "7b4134e17573f5bae7a6af292dc2d6a3c92bec74",
+  "portfolio": "RP-081"
+}

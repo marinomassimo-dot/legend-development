@@ -1,0 +1,29 @@
+{
+  "id": "par-ct203",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "donor203.md",
+  "line": 43,
+  "topics": [
+    "Triheptanoin",
+    "SLC2A1"
+  ],
+  "related": [
+    "finding:par-de203",
+    "finding:par-id202"
+  ],
+  "context": "WWOX · cycle 203 · public research",
+  "endpoint": "Contrary endpoints",
+  "finding": "Two controlled studies do not establish benefit on seizures or disabling movement events in glucose transporter deficiency.",
+  "limits": "Neither trial studied the pair or WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.25",
+  "evidence_sets": [
+    "pmid-35441706",
+    "pmid-38725190"
+  ],
+  "show_limits": true,
+  "source_blob": "58f123a66e1b7c05949b78c473cbb43eefb995a2",
+  "portfolio": "RP-082",
+  "pmid": "35441706"
+}

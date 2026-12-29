@@ -1,0 +1,31 @@
+{
+  "id": "par-ke201",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sources201.md",
+  "line": 25,
+  "topics": [
+    "KCNJ10",
+    "GJA1",
+    "GJC2"
+  ],
+  "related": [
+    "finding:par-nu201",
+    "finding:par-pe201",
+    "finding:par-ga201"
+  ],
+  "context": "WWOX · cycle 201 · public research",
+  "endpoint": "Glial state",
+  "finding": "Astrocyte Gja1 remains lower across classifications in P17 hippocampal nuclei. Oligodendroglial Gjc2 contrasts are sensitive to selection and weighting.",
+  "limits": "Few Gjc2 counts on common support. Related tissue and nuclei cannot count twice.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.23",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "d3d52f80b9f69f4aa099f96019894863a66237c4",
+  "portfolio": "RP-081"
+}

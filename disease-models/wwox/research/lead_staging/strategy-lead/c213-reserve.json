@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can intact late absolute output be distinguished from deletion of off-time events?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 213 · targeted results. PMID 43149623 and PMID 34539351.",
+ "causal_statement": "A treatment might improve a normalized timing measure across multiple electrodes solely by removing activity.",
+ "falsifier": "More absolute timely responses per command without a larger pathological burden would challenge deletion alone.",
+ "transfer_limit": "The constructed selector is illustrative. The recording set is spontaneous and lacks WWOX labels.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/fraction213.md) · RP-082"
+ ]
+}

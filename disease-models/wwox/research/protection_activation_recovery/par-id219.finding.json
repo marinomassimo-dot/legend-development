@@ -1,0 +1,30 @@
+{
+  "id": "par-id219",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "regional219.md",
+  "line": 13,
+  "topics": [
+    "GAD1",
+    "Dentate",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-rl219",
+    "finding:par-sy219"
+  ],
+  "context": "WWOX · cycle 219 · public research",
+  "endpoint": "Identity rival",
+  "finding": "GAD67-positive cells can have glutamatergic output.",
+  "limits": "Dentate observations cannot explain the cortical direction alone.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.41",
+  "evidence_sets": [
+    "pmid-11008167",
+    "pmid-22915124"
+  ],
+  "show_limits": true,
+  "source_blob": "a24fe213e7591bfa6c7a1d6fe02e3d2060905c71",
+  "portfolio": "RP-081",
+  "pmid": "11008167"
+}

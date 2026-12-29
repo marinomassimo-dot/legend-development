@@ -1,0 +1,29 @@
+{
+  "id": "par-ex225",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "source225.md",
+  "line": 13,
+  "topics": [
+    "GPR6",
+    "Exposure",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-mo225",
+    "finding:par-cp224"
+  ],
+  "context": "WWOX · cycle 225 · public research",
+  "endpoint": "Exposure",
+  "finding": "Animal receptor occupancy cannot determine a beneficial direction for WWOX.",
+  "limits": "No demonstrated paediatric cortical target response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.47",
+  "evidence_sets": [
+    "pmid-33795395"
+  ],
+  "show_limits": true,
+  "source_blob": "02e6a036d06dbe3f9775f4c273e28a9ef269c22b",
+  "portfolio": "RP-082",
+  "pmid": "33795395"
+}

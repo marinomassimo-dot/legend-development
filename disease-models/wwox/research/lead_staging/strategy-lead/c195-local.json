@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could apparent mitochondrial protection coexist with poorer local calcium clearance?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 195 · targeted results. PMID 30080851 and PMID 20510449.",
+ "causal_statement": "A change in calcium-sensitive ATP exchange could preserve matrix ATP while local cytosolic supply lags during repeated input.",
+ "falsifier": "Synchronous recovery of matrix and local ATP at matched demand, without residual local calcium or response delay, would weaken this dissociation.",
+ "transfer_limit": "No established neuronal flux direction or assignment of the splice event to the affected compartment.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/classes195.md) · RP-082"
+ ]
+}

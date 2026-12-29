@@ -1,0 +1,29 @@
+{
+  "id": "par-tp238",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cell238.md",
+  "line": 9,
+  "topics": [
+    "ATP1A2",
+    "SLC1A2",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-dc237",
+    "finding:par-ex238",
+    "finding:par-mp234"
+  ],
+  "context": "WWOX · cycle 238 · public research",
+  "endpoint": "A more stable contrast",
+  "finding": "Astrocyte-enriched Slc1a2 relative to Atp1a2 is nearly doubled through alternative gates.",
+  "limits": "Low Gsr count, no measurement of pump function or surface location.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.60",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1f9f14d4d45b987b5ff13800fffbce27261ada4f",
+  "portfolio": "RP-082"
+}

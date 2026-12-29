@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does a non-PV population account for the downstream shunt signal?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 231 · targeted results. PMID 42039528 and PMID 20570675.",
+ "causal_statement": "Higher Aldh5a1 may localize to a subset of non-Pvalb isocortical targets.",
+ "falsifier": "Disappearance after shared-animal and subtype restriction challenges a specific downstream adaptation.",
+ "transfer_limit": "Exploratory pooled nuclear RNA. No evidence of increased enzyme turnover.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/mito231.md) · RP-082"
+ ]
+}

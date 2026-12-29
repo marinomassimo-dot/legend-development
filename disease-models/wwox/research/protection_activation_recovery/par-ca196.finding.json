@@ -1,0 +1,30 @@
+{
+  "id": "par-ca196",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carrier196.md",
+  "line": 21,
+  "topics": [
+    "Slc25a23",
+    "Slc25a25",
+    "Slc25a12",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-po196",
+    "finding:par-mt196"
+  ],
+  "context": "WWOX · cycle 196 · public research",
+  "endpoint": "Carrier specificity",
+  "finding": "After marker scaling the change is not common to all three carriers.",
+  "limits": "No cell-specific protein or transport activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.18",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9d2b051066e4ca6ce72995640eda4820071d80c1",
+  "portfolio": "RP-077"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-wh240",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "shared240.md",
+  "line": 9,
+  "topics": [
+    "GJB6",
+    "SLC1A2",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-co240",
+    "finding:par-dc237",
+    "finding:par-ac240"
+  ],
+  "context": "WWOX · cycle 240 · public research",
+  "endpoint": "Component attribution",
+  "finding": "Component associations change when different glial references are used.",
+  "limits": "A common cell state could generate this pattern without a causal bridge.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.62",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "8bb68619038fa1b034f7ebb370fa28444199af72",
+  "portfolio": "RP-081"
+}

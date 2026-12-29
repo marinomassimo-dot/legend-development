@@ -1,0 +1,28 @@
+{
+  "id": "par-ca202",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline202.md",
+  "line": 11,
+  "topics": [
+    "Ketones",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-bc202",
+    "finding:par-gt202"
+  ],
+  "context": "WWOX · cycle 202 · public research",
+  "endpoint": "Chart audit",
+  "finding": "The G1D frequency mean at minute 30 is visually about 155% of baseline. A reported 16% increase is outside the coordinate sensitivity range.",
+  "limits": "Manual plot readings. Workbook unavailable. No unit-level inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.24",
+  "evidence_sets": [
+    "pmid-36197967"
+  ],
+  "show_limits": true,
+  "source_blob": "265d2843174ef48da18505974d9bc0f28522b95f",
+  "portfolio": "RP-082",
+  "pmid": "36197967"
+}

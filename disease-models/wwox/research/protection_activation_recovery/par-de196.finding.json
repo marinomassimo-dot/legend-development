@@ -1,0 +1,29 @@
+{
+  "id": "par-de196",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carrier196.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "Slc25a25",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-pa196",
+    "finding:par-po196"
+  ],
+  "context": "WWOX · cycle 196 · public research",
+  "endpoint": "Partition",
+  "finding": "Within-start changes account for 24.73 of 28.90 points in cortex.",
+  "limits": "Short-read assignments do not phase ends and cassette directly.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.18",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9d2b051066e4ca6ce72995640eda4820071d80c1",
+  "portfolio": "RP-081"
+}

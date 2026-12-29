@@ -1,0 +1,27 @@
+{
+  "id": "par-ac213",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "fraction213.md",
+  "line": 7,
+  "topics": [
+    "Firing",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-of213",
+    "finding:par-rp212"
+  ],
+  "context": "WWOX · cycle 213 · public research",
+  "endpoint": "Alternative controls",
+  "finding": "Shifting the selector in time leaves only 12/42 recordings with an improved fraction.",
+  "limits": "One control shift, shared observations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.35",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "e7713948bb1cea5df3bbd776c52ae9bf2f1d6bc8",
+  "portfolio": "RP-082"
+}

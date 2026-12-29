@@ -1,0 +1,29 @@
+{
+  "id": "par-jn194",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 19,
+  "topics": [
+    "Alignment",
+    "Splicing",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-so194",
+    "finding:par-ci194"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Junction balance",
+  "finding": "With comparable support on both inclusion edges, 133 genes retain +1.61 points.",
+  "limits": "Coverage imbalance and alternative coding paths remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "pmid-29875359",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-082"
+}

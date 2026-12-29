@@ -1,0 +1,28 @@
+{
+  "id": "par-al203",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "donor203.md",
+  "line": 17,
+  "topics": [
+    "Ketones",
+    "Succinyl-CoA",
+    "Glial coupling"
+  ],
+  "related": [
+    "finding:par-fp203",
+    "finding:par-dr201"
+  ],
+  "context": "WWOX · cycle 203 · public research",
+  "endpoint": "Alternative mechanism",
+  "finding": "Succinate remains in the cycle. No instantaneous net donation need not preclude later carbon or energy benefits.",
+  "limits": "No measured rate or evidence of combination efficacy in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.25",
+  "evidence_sets": [
+    "pmid-19666922"
+  ],
+  "show_limits": true,
+  "source_blob": "58f123a66e1b7c05949b78c473cbb43eefb995a2",
+  "portfolio": "RP-077"
+}

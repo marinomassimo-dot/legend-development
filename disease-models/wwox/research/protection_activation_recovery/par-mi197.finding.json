@@ -1,0 +1,30 @@
+{
+  "id": "par-mi197",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "assignment197.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "Slc25a25",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-pv197",
+    "finding:par-po196",
+    "finding:par-ag197"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Mixture stress test",
+  "finding": "More RNA contribution from the high-inclusion class would be required on either fixed interpolation.",
+  "limits": "No cell count estimates. Area, stage, enrichment and quantification differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "gse158682",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-wa215",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "junction215.md",
+  "line": 18,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-re215",
+    "finding:par-ph215",
+    "finding:par-ke201"
+  ],
+  "context": "WWOX · cycle 215 · public research",
+  "endpoint": "Within astrocyte-associated RNA",
+  "finding": "P47T Gja1/Gjb6 is lower in all four regions. The cerebellum differs in which side predominates.",
+  "limits": "Repeated tags, small groups and a global deletion counterexample.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.37",
+  "evidence_sets": [
+    "gse215425",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "364f8ad1d5d0f42064f51cd132a9f71fbc852660",
+  "portfolio": "RP-081"
+}

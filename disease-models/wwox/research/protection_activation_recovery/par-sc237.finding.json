@@ -1,0 +1,31 @@
+{
+  "id": "par-sc237",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "balance237.md",
+  "line": 7,
+  "topics": [
+    "GSR",
+    "SLC1A2",
+    "SLC1A3"
+  ],
+  "related": [
+    "finding:par-dc237",
+    "finding:par-fc237"
+  ],
+  "context": "WWOX · cycle 237 · public research",
+  "endpoint": "Specificity test",
+  "finding": "Only six of 12130 genes fall at least as much as SLC1A2 relative to GSR in every check.",
+  "limits": "Post hoc screen, not inference. Alternative transporter attenuates contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.59",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "3ab346c26c7b62924465ae0bc75bd3c81303a341",
+  "portfolio": "RP-082"
+}

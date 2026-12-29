@@ -1,0 +1,30 @@
+{
+  "id": "par-ga201",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sources201.md",
+  "line": 29,
+  "topics": [
+    "GJA1",
+    "GJC2",
+    "Glial coupling"
+  ],
+  "related": [
+    "finding:par-ke201",
+    "finding:par-dr201"
+  ],
+  "context": "WWOX · cycle 201 · public research",
+  "endpoint": "Separate functions",
+  "finding": "Glial coupling can matter to an evoked response in an external thalamic model. Cx43 can also stabilize Cx47 independently of channel conduction.",
+  "limits": "Dependence in deprivation does not identify a WWOX mediator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.23",
+  "evidence_sets": [
+    "pmid-23637189",
+    "pmid-33472059"
+  ],
+  "show_limits": true,
+  "source_blob": "d3d52f80b9f69f4aa099f96019894863a66237c4",
+  "portfolio": "RP-077",
+  "pmid": "23637189"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-fe189",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "motor189.md",
+  "line": 15,
+  "topics": [
+    "Adaptation",
+    "SST",
+    "PV"
+  ],
+  "related": [
+    "finding:par-ep188",
+    "finding:par-au189"
+  ],
+  "context": "WWOX · cycle 189 · public research",
+  "endpoint": "Feature definitions",
+  "finding": "ISI and half-count measures have opposite orientation and use different sweeps.",
+  "limits": "Cell features cannot by themselves resolve a missing event.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "1b2de53ad70c73d4e6111ed3179145dd038cc49b",
+  "portfolio": "RP-082"
+}

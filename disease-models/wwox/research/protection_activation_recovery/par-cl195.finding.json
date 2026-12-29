@@ -1,0 +1,30 @@
+{
+  "id": "par-cl195",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "classes195.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "Splicing",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-co195",
+    "finding:par-la195"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Class comparison",
+  "finding": "At ten points, 22/29 align to earlier excitatory profiles and 5/8 to earlier inhibitory profiles in cortex.",
+  "limits": "Different events and sample coverage. No class interaction test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-38594596",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-081"
+}

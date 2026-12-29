@@ -1,0 +1,31 @@
+{
+  "id": "par-gt236",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer236.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-rg236",
+    "finding:par-ts235",
+    "finding:par-gs236"
+  ],
+  "context": "WWOX · cycle 236 · public research",
+  "endpoint": "Alternative route",
+  "finding": "Glial synthesis can support neuronal survival while medium chemistry can reverse NAC effects.",
+  "limits": "External cultures and no paired test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.58",
+  "evidence_sets": [
+    "pmid-12716947",
+    "pmid-20838280"
+  ],
+  "show_limits": true,
+  "source_blob": "f63ce07bc9274b7559bebd37f01bdd52747f4c94",
+  "portfolio": "RP-082",
+  "pmid": "12716947"
+}

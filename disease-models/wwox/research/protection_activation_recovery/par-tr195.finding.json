@@ -1,0 +1,31 @@
+{
+  "id": "par-tr195",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "classes195.md",
+  "line": 37,
+  "topics": [
+    "SLC25A25",
+    "SLC25A23",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-mi195",
+    "finding:par-de195"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Transport direction",
+  "finding": "Calcium-sensitive SLC25A25 exchange does not fix the sign of neuronal ATP movement. Direct neuronal evidence concerns Slc25a23.",
+  "limits": "Different paralogs and model systems.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-30080851",
+    "pmid-2111317",
+    "pmid-25716855"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-077",
+  "pmid": "30080851"
+}

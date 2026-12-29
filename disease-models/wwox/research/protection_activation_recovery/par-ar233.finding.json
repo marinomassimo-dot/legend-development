@@ -1,0 +1,29 @@
+{
+  "id": "par-ar233",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "lys233.md",
+  "line": 11,
+  "topics": [
+    "ALDH7A1",
+    "Sulforaphane",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-at233",
+    "finding:par-de232"
+  ],
+  "context": "WWOX · cycle 233 · public research",
+  "endpoint": "Strategic alternative",
+  "finding": "Astrocyte redox control of activity could diverge from seizure control.",
+  "limits": "A different genetic model and no test of NAC increment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.55",
+  "evidence_sets": [
+    "pmid-42525741"
+  ],
+  "show_limits": true,
+  "source_blob": "fa0a815a1a4c2e8dd3660de0e0b0c9dd23db9e08",
+  "portfolio": "RP-082",
+  "pmid": "42525741"
+}

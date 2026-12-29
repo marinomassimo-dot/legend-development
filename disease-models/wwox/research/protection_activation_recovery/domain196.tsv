@@ -1,0 +1,24 @@
+entry	feature	start	end	description	delta_length	altered_segment_sha256	evidence
+A2ASZ8	Domain	47	80	EF-hand 1	NA	NA	ECO:0000255
+A2ASZ8	Domain	78	113	EF-hand 2	NA	NA	ECO:0000255
+A2ASZ8	Domain	114	149	EF-hand 3	NA	NA	ECO:0000255
+A2ASZ8	Binding site	60	60		NA	NA	ECO:0000305
+A2ASZ8	Binding site	62	62		NA	NA	ECO:0000305
+A2ASZ8	Binding site	64	64		NA	NA	ECO:0000305
+A2ASZ8	Binding site	66	66		NA	NA	ECO:0000305
+A2ASZ8	Binding site	71	71		NA	NA	ECO:0000305
+A2ASZ8	Alternative sequence	1	53	in isoform 2 and isoform 3	33	c190f2a4a1bc1619a95a0b558af193234f6127d3acd1bb87e5d1a9c55607d25b	ECO:0000303
+A2ASZ8	Alternative sequence	1	53	in isoform 4 and isoform 5	20	61850fe30533aaa121ff05bf659a1f3537dc3256d47168aab8b4996a7ce1b486	ECO:0000303
+A2ASZ8	Alternative sequence	125	125	in isoform 3 and isoform 5	12	1cf6deb12487ec821e70e03709a6a57d6ee7089c44786bcf138fdc80c2d36784	ECO:0000303
+Q6KCM7	Domain	47	80	EF-hand 1	NA	NA	ECO:0000255
+Q6KCM7	Domain	78	113	EF-hand 2	NA	NA	ECO:0000255
+Q6KCM7	Domain	114	149	EF-hand 3	NA	NA	ECO:0000255
+Q6KCM7	Binding site	60	60		NA	NA	ECO:0000305
+Q6KCM7	Binding site	62	62		NA	NA	ECO:0000305
+Q6KCM7	Binding site	64	64		NA	NA	ECO:0000305
+Q6KCM7	Binding site	66	66		NA	NA	ECO:0000305
+Q6KCM7	Binding site	71	71		NA	NA	ECO:0000305
+Q6KCM7	Alternative sequence	1	103	in isoform 6	-103	NA	ECO:0000303
+Q6KCM7	Alternative sequence	1	53	in isoform 4 and isoform 5	20	9c7f89d9407d67ecad30421ffb76fd293bf8bab5ee14118195d90345f5bc7c41	ECO:0000303
+Q6KCM7	Alternative sequence	1	52	in isoform 2 and isoform 3	34	c1b26ed130873d2bee1caaa1744d73e52253a2e5268bdc3ff7b2086c5badeea2	ECO:0000303
+Q6KCM7	Alternative sequence	125	125	in isoform 3 and isoform 5	12	1cf6deb12487ec821e70e03709a6a57d6ee7089c44786bcf138fdc80c2d36784	ECO:0000303

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is the kinase ratio specifically shifted within shared hippocampal sources?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 227 · targeted results. PMID 42039528 and PMID 38856179.",
+ "causal_statement": "Region-specific adaptation could lower Pdxk relative to Pdxp in hippocampal excitatory neurons.",
+ "falsifier": "Loss under common animal weighting, subclass restriction or isolated UMI sensitivity would weaken the localization.",
+ "transfer_limit": "Postnatal perturbation, sparse counts and no indication of PLP occupancy.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/balance227.md) · RP-082"
+ ]
+}

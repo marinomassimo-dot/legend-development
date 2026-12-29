@@ -1,0 +1,31 @@
+{
+  "id": "par-pr214",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay214.md",
+  "line": 13,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "CoQ10"
+  ],
+  "related": [
+    "finding:par-ls214",
+    "finding:par-da214",
+    "finding:par-ad199"
+  ],
+  "context": "WWOX · cycle 214 · public research",
+  "endpoint": "Priority",
+  "finding": "Structural preservation, input and repeated cortical function remain distinct in combination appraisal.",
+  "limits": "No paired transfer from glaucoma to WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.36",
+  "evidence_sets": [
+    "pmid-33318177",
+    "pmid-25079307"
+  ],
+  "show_limits": true,
+  "source_blob": "100a476c9958a5816d5a3a606fbc1662e5234e19",
+  "portfolio": "RP-082",
+  "pmid": "33318177"
+}

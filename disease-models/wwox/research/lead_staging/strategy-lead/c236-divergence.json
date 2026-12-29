@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does astrocytic support diverge from glutamate handling?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 236 · targeted results. GSE158682, GSE215425, GSE156243 and PMID 42525741.",
+ "causal_statement": "GSR and SLC1A2 may separate across some WWOX models even if a broader ion signature fails.",
+ "falsifier": "A shift explained by composition or region or absence of altered functional recovery would weaken this route.",
+ "transfer_limit": "Exploratory gene selection and mixed tissue do not establish coupling.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/transfer236.md) · RP-082"
+ ]
+}

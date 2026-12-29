@@ -1,0 +1,30 @@
+{
+  "id": "par-ci194",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "interval194.md",
+  "line": 31,
+  "topics": [
+    "ATP2B3",
+    "SLC25A25",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-pmshift",
+    "finding:par-so194",
+    "finding:par-jn194"
+  ],
+  "context": "WWOX · cycle 194 · public research",
+  "endpoint": "Calcium and energy",
+  "finding": "Two selected cassette shifts suggest testing the relationship between calcium clearance and ATP exchange.",
+  "limits": "Strong cell-class differences in both events. No paired flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.16",
+  "evidence_sets": [
+    "gse158682",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "30564658eba6cbd8831973a4f808abb2ff931f09",
+  "portfolio": "RP-077"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-ag229",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "chem229.md",
+  "line": 9,
+  "topics": [
+    "Hippocampus",
+    "PDXP",
+    "Age"
+  ],
+  "related": [
+    "finding:par-bf227",
+    "finding:par-nu229"
+  ],
+  "context": "WWOX · cycle 229 · public research",
+  "endpoint": "Age check",
+  "finding": "The depleted fraction ratio rises mainly because the WT pool falls with age.",
+  "limits": "Cross-sectional groups. No GAD occupancy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.51",
+  "evidence_sets": [
+    "pmid-38856179"
+  ],
+  "show_limits": true,
+  "source_blob": "e3c8a4b5892b606e05d7441d16c214ab220a2aa4",
+  "portfolio": "RP-082",
+  "pmid": "38856179"
+}

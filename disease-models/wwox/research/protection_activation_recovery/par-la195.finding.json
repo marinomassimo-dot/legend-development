@@ -1,0 +1,28 @@
+{
+  "id": "par-la195",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "classes195.md",
+  "line": 23,
+  "topics": [
+    "NPTN",
+    "GABRG2",
+    "GRIN1"
+  ],
+  "related": [
+    "finding:par-cl195",
+    "finding:par-me195"
+  ],
+  "context": "WWOX · cycle 195 · public research",
+  "endpoint": "Layer direction",
+  "finding": "Nptn and Gabrg2 inclusion rises from P14 to P21 across four visual excitatory layers.",
+  "limits": "Inhibitory cells are pooled. Nptn timing differs by region.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.17",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "show_limits": true,
+  "source_blob": "9b2414513d97f84761d4d1518fad197d165637b7",
+  "portfolio": "RP-082"
+}

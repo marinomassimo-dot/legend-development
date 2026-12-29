@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can GABA retention coexist with weaker delayed A1 feedback?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 217 · targeted results. PMID 27886179, PMID 22420899 and GSE215425.",
+ "causal_statement": "Less inward GAT3 could prolong ambient GABA while reducing delayed A1-linked suppression.",
+ "falsifier": "Intact delayed suppression and adenosine timing despite reduced uptake at matched release would oppose this model.",
+ "transfer_limit": "Transport direction depends on region and ionic state. Adult P47T RNA cannot decide it.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/feedback217.md) · RP-082"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-mc231",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mito231.md",
+  "line": 3,
+  "topics": [
+    "ABAT",
+    "MitoCarta",
+    "GAD2"
+  ],
+  "related": [
+    "finding:par-ge230",
+    "finding:par-th231"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Mitochondrial context",
+  "finding": "Only 21 of 945 shared inventory genes reach the four-direction magnitude threshold.",
+  "limits": "Candidate-derived thresholds. ABAT rises relative to the background in some models.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "mitocarta-3",
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-077"
+}

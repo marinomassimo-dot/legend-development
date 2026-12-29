@@ -1,0 +1,32 @@
+{
+  "id": "par-sy219",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "regional219.md",
+  "line": 7,
+  "topics": [
+    "GAD2",
+    "GAD1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-sp219",
+    "finding:par-ac219",
+    "finding:par-df218"
+  ],
+  "context": "WWOX · cycle 219 · public research",
+  "endpoint": "Synthesis balance",
+  "finding": "The higher neuronal-null Gad2/Gad1 ratio is absent from matched mosaic cortical inhibitory nuclei.",
+  "limits": "Distinct perturbations and preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.41",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "a24fe213e7591bfa6c7a1d6fe02e3d2060905c71",
+  "portfolio": "RP-082"
+}

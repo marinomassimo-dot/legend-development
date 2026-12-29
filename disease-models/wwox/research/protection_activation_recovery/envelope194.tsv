@@ -1,0 +1,5 @@
+scope	summary	settings	positive	value	ge	total
+coding	max	213	187	0.0542165	2	35
+coding	median	213	187	0.0160221	1	35
+all	max	213	193	0.0361129	2	35
+all	median	213	193	0.0159251	1	35

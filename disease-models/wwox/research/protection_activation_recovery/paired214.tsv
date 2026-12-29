@@ -1,0 +1,7 @@
+arm	month	P100	P50	stated	subtraction	discrepancy	within_rounding
+add_on	0	112.4	57.9	54.6	54.5	-0.1	1
+add_on	6	108.0	54.2	50.1	53.8	3.7	0
+add_on	12	108.1	54.7	53.4	53.4	-0.0	1
+comparison	0	107.1	58.2	48.9	48.9	-0.0	1
+comparison	6	109.1	59.5	49.6	49.6	-0.0	1
+comparison	12	111.5	60.4	51.1	51.1	0.0	1

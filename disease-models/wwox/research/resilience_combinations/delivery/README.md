@@ -4,6 +4,318 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 240 · 2026-12-29 07:27:51 UTC
+
+[Paired delivery review](2026-12-29.62.json) · [Evidence and decision](../../protection_activation_recovery/shared240.md)
+
+The acquired epilepsy redox precedent does not demonstrate paired WWOX brain delivery. A creatine salt cannot establish pyruvate exposure.
+
+### Cycle 239 · 2026-12-29 07:23:38 UTC
+
+[Paired delivery review](2026-12-29.61.json) · [Evidence and decision](../../protection_activation_recovery/pump239.md)
+
+Reserve loading and ATP preservation were observed separately in different models.
+
+### Cycle 238 · 2026-12-29 07:20:22 UTC
+
+[Paired delivery review](2026-12-29.60.json) · [Evidence and decision](../../protection_activation_recovery/cell238.md)
+
+Redox-sensitive uptake is a testable alternative to more surface transporter. No exposure advantage inferred.
+
+### Cycle 237 · 2026-12-29 07:16:51 UTC
+
+[Paired delivery review](2026-12-29.59.json) · [Evidence and decision](../../protection_activation_recovery/balance237.md)
+
+No combined delivery evidence. Opposite baseline changes keep the antibiotic pair on hold.
+
+### Cycle 236 · 2026-12-29 07:13:17 UTC
+
+[Paired delivery review](2026-12-29.58.json) · [Evidence and decision](../../protection_activation_recovery/transfer236.md)
+
+Medium chemistry and glial exposure complicate attributing an incremental NAC effect.
+
+### Cycle 235 · 2026-12-29 07:09:28 UTC
+
+[Paired delivery review](2026-12-29.57.json) · [Evidence and decision](../../protection_activation_recovery/silence235.md)
+
+No paired exposure inference from an unrelated interaction at a different exposure.
+
+### Cycle 234 · 2026-12-29 07:06:06 UTC
+
+[Paired delivery review](2026-12-29.56.json) · [Evidence and decision](../../protection_activation_recovery/activity234.md)
+
+Dietary exposure outside WWOX and sparse adult CSF detection cannot establish paired neural exposure.
+
+### Cycle 233 · 2026-12-29 06:59:24 UTC
+
+[Paired delivery review](2026-12-29.55.json) · [Evidence and decision](../../protection_activation_recovery/lys233.md)
+
+The acetoacetate reaction requires a relevant P6C pool. No evidence for penalizing paired ketone exposure in WOREE.
+
+### Cycle 232 · 2026-12-29 06:55:22 UTC
+
+[Paired delivery review](2026-12-29.54.json) · [Evidence and decision](../../protection_activation_recovery/local232.md)
+
+NAC has no demonstrated restoration of brain SSADH flux. Do not select the pair on this basis.
+
+### Cycle 231 · 2026-12-29 06:51:00 UTC
+
+[Paired delivery review](2026-12-29.53.json) · [Evidence and decision](../../protection_activation_recovery/mito231.md)
+
+The diet changed both serum BHB and glucose. No attributable paired effect.
+
+### Cycle 230 · 2026-12-29 06:46:40 UTC
+
+[Paired delivery review](2026-12-29.52.json) · [Evidence and decision](../../protection_activation_recovery/peer230.md)
+
+A whole-tissue GABA rise is not a marker of sustained inhibitory release.
+
+### Cycle 229 · 2026-12-29 06:42:57 UTC
+
+[Paired delivery review](2026-12-29.51.json) · [Evidence and decision](../../protection_activation_recovery/chem229.md)
+
+Evoked cortical inhibition can decline at the same nominal exposure as a favourable hippocampal biochemical ratio.
+
+### Cycle 228 · 2026-12-29 06:38:43 UTC
+
+[Paired delivery review](2026-12-29.50.json) · [Evidence and decision](../../protection_activation_recovery/contrast228.md)
+
+Micromolar bath PLP confounds direct extracellular and intracellular action.
+
+### Cycle 227 · 2026-12-29 06:33:56 UTC
+
+[Paired delivery review](2026-12-29.49.json) · [Evidence and decision](../../protection_activation_recovery/balance227.md)
+
+The 7,8-DHF tissue-to-bath gap argues against immediate translation.
+
+### Cycle 226 · 2026-12-29 06:29:48 UTC
+
+[Paired delivery review](2026-12-29.48.json) · [Evidence and decision](../../protection_activation_recovery/capacity226.md)
+
+The liver oxidation response fails as a surrogate for brain PLP.
+
+### Cycle 225 · 2026-12-29 06:26:05 UTC
+
+[Paired delivery review](2026-12-29.47.json) · [Evidence and decision](../../protection_activation_recovery/source225.md)
+
+Rodent GPR6 occupancy cannot establish the indicated direction, cortical access or benefit in WOREE.
+
+### Cycle 224 · 2026-12-29 06:19:18 UTC
+
+[Paired delivery review](2026-12-29.46.json) · [Evidence and decision](../../protection_activation_recovery/markers224.md)
+
+Ganaxolone plus tiagabine stays on hold. Preserved onset is compatible with diminished late cortical activity. No direct paired exposure result.
+
+### Cycle 223 · 2026-12-29 06:12:48 UTC
+
+[Paired delivery review](2026-12-29.45.json) · [Evidence and decision](../../protection_activation_recovery/expanded223.md)
+
+Retain both holds. A larger slow response could accompany reduced availability on the next command.
+
+### Cycle 222 · 2026-12-29 06:07:58 UTC
+
+[Paired delivery review](2026-12-29.44.json) · [Evidence and decision](../../protection_activation_recovery/continuous222.md)
+
+Retain both channel comparisons on hold. Precision at a higher stimulus does not support a joint exposure claim.
+
+### Cycle 221 · 2026-12-29 06:01:52 UTC
+
+[Paired delivery review](2026-12-29.43.json) · [Evidence and decision](../../protection_activation_recovery/mixture221.md)
+
+Retain both Kv3 comparisons on hold. Kv3 selectivity and matched late performance need a direct comparison.
+
+### Cycle 220 · 2026-12-29 05:57:16 UTC
+
+[Paired delivery review](2026-12-29.42.json) · [Evidence and decision](../../protection_activation_recovery/identity220.md)
+
+Retain both glutamine comparisons. No PLP combination enters on the basis of extract activity or total P2 exposure.
+
+### Cycle 219 · 2026-12-29 05:52:55 UTC
+
+[Paired delivery review](2026-12-29.41.json) · [Evidence and decision](../../protection_activation_recovery/regional219.md)
+
+Label transfer can fail even with precursor present. No new joint-exposure case for the two glutamine comparisons.
+
+### Cycle 218 · 2026-12-29 05:49:16 UTC
+
+[Paired delivery review](2026-12-29.40.json) · [Evidence and decision](../../protection_activation_recovery/transport218.md)
+
+Ganaxolone plus tiagabine stays on hold. Human slowing on tiagabine and state-dependent evoked effects constrain the interpretation of any late signal.
+
+### Cycle 217 · 2026-12-29 05:45:06 UTC
+
+[Paired delivery review](2026-12-29.39.json) · [Evidence and decision](../../protection_activation_recovery/feedback217.md)
+
+The tonic current combination result does not establish exposure in an awake circuit. Preserve the hold.
+
+### Cycle 216 · 2026-12-29 05:35:48 UTC
+
+[Paired delivery review](2026-12-29.38.json) · [Evidence and decision](../../protection_activation_recovery/tag216.md)
+
+Transporter expression, glial transfer and clearance are separate. No brain exposure evidence for a new combination.
+
+### Cycle 215 · 2026-12-29 05:32:41 UTC
+
+[Paired delivery review](2026-12-29.37.json) · [Evidence and decision](../../protection_activation_recovery/junction215.md)
+
+White matter studies differ in substrate and compartment. No new evidence of feasible paired exposure.
+
+### Cycle 214 · 2026-12-29 05:28:22 UTC
+
+[Paired delivery review](2026-12-29.36.json) · [Evidence and decision](../../protection_activation_recovery/relay214.md)
+
+Adult topical CoQ10 plus vitamin E provides no bridge to paired brain exposure in WOREE.
+
+### Cycle 213 · 2026-12-29 05:24:21 UTC
+
+[Paired delivery review](2026-12-29.35.json) · [Evidence and decision](../../protection_activation_recovery/fraction213.md)
+
+The clinical pharmacodynamic comparators have distinct endpoints. No new evidence of paired exposure and preserved output.
+
+### Cycle 212 · 2026-12-29 05:21:13 UTC
+
+[Paired delivery review](2026-12-29.34.json) · [Evidence and decision](../../protection_activation_recovery/precision212.md)
+
+Distinct Kv3 research compounds give distinct endpoints. Retain the three holds pending joint exposure and function.
+
+### Cycle 211 · 2026-12-29 05:17:08 UTC
+
+[Paired delivery review](2026-12-29.33.json) · [Evidence and decision](../../protection_activation_recovery/stability211.md)
+
+Nominal pyruvate bath exposures and short-term facilitation cannot establish persistent intraneuronal support.
+
+### Cycle 210 · 2026-12-29 05:13:10 UTC
+
+[Paired delivery review](2026-12-29.32.json) · [Evidence and decision](../../protection_activation_recovery/coordination210.md)
+
+Reversible effects of creatine on excitability make bath exposure a poor surrogate for accumulated phosphocreatine. No paired exposure update.
+
+### Cycle 209 · 2026-12-29 05:10:07 UTC
+
+[Paired delivery review](2026-12-29.31.json) · [Evidence and decision](../../protection_activation_recovery/observability209.md)
+
+Free perampanel in plasma qualifies the exposure question but does not identify free concentration at the neuronal target.
+
+### Cycle 208 · 2026-12-29 05:05:08 UTC
+
+[Paired delivery review](2026-12-29.30.json) · [Evidence and decision](../../protection_activation_recovery/pool208.md)
+
+α-KG is an organoid comparator with unresolved neuronal delivery. No pair promoted.
+
+### Cycle 207 · 2026-12-29 05:00:56 UTC
+
+[Paired delivery review](2026-12-29.29.json) · [Evidence and decision](../../protection_activation_recovery/specificity207.md)
+
+No new co-exposure. A Kv3 bath restores a firing readout in a different model. Hold all three AUT00206 combinations.
+
+### Cycle 206 · 2026-12-29 04:51:18 UTC
+
+[Paired delivery review](2026-12-29.28.json) · [Evidence and decision](../../protection_activation_recovery/cofactor206.md)
+
+Extracellular CoA can yield a transferable precursor. No evidence that this establishes intact delivery, matrix exposure or a paired functional increment.
+
+### Cycle 205 · 2026-12-29 04:45:14 UTC
+
+[Paired delivery review](2026-12-29.27.json) · [Evidence and decision](../../protection_activation_recovery/mixture205.md)
+
+Do not infer tissue uptake or combination complementarity from shared transporter RNA. Record reciprocal competition in rat barrier studies as a context limit only.
+
+### Cycle 204 · 2026-12-29 04:37:44 UTC
+
+[Paired delivery review](2026-12-29.26.json) · [Evidence and decision](../../protection_activation_recovery/subunits204.md)
+
+Endothelial uptake and intracellular cofactor availability are separate. No evidence that biotin reverses an inferred WWOX subunit imbalance. No tier movement.
+
+### Cycle 203 · 2026-12-29 04:30:41 UTC
+
+[Paired delivery review](2026-12-29.25.json) · [Evidence and decision](../../protection_activation_recovery/donor203.md)
+
+The immediate donor premise weakens in both assessments. Blood C5 forms are imperfect substitutes. No improvement in the evidence of intact joint delivery. Keep position and tier.
+
+### Cycle 202 · 2026-12-29 04:25:12 UTC
+
+[Paired delivery review](2026-12-29.24.json) · [Evidence and decision](../../protection_activation_recovery/baseline202.md)
+
+The 2.5 mM bath exceeds selected published extracellular measurements by roughly 49–58 fold in a different context. No new joint availability result or change of tier.
+
+### Cycle 201 · 2026-12-29 04:20:20 UTC
+
+[Paired delivery review](2026-12-29.23.json) · [Evidence and decision](../../protection_activation_recovery/sources201.md)
+
+Upper age and route bounds remain open. No new evidence of joint brain or glial exposure, and the glucose context in an external ketone experiment is ambiguous.
+
+### Cycle 200 · 2026-12-29 04:11:27 UTC
+
+[Paired delivery review](2026-12-29.22.json) · [Evidence and decision](../../protection_activation_recovery/glial200.md)
+
+Reduced mechanism support for creatine plus lactate is recorded at unchanged tier. No paired exposure change. Total optic nerve protein cannot establish terminal access.
+
+### Cycle 199 · 2026-12-29 04:05:29 UTC
+
+[Paired delivery review](2026-12-29.21.json) · [Evidence and decision](../../protection_activation_recovery/baseline199.md)
+
+No advance in paired exposure. A chronic diet in Plp1tgB is distinct from acute ketone access and a high lactate bath after injury.
+
+### Cycle 198 · 2026-12-29 03:59:10 UTC
+
+[Paired delivery review](2026-12-29.20.json) · [Evidence and decision](../../protection_activation_recovery/reversal198.md)
+
+Retain paired exposure limits. Residual glucose changes the functional meaning of lactate access and barrier competition may differ from terminal transport.
+
+### Cycle 197 · 2026-12-29 03:49:47 UTC
+
+[Paired delivery review](2026-12-29.19.json) · [Evidence and decision](../../protection_activation_recovery/assignment197.md)
+
+Salt kinetics are reused evidence. No demonstrated joint pyruvate and creatine delivery or resolution of local recovery.
+
+### Cycle 196 · 2026-12-29 03:41:53 UTC
+
+[Paired delivery review](2026-12-29.18.json) · [Evidence and decision](../../protection_activation_recovery/carrier196.md)
+
+Adult surgical pyruvate dialysate supplies context only. No new exposure basis for a change in rank.
+
+### Cycle 195 · 2026-12-29 03:30:57 UTC
+
+[Paired delivery review](2026-12-29.17.json) · [Evidence and decision](../../protection_activation_recovery/classes195.md)
+
+No new central exposure evidence. Retain the GABA control and separate local ATP from mitochondrial recovery in energy pairs.
+
+### Cycle 194 · 2026-12-29 03:21:47 UTC
+
+[Paired delivery review](2026-12-29.16.json) · [Evidence and decision](../../protection_activation_recovery/interval194.md)
+
+Hold the ganaxolone interaction control and energy pairs. Development-dependent drug sensitivity and a different GAT-1 blocker do not establish joint exposure.
+
+### Cycle 193 · 2026-12-29 03:14:58 UTC
+
+[Paired delivery review](2026-12-29.15.json) · [Evidence and decision](../../protection_activation_recovery/development193.md)
+
+Hold all AUT00206 combinations. Activity at Kv3.2a makes a functional response less specific. No new central exposure measurements.
+
+### Cycle 192 · 2026-12-29 03:07:20 UTC
+
+[Paired delivery review](2026-12-29.14.json) · [Evidence and decision](../../protection_activation_recovery/tails192.md)
+
+Hold all AUT00206 combinations. Structural data on other agents and transcripts do not establish matched exposure or functional gain.
+
+### Cycle 191 · 2026-12-29 02:46:58 UTC
+
+[Paired delivery review](2026-12-29.13.json) · [Evidence and decision](../../protection_activation_recovery/scaffold191.md)
+
+SKA-31 is a distinct, experimental control. No free cortical engagement or combination data change delivery feasibility.
+
+### Cycle 190 · 2026-12-29 02:39:56 UTC
+
+[Paired delivery review](2026-12-29.12.json) · [Evidence and decision](../../protection_activation_recovery/onset190.md)
+
+The ex vivo Kv1 control does not bridge central exposure of a Kv3 modulator with fuel. Hold all three Kv3 comparisons.
+
+### Cycle 189 · 2026-12-29 02:33:09 UTC
+
+[Paired delivery review](2026-12-29.11.json) · [Evidence and decision](../../protection_activation_recovery/motor189.md)
+
+Rat total brain and CSF differ substantially for TTA-A2. No selective SST exposure or joint access gain. No tier changes.
+
 ### Cycle 188 · 2026-12-29 02:22:03 UTC
 
 [Paired delivery review](2026-12-29.10.json) · [Evidence and decision](../../protection_activation_recovery/predict188.md)
