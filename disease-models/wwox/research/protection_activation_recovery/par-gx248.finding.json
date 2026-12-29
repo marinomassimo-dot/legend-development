@@ -1,0 +1,29 @@
+{
+  "id": "par-gx248",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox248.md",
+  "line": 17,
+  "topics": [
+    "GPX1",
+    "GSR",
+    "GSS",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-kv248"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Redox signal",
+  "finding": "Cortical Pvalb Gpx1 ratios 0.508 and 0.554 with a glutathione synthesis panel near 0.8.",
+  "limits": "Only 23 Gpx1 targeted UMIs. Same target sample reused across controls.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-in248",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox248.md",
+  "line": 23,
+  "topics": [
+    "NADPH",
+    "ATP",
+    "pH",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-oc248",
+    "finding:par-pc247"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Indicators",
+  "finding": "Control pH separately at each indicator. Bound and unbound glutamate sensor states differ.",
+  "limits": "Reporter properties do not transfer between versions or compartments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-23314171",
+    "pmid-40339120",
+    "pmid-28581494"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "23314171"
+}

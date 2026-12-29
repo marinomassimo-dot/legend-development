@@ -1,0 +1,32 @@
+{
+  "id": "par-cu248",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox248.md",
+  "line": 19,
+  "topics": [
+    "KCNQ5",
+    "KCNQ2",
+    "Peroxide",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-gx248",
+    "finding:par-kv248"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Current challenge",
+  "finding": "Redox-sensitive Kv7 gain and receptor-mediated inhibition warrant separate functional tests.",
+  "limits": "Different subunit combinations. Network timing can worsen when inhibition rises.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-17024175",
+    "pmid-10713961",
+    "pmid-25649132"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "17024175"
+}

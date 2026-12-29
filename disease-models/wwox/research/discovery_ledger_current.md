@@ -6975,3 +6975,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Independent external datasets combined only for bounds. Membrane potential and ion changes were not measured together.
 - [Can bicarbonate move in opposite directions within one astrocyte?](protection_activation_recovery/local247.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-330 — Does redox stress amplify an inhibitory-cell Kv7.5 constraint while Kv7.2 and Kv7.3 RNA remain stable?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 248 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A subunit-specific response may lower interneuron recruitment under demand and simultaneously preserve timing or protection.
+- **Falsifying experiment / counter:** No matched channel-current and redox change despite a verified transcript signal would reject an abundance-based mechanism.
+- **Transfer limit to WWOX:** One mouse perturbation dataset, no protein or current in deficient cells. Small guide counts.
+- [Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](protection_activation_recovery/redox248.md) · RP-082
+- **Not medical advice.**

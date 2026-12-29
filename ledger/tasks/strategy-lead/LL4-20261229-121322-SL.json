@@ -215,6 +215,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.69.json"
         }
       ]
+    },
+    "OBJ_248": {
+      "order": 248,
+      "steps": [
+        {
+          "step": "Local proton effects on glutamate transport at matched release",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "KCNQ oxidation, receptor signaling and WWOX linkage",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "Reporter-specific pH controls for energy estimates",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "Reassess paired redox support with delivery constraints",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.70.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -271,11 +301,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Fresh blinded read without prior knowledge or formula. 1:2 ideal E=-70.77 mV. Predicted outward at -83, inward at -68.7 for fixed ions. Sensitivity to Na and CO2. Not an observed switch.",
       "updated": "2026-12-29T13:10:11Z"
+    },
+    "248-transport": {
+      "method": "Independent Galeno-method reader, prior ranks withheld, e1b5ebe25",
+      "question": "Is redox support ready to test at neural exposures? Compare NAC, sulforaphane and redox plus fuel.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:16:04Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "delivery248 verified Galeno v2.0 e1b5ebe25 independent of rankings. Different route/age measures and SFN uptake interaction. No evidence of paired WOREE brain exposure, no clinical inference.",
+      "updated": "2026-12-29T13:20:38Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 247",
-  "UPDATED_UTC": "2026-12-29T13:14:56Z",
-  "LAST_VERIFIED_BASE": "ff1d52d5c",
+  "CURRENT_STATE": "Closed cycle 248",
+  "UPDATED_UTC": "2026-12-29T13:24:50Z",
+  "LAST_VERIFIED_BASE": "a7b62ea54",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -323,5 +362,13 @@
     "decision": "Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes. No new paired delivery data. Experimental tissue exposure and restoration of reservoir size are separate.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T13:14:56Z"
+  },
+  "WAVE_248_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/redox248.md#next-four",
+    "review": "2026-12-29.70",
+    "decision": "Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens. No paired brain exposure advantage. Verify free SFN species with NAC and distinguish IV tracer from absorbed pyruvate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:24:50Z"
   }
 }

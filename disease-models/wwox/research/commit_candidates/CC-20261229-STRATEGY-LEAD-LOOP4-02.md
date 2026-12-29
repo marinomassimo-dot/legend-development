@@ -25,3 +25,7 @@ Mutant conditional glial correlations are stronger in bulk. Astrocyte pH respons
 ### [Cycle 247 · Can bicarbonate move in opposite directions within one astrocyte?](../protection_activation_recovery/local247.md)
 
 Brief matched acidification alone did not reproduce severe uncoupling. A local transport reversal is physically possible under narrow assumptions. Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes. Independent external datasets combined only for bounds. Membrane potential and ion changes were not measured together. See DL-MECH-329.
+
+### [Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](../protection_activation_recovery/redox248.md)
+
+In a postnatal mosaic, cortical Pvalb Kcnq5 is higher and Gpx1 lower than two control sets, with little change in Kcnq2 plus Kcnq3. Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens. One mouse perturbation dataset, no protein or current in deficient cells. Small guide counts. See DL-MECH-330.

@@ -1516,3 +1516,9 @@ Weaken uniform access claims for lactate pairs. Require separate afferent, recur
 [Can bicarbonate move in opposite directions within one astrocyte?](../protection_activation_recovery/local247.md) · [Paired review](2026-12-29.69.json)
 
 Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.
+
+### Cycle 248 · 2026-12-29 13:24:50 UTC
+
+[Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](../protection_activation_recovery/redox248.md) · [Paired review](2026-12-29.70.json)
+
+Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.

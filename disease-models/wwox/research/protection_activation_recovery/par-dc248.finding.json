@@ -1,0 +1,31 @@
+{
+  "id": "par-dc248",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox248.md",
+  "line": 27,
+  "topics": [
+    "Sulforaphane",
+    "Pyruvate",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-in248",
+    "finding:par-gx248"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Delivery challenge",
+  "finding": "Adult oral sulforaphane endpoints and pediatric IV pyruvate signals do not resolve co-exposure with NAC.",
+  "limits": "Serial fluid observations and downstream GSH are different endpoints.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-39028412",
+    "pmid-29888232",
+    "pmid-33272950"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "39028412"
+}
