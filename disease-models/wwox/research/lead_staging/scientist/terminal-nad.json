@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "H-RS-03N. Terminal protection with incomplete NAD replenishment",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-NAD-20261229. Public GSE158684 secondary analysis in presynaptic_nad_20261229/cycle2.md and PMID 34403688, Figs. 1–2 and 4–5.",
+ "causal_statement": "If WWOX-deficient excitatory neurons retain a limited final NaAD amidation capacity, a deamidated precursor might damp SARM1 through NaMN without sufficient new NAD for repeated transmission. The isolated nuclear RNA shift is a reason to challenge this premise.",
+ "falsifier": "Retire the conversion explanation if NaAD-to-NAD transfer is intact after accounting for entry, compartment and work, or if no local deficit exists. Separate reduced SARM1-dependent cleavage from greater initial reserve.",
+ "transfer_limit": "A conditional mouse study with one released nuclear matrix per arm and non-WWOX injury evidence cannot predict amidation, presynaptic NAD or release in human WWOX-null neurons. Bulk tissue and organoids challenge generalization.",
+ "links": [
+  "[Analysis and competing explanations](presynaptic_nad_20261229/cycle2.md)"
+ ]
+}
