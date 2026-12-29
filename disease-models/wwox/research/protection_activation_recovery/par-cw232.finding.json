@@ -1,0 +1,28 @@
+{
+  "id": "par-cw232",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "local232.md",
+  "line": 5,
+  "topics": [
+    "Lamp5",
+    "ABAT",
+    "ALDH5A1"
+  ],
+  "related": [
+    "finding:par-la232",
+    "finding:par-fn232"
+  ],
+  "context": "WWOX · cycle 232 · public research",
+  "endpoint": "Counterweight",
+  "finding": "Both enzyme terms contribute in Lamp5. Detection retains the sign.",
+  "limits": "Wwox itself also differs. Removing glial markers reduces support substantially.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.54",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "f3cd03e0c453c9562f1fd74965e9ac99579d54dc",
+  "portfolio": "RP-081"
+}

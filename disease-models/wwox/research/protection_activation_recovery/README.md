@@ -313,3 +313,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 230 · GABA disposal is a rival to precursor failure](peer230.md) · Keep GABA disposal separate from production. An elevated pool need not improve inhibition.
 
 [Cycle 231 · A shunt ratio separates cortical classes mainly through the comparator](mito231.md) · The subclass contrast warrants localization outside Pvalb. Withhold an inference of mitochondrial rescue.
+
+[Cycle 232 · Lamp5 comparison reveals a possible cost of restoring the shunt](local232.md) · The Lamp5 contrast strengthens as a localization question. Net enzyme activity and sign remain open.

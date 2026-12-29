@@ -1,0 +1,30 @@
+{
+  "id": "par-fn232",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "local232.md",
+  "line": 11,
+  "topics": [
+    "ALDH5A1",
+    "GABA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-cw232",
+    "finding:par-ti231",
+    "finding:par-re232"
+  ],
+  "context": "WWOX · cycle 232 · public research",
+  "endpoint": "Opposite functional prediction",
+  "finding": "Faster shunt disposal could reduce inhibitory output when residual enzyme activity is high.",
+  "limits": "Different mouse model. Miniature events lack an evoked timing comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.54",
+  "evidence_sets": [
+    "pmid-41032616"
+  ],
+  "show_limits": true,
+  "source_blob": "f3cd03e0c453c9562f1fd74965e9ac99579d54dc",
+  "portfolio": "RP-082",
+  "pmid": "41032616"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-de232",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "local232.md",
+  "line": 13,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-re232",
+    "finding:par-fn232"
+  ],
+  "context": "WWOX · cycle 232 · public research",
+  "endpoint": "Decision",
+  "finding": "Preserved inhibition is essential to interpret recovery of redox-sensitive catabolism.",
+  "limits": "Peripheral GSH is not an exposure or enzyme readout in the target neuron.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.54",
+  "evidence_sets": [
+    "pmid-28940353",
+    "pmid-19300440"
+  ],
+  "show_limits": true,
+  "source_blob": "f3cd03e0c453c9562f1fd74965e9ac99579d54dc",
+  "portfolio": "RP-082",
+  "pmid": "28940353"
+}

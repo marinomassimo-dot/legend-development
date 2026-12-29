@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does higher Lamp5 Aldh5a1 coexist with greater or lower shunt activity?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 232 · targeted results. PMID 42039528, PMID 19300440 and PMID 41032616.",
+ "causal_statement": "The RNA rise could reflect inactive oxidized enzyme or accelerated disposal that reduces synaptic availability.",
+ "falsifier": "Preserved enzyme activity and GABA flux at matched uptake with no change in late output would weaken both functional interpretations.",
+ "transfer_limit": "Targeted mosaic labels and external work in another genotype. No direct protein data.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/local232.md) · RP-082"
+ ]
+}

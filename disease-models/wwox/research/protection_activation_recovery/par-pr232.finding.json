@@ -1,0 +1,31 @@
+{
+  "id": "par-pr232",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "local232.md",
+  "line": 7,
+  "topics": [
+    "PDXK",
+    "PDXP",
+    "SRR",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-ar228",
+    "finding:par-hp227",
+    "finding:par-se179"
+  ],
+  "context": "WWOX · cycle 232 · public research",
+  "endpoint": "Independent direction",
+  "finding": "P17 excitatory kinase ratios fall across multiple specifications in the same direction as postnatal hippocampus.",
+  "limits": "One pool per P17 arm. ABAT relative to ALDH5A1 goes the other way across studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.54",
+  "evidence_sets": [
+    "gse158684",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "f3cd03e0c453c9562f1fd74965e9ac99579d54dc",
+  "portfolio": "RP-081"
+}

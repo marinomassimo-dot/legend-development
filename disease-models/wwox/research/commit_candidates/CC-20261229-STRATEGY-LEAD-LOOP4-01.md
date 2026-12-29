@@ -215,3 +215,7 @@ Keep GABA disposal separate from production. An elevated pool need not improve i
 ### [Cycle 231 · A shunt ratio separates cortical classes mainly through the comparator](../protection_activation_recovery/mito231.md)
 
 The subclass contrast warrants localization outside Pvalb. Withhold an inference of mitochondrial rescue. Challenge residual subclasses, cofactor sequestration, lysine flux direction and functional timing. Proposed evidence qualification only.
+
+### [Cycle 232 · Lamp5 comparison reveals a possible cost of restoring the shunt](../protection_activation_recovery/local232.md)
+
+The Lamp5 contrast strengthens as a localization question. Net enzyme activity and sign remain open. Challenge lysine and PLP sequestration, upstream supply, competing inhibitors and functional translation. Proposed evidence qualification only.
