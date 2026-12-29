@@ -227,3 +227,7 @@ Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte an
 ### [Cycle 234 · Which aspect of activity recovers when astrocyte redox balance improves?](../protection_activation_recovery/activity234.md)
 
 Retain paired priority. Test whether redox recovery changes the fraction recruited independently of rate in active cells. Challenge silent-cell sensitivity, compare matched tissue profiles and test the astrocyte attribution. Proposed evidence qualification only.
+
+### [Cycle 235 · Can excess firing coexist with poor recruitment?](../protection_activation_recovery/silence235.md)
+
+Keep the activation hypothesis separate from excess firing. Report all candidates, responders and rate conditional on response. Test tissue-level redox transfer and glial attribution against matched cell populations and regions. Proposed evidence qualification only.

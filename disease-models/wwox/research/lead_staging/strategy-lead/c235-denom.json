@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could high spontaneous rates mask poor recruitment in Wwox?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 235 · targeted results. PMID 34747138 Fig. 3 and PMID 42525741 Fig. 4.",
+ "causal_statement": "A small active fraction could coexist with rapidly firing recruited neurons.",
+ "falsifier": "Similar or higher participation with temporally precise responses would weaken the recruitment explanation.",
+ "transfer_limit": "A first-spike requirement omits failures. No all-cell WWOX estimate is implied.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/silence235.md) · RP-082"
+ ]
+}

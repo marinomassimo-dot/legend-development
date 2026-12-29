@@ -1,0 +1,30 @@
+{
+  "id": "par-ef235",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "silence235.md",
+  "line": 5,
+  "topics": [
+    "Calcium",
+    "Recruitment",
+    "Detection"
+  ],
+  "related": [
+    "finding:par-sp235",
+    "finding:par-dd234",
+    "finding:par-ce235"
+  ],
+  "context": "WWOX · cycle 235 · public research",
+  "endpoint": "An event floor",
+  "finding": "The nominal one-event floor constrains most untreated mutant observations to a single event.",
+  "limits": "Approximate reading and common observation interval assumed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.57",
+  "evidence_sets": [
+    "pmid-42525741"
+  ],
+  "show_limits": true,
+  "source_blob": "a1c6c08df5422aa99896bd4ee2b7a1fb19af8f78",
+  "portfolio": "RP-082",
+  "pmid": "42525741"
+}

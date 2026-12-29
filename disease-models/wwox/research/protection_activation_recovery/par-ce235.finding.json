@@ -1,0 +1,29 @@
+{
+  "id": "par-ce235",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "silence235.md",
+  "line": 7,
+  "topics": [
+    "Sulforaphane",
+    "Recruitment",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-ef235",
+    "finding:par-ed235"
+  ],
+  "context": "WWOX · cycle 235 · public research",
+  "endpoint": "Control-adjusted reversal",
+  "finding": "A five-point shift in hypothetical participation can reverse the small control-adjusted effect.",
+  "limits": "Scenario only. The missing denominator cannot be estimated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.57",
+  "evidence_sets": [
+    "pmid-42525741"
+  ],
+  "show_limits": true,
+  "source_blob": "a1c6c08df5422aa99896bd4ee2b7a1fb19af8f78",
+  "portfolio": "RP-082",
+  "pmid": "42525741"
+}
