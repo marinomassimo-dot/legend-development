@@ -221,3 +221,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 184 · Interneuron recruitment, energy access and late inhibitory output](partners184.md) · Both creatine kinase transcripts and both KATP partners distinguish cell contexts. The Wwox RNA reduction is unresolved in SST. Maintain the supply comparison and exposure holds.
 
 [Cycle 185 · Testing the kinase and KATP contrast against alternative perturbations](selection185.md) · The fixed four-gene contrast is uncommon. Flexible marker selection and weak evidence of Wwox depletion in SST limit specificity. Keep reserve comparisons conditional.
+
+[Cycle 186 · Separating kinase balance from channel state and calcium-dependent release](composition186.md) · The SST kinase pattern persists across matching choices. The channel result has exceptions. Weaken the calcium bypass rationale for lactate plus pyruvate while retaining both positions.

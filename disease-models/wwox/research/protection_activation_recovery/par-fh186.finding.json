@@ -1,0 +1,29 @@
+{
+  "id": "par-fh186",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "composition186.md",
+  "line": 9,
+  "topics": [
+    "SST",
+    "Firing",
+    "Calb2"
+  ],
+  "related": [
+    "finding:par-om185",
+    "finding:par-oi186"
+  ],
+  "context": "WWOX · cycle 186 · public research",
+  "endpoint": "Functional heterogeneity",
+  "finding": "SST subtypes differ in sustained discharge during current steps.",
+  "limits": "No direct Wwox or metabolism comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.08",
+  "evidence_sets": [
+    "pmid-37463742"
+  ],
+  "show_limits": true,
+  "source_blob": "71e8717881d4841cb7d94796610f4d96a4a73879",
+  "portfolio": "RP-082",
+  "pmid": "37463742"
+}

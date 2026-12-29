@@ -1,0 +1,29 @@
+{
+  "id": "par-rd186",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "composition186.md",
+  "line": 33,
+  "topics": [
+    "Lactate",
+    "Pyruvate",
+    "Creatine"
+  ],
+  "related": [
+    "finding:par-ca186",
+    "finding:par-cc186",
+    "finding:par-co185"
+  ],
+  "context": "WWOX · cycle 186 · public research",
+  "endpoint": "Rank decision",
+  "finding": "Weaken the proposed calcium bypass rationale for mixed substrates.",
+  "limits": "Does not exclude supplementation at fixed glucose.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.08",
+  "evidence_sets": [
+    "pmid-31862210"
+  ],
+  "show_limits": true,
+  "source_blob": "71e8717881d4841cb7d94796610f4d96a4a73879",
+  "portfolio": "RP-077"
+}
