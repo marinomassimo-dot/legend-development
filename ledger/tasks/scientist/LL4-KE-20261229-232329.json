@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active. K1. Index, paired reviews, RP-082 and discovery ledger agree at 93f5de138. Primary cycle numbering reserved for ongoing parallel work.",
+  "CURRENT_STATE": "Active K3. Original clock retained.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -37,14 +37,20 @@
     "K1-L": {
       "method": "Lavoisier independent method delegate",
       "request": "Identify first measurable failure of recruitment, release or postsynaptic inhibition. Recheck denominator and comparable work.",
-      "status": "dispatching",
-      "revision": "837f600c1"
+      "status": "received",
+      "revision": "837f600c1",
+      "reader": "k1_lavoisier",
+      "evidence": "PMCID PMC8609180 Table 1 and Fig 4, AES 2026 1.019",
+      "impact": "Separate recruitment and spike transfer. Preserve native chloride and the event denominator."
     },
     "K1-G": {
       "method": "Galeno v2.0 background",
-      "request": "Exposure and feasibility of energy substrate comparisons",
-      "status": "planned",
-      "revision": "837f600c1"
+      "request": "Exposure and feasibility of energy substrate comparisons and levetiracetam as a transporter probe.",
+      "status": "received",
+      "revision": "837f600c1",
+      "reader": "k1_galeno",
+      "evidence": "PMIDs 42421547 18165320 17997838 with K1-G locators",
+      "impact": "Plasma creatine is not joint pyruvate exposure. Separate SV2A from a putative bicarbonate transport effect."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -54,25 +60,123 @@
       "steps": [
         {
           "step": "Does a delayed weak response in Wwox tissue track intracellular bicarbonate, CO2 or pH once potassium and glial pH have normalized?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
         },
         {
           "step": "Which cell fails first during this interval, an inhibitory neuron at recruitment, its terminal at release or the target at native chloride?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
         },
         {
           "step": "Does varying the time between identical weak inputs expose a Kv7 or HCN signature at comparable membrane voltage and energy state?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
         },
         {
           "step": "Does creatine with pyruvate improve both first access and repeated inhibition beyond either constituent once lactate, local buffering and substrate utilization are accounted for?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
         },
         {
           "step": "Reconcile and verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Does a paired cortical cell-class comparison recapitulate the effect seen in the hippocampus?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Which part of the transporter ratio drives it, and how common is the pattern across unrelated guide assignments?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Can one acidic compartment improve release while worsening the postsynaptic response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Is levetiracetam an informative bicarbonate probe in the relevant compartment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Does the cortical separation survive a background comparison using identical animal support for each assignment?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which delivery or timing constraint separates a useful energy probe from generic suppression?",
+          "status": "TODO"
+        },
+        {
+          "step": "Verify records and next four",
           "status": "TODO"
         }
       ]
     }
+  },
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-29T23:44:19Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md",
+    "findings": [
+      "Lower Adora1 survives alternative CA1 and CA3 marker choices.",
+      "Interneuron threshold-to-peak amplitude and recruitment can diverge.",
+      "Slc4a8 challenge increases paired facilitation despite lower population spikes.",
+      "Plasma creatine does not establish simultaneous brain pyruvate exposure."
+    ],
+    "change": "Separate evoked recruitment and terminal transfer.",
+    "limits": "Single pooled mouse matrix per condition. No verified WWOX functional rescue.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does a paired cortical cell-class comparison recapitulate the effect seen in the hippocampus?",
+      "Which part of the transporter ratio drives it, and how common is the pattern across unrelated guide assignments?",
+      "Can one acidic compartment improve release while worsening the postsynaptic response?",
+      "Is levetiracetam an informative bicarbonate probe in the relevant compartment?"
+    ]
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-29T23:44:19Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md",
+    "findings": [
+      "Paired cortical Slc4a10/Slc4a8 contrast 1.186 in 45 mice.",
+      "157/1935 other assignments separate at least as far with common depth cuts.",
+      "Conditional sample product below 78% of WT despite partial frequency gain.",
+      "Levetiracetam is not a selective test of neuronal bicarbonate transport."
+    ],
+    "change": "Prioritize per-cell charge and native output over miniature frequency alone.",
+    "limits": "No hippocampal PV transfer. Separate models and no proof of terminal pH recovery.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does the cortical separation survive a background comparison using identical animal support for each assignment?",
+      "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
+      "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
+      "Which delivery or timing constraint separates a useful energy probe from generic suppression?"
+    ]
   }
 }

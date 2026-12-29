@@ -1,0 +1,6 @@
+group	recordings	frequency_Hz	SEM_frequency	charge_fC	SEM_charge	product_fC_s	lo	hi	rounded_lo	rounded_hi
+bicarb_WT	12	5.0	0.5	199.2	20.1	996.0	885.45	1106.55	863.885	1128.12
+bicarb_KO	19	2.2	0.3	143.3	9.8	315.26	262.34	368.18	245.9325	384.5925
+bicarb_KO_TriMA	11	3.7	0.59	145.8	20.9	539.46	416.15	662.77	407.335	671.59
+HEPES_WT	12	2.9	0.3	206.4	21.5	598.56	527.61	669.51	505.13	691.995
+HEPES_KO	14	2.5	0.3	210.2	22.0	525.5	439.7	611.3	414.54	636.465
