@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 233 · 2026-12-29 06:59:24 UTC
+
+[Paired delivery review](2026-12-29.55.json) · [Evidence and decision](../../protection_activation_recovery/lys233.md)
+
+The acetoacetate reaction requires a relevant P6C pool. No evidence for penalizing paired ketone exposure in WOREE.
+
 ### Cycle 232 · 2026-12-29 06:55:22 UTC
 
 [Paired delivery review](2026-12-29.54.json) · [Evidence and decision](../../protection_activation_recovery/local232.md)

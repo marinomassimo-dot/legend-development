@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could astrocyte redox control neuronal activity independently of a PLP sink?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 233 · targeted results. PMID 42525741, GSE158681 and GSE158682.",
+ "causal_statement": "A persistent glial response may curtail spontaneous or evoked activity without tracking seizure threshold.",
+ "falsifier": "Absent glial redox and ion phenotypes despite reduced activity would weaken this route.",
+ "transfer_limit": "ALDH7A1 deficiency is distinct from WWOX. No WWOX astrocyte protein or P6C measurement here.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/lys233.md) · RP-082"
+ ]
+}

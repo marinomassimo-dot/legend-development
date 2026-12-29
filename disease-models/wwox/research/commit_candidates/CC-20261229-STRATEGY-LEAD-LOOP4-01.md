@@ -219,3 +219,7 @@ The subclass contrast warrants localization outside Pvalb. Withhold an inference
 ### [Cycle 232 · Lamp5 comparison reveals a possible cost of restoring the shunt](../protection_activation_recovery/local232.md)
 
 The Lamp5 contrast strengthens as a localization question. Net enzyme activity and sign remain open. Challenge lysine and PLP sequestration, upstream supply, competing inhibitors and functional translation. Proposed evidence qualification only.
+
+### [Cycle 233 · Do the lysine branches support an unrecognized PLP sink?](../protection_activation_recovery/lys233.md)
+
+Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte and activation result. Audit sulforaphane and ion signatures, glial attribution, and consequences for activation versus seizure burden. Proposed evidence qualification only.

@@ -1,0 +1,31 @@
+{
+  "id": "par-ca233",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "lys233.md",
+  "line": 7,
+  "topics": [
+    "AASS",
+    "P6C",
+    "PLP"
+  ],
+  "related": [
+    "finding:par-ly233",
+    "finding:par-at233",
+    "finding:par-kt233"
+  ],
+  "context": "WWOX · cycle 233 · public research",
+  "endpoint": "Carbon attribution",
+  "finding": "Direct isotope and genetic evidence in another disease prioritizes the saccharopine route.",
+  "limits": "No measured P6C excess in WWOX. Incomplete normalization remains possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.55",
+  "evidence_sets": [
+    "pmid-40335153",
+    "pmid-41158987"
+  ],
+  "show_limits": true,
+  "source_blob": "fa0a815a1a4c2e8dd3660de0e0b0c9dd23db9e08",
+  "portfolio": "RP-082",
+  "pmid": "40335153"
+}

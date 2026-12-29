@@ -1,0 +1,7 @@
+study	layer	gene	columns	positive
+GSE158681	all	SLC25A21	5	4
+GSE158681	coding	SLC25A21	5	4
+GSE158681-nestin	all	SLC25A21	4	3
+GSE158681-nestin	coding	SLC25A21	4	3
+GSE158681-null	coding	AADAT	5	4
+GSE158682	coding	AADAT	7	6

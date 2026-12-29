@@ -1426,3 +1426,9 @@ The subclass contrast warrants localization outside Pvalb. Withhold an inference
 [Lamp5 comparison reveals a possible cost of restoring the shunt](../protection_activation_recovery/local232.md) · [Paired review](2026-12-29.54.json)
 
 The Lamp5 contrast strengthens as a localization question. Net enzyme activity and sign remain open.
+
+### Cycle 233 · 2026-12-29 06:59:24 UTC
+
+[Do the lysine branches support an unrecognized PLP sink?](../protection_activation_recovery/lys233.md) · [Paired review](2026-12-29.55.json)
+
+Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte and activation result.
