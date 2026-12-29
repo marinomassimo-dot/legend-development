@@ -1,0 +1,30 @@
+{
+  "id": "ck-glul-release",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 48,
+  "topics": [
+    "SLC38A3",
+    "SLC38A5",
+    "GLUL"
+  ],
+  "related": [
+    "finding:ck-glul-transfer",
+    "finding:ck-glul-sodium",
+    "finding:ck-glul-export",
+    "finding:astro-carbon-release"
+  ],
+  "context": "Glial cultures outside WWOX.",
+  "endpoint": "Does more intracellular glutamine imply better transfer?",
+  "finding": "SN1 and SN2 silencing increased intracellular glutamine about 3.5-fold.",
+  "limits": "Intracellular storage cannot identify delivery.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmid26442479",
+    "pmid15390112"
+  ],
+  "show_limits": true
+}

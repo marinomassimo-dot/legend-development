@@ -1,0 +1,29 @@
+{
+  "id": "ck-glul-specificity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 42,
+  "topics": [
+    "Creatine",
+    "CKB",
+    "ATP"
+  ],
+  "related": [
+    "finding:ck-glul-entry",
+    "finding:ck-glul-peak",
+    "finding:ck-glul-loading"
+  ],
+  "context": "Two bouts of modeled glial work with full PCr recharge.",
+  "endpoint": "Is this a creatine-specific response?",
+  "finding": "The equations also admit an ideal ATP buffer of equal usable size.",
+  "limits": "CK dynamics and loading unmeasured.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ck-glul-storage-v1"
+  ],
+  "show_limits": true
+}

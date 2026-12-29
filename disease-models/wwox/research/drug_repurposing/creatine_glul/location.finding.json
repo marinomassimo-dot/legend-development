@@ -1,0 +1,25 @@
+{
+  "id": "ck-glul-location",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 25,
+  "topics": [
+    "SLC38A5"
+  ],
+  "related": [
+    "finding:ck-glul-transfer",
+    "finding:astro-carbon-barrier"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "Is Slc38a5 specific to glia?",
+  "finding": "Slc38a5 contributes 3 and 0 UMIs in the main glial gate versus 12 and 10 in disjoint vascular profiles.",
+  "limits": "Marker assignments are imperfect.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

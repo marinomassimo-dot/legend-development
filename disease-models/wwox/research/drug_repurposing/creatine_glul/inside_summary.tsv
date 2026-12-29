@@ -1,0 +1,9 @@
+MPC	existing	work	settings	baseline	extra	gained	gain_already_flat
+intact	one	8	1024	883	884	1	1
+intact	variable	8	1024	874	884	10	NA
+intact	one	9	1024	845	851	6	6
+intact	variable	9	1024	816	851	35	NA
+mpc_low	one	8	1024	285	286	1	1
+mpc_low	variable	8	1024	271	286	15	NA
+mpc_low	one	9	1024	245	250	5	5
+mpc_low	variable	9	1024	224	248	24	NA

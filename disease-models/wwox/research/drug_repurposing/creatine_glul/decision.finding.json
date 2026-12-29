@@ -1,0 +1,38 @@
+{
+  "id": "ck-glul-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 52,
+  "topics": [
+    "Creatine",
+    "GLUL",
+    "CKB",
+    "SLC38A3",
+    "SLC38A5"
+  ],
+  "related": [
+    "finding:ck-glul-entry",
+    "finding:ck-glul-peak",
+    "finding:ck-glul-export",
+    "finding:ck-glul-loading",
+    "finding:ck-glul-sodium",
+    "finding:ala-redox-decision",
+    "finding:ala-gpt2-excursion"
+  ],
+  "context": "Prospective matched neural comparison.",
+  "endpoint": "What would change the creatine decision?",
+  "finding": "Require verified PCr loading, second-bout glial transfer and preserved inhibition without more excitation at equal work.",
+  "limits": "No WWOX creatine outcome.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ck-glul-storage-v1",
+    "gse158684-syn1-p17-hippocampus",
+    "pmid16914680",
+    "pmid20107056"
+  ],
+  "show_limits": true
+}

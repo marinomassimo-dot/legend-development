@@ -1,0 +1,30 @@
+{
+  "id": "ck-glul-sensitivity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 21,
+  "topics": [
+    "ATP1A2",
+    "SLC38A3",
+    "CKB",
+    "GLUL"
+  ],
+  "related": [
+    "finding:ck-glul-rna",
+    "finding:ck-glul-sodium",
+    "finding:ck-glul-location",
+    "finding:ck-glul-transfer"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "Do the signals survive technical thinning?",
+  "finding": "Of 512 adjusted technical redraws at depth 1500, Ckb rises in 511, Glul in 510 and Atp1a2 falls in 512. The transporter to Glul ratio falls in 183.",
+  "limits": "Reanalysis of the same pools. No animal-level inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,5 @@
+# Prior question
+
+If glial glutamine delivery fails because active intervals exceed local ATP supply, a larger phosphocreatine store should restore output in some settings at unchanged carbon supply, even when it must fully recharge. A gain lost under recharge is finite borrowing. If export or net carbon limits dominate, extra storage should not help. Primary comparison uses glucose and glutamate without an experimental added fuel. Vary MPC before conditioning on an unverified defect. Match required output, recapture, sodium and demand. Test a true peak, an average load and a narrow export ceiling. No mapping from RNA to any constraint.
+
+In GSE158684 test for creatine entry, synthesis and CK machinery in astrocyte-enriched nuclei. Challenge a supply explanation using alternative gates, other cell populations and depth. Treat SLC38A3/A5 separately from GLUL. Compare within-library ratios in whole samples. A parallel increase in released glutamine cannot be assumed from RNA. At fixed activity extra excitatory release would preclude advancement.

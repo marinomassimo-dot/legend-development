@@ -1,0 +1,29 @@
+{
+  "id": "ck-glul-peak",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 38,
+  "topics": [
+    "Creatine",
+    "ATP",
+    "PCr"
+  ],
+  "related": [
+    "finding:ck-glul-primary",
+    "finding:ck-glul-specificity",
+    "finding:ck-glul-decision"
+  ],
+  "context": "Two bouts of modeled glial work with full PCr recharge.",
+  "endpoint": "When does buffering help?",
+  "finding": "At work 9, gains fall from 128 and 16 on the binary grid to 6 and 5 in the interior. All also succeed with smoother work.",
+  "limits": "Assumed reserve and uptake. No WWOX flux, exposure or electrophysiology.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ck-glul-storage-v1"
+  ],
+  "show_limits": true
+}

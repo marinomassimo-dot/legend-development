@@ -1,0 +1,29 @@
+{
+  "id": "ck-glul-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 19,
+  "topics": [
+    "SLC6A8",
+    "CKMT1",
+    "CKB",
+    "Creatine"
+  ],
+  "related": [
+    "finding:ck-glul-rna",
+    "finding:ck-glul-loading",
+    "finding:ck-glul-decision"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "Is direct creatine uptake supported?",
+  "finding": "Slc6a8 weighted ratio 2.04 becomes 0.76 unweighted on 19 and 14 UMIs.",
+  "limits": "Sparse detection cannot establish uptake or absence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}
