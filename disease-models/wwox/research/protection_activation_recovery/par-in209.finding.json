@@ -1,0 +1,28 @@
+{
+  "id": "par-in209",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "observability209.md",
+  "line": 3,
+  "topics": [
+    "PCCB",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-ne208",
+    "finding:par-ob209"
+  ],
+  "context": "WWOX · cycle 209 · public research",
+  "endpoint": "Independence",
+  "finding": "All 168 U1M counts are recoverable from the scaled rate within 0.005 spikes.",
+  "limits": "Rows are not independent biological units.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.31",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "e18c38c7bc89c5df46fdfa85bb8f332b5472bdbc",
+  "portfolio": "RP-082",
+  "pmid": "37620341"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-ms209",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "observability209.md",
+  "line": 9,
+  "topics": [
+    "Synchrony",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-ix209",
+    "finding:par-ob209"
+  ],
+  "context": "WWOX · cycle 209 · public research",
+  "endpoint": "Missingness bound",
+  "finding": "Differential missingness could erase the mean change only beyond the observed arm maxima on a common grid.",
+  "limits": "The grid itself is unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.31",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "e18c38c7bc89c5df46fdfa85bb8f332b5472bdbc",
+  "portfolio": "RP-082"
+}

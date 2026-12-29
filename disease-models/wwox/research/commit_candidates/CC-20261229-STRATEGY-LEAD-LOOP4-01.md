@@ -123,3 +123,7 @@ Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel c
 ### [Cycle 208 · Which GABA deficit closes?](../protection_activation_recovery/pool208.md)
 
 α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established. Audit the independence of spike and firing readouts, index coverage and functional relevance. Proposed evidence qualification only.
+
+### [Cycle 209 · Counting spikes twice and losing observability](../protection_activation_recovery/observability209.md)
+
+168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs. Audit spontaneous timing with complete spike trains, within-unit changes and channel selection. Proposed evidence qualification only.

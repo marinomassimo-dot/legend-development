@@ -267,3 +267,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 207 · A change of comparator changes the Pvalb population](specificity207.md) · Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel comparisons on hold.
 
 [Cycle 208 · Which GABA deficit closes?](pool208.md) · α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established.
+
+[Cycle 209 · Counting spikes twice and losing observability](observability209.md) · 168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.

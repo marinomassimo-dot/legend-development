@@ -1,0 +1,28 @@
+{
+  "id": "par-ex209",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "observability209.md",
+  "line": 17,
+  "topics": [
+    "Perampanel",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-cc209",
+    "finding:par-av208"
+  ],
+  "context": "WWOX · cycle 209 · public research",
+  "endpoint": "Exposure",
+  "finding": "Measured free plasma concentrations are insufficient to establish neuronal engagement.",
+  "limits": "No paired free brain exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.31",
+  "evidence_sets": [
+    "pmid-39964192"
+  ],
+  "show_limits": true,
+  "source_blob": "e18c38c7bc89c5df46fdfa85bb8f332b5472bdbc",
+  "portfolio": "RP-082",
+  "pmid": "39964192"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-ob209",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "observability209.md",
+  "line": 5,
+  "topics": [
+    "PCCB",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-in209",
+    "finding:par-ix209",
+    "finding:par-ms209"
+  ],
+  "context": "WWOX · cycle 209 · public research",
+  "endpoint": "Observability",
+  "finding": "Index entries are fewer than rate entries and lack well identifiers.",
+  "limits": "Sheet coverage does not identify why a measure is absent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.31",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "e18c38c7bc89c5df46fdfa85bb8f332b5472bdbc",
+  "portfolio": "RP-081"
+}

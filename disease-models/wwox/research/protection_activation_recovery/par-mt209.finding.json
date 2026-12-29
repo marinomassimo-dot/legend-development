@@ -1,0 +1,29 @@
+{
+  "id": "par-mt209",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "observability209.md",
+  "line": 11,
+  "topics": [
+    "Cx45",
+    "STTC",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-ix209",
+    "finding:par-tr209"
+  ],
+  "context": "WWOX · cycle 209 · public research",
+  "endpoint": "Method check",
+  "finding": "Retinal correlations illustrate rate sensitivity of an alternative estimator.",
+  "limits": "No attribution to this organoid index.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.31",
+  "evidence_sets": [
+    "pmid-25339742"
+  ],
+  "show_limits": true,
+  "source_blob": "e18c38c7bc89c5df46fdfa85bb8f332b5472bdbc",
+  "portfolio": "RP-082",
+  "pmid": "25339742"
+}

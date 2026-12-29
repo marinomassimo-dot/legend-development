@@ -1282,3 +1282,9 @@ Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel c
 [Which GABA deficit closes?](../protection_activation_recovery/pool208.md) · [Paired review](2026-12-29.30.json)
 
 α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established.
+
+### Cycle 209 · 2026-12-29 05:10:07 UTC
+
+[Counting spikes twice and losing observability](../protection_activation_recovery/observability209.md) · [Paired review](2026-12-29.31.json)
+
+168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does restored coordination survive conditioning on observation coverage and firing rate?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 209 · targeted results. PMID 37620341 and PMID 25339742.",
+ "causal_statement": "The chance of an observable organized response could change separately from the timing of detected events.",
+ "falsifier": "A change persisting with the same channels, work, latency and denominators would weaken a sampling-only explanation.",
+ "transfer_limit": "No cross-model equivalence of timing indices or wells.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/observability209.md) · RP-082"
+ ]
+}
