@@ -309,3 +309,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 228 · Regional Pdxk to Pdxp contrast on the same mice](contrast228.md) · Keep a regional PDXK to PDXP question with modest specificity. No evidence of a shared GABA mechanism.
 
 [Cycle 229 · A cofactor ratio can rise even when active cofactor falls](chem229.md) · Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory function.
+
+[Cycle 230 · GABA disposal is a rival to precursor failure](peer230.md) · Keep GABA disposal separate from production. An elevated pool need not improve inhibition.

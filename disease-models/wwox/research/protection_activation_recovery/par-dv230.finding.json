@@ -1,0 +1,30 @@
+{
+  "id": "par-dv230",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "peer230.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "Exposure",
+    "TMS"
+  ],
+  "related": [
+    "finding:par-fn230",
+    "finding:par-ie218"
+  ],
+  "context": "WWOX · cycle 230 · public research",
+  "endpoint": "Access",
+  "finding": "Human brain GABA and later cortical inhibition can change in separate studies.",
+  "limits": "No direct comparison of vesicular GABA, late release or combination exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.52",
+  "evidence_sets": [
+    "pmid-8960747",
+    "pmid-15518635"
+  ],
+  "show_limits": true,
+  "source_blob": "23350cdaf09de645ad2c8dda7a9f6a3da08764b9",
+  "portfolio": "RP-082",
+  "pmid": "8960747"
+}

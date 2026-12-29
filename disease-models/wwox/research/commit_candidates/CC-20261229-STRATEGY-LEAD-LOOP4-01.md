@@ -207,3 +207,7 @@ Keep a regional PDXK to PDXP question with modest specificity. No evidence of a 
 ### [Cycle 229 · A cofactor ratio can rise even when active cofactor falls](../protection_activation_recovery/chem229.md)
 
 Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory function. Challenge synthesis against GABA disposal, coupled energy, synaptic output and chemical evidence. Proposed evidence qualification only.
+
+### [Cycle 230 · GABA disposal is a rival to precursor failure](../protection_activation_recovery/peer230.md)
+
+Keep GABA disposal separate from production. An elevated pool need not improve inhibition. Challenge mitochondrial specificity, within-animal PV differences, carbon disposal and activity-dependent failure. Proposed evidence qualification only.

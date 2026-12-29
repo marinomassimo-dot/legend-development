@@ -1,0 +1,31 @@
+{
+  "id": "par-cb230",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "peer230.md",
+  "line": 9,
+  "topics": [
+    "GABA",
+    "SLC6A11",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-ga230",
+    "finding:par-op217",
+    "finding:par-fn230"
+  ],
+  "context": "WWOX · cycle 230 · public research",
+  "endpoint": "Carbon fate",
+  "finding": "GABA carbon can support glial oxidation via uptake.",
+  "limits": "The contribution to repeated neuronal work is unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.52",
+  "evidence_sets": [
+    "pmid-23745684",
+    "pmid-32584476"
+  ],
+  "show_limits": true,
+  "source_blob": "23350cdaf09de645ad2c8dda7a9f6a3da08764b9",
+  "portfolio": "RP-077",
+  "pmid": "23745684"
+}

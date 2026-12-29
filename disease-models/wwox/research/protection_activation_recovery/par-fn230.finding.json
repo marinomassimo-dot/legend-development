@@ -1,0 +1,30 @@
+{
+  "id": "par-fn230",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "peer230.md",
+  "line": 11,
+  "topics": [
+    "ABAT",
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-cb230",
+    "finding:par-ct218",
+    "finding:par-dv230"
+  ],
+  "context": "WWOX · cycle 230 · public research",
+  "endpoint": "Functional warning",
+  "finding": "A rise in tonic inhibition can coexist with a fall in sustained inhibitory current.",
+  "limits": "Chronic exposure in rat culture with selected successful responses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.52",
+  "evidence_sets": [
+    "pmid-12612025"
+  ],
+  "show_limits": true,
+  "source_blob": "23350cdaf09de645ad2c8dda7a9f6a3da08764b9",
+  "portfolio": "RP-082",
+  "pmid": "12612025"
+}

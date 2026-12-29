@@ -1,0 +1,32 @@
+{
+  "id": "par-ga230",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "peer230.md",
+  "line": 3,
+  "topics": [
+    "ABAT",
+    "GAD2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-cd220",
+    "finding:par-or226",
+    "finding:par-ge230"
+  ],
+  "context": "WWOX · cycle 230 · public research",
+  "endpoint": "Apparent recurrence",
+  "finding": "At P17 two near-identical ratios conceal distinct component changes.",
+  "limits": "Human organoids show increased absolute relative abundance after normalization, not demonstrated depletion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.52",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "23350cdaf09de645ad2c8dda7a9f6a3da08764b9",
+  "portfolio": "RP-082"
+}
