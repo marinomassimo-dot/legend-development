@@ -1,0 +1,31 @@
+{
+  "id": "par-re197",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "assignment197.md",
+  "line": 31,
+  "topics": [
+    "ATP",
+    "Activity",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-od197",
+    "finding:par-su196"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Rate and exposure",
+  "finding": "At equal command count, more rapid input can deplete more ATP with less output.",
+  "limits": "Production time also differs. Salt kinetics do not establish joint exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "pmid-40916622",
+    "pmid-17997838"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-077",
+  "pmid": "40916622"
+}

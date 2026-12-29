@@ -75,3 +75,7 @@ The strongest interpretable Nptn and Gabrg2 developmental comparison is in excit
 ### [Cycle 196 · A calcium-sensitive carrier can change its apparent isoform balance through selective loss](../protection_activation_recovery/carrier196.md)
 
 The cortical included fraction rises mainly as the estimated skipped pool falls. Preserve the reserve comparison without inferring calcium gain. Challenge the exon interpretation with junction counts, class and start choice before attributing a new transport phenotype. Proposed evidence qualification only.
+
+### [Cycle 197 · The same junction totals admit opposite assignments to a carrier isoform](../protection_activation_recovery/assignment197.md)
+
+Keep the aggregate skipped pool open. Weaken attribution to one start pair and compare functional output against reserve at the same rate. Examine the range of workloads that separate available ATP, evoked output and recovery. Proposed evidence qualification only.

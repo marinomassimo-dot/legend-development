@@ -243,3 +243,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 195 · A cell-resolved developmental reference changes the interpretation](classes195.md) · The strongest interpretable Nptn and Gabrg2 developmental comparison is in excitatory layers. No direct assignment to PV cells. Keep energy and GABA comparisons conditional.
 
 [Cycle 196 · A calcium-sensitive carrier can change its apparent isoform balance through selective loss](carrier196.md) · The cortical included fraction rises mainly as the estimated skipped pool falls. Preserve the reserve comparison without inferring calcium gain.
+
+[Cycle 197 · The same junction totals admit opposite assignments to a carrier isoform](assignment197.md) · Keep the aggregate skipped pool open. Weaken attribution to one start pair and compare functional output against reserve at the same rate.

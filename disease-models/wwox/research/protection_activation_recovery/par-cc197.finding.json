@@ -1,0 +1,32 @@
+{
+  "id": "par-cc197",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "assignment197.md",
+  "line": 25,
+  "topics": [
+    "SLC25A24",
+    "SLC25A25",
+    "Calcium",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-cb196",
+    "finding:par-cr196",
+    "finding:par-od197"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Cation control",
+  "finding": "ATP complexation can mimic cation-dependent regulation even after removal of a sensor domain in a paralog.",
+  "limits": "No free calcium response curve in WWOX. Thermal evidence supports a direct effect also.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "pmid-30080851",
+    "pmid-28350015"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-077",
+  "pmid": "30080851"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-ag197",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "assignment197.md",
+  "line": 9,
+  "topics": [
+    "Slc25a25",
+    "Maturation",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-ag193",
+    "finding:par-mi197"
+  ],
+  "context": "WWOX · cycle 197 · public research",
+  "endpoint": "Development",
+  "finding": "Cortical inclusion falls from 54.7% at P7 to 28.0% at P30 then returns to 47.9% at P110.",
+  "limits": "Two unperturbed libraries per age. The same value can occur at different ages.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.19",
+  "evidence_sets": [
+    "pmid-29875359"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2e6010276fc67a71fd51c3bc8efa56c600c582",
+  "portfolio": "RP-081",
+  "pmid": "29875359"
+}
