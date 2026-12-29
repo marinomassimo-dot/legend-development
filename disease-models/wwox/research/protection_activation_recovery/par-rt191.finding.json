@@ -1,0 +1,28 @@
+{
+  "id": "par-rt191",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "scaffold191.md",
+  "line": 17,
+  "topics": [
+    "Amplitude",
+    "Threshold",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ia191",
+    "finding:par-cr191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Return",
+  "finding": "A late crossing reappears in 10 of 20 SST cases at stronger input after three consecutive misses.",
+  "limits": "Sequence of distinct inputs, no equal-command recovery estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-082"
+}

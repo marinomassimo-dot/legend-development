@@ -1,0 +1,31 @@
+{
+  "id": "par-cr191",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "scaffold191.md",
+  "line": 31,
+  "topics": [
+    "GABA",
+    "Axon",
+    "PV"
+  ],
+  "related": [
+    "finding:par-wv190",
+    "finding:par-rt191",
+    "finding:par-il191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Compensating release",
+  "finding": "Somatic waveform, distal propagation and release can diverge.",
+  "limits": "External perturbation and preprint, no SST or Wwox assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-15917463",
+    "pmid-41676634"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-082",
+  "pmid": "15917463"
+}

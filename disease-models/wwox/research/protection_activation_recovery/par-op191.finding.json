@@ -1,0 +1,32 @@
+{
+  "id": "par-op191",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scaffold191.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "PV",
+    "Ank1",
+    "Acan",
+    "Sptb"
+  ],
+  "related": [
+    "finding:par-tc191",
+    "finding:par-mc191",
+    "finding:par-pa191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Opposing measurements",
+  "finding": "Within paired PV support, Ank1 and Kcnc1 are not lower, while Sptb and Acan move down.",
+  "limits": "Only 48 targeted PV nuclei. No protein evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

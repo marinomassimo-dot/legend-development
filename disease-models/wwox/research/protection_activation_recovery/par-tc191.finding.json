@@ -1,0 +1,32 @@
+{
+  "id": "par-tc191",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "scaffold191.md",
+  "line": 21,
+  "topics": [
+    "Ank1",
+    "Pvalb",
+    "Sptb",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-op191",
+    "finding:par-sc190"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Tissue contrast",
+  "finding": "P17 coding Ank1 about 0.815 in two regions but no stable downward direction relative to Pvalb.",
+  "limits": "PV expression changes with cell state.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-30290271",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-081",
+  "pmid": "30290271"
+}

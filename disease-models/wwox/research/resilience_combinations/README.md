@@ -1174,3 +1174,9 @@ The SST type association does not generalize to individual half-window ratios. R
 [A one-event bound and a direct check of current-dependent failure](../protection_activation_recovery/onset190.md) · [Paired review](2026-12-29.12.json)
 
 The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves.
+
+### Cycle 191 · 2026-12-29 02:46:58 UTC
+
+[Voltage detection, input scale and the ankyrin alternative](../protection_activation_recovery/scaffold191.md) · [Paired review](2026-12-29.13.json)
+
+The simple PV Ank1 shortage loses support. Verify isoform localization and net structure. Retain the current channel pair holds.

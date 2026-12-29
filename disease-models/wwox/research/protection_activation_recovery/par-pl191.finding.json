@@ -1,0 +1,28 @@
+{
+  "id": "par-pl191",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "scaffold191.md",
+  "line": 11,
+  "topics": [
+    "Depolarization",
+    "Threshold",
+    "SST"
+  ],
+  "related": [
+    "finding:par-dt191",
+    "finding:par-ia191"
+  ],
+  "context": "WWOX · cycle 191 · public research",
+  "endpoint": "Plateau",
+  "finding": "Eight of nine SST cells with neither late crossing had a terminal median voltage above −30 mV.",
+  "limits": "No direct measure of block, protection or viability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.13",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "0aeaa5c6f31b3110b1795d3661eb845311038e02",
+  "portfolio": "RP-082"
+}

@@ -51,3 +51,7 @@ The SST type association does not generalize to individual half-window ratios. R
 ### [Cycle 190 · A one-event bound and a direct check of current-dependent failure](../protection_activation_recovery/onset190.md)
 
 The class gap survives the one-event bound. Fixed current amplifies apparent late failure. No channel pairing moves. Separate loss of crossings from attenuation and test whether a scaffold deficit contributes. Proposed evidence qualification only.
+
+### [Cycle 191 · Voltage detection, input scale and the ankyrin alternative](../protection_activation_recovery/scaffold191.md)
+
+The simple PV Ank1 shortage loses support. Verify isoform localization and net structure. Retain the current channel pair holds. Audit the long Kv3.1 tail, Sptb, Acan and compartment-specific evidence. Proposed evidence qualification only.

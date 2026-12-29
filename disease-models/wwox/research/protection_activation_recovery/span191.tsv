@@ -1,0 +1,7 @@
+family	criterion	observed	unavailable	current	relative	above_peak	tail	tail_shift	later_return	early	above30	above20
+Pvalb	main	18	2	640.0	5.58333	80.0	-21.2472	44.2908	0	18	14	3
+Pvalb	zero	16	4	660.0	6.93333	100.0	-20.4548	47.76355	2	16	11	8
+Pvalb	both	16	4	660.0	7.01667	120.0	-19.55105	47.76355	2	16	12	9
+Sst	main	20	0	300.0	6.83333	70.0	-23.9251	43.0912	2	20	18	0
+Sst	zero	20	0	410.0	9.33333	120.0	-20.81595	46.3695	9	20	18	9
+Sst	both	20	0	410.0	9.33333	120.0	-20.81595	46.7775	10	20	18	9
