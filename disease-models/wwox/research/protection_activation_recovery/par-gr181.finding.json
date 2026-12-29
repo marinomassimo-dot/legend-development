@@ -1,0 +1,30 @@
+{
+  "id": "par-gr181",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunits181.md",
+  "line": 23,
+  "topics": [
+    "GRIN1",
+    "Splicing",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-ph181",
+    "finding:par-gr180",
+    "finding:par-dg181"
+  ],
+  "context": "WWOX · cycle 181 · public research",
+  "endpoint": "Receptor choice",
+  "finding": "Hippocampal N1 fraction increases 10.14 points. The all-path cortical C1 contrast crosses zero on single omissions.",
+  "limits": "Deletion contrasts and age windows share an experimental family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.03",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "bbb5bfc745ad07cceb3b1a1cbb74d39a772b1054",
+  "portfolio": "RP-081"
+}

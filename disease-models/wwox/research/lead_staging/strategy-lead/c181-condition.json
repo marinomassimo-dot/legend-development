@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does preserved receptor gain masquerade as energy recovery?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 181 · targeted results. GSE158681, GSE158682, PMID 34187890 and PMID 41811234.",
+ "causal_statement": "A change in GluN1 conditioning may sustain a second response even if energetic recovery is unchanged. The effect on inhibition depends on the responding cell.",
+ "falsifier": "If delayed NMDA conditioning is unchanged in both cell classes and improvement survives charge matching with parallel energetic recovery, receptor conditioning is insufficient.",
+ "transfer_limit": "Fitted bulk fractions, forced splice choices and high bath substrate concentrations do not establish a WWOX mechanism.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/subunits181.md) · RP-082"
+ ]
+}

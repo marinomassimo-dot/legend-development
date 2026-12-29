@@ -1,0 +1,30 @@
+{
+  "id": "par-su181",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "subunits181.md",
+  "line": 41,
+  "topics": [
+    "Pyruvate",
+    "Ketones",
+    "GRIN2B"
+  ],
+  "related": [
+    "finding:par-dg181",
+    "finding:par-mc181"
+  ],
+  "context": "WWOX · cycle 181 · public research",
+  "endpoint": "Substrate confound",
+  "finding": "High bath pyruvate and beta-hydroxybutyrate increased NMDA response amplitude and duration in culture.",
+  "limits": "Positive holding potential and large exposure gap. Lactate subunit specificity cannot be assumed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.03",
+  "evidence_sets": [
+    "pmid-41811234",
+    "pmid-27742889"
+  ],
+  "show_limits": true,
+  "source_blob": "bbb5bfc745ad07cceb3b1a1cbb74d39a772b1054",
+  "portfolio": "RP-077",
+  "pmid": "41811234"
+}

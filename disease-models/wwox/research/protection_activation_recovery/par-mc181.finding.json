@@ -1,0 +1,31 @@
+{
+  "id": "par-mc181",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "subunits181.md",
+  "line": 43,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:par-su181",
+    "finding:par-di180",
+    "finding:par-at181"
+  ],
+  "context": "WWOX · cycle 181 · public research",
+  "endpoint": "Matched comparison",
+  "finding": "Compare reserve loading and acute co-exposure separately to distinguish improved recovery from greater recruitment.",
+  "limits": "Secondary spikes are a competing explanation. Pair benefit and brain exposure unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.03",
+  "evidence_sets": [
+    "pmid-18541342",
+    "pmid-41811234"
+  ],
+  "show_limits": true,
+  "source_blob": "bbb5bfc745ad07cceb3b1a1cbb74d39a772b1054",
+  "portfolio": "RP-077",
+  "pmid": "18541342"
+}
