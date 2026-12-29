@@ -1,0 +1,34 @@
+{
+  "id": "terminal-nad-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cycle7.md",
+  "source_blob": "39e45739b00ad1f243c1b31defe64ad89cacd0f1",
+  "line": 28,
+  "topics": [
+    "WWOX",
+    "NMNAT2",
+    "SARM1",
+    "PARP1",
+    "NAMPT",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:terminal-nad-nuclear",
+    "finding:terminal-nad-carbon",
+    "finding:terminal-nad-visual",
+    "finding:terminal-nad-branch"
+  ],
+  "context": "Human WWOX knockout cerebral organoids and conditional mouse tissue.",
+  "endpoint": "Within-library RNA ratios by geometric group contrast.",
+  "finding": "Human SARM1 and PARP1 relative to NMNAT2 rose 1.845 and 2.183 times versus 0.873 and 0.574 in mouse hippocampus.",
+  "limits": "One human line, two retained controls and four knockout libraries. Tissue mixture and the reference transcript change the inference. No assay of enzyme activity.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}
