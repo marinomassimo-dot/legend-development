@@ -223,3 +223,7 @@ The Lamp5 contrast strengthens as a localization question. Net enzyme activity a
 ### [Cycle 233 · Do the lysine branches support an unrecognized PLP sink?](../protection_activation_recovery/lys233.md)
 
 Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte and activation result. Audit sulforaphane and ion signatures, glial attribution, and consequences for activation versus seizure burden. Proposed evidence qualification only.
+
+### [Cycle 234 · Which aspect of activity recovers when astrocyte redox balance improves?](../protection_activation_recovery/activity234.md)
+
+Retain paired priority. Test whether redox recovery changes the fraction recruited independently of rate in active cells. Challenge silent-cell sensitivity, compare matched tissue profiles and test the astrocyte attribution. Proposed evidence qualification only.

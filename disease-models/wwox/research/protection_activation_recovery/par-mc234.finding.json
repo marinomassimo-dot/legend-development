@@ -1,0 +1,30 @@
+{
+  "id": "par-mc234",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "activity234.md",
+  "line": 7,
+  "topics": [
+    "GSR",
+    "ATP1A2",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:par-mp234",
+    "finding:par-dd234",
+    "finding:par-ar233"
+  ],
+  "context": "WWOX · cycle 234 · public research",
+  "endpoint": "Matched RNA contrasts",
+  "finding": "203 of 428 genes from selected sets show smaller absolute treated genotype differences.",
+  "limits": "Gene sets were filtered post hoc and RNA does not measure pump activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.56",
+  "evidence_sets": [
+    "pmid-42525741"
+  ],
+  "show_limits": true,
+  "source_blob": "5023f693d2060ebcecd58765ecb54f9762288565",
+  "portfolio": "RP-082",
+  "pmid": "42525741"
+}

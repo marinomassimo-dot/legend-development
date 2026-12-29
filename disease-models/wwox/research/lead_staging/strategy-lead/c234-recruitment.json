@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does redox support recruit previously silent neurons?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 234 · targeted results. PMID 42525741 Fig. 4 and Table S1.",
+ "causal_statement": "An astrocyte response could change the fraction recruited separately from event rate in already active cells.",
+ "falsifier": "A control-adjusted gain confined to active-cell frequency with unchanged recruitment would weaken re-entry.",
+ "transfer_limit": "Aldh7a1 loss is a separate model. Spontaneous events do not identify useful output.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/activity234.md) · RP-082"
+ ]
+}

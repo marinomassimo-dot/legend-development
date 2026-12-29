@@ -1,0 +1,30 @@
+{
+  "id": "par-tr234",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "activity234.md",
+  "line": 11,
+  "topics": [
+    "Sulforaphane",
+    "NAC",
+    "CSF"
+  ],
+  "related": [
+    "finding:par-rd234",
+    "finding:par-dd234"
+  ],
+  "context": "WWOX · cycle 234 · public research",
+  "endpoint": "Translation",
+  "finding": "The SFN conjugate and adult CSF do not establish brain co-exposure.",
+  "limits": "Different formulation and disease context.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.56",
+  "evidence_sets": [
+    "pmid-39028412",
+    "pmid-42525741"
+  ],
+  "show_limits": true,
+  "source_blob": "5023f693d2060ebcecd58765ecb54f9762288565",
+  "portfolio": "RP-082",
+  "pmid": "39028412"
+}

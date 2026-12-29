@@ -1,0 +1,29 @@
+{
+  "id": "par-rd234",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "activity234.md",
+  "line": 3,
+  "topics": [
+    "ALDH7A1",
+    "Astrocyte",
+    "Seizure"
+  ],
+  "related": [
+    "finding:par-ar233",
+    "finding:par-dd234"
+  ],
+  "context": "WWOX · cycle 234 · public research",
+  "endpoint": "Separation of outcomes",
+  "finding": "Seizure susceptibility and behavior dissociate across tissue-specific models.",
+  "limits": "Different genetic epilepsy and provoked seizures.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.56",
+  "evidence_sets": [
+    "pmid-42525741"
+  ],
+  "show_limits": true,
+  "source_blob": "5023f693d2060ebcecd58765ecb54f9762288565",
+  "portfolio": "RP-082",
+  "pmid": "42525741"
+}

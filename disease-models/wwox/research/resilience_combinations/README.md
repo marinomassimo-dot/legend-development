@@ -1432,3 +1432,9 @@ The Lamp5 contrast strengthens as a localization question. Net enzyme activity a
 [Do the lysine branches support an unrecognized PLP sink?](../protection_activation_recovery/lys233.md) · [Paired review](2026-12-29.55.json)
 
 Hold the PLP-trapping hypothesis in reserve. Pursue the independent astrocyte and activation result.
+
+### Cycle 234 · 2026-12-29 07:06:06 UTC
+
+[Which aspect of activity recovers when astrocyte redox balance improves?](../protection_activation_recovery/activity234.md) · [Paired review](2026-12-29.56.json)
+
+Retain paired priority. Test whether redox recovery changes the fraction recruited independently of rate in active cells.
