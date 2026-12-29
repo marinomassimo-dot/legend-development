@@ -11,3 +11,7 @@ Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its 
 ### [Cycle 180 · Serine racemase and the risk of overcorrecting](../protection_activation_recovery/coagonist180.md)
 
 Keep the P17 nuclear Srr contrast. A generalized shortage loses support in the independent mosaic and organoid comparisons. Retain combination positions. Resolve receptor transcript mixtures, enzyme regulation, developmental windows and tests of energy against recruitment. Proposed evidence qualification only.
+
+### [Cycle 181 · Receptor conditioning and enzyme availability](../protection_activation_recovery/subunits181.md)
+
+Separate delayed receptor gain from metabolic recovery. Full coding paths change the interpretation of hippocampal Srr RNA. Audit local splice junctions and separate receptor removal, extracellular clearance and the initial recruitment threshold. Proposed evidence qualification only.

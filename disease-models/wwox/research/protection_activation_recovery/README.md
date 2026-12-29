@@ -211,3 +211,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 179 · Does the transporter contrast occur in the same cells?](exchange179.md) · Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its experimental position. The tissue contrast reverses in most endothelial enrichments and neuronal glutamine can change NMDA recruitment.
 
 [Cycle 180 · Serine racemase and the risk of overcorrecting](coagonist180.md) · Keep the P17 nuclear Srr contrast. A generalized shortage loses support in the independent mosaic and organoid comparisons. Retain combination positions.
+
+[Cycle 181 · Receptor conditioning and enzyme availability](subunits181.md) · Separate delayed receptor gain from metabolic recovery. Full coding paths change the interpretation of hippocampal Srr RNA.

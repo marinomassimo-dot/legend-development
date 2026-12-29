@@ -1,0 +1,9 @@
+region	deletion	weighting	lower_pp	fitted_pp	upper_pp
+CTX	S	TPM	-23.27651	-2.2041	26.5043
+CTX	S	mass_proxy	-23.92412	-2.28101	26.79979
+HPC	S	TPM	-22.09228	8.57636	32.23298
+HPC	S	mass_proxy	-20.67078	8.92525	31.35084
+HPC	N	TPM	-18.58824	2.3769	27.71346
+HPC	N	mass_proxy	-17.03427	2.50605	26.03181
+HPC	global	TPM	-22.33012	1.50368	26.12618
+HPC	global	mass_proxy	-21.49558	1.54992	25.16547

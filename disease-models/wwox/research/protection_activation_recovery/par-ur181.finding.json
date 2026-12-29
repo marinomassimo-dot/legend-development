@@ -1,0 +1,30 @@
+{
+  "id": "par-ur181",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunits181.md",
+  "line": 11,
+  "topics": [
+    "SRR",
+    "D-serine",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-pd181",
+    "finding:par-bu180",
+    "finding:par-at181"
+  ],
+  "context": "WWOX · cycle 181 · public research",
+  "endpoint": "Composition reversal",
+  "finding": "Hippocampal U inclusion increases 19.89 points across seven paths and falls 10.88 among the three identical coding sequences.",
+  "limits": "The abundant short transcript falls. No evidence that it makes active enzyme.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.03",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "bbb5bfc745ad07cceb3b1a1cbb74d39a772b1054",
+  "portfolio": "RP-081"
+}

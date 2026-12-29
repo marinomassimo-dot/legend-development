@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 181 · 2026-12-29 00:49:36 UTC
+
+[Paired delivery review](2026-12-29.03.json) · [Evidence and decision](../../protection_activation_recovery/subunits181.md)
+
+Retain all positions. The pyruvate bath signal occurred at 125 times an adult interstitial median. The ratio illustrates a transfer gap and cannot predict brain target exposure.
+
 ### Cycle 180 · 2026-12-29 00:36:40 UTC
 
 [Paired delivery review](2026-12-29.02.json) · [Evidence and decision](../../protection_activation_recovery/coagonist180.md)

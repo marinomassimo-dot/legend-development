@@ -1,0 +1,28 @@
+{
+  "id": "par-ph181",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "subunits181.md",
+  "line": 25,
+  "topics": [
+    "GRIN1",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-gr181",
+    "finding:par-dv181"
+  ],
+  "context": "WWOX · cycle 181 · public research",
+  "endpoint": "Phase limit",
+  "finding": "Marginal frequencies alone admit joint changes of both signs in both tissues.",
+  "limits": "These bounds ignore other information in the transcript model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.03",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "bbb5bfc745ad07cceb3b1a1cbb74d39a772b1054",
+  "portfolio": "RP-081"
+}
