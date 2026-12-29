@@ -1,0 +1,29 @@
+{
+  "id": "par-ls202",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "baseline202.md",
+  "line": 27,
+  "topics": [
+    "Ketones",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-en201",
+    "finding:par-rr202"
+  ],
+  "context": "WWOX · cycle 202 · public research",
+  "endpoint": "Local supply",
+  "finding": "The nominal thalamic bath exceeds selected juvenile hippocampal extracellular estimates by 49–58 fold.",
+  "limits": "Not an exposure target or a barrier ratio.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.24",
+  "evidence_sets": [
+    "pmid-21070829",
+    "pmid-36197967"
+  ],
+  "show_limits": true,
+  "source_blob": "265d2843174ef48da18505974d9bc0f28522b95f",
+  "portfolio": "RP-077",
+  "pmid": "21070829"
+}

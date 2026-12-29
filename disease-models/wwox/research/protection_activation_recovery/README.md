@@ -253,3 +253,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 200 · A transport phenotype in Kir4.1 deficiency does not transfer as a single Wwox signature](glial200.md) · Weaken the shared transporter rationale for creatine plus lactate. Distinguish reduced myelin amount from impaired delivery at the remaining surface.
 
 [Cycle 201 · Which cells account for substrate transfer signals?](sources201.md) · The strongest new lead is glial coupling in hippocampus. Two nuclear classifiers support lower astrocyte Gja1, while oligodendroglial Gjc2 depends on selection. Leave mechanistic and delivery positions in place.
+
+[Cycle 202 · Separate ketone rescue from glucose withdrawal and altered firing](baseline202.md) · The thalamic experiment does not identify a selective benefit of BHB. Retain the three paired positions and distinguish the C5 intervention from BHB.

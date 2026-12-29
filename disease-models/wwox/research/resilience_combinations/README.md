@@ -1240,3 +1240,9 @@ Weaken the shared transporter rationale for creatine plus lactate. Distinguish r
 [Which cells account for substrate transfer signals?](../protection_activation_recovery/sources201.md) · [Paired review](2026-12-29.23.json)
 
 The strongest new lead is glial coupling in hippocampus. Two nuclear classifiers support lower astrocyte Gja1, while oligodendroglial Gjc2 depends on selection. Leave mechanistic and delivery positions in place.
+
+### Cycle 202 · 2026-12-29 04:25:12 UTC
+
+[Separate ketone rescue from glucose withdrawal and altered firing](../protection_activation_recovery/baseline202.md) · [Paired review](2026-12-29.24.json)
+
+The thalamic experiment does not identify a selective benefit of BHB. Retain the three paired positions and distinguish the C5 intervention from BHB.

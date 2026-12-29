@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 202 · 2026-12-29 04:25:12 UTC
+
+[Paired delivery review](2026-12-29.24.json) · [Evidence and decision](../../protection_activation_recovery/baseline202.md)
+
+The 2.5 mM bath exceeds selected published extracellular measurements by roughly 49–58 fold in a different context. No new joint availability result or change of tier.
+
 ### Cycle 201 · 2026-12-29 04:20:20 UTC
 
 [Paired delivery review](2026-12-29.23.json) · [Evidence and decision](../../protection_activation_recovery/sources201.md)

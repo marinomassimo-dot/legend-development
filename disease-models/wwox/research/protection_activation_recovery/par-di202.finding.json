@@ -1,0 +1,30 @@
+{
+  "id": "par-di202",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "baseline202.md",
+  "line": 23,
+  "topics": [
+    "GABA",
+    "Timing",
+    "Ketones"
+  ],
+  "related": [
+    "finding:par-mi202",
+    "finding:par-rc202",
+    "finding:par-rr202"
+  ],
+  "context": "WWOX · cycle 202 · public research",
+  "endpoint": "Discriminant",
+  "finding": "Increased initial release could raise spontaneous frequency without preserving the late evoked response.",
+  "limits": "Test matched glucose, axonal arrival, failures, latency and useful inhibitory charge.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.24",
+  "evidence_sets": [
+    "pmid-36197967",
+    "pmid-33536056"
+  ],
+  "show_limits": true,
+  "source_blob": "265d2843174ef48da18505974d9bc0f28522b95f",
+  "portfolio": "RP-077"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-rc202",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline202.md",
+  "line": 21,
+  "topics": [
+    "ERBB4",
+    "KATP",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-co201",
+    "finding:par-di202"
+  ],
+  "context": "WWOX · cycle 202 · public research",
+  "endpoint": "Rival circuits",
+  "finding": "Ketone-related comparisons can reflect lower inhibitory neuron firing or higher initial release in different circuits.",
+  "limits": "Chronic diet, acute BHB and regional differences prevent direct transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.24",
+  "evidence_sets": [
+    "pmid-17409226",
+    "pmid-33536056"
+  ],
+  "show_limits": true,
+  "source_blob": "265d2843174ef48da18505974d9bc0f28522b95f",
+  "portfolio": "RP-082",
+  "pmid": "17409226"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-id202",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline202.md",
+  "line": 29,
+  "topics": [
+    "Triheptanoin",
+    "Ketones",
+    "Seizures"
+  ],
+  "related": [
+    "finding:par-bc202",
+    "finding:par-rr202"
+  ],
+  "context": "WWOX · cycle 202 · public research",
+  "endpoint": "Chemical identity",
+  "finding": "The provoked seizure comparison used a separate C5 metabolite.",
+  "limits": "No evidence for a C4 combination or late functional recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.24",
+  "evidence_sets": [
+    "pmid-36197967"
+  ],
+  "show_limits": true,
+  "source_blob": "265d2843174ef48da18505974d9bc0f28522b95f",
+  "portfolio": "RP-082",
+  "pmid": "36197967"
+}

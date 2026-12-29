@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can higher spontaneous inhibition coexist with worse late recruitment?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 202 · targeted results. PMID 36197967, PMID 17409226 and PMID 33536056.",
+ "causal_statement": "A fuel-sensitive shift in release probability may preferentially increase early output while impaired spike recruitment limits late inhibition.",
+ "falsifier": "At fixed glucose, increased charge per command with intact late timing, preserved axonal recruitment and matched work weakens this account.",
+ "transfer_limit": "The thalamic spontaneous and hippocampal evoked comparisons do not test the same population or intervention.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/baseline202.md) · RP-082"
+ ]
+}
