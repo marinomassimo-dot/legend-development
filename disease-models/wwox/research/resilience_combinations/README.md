@@ -1582,3 +1582,9 @@ Investigate the cortical terminal contrast separately. Weaken the simultaneous N
 [Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md) · [Paired review](2026-12-29.80.json)
 
 Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
+
+### Cycle 259 · 2026-12-29 17:10:40 UTC
+
+[Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md) · [Paired review](2026-12-29.81.json)
+
+Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.

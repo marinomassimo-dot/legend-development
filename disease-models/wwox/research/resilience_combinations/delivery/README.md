@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 259 · 2026-12-29 17:10:40 UTC
+
+[Paired delivery review](2026-12-29.81.json) · [Evidence and decision](../../protection_activation_recovery/origin259.md)
+
+Blood pH can shift without a detectable pyruvate rise. Muscle loading can dissociate from brain phosphocreatine. No paired pediatric target access demonstrated.
+
 ### Cycle 258 · 2026-12-29 15:57:58 UTC
 
 [Paired delivery review](2026-12-29.80.json) · [Evidence and decision](../../protection_activation_recovery/resolution258.md)

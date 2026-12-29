@@ -69,3 +69,7 @@ Dentate Slc4a4 has independent expression support. B/C terminal estimates diverg
 ### [Cycle 258 · Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md)
 
 Healthy cortical tail location is credible but terminal capture is asymmetric. Similar coding-path contrasts occur in other genes. Sensitivity to local buffering can be invisible in bulk. Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons. Healthy cell assignments share one source. No direct Wwox junction support, causal variant attribution or selective functional effect of a combination. See DL-MECH-340.
+
+### [Cycle 259 · Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md)
+
+A healthy hippocampal lineage contrast is strong among informative paths. Its transfer to mixed tissue and the proposed common splicing program are weak. Substrate accumulation can coexist with failed activation. Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure. External untreated mouse references. One pooled hippocampal nuclear preparation per genotype, bulk estimates with uncertain paths and heterogeneous acid challenges. See DL-MECH-341.

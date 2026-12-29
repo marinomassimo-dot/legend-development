@@ -7096,3 +7096,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Healthy cell assignments share one source. No direct Wwox junction support, causal variant attribution or selective functional effect of a combination.
 - [Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](protection_activation_recovery/resolution258.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-341 — Could shifts in cellular contribution mimic a selective bicarbonate route while energy remains present but unusable?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 259 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** If increased glucose reflects failed use, the astroglial acid shift should coincide with loss of the evoked turnover response and impaired downstream recruitment despite available substrate.
+- **Falsifying experiment / counter:** An unchanged turnover response and preserved recruitment at matched delivered input would weaken this explanation. A change in cellular recovery alone can also shift a tissue fraction.
+- **Transfer limit to WWOX:** External untreated mouse references. One pooled hippocampal nuclear preparation per genotype, bulk estimates with uncertain paths and heterogeneous acid challenges.
+- [Cycle 259 · When available glucose and active glucose use diverge](protection_activation_recovery/origin259.md) · RP-082
+- **Not medical advice.**

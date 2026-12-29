@@ -1,0 +1,31 @@
+{
+  "id": "par-rt259",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "origin259.md",
+  "line": 46,
+  "topics": [
+    "GABA",
+    "Glutamine",
+    "Kv3"
+  ],
+  "related": [
+    "finding:par-tf259",
+    "finding:par-ic259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Receiver test",
+  "finding": "Improved recovery after a train need not restore inhibition during the train. Buffer-dependent receptor effects can mimic a mechanism.",
+  "limits": "Different models. Baylor intervention identity remains open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "pmid-20418874",
+    "pmid-38266642",
+    "pmid-22452286"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082",
+  "pmid": "20418874"
+}

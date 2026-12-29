@@ -1,0 +1,30 @@
+{
+  "id": "par-ex259",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "origin259.md",
+  "line": 48,
+  "topics": [
+    "Pyruvate",
+    "Creatine",
+    "pH"
+  ],
+  "related": [
+    "finding:par-uc259",
+    "finding:par-rt259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Exposure counterexample",
+  "finding": "A blood acid-base change or muscle loading alone does not establish compound availability at the neuronal site.",
+  "limits": "Separate single-component observations. Creatine was checked at abstract level.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "pmid-24841105",
+    "pmid-28572496"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082",
+  "pmid": "24841105"
+}

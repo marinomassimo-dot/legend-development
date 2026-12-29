@@ -1,0 +1,30 @@
+{
+  "id": "par-tf259",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "origin259.md",
+  "line": 44,
+  "topics": [
+    "Glutamine",
+    "SLC38A1",
+    "SLC38A3"
+  ],
+  "related": [
+    "finding:par-ar259",
+    "finding:par-uc259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Transport fork",
+  "finding": "Precursor supply and precursor entry need separate checks under changing pH and sodium.",
+  "limits": "Transporter models and large pH excursions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "pmid-11756489",
+    "pmid-11850497"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082",
+  "pmid": "11756489"
+}

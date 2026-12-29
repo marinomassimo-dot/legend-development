@@ -545,6 +545,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.80.json"
         }
       ]
+    },
+    "OBJ_259": {
+      "order": 259,
+      "steps": [
+        {
+          "step": "Can direct healthy hippocampal junctions distinguish the dentate signal from astrocytic coverage, and does same-gene selection bias matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Does terminal regulation transfer to the developing glial state, including calcineurin, SNX27 and alternative splicing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Can altered pH selectively change recruitment of inhibition before changing principal-cell firing, and how does timing separate Kv7 and other channels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Which named pairs still distinguish protection from functional access once redox chemistry and paired output are both controlled?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.81.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -691,11 +721,38 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "blind258 reported no recognition. Masked gene, identities, other samples and verdict. 19.25x vs 8.22x observation sensitivity in first library, five informative flanked comparator units. Use local common exons with known mixtures.",
       "updated": "2026-12-29T15:33:55Z"
+    },
+    "259-circuit": {
+      "method": "independent public circuit physiology",
+      "question": "Matched activity and pH sensitivity of inhibitory versus excitatory recruitment. Identify direct contrary result and transfer limits.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T15:59:57Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "circuit259 public targeted Explore First 3.5. PMC10010452 Fig2-4 at 7.2 pyramidal sum drops without mild comparator. PMC2553357, 10.1371/journal.pone.0140324 and PMC1924599 distinguish onset, output and disinhibition. No WWOX-dependent sign.",
+      "updated": "2026-12-29T16:07:06Z"
+    },
+    "259-gaba": {
+      "method": "Galeno 2.0 chemistry and exposure reader at zero history",
+      "question": "Does any new direct evidence support better inhibitory recruitment with glutamine or AUT00206 and pyruvate or creatine, especially versus a pH-only effect?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T16:13:23Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Galeno 2.0 and Explore First 3.5 external-method reader at 0a8d4b612. PMC6757603 Fig 5 vs PMC2290136 Fig 8 distinguish neuronal and astroglial transport, PMC3448902 Fig 7 buffer confound. No grant of joint access.",
+      "updated": "2026-12-29T16:20:27Z"
+    },
+    "259-mix": {
+      "method": "Blind Reviewer method, not persistent identity",
+      "question": "Before other anchors. Can a change of an unobserved positive mixture explain or constrain the direction of a tissue cassette effect? Hold out target sign, its scale, tissue and lead judgment.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T16:23:18Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh masked first sample, no recognition. Predicted lower aggregate for both path and matrix representations with fixed class fractions and recovery. Challenged sparse reference by reassigning three CA observations. Numerical limits checked by mixture259.py.",
+      "updated": "2026-12-29T16:24:08Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 258",
-  "UPDATED_UTC": "2026-12-29T15:57:59Z",
-  "LAST_VERIFIED_BASE": "a5c3c4ec9",
+  "CURRENT_STATE": "Closed cycle 259",
+  "UPDATED_UTC": "2026-12-29T17:10:41Z",
+  "LAST_VERIFIED_BASE": "4ac4884dc",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -831,5 +888,13 @@
     "decision": "Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons. The enzymatic and spike data do not establish brain exposure. Distinct rat regimens and endpoints leave co-exposure and any incremental functional effect unverified.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T15:57:59Z"
+  },
+  "WAVE_259_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/origin259.md#next-four",
+    "review": "2026-12-29.81",
+    "decision": "Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure. Blood pH can shift without a detectable pyruvate rise. Muscle loading can dissociate from brain phosphocreatine. No paired pediatric target access demonstrated.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T17:10:41Z"
   }
 }
