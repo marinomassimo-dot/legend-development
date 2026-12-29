@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-incremental-test",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P8.md",
+  "source_blob": "afbd7afe8d7d433673e2aef51e4717fd303e4197",
+  "line": 21,
+  "topics": [
+    "ATP",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:pump-reserve-addition",
+    "finding:pump-reserve-timing",
+    "finding:pump-reserve-decision"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "Is the temporal ordering sensitive to relative gain size?",
+  "finding": "Across eight parameter blocks the median favors the buffer early and supply late at three matched multipliers.",
+  "limits": "Design sensitivity only. Absolute response counts depend on thresholds.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

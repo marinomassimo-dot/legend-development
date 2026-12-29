@@ -1,0 +1,30 @@
+{
+  "id": "pump-reserve-alternative",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P2.md",
+  "source_blob": "7b90257b90e6f54376df4c1a531d4e80a6b9c900",
+  "line": 19,
+  "topics": [
+    "ATP1A2",
+    "ATP1B2",
+    "Seizures"
+  ],
+  "related": [
+    "finding:pump-reserve-subunits",
+    "finding:pump-reserve-state",
+    "finding:pump-reserve-region"
+  ],
+  "context": "Hippocampal nuclei from other models of epilepsy.",
+  "endpoint": "Is the pattern a consistent seizure response?",
+  "finding": "In pilocarpine mice alpha2 to beta2 RNA is 0.889 at 3 weeks and 0.995 at 6. The three-ratio test fails.",
+  "limits": "Separate animals across times. Cannot attribute the juvenile signal to seizures.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse293769",
+    "gse298522",
+    "gse306031"
+  ],
+  "show_limits": true
+}

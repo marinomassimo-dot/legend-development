@@ -1,0 +1,13 @@
+mode	deficit	cut	n	newK	lostK	both	globalOnly_vsNa	coupledOnly_vsPair
+Na	energy	0.05	834	183	0	0	832	21
+Na	energy	0.1	834	3	0	0	832	0
+Na	energy	0.2	834	0	0	0	832	0
+Na	mixed	0.05	946	92	0	0	944	35
+Na	mixed	0.1	946	1	0	0	813	0
+Na	mixed	0.2	946	0	0	0	165	0
+K	energy	0.05	914	0	0	0	671	0
+K	energy	0.1	914	0	0	0	644	0
+K	energy	0.2	914	0	0	0	629	0
+K	mixed	0.05	981	0	0	0	719	0
+K	mixed	0.1	981	0	0	0	454	0
+K	mixed	0.2	981	0	0	0	103	0

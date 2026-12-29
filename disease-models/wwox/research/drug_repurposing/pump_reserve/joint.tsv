@@ -1,0 +1,169 @@
+gate	method	targets	ctrl	loss	positiveC	positiveL	fractionC	fractionL
+full	raw	Atp1a2 Atp1b2	227	191	82	88	0.36123	0.46073
+full	raw	Atp1a2 Atp1b1	227	191	74	78	0.32599	0.40838
+full	raw	Atp1a2 Fxyd1	227	191	18	5	0.0793	0.02618
+full	raw	Atp1a2 Atp1b2 Fxyd1	227	191	10	5	0.04405	0.02618
+full	raw	Atp1a1 Atp1b2	227	191	6	11	0.02643	0.05759
+full	raw	Atp1a2 Atp1b2 Ckb	227	191	64	78	0.28194	0.40838
+full	raw	Atp1a2 Atp1b2 Slc6a8	227	191	8	2	0.03524	0.01047
+full	overlap	Atp1a2 Atp1b2	227	191	82	88	0.32226	0.44416
+full	overlap	Atp1a2 Atp1b1	227	191	74	78	0.32799	0.42304
+full	overlap	Atp1a2 Fxyd1	227	191	18	5	0.14698	0.0056
+full	overlap	Atp1a2 Atp1b2 Fxyd1	227	191	10	5	0.08654	0.0056
+full	overlap	Atp1a1 Atp1b2	227	191	6	11	0.00671	0.04674
+full	overlap	Atp1a2 Atp1b2 Ckb	227	191	64	78	0.23288	0.38145
+full	overlap	Atp1a2 Atp1b2 Slc6a8	227	191	8	2	0.01204	0.01515
+full	marker	Atp1a2 Atp1b2	63	91	26	52	0.44005	0.56635
+full	marker	Atp1a2 Atp1b1	63	91	30	39	0.4898	0.42394
+full	marker	Atp1a2 Fxyd1	63	91	5	1	0.08929	0.00765
+full	marker	Atp1a2 Atp1b2 Fxyd1	63	91	4	1	0.07143	0.00765
+full	marker	Atp1a1 Atp1b2	63	91	3	7	0.05357	0.08302
+full	marker	Atp1a2 Atp1b2 Ckb	63	91	23	47	0.38648	0.50274
+full	marker	Atp1a2 Atp1b2 Slc6a8	63	91	1	0	0.01786	0.0
+full	undetected	Atp1a2 Atp1b2	132	77	41	27	0.25244	0.35328
+full	undetected	Atp1a2 Atp1b1	132	77	33	29	0.22291	0.37693
+full	undetected	Atp1a2 Fxyd1	132	77	9	2	0.05743	0.02703
+full	undetected	Atp1a2 Atp1b2 Fxyd1	132	77	4	2	0.01887	0.02703
+full	undetected	Atp1a1 Atp1b2	132	77	1	3	0.00225	0.04054
+full	undetected	Atp1a2 Atp1b2 Ckb	132	77	30	24	0.17601	0.31467
+full	undetected	Atp1a2 Atp1b2 Slc6a8	132	77	5	2	0.03037	0.02703
+full	s1.0.0	Atp1a2 Atp1b2	195	168	67	79	0.33326	0.44506
+full	s1.0.0	Atp1a2 Atp1b1	195	168	63	68	0.33788	0.39718
+full	s1.0.0	Atp1a2 Fxyd1	195	168	14	3	0.07115	0.01868
+full	s1.0.0	Atp1a2 Atp1b2 Fxyd1	195	168	8	3	0.04151	0.01868
+full	s1.0.0	Atp1a1 Atp1b2	195	168	4	10	0.02436	0.05884
+full	s1.0.0	Atp1a2 Atp1b2 Ckb	195	168	53	71	0.26667	0.39569
+full	s1.0.0	Atp1a2 Atp1b2 Slc6a8	195	168	6	2	0.02498	0.01538
+full	s2.0.0	Atp1a2 Atp1b2	168	159	57	77	0.34452	0.45541
+full	s2.0.0	Atp1a2 Atp1b1	168	159	57	67	0.37428	0.43185
+full	s2.0.0	Atp1a2 Fxyd1	168	159	14	3	0.08154	0.01964
+full	s2.0.0	Atp1a2 Atp1b2 Fxyd1	168	159	8	3	0.05178	0.01964
+full	s2.0.0	Atp1a1 Atp1b2	168	159	3	10	0.02679	0.05784
+full	s2.0.0	Atp1a2 Atp1b2 Ckb	168	159	44	69	0.27029	0.40288
+full	s2.0.0	Atp1a2 Atp1b2 Slc6a8	168	159	5	2	0.02767	0.01786
+clean	raw	Atp1a2 Atp1b2	106	92	44	45	0.41509	0.48913
+clean	raw	Atp1a2 Atp1b1	106	92	34	35	0.32075	0.38043
+clean	raw	Atp1a2 Fxyd1	106	92	12	3	0.11321	0.03261
+clean	raw	Atp1a2 Atp1b2 Fxyd1	106	92	6	3	0.0566	0.03261
+clean	raw	Atp1a1 Atp1b2	106	92	3	6	0.0283	0.06522
+clean	raw	Atp1a2 Atp1b2 Ckb	106	92	34	41	0.32075	0.44565
+clean	raw	Atp1a2 Atp1b2 Slc6a8	106	92	3	1	0.0283	0.01087
+clean	overlap	Atp1a2 Atp1b2	106	92	44	45	0.36288	0.46126
+clean	overlap	Atp1a2 Atp1b1	106	92	34	35	0.27138	0.42617
+clean	overlap	Atp1a2 Fxyd1	106	92	12	3	0.27084	0.00995
+clean	overlap	Atp1a2 Atp1b2 Fxyd1	106	92	6	3	0.13549	0.00995
+clean	overlap	Atp1a1 Atp1b2	106	92	3	6	0.0048	0.01183
+clean	overlap	Atp1a2 Atp1b2 Ckb	106	92	34	41	0.25701	0.42418
+clean	overlap	Atp1a2 Atp1b2 Slc6a8	106	92	3	1	0.00935	0.01901
+clean	marker	Atp1a2 Atp1b2	28	39	13	24	0.48958	0.58003
+clean	marker	Atp1a2 Atp1b1	28	39	12	18	0.4375	0.44577
+clean	marker	Atp1a2 Fxyd1	28	39	4	1	0.16667	0.02083
+clean	marker	Atp1a2 Atp1b2 Fxyd1	28	39	3	1	0.125	0.02083
+clean	marker	Atp1a1 Atp1b2	28	39	1	5	0.04167	0.11541
+clean	marker	Atp1a2 Atp1b2 Ckb	28	39	12	22	0.44792	0.53836
+clean	marker	Atp1a2 Atp1b2 Slc6a8	28	39	0	0	0.0	0.0
+clean	undetected	Atp1a2 Atp1b2	47	29	20	11	0.36319	0.40385
+clean	undetected	Atp1a2 Atp1b1	47	29	15	9	0.29707	0.32692
+clean	undetected	Atp1a2 Fxyd1	47	29	3	0	0.05266	0.0
+clean	undetected	Atp1a2 Atp1b2 Fxyd1	47	29	0	0	0.0	0.0
+clean	undetected	Atp1a1 Atp1b2	47	29	2	0	0.02949	0.0
+clean	undetected	Atp1a2 Atp1b2 Ckb	47	29	13	10	0.18938	0.38462
+clean	undetected	Atp1a2 Atp1b2 Slc6a8	47	29	3	0	0.0456	0.0
+clean	s1.0.0	Atp1a2 Atp1b2	75	68	33	35	0.42386	0.48841
+clean	s1.0.0	Atp1a2 Atp1b1	75	68	27	27	0.36448	0.38397
+clean	s1.0.0	Atp1a2 Fxyd1	75	68	7	1	0.10738	0.01
+clean	s1.0.0	Atp1a2 Atp1b2 Fxyd1	75	68	3	1	0.06	0.01
+clean	s1.0.0	Atp1a1 Atp1b2	75	68	3	5	0.03533	0.0554
+clean	s1.0.0	Atp1a2 Atp1b2 Ckb	75	68	25	32	0.31348	0.45841
+clean	s1.0.0	Atp1a2 Atp1b2 Slc6a8	75	68	3	0	0.02371	0.0
+clean	s2.0.0	Atp1a2 Atp1b2	62	57	24	28	0.42403	0.46589
+clean	s2.0.0	Atp1a2 Atp1b1	62	57	24	26	0.41163	0.48372
+clean	s2.0.0	Atp1a2 Fxyd1	62	57	6	1	0.1124	0.00775
+clean	s2.0.0	Atp1a2 Atp1b2 Fxyd1	62	57	3	1	0.05814	0.00775
+clean	s2.0.0	Atp1a1 Atp1b2	62	57	2	4	0.03101	0.03488
+clean	s2.0.0	Atp1a2 Atp1b2 Ckb	62	57	17	26	0.29922	0.43101
+clean	s2.0.0	Atp1a2 Atp1b2 Slc6a8	62	57	1	0	0.00465	0.0
+wide	raw	Atp1a2 Atp1b2	421	363	114	102	0.27078	0.28099
+wide	raw	Atp1a2 Atp1b1	421	363	114	106	0.27078	0.29201
+wide	raw	Atp1a2 Fxyd1	421	363	23	7	0.05463	0.01928
+wide	raw	Atp1a2 Atp1b2 Fxyd1	421	363	12	5	0.0285	0.01377
+wide	raw	Atp1a1 Atp1b2	421	363	8	18	0.019	0.04959
+wide	raw	Atp1a2 Atp1b2 Ckb	421	363	85	87	0.2019	0.23967
+wide	raw	Atp1a2 Atp1b2 Slc6a8	421	363	9	2	0.02138	0.00551
+wide	overlap	Atp1a2 Atp1b2	421	363	114	102	0.23606	0.2564
+wide	overlap	Atp1a2 Atp1b1	421	363	114	106	0.24785	0.29995
+wide	overlap	Atp1a2 Fxyd1	421	363	23	7	0.07288	0.00803
+wide	overlap	Atp1a2 Atp1b2 Fxyd1	421	363	12	5	0.04369	0.00259
+wide	overlap	Atp1a1 Atp1b2	421	363	8	18	0.01215	0.03548
+wide	overlap	Atp1a2 Atp1b2 Ckb	421	363	85	87	0.16701	0.21355
+wide	overlap	Atp1a2 Atp1b2 Slc6a8	421	363	9	2	0.00694	0.00851
+wide	marker	Atp1a2 Atp1b2	83	121	34	60	0.39144	0.49579
+wide	marker	Atp1a2 Atp1b1	83	121	30	47	0.37725	0.36925
+wide	marker	Atp1a2 Fxyd1	83	121	6	3	0.07838	0.02352
+wide	marker	Atp1a2 Atp1b2 Fxyd1	83	121	5	2	0.06486	0.01386
+wide	marker	Atp1a1 Atp1b2	83	121	3	9	0.04054	0.08484
+wide	marker	Atp1a2 Atp1b2 Ckb	83	121	31	54	0.3509	0.4428
+wide	marker	Atp1a2 Atp1b2 Slc6a8	83	121	2	0	0.02703	0.0
+wide	undetected	Atp1a2 Atp1b2	291	219	63	36	0.16564	0.16968
+wide	undetected	Atp1a2 Atp1b1	291	219	66	51	0.20333	0.23777
+wide	undetected	Atp1a2 Fxyd1	291	219	11	3	0.02541	0.01478
+wide	undetected	Atp1a2 Atp1b2 Fxyd1	291	219	4	2	0.0069	0.00985
+wide	undetected	Atp1a1 Atp1b2	291	219	3	8	0.00927	0.03647
+wide	undetected	Atp1a2 Atp1b2 Ckb	291	219	45	28	0.11246	0.133
+wide	undetected	Atp1a2 Atp1b2 Slc6a8	291	219	5	2	0.00956	0.00739
+wide	s1.0.0	Atp1a2 Atp1b2	374	340	97	96	0.22596	0.2568
+wide	s1.0.0	Atp1a2 Atp1b1	374	340	96	98	0.24979	0.27289
+wide	s1.0.0	Atp1a2 Fxyd1	374	340	17	6	0.03956	0.01711
+wide	s1.0.0	Atp1a2 Atp1b2 Fxyd1	374	340	9	4	0.02239	0.01092
+wide	s1.0.0	Atp1a1 Atp1b2	374	340	6	17	0.01762	0.04939
+wide	s1.0.0	Atp1a2 Atp1b2 Ckb	374	340	76	82	0.17616	0.21577
+wide	s1.0.0	Atp1a2 Atp1b2 Slc6a8	374	340	7	2	0.01423	0.00542
+wide	s2.0.0	Atp1a2 Atp1b2	360	317	92	94	0.22024	0.26861
+wide	s2.0.0	Atp1a2 Atp1b1	360	317	95	96	0.26834	0.29722
+wide	s2.0.0	Atp1a2 Fxyd1	360	317	15	5	0.04181	0.01635
+wide	s2.0.0	Atp1a2 Atp1b2 Fxyd1	360	317	7	4	0.02235	0.01232
+wide	s2.0.0	Atp1a1 Atp1b2	360	317	6	17	0.01494	0.05174
+wide	s2.0.0	Atp1a2 Atp1b2 Ckb	360	317	71	80	0.1695	0.22593
+wide	s2.0.0	Atp1a2 Atp1b2 Slc6a8	360	317	7	2	0.0175	0.00605
+noTtr	raw	Atp1a2 Atp1b2	24	166	7	76	0.29167	0.45783
+noTtr	raw	Atp1a2 Atp1b1	24	166	8	64	0.33333	0.38554
+noTtr	raw	Atp1a2 Fxyd1	24	166	4	5	0.16667	0.03012
+noTtr	raw	Atp1a2 Atp1b2 Fxyd1	24	166	2	5	0.08333	0.03012
+noTtr	raw	Atp1a1 Atp1b2	24	166	0	10	0.0	0.06024
+noTtr	raw	Atp1a2 Atp1b2 Ckb	24	166	5	67	0.20833	0.40361
+noTtr	raw	Atp1a2 Atp1b2 Slc6a8	24	166	0	1	0.0	0.00602
+noTtr	overlap	Atp1a2 Atp1b2	24	166	7	76	0.3288	0.40727
+noTtr	overlap	Atp1a2 Atp1b1	24	166	8	64	0.33406	0.36031
+noTtr	overlap	Atp1a2 Fxyd1	24	166	4	5	0.18446	0.01357
+noTtr	overlap	Atp1a2 Atp1b2 Fxyd1	24	166	2	5	0.085	0.01357
+noTtr	overlap	Atp1a1 Atp1b2	24	166	0	10	0.0	0.03489
+noTtr	overlap	Atp1a2 Atp1b2 Ckb	24	166	5	67	0.2384	0.34947
+noTtr	overlap	Atp1a2 Atp1b2 Slc6a8	24	166	0	1	0.0	0.00643
+noTtr	marker	Atp1a2 Atp1b2	5	45	3	26	0.6	0.48205
+noTtr	marker	Atp1a2 Atp1b1	5	45	3	21	0.6	0.55128
+noTtr	marker	Atp1a2 Fxyd1	5	45	2	0	0.4	0.0
+noTtr	marker	Atp1a2 Atp1b2 Fxyd1	5	45	1	0	0.2	0.0
+noTtr	marker	Atp1a1 Atp1b2	5	45	0	4	0.0	0.0641
+noTtr	marker	Atp1a2 Atp1b2 Ckb	5	45	2	23	0.4	0.39872
+noTtr	marker	Atp1a2 Atp1b2 Slc6a8	5	45	0	0	0.0	0.0
+noTtr	undetected	Atp1a2 Atp1b2	15	40	3	16	0.2	0.41556
+noTtr	undetected	Atp1a2 Atp1b1	15	40	3	16	0.2	0.27556
+noTtr	undetected	Atp1a2 Fxyd1	15	40	2	0	0.13333	0.0
+noTtr	undetected	Atp1a2 Atp1b2 Fxyd1	15	40	1	0	0.06667	0.0
+noTtr	undetected	Atp1a1 Atp1b2	15	40	0	2	0.0	0.05556
+noTtr	undetected	Atp1a2 Atp1b2 Ckb	15	40	2	14	0.13333	0.36889
+noTtr	undetected	Atp1a2 Atp1b2 Slc6a8	15	40	0	1	0.0	0.04444
+noTtr	s1.0.0	Atp1a2 Atp1b2	20	85	6	42	0.3	0.43218
+noTtr	s1.0.0	Atp1a2 Atp1b1	20	85	6	37	0.3	0.34449
+noTtr	s1.0.0	Atp1a2 Fxyd1	20	85	4	0	0.2	0.0
+noTtr	s1.0.0	Atp1a2 Atp1b2 Fxyd1	20	85	2	0	0.1	0.0
+noTtr	s1.0.0	Atp1a1 Atp1b2	20	85	0	6	0.0	0.05769
+noTtr	s1.0.0	Atp1a2 Atp1b2 Ckb	20	85	4	37	0.2	0.37635
+noTtr	s1.0.0	Atp1a2 Atp1b2 Slc6a8	20	85	0	1	0.0	0.03333
+noTtr	s2.0.0	Atp1a2 Atp1b2	16	45	4	20	0.25	0.4441
+noTtr	s2.0.0	Atp1a2 Atp1b1	16	45	6	21	0.375	0.39965
+noTtr	s2.0.0	Atp1a2 Fxyd1	16	45	4	0	0.25	0.0
+noTtr	s2.0.0	Atp1a2 Atp1b2 Fxyd1	16	45	2	0	0.125	0.0
+noTtr	s2.0.0	Atp1a1 Atp1b2	16	45	0	1	0.0	0.03125
+noTtr	s2.0.0	Atp1a2 Atp1b2 Ckb	16	45	3	16	0.1875	0.35347
+noTtr	s2.0.0	Atp1a2 Atp1b2 Slc6a8	16	45	0	0	0.0	0.0

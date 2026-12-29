@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-phase-proof",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "demand.md",
+  "source_blob": "5fdb3b58ac81a4ba26d17d575edc46e674fb731a",
+  "line": 9,
+  "topics": [
+    "ATP1A2",
+    "ATP1A3",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-functional",
+    "finding:pump-reserve-neuronal",
+    "finding:pump-reserve-phases"
+  ],
+  "context": "Rodent slices, transfer only.",
+  "endpoint": "Can peak and post-stimulus K dynamics diverge?",
+  "finding": "Preferential inhibition increased peak K to 116% of control with unresolved decay effect. Broader inhibition affected both in four slices per condition.",
+  "limits": "Pharmacological preference cannot isolate cell identity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmid40387502"
+  ],
+  "show_limits": true
+}

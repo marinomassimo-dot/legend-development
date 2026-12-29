@@ -1,0 +1,26 @@
+{
+  "id": "pump-reserve-opposite",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "demand.md",
+  "source_blob": "5fdb3b58ac81a4ba26d17d575edc46e674fb731a",
+  "line": 7,
+  "topics": [
+    "SLC1A2",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-export",
+    "finding:pump-reserve-uptake"
+  ],
+  "context": "Rat hippocampus. External model.",
+  "endpoint": "What happens if uptake is inhibited?",
+  "finding": "Peak K rose to 138% and K area to 140% of control in eight slices from seven rats. Field potential amplitude fell and duration increased.",
+  "limits": "Broad perturbation. Release and work were not held fixed.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc5108912"
+  ],
+  "show_limits": true
+}
