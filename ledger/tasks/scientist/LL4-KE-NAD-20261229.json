@@ -28,7 +28,7 @@
     "Cycle close and final report"
   ],
   "DELIVERABLE": "disease-models/wwox/research/presynaptic_nad_20261229/",
-  "CURRENT_STATE": "C12. Four checks documented. Verifying graph, linked evidence and release on local main. Timed window open.",
+  "CURRENT_STATE": "Window complete 2026-12-29T18:33:08+00:00. 12 cycles. Local scientific snapshot 85b5f0d038d4. DL-MECH-325 open. No ongoing work or schedule.",
   "INTERNAL_EDGES": [
     "S166 and Table 2 are one study. Mouse sequencing shares one research family."
   ],
@@ -89,7 +89,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_1": {
       "order": 1,
       "steps": [
@@ -445,7 +445,8 @@
         },
         {
           "step": "Verify sources, update graph and registers, close cycle",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle12.md"
         }
       ]
     }
@@ -690,5 +691,43 @@
       "Can each mechanism be rejected separately with comparable work?",
       "Which missing conditions and evidence must be displayed to the next reader?"
     ]
-  }
+  },
+  "WAVE_12_RESULT": {
+    "verified": "85b5f0d038d4",
+    "closed": "2026-12-29T18:33:08+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle12.md",
+    "answers": [
+      "All 63 numerical outputs reproduced using the same inputs and cached protein intermediates after explicit missing-value coding.",
+      "121 targeted receipt entries cover 92 PMIDs. All 39 PMIDs on the 38 findings link to that ledger slice.",
+      "A synthesis gain, lower cleavage, restored activity and lack of an early adverse signal must be verified separately.",
+      "The local Atlas includes 33 data, 3 inference and 2 hypothesis cards with 413 verified outbound links. Only 131 link related questions."
+    ],
+    "change": "Test production and SARM1 loss separately. A dual comparison requires evidence of both abnormalities in the same compartment.",
+    "limits": "No measured WWOX-null bouton flux or qualified pairing. One conditional mouse nuclear pool per arm. Unmatched pharmacological and genetic contexts.",
+    "release": "Landed and verified on local main. Derived dates and receipt counts refreshed. No order changes or remote release.",
+    "next_questions": [
+      "Is a fall in newly formed distal NAD detectable before repeated output fails?",
+      "Which loss is attributable to SARM1 at matched work and starting pool?",
+      "Can the better component preserve late output without transient cleavage at partial engagement?",
+      "Does a second component correct residual loss and outperform both singles without more damage?"
+    ]
+  },
+  "LOCAL_HANDOFF": {
+    "folder": "H-RS-03N",
+    "answers": "NAD-WWOX.html",
+    "graph": "atlante.html",
+    "checks": [
+      "graph-check.json",
+      "denominator-check.json"
+    ],
+    "sensitivity": "For preserved total neurite NAD the protein ratio implied by Fig. 5e is 2.17, 1.30 to 6.50 under a two-pixel shift. Weights unavailable. No claim about total per bouton."
+  },
+  "CLOSING_REVIEW": {
+    "timing": "After all 12 cycles and the authorized window",
+    "receipt_integrity": "PASS for complete-read accounting. 95 partial text checks, 22 queries and 4 abstracts in this run. No new complete reads claimed.",
+    "tests": "295 passed and 1 skipped across seven suites. Fresh derived views. Pre-existing lint warnings unchanged.",
+    "lesson": "Verify group labels, n and means across summary and row-level sources before scoring a compound pair. A repeated gap, now documented with a concrete discrepancy.",
+    "limit": "Replaying cached inputs checks reproducibility, not independent biology. Distal signal under genetic Sarm1 deletion does not predict pharmacological engagement."
+  },
+  "HFL20": "HFL20-02, queued once to the locally opted-in recipient. Receipt acknowledgement pending at submission."
 }

@@ -4230,3 +4230,11 @@ Gap: no model-based prediction of a transcriptomic response to a perturbation in
 **Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
 
 **Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-29 · Kepler · LL4-KE-NAD-20261229 · repeated spreadsheet reconciliation gap
+
+The earlier need for reproducible spreadsheet checks recurred across two public files. [Group audit](presynaptic_nad_20261229/cycle10.md) for [PMID 39048544](https://doi.org/10.1038/s41467-024-50354-5) found a mean or count discrepancy in 59 of 220 groups. A proposed combination advantage depended on file choice. Unmarked retests and changes in washing remain possible.
+
+**AUDIT.** Use the [local comparison](presynaptic_nad_20261229/analogs.py) to test one duplicate ID, one missing ID and one repeated arm with a changed denominator before reusing its logic. Require a traceable batch to reconcile discrepant versions. No import, new cost, API or private data required.
+
+Strategic Advisor — assess the gap against the roadmap and route it to the relevant owner under cross-session transport section 12 if useful.
