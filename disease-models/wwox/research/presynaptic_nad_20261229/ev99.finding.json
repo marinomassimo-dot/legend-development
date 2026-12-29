@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-ev99",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle8.md",
+  "source_blob": "38bc5e31f57cfa9cae04c64d14d89bee288abda1",
+  "line": 37,
+  "topics": [
+    "EV-99",
+    "MY-9B",
+    "FK866",
+    "SARM1",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:terminal-nad-probe",
+    "finding:terminal-nad-partial",
+    "finding:axon-risk"
+  ],
+  "context": "SH-SY5Y cells, weak vacor challenge and separate C311 target validation.",
+  "endpoint": "ATP-dependent viability under incomplete inhibitor exposure.",
+  "finding": "EV-99 had no comparable low-exposure collapse of viability under weak challenge. It is chemically distinct from optimized MY-9B.",
+  "limits": "Two experiments described, one representative. A viability assay cannot exclude activation or establish presynaptic NAD and functional recovery.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "sarm1-42380289",
+    "sarm1-c311-35994671"
+  ],
+  "show_limits": true,
+  "pmid": "42380289"
+}

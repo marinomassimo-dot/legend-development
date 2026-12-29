@@ -1,0 +1,33 @@
+{
+  "id": "terminal-nad-nar",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle8.md",
+  "source_blob": "38bc5e31f57cfa9cae04c64d14d89bee288abda1",
+  "line": 7,
+  "topics": [
+    "NAD+",
+    "NaR",
+    "SARM1",
+    "NMNAT2",
+    "NaMN"
+  ],
+  "related": [
+    "finding:terminal-nad-branch",
+    "finding:terminal-nad-reverse",
+    "finding:axon-antagonism",
+    "finding:debt-switch"
+  ],
+  "context": "Recombinant human SARM1 and separate injured mouse axons.",
+  "endpoint": "NaR inhibition and axonal NAD replenishment.",
+  "finding": "NaR inhibited intact NADase in vitro. Axons under NAMPT inhibition required riboside kinases for NaR protection and remained depleted of NAD.",
+  "limits": "The SAM-TIR inhibition constant cannot establish free parent coverage at the intact enzyme. No presynaptic rescue in WWOX loss was measured.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-35198877",
+    "pmid-34403688"
+  ],
+  "show_limits": true,
+  "pmid": "35198877"
+}
