@@ -6315,3 +6315,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Physiology outside WWOX. Illustrative waveforms cannot determine the process in a patient or a disease model.
 - [Comparison and replay](protection_activation_recovery/timing187.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-270 — Can a high initial discharge mimic failure to sustain a response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 188 · targeted results. PMID 42894700 and PMID 33186530. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c188-onset.json`.
+- **Causal statement:** A calcium-dependent early burst could increase fractional adaptation without lowering the absolute later firing rate.
+- **Falsifying experiment / counter:** Persistence of the association at a matched initial rate with reduced absolute later output and impaired next-train function would weaken the early-burst explanation.
+- **Transfer limit to WWOX:** External mouse type averages, selective inclusion and differing protocols. No established WWOX effect.
+- [Comparison and replay](protection_activation_recovery/predict188.md) · RP-082
+- **Not medical advice.**
