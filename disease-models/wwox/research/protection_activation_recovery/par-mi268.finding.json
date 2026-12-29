@@ -1,0 +1,28 @@
+{
+  "id": "par-mi268",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "return268.md",
+  "line": 7,
+  "topics": [
+    "ASIC1",
+    "pH"
+  ],
+  "related": [
+    "finding:par-lo268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Small domain",
+  "finding": "ASIC-sensitive transmission under blockade can coexist with net alkalinization on slower reporters.",
+  "limits": "Different preparations and a fly simulation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-28159907",
+    "pmid-34774503"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "28159907"
+}

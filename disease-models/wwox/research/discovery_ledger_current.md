@@ -7217,3 +7217,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Cross-preparation current scenarios, specialized terminals and different interventions. No WWOX flux measurement.
 - [Cycle 267 · Could a small cortical acid tail change a potassium brake?](protection_activation_recovery/current267.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-352 — Could neuronal acidity last beyond astrocyte alkalinization and transiently limit useful activity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 268 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Rat hippocampal timing summaries support a longer neuronal interval, including conditional moment bounds. A1 blockade leaves residual suppression.
+- **Falsifying experiment / counter:** Match event duration and animal before using absolute time. Require input, extracellular adenosine and simultaneous compartment readouts.
+- **Transfer limit to WWOX:** Other models, selected recordings, indirect transfer to WOREE and S0859 also inhibits MCT transport.
+- [Cycle 268 · A cell may normalize its pH while another remains acidified](protection_activation_recovery/return268.md) · RP-082
+- **Not medical advice.**

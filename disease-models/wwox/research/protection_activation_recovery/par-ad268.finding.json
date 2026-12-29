@@ -1,0 +1,30 @@
+{
+  "id": "par-ad268",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "return268.md",
+  "line": 28,
+  "topics": [
+    "ADORA1",
+    "Adenosine",
+    "pH"
+  ],
+  "related": [
+    "finding:par-cl268",
+    "finding:par-sd246",
+    "finding:par-ar259"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Adenosine component",
+  "finding": "A1 blockade prevents complete burst cessation in the CA3 experiment yet substantial suppression persists.",
+  "limits": "Induced activity and altered baseline with no cell assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-19625534"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "19625534"
+}

@@ -815,6 +815,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.89.json"
         }
       ]
+    },
+    "OBJ_268": {
+      "order": 268,
+      "steps": [
+        {
+          "step": "Compare synaptic and interstitial pH",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Test the causal order of intracellular acid and adenosine",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Dissociate early input and persistent response",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Decide which recovery combinations need timing controls",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.90.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -1060,11 +1090,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Independent public physiology reader competition267. Native ROS can support firing PMID 21248136 Fig 5, 21503158 Fig 4. Kv7 blockade improves first transmission and weakens late output in calyx 35256530 Fig 8. Separate experiments, no combination.",
       "updated": "2026-12-29T19:34:07Z"
+    },
+    "268-blind": {
+      "method": "Blank Blind Reviewer method, no peer identity",
+      "question": "Independent quantitative critique of disjoint peak and recovery summaries under differential denominator changes, blinded to forecasts and identities.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T19:40:06Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind268 masked first pass, agreement conditional. Under nesting and nonnegativity, M minimum 2.583 vs 1.388 and C missing A must exceed 5.660 plus 34.09 times missing B mean. Linkage and absolute durations lacking. Method attribution only.",
+      "updated": "2026-12-29T19:40:45Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 267",
-  "UPDATED_UTC": "2026-12-29T19:35:40Z",
-  "LAST_VERIFIED_BASE": "258e46d4c",
+  "CURRENT_STATE": "Closed cycle 268",
+  "UPDATED_UTC": "2026-12-29T19:43:17Z",
+  "LAST_VERIFIED_BASE": "665940bdf",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1272,5 +1311,13 @@
     "decision": "Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart. No new evidence that paired exposures reach the required compartment and interval.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T19:35:40Z"
+  },
+  "WAVE_268_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/return268.md#next-four",
+    "review": "2026-12-29.90",
+    "decision": "Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks. Require monocarboxylate flux controls before interpreting bicarbonate pharmacology.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:43:17Z"
   }
 }

@@ -393,3 +393,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](independent266.md) · Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.
 
 [Cycle 267 · Could a small cortical acid tail change a potassium brake?](current267.md) · Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
+
+[Cycle 268 · A cell may normalize its pH while another remains acidified](return268.md) · Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.

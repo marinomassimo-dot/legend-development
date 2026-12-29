@@ -1636,3 +1636,9 @@ Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on
 [Cycle 267 · Could a small cortical acid tail change a potassium brake?](../protection_activation_recovery/current267.md) · [Paired review](2026-12-29.89.json)
 
 Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
+
+### Cycle 268 · 2026-12-29 19:43:17 UTC
+
+[Cycle 268 · A cell may normalize its pH while another remains acidified](../protection_activation_recovery/return268.md) · [Paired review](2026-12-29.90.json)
+
+Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.

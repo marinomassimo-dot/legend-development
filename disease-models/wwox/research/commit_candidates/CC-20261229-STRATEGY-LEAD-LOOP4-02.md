@@ -105,3 +105,7 @@ The motor latency association survives grid adjustments but fails a new warm vis
 ### [Cycle 267 · Could a small cortical acid tail change a potassium brake?](../protection_activation_recovery/current267.md)
 
 Transfer the recorded acid tail to two voltage-dependent M-current scenarios and ask when changing potassium or voltage changes direction. Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart. Cross-preparation current scenarios, specialized terminals and different interventions. No WWOX flux measurement. See DL-MECH-351.
+
+### [Cycle 268 · A cell may normalize its pH while another remains acidified](../protection_activation_recovery/return268.md)
+
+Separate cortical interstitium, cleft and cell clocks, then challenge recovery ordering with changing observation counts. Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks. Other models, selected recordings, indirect transfer to WOREE and S0859 also inhibits MCT transport. See DL-MECH-352.
