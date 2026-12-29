@@ -1,0 +1,29 @@
+{
+  "id": "par-rg225",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source225.md",
+  "line": 5,
+  "topics": [
+    "Gpr6",
+    "Drd2",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-pd225",
+    "finding:par-ma224",
+    "finding:par-sc225"
+  ],
+  "context": "WWOX · cycle 225 · public research",
+  "endpoint": "Regional check",
+  "finding": "Gpr6 relative to four markers remains lower in three P47T regions.",
+  "limits": "Repeated titles do not prove independent animals. Small strata.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.47",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "02e6a036d06dbe3f9775f4c273e28a9ef269c22b",
+  "portfolio": "RP-081"
+}

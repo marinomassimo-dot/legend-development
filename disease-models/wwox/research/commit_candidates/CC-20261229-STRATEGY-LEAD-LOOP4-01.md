@@ -187,3 +187,7 @@ Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile 
 ### [Cycle 224 · A five-gene sum passes a test that several components fail](../protection_activation_recovery/markers224.md)
 
 Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers. Challenge marker dominance, class specificity, regional admixture and readiness after a burst. Proposed evidence qualification only.
+
+### [Cycle 225 · Which cells supply the apparent Gpr6 signal?](../protection_activation_recovery/source225.md)
+
+The source of the Gpr6 change is unresolved. Retain the timing question. Separate GABA production capacity, cofactor supply and consumption from recruitment and duration. Proposed evidence qualification only.

@@ -1,0 +1,30 @@
+{
+  "id": "par-pd225",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source225.md",
+  "line": 3,
+  "topics": [
+    "Gpr6",
+    "Lamp5",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-app224",
+    "finding:par-fl224",
+    "finding:par-rg225"
+  ],
+  "context": "WWOX · cycle 225 · public research",
+  "endpoint": "Panel dominance",
+  "finding": "Removing Gpr6 breaks the Other panel in both areas. The Lamp5 panel still admits a solution.",
+  "limits": "The overlapping panels reuse the mixture inputs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.47",
+  "evidence_sets": [
+    "gse115746",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "02e6a036d06dbe3f9775f4c273e28a9ef269c22b",
+  "portfolio": "RP-081"
+}

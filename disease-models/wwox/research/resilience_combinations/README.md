@@ -1378,3 +1378,9 @@ Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile 
 [A five-gene sum passes a test that several components fail](../protection_activation_recovery/markers224.md) · [Paired review](2026-12-29.46.json)
 
 Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers.
+
+### Cycle 225 · 2026-12-29 06:26:05 UTC
+
+[Which cells supply the apparent Gpr6 signal?](../protection_activation_recovery/source225.md) · [Paired review](2026-12-29.47.json)
+
+The source of the Gpr6 change is unresolved. Retain the timing question.
