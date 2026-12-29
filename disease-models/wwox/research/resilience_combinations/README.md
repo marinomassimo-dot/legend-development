@@ -1594,3 +1594,9 @@ Require effective carbon use and a correct second response. Resolve sequence, ce
 [Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md) · [Paired review](2026-12-29.82.json)
 
 Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
+
+### Cycle 261 · 2026-12-29 17:44:01 UTC
+
+[Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md) · [Paired review](2026-12-29.83.json)
+
+Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.

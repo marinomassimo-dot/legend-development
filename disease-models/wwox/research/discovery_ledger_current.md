@@ -7129,3 +7129,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Conditional transport calculations and cross-model studies. One mouse nuclear pool per arm and sparse glial support in a separate mosaic resource.
 - [Cycle 260 · Can a sodium signal change who receives glutamine?](protection_activation_recovery/boundary260.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-344 — Does larger Wwox sag identify an HCN gain that should redirect the energy comparison?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 261 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A shared-channel countermodel reproduces much of the group separation. An opposing K current can mask electrophysiological rescue.
+- **Falsifying experiment / counter:** Equal voltage history with a persistent excess isolated current would defeat the simplest passive explanation.
+- **Transfer limit to WWOX:** Scenarios from means, differently assigned mouse nuclei and external redox or channel preparations.
+- [Cycle 261 · When a doubling of voltage sag needs little change in channel gain](protection_activation_recovery/voltage261.md) · RP-082
+- **Not medical advice.**

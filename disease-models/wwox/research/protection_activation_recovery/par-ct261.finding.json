@@ -1,0 +1,28 @@
+{
+  "id": "par-ct261",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-sg261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Shared channel challenge",
+  "finding": "Common HCN gating gives 2.306 mV in an illustrative resistance calculation fit to WT only.",
+  "limits": "Different source for gating and unknown peak voltage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-27047338"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

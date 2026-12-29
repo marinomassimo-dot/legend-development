@@ -1,0 +1,31 @@
+{
+  "id": "par-ac261",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 17,
+  "topics": [
+    "KCNQ2",
+    "KCNQ3",
+    "KCNJ11",
+    "ABCC8",
+    "pH"
+  ],
+  "related": [
+    "finding:par-wm261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Opposite acid effects",
+  "finding": "External acid can inhibit Kv7.2/3 while internal acid can relieve ATP inhibition of Kir6.2 with SUR1.",
+  "limits": "Separate membrane faces and preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-14638935",
+    "pmid-12205184"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "14638935"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-rx261",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 27,
+  "topics": [
+    "Glutathione",
+    "Calcium",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-su261",
+    "finding:par-cp261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Redox challenge",
+  "finding": "NAC-associated gain in T current can coexist with SK gain and no detectable threshold separation.",
+  "limits": "No demonstrated deficit for that threshold in the comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-35079122",
+    "pmid-25132466"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "35079122"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-mo261",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "voltage261.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "HCN1",
+    "HCN2",
+    "KCNK9"
+  ],
+  "related": [
+    "finding:par-cp261",
+    "finding:par-ct261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Mosaic comparison",
+  "finding": "Two control arms yield near-unity cortical excitatory Hcn1 and Hcn2 expression ratios.",
+  "limits": "Mosaic assignment and earlier neuronal deletion differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

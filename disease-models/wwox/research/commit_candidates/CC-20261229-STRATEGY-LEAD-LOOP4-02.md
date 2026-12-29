@@ -77,3 +77,7 @@ A healthy hippocampal lineage contrast is strong among informative paths. Its tr
 ### [Cycle 260 · Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md)
 
 At the same imposed concentrations, a published saturation model and the passive tight-coupling bound can predict opposite glutamine flow. Astrocyte sodium spread could relocate supply. Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input. Conditional transport calculations and cross-model studies. One mouse nuclear pool per arm and sparse glial support in a separate mosaic resource. See DL-MECH-343.
+
+### [Cycle 261 · Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md)
+
+Using common channel gating in a countermodel predicts 2.31 mV of the 2.57 mV Wwox sag. Opposing currents can hide a change at threshold. Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance. Scenarios from means, differently assigned mouse nuclei and external redox or channel preparations. See DL-MECH-344.

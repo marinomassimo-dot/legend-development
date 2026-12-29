@@ -8,10 +8,12 @@ from contrast228 import comparable
 from interaction249 import dump
 from pooled256 import Counts
 import statecell,sys,hashlib,json
-def load(cache):
+def load(cache,manifest='transport260.sha256',extended=False):
     def features(folder):
         files={}
-        for line in Path(__file__).with_name('transport260.sha256').read_text().splitlines():
+        folder.mkdir(parents=True,exist_ok=True)
+        if not (folder/'index.json').exists():statecell.get(folder,'index.json','exprMatrix.json')
+        for line in Path(__file__).with_name(manifest).read_text().splitlines():
             h,n=line.split();p=folder/n
             if not p.is_file():
                 if n.endswith('.bin'):statecell.get(folder,n,'exprMatrix.bin',json.loads((folder/'index.json').read_text())[n[:-4]])
@@ -31,6 +33,7 @@ def load(cache):
     subclass=np.array([z for z,n in fields['predicted_subclass']['valCounts']])[cat[:,3]]
     ast=np.char.startswith(subclass,'319 Astro-TE')
     masks={'ctxPV':ctx&pv,'ctxOtherI':ctx&inh&~pv,'ctxE':ctx&exc,'ctxAstro':ctx&ast,'hipE':hip&exc,'hipI':hip&inh}
+    if extended:masks.update(thE=th&exc,thI=th&inh)
     return g,a,d,x,src,lit,cat,masks
 def ratio(a,b):
     with np.errstate(divide='ignore',invalid='ignore'):

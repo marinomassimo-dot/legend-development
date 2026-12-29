@@ -605,6 +605,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.82.json"
         }
       ]
+    },
+    "OBJ_261": {
+      "order": 261,
+      "steps": [
+        {
+          "step": "Are weak and saturating inhibitory responses dissociable in an acid load?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "Which compartment of Kv7, KATP and HCN predicts actual Wwox output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "Which redox effects preserve temporal signal without overactivation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "What reserve combination addresses a gradient-limited response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.83.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -787,11 +817,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Fresh masked transport audit, no recognition. Predicted 6.38 then 5.05 mM ideal, dependence on chemical activities. Check detailed balance against model kinetics.",
       "updated": "2026-12-29T17:15:16Z"
+    },
+    "261-timing": {
+      "method": "Fresh, independent physiology review. Public only. No private history.",
+      "question": "Do antioxidants preserve timing or weak recruitment independently of dampening activity? Seek direct and contrary evidence.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T17:36:26Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Cabungcal 2014 F6 and 7 suppression vs difference wave. Gclm mouse Fig 3E-I T current rescued, no threshold impairment in comparison. Wwox compound unnamed.",
+      "updated": "2026-12-29T17:39:23Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 260",
-  "UPDATED_UTC": "2026-12-29T17:29:55Z",
-  "LAST_VERIFIED_BASE": "750dfa2f5",
+  "CURRENT_STATE": "Closed cycle 261",
+  "UPDATED_UTC": "2026-12-29T17:44:01Z",
+  "LAST_VERIFIED_BASE": "2208f5225",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -943,5 +982,13 @@
     "decision": "Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input. CSF, plasma and interstitial concentrations cannot substitute for one another. Keep the delivery tier conditional.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T17:29:55Z"
+  },
+  "WAVE_261_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/voltage261.md#next-four",
+    "review": "2026-12-29.83",
+    "decision": "Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance. Neither current rescue nor an auditory difference wave establishes delivery of the relevant combination to its terminal.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T17:44:01Z"
   }
 }

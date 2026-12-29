@@ -1,0 +1,27 @@
+{
+  "id": "par-sg261",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-ls260"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Direct mouse measurement",
+  "finding": "Pyramidal sag increased from 1.18 to 2.57 mV with a rise in input resistance.",
+  "limits": "Same current need not impose the same voltage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}
