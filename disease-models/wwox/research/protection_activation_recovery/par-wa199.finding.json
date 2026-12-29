@@ -1,0 +1,29 @@
+{
+  "id": "par-wa199",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline199.md",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "Conduction",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-mo199",
+    "finding:par-cp199"
+  ],
+  "context": "WWOX · cycle 199 · public research",
+  "endpoint": "Waveform ambiguity",
+  "finding": "Two analytic waveforms can yield the same null motor peak ratio with distinct gains and widths.",
+  "limits": "A deliberately simplified example. No measured jitter or waveform reconstruction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.21",
+  "evidence_sets": [
+    "pmid-32000863"
+  ],
+  "show_limits": true,
+  "source_blob": "910eec203f4aef287b329d745599bd80d0313fe6",
+  "portfolio": "RP-082",
+  "pmid": "32000863"
+}

@@ -83,3 +83,7 @@ Keep the aggregate skipped pool open. Weaken attribution to one start pair and c
 ### [Cycle 198 · Recovery order can reverse across models and endpoints](../protection_activation_recovery/reversal198.md)
 
 Separate onset from sustained half-recovery. The ATP and conduction order reverses at the latter endpoint in a myelin model. Challenge with baseline, temporal dispersion, successful work and substrate transfer before inferring a persistent brake. Proposed evidence qualification only.
+
+### [Cycle 199 · A lower starting signal changes the meaning of early recovery](../protection_activation_recovery/baseline199.md)
+
+Keep the Wwox delay. Separate synchrony and recruitment and require a common reference before inferring an energetic lead. Challenge these mechanisms with a public Kir4.1 loss proteome and independent Wwox contrasts. Proposed evidence qualification only.

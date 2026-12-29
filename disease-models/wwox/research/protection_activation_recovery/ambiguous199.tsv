@@ -1,0 +1,8 @@
+group	condition	peak_time_ms	amplitude_uV	observed_ratio	width_ratio	jitter_over_base_width	gain	peak_ratio	rectified_area_ratio
+WT	fixed_width	1.39	59.2	1.0	1	0.0	1.0	1.0	1.0
+WT	intermediate	1.39	59.2	1.0	1.0	0.0	1.0	1.0	1.0
+WT	fixed_gain	1.39	59.2	1.0	1.0	0.0	1.0	1.0	1.0
+Het	fixed_width	2.13	59.6	1.0067568	1	0.0	1.0067568	1.0067568	1.0067568
+Null	fixed_width	2.44	11.8	0.1993243	1	0.0	0.1993243	0.1993243	0.1993243
+Null	intermediate	2.44	11.8	0.1993243	1.4966144	1.1134876	0.4464575	0.1993243	0.2983117
+Null	fixed_gain	2.44	11.8	0.1993243	2.2398547	2.0042328	1.0	0.1993243	0.4464575

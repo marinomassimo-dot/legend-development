@@ -247,3 +247,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 197 · The same junction totals admit opposite assignments to a carrier isoform](assignment197.md) · Keep the aggregate skipped pool open. Weaken attribution to one start pair and compare functional output against reserve at the same rate.
 
 [Cycle 198 · Recovery order can reverse across models and endpoints](reversal198.md) · Separate onset from sustained half-recovery. The ATP and conduction order reverses at the latter endpoint in a myelin model.
+
+[Cycle 199 · A lower starting signal changes the meaning of early recovery](baseline199.md) · Keep the Wwox delay. Separate synchrony and recruitment and require a common reference before inferring an energetic lead.

@@ -1,0 +1,29 @@
+{
+  "id": "par-cp199",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline199.md",
+  "line": 7,
+  "topics": [
+    "Conduction",
+    "Myelin",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-br198",
+    "finding:par-sc199"
+  ],
+  "context": "WWOX · cycle 199 · public research",
+  "endpoint": "Capacity",
+  "finding": "At 0.8 mA the absolute amplitude ratio was 0.679. On each nerve's normalized curve it was 1.000.",
+  "limits": "Different endpoint from integrated CAP recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.21",
+  "evidence_sets": [
+    "pmid-33196637"
+  ],
+  "show_limits": true,
+  "source_blob": "910eec203f4aef287b329d745599bd80d0313fe6",
+  "portfolio": "RP-082",
+  "pmid": "33196637"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-dm199",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "baseline199.md",
+  "line": 23,
+  "topics": [
+    "Kcnj10",
+    "Lactate",
+    "ATP",
+    "Conduction"
+  ],
+  "related": [
+    "finding:par-od197",
+    "finding:par-de199",
+    "finding:par-bp199"
+  ],
+  "context": "WWOX · cycle 199 · public research",
+  "endpoint": "Dual mechanism",
+  "finding": "Glial Kir4.1 is linked to delayed latency recovery and altered lactate dynamics in optic nerve.",
+  "limits": "No exclusive mediator. No Wwox transport result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.21",
+  "evidence_sets": [
+    "pmid-38267524"
+  ],
+  "show_limits": true,
+  "source_blob": "910eec203f4aef287b329d745599bd80d0313fe6",
+  "portfolio": "RP-077",
+  "pmid": "38267524"
+}
