@@ -1,0 +1,30 @@
+{
+  "id": "par-li193",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "development193.md",
+  "line": 29,
+  "topics": [
+    "Light",
+    "PVALB",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-jt193",
+    "finding:par-av193"
+  ],
+  "context": "WWOX · cycle 193 · public research",
+  "endpoint": "Activity control",
+  "finding": "Two light conditions match the three selected directions. None matches all five.",
+  "limits": "Adult RiboTag context, shared and overlapping controls.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.15",
+  "evidence_sets": [
+    "pmid-26958833",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "d9c3962be94f833e0ac28ab977af6e4c3103f81d",
+  "portfolio": "RP-082",
+  "pmid": "26958833"
+}

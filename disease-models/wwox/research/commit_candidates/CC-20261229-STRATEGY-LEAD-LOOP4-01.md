@@ -59,3 +59,7 @@ The simple PV Ank1 shortage loses support. Verify isoform localization and net s
 ### [Cycle 192 · Two Kv3.1 tails and a constraint on cell mixture](../protection_activation_recovery/tails192.md)
 
 Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce weight on the Acan and Sptb pair. Hold the three Kv3 combinations. Compare cortical junction support through development and activity, then separate membrane anchoring from kinase regulation. Proposed evidence qualification only.
+
+### [Cycle 193 · A cortical developmental comparison with two reversible exceptions](../protection_activation_recovery/development193.md)
+
+Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 exceptions share one influential library. Keep the Kv3 pairs and triple on hold. Challenge maturation on events outside the selected panel and examine the influential sample before assigning a channel-specific deficit. Proposed evidence qualification only.

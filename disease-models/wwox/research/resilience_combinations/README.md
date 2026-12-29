@@ -1186,3 +1186,9 @@ The simple PV Ank1 shortage loses support. Verify isoform localization and net s
 [Two Kv3.1 tails and a constraint on cell mixture](../protection_activation_recovery/tails192.md) · [Paired review](2026-12-29.14.json)
 
 Prioritize direct age- and cell-matched Kv3.1 tail evidence in cortex. Reduce weight on the Acan and Sptb pair. Hold the three Kv3 combinations.
+
+### Cycle 193 · 2026-12-29 03:14:58 UTC
+
+[A cortical developmental comparison with two reversible exceptions](../protection_activation_recovery/development193.md) · [Paired review](2026-12-29.15.json)
+
+Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 exceptions share one influential library. Keep the Kv3 pairs and triple on hold.

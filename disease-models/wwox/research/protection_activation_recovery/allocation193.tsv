@@ -1,0 +1,13 @@
+scale	pattern	margin	assignments	observed	same_sign	as_large	dominate
+TPM	3age	mean	35	0.09122792231613625	11	1	1
+TPM	3age	least	35	0.06198060068502248	11	1	1
+TPM	5age	mean	35	0.030746773662419413	4	7	1
+TPM	5age	least	35	-0.0837437248077334	4	20	1
+TPM	5observed	mean	35	0.07872673311694409	7	1	1
+TPM	5observed	least	35	0.03620617382857827	7	3	1
+mass_proxy	3age	mean	35	0.08038429886048876	11	1	1
+mass_proxy	3age	least	35	0.045270150446318796	11	1	1
+mass_proxy	5age	mean	35	0.023632913547332962	4	9	1
+mass_proxy	5age	least	35	-0.08663004662099072	4	21	1
+mass_proxy	5observed	mean	35	0.07282824508525354	7	1	1
+mass_proxy	5observed	least	35	0.03635828222381074	7	1	1

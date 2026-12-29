@@ -1,0 +1,30 @@
+{
+  "id": "par-av193",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "development193.md",
+  "line": 31,
+  "topics": [
+    "Kv3.2",
+    "RBFOX1",
+    "GRIN1"
+  ],
+  "related": [
+    "finding:par-li193",
+    "finding:par-ve193"
+  ],
+  "context": "WWOX · cycle 193 · public research",
+  "endpoint": "Activity rival",
+  "finding": "Prolonged deprivation and alternative exon regulation could mimic part of maturation.",
+  "limits": "Different species and reporter context.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.15",
+  "evidence_sets": [
+    "pmid-18708127",
+    "pmid-19762510"
+  ],
+  "show_limits": true,
+  "source_blob": "d9c3962be94f833e0ac28ab977af6e4c3103f81d",
+  "portfolio": "RP-082",
+  "pmid": "18708127"
+}
