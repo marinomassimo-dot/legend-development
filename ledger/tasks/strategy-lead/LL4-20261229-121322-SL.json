@@ -35,7 +35,7 @@
     "Count shared samples once across RNA analyses, including regional and pooled nuclear contrasts."
   ],
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_242": {
       "order": 242,
       "steps": [
@@ -1269,9 +1269,9 @@
       "updated": "2026-12-29T20:03:27Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 273",
-  "UPDATED_UTC": "2026-12-29T20:16:38Z",
-  "LAST_VERIFIED_BASE": "5f14f8f6e",
+  "CURRENT_STATE": "Cycles 242–273 complete. Thirty hybrid replies reconciled. Locally validated science and paired rankings through 2026-12-29.95 on task/sl-loop4-242 only. No land or remote publication. The next four questions are in lag273.md.",
+  "UPDATED_UTC": "2026-12-29T20:18:17Z",
+  "LAST_VERIFIED_BASE": "6ccfdcb85",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1527,5 +1527,9 @@
     "decision": "Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy. No new combination or evidence of joint exposure. Retain the delivery ordering and the feasibility caveats.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T20:16:38Z"
-  }
+  },
+  "FINISHED_UTC": "2026-12-29T20:18:17Z",
+  "RELEASE_STATUS": "Checked on task/sl-loop4-242 only. Integration into main blocked by automatic approval review. No push. Historical entries describe state at wave close.",
+  "SELF_EVALUATION": "Independent criticism changed the uniqueness assessment of Kcnq5 and Gpx1. Reusing the same active cells could overstate replication of a lactate effect. The next discriminant requires local ion, pH and weak-input response in the same Wwox circuit. Datasets and analyses are not independent confirmations.",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/lag273.md#next-four"
 }
