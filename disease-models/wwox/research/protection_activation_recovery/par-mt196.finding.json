@@ -1,0 +1,30 @@
+{
+  "id": "par-mt196",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "carrier196.md",
+  "line": 31,
+  "topics": [
+    "SLC25A23",
+    "ATP",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-mi195",
+    "finding:par-ca196",
+    "finding:par-su196"
+  ],
+  "context": "WWOX · cycle 196 · public research",
+  "endpoint": "Compartment test",
+  "finding": "Another carrier can support both matrix and cytosolic ATP after intense demand.",
+  "limits": "No established competition under physiological stimulation or WWOX loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.18",
+  "evidence_sets": [
+    "pmid-25716855"
+  ],
+  "show_limits": true,
+  "source_blob": "9d2b051066e4ca6ce72995640eda4820071d80c1",
+  "portfolio": "RP-077",
+  "pmid": "25716855"
+}

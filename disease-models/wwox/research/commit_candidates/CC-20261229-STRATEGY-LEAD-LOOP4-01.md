@@ -71,3 +71,7 @@ Increase interest in a restricted age-related component. Withhold an age estimat
 ### [Cycle 195 · A cell-resolved developmental reference changes the interpretation](../protection_activation_recovery/classes195.md)
 
 The strongest interpretable Nptn and Gabrg2 developmental comparison is in excitatory layers. No direct assignment to PV cells. Keep energy and GABA comparisons conditional. Audit the coding change in Slc25a25, distinguish Slc25a23, and test the sign of a compartment-specific energy prediction. Proposed evidence qualification only.
+
+### [Cycle 196 · A calcium-sensitive carrier can change its apparent isoform balance through selective loss](../protection_activation_recovery/carrier196.md)
+
+The cortical included fraction rises mainly as the estimated skipped pool falls. Preserve the reserve comparison without inferring calcium gain. Challenge the exon interpretation with junction counts, class and start choice before attributing a new transport phenotype. Proposed evidence qualification only.
