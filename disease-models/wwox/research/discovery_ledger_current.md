@@ -6260,3 +6260,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Adult and juvenile RNA differ in region, processing and age. The joint comparison is retrospective and does not phase transcripts.
 - [Comparison and replay](protection_activation_recovery/mixture182.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-265 — Could loss of sustained inhibition coexist with precise first-spike timing?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 183 · targeted results. PMID 18245383, PMID 36075962, PMID 40592329 and GSE115746. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c183-handover.json`.
+- **Causal statement:** Fast inhibitory recruitment may be preserved while later Sst-associated temporal integration fails. Strengthening early responses could then miss the limiting process.
+- **Falsifying experiment / counter:** Preserved Sst integration and late recruitment with reduced charge per verified spike would redirect attention to release or postsynaptic efficacy.
+- **Transfer limit to WWOX:** External cortical results. Receptor isoform shifts, synaptic plasticity and pathways are distinct. No direct WWOX subclass assignment.
+- [Comparison and replay](protection_activation_recovery/timing183.md) · RP-082
+- **Not medical advice.**
