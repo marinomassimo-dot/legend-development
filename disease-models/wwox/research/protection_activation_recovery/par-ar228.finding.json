@@ -1,0 +1,29 @@
+{
+  "id": "par-ar228",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast228.md",
+  "line": 3,
+  "topics": [
+    "PDXK",
+    "PDXP",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-hp227",
+    "finding:par-cs227",
+    "finding:par-om228"
+  ],
+  "context": "WWOX · cycle 228 · public research",
+  "endpoint": "Crossed comparison",
+  "finding": "Across 39 shared mice the ratio of regional folds remains below one.",
+  "limits": "Post hoc. Wwox RNA itself differs across regions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.50",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "0f84b4cac6d7fd28b08ad98f86af7464593628c6",
+  "portfolio": "RP-081"
+}

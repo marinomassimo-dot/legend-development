@@ -199,3 +199,7 @@ Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast se
 ### [Cycle 227 · Control choice and anatomical reversal of the kinase contrast](../protection_activation_recovery/balance227.md)
 
 The lower cortical ratio fails to transfer. Investigate the exploratory hippocampal contrast. Cross-region shared mice, informative counts, dependence on subtype, biochemical and functional separation. Proposed evidence qualification only.
+
+### [Cycle 228 · Regional Pdxk to Pdxp contrast on the same mice](../protection_activation_recovery/contrast228.md)
+
+Keep a regional PDXK to PDXP question with modest specificity. No evidence of a shared GABA mechanism. Audit PLP fractions, chemical response, denominator and physiological relevance. Proposed evidence qualification only.

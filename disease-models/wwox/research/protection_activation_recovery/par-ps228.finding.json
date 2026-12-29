@@ -1,0 +1,34 @@
+{
+  "id": "par-ps228",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "contrast228.md",
+  "line": 9,
+  "topics": [
+    "SRR",
+    "Plasticity",
+    "PDXP"
+  ],
+  "related": [
+    "finding:par-ar228",
+    "finding:par-ag180",
+    "finding:par-me227",
+    "finding:par-pu228"
+  ],
+  "context": "WWOX · cycle 228 · public research",
+  "endpoint": "Plasticity",
+  "finding": "Coagonist supply and structural plasticity compete with a GABA explanation.",
+  "limits": "The regional SRR transcript ratio is near one. PLP limitation untested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.50",
+  "evidence_sets": [
+    "pmid-27212638",
+    "pmid-9892700",
+    "pmid-33158959",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "0f84b4cac6d7fd28b08ad98f86af7464593628c6",
+  "portfolio": "RP-082",
+  "pmid": "27212638"
+}
