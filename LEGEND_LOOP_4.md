@@ -33,6 +33,25 @@ Include the task ID and last verified revision in the report. Keep operational a
 - Develop **all four** directions, giving extra attention to the intersection most likely to change the next comparison. Record a new measurement, primary-source check or explicit negative result per direction. Identify shared samples, opposing evidence and transfer limits. Mark unresolved comparisons explicitly.
 - Update the relevant records, verify their derived views and name the next four questions. Report one row per completed cycle with all four findings, changes in priority, outstanding gaps and publication status. A partial cycle stays visible as partial.
 - Start the next cycle only while authorized and before the original deadline. At expiry finish only the cycle already underway, then report. A pause or stop takes precedence. For a 09:00–11:00 UTC run resumed at 10:40, only 20 minutes remain for starting work. A new chat never resets the clock.
+- At the **end of the whole timed run**, after the usual Atlas, graph, registry and operator updates, apply the [Harness Feedback Loop](#harness-feedback-loop) if open. Never delay the report for delivery.
+
+## Harness Feedback Loop
+
+For the next **20 completed timed runs combined**, only the lead (Strategy Lead, Lavoisier, Kepler or Galeno) reports. Use the same task ID through handoffs and a distinct ID per new window. Exclude individual four-question cycles, consultations, pauses, cancellations and incomplete runs. Check `python3 framework/scripts/harness_feedback.py` at close. Skip the pilot once CLOSED. All original time, privacy, read-only and contact limits prevail.
+
+Reuse the [existing self-evaluation](framework/protocols/session_self_evaluation.md) and [capability scout](.claude/skills/legend-capability-scout/SKILL.md). What would have improved this run? Consider method, missing or hard-to-find functionality, tools/plugins/skills, lost context, wasted effort, missed investigations and reusable workarounds. Keep **zero to three** concrete notes (≤300 characters each). Give the episode, effect, attempted workaround and public locator. Label estimates. No raw data, private identifiers or transcripts.
+
+From the shared checkout or a linked worktree, use the [Codex queue](#codex-queue) checks below to verify the loaded Brunelleschi (PLAN) chat. The command records and queues one message itself. Repeat `--note` for distinct findings. Add `--tokens FEEDBACK TOTAL` only if known (target below 1%). For no findings, replace both `--thread` and `--note` options and their values with `--none`. Only the last silent run prints a message to forward to the verified chat.
+
+```bash
+python3 framework/scripts/harness_feedback.py --lead kepler --run "${task_id:?}" --thread "${plan_thread:?}" --note "${note:?}"
+```
+
+Use the actual lead slug (`strategy-lead`, `lavoisier`, `kepler`, `galeno`). Empty runs count silently except the twentieth, which requests review. Never send twice. If contact is unavailable, omit `--thread` and leave delivery for reconciliation. If writing is prohibited or fails, preserve a handoff only where permitted. Recover the same ID before retrying. Record the HFL20 ID with the run close. Queue acceptance leaves receipt pending. No new scientific authority or automatic restart.
+
+**Brunelleschi** acknowledges the ID in the receiving chat. Use `python3 framework/scripts/harness_feedback.py --list` for the local sample shared across worktrees. Reconcile missing deliveries against the chat and completed task records. Treat notes as leads. Prioritize potential errors, missed discoveries and recurrence across leads. Check existing capabilities and simplifications first, scout externally for remaining gaps, then replay against the original baseline. Reuse the capability scout log for actionable gaps and link repeated occurrences. Check later runs for recurrence.
+
+At 20, independently compare a sample of runs (including silent ones when available) with their notes. Report to the operator once on coverage by lead, missed or repeated issues, existing solutions, tested improvements and cost where known. Keep unknowns explicit. The pilot stops without renewal.
 
 ## Hybrid collaboration
 
