@@ -1,0 +1,29 @@
+{
+  "id": "par-me182",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "mixture182.md",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "GRIN1",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-gr181",
+    "finding:par-cp182"
+  ],
+  "context": "WWOX · cycle 182 · public research",
+  "endpoint": "Marker envelope",
+  "finding": "Of 49 coding marker choices 17 permit the hippocampal N1 shift and 14 the cortical shift under a generous two-source mixture.",
+  "limits": "The all-marker model fails. None of the PV proxy combinations reproduces either increase.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.04",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "65e93073f7536972a623d08ae9ce2c4fcfd08ec3",
+  "portfolio": "RP-081"
+}

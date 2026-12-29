@@ -1,0 +1,30 @@
+{
+  "id": "par-tb182",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture182.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "P47T",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-gr181",
+    "finding:par-ra182"
+  ],
+  "context": "WWOX · cycle 182 · public research",
+  "endpoint": "Transfer boundary",
+  "finding": "Five technical prefixes across three biological libraries were verified. No P47T splice comparison was performed.",
+  "limits": "Public transfer incomplete. P17 and adult tissue differ in genotype, age and assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.04",
+  "evidence_sets": [
+    "pmid-36828035",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "65e93073f7536972a623d08ae9ce2c4fcfd08ec3",
+  "portfolio": "RP-081",
+  "pmid": "36828035"
+}

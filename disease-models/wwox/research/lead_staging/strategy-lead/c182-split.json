@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can one mixture predict the other receptor cassette?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 182 · targeted results. GSE77243, GSE158681, GSE158682 and PMID 31831521.",
+ "causal_statement": "A change in cell state, age or class-specific receptor use beyond a two-source mixture may explain divergent N1 and C1 signals.",
+ "falsifier": "If a matched reference fits both baseline and joint shifts using independently measured class weights without a within-class change, no extra splice mechanism is required.",
+ "transfer_limit": "Adult and juvenile RNA differ in region, processing and age. The joint comparison is retrospective and does not phase transcripts.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/mixture182.md) · RP-082"
+ ]
+}

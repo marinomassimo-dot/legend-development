@@ -1,0 +1,30 @@
+{
+  "id": "par-le182",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture182.md",
+  "line": 21,
+  "topics": [
+    "SRR",
+    "D-serine",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-ra182",
+    "finding:par-ur181"
+  ],
+  "context": "WWOX · cycle 182 · public research",
+  "endpoint": "Leader ambiguity",
+  "finding": "Emx Srr U indices are 30.91 and 57.37 percent by boundary. Only one of the two neighboring acceptors appears in this matrix.",
+  "limits": "These are local junctions, not an estimate of translated full-length enzyme.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.04",
+  "evidence_sets": [
+    "pmid-33592203",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "65e93073f7536972a623d08ae9ce2c4fcfd08ec3",
+  "portfolio": "RP-081",
+  "pmid": "33592203"
+}

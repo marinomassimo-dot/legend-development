@@ -3,7 +3,7 @@ Use the ig1.sha256 inputs and ENA PRJNA890254.tsv as in ig1.md.
 python3 read181.py CACHE OUT [--fetch]
 """
 from pathlib import Path
-import concurrent.futures, csv, gzip, hashlib, itertools, sys, time, urllib.request
+import concurrent.futures, csv, gzip, hashlib, itertools, sys, time, urllib.request, http.client, threading
 from collections import Counter
 
 here=Path(__file__).parent
@@ -25,14 +25,17 @@ for rec in targets:
     seq[rec['label']]=(s.encode(),s.translate(str.maketrans('ACGT','TGCA'))[::-1].encode())
 assert len(set(itertools.chain(*seq.values())))==34
 columns=['run','experiment','group','read1_n','sha256_sequence_lines']+sorted(seq)
+halt=threading.Event()
 class Stream:
     def __init__(self,url):
         self.url=url;self.offset=0;self.part=memoryview(b'')
     def read(self,n):
+        if halt.is_set():raise RuntimeError('Transfer halted')
         if not self.part:
             start=self.offset
-            size=48000000
+            size=32000000
             for attempt in range(6):
+                if halt.is_set():raise RuntimeError('Transfer halted')
                 try:
                     req=urllib.request.Request(self.url,headers={'Range':f'bytes={start}-{start+size-1}'})
                     with urllib.request.urlopen(req,timeout=125) as f:
@@ -40,9 +43,18 @@ class Stream:
                             raise IOError('Range mismatch')
                         chunk=f.read(size)
                         if not chunk:raise EOFError(self.url)
+                        if (f.headers.get_content_type().startswith('text/') or chunk[:2]==b'<!'
+                            or (start==0 and chunk[:2]!=b'\x1f\x8b')):
+                            raise IOError('Non-FASTQ payload')
+                        if not f.headers['Content-Range'].startswith(f'bytes {start}-{start+len(chunk)-1}/'):
+                            raise IOError('Incomplete range')
                         self.part=memoryview(chunk)
                         break
-                except (OSError, EOFError) as e:
+                except (OSError, EOFError, http.client.HTTPException) as e:
+                    if getattr(e,'code',None) in (401,403,429):
+                        halt.set()
+                        raise
+                    size=max(4000000,size//2)
                     print('retry',self.url.split('/')[-1],start,str(e)[:90],flush=True)
                     if attempt==5:raise
                     time.sleep(2**attempt)
@@ -52,7 +64,7 @@ class Stream:
 def path(row):
     return out/(row['run']+'_181.tsv')
 def scan(row):
-    if path(row).exists():return
+    if halt.is_set() or path(row).exists():return
     run=row['run']
     obj,=[r for r in urls if r['run_accession']==run and r['experiment_accession']==row['experiment']]
     url='https://'+obj['fastq_ftp'].split(';')[0]
@@ -74,7 +86,11 @@ def scan(row):
     print(time.asctime(),run,'done',flush=True)
 if '--fetch' in sys.argv:
     with concurrent.futures.ThreadPoolExecutor(2) as pool:
-        list(pool.map(scan,rows))
+        jobs=[pool.submit(scan,row) for row in rows]
+        errors=[]
+        for job in concurrent.futures.as_completed(jobs):
+            if job.exception():errors.append(repr(job.exception()))
+        if errors:raise RuntimeError(errors)
 if all(path(row).exists() for row in rows):
     lines=['\t'.join(columns)]
     for row in rows:

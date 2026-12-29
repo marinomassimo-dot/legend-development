@@ -1,0 +1,31 @@
+{
+  "id": "par-ra182",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture182.md",
+  "line": 11,
+  "topics": [
+    "GRIN1",
+    "Pvalb",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-bc182",
+    "finding:par-le182",
+    "finding:par-gr181"
+  ],
+  "context": "WWOX · cycle 182 · public research",
+  "endpoint": "Reference assay",
+  "finding": "In 75 visual cortex RiboTag libraries PV and Emx N1 means were 78.84% and 14.45%, with C1 means of 6.59% and 55.19%.",
+  "limits": "Each line samples a different population. There are five activity conditions, not five replications of a WWOX effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.04",
+  "evidence_sets": [
+    "pmid-26958833",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "65e93073f7536972a623d08ae9ce2c4fcfd08ec3",
+  "portfolio": "RP-081",
+  "pmid": "26958833"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-kc182",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture182.md",
+  "line": 41,
+  "topics": [
+    "Ketones",
+    "Creatine",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-lc182",
+    "finding:par-su181",
+    "finding:par-mc181"
+  ],
+  "context": "WWOX · cycle 182 · public research",
+  "endpoint": "Ketone comparison",
+  "finding": "Mouse extracellular ketone levels during dietary ketosis are far below the bath used in the NMDA assay. Stereochemistry matters.",
+  "limits": "Diet, oral ester and local tissue exposures are not interchangeable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.04",
+  "evidence_sets": [
+    "pmid-21070829",
+    "pmid-17409226"
+  ],
+  "show_limits": true,
+  "source_blob": "65e93073f7536972a623d08ae9ce2c4fcfd08ec3",
+  "portfolio": "RP-077",
+  "pmid": "21070829"
+}

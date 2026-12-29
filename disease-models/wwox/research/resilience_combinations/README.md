@@ -1120,3 +1120,9 @@ Keep the P17 nuclear Srr contrast. A generalized shortage loses support in the i
 [Receptor conditioning and enzyme availability](../protection_activation_recovery/subunits181.md) · [Paired review](2026-12-29.03.json)
 
 Separate delayed receptor gain from metabolic recovery. Full coding paths change the interpretation of hippocampal Srr RNA.
+
+### Cycle 182 · 2026-12-29 01:10:08 UTC
+
+[A two-cassette check of cell composition and conditioning](../protection_activation_recovery/mixture182.md) · [Paired review](2026-12-29.04.json)
+
+The adult mixture misses both P17 deletion levels and predicts the wrong hippocampal C1 direction. Keep cell identity, age and activity separate.
