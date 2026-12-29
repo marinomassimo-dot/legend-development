@@ -9,3 +9,7 @@ Extracellular pH can stay displaced after a train. Pump and bicarbonate RNA cova
 ### [Cycle 243 · Which part of the extracellular pH response persists?](../protection_activation_recovery/phase243.md)
 
 The robust pH contrast is near the end of activation. Late signs occur in the same fraction of both groups. Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question. The trajectories, channel assays and train recordings come from different preparations. See DL-MECH-325.
+
+### [Cycle 244 · Does the glial pH signal survive matching and where is the ketone receptor?](../protection_activation_recovery/program244.md)
+
+Slc4a4 and Gja1 stay low across matched references in P47T. Hippocampal Hcar2 is higher in bulk, with unresolved cell origin. Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects. P47T is partial loss in older tissue. Juvenile nuclei cannot resolve the receptor. See DL-MECH-326.

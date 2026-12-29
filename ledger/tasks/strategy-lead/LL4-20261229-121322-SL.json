@@ -95,6 +95,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.65.json"
         }
       ]
+    },
+    "OBJ_244": {
+      "order": 244,
+      "steps": [
+        {
+          "step": "Is bicarbonate handling selectively altered after adjusting for shared cell programs across regions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Does the potassium-versus-glutamate signal change direction in the same tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Can we distinguish GIRK, KATP, Kv7 and another BHB site at equivalent fuel and pH?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Which energy comparison minimizes a reduced-work artifact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.66.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -124,11 +154,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Independent Galeno 2.0 read, public targeted sources. See state242.md. No pediatric joint exposure established. BHB and retigabine may overlap at Kv7. Extracellular NAC can lower free SFN.",
       "updated": "2026-12-29T12:26:39Z"
+    },
+    "244-H": {
+      "method": "Primary evidence reader as hybrid fallback. Persistent thread list pending without delivery.",
+      "question": "What most weakens a neuronal HCAR2 inference in Wwox, including receptor localization vs ketone conversion?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:47:06Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review. Microgliosis challenges cell identity. CA1 ketone glycerides vs niacin differ in direction (Zampieri et al., Fig. 6). Same-work comparison against pyruvate needed. See program244.md.",
+      "updated": "2026-12-29T12:48:47Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 243",
-  "UPDATED_UTC": "2026-12-29T12:39:50Z",
-  "LAST_VERIFIED_BASE": "f3959d23e",
+  "CURRENT_STATE": "Closed cycle 244",
+  "UPDATED_UTC": "2026-12-29T12:51:56Z",
+  "LAST_VERIFIED_BASE": "c14056be9",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -144,5 +183,13 @@
     "decision": "Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question. Keep exposure bands unchanged. The slice ketone concentration differs from the MRS range and compartment.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T12:39:50Z"
+  },
+  "WAVE_244_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/program244.md#next-four",
+    "review": "2026-12-29.66",
+    "decision": "Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects. BHB plus creatine remains in B. Glyceride, monoester and free ketone measurements are not interchangeable.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:51:56Z"
   }
 }

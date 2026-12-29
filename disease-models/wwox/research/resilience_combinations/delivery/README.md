@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 244 · 2026-12-29 12:51:56 UTC
+
+[Paired delivery review](2026-12-29.66.json) · [Evidence and decision](../../protection_activation_recovery/program244.md)
+
+BHB plus creatine remains in B. Glyceride, monoester and free ketone measurements are not interchangeable.
+
 ### Cycle 243 · 2026-12-29 12:39:50 UTC
 
 [Paired delivery review](2026-12-29.65.json) · [Evidence and decision](../../protection_activation_recovery/phase243.md)

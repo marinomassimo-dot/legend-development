@@ -6931,3 +6931,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The trajectories, channel assays and train recordings come from different preparations.
 - [Which part of the extracellular pH response persists?](protection_activation_recovery/phase243.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-326 — Does a glial state shift change ketone sensitivity independently of neuronal ketone oxidation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 244 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A higher bulk receptor signal could reflect a reactive myeloid state while dentate channels change in another compartment.
+- **Falsifying experiment / counter:** If identified neurons alone show the increase and a matching receptor-dependent effect at fixed uptake, downgrade the myeloid explanation.
+- **Transfer limit to WWOX:** P47T is partial loss in older tissue. Juvenile nuclei cannot resolve the receptor.
+- [Does the glial pH signal survive matching and where is the ketone receptor?](protection_activation_recovery/program244.md) · RP-082
+- **Not medical advice.**

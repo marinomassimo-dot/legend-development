@@ -1,0 +1,29 @@
+{
+  "id": "par-fr244",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "program244.md",
+  "line": 9,
+  "topics": [
+    "SLC4A4",
+    "KCNJ10",
+    "GJA1"
+  ],
+  "related": [
+    "finding:par-bg244",
+    "finding:par-jb242"
+  ],
+  "context": "WWOX · cycle 244 · public research",
+  "endpoint": "Fragility",
+  "finding": "Slc4a4 and Gja1 stay below reference across all 1161 settings and every one-tag omission.",
+  "limits": "Slc4a4 versus Atp1a2 fails in 16 settings. No independent replicas.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.66",
+  "evidence_sets": [
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "4023f2e5196100e74eed2425eed00b4234c9ba00",
+  "portfolio": "RP-082"
+}

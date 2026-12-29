@@ -1,0 +1,29 @@
+{
+  "id": "par-op244",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "program244.md",
+  "line": 23,
+  "topics": [
+    "BHB",
+    "HCAR2",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-dp244",
+    "finding:par-pd243"
+  ],
+  "context": "WWOX · cycle 244 · public research",
+  "endpoint": "Opposite response",
+  "finding": "CA1 firing rose after a prolonged ketone glyceride exposure with synaptic input present.",
+  "limits": "Form differs from free ketone. Current step sign conflicts in the source.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.66",
+  "evidence_sets": [
+    "pmid-41235113"
+  ],
+  "show_limits": true,
+  "source_blob": "4023f2e5196100e74eed2425eed00b4234c9ba00",
+  "portfolio": "RP-082",
+  "pmid": "41235113"
+}

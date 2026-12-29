@@ -1492,3 +1492,9 @@ Resolve pH and potassium before choosing how to change excitability. The directi
 [Which part of the extracellular pH response persists?](../protection_activation_recovery/phase243.md) · [Paired review](2026-12-29.65.json)
 
 Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.
+
+### Cycle 244 · 2026-12-29 12:51:56 UTC
+
+[Does the glial pH signal survive matching and where is the ketone receptor?](../protection_activation_recovery/program244.md) · [Paired review](2026-12-29.66.json)
+
+Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects.
