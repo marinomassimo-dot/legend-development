@@ -1,0 +1,28 @@
+{
+  "id": "par-ic272",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "charge272.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Interneuron"
+  ],
+  "related": [
+    "finding:par-na272",
+    "finding:par-sp269"
+  ],
+  "context": "WWOX · cycle 272 · public research",
+  "endpoint": "Interneuron check",
+  "finding": "First spike amplitude decreases without a detected change in pooled inhibitory counts.",
+  "limits": "Five and six cells across four and five animals, no PV-specific estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.94",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "527a4338c50421d4e57cc6d7635d6b8ca8bcbb39",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

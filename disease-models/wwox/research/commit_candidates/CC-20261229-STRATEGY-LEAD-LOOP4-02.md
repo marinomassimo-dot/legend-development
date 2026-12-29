@@ -30,67 +30,67 @@ Brief matched acidification alone did not reproduce severe uncoupling. A local t
 
 In a postnatal mosaic, cortical Pvalb Kcnq5 is higher and Gpx1 lower than two control sets, with little change in Kcnq2 plus Kcnq3. Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens. One mouse perturbation dataset, no protein or current in deficient cells. Small guide counts. See DL-MECH-332.
 
-### [Cycle 249 · Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md)
+### [Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md)
 
 Pvalb Kcnq5 RNA remains higher in a mosaic mouse after matching shared animals. The apparent extra rise relative to other interneurons depends on scale. Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation. Post hoc within a single mosaic study. No verified WWOX-specific PV channel current. See DL-MECH-333.
 
-### [Cycle 250 · Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](../protection_activation_recovery/search250.md)
+### [Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](../protection_activation_recovery/search250.md)
 
 Kcnq5 elevation is distributed across Pvalb profiles. The joint Gpx1 signal loses exceptional status under equal readout selection. Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available. Distinct cell types and experiments. No direct Wwox PV axon measurement. See DL-MECH-334.
 
-### [Cycle 251 · Cycle 251 · An effective recovery process can temporarily make firing harder](../protection_activation_recovery/pump251.md)
+### [Cycle 251 · An effective recovery process can temporarily make firing harder](../protection_activation_recovery/pump251.md)
 
 The cortical Pvalb transcript pair does not transfer uniformly. An electrical cost of pumping can outlast the first response. Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating. Extracellular peak times derive from rat hippocampus. Axonal HCN subtype and timing in WWOX remain open. See DL-MECH-335.
 
-### [Cycle 252 · Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md)
+### [Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md)
 
 Potassium-dependent depolarization can offset pump-associated suppression. Blocker experiments and compartment-specific pH prevent a single interpretation. Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling. Pump affinity and K responses were obtained in different preparations. Scenarios are not measured WWOX parameters. See DL-MECH-336.
 
-### [Cycle 253 · Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md)
+### [Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md)
 
 Public PV source tables show reproducible additional latency among successes but a concentrated failure burden. Both local K probe conditions show greater NE on the high side. Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number. One published rat study, separate mouse microdialysis data, no demonstrated neuronal link in WWOX. See DL-MECH-337.
 
-### [Cycle 254 · Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md)
+### [Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md)
 
 Assigned potassium shifts late monoamine levels and fixed-speed performance in separate experiments. No within-arm K variation exists in the motor scatterplots. Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state. Physiological mice and dissociated cells, distinct compartments and timing. No WWOX intervention. See DL-MECH-338.
 
-### [Cycle 255 · Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md)
+### [Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md)
 
 In a public mouse vigilance experiment, segment-weighted persistence is more stable to missing linkage than entry rate. Pooled Wwox RNA also shows opposing redox directions. Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal. Two-hour non-WWOX summaries and separate pooled mouse nuclear data. No attribution to a clinical event. See DL-MECH-339.
 
-### [Cycle 256 · Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md)
+### [Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md)
 
 Dentate-like excitatory Slc4a4 has a larger loss than outside the gate and survives a conditional contamination bound. Glial Gsr and Gclc rise while Slc7a11 falls. Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure. One mouse pool per condition. Restricted mixture assumptions, no confirmed neuronal surface isoform or interaction. See DL-MECH-340.
 
-### [Cycle 257 · Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md)
+### [Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md)
 
 Dentate Slc4a4 has independent expression support. B/C terminal estimates diverge in cortex. Sodium recovery may affect late transport direction. Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison. Estimated RNA in a single mouse cohort. The complementary neuronal localization study and delivery studies did not model WWOX loss. See DL-MECH-341.
 
-### [Cycle 258 · Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md)
+### [Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md)
 
 Healthy cortical tail location is credible but terminal capture is asymmetric. Similar coding-path contrasts occur in other genes. Sensitivity to local buffering can be invisible in bulk. Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons. Healthy cell assignments share one source. No direct Wwox junction support, causal variant attribution or selective functional effect of a combination. See DL-MECH-342.
 
-### [Cycle 259 · Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md)
+### [Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md)
 
 A healthy hippocampal lineage contrast is strong among informative paths. Its transfer to mixed tissue and the proposed common splicing program are weak. Substrate accumulation can coexist with failed activation. Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure. External untreated mouse references. One pooled hippocampal nuclear preparation per genotype, bulk estimates with uncertain paths and heterogeneous acid challenges. See DL-MECH-343.
 
-### [Cycle 260 · Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md)
+### [Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md)
 
 At the same imposed concentrations, a published saturation model and the passive tight-coupling bound can predict opposite glutamine flow. Astrocyte sodium spread could relocate supply. Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input. Conditional transport calculations and cross-model studies. One mouse nuclear pool per arm and sparse glial support in a separate mosaic resource. See DL-MECH-344.
 
-### [Cycle 261 · Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md)
+### [Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md)
 
 Using common channel gating in a countermodel predicts 2.31 mV of the 2.57 mV Wwox sag. Opposing currents can hide a change at threshold. Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance. Scenarios from means, differently assigned mouse nuclei and external redox or channel preparations. See DL-MECH-345.
 
-### [Cycle 262 · Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md)
+### [Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md)
 
 Healthy mouse voltage traces show method dependence. Changes in uptake can move spontaneous and input-linked excitation apart. Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks. Healthy motor cortex reassessment with a fixed sweep order. External uptake and timing studies in other regions. See DL-MECH-346.
 
-### [Cycle 263 · Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md)
+### [Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md)
 
 Intracellular pH protection may spend a sodium gradient needed for glutamate uptake. The direction flips with modest voltage offsets. Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake. Time-unaligned ischemia peaks, non-Wwox cortex and a separate injury model. See DL-MECH-347.
 
-### [Cycle 264 · Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md)
+### [Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md)
 
 Voltage improvements on the bicarbonate and glutamate sides can oppose one another. A joint criterion exposes when no voltage can increase both driving forces. Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional. Unpaired traces under chemical ischemia and a two-site thought experiment. See DL-MECH-348.
 
@@ -121,3 +121,7 @@ Separate the need for transport in low glucose from a benefit of adding lactate,
 ### [Cycle 271 · Entry into activity and sustaining a driven response are different questions](../protection_activation_recovery/firing271.md)
 
 Audit paired lactate firing data and whether the genotype comparison supports a uniquely KATP-dependent response. Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional. Repeated cortical recordings and an unlinked genotype series without absolute starting rates. See DL-MECH-355.
+
+### [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](../protection_activation_recovery/charge272.md)
+
+Contrast the original Wwox current and threshold alignments with a passive duration model and the opposing stimulus predictions. Preserve weak access and matched late output together. No channel-specific or delivery upgrade. Small mixed inhibitory sample, pipette substrates, no direct pair or WWOX recovery experiment. See DL-MECH-356.

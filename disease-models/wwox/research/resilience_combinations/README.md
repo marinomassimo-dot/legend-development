@@ -1660,3 +1660,9 @@ Retain lactate as a state-dependent control and require first and second absolut
 [Cycle 271 · Entry into activity and sustaining a driven response are different questions](../protection_activation_recovery/firing271.md) · [Paired review](2026-12-29.93.json)
 
 Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.
+
+### Cycle 272 · 2026-12-29 20:12:12 UTC
+
+[Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](../protection_activation_recovery/charge272.md) · [Paired review](2026-12-29.94.json)
+
+Preserve weak access and matched late output together. No channel-specific or delivery upgrade.

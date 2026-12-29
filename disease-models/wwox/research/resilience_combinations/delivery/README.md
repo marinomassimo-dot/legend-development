@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 272 · 2026-12-29 20:12:12 UTC
+
+[Paired delivery review](2026-12-29.94.json) · [Evidence and decision](../../protection_activation_recovery/charge272.md)
+
+Paired substrate access in neuronal compartments remains unverified, independently of stimulus selection.
+
 ### Cycle 271 · 2026-12-29 20:05:26 UTC
 
 [Paired delivery review](2026-12-29.93.json) · [Evidence and decision](../../protection_activation_recovery/firing271.md)

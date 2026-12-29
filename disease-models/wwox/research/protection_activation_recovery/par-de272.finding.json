@@ -1,0 +1,32 @@
+{
+  "id": "par-de272",
+  "classification": "EXPANSION",
+  "reading_depth": "partial_fulltext_read",
+  "source": "charge272.md",
+  "line": 15,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Lactate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rp272",
+    "finding:par-ic272",
+    "finding:par-de268"
+  ],
+  "context": "WWOX · cycle 272 · public research",
+  "endpoint": "Decision",
+  "finding": "Test absolute weak access, then output at matched initial work and pH-controlled recovery.",
+  "limits": "Neither exposure nor benefit in WOREE established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.94",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "527a4338c50421d4e57cc6d7635d6b8ca8bcbb39",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

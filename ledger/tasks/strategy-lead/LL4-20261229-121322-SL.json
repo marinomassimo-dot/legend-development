@@ -935,6 +935,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.93.json"
         }
       ]
+    },
+    "OBJ_272": {
+      "order": 272,
+      "steps": [
+        {
+          "step": "Separate a threshold shift from gain at sustained drive",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Test opposing threshold constraints in Wwox cortical recordings",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Audit current-grid and rheobase alignment",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Apply the results to the paired weak and late decision",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.94.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -1209,9 +1239,9 @@
       "updated": "2026-12-29T20:03:27Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 271",
-  "UPDATED_UTC": "2026-12-29T20:05:27Z",
-  "LAST_VERIFIED_BASE": "08eb072f7",
+  "CURRENT_STATE": "Closed cycle 272",
+  "UPDATED_UTC": "2026-12-29T20:12:12Z",
+  "LAST_VERIFIED_BASE": "7474f192e",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1451,5 +1481,13 @@
     "decision": "Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional. No oral inference from selected high substrate conditions.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T20:05:27Z"
+  },
+  "WAVE_272_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/charge272.md#next-four",
+    "review": "2026-12-29.94",
+    "decision": "Preserve weak access and matched late output together. No channel-specific or delivery upgrade. Paired substrate access in neuronal compartments remains unverified, independently of stimulus selection.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:12:12Z"
   }
 }

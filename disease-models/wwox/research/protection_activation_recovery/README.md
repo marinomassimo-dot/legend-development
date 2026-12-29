@@ -352,37 +352,37 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 [Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](redox248.md) · Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
 
-[Cycle 249 · Cycle 249 · A larger relative increase need not identify the affected interneuron](subunit249.md) · Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
+[Cycle 249 · A larger relative increase need not identify the affected interneuron](subunit249.md) · Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
 
-[Cycle 250 · Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](search250.md) · Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.
+[Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](search250.md) · Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.
 
-[Cycle 251 · Cycle 251 · An effective recovery process can temporarily make firing harder](pump251.md) · Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
+[Cycle 251 · An effective recovery process can temporarily make firing harder](pump251.md) · Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
 
-[Cycle 252 · Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](boundary252.md) · Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
+[Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](boundary252.md) · Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
 
-[Cycle 253 · Cycle 253 · A slower successful spike and a failed spike need different denominators](arrival253.md) · Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
+[Cycle 253 · A slower successful spike and a failed spike need different denominators](arrival253.md) · Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
 
-[Cycle 254 · Cycle 254 · Potassium can modify performance without identifying the pH signal](state254.md) · Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
+[Cycle 254 · Potassium can modify performance without identifying the pH signal](state254.md) · Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
 
-[Cycle 255 · Cycle 255 · When occupied time changes, check the denominator for staying and entering](duration255.md) · Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
+[Cycle 255 · When occupied time changes, check the denominator for staying and entering](duration255.md) · Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
 
-[Cycle 256 · Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](source256.md) · Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
+[Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](source256.md) · Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
 
-[Cycle 257 · Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](tails257.md) · Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
+[Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](tails257.md) · Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
 
-[Cycle 258 · Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](resolution258.md) · Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
+[Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](resolution258.md) · Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
 
-[Cycle 259 · Cycle 259 · When available glucose and active glucose use diverge](origin259.md) · Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
+[Cycle 259 · When available glucose and active glucose use diverge](origin259.md) · Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
 
-[Cycle 260 · Cycle 260 · Can a sodium signal change who receives glutamine?](boundary260.md) · Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
+[Cycle 260 · Can a sodium signal change who receives glutamine?](boundary260.md) · Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
 
-[Cycle 261 · Cycle 261 · When a doubling of voltage sag needs little change in channel gain](voltage261.md) · Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
+[Cycle 261 · When a doubling of voltage sag needs little change in channel gain](voltage261.md) · Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
 
-[Cycle 262 · Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](excursion262.md) · Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
+[Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](excursion262.md) · Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
 
-[Cycle 263 · Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](trade263.md) · Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
+[Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](trade263.md) · Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
 
-[Cycle 264 · Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](window264.md) · Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
+[Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](window264.md) · Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
 
 ## Linked analysis · presynaptic NAD supply and consumption
 
@@ -401,3 +401,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 270 · More fuel and less access can coexist](access270.md) · Retain lactate as a state-dependent control and require first and second absolute responses.
 
 [Cycle 271 · Entry into activity and sustaining a driven response are different questions](firing271.md) · Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.
+
+[Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](charge272.md) · Preserve weak access and matched late output together. No channel-specific or delivery upgrade.

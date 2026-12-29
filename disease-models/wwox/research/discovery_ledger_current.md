@@ -7261,3 +7261,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Repeated cortical recordings and an unlinked genotype series without absolute starting rates.
 - [Cycle 271 · Entry into activity and sustaining a driven response are different questions](protection_activation_recovery/firing271.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-356 — Can suprathreshold firing gain hide a loss of initial recruitment in a Wwox circuit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 272 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Wwox input comparisons depend on alignment. A separate gain change can in principle reverse the direction of a comparison under tonic drive.
+- **Falsifying experiment / counter:** Require preserved first access across absolute commands and sustained inhibition at matched delivered work. Reject the passive scale as a quantitative predictor.
+- **Transfer limit to WWOX:** Small mixed inhibitory sample, pipette substrates, no direct pair or WWOX recovery experiment.
+- [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](protection_activation_recovery/charge272.md) · RP-082
+- **Not medical advice.**
