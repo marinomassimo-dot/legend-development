@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does reduced GAT3 modify the duration of a glial feedback signal after demand?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 216 · targeted results. GSE215425 and PMID 37040348.",
+ "causal_statement": "Astrocytic GABA transport could change feedback even without a rise in Cx30.",
+ "falsifier": "Preserved transport and feedback kinetics at matched release would undermine this explanation.",
+ "transfer_limit": "Slc6a11 emerged from one post hoc peer comparison. The direction of flux is unmeasured.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/tag216.md) · RP-082"
+ ]
+}

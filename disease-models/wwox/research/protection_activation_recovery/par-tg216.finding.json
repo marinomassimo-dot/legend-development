@@ -1,0 +1,28 @@
+{
+  "id": "par-tg216",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tag216.md",
+  "line": 5,
+  "topics": [
+    "GJA1",
+    "GJB6"
+  ],
+  "related": [
+    "finding:par-ds216",
+    "finding:par-dr216",
+    "finding:par-nm216"
+  ],
+  "context": "WWOX · cycle 216 · public research",
+  "endpoint": "Tag-level effect",
+  "finding": "The forebrain Gja1/Gjb6 fold is 0.765 over ten labels, 0.753 with equal sex weighting.",
+  "limits": "One exploratory comparison, not three independent tests.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.38",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a73fbedb2bd30655064fac84aa45d3e50ffe9f7b",
+  "portfolio": "RP-081"
+}

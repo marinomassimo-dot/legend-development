@@ -1,0 +1,30 @@
+{
+  "id": "par-ds216",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "tag216.md",
+  "line": 3,
+  "topics": [
+    "P47T",
+    "WWOX",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-wa215",
+    "finding:par-tg216"
+  ],
+  "context": "WWOX · cycle 216 · public research",
+  "endpoint": "Design",
+  "finding": "Repeated regional tags and a sex-count discrepancy require analysis at the whole-tag level.",
+  "limits": "Adult mice with incompletely resolved provenance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.38",
+  "evidence_sets": [
+    "pmid-36828035",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a73fbedb2bd30655064fac84aa45d3e50ffe9f7b",
+  "portfolio": "RP-081",
+  "pmid": "36828035"
+}

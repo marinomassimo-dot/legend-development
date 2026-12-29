@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 216 · 2026-12-29 05:35:48 UTC
+
+[Paired delivery review](2026-12-29.38.json) · [Evidence and decision](../../protection_activation_recovery/tag216.md)
+
+Transporter expression, glial transfer and clearance are separate. No brain exposure evidence for a new combination.
+
 ### Cycle 215 · 2026-12-29 05:32:41 UTC
 
 [Paired delivery review](2026-12-29.37.json) · [Evidence and decision](../../protection_activation_recovery/junction215.md)

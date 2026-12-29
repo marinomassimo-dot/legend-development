@@ -1,0 +1,30 @@
+{
+  "id": "par-db216",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "tag216.md",
+  "line": 15,
+  "topics": [
+    "Glutamine",
+    "Ceftriaxone",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-cm216",
+    "finding:par-pr215"
+  ],
+  "context": "WWOX · cycle 216 · public research",
+  "endpoint": "Drug boundary",
+  "finding": "GLT-1 preservation and excitatory rescue do not establish selective restoration of inhibition.",
+  "limits": "No paired recovery or exposure in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.38",
+  "evidence_sets": [
+    "pmid-41229729",
+    "pmid-35136061"
+  ],
+  "show_limits": true,
+  "source_blob": "a73fbedb2bd30655064fac84aa45d3e50ffe9f7b",
+  "portfolio": "RP-082",
+  "pmid": "41229729"
+}

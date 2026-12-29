@@ -151,3 +151,7 @@ Require a measured retinal and optic input before interpreting visual cortical p
 ### [Cycle 215 · Different glial junction partners in Wwox models](../protection_activation_recovery/junction215.md)
 
 The apparent threefold Cx43/Cx47 shift depends on lineage references. Lower Gja1/Gjb6 merits a separate repeated-tag check. Test the cross-region dependence and direction of Gja1 and Gjb6 separately, including age and type references. Proposed evidence qualification only.
+
+### [Cycle 216 · Which component drives the cross-region connexin ratio?](../protection_activation_recovery/tag216.md)
+
+Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 rise. No evidence yet for a channel-directed pair. Challenge co-occurrence of Slc6a11 and Gja1 within cell and model before testing Kv7 and GABA feedback alternatives. Proposed evidence qualification only.
