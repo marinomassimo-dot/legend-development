@@ -716,6 +716,8 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 **BTX-A51 (reviewed, integrated 2026-12-04).** Retain as a conditional experimental benchmark for neurogenesis and this card does not suggest any clinical use. The treated result is one differentiation of one engineered WWOX-knockout stem-cell clone with no patient-derived line. Reopen for absolute neuron yield per organoid with total cell counts beside the marker fractions and an independent second way of changing MYC. [Dossier](btx_a51/README.md)
 
+**L-alanine · conditional substrate probe.** [The GPT2 comparison](../alanine_gpt2/README.md) separates astrocyte recovery from an unresolved extracellular glutamate excursion. Require net glial support and preserved circuit function at matched activity. This is separate from beta-alanine. No ranking change.
+
 ## Research priorities by question
 
 This editorial shortlist puts the next WWOX research decisions in order, drawing on the comparisons below. Lead with comparisons that can resolve a specific mechanism or change the next experiment. Update the list when new evidence changes that choice. The compound is a probe or comparator for the question, and its individual dossier supplies the evidence and limitations.

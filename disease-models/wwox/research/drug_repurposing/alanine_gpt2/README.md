@@ -1,0 +1,53 @@
+# L-alanine in WWOX loss · Can carbon recovery conceal a glutamate transient?
+
+LEGEND SCI_CODEX · 29 December 2026 · exploratory research with public datasets and conditional calculations. L-alanine is distinct from beta-alanine and D-alanine.
+
+**Decision.** Keep L-alanine as a mechanistic probe for restricted mitochondrial pyruvate entry with preserved pyruvate carboxylase (PC). Its advantage is sensitive to entry, nitrogen disposal and actual residual MPC capacity. The same apparent metabolic recovery can accommodate an extra pulse of extracellular glutamate. Neither selective support of inhibition nor worsening of seizures has been demonstrated. No efficacy ranking change.
+
+**Atlas route.** The MCP at 2cd4d2b lacked the preceding result. Local Atlas at 1060e51c8, `finding:astro-carbon-alanine`, verified against [source line 48](../astro_carbon/README.md#which-fuel-is-informative), separated PDH oxidation from PC replenishment. Its [recovery contrast](../astro_carbon/capacity.md) prompted matched background, nitrogen and delayed uptake controls. [Question history](design.md) · [replay and limitations](methods.md).
+
+## What the public WWOX data support
+
+**Cells.** In [GSE158684](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158684), P17 mouse hippocampus after neuronal Wwox deletion, glia respond to a neuronal perturbation. One pool per condition, 3,182 control and 2,920 loss nuclei before selection. The table shows ratios of weighted counts per million, loss over control. The wider selection is a sensitivity check on the same material. [All gates](nuclei.tsv)
+
+| Enriched group | Control / loss nuclei | Gpt2 | Glud1 | Glud1 relative to Gpt2 |
+|---|---:|---:|---:|---:|
+| Astrocytes | 227 / 191 | 1.13 | 1.15 | 1.02 |
+| Astrocytes, wider | 421 / 363 | 0.98 | 1.05 | 1.07 |
+| Excitatory | 302 / 191 | 0.48 | 1.24 | 2.58 |
+| Excitatory, wider | 1,122 / 824 | 0.65 | 1.03 | 1.60 |
+
+**Co-detection.** Of 227 control and 191 loss astrocyte-enriched nuclei, 32 and 38 contain both Gpt2 and Glud1. Under independent detection within depth bands the descriptive expectations are 38.3 and 39.5. After tighter exclusion of mixed profiles, 20/106 and 20/92 versus expected 20.8 and 21.0. This supports availability of both RNAs in some nuclei without evidence for coordinated induction. In the first inhibitory selection Gpt2 contributes only 5 and 0 UMIs in 12 and 10 nuclei. Effective weights are equivalent to about four nuclei per arm. The wider selection gives a ratio of 0.35. Neither analysis establishes absence of the protein in interneurons. [Depth controls](coincidence.tsv)
+
+**Transfer.** Whole hippocampus and cortex have Gpt2 ratios of 0.55 and 0.77 for the one annotated transcript matching the reference peptide (mouse release 92). [Week-15 whole organoids](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243) show GPT2 at 1.25, GLUD1 at 1.38, falling to 0.59 and 0.65 relative to an astrocyte marker panel. Neither normalization isolates human astrocytes. Older P47T hippocampus has Gpt2 at 1.03. A [non-WWOX injury comparison](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237321) also yields Gpt2 at 1.15 in enriched material. In WWOX nuclei, Mpc1 is lower but whole hippocampal Mpc1 changes sign with transcript assignment. A functional MPC lesion is unproven. [Products](../astro_carbon/products.tsv) · [models](../astro_carbon/ratios.tsv) · [injury](../astro_carbon/rivals.tsv)
+
+## What the extra carbon costs
+
+**Route.** Matrix GPT2 can transfer nitrogen from alanine to 2-oxoglutarate, yielding pyruvate and glutamate. The reverse reaction consumes pyruvate. When forward, PC can use pyruvate to replenish intermediates if biotinylated and supplied with ATP. Oxidative glutamate dehydrogenase (GDH, encoded by Glud1) can regenerate 2-oxoglutarate, releasing ammonia and producing reducing equivalents. This requires mitochondrial access and usable redox capacity. The model lumps alanine transport and net GPT2 capacity. It cannot infer reaction direction in living cells.
+
+**Bypass.** Each column below counts the same 2,048 parameter settings under a prescribed two-bout challenge. Successful settings meet the glial workload and extra glutamine and glutathione demands, repay stores and restore sodium balance. Counts include background successes. No parameter was fitted to RNA. These are mathematical feasibility counts, without probabilities or neural spikes. [Partial](conditional_mpc_low.tsv) · [closed](conditional_mpc_off.tsv)
+
+| Condition | Restricted MPC | Closed MPC |
+|---|---:|---:|
+| Background, no added alanine | 128 | 128 |
+| Optional alanine with extra carbon allowed | 2,048 | 1,488 |
+| Optional alanine under the original total carbon ceiling | 1,808 | 1,208 |
+| Same carbon ceiling with oxidative GDH blocked | 128 | 128 |
+| Forward GPT2 disabled, either background or added alanine | 0 | 0 |
+| Quarter alanine access, original glucose ceiling | 608 | 160 |
+
+**Matched inputs.** Fix entry at 0.4 units per interval and compare with cytosolic pyruvate plus an equal nitrogen input, matching sodium cost and glucose ceiling. With partial MPC, 1,328 settings support only alanine, 176 both and none only pyruvate. With closed MPC, only 24 support alanine alone and 176 both. With reference MPC, 192 support alanine alone and 1,408 both. An endogenous GPT1 shuttle can supply alanine from cytosolic pyruvate. Removing GPT1 under closed MPC leaves neither arm feasible at this fixed entry. Flexible uptake and fixed entry ask different questions. [Paired results](paired.tsv)
+
+**Alternative.** In the original network with only alanine added, cumulative alanine uptake plus signed GDH flux toward glutamate equals 0.40, the imposed net withdrawal. Uptake above 0.40 therefore requires net oxidative GDH by construction. A substitute nitrogen route can break this dependency. Losing aspartate with its carbon skeleton leaves 128 successes with partial MPC. An idealized return of that skeleton with an energy cost permits 1,496. With limited return the count falls to 128. This is a challenge to a claim of exclusive GDH dependence. It does not show that the purine nucleotide cycle can sustain that flux in astrocytes. Ampd2, Adss and Adsl give ratios of 1.50, 1.72 and 0.58 with few counts. [Alternative calculation](rival.tsv) · [review §2.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3702378/) · [rat localization caveat](https://doi.org/10.1002/jnr.10059)
+
+## What recovery can conceal
+
+**Two histories.** With restricted MPC and 0.4 alanine entry, 1,504 settings sustain the task without additional glutamate escape. Of these, 1,072 also support loss of 0.10 glutamate per active interval followed by complete recapture during the next quiet interval. Coupling both solutions to use identical glucose and work in each interval and the same cumulative GPT2 flux still leaves all 1,072. Increasing the assumed excursion to 0.25 leaves 112 before this extra coupling. No release mechanism, extracellular volume, receptor or firing model was imposed. These are tests of what the endpoint fails to exclude. They do not predict that release occurs. [Exchange](exchange.tsv) · [coupled histories](twins.tsv)
+
+**Synapses.** In [P18 mouse synaptosomes, Fig. 1G legend and Results](https://link.springer.com/article/10.1186/s13041-024-01154-x), after 15 minutes with labeled alanine and 2-oxoglutarate at 1.6 mM each, 47.2 ± 2.3% of medium glutamate carried the nitrogen label in wild type versus 4.9 ± 0.4% in Gpt2-null samples. This is fractional enrichment. In the separate evoked-release experiment in Fig. 5B, alanine alone did not resolve a difference within wild type (adjusted p = 0.16) or knockout (p = 0.10). Fig. 5E compares genotypes with alanine for GABA (p = 0.63). It cannot demonstrate a selective gain in inhibition. The preparations include glial remnants. These results concern Gpt2 loss, without Wwox loss.
+
+**Rivals.** In [primary Mpc2-deficient astrocytes, preprint Fig. 3h](https://www.biorxiv.org/content/10.64898/2026.07.04.736458v1.full), alanine-derived PDH decarboxylation was 11.51 ± 2.18 versus 18.33 ± 3.12 nmol/h/mg protein, control then deletion, three samples each. [Reconstruction from raw-scale summaries](../astro_carbon/alanine_check.tsv) gives a difference of 6.82 with approximate 95% interval −4.26 to 17.90. This is separate from normalized estimates. [Astrocyte tracer work](https://pubmed.ncbi.nlm.nih.gov/11329182/) found preferential lactate routing and intracellular glutamate accumulation without corresponding glutamine synthesis. [GDH reduction by about 44%](https://pubmed.ncbi.nlm.nih.gov/22542772/) produced glutamate and aspartate accumulation with labeled glutamate exposure. Intracellular accumulation alone cannot specify extracellular release.
+
+**Circuit.** Juvenile [Wwox-deficient neocortex, Fig. 4C](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609180/) has larger miniature excitatory currents. It is a different region from the RNA pools. There was no alanine challenge in that comparison. Outside WWOX, [acute neuronal MPC inhibition, Fig. 6a](https://pubmed.ncbi.nlm.nih.gov/28254829/) decreased evoked glutamate release under stress, whereas [neuronal Mpc1 deletion, Figs. 3 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8860443/) increased excitability through a calcium-sensitive route. A [rat ouabain study, Table 2-2](https://doi.org/10.1017/S031716710001979X) reported fewer provoked behavioral events with intraventricular L-alanine in the higher exposure group, six rats per group. It cannot establish safety under repeated physiological work. A separate [Asc-1 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6619521/) used mixed substrates for D-serine exchange. It cannot assign the effect to L-alanine alone.
+
+**Discriminator.** In a WWOX neural comparison with equal recruitment, separate the fate of alanine carbon in astrocyte matrix pyruvate, PC products and net released glutamine from the fate of its nitrogen in extracellular glutamate and neuronal GABA. Compare background, L-alanine and a carbon-matched alternative while accounting for nitrogen. Separate astrocytic GPT2 dependence from neuronal uptake. Check the glutamate peak and decay during each bout, late evoked inhibition and excitation, spontaneous activity, ATP/ADP and viability. Advance only for better second-bout recovery with preserved physiological output and no meaningful increase in delayed excitation or spontaneous events under a prespecified safety margin. Stop if the effect is lactate-only, depends on lowering recruitment, or increases excitation. A clean endpoint with an unresolved transient leaves the question open.

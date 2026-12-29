@@ -1,0 +1,29 @@
+{
+  "id": "ala-gpt2-paired",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "eb1f955273746f77ec57142692f0c09f16253ca0",
+  "line": 39,
+  "topics": [
+    "MPC1",
+    "GPT2",
+    "Alanine"
+  ],
+  "related": [
+    "finding:ala-gpt2-bypass",
+    "finding:ala-gpt2-route",
+    "finding:ala-gpt2-decision"
+  ],
+  "context": "Conditional glial balance with active PC, two bouts, 2,048 settings per condition.",
+  "endpoint": "Does alanine outperform a matched cytosolic input?",
+  "finding": "With fixed carbon and nitrogen input, alanine alone succeeds over cytosolic pyruvate in 1328 partial-MPC settings versus 24 with closed MPC.",
+  "limits": "Arithmetic comparator. The background can form its own alanine.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ala-gpt2-bouts-v1"
+  ],
+  "show_limits": true
+}

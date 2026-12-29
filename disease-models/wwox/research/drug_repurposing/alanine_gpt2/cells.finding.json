@@ -1,0 +1,30 @@
+{
+  "id": "ala-gpt2-cells",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "eb1f955273746f77ec57142692f0c09f16253ca0",
+  "line": 11,
+  "topics": [
+    "GPT2",
+    "Astrocytes",
+    "MPC1"
+  ],
+  "related": [
+    "finding:ala-gpt2-overlap",
+    "finding:ala-gpt2-transfer",
+    "finding:astro-carbon-carrier",
+    "finding:astro-carbon-alanine",
+    "finding:ala-gpt2-circuit"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "Where is Gpt2 detected?",
+  "finding": "Gpt2 loss/control is 1.13 in astrocyte-enriched nuclei and 0.48 in excitatory calls. Wider gates give 0.98 and 0.65.",
+  "limits": "Selection and capture matter. No measurement of enzyme activity or inhibitory reserve.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

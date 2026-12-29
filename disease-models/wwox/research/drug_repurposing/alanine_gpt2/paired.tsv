@@ -1,0 +1,7 @@
+capacity	no_gpt1	n	alanine_only	both	pyruvate_only	neither
+mpc_low	0	2048	1328	176	0	544
+mpc_low	1	2048	1408	0	0	640
+mpc_off	0	2048	24	176	0	1848
+mpc_off	1	2048	0	0	0	2048
+intact	0	2048	192	1408	0	448
+intact	1	2048	192	1408	0	448
