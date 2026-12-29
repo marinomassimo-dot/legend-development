@@ -1,0 +1,29 @@
+{
+  "id": "nhe-load-pump",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 38,
+  "topics": [
+    "ATP1A2",
+    "SLC1A3",
+    "ATP"
+  ],
+  "related": [
+    "finding:nhe-load-burden",
+    "finding:nhe-load-decision",
+    "finding:a2-ph-function"
+  ],
+  "context": "Other rodent astrocyte cultures.",
+  "endpoint": "Which uptake comparison is relevant?",
+  "finding": "Alpha2 inhibition reduced D-aspartate uptake by 23% in GLAST-positive cultures without detectable GLT-1.",
+  "limits": "Separate study links successful uptake to lower ATP signal. No WWOX intervention.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc4046997",
+    "pmid28151554"
+  ],
+  "show_limits": true
+}

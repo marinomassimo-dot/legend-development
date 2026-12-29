@@ -1,0 +1,31 @@
+{
+  "id": "nhe-load-budget",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 42,
+  "topics": [
+    "SLC9A1",
+    "SLC4A4",
+    "ATP"
+  ],
+  "related": [
+    "finding:nhe-load-acid",
+    "finding:nhe-load-limit",
+    "finding:nhe-load-drive",
+    "finding:nbc-ph-switch"
+  ],
+  "context": "Matched proton removal and inward bicarbonate in a cycle model.",
+  "endpoint": "How much extra sodium must the pump expel?",
+  "finding": "The pump cost increases from 7/6 to 4/3 ATP equivalents per glutamate when NHE1 replaces inward NBCe1.",
+  "limits": "Idealized cycle. No measured WWOX rates.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "nhe-budget-v1",
+    "pmid9822723",
+    "pmc4560583"
+  ],
+  "show_limits": true
+}

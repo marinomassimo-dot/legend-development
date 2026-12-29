@@ -1,0 +1,26 @@
+{
+  "id": "nhe-load-peers",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 24,
+  "topics": [
+    "GFAP",
+    "SLC9A1"
+  ],
+  "related": [
+    "finding:nhe-load-state",
+    "finding:nhe-load-rival"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "How unusual is the split?",
+  "finding": "The ratio of folds exceeds 143/150 matched genes. The detection contrast falls to 124/150 in a wider gate with finer depth bins.",
+  "limits": "Conditional comparison only. No interaction inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

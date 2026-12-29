@@ -1,0 +1,27 @@
+{
+  "id": "nhe-load-timing",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "ed38509460f6e3bbcea22ce967f7c1c146fed9e4",
+  "line": 36,
+  "topics": [
+    "SLC9A1",
+    "Sodium",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:nhe-load-acid",
+    "finding:nhe-load-decision"
+  ],
+  "context": "Mouse hippocampal astrocytes after metabolic deprivation.",
+  "endpoint": "Does less sodium mean less glutamate immediately?",
+  "finding": "NHE1 inhibition reduced sodium at one hour without significant change in glutamate release. At five hours release was lower.",
+  "limits": "Release is distinct from uptake. Severe ischemia.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc3879304"
+  ],
+  "show_limits": true
+}
