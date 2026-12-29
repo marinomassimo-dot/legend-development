@@ -11,6 +11,18 @@ Return to the operator, at the end of a session, the cognitive value that would 
 
 This skill does not modify canonical current files and creates no claims. It is a communicative synthesis: what we learned, what matters, what it suggests for the disease model, and which leads deserve attention.
 
+## What survives the chat
+
+Every agent, including delegates, asks this question silently at the end of each task or before handing it off.
+
+> **If this chat disappeared tomorrow, would LEGEND still know how to do what we just learned?**
+
+If nothing transferable emerged, or a fresh reader can already find and use it, move on. Otherwise, consider what would change a future decision or prevent a repeated mistake. A failed approach can be just as useful as a successful one.
+
+Within scope, make the smallest useful improvement where the next agent will look. A corrected example, a link to a tested method or removing obsolete guidance may suffice. Keep the reason, evidence and limits clear. If writing is outside the brief, pass a useful gap through the existing handoff when permitted. Protect confidential material.
+
+The question adds no report field, required edit, approval or delay.
+
 ## Mandatory rule
 
 Before composing the closing, apply [autonomous mandate continuity](../../../framework/protocols/cross_session_transport.md#12--autonomous-mandate-continuity): reconcile the authorised objective and remaining work. This report is not a place to park executable next steps or to wait for a delivery while independent work remains.
