@@ -1,0 +1,29 @@
+{
+  "id": "par-db262",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion262.md",
+  "line": 19,
+  "topics": [
+    "CACNA1I",
+    "CACNA1H",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-tm262",
+    "finding:par-rx261"
+  ],
+  "context": "WWOX · cycle 262 · public research",
+  "endpoint": "Duration boundary",
+  "finding": "Microarousal rate per NREM hour moves oppositely with single and double T-type deletions.",
+  "limits": "No inference of useful alert response in Wwox.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.84",
+  "evidence_sets": [
+    "pmid-26612388"
+  ],
+  "show_limits": true,
+  "source_blob": "a7540fa716d9ff037cfac80c8a45dddb8778c9d7",
+  "portfolio": "RP-082",
+  "pmid": "26612388"
+}

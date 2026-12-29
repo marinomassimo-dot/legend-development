@@ -635,6 +635,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.83.json"
         }
       ]
+    },
+    "OBJ_262": {
+      "order": 262,
+      "steps": [
+        {
+          "step": "Matched voltages in public cortical recordings",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Competing T and SK currents in alertness",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Glial pH and weak recruitment",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Timing-preserving metabolic comparisons",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.84.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -826,11 +856,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Cabungcal 2014 F6 and 7 suppression vs difference wave. Gclm mouse Fig 3E-I T current rescued, no threshold impairment in comparison. Wwox compound unnamed.",
       "updated": "2026-12-29T17:39:23Z"
+    },
+    "262-design": {
+      "method": "Independent masked method reader. Withhold context, observed voltages, ranking and preferred mechanism.",
+      "question": "Choose resistance and voltage estimands for sag. Identify biases before cohort analysis.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T17:47:33Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Masked no known outcome. Reserved weak steps for R, pooled median excursion, same cells, joint cluster resampling. Shared extrema and fixed order limit inference.",
+      "updated": "2026-12-29T17:48:51Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 261",
-  "UPDATED_UTC": "2026-12-29T17:44:01Z",
-  "LAST_VERIFIED_BASE": "2208f5225",
+  "CURRENT_STATE": "Closed cycle 262",
+  "UPDATED_UTC": "2026-12-29T18:05:51Z",
+  "LAST_VERIFIED_BASE": "a72a418fe",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -990,5 +1029,13 @@
     "decision": "Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance. Neither current rescue nor an auditory difference wave establishes delivery of the relevant combination to its terminal.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T17:44:01Z"
+  },
+  "WAVE_262_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/excursion262.md#next-four",
+    "review": "2026-12-29.84",
+    "decision": "Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks. Sustained central exposure in a juvenile rat study does not demonstrate suitable exposure in WWOX. No delivery upgrade.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:05:51Z"
   }
 }

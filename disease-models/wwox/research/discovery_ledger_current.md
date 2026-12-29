@@ -7140,3 +7140,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Scenarios from means, differently assigned mouse nuclei and external redox or channel preparations.
 - [Cycle 261 · When a doubling of voltage sag needs little change in channel gain](protection_activation_recovery/voltage261.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-345 — Should comparisons match current, minimum potential or excursion before selection of a pH-sensitive channel?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 262 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** In cortical IT neurons an apparent sag gap shrinks on matched excursion, yet persists after matching the absolute trough in a different subset.
+- **Falsifying experiment / counter:** A gap on matched trajectories and isolated shifted currents would support a channel change. Less uptake may have opposite effects on different responses.
+- **Transfer limit to WWOX:** Healthy motor cortex reassessment with a fixed sweep order. External uptake and timing studies in other regions.
+- [Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](protection_activation_recovery/excursion262.md) · RP-082
+- **Not medical advice.**

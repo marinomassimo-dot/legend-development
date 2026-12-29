@@ -1600,3 +1600,9 @@ Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local 
 [Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md) · [Paired review](2026-12-29.83.json)
 
 Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
+
+### Cycle 262 · 2026-12-29 18:05:51 UTC
+
+[Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md) · [Paired review](2026-12-29.84.json)
+
+Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.

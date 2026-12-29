@@ -81,3 +81,7 @@ At the same imposed concentrations, a published saturation model and the passive
 ### [Cycle 261 · Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md)
 
 Using common channel gating in a countermodel predicts 2.31 mV of the 2.57 mV Wwox sag. Opposing currents can hide a change at threshold. Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance. Scenarios from means, differently assigned mouse nuclei and external redox or channel preparations. See DL-MECH-344.
+
+### [Cycle 262 · Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md)
+
+Healthy mouse voltage traces show method dependence. Changes in uptake can move spontaneous and input-linked excitation apart. Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks. Healthy motor cortex reassessment with a fixed sweep order. External uptake and timing studies in other regions. See DL-MECH-345.

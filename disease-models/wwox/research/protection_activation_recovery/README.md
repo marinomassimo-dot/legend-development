@@ -377,3 +377,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 260 · Cycle 260 · Can a sodium signal change who receives glutamine?](boundary260.md) · Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
 
 [Cycle 261 · Cycle 261 · When a doubling of voltage sag needs little change in channel gain](voltage261.md) · Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
+
+[Cycle 262 · Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](excursion262.md) · Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
