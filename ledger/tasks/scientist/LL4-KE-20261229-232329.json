@@ -1,0 +1,78 @@
+{
+  "TASK_ID": "LL4-KE-20261229-232329",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "OBJECTIVE": "LEGEND Loop 4. Which process constrains useful evoked recovery in WWOX loss, and which pharmacological comparison can distinguish it?",
+  "SCOPE": "Kepler parallel follow-up to 273. Public disease-level evidence. Lavoisier and Galeno methods in fresh contexts. No resumption of other programmes or publication.",
+  "START_UTC": "2026-12-29T23:23:29Z",
+  "DEADLINE_UTC": "2026-12-30T07:23:29Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle, challenge prior explanation, update scientific graph, portfolio, decision registers and review ranks. End-window self-assessment for operator and plan.",
+  "DEPENDENCIES": [
+    "Public sources",
+    "93f5de138 handoff",
+    "837f600c1 shared base"
+  ],
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Primary checks",
+    "Independent reappraisal",
+    "Compound contrasts",
+    "Verification and closure"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
+  "CURRENT_STATE": "Active. K1. Index, paired reviews, RP-082 and discovery ledger agree at 93f5de138. Primary cycle numbering reserved for ongoing parallel work.",
+  "INTERNAL_EDGES": [
+    "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
+  ],
+  "HANDOFFS": {
+    "K1-L": {
+      "method": "Lavoisier independent method delegate",
+      "request": "Identify first measurable failure of recruitment, release or postsynaptic inhibition. Recheck denominator and comparable work.",
+      "status": "dispatching",
+      "revision": "837f600c1"
+    },
+    "K1-G": {
+      "method": "Galeno v2.0 background",
+      "request": "Exposure and feasibility of energy substrate comparisons",
+      "status": "planned",
+      "revision": "837f600c1"
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Does a delayed weak response in Wwox tissue track intracellular bicarbonate, CO2 or pH once potassium and glial pH have normalized?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which cell fails first during this interval, an inhibitory neuron at recruitment, its terminal at release or the target at native chloride?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does varying the time between identical weak inputs expose a Kv7 or HCN signature at comparable membrane voltage and energy state?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does creatine with pyruvate improve both first access and repeated inhibition beyond either constituent once lactate, local buffering and substrate utilization are accounted for?",
+          "status": "TODO"
+        },
+        {
+          "step": "Reconcile and verify records and next four",
+          "status": "TODO"
+        }
+      ]
+    }
+  }
+}
