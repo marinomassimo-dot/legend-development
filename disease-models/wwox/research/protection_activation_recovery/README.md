@@ -325,3 +325,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 236 · Is the astrocyte ion signature shared across genetic epilepsies?](transfer236.md) · Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence.
 
 [Cycle 237 · A reproducible ratio can hide two different mechanisms](balance237.md) · Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex.
+
+[Cycle 238 · Is the astrocyte signal secondary to neuronal loss?](cell238.md) · Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles.

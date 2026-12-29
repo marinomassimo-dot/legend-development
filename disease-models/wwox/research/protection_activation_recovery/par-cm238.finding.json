@@ -1,0 +1,29 @@
+{
+  "id": "par-cm238",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "cell238.md",
+  "line": 13,
+  "topics": [
+    "NAC",
+    "Ceftriaxone",
+    "Oxidation"
+  ],
+  "related": [
+    "finding:par-cl238",
+    "finding:par-pd237"
+  ],
+  "context": "WWOX · cycle 238 · public research",
+  "endpoint": "Compound implication",
+  "finding": "Oxidative uptake loss may be partly reversible in culture.",
+  "limits": "No WWOX or pair increment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.60",
+  "evidence_sets": [
+    "pmid-11730698"
+  ],
+  "show_limits": true,
+  "source_blob": "1f9f14d4d45b987b5ff13800fffbce27261ada4f",
+  "portfolio": "RP-082",
+  "pmid": "11730698"
+}

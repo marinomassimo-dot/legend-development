@@ -239,3 +239,7 @@ Weaken wholesale pathway transfer. Retain the glial support mechanism and challe
 ### [Cycle 237 · A reproducible ratio can hide two different mechanisms](../protection_activation_recovery/balance237.md)
 
 Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex. Audit Wwox detection in matched nuclear classes and examine whether the ratio persists within astrocyte-like profiles. Proposed evidence qualification only.
+
+### [Cycle 238 · Is the astrocyte signal secondary to neuronal loss?](../protection_activation_recovery/cell238.md)
+
+Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles. Challenge pump versus transporter RNA in other models, then test the direction of local gradient limitation separately from global activity. Proposed evidence qualification only.

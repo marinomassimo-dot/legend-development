@@ -1456,3 +1456,9 @@ Weaken wholesale pathway transfer. Retain the glial support mechanism and challe
 [A reproducible ratio can hide two different mechanisms](../protection_activation_recovery/balance237.md) · [Paired review](2026-12-29.59.json)
 
 Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex.
+
+### Cycle 238 · 2026-12-29 07:20:22 UTC
+
+[Is the astrocyte signal secondary to neuronal loss?](../protection_activation_recovery/cell238.md) · [Paired review](2026-12-29.60.json)
+
+Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles.

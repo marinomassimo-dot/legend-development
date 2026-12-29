@@ -1,0 +1,30 @@
+{
+  "id": "par-sd238",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "cell238.md",
+  "line": 3,
+  "topics": [
+    "Syn1",
+    "WWOX",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-at233",
+    "finding:par-br238"
+  ],
+  "context": "WWOX · cycle 238 · public research",
+  "endpoint": "Source identity",
+  "finding": "One filtered matrix per group despite eight GEO records. The study reports preserved oligodendroglial WWOX protein.",
+  "limits": "No per-class recombination assay here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.60",
+  "evidence_sets": [
+    "pmid-33914858",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1f9f14d4d45b987b5ff13800fffbce27261ada4f",
+  "portfolio": "RP-081",
+  "pmid": "33914858"
+}

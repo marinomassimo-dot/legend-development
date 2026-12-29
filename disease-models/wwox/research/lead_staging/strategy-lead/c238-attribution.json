@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is the astrocyte pump-to-transporter contrast a response to neuron activity?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 238 · targeted results. GSE158684 and PMID 33914858.",
+ "causal_statement": "An astrocyte response to altered input could leave extra transporter RNA relative to pump RNA without faster local removal.",
+ "falsifier": "Failure to transfer with neuronal state at matched glial genotype or evidence of independent glial deletion would weaken this account.",
+ "transfer_limit": "Extreme nuclear RNA depletion reaches multiple lineages in single pools. Mature oligodendrocyte protein was reported preserved.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/cell238.md) · RP-082"
+ ]
+}

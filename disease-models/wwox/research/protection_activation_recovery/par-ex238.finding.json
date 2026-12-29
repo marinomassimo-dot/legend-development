@@ -1,0 +1,28 @@
+{
+  "id": "par-ex238",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "cell238.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "Sampling",
+    "Glia"
+  ],
+  "related": [
+    "finding:par-br238",
+    "finding:par-tp238"
+  ],
+  "context": "WWOX · cycle 238 · public research",
+  "endpoint": "Marker exclusions",
+  "finding": "Removing neuronal detection leaves four versus zero glial Wwox UMIs in the two-marker astrocyte subset.",
+  "limits": "Only 15 matched weight after stringent exclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.60",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1f9f14d4d45b987b5ff13800fffbce27261ada4f",
+  "portfolio": "RP-081"
+}
