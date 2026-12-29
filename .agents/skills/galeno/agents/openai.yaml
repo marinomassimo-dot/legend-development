@@ -1,0 +1,4 @@
+interface:
+  display_name: "Galeno · LEGEND v2.0 (repository)"
+  short_description: "Esposizione e fattibilità pediatrica per LEGEND Loop 4"
+  default_prompt: "Usa $galeno v2.0 da .agents/skills/galeno/SKILL.md nella revisione LEGEND assegnata. Valuta il confronto in modo indipendente, in sola lettura."

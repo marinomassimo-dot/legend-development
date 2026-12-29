@@ -15,10 +15,11 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILLS = ROOT / ".claude" / "skills"
-EXPECTED_COUNT = 26
+SKILL_ROOTS = (ROOT / ".claude" / "skills", ROOT / ".agents" / "skills")
+EXPECTED_COUNT = 27
 NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPECTED_NON_CONTENT_ASSETS = {
+    "galeno/agents/openai.yaml",
     "legend-batch-inferential-sweep/scripts/batch_inferential_sweep.py",
     "legend-batch-inferential-sweep/scripts/test_batch_inferential_sweep.py",
     "legend-dashboard/agents/openai.yaml",
@@ -99,9 +100,15 @@ def frontmatter(skill_file: Path) -> tuple[dict[str, str], list[str]]:
     return fields, errors
 
 
+def packages() -> list[Path]:
+    return sorted(p for root in SKILL_ROOTS for p in root.glob("*") if p.is_dir())
+
+
 def package_errors() -> list[str]:
     errors: list[str] = []
-    skill_files = sorted(SKILLS.glob("*/SKILL.md"))
+    skill_files = sorted(p for root in SKILL_ROOTS for p in root.glob("*/SKILL.md"))
+    if len({p.parent.name for p in skill_files}) != len(skill_files):
+        errors.append("duplicate skill across runtime directories")
     if len(skill_files) != EXPECTED_COUNT:
         errors.append(
             f"expected {EXPECTED_COUNT} skill packages, found {len(skill_files)}"
@@ -150,7 +157,7 @@ class SkillPackageTests(unittest.TestCase):
         objected. A count is a claim about what a clone contains — the same class of claim
         the maturity vocabulary exists to keep honest — so it is derived here, not asserted.
         """
-        shipped = len([path for path in SKILLS.iterdir() if path.is_dir()])
+        shipped = len(packages())
         self.assertEqual(EXPECTED_COUNT, shipped)
         stale = []
         for relative in COUNT_CLAIM_DOCUMENTS:
@@ -176,8 +183,8 @@ class SkillPackageTests(unittest.TestCase):
         architecture = (ROOT / "ARCHITECTURE.md").read_text(encoding="utf-8")
         missing = [
             f"{path.name}: absent from {'SKILLS.md' if path.name not in catalogue else 'ARCHITECTURE.md'}"
-            for path in sorted(SKILLS.iterdir())
-            if path.is_dir() and (path.name not in catalogue or path.name not in architecture)
+            for path in packages()
+            if path.name not in catalogue or path.name not in architecture
         ]
         self.assertEqual([], missing, "Shipped skills missing from the catalogue:\n" + "\n".join(missing))
 
@@ -189,10 +196,41 @@ class SkillPackageTests(unittest.TestCase):
             "Invalid public skill packages:\n" + "\n".join(errors),
         )
 
+    def test_galeno_hybrid_reader_can_use_the_checkout_alone(self) -> None:
+        entry = Path(".agents/skills/galeno/SKILL.md")
+        package = ROOT / entry.parent
+        loop = (ROOT / "LEGEND_LOOP_4.md").read_text(encoding="utf-8")
+        hybrid = loop.split("## Hybrid collaboration", 1)[1].split("## Codex queue", 1)[0]
+        self.assertIn(f"[`$galeno` v2.0]({entry.as_posix()})", hybrid)
+        skill = (ROOT / entry).read_text(encoding="utf-8")
+        self.assertIn("LEGEND v2.0", skill)
+        refs = set(re.findall(r"\]\(([^)]+)\)", skill))
+        required = {"references/mandato.md", "references/hybrid.md",
+                    "references/project.md", "assets/assessment.md"}
+        self.assertTrue(required <= refs)
+        for ref in refs:
+            path = (package / ref).resolve(strict=True)
+            self.assertTrue(path.is_relative_to(package) and path.is_file(), ref)
+        project = (package / "references/project.md").read_text(encoding="utf-8")
+        paths = re.findall(r"`([\w./-]+\.(?:md|py|tsv))`", project)
+        self.assertIn("framework/protocols/fulltext_read_receipt.md", paths)
+        for ref in paths:
+            self.assertTrue((ROOT / ref).is_file(), ref)
+        brief = (package / "references/hybrid.md").read_text(encoding="utf-8")
+        for field in ("$galeno v2.0", "absolute path", "verified Git revision",
+                      "Question and decision", "Allowed inputs", "own attribution", "Read only"):
+            self.assertIn(field, brief)
+        form = (package / "assets/assessment.md").read_text(encoding="utf-8")
+        mandate = (package / "references/mandato.md").read_text(encoding="utf-8")
+        for code in (f"{g}{i}" for g in "SG" for i in range(1, 6)):
+            self.assertIn(f"| {code} ", form)
+            self.assertIn(f"**{code} ", mandate)
+
     def test_non_content_skill_assets_are_complete(self) -> None:
         observed = {
-            path.relative_to(SKILLS).as_posix()
-            for path in SKILLS.rglob("*")
+            path.relative_to(root).as_posix()
+            for root in SKILL_ROOTS
+            for path in root.rglob("*")
             if path.is_file()
             and path.suffix.lower() not in {".md", ".json", ".csv"}
             and "__pycache__" not in path.parts
@@ -204,7 +242,7 @@ class SkillPackageTests(unittest.TestCase):
         for relative in sorted(EXPECTED_NON_CONTENT_ASSETS):
             if not relative.endswith(".py"):
                 continue
-            path = SKILLS / relative
+            path = next(root / relative for root in SKILL_ROOTS if (root / relative).is_file())
             try:
                 compile(path.read_text(encoding="utf-8"), str(path), "exec")
             except SyntaxError as exc:
@@ -216,7 +254,8 @@ class SkillPackageTests(unittest.TestCase):
         for relative in sorted(EXPECTED_NON_CONTENT_ASSETS):
             if not relative.endswith("/agents/openai.yaml"):
                 continue
-            text = (SKILLS / relative).read_text(encoding="utf-8")
+            path = next(root / relative for root in SKILL_ROOTS if (root / relative).is_file())
+            text = path.read_text(encoding="utf-8")
             for field in ("interface:", "display_name:", "short_description:", "default_prompt:"):
                 if field not in text:
                     failures.append(f"{relative}: missing {field}")
