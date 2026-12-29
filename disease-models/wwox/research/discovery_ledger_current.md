@@ -6214,3 +6214,16 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** High acute mouse exposure. WWOX transcript changes do not quantify substrate competition.
 - [Comparison and replay](protection_activation_recovery/transfer178.md) · RP-082
 - **Not medical advice.**
+
+## Run 2026-12-29 — leads appended by the validated writer (discovery_lead.py)
+
+### DL-MECH-261 — Could reduced neuronal serine conversion and clearance coexist?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 179 · targeted results. PMID 32661027, PMID 34038186 and GSE158684. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c179-serine.json`.
+- **Causal statement:** Reduced neuronal D-serine production might coexist with slower neuronal clearance. Total tissue serine and synaptic coagonist activity could then diverge.
+- **Falsifying experiment / counter:** Normal local production and uptake at matched cell state would disfavor this explanation. A glycine-only effect would redirect the coagonist question.
+- **Transfer limit to WWOX:** Single pooled Wwox nuclei and separate mouse models. No local metabolite measurement.
+- [Comparison and replay](protection_activation_recovery/exchange179.md) · RP-082
+- **Not medical advice.**
