@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Do reserve and gating separate early from late inhibition?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 184 · targeted results. GSE115746, PMID 42039528 and PMID 29311610.",
+ "causal_statement": "A cell-dependent change of creatine kinase balance could alter inhibitory endurance even when recruitment improves.",
+ "falsifier": "Loss of specificity against other targets, or normal reserve dynamics at comparable demand with falling postsynaptic efficacy, would weaken this mechanism.",
+ "transfer_limit": "Target engagement uncertain in SST. The channels and enzymes are RNA observations and reference physiology is external.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/partners184.md) · RP-082"
+ ]
+}
