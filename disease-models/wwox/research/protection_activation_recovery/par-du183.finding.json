@@ -1,0 +1,31 @@
+{
+  "id": "par-du183",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing183.md",
+  "line": 47,
+  "topics": [
+    "Lactate",
+    "HCAR1",
+    "KCNJ11"
+  ],
+  "related": [
+    "finding:par-lc182",
+    "finding:par-cd183"
+  ],
+  "context": "WWOX · cycle 183 · public research",
+  "endpoint": "Dual action",
+  "finding": "Extracellular lactate signaling can lower spontaneous activity whereas substrate-dependent potassium channel closure can increase firing.",
+  "limits": "No single dose curve or WWOX transfer established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.05",
+  "evidence_sets": [
+    "pmid-23951229",
+    "pmid-30926749",
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "b607c2e99edf40f63ac5ce04e18696503fa1eba0",
+  "portfolio": "RP-077",
+  "pmid": "23951229"
+}

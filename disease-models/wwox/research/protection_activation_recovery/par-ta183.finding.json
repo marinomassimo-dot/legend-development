@@ -1,0 +1,29 @@
+{
+  "id": "par-ta183",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing183.md",
+  "line": 37,
+  "topics": [
+    "RBFOX1",
+    "GRIN1",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-ph183",
+    "finding:par-cf182"
+  ],
+  "context": "WWOX · cycle 183 · public research",
+  "endpoint": "Time alternative",
+  "finding": "In prolonged depolarization N1 can recover during continuing C1 repression.",
+  "limits": "Cultured P19 and reporter evidence. No causal WWOX link.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.05",
+  "evidence_sets": [
+    "pmid-19762510"
+  ],
+  "show_limits": true,
+  "source_blob": "b607c2e99edf40f63ac5ce04e18696503fa1eba0",
+  "portfolio": "RP-082",
+  "pmid": "19762510"
+}

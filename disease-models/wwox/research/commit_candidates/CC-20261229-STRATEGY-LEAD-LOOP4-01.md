@@ -19,3 +19,7 @@ Separate delayed receptor gain from metabolic recovery. Full coding paths change
 ### [Cycle 182 · A two-cassette check of cell composition and conditioning](../protection_activation_recovery/mixture182.md)
 
 The adult mixture misses both P17 deletion levels and predicts the wrong hippocampal C1 direction. Keep cell identity, age and activity separate. Audit the joint prediction across donors and regions and separate lactate peak changes from inhibitory function. Proposed evidence qualification only.
+
+### [Cycle 183 · Receptor kinetics and the handover between inhibitory populations](../protection_activation_recovery/timing183.md)
+
+The Pvalb splice contrast reproduces in two cortical areas. The sign of a modeled current change depends on molecular phase. Preserve early and late inhibition as separate endpoints. Determine which receptor partners and energy routes are represented in each cell type and whether Wwox perturbation changes that pattern. Proposed evidence qualification only.
