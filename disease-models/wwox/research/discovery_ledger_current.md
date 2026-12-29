@@ -6293,3 +6293,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The joint RNA contrast was selected after inspection. Retinal localization and cardiac KATP evidence do not demonstrate cortical coupling.
 - [Comparison and replay](protection_activation_recovery/selection185.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-268 — Can calcium temporarily offset declining terminal energy?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 186 · targeted results. PMID 34190042, PMID 31862210, PMID 36274588 and PMID 38758651. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c186-offset.json`.
+- **Causal statement:** Weaker mitochondrial calcium uptake may increase early release while limiting the reserve available for subsequent inhibition.
+- **Falsifying experiment / counter:** Preserved local energetics and unchanged residual calcium despite impaired recovery of late inhibition would weaken this explanation.
+- **Transfer limit to WWOX:** Contrasting excitatory systems and one PV positioning model. No evidence that this explains the Wwox subtype result.
+- [Comparison and replay](protection_activation_recovery/composition186.md) · RP-082
+- **Not medical advice.**
