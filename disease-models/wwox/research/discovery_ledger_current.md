@@ -6238,3 +6238,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Evidence comes from different preparations and developmental windows. P17 nuclear RNA cannot identify either current or exposure.
 - [Comparison and replay](protection_activation_recovery/coagonist180.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-263 — Does preserved receptor gain masquerade as energy recovery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 181 · targeted results. GSE158681, GSE158682, PMID 34187890 and PMID 41811234. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c181-condition.json`.
+- **Causal statement:** A change in GluN1 conditioning may sustain a second response even if energetic recovery is unchanged. The effect on inhibition depends on the responding cell.
+- **Falsifying experiment / counter:** If delayed NMDA conditioning is unchanged in both cell classes and improvement survives charge matching with parallel energetic recovery, receptor conditioning is insufficient.
+- **Transfer limit to WWOX:** Fitted bulk fractions, forced splice choices and high bath substrate concentrations do not establish a WWOX mechanism.
+- [Comparison and replay](protection_activation_recovery/subunits181.md) · RP-082
+- **Not medical advice.**
