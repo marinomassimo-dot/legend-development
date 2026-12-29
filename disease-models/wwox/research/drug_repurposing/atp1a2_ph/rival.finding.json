@@ -1,0 +1,28 @@
+{
+  "id": "a2-ph-rival",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0d438a2210c54c48305b4e0c34cba049b0e57902",
+  "line": 27,
+  "topics": [
+    "ATP1A2",
+    "SLC1A2",
+    "SLC1A3"
+  ],
+  "related": [
+    "finding:a2-ph-specificity",
+    "finding:a2-ph-decision"
+  ],
+  "context": "Non-WWOX cortical development and hippocampal kainate models.",
+  "endpoint": "Can stage or seizures generate the same pattern?",
+  "finding": "Younger astrocytes partially match the two ratios at P14 vs P21. Kainate IP vs PBS moves both oppositely.",
+  "limits": "Different compartments and assays.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse272573",
+    "gse237321"
+  ],
+  "show_limits": true
+}

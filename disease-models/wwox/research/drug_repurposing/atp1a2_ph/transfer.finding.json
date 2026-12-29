@@ -1,0 +1,28 @@
+{
+  "id": "a2-ph-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0d438a2210c54c48305b4e0c34cba049b0e57902",
+  "line": 25,
+  "topics": [
+    "ATP1A2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:a2-ph-regional",
+    "finding:a2-ph-decision",
+    "finding:ck-glul-transfer"
+  ],
+  "context": "Whole organoids and older P47T hippocampus.",
+  "endpoint": "Is loss universal?",
+  "finding": "Organoid ATP1A2 2.278x and 1.023x relative to astrocyte markers. P47T hippocampal ratio 0.993x.",
+  "limits": "Distinct stages, cells and alleles.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,3 @@
+# Direction check before calculating
+
+Provisional priority goes to impaired reserve under load. A lower Atp1a2 relative to the uptake system after balancing for stage and state, without consistent alternative alpha subunit support, strengthens a mismatch interpretation. A shift in the other direction after balancing, broad immaturity or compensation by another pump weakens it. A protective route requires an outward glutamine advantage at relevant sodium and pH, preserved clearance and better circuit performance. Neither transcript signature can demonstrate that. Test whether a sodium rise can favor both SNAT3 and glutamate uptake or whether the two drives diverge. Treat pH as a variable. Do not equate transcript ratios with pump activity, pH or extracellular potassium.

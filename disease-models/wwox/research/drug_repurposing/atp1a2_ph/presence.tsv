@@ -1,0 +1,17 @@
+gate	condition	n	A2	E2	SN3	NBC	A2_E2	A2_E2_SN3	A2_E2_NBC	all_four
+full	control	227	193	201	34	190	184	32	174	30
+full	loss	191	154	167	23	145	146	21	126	20
+clean	control	106	96	99	18	91	93	16	86	14
+clean	loss	92	77	84	11	73	74	10	65	9
+wide	control	421	290	315	51	266	257	42	222	38
+wide	loss	363	214	281	28	208	192	23	149	22
+basic	control	227	193	201	34	190	184	32	174	30
+basic	loss	191	154	167	23	145	146	21	126	20
+noTtr	control	24	22	22	2	21	20	1	20	1
+noTtr	loss	166	133	146	21	126	127	19	109	18
+ex	control	302	28	0	2	151	0	0	0	0
+ex	loss	191	27	0	2	72	0	0	0	0
+vascular	control	60	19	26	9	8	9	3	1	0
+vascular	loss	85	26	43	14	9	14	3	0	0
+oligo	control	24	3	5	1	1	1	0	0	0
+oligo	loss	28	9	9	0	4	2	0	1	0

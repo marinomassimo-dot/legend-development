@@ -1,0 +1,26 @@
+{
+  "id": "a2-ph-specificity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0d438a2210c54c48305b4e0c34cba049b0e57902",
+  "line": 17,
+  "topics": [
+    "ATP1A2",
+    "SLC1A3"
+  ],
+  "related": [
+    "finding:a2-ph-rna",
+    "finding:a2-ph-rival"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "Which transcript stands out?",
+  "finding": "Atp1a2 near the 25th percentile and Slc1a3 near the 95th or higher among comparison genes after technical redraws.",
+  "limits": "Pooled abundance matching is approximate. No p values.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

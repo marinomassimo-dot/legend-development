@@ -1,0 +1,30 @@
+{
+  "id": "a2-ph-gradient",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "0d438a2210c54c48305b4e0c34cba049b0e57902",
+  "line": 31,
+  "topics": [
+    "ATP1A2",
+    "SLC38A3",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:a2-ph-ph",
+    "finding:a2-ph-function",
+    "finding:ck-glul-sodium"
+  ],
+  "context": "Coupled transport cycles at fixed other gradients.",
+  "endpoint": "Does sodium favor both fluxes?",
+  "finding": "A 20% higher sodium ratio favors SNAT3 export but weakens inward GLT-1 thermodynamic drive at fixed pH.",
+  "limits": "No flux measurement or identified WWOX gradients.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmid11850497",
+    "pmid9822723",
+    "pmid28272791"
+  ],
+  "show_limits": true
+}
