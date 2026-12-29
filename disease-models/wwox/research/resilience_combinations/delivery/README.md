@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 276 · 2026-12-29 23:40:02 UTC
+
+[Paired delivery review](2026-12-29.98.json) · [Evidence and decision](../../protection_activation_recovery/target276.md)
+
+Exposure remains unverified for both pairs. Greater response ratios cannot substitute for measured delivery or inhibitory output.
+
 ### Cycle 275 · 2026-12-29 23:31:46 UTC
 
 [Paired delivery review](2026-12-29.97.json) · [Evidence and decision](../../protection_activation_recovery/split275.md)

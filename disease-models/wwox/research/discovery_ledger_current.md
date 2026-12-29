@@ -7305,3 +7305,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Regional or isoform changes may explain the bulk signal. No human functional transporter phenotype established.
 - [Cycle 275 · Bicarbonate transport separates models and separates endpoints](protection_activation_recovery/split275.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-360 — Is loss of useful second excitation misread as recovery of inhibitory recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 276 · RP-082.
+- **Causal statement:** A change in afferent release can increase paired-pulse ratios while reducing both responses.
+- **Falsifying experiment / counter:** Compare absolute first and second inputs to both target types at matched afferent volley. Refute an input explanation if second input recovers but direct interneuron firing remains impaired.
+- **Transfer limit to WWOX:** Bounds are conditional on paired summary definitions and apply only to the published non-Wwox sample.
+- [Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](protection_activation_recovery/target276.md) · RP-082
+- **Not medical advice.**

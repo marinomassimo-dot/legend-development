@@ -409,3 +409,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](ion274.md) · Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery.
 
 [Cycle 275 · Bicarbonate transport separates models and separates endpoints](split275.md) · Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain.
+
+[Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](target276.md) · A larger paired-pulse ratio can conceal weaker absolute second excitation of interneurons. Keep AUT00206 pairs on hold until deficient drive is separated from intrinsic firing.

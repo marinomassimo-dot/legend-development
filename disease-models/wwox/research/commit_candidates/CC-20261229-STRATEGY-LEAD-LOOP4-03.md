@@ -9,3 +9,7 @@ Creatine plus pyruvate holds mechanism rank 3. Require better detection at match
 ### [Cycle 275 · Bicarbonate transport separates models and separates endpoints](../protection_activation_recovery/split275.md)
 
 Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain. Regional or isoform changes may explain the bulk signal. No human functional transporter phenotype established.
+
+### [Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](../protection_activation_recovery/target276.md)
+
+A larger paired-pulse ratio can conceal weaker absolute second excitation of interneurons. Keep AUT00206 pairs on hold until deficient drive is separated from intrinsic firing. Bounds are conditional on paired summary definitions and apply only to the published non-Wwox sample.

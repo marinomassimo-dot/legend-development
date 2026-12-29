@@ -1,0 +1,28 @@
+{
+  "id": "par-exc276",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "target276.md",
+  "line": 13,
+  "topics": [
+    "SLC4A8",
+    "SLC4A10",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-hip276"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Excitatory nuclei",
+  "finding": "State and depth matched excitatory hippocampal nuclei have ratio 0.612 of control. Alternative gates give 0.599–0.665.",
+  "limits": "One nuclear pool per arm in same study. Coding tissue disagrees.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082"
+}

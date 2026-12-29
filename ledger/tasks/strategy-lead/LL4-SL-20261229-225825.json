@@ -102,6 +102,39 @@
         }
       ],
       "finished": "2026-12-29T23:31:46Z"
+    },
+    "OBJ_276": {
+      "order": 276,
+      "started": "2026-12-29T23:32:52Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/split275.md",
+      "steps": [
+        {
+          "step": "Which coding and noncoding transcripts drive the hippocampal reversal and cortical agreement, and are both robust to a different transcript weighting?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target276.md"
+        },
+        {
+          "step": "Do excitatory or inhibitory hippocampal nuclei show the same ratio on shared support once lineage mix is bounded?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target276.md"
+        },
+        {
+          "step": "Is the P47T result selective after comparison to the neuronal maturation and transmitter composition of each tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target276.md"
+        },
+        {
+          "step": "Which functional experiment separates reduced glutamatergic input to inhibitory neurons from a generalized increase in network gain before choosing a partner for creatine?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target276.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.98.json"
+        }
+      ],
+      "finished": "2026-12-29T23:40:02Z"
     }
   },
   "HANDOFFS": [
@@ -144,13 +177,31 @@
       "utc": "2026-12-29T23:17:14Z",
       "evidence": "F01 suggested preserving discrimination at matched false alarm rates. Compare recruitment-only sufficiency with native chloride failure after firing recovers. No paired intervention inferred.",
       "last_update": "2026-12-29T23:17:57Z"
+    },
+    {
+      "id": "LL4-PH01",
+      "reader": "Pharmacology method reader",
+      "brief": "Working backwards from useful second responses preserved without spontaneous bursts, find a complementary pair or identify where a simpler alternative wins.",
+      "method": "Fresh isolated read with local Explore First 3.5 and checked-in Galeno 2.0. No ranking or previous outcome until first assessment.",
+      "state": "answered",
+      "utc": "2026-12-29T23:37:26Z",
+      "evidence": "Explore First 3.5 and Galeno v2.0 method reader PH01. Consider selective residual glutamate input with EU1180-453. Challenge via lower composite excitation and prior burst recovery. Reported general historical familiarity. No ranking or Atlas, not blind adjudication.",
+      "last_update": "2026-12-29T23:40:18Z"
+    },
+    {
+      "id": "LL4-277-GA",
+      "reader": "Galeno",
+      "brief": "Check feasibility and free brain exposure for any GluN2C/D potentiator considered for residual interneuron drive and complementarity with a metabolic substrate.",
+      "method": "Named historical specialist. Reappraise after fresh method suggestion.",
+      "state": "planned",
+      "utc": "2026-12-29T23:40:18Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Which coding and noncoding transcripts drive the hippocampal reversal and cortical agreement, and are both robust to a different transcript weighting? ",
+  "NEXT_ACTION": "Does a previous positive input leave an afterpotential in Pvalb cells that differs from excitatory and Sst cells once actual work is matched? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-29T23:31:46Z",
-  "LAST_VERIFIED_BASE": "2b2dbdc683c98f0bb5ec26b2748a95ddd7b2294e",
+  "UPDATED_UTC": "2026-12-29T23:40:18Z",
+  "LAST_VERIFIED_BASE": "91f436593da02c7e89e67bf29b545ad06a86db5d",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -176,7 +227,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/target276.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -198,6 +249,29 @@
       "par-pur275",
       "par-gain275",
       "par-wake275"
+    ]
+  },
+  "WAVE_276_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/target276.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/target276.md#next-four",
+    "review": "2026-12-29.98",
+    "decision": "A larger paired-pulse ratio can conceal weaker absolute second excitation of interneurons. Keep AUT00206 pairs on hold until deficient drive is separated from intrinsic firing. Exposure remains unverified for both pairs. Greater response ratios cannot substitute for measured delivery or inhibitory output.",
+    "status": "Local on research branch",
+    "utc": "2026-12-29T23:40:02Z",
+    "reviewed_pairs": [
+      "aut00206-creatine",
+      "aut00206-pyruvate"
+    ],
+    "graph": [
+      "par-hip276",
+      "par-ctx276",
+      "par-exc276",
+      "par-sub276",
+      "par-hull276",
+      "par-ei276",
+      "par-cov276",
+      "par-th276",
+      "par-pair276"
     ]
   }
 }

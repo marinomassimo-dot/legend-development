@@ -1684,3 +1684,9 @@ Creatine plus pyruvate holds mechanism rank 3. Require better detection at match
 [Cycle 275 · Bicarbonate transport separates models and separates endpoints](../protection_activation_recovery/split275.md) · [Paired review](2026-12-29.97.json)
 
 Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain.
+
+### Cycle 276 · 2026-12-29 23:40:02 UTC
+
+[Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](../protection_activation_recovery/target276.md) · [Paired review](2026-12-29.98.json)
+
+A larger paired-pulse ratio can conceal weaker absolute second excitation of interneurons. Keep AUT00206 pairs on hold until deficient drive is separated from intrinsic firing.
