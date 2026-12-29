@@ -1,0 +1,30 @@
+{
+  "id": "par-fr221",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mixture221.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "GAD1",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-th221",
+    "finding:par-ac219"
+  ],
+  "context": "WWOX · cycle 221 · public research",
+  "endpoint": "Fragility",
+  "finding": "Broader tolerance and individual state profiles permit exceptions.",
+  "limits": "These settings are alternatives, not replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.43",
+  "evidence_sets": [
+    "gse77243",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "22c8b06e1a78d9539df2b37ce5b18d34f0ff47d2",
+  "portfolio": "RP-081"
+}

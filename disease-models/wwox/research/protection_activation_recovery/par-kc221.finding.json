@@ -1,0 +1,29 @@
+{
+  "id": "par-kc221",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture221.md",
+  "line": 15,
+  "topics": [
+    "Kcnc1",
+    "BK",
+    "AUT00206"
+  ],
+  "related": [
+    "finding:par-pr221",
+    "finding:par-mx220"
+  ],
+  "context": "WWOX · cycle 221 · public research",
+  "endpoint": "Compound check",
+  "finding": "Axonal broadening in two interneuron classes does not isolate a Kv3 effect.",
+  "limits": "BK contribution and no direct AUT00206 test in the comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.43",
+  "evidence_sets": [
+    "pmid-26609152"
+  ],
+  "show_limits": true,
+  "source_blob": "22c8b06e1a78d9539df2b37ce5b18d34f0ff47d2",
+  "portfolio": "RP-082",
+  "pmid": "26609152"
+}

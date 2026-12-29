@@ -1,0 +1,29 @@
+{
+  "id": "par-th221",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mixture221.md",
+  "line": 7,
+  "topics": [
+    "Pvalb",
+    "SST",
+    "VIP"
+  ],
+  "related": [
+    "finding:par-tw221",
+    "finding:par-fr221"
+  ],
+  "context": "WWOX · cycle 221 · public research",
+  "endpoint": "Third class",
+  "finding": "Zero of 59,197 primary matches with VIP fit both unused ratios on the grid.",
+  "limits": "An untested continuous region might remain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.43",
+  "evidence_sets": [
+    "gse77243",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "22c8b06e1a78d9539df2b37ce5b18d34f0ff47d2",
+  "portfolio": "RP-081"
+}

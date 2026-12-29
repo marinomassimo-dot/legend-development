@@ -291,3 +291,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 219 · Is GABA reserve preferentially altered in hippocampus?](regional219.md) · Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve.
 
 [Cycle 220 · GAD balance follows cell identity more strongly than the sampled light states](identity220.md) · Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed.
+
+[Cycle 221 · Two GABA ratios fit. The withheld cortical markers challenge the fit](mixture221.md) · The two-class model fits the selected GABA ratios and overstates the fall in markers. Adding VIP does not yield a simultaneous fit on the primary grid.

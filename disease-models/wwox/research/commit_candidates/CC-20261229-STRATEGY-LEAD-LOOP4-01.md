@@ -171,3 +171,7 @@ Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/G
 ### [Cycle 220 · GAD balance follows cell identity more strongly than the sampled light states](../protection_activation_recovery/identity220.md)
 
 Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed. Challenge a shared reference mixture with a held-out feature. Audit transfer and cofactor supply. Proposed evidence qualification only.
+
+### [Cycle 221 · Two GABA ratios fit. The withheld cortical markers challenge the fit](../protection_activation_recovery/mixture221.md)
+
+The two-class model fits the selected GABA ratios and overstates the fall in markers. Adding VIP does not yield a simultaneous fit on the primary grid. Audit continuous fits, minimal conflicting ratios, source relaxation and a distinction between precision and success. Proposed evidence qualification only.

@@ -1,0 +1,30 @@
+{
+  "id": "par-cn221",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture221.md",
+  "line": 11,
+  "topics": [
+    "Pvalb",
+    "Maturation",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-tw221",
+    "finding:par-tc191"
+  ],
+  "context": "WWOX · cycle 221 · public research",
+  "endpoint": "Cell count",
+  "finding": "Global-null hippocampal PV labelling cannot settle cortical lineage number.",
+  "limits": "Across different brain regions and models.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.43",
+  "evidence_sets": [
+    "pmid-30290271",
+    "pmid-31038473"
+  ],
+  "show_limits": true,
+  "source_blob": "22c8b06e1a78d9539df2b37ce5b18d34f0ff47d2",
+  "portfolio": "RP-081",
+  "pmid": "30290271"
+}

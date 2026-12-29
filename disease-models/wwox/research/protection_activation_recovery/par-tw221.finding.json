@@ -1,0 +1,29 @@
+{
+  "id": "par-tw221",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mixture221.md",
+  "line": 5,
+  "topics": [
+    "SST",
+    "Pvalb",
+    "Kcnc1"
+  ],
+  "related": [
+    "finding:par-ds221",
+    "finding:par-th221"
+  ],
+  "context": "WWOX · cycle 221 · public research",
+  "endpoint": "Two classes",
+  "finding": "All 126 PV plus SST fits predict too much loss of Pvalb/Sst and Kcnc1/Sst.",
+  "limits": "Reference weights represent Slc32a1 signal and cannot estimate cell counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.43",
+  "evidence_sets": [
+    "gse77243",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "22c8b06e1a78d9539df2b37ce5b18d34f0ff47d2",
+  "portfolio": "RP-081"
+}

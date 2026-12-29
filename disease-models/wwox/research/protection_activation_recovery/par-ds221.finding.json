@@ -1,0 +1,31 @@
+{
+  "id": "par-ds221",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "mixture221.md",
+  "line": 3,
+  "topics": [
+    "Pvalb",
+    "SST",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-mx220",
+    "finding:par-tw221"
+  ],
+  "context": "WWOX · cycle 221 · public research",
+  "endpoint": "Question",
+  "finding": "Unused markers challenge two preselected folds in a restricted adult-profile model.",
+  "limits": "The two markers share Sst and were known from previous research.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.43",
+  "evidence_sets": [
+    "pmid-26958833",
+    "gse77243",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "22c8b06e1a78d9539df2b37ce5b18d34f0ff47d2",
+  "portfolio": "RP-081",
+  "pmid": "26958833"
+}

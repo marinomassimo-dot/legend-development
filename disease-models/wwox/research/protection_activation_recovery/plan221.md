@@ -1,0 +1,8 @@
+# Out-of-fit marker check of the inhibitory mixture explanation
+
+This is a post hoc falsification of a deliberately restricted reference. Existing Wwox expression is public and prior exposure to cell markers is possible. Only the marker prediction is excluded from fitting. Do not equate any weight with a count of neurons.
+
+1. Infer possible changes in relative contributions of PV, SST and VIP to a shared Slc32a1 signal using the adult cortical ribosome-associated reference. Use long coding Gad2/Gad1 and Slc6a1/Slc32a1 cortical Wwox fold changes (P17 S); also use all five light/housing states as separate reference sensitivities. Let each weight vary in steps of 0.02 and sum to one per arm. Evaluate the two fits jointly with maximum absolute log2 error 0.10 as a descriptive tolerance. Report best errors, the number of grid points and direction of differences. Report PV vs SST only separately.
+2. Keep Pvalb/Sst fold entirely out of that fit. Predict a range, requiring nonzero support for each denominator and numerator. Compare to all coding P17 cortical Pvalb/Sst as primary, alternative Kcnc1/Sst secondary where available. Repeat after any single library omission. Repeat at 0.05 and 0.20 log2 tolerances, excluding vertex-adjacent models (<5% any active component), and taking median instead of mean junction counts. Evaluate the observed P47T-CTX comparison as a distinct sensitivity.
+3. Reconcile Pvalb expression as a maturation/activity marker versus a census. Check direct Wwox evidence. A failed fold fit only challenges a fixed-profile model.
+4. Would a precursor, cofactor or Kv3 comparison survive either outcome? Check whether usable inhibition, exposure and competing excitatory effects have actually been established.
