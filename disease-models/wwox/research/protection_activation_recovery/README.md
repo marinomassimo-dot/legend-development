@@ -293,3 +293,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 220 · GAD balance follows cell identity more strongly than the sampled light states](identity220.md) · Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed.
 
 [Cycle 221 · Two GABA ratios fit. The withheld cortical markers challenge the fit](mixture221.md) · The two-class model fits the selected GABA ratios and overstates the fall in markers. Adding VIP does not yield a simultaneous fit on the primary grid.
+
+[Cycle 222 · Which GABA contrast remains unexplained after allowing continuous mixtures?](continuous222.md) · Split the follow-up by model. The pooled reference points to a different residual in P17 versus P47T. Neither establishes the limiting pathway.

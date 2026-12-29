@@ -1,0 +1,28 @@
+{
+  "id": "par-cv222",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "continuous222.md",
+  "line": 3,
+  "topics": [
+    "SST",
+    "Pvalb",
+    "VIP"
+  ],
+  "related": [
+    "finding:par-th221",
+    "finding:par-at222"
+  ],
+  "context": "WWOX · cycle 222 · public research",
+  "endpoint": "Continuity check",
+  "finding": "Continuous bounds test all pairs of nonnegative three-class mixtures at fixed stored profiles.",
+  "limits": "Numerical exclusions concern this restricted representation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.44",
+  "evidence_sets": [
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "3d69f088680b66c974015d107af323bbcc5c1a96",
+  "portfolio": "RP-081"
+}

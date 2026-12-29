@@ -1,0 +1,31 @@
+{
+  "id": "par-at222",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "continuous222.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "GAD2",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-cv222",
+    "finding:par-df222",
+    "finding:par-fr221"
+  ],
+  "context": "WWOX · cycle 222 · public research",
+  "endpoint": "Four at once",
+  "finding": "The four ratios cannot be fit jointly in either pooled comparison at 0.10 log2.",
+  "limits": "Individual light profiles can fit under larger error tolerances.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.44",
+  "evidence_sets": [
+    "gse77243",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "3d69f088680b66c974015d107af323bbcc5c1a96",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,5 @@
+# Continuous stress test
+1. Challenge the finite-step result at P17 with the pooled mean RiboTag profile. Use continuous nonnegative mixtures with no minimum and an alternative minimum weight of 5%. Include median and individual time references at 0.10 log2, the pooled reference at 0.20, each single omission at 0.10 and P47T in the pooled reference. Give a concrete witness whenever possible and report non-resolution separately.
+2. Remove each ratio individually. Does any restricted set explain the discrepancy? Compare all subsets and progressively relax error tolerance. If a single departure is sufficient, specify the implied change of relative expression with the other three ratios held within tolerance. The smallest relaxation need not be unique.
+3. Examine one source of reference error, e.g. non-inhibitory Kcnc1, incomplete coverage of interneuron types, age or changes in Sst expression. Which part can actually vary?
+4. Is a response below target due to less drive, missed events or less timing precision? Check decision consequences before assigning a combination effect.

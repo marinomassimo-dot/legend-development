@@ -1,0 +1,30 @@
+{
+  "id": "par-kc222",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "continuous222.md",
+  "line": 13,
+  "topics": [
+    "Kv7",
+    "AUT1",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ou222",
+    "finding:par-kc221"
+  ],
+  "context": "WWOX · cycle 222 · public research",
+  "endpoint": "Compound check",
+  "finding": "Greater precision at threshold may require a stronger input.",
+  "limits": "No paired metabolic or WWOX inference from either comparator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.44",
+  "evidence_sets": [
+    "pmid-38157862",
+    "pmid-29421326"
+  ],
+  "show_limits": true,
+  "source_blob": "3d69f088680b66c974015d107af323bbcc5c1a96",
+  "portfolio": "RP-082",
+  "pmid": "38157862"
+}

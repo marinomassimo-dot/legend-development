@@ -1,0 +1,30 @@
+{
+  "id": "par-ou222",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "continuous222.md",
+  "line": 11,
+  "topics": [
+    "Precision",
+    "Thalamus",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-pr221",
+    "finding:par-kc222"
+  ],
+  "context": "WWOX · cycle 222 · public research",
+  "endpoint": "Output check",
+  "finding": "First-spike timing and suppression of extra spikes require separate endpoints.",
+  "limits": "Auditory and visual studies are not interchangeable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.44",
+  "evidence_sets": [
+    "pmid-12944525",
+    "pmid-15797552"
+  ],
+  "show_limits": true,
+  "source_blob": "3d69f088680b66c974015d107af323bbcc5c1a96",
+  "portfolio": "RP-082",
+  "pmid": "12944525"
+}

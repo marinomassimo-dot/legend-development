@@ -175,3 +175,7 @@ Prioritize a shared change of inhibitory composition over a simple age shift for
 ### [Cycle 221 · Two GABA ratios fit. The withheld cortical markers challenge the fit](../protection_activation_recovery/mixture221.md)
 
 The two-class model fits the selected GABA ratios and overstates the fall in markers. Adding VIP does not yield a simultaneous fit on the primary grid. Audit continuous fits, minimal conflicting ratios, source relaxation and a distinction between precision and success. Proposed evidence qualification only.
+
+### [Cycle 222 · Which GABA contrast remains unexplained after allowing continuous mixtures?](../protection_activation_recovery/continuous222.md)
+
+Split the follow-up by model. The pooled reference points to a different residual in P17 versus P47T. Neither establishes the limiting pathway. Challenge these contrasts with additional subclasses, cell profiles, reference denominators and an output test. Proposed evidence qualification only.
