@@ -755,6 +755,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.87.json"
         }
       ]
+    },
+    "OBJ_266": {
+      "order": 266,
+      "steps": [
+        {
+          "step": "Separate fitted overdrive, timing and the stimulus grid in public Pvalb recordings.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Test exon detection, intronic signal and expression-matched alternatives.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Seek independent warm visual cortex data retaining the original endpoints where feasible.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Determine which comparator could distinguish timing from a metabolic recruitment defect in WWOX.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.88.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -982,11 +1012,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "threshold265 declared no recognition. Predicted Kcna1 best for latency then current and least for voltage, Kcnq2 alternative. Concern residual maturation and subtype. No prior data.",
       "updated": "2026-12-29T18:33:17Z"
+    },
+    "266-func": {
+      "method": "Independent reader for physiological transfer. Public articles only. No ranking.",
+      "question": "What direct axonal or genetic evidence could falsify the link between Kv7.5 RNA and delayed recruitment in Pvalb interneurons, including pH and metabolism?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:47:02Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "func266 public physiology reader. Closest delay evidence supports Kv1.1 at axon origin, Kv7.5 was tested mainly in hippocampus. Include 1.25x relative command comparison. PMID 18466749 Figs 1-3 S3, 35691372 Figs 3-5. No direct temporal WWOX inference.",
+      "updated": "2026-12-29T18:50:43Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 265",
-  "UPDATED_UTC": "2026-12-29T18:42:44Z",
-  "LAST_VERIFIED_BASE": "67b1dfaf6",
+  "CURRENT_STATE": "Closed cycle 266",
+  "UPDATED_UTC": "2026-12-29T19:28:33Z",
+  "LAST_VERIFIED_BASE": "720e972de",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1178,5 +1217,13 @@
     "decision": "Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative. There is no new paired exposure or WWOX delivery observation.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T18:42:44Z"
+  },
+  "WAVE_266_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/independent266.md#next-four",
+    "review": "2026-12-29.88",
+    "decision": "Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity. Preserve the exposure ceiling. A different preparation cannot identify which compound would reach the relevant process.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:28:33Z"
   }
 }

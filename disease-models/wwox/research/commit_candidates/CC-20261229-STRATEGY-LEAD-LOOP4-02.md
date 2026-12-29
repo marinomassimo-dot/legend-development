@@ -97,3 +97,7 @@ Voltage improvements on the bicarbonate and glutamate sides can oppose one anoth
 ### [Cycle 265 · First-spike timing and current threshold can select different explanations](../protection_activation_recovery/recruitment265.md)
 
 Same-cell recordings in motor cortex distinguish current threshold and first-spike timing. Kcnq5 exon signal improves one near-threshold latency prediction but fails transfer. Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative. Public control neurons and separate Wwox transcript data cannot establish functional transfer. See DL-MECH-349.
+
+### [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](../protection_activation_recovery/independent266.md)
+
+The motor latency association survives grid adjustments but fails a new warm visual cortex comparison in 161 animals with the requested response. Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity. Unrelated mouse preparations, recording grids and separate Wwox nuclear expression. See DL-MECH-350.

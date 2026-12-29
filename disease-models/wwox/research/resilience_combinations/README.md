@@ -1624,3 +1624,9 @@ Check uptake kinetics and weak activation separately at donor and receiver locat
 [Cycle 265 · First-spike timing and current threshold can select different explanations](../protection_activation_recovery/recruitment265.md) · [Paired review](2026-12-29.87.json)
 
 Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.
+
+### Cycle 266 · 2026-12-29 19:28:33 UTC
+
+[Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](../protection_activation_recovery/independent266.md) · [Paired review](2026-12-29.88.json)
+
+Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.

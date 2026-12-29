@@ -7195,3 +7195,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Public control neurons and separate Wwox transcript data cannot establish functional transfer.
 - [Cycle 265 · First-spike timing and current threshold can select different explanations](protection_activation_recovery/recruitment265.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-350 — Would exonic Kcnq5 predict inhibitory recruitment outside the motor discovery context?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 266 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Detection carries much of the motor signal. Across mice in independent visual cortex the exon feature slightly worsens the selected prediction.
+- **Falsifying experiment / counter:** Reopen with matched genotype, location and direct current or target-selective change improving the assigned outcome. Threshold and late inhibition must both be accounted for.
+- **Transfer limit to WWOX:** Unrelated mouse preparations, recording grids and separate Wwox nuclear expression.
+- [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](protection_activation_recovery/independent266.md) · RP-082
+- **Not medical advice.**

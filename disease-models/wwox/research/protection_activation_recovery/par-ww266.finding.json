@@ -1,0 +1,29 @@
+{
+  "id": "par-ww266",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "independent266.md",
+  "line": 15,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-de266",
+    "finding:par-pt265"
+  ],
+  "context": "WWOX · cycle 266 · public research",
+  "endpoint": "WWOX intersection",
+  "finding": "Weighted cortical Pvalb Kcnq5 detection 45.9 versus 39.7 and 38.0 percent. Conditional signal contributes too.",
+  "limits": "Same mosaic, no electrical linkage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.88",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "bd93d3c13080a378f5e771402ad3ad6fc0a697aa",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}
