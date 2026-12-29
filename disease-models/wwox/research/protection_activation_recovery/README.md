@@ -333,3 +333,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 240 · Which signal survives joint regional testing?](shared240.md) · Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.
 
 [Cycle 241 · When would an energy gain improve glutamate handling?](recovery241.md) · Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold. [Replay](replay241.md)
+
+[Cycle 242 · Does an astrocyte protect pH at the expense of weak recruitment?](state242.md) · Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.

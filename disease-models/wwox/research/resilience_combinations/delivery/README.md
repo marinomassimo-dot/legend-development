@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 242 · 2026-12-29 12:31:31 UTC
+
+[Paired delivery review](2026-12-29.64.json) · [Evidence and decision](../../protection_activation_recovery/state242.md)
+
+Separate exposures preserve existing bands. Brain ketone concentration and blood pH cannot establish local channel engagement.
+
 ### Cycle 241 · 2026-12-29 08:20:42 UTC
 
 [Paired delivery review](2026-12-29.63.json) · [Evidence and decision](../../protection_activation_recovery/recovery241.md)

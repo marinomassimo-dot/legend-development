@@ -6909,3 +6909,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Juvenile nuclear RNA, adult tissue and external Cx30 gain cannot establish Kv7 direction in WOREE.
 - [Input comparison and replay](protection_activation_recovery/recovery241.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-324 — Can the extracellular pH response outlast the need for energy support?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 242 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A lag in glial bicarbonate handling could change the threshold for a second weak input after fuel use recovers.
+- **Falsifying experiment / counter:** At equal first work, normal pH before the missed response or persistence of the failure after verified pH correction weighs against this route.
+- **Transfer limit to WWOX:** The time course comes from induced transporter reduction in a separate mouse model. The RNA comparisons cannot assign its sign in WWOX.
+- [Does an astrocyte protect pH at the expense of weak recruitment?](protection_activation_recovery/state242.md) · RP-082
+- **Not medical advice.**

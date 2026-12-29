@@ -1,0 +1,110 @@
+{
+  "TASK_ID": "LL4-20261229-121322-SL",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "strategy-lead",
+  "PRIORITY": "Operator",
+  "OBJECTIVE": "LEGEND Loop 4. Start at cycle 242 with astrocytic pH, coupling, recruitment, redox and energy in WWOX research.",
+  "SCOPE": "Public sources only. Hybrid delegation, independent blind review when useful, authorized scientific specialists and final harness feedback. No laboratory reactivation, clinical or publication authority.",
+  "START_UTC": "2026-12-29T12:13:22Z",
+  "DEADLINE_UTC": "2026-12-29T20:13:22Z",
+  "BASE": "aefb1fc05",
+  "ACCEPTANCE_CRITERIA": "Four linked decisions and next questions per cycle, local registries, graph, paired timestamped rankings, report, self-evaluation.",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/protection_activation_recovery/recovery241.md"
+  ],
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent reader when consequential. No clinical claims.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Plan before each new analysis",
+    "Link four answers and remaining uncertainty",
+    "Validate derived views and paired decisions",
+    "Close window and report"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery on task/sl-loop4-242",
+  "INTERNAL_EDGES": [
+    "Count shared samples once across RNA analyses, including regional and pooled nuclear contrasts."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_242": {
+      "order": 242,
+      "steps": [
+        {
+          "step": "How do glial pH and Cx30/Cx43 coupling affect local K and weak responses?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "What distinguishes Kv7 from KATP and HCN in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "Could redox recovery change near-threshold recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "Which energy comparisons preserve functional access?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.64.json"
+        }
+      ]
+    }
+  },
+  "HANDOFFS": {
+    "242-Q2": {
+      "method": "Independent public reader, medium",
+      "question": "Discriminate Kv7, HCN and KATP using direct WWOX and channel physiology.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:17:05Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Ion reader. PMID 34634460 Table 1, Methods, 6B-C and PMID 16840518 abstract. Sag not current. Distal fidelity can diverge from threshold. See disease-models/wwox/research/protection_activation_recovery/state242.md.",
+      "updated": "2026-12-29T12:20:06Z"
+    },
+    "242-B1": {
+      "method": "Independent blind reader, high, verdict and identities masked",
+      "question": "What could justify selecting one mechanism from cross-reference contrasts? Withhold candidate labels, prior decision and literature until reply.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:22:13Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Blind to verdict, targets and external sources, no reported recognition. No individual choice justified. A and B co-move, D increases, C sparse. Seek matched A/B functional change across animals. See state242.md.",
+      "updated": "2026-12-29T12:23:03Z"
+    },
+    "242-G": {
+      "method": "Galeno v2.0 method, medium",
+      "question": "Exposure and separation of target effects for ketones and redox pairs under different pH conditions.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:23:13Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent Galeno 2.0 read, public targeted sources. See state242.md. No pediatric joint exposure established. BHB and retigabine may overlap at Kv7. Extracellular NAC can lower free SFN.",
+      "updated": "2026-12-29T12:26:39Z"
+    }
+  },
+  "CURRENT_STATE": "Closed cycle 242",
+  "UPDATED_UTC": "2026-12-29T12:31:31Z",
+  "LAST_VERIFIED_BASE": "aefb1fc05",
+  "WAVE_242_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
+    "review": "2026-12-29.64",
+    "decision": "Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold. Separate exposures preserve existing bands. Brain ketone concentration and blood pH cannot establish local channel engagement.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:31:31Z"
+  }
+}

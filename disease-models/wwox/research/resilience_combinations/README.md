@@ -1480,3 +1480,9 @@ Prioritize regional coupling and recruitment tests above a generic ATP1A2 defici
 [When would an energy gain improve glutamate handling?](../protection_activation_recovery/recovery241.md) · [Paired review](2026-12-29.63.json)
 
 Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold.
+
+### Cycle 242 · 2026-12-29 12:31:31 UTC
+
+[Does an astrocyte protect pH at the expense of weak recruitment?](../protection_activation_recovery/state242.md) · [Paired review](2026-12-29.64.json)
+
+Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.
