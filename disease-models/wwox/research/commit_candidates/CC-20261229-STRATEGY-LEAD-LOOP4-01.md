@@ -87,3 +87,7 @@ Separate onset from sustained half-recovery. The ATP and conduction order revers
 ### [Cycle 199 · A lower starting signal changes the meaning of early recovery](../protection_activation_recovery/baseline199.md)
 
 Keep the Wwox delay. Separate synchrony and recruitment and require a common reference before inferring an energetic lead. Challenge these mechanisms with a public Kir4.1 loss proteome and independent Wwox contrasts. Proposed evidence qualification only.
+
+### [Cycle 200 · A transport phenotype in Kir4.1 deficiency does not transfer as a single Wwox signature](../protection_activation_recovery/glial200.md)
+
+Weaken the shared transporter rationale for creatine plus lactate. Distinguish reduced myelin amount from impaired delivery at the remaining surface. Audit oligodendroglial, endothelial and astrocyte contributions and substrate access in public P17 nuclei. Proposed evidence qualification only.

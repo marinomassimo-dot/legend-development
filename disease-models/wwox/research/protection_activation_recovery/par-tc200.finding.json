@@ -1,0 +1,32 @@
+{
+  "id": "par-tc200",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "glial200.md",
+  "line": 32,
+  "topics": [
+    "WWOX",
+    "Kcnj10",
+    "Myelin",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-pp200",
+    "finding:par-re200",
+    "finding:par-pr200"
+  ],
+  "context": "WWOX · cycle 200 · public research",
+  "endpoint": "Transfer challenge",
+  "finding": "The low local abundance rank of the Kir model access pair does not transfer to P17 Wwox bulk RNA.",
+  "limits": "Different ages, regions and measurements. Targeted set.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.22",
+  "evidence_sets": [
+    "pmid-38267524",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "b6048e2ab933fe6179b894c2ca85ba0738c98b91",
+  "portfolio": "RP-081"
+}

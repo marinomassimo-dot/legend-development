@@ -249,3 +249,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 198 · Recovery order can reverse across models and endpoints](reversal198.md) · Separate onset from sustained half-recovery. The ATP and conduction order reverses at the latter endpoint in a myelin model.
 
 [Cycle 199 · A lower starting signal changes the meaning of early recovery](baseline199.md) · Keep the Wwox delay. Separate synchrony and recruitment and require a common reference before inferring an energetic lead.
+
+[Cycle 200 · A transport phenotype in Kir4.1 deficiency does not transfer as a single Wwox signature](glial200.md) · Weaken the shared transporter rationale for creatine plus lactate. Distinguish reduced myelin amount from impaired delivery at the remaining surface.

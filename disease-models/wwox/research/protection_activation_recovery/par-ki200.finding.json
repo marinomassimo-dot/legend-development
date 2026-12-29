@@ -1,0 +1,31 @@
+{
+  "id": "par-ki200",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "glial200.md",
+  "line": 36,
+  "topics": [
+    "Kcnj10",
+    "Myelin",
+    "Glucose",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-lo200",
+    "finding:par-dm199"
+  ],
+  "context": "WWOX · cycle 200 · public research",
+  "endpoint": "Kinetics",
+  "finding": "Rapid oligodendrocyte membrane recovery and transporter mobilization have distinct time courses.",
+  "limits": "Indirect ionic measurement and separate systems.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.22",
+  "evidence_sets": [
+    "pmid-29596047",
+    "pmid-27292539"
+  ],
+  "show_limits": true,
+  "source_blob": "b6048e2ab933fe6179b894c2ca85ba0738c98b91",
+  "portfolio": "RP-077",
+  "pmid": "29596047"
+}
