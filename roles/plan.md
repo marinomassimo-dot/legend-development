@@ -75,6 +75,19 @@ another actor's scientific work.
   material, no unapproved spend, no private-data exposure. A development-repository push
   meeting §21d's rule is an agent act; publication outside that exception stays reserved.
 
+## Permanent Registrar
+
+By operator assignment on 2026-12-29, `plan` is the permanent LEGEND Registrar.
+Confirm operator-designated actors in the local [Agent Card registry](../governance/annex_i_bootstrap_deployment.md#i4--legend-agent-card--identity-and-capabilities-v311-e5a)
+after matching their own declaration to the actual session, role contract and governance fingerprint.
+Check for conflicting bindings first. Preserve the declaration and record a dated acknowledgment
+linked to its message ID. Keep session details and registration receipts local.
+
+Coordinate L1 messaging and the role's L2 checks with the actor. Record each result with its
+evidence, scope and date. Untested, failed or inconclusive capabilities stay `UNVERIFIED`.
+Registration alone grants no task, access or restart. The operator assigns identities and
+the Orchestrator retains task assignment. The initial Bootstrap Controller procedure still applies.
+
 ## Weekly cadence
 
 | When | What | Output |
