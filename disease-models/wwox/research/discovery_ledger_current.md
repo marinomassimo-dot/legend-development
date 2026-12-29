@@ -6227,3 +6227,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Single pooled Wwox nuclei and separate mouse models. No local metabolite measurement.
 - [Comparison and replay](protection_activation_recovery/exchange179.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-262 — Is preserved plasticity hiding reduced inhibitory control?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 180 · targeted results. PMID 33158959, PMID 34038186, GSE158684 and PMID 42039528. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c180-window.json`.
+- **Causal statement:** Coagonist or receptor adaptation and disinhibition could preserve an excitatory plasticity readout despite a reduced inhibitory margin.
+- **Falsifying experiment / counter:** Preserved inhibition at matched recruitment and normal recurrent activity alongside recovered plasticity would disfavor hidden disinhibition.
+- **Transfer limit to WWOX:** Evidence comes from different preparations and developmental windows. P17 nuclear RNA cannot identify either current or exposure.
+- [Comparison and replay](protection_activation_recovery/coagonist180.md) · RP-082
+- **Not medical advice.**
