@@ -407,3 +407,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](lag273.md) · Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.
 
 [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](ion274.md) · Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery.
+
+[Cycle 275 · Bicarbonate transport separates models and separates endpoints](split275.md) · Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain.

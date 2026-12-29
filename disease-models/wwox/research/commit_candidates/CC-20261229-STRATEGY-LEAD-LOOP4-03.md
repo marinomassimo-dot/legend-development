@@ -5,3 +5,7 @@
 ### [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](../protection_activation_recovery/ion274.md)
 
 Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery. Median curves in non-Wwox slices cannot determine seconds or paired function.
+
+### [Cycle 275 · Bicarbonate transport separates models and separates endpoints](../protection_activation_recovery/split275.md)
+
+Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain. Regional or isoform changes may explain the bulk signal. No human functional transporter phenotype established.

@@ -7294,3 +7294,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Median curves in non-Wwox slices cannot determine seconds or paired function.
 - [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](protection_activation_recovery/ion274.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-359 — Does cell-specific bicarbonate handling alter drive to inhibitory cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 275 · RP-082.
+- **Causal statement:** A slow excitatory input to interneurons could impair recruitment despite preserved direct firing or late cumulative release.
+- **Falsifying experiment / counter:** Compare input to pyramidal and inhibitory neurons under matched afferent drive. Retire a selective upstream explanation if timing and release are preserved at both.
+- **Transfer limit to WWOX:** Regional or isoform changes may explain the bulk signal. No human functional transporter phenotype established.
+- [Cycle 275 · Bicarbonate transport separates models and separates endpoints](protection_activation_recovery/split275.md) · RP-082
+- **Not medical advice.**

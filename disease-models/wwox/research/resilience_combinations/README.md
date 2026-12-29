@@ -1678,3 +1678,9 @@ Keep absolute weak access and the later response separate. Compare local pH with
 [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](../protection_activation_recovery/ion274.md) · [Paired review](2026-12-29.96.json)
 
 Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery.
+
+### Cycle 275 · 2026-12-29 23:31:46 UTC
+
+[Cycle 275 · Bicarbonate transport separates models and separates endpoints](../protection_activation_recovery/split275.md) · [Paired review](2026-12-29.97.json)
+
+Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain.

@@ -1,0 +1,28 @@
+{
+  "id": "par-syn275",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split275.md",
+  "line": 7,
+  "topics": [
+    "SLC4A8",
+    "SLC4A10",
+    "Bicarbonate"
+  ],
+  "related": [
+    "finding:par-wash274"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Bulk contrast",
+  "finding": "S-KO cortical Slc4a8/Slc4a10 is 0.381 of control, 0.516 for coding RNA. Hippocampal sign reverses with coding restriction.",
+  "limits": "Bulk P17, small groups. Transcript class matters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082"
+}

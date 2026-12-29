@@ -69,6 +69,39 @@
         }
       ],
       "finished": "2026-12-29T23:22:08Z"
+    },
+    "OBJ_275": {
+      "order": 275,
+      "started": "2026-12-29T23:24:52Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
+      "steps": [
+        {
+          "step": "Does a common Slc4a8 or Slc4a10 abundance signal survive region, neuronal denominators, P47T and organoid comparisons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md"
+        },
+        {
+          "step": "Can bicarbonate handling affect presynaptic glutamate output enough to mimic failed interneuron recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md"
+        },
+        {
+          "step": "Does extracellular adenosine explain loss of transmission under hypercapnia at comparable intracellular pH and what burst restraint is lost on reversal?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md"
+        },
+        {
+          "step": "Which contrast separates energy rescue from facilitating spontaneous firing at the same apparent improvement in evoked output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.97.json"
+        }
+      ],
+      "finished": "2026-12-29T23:31:46Z"
     }
   },
   "HANDOFFS": [
@@ -114,10 +147,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does a common Slc4a8 or Slc4a10 abundance signal survive region, neuronal denominators, P47T and organoid comparisons? ",
+  "NEXT_ACTION": "Which coding and noncoding transcripts drive the hippocampal reversal and cortical agreement, and are both robust to a different transcript weighting? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-29T23:22:08Z",
-  "LAST_VERIFIED_BASE": "7fd82bf9c5bf5b6521921c8189ddd26e56892a0e",
+  "UPDATED_UTC": "2026-12-29T23:31:46Z",
+  "LAST_VERIFIED_BASE": "2b2dbdc683c98f0bb5ec26b2748a95ddd7b2294e",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -143,5 +176,28 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four"
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
+  "WAVE_275_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
+    "review": "2026-12-29.97",
+    "decision": "Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain. No delivery promotion. Opposite bulk expression directions cannot establish exposure or use in terminals.",
+    "status": "Local on research branch",
+    "utc": "2026-12-29T23:31:46Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "aut00206-pyruvate"
+    ],
+    "graph": [
+      "par-syn275",
+      "par-den275",
+      "par-tag275",
+      "par-spec275",
+      "par-org275",
+      "par-pre275",
+      "par-pur275",
+      "par-gain275",
+      "par-wake275"
+    ]
+  }
 }
