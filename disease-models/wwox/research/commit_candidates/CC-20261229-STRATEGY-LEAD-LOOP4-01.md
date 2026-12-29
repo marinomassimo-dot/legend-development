@@ -195,3 +195,7 @@ The source of the Gpr6 change is unresolved. Retain the timing question. Separat
 ### [Cycle 226 · PNPO abundance does not track the GAD65 contrast](../protection_activation_recovery/capacity226.md)
 
 Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate. Determine where PDXK and PDXP diverge and whether GABA disposal could dominate synthesis. Proposed evidence qualification only.
+
+### [Cycle 227 · Control choice and anatomical reversal of the kinase contrast](../protection_activation_recovery/balance227.md)
+
+The lower cortical ratio fails to transfer. Investigate the exploratory hippocampal contrast. Cross-region shared mice, informative counts, dependence on subtype, biochemical and functional separation. Proposed evidence qualification only.

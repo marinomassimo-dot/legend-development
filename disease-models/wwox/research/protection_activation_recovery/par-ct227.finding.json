@@ -1,0 +1,30 @@
+{
+  "id": "par-ct227",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "balance227.md",
+  "line": 5,
+  "topics": [
+    "PDXK",
+    "PDXP",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-rv226",
+    "finding:par-cs227",
+    "finding:par-hp227"
+  ],
+  "context": "WWOX · cycle 227 · public research",
+  "endpoint": "Failed cortical transfer",
+  "finding": "Cortical inhibitory Pdxk/Pdxp exceeds one against either control, unlike P17 tissue.",
+  "limits": "Postnatal mosaic and P17 tissue differ. PV subset switches with pooling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.49",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "6d3862d9da71cc4affb80df1f2b82bdd2da31f92",
+  "portfolio": "RP-081"
+}

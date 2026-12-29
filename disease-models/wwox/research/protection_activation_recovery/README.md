@@ -303,3 +303,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 225 · Which cells supply the apparent Gpr6 signal?](source225.md) · The source of the Gpr6 change is unresolved. Retain the timing question.
 
 [Cycle 226 · PNPO abundance does not track the GAD65 contrast](capacity226.md) · Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate.
+
+[Cycle 227 · Control choice and anatomical reversal of the kinase contrast](balance227.md) · The lower cortical ratio fails to transfer. Investigate the exploratory hippocampal contrast.

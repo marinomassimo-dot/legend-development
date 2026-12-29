@@ -1,0 +1,29 @@
+{
+  "id": "par-me227",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "balance227.md",
+  "line": 11,
+  "topics": [
+    "PDXP",
+    "ATP",
+    "Cofilin"
+  ],
+  "related": [
+    "finding:par-bf227",
+    "finding:par-pk227"
+  ],
+  "context": "WWOX · cycle 227 · public research",
+  "endpoint": "Alternative mechanism",
+  "finding": "ATP-sensitive rod formation offers a rival to cofactor-mediated effects.",
+  "limits": "Stress model. Resolution need not follow induction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.49",
+  "evidence_sets": [
+    "pmid-19000834"
+  ],
+  "show_limits": true,
+  "source_blob": "6d3862d9da71cc4affb80df1f2b82bdd2da31f92",
+  "portfolio": "RP-077",
+  "pmid": "19000834"
+}

@@ -1390,3 +1390,9 @@ The source of the Gpr6 change is unresolved. Retain the timing question.
 [PNPO abundance does not track the GAD65 contrast](../protection_activation_recovery/capacity226.md) · [Paired review](2026-12-29.48.json)
 
 Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate.
+
+### Cycle 227 · 2026-12-29 06:33:56 UTC
+
+[Control choice and anatomical reversal of the kinase contrast](../protection_activation_recovery/balance227.md) · [Paired review](2026-12-29.49.json)
+
+The lower cortical ratio fails to transfer. Investigate the exploratory hippocampal contrast.

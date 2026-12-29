@@ -1,0 +1,28 @@
+{
+  "id": "par-hp227",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "balance227.md",
+  "line": 7,
+  "topics": [
+    "PDXK",
+    "PDXP",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-ct227",
+    "finding:par-bf227"
+  ],
+  "context": "WWOX · cycle 227 · public research",
+  "endpoint": "Regional rival",
+  "finding": "A lower hippocampal ratio emerges instead among excitatory-labelled cells.",
+  "limits": "Post hoc, sparse and not yet compared across common mice.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.49",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "6d3862d9da71cc4affb80df1f2b82bdd2da31f92",
+  "portfolio": "RP-081"
+}

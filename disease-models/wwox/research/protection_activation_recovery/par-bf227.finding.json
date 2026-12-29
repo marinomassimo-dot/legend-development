@@ -1,0 +1,31 @@
+{
+  "id": "par-bf227",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "balance227.md",
+  "line": 9,
+  "topics": [
+    "PLP",
+    "GABA",
+    "PDXP"
+  ],
+  "related": [
+    "finding:par-hp227",
+    "finding:par-op226",
+    "finding:par-me227"
+  ],
+  "context": "WWOX · cycle 227 · public research",
+  "endpoint": "Bound fraction",
+  "finding": "Unbound pool size and motor performance are distinct outcomes.",
+  "limits": "Global and neural loss differ. Target occupancy unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.49",
+  "evidence_sets": [
+    "pmid-38856179",
+    "pmid-30327125"
+  ],
+  "show_limits": true,
+  "source_blob": "6d3862d9da71cc4affb80df1f2b82bdd2da31f92",
+  "portfolio": "RP-082",
+  "pmid": "38856179"
+}
