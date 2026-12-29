@@ -1,0 +1,30 @@
+{
+  "id": "par-ax226",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "capacity226.md",
+  "line": 13,
+  "topics": [
+    "Riboflavin",
+    "PLP",
+    "PNPO"
+  ],
+  "related": [
+    "finding:par-pn226",
+    "finding:par-op226"
+  ],
+  "context": "WWOX · cycle 226 · public research",
+  "endpoint": "Access",
+  "finding": "Brain PLP must be checked separately from peripheral oxidase activity.",
+  "limits": "No direct WWOX PLP response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.48",
+  "evidence_sets": [
+    "pmid-7452254",
+    "doi-10.1017-s0007114574000791"
+  ],
+  "show_limits": true,
+  "source_blob": "7b4134e17573f5bae7a6af292dc2d6a3c92bec74",
+  "portfolio": "RP-082",
+  "pmid": "7452254"
+}

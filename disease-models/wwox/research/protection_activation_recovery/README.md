@@ -301,3 +301,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 224 · A five-gene sum passes a test that several components fail](markers224.md) · Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers.
 
 [Cycle 225 · Which cells supply the apparent Gpr6 signal?](source225.md) · The source of the Gpr6 change is unresolved. Retain the timing question.
+
+[Cycle 226 · PNPO abundance does not track the GAD65 contrast](capacity226.md) · Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate.

@@ -1,0 +1,30 @@
+{
+  "id": "par-op226",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "capacity226.md",
+  "line": 11,
+  "topics": [
+    "PLP",
+    "ABAT",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-cf220",
+    "finding:par-ca226",
+    "finding:par-ax226"
+  ],
+  "context": "WWOX · cycle 226 · public research",
+  "endpoint": "Opposite effect",
+  "finding": "A higher cofactor supply need not increase GABA output.",
+  "limits": "Mouse susceptibility model and isolated terminal challenge.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.48",
+  "evidence_sets": [
+    "pmid-3989538"
+  ],
+  "show_limits": true,
+  "source_blob": "7b4134e17573f5bae7a6af292dc2d6a3c92bec74",
+  "portfolio": "RP-082",
+  "pmid": "3989538"
+}

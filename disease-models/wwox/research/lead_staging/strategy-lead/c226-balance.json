@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does a cortical Pdxk/Pdxp shift survive common cellular support?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 226 · targeted results. GSE158682, GSE52564 and PMID 3989538.",
+ "causal_statement": "Kinase expression relative to phosphatase may fall in specific cells even with stable PNPO.",
+ "falsifier": "Loss or reversal of the contrast within classes would deprioritize a shared cell-intrinsic explanation.",
+ "transfer_limit": "One P17 region and post hoc selection. Expression cannot establish net PLP.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/capacity226.md) · RP-082"
+ ]
+}

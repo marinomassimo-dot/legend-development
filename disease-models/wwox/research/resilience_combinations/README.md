@@ -1384,3 +1384,9 @@ Downgrade confidence in a uniform change in the fourth contribution. Composite f
 [Which cells supply the apparent Gpr6 signal?](../protection_activation_recovery/source225.md) · [Paired review](2026-12-29.47.json)
 
 The source of the Gpr6 change is unresolved. Retain the timing question.
+
+### Cycle 226 · 2026-12-29 06:29:48 UTC
+
+[PNPO abundance does not track the GAD65 contrast](../protection_activation_recovery/capacity226.md) · [Paired review](2026-12-29.48.json)
+
+Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate.

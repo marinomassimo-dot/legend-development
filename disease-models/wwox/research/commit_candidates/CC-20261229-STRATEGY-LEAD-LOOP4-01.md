@@ -191,3 +191,7 @@ Downgrade confidence in a uniform change in the fourth contribution. Composite f
 ### [Cycle 225 · Which cells supply the apparent Gpr6 signal?](../protection_activation_recovery/source225.md)
 
 The source of the Gpr6 change is unresolved. Retain the timing question. Separate GABA production capacity, cofactor supply and consumption from recruitment and duration. Proposed evidence qualification only.
+
+### [Cycle 226 · PNPO abundance does not track the GAD65 contrast](../protection_activation_recovery/capacity226.md)
+
+Reject a shared PNPO abundance deficit. Keep the P17 cortical kinase contrast separate. Determine where PDXK and PDXP diverge and whether GABA disposal could dominate synthesis. Proposed evidence qualification only.

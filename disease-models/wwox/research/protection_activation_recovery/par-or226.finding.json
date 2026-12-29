@@ -1,0 +1,29 @@
+{
+  "id": "par-or226",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "capacity226.md",
+  "line": 5,
+  "topics": [
+    "SCAR12",
+    "GAD2",
+    "PNPO"
+  ],
+  "related": [
+    "finding:par-pn226",
+    "finding:par-rv226"
+  ],
+  "context": "WWOX · cycle 226 · public research",
+  "endpoint": "Independent checks",
+  "finding": "Organoid PNPO rises while its ratio to GAD2 falls sharply.",
+  "limits": "One line and very low GAD2 in at least one library.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.48",
+  "evidence_sets": [
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "7b4134e17573f5bae7a6af292dc2d6a3c92bec74",
+  "portfolio": "RP-081"
+}
