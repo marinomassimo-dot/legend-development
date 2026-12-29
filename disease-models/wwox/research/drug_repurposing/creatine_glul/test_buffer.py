@@ -35,4 +35,4 @@ class Tests(unittest.TestCase):
         m={r['group']:r for r in csv.DictReader(f,delimiter='\t') if r['gate']=='full'}
     self.assertAlmostEqual(float(m['export/Glul']['ratio']),float(m['both_exporters']['ratio'])/float(m['Glul']['ratio']),4)
     self.assertEqual(float(m['Slc38a5']['umi_L']),0)
-if __name__=='__main__':unittest.main()
+if __name__=='__main__':unittest.main(verbosity=2)
