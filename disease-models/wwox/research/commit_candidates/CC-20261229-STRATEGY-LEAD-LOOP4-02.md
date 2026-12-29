@@ -89,3 +89,7 @@ Healthy mouse voltage traces show method dependence. Changes in uptake can move 
 ### [Cycle 263 · Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md)
 
 Intracellular pH protection may spend a sodium gradient needed for glutamate uptake. The direction flips with modest voltage offsets. Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake. Time-unaligned ischemia peaks, non-Wwox cortex and a separate injury model. See DL-MECH-346.
+
+### [Cycle 264 · Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md)
+
+Voltage improvements on the bicarbonate and glutamate sides can oppose one another. A joint criterion exposes when no voltage can increase both driving forces. Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional. Unpaired traces under chemical ischemia and a two-site thought experiment. See DL-MECH-347.

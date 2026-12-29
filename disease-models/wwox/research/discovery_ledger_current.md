@@ -7162,3 +7162,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Time-unaligned ischemia peaks, non-Wwox cortex and a separate injury model.
 - [Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](protection_activation_recovery/trade263.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-347 — Can equalizing sodium make a neighboring input worse even as a volume-weighted ionic metric improves?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 264 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Charge-balanced sharing lowers a two-site mean while sacrificing part of the receiver gradient. The two control timing projections also disagree about when bicarbonate drive recovers.
+- **Falsifying experiment / counter:** Better local recruitment and direct local clearance after matching workload could defeat the detrimental interpretation. Kinetics may dominate the equilibrium change.
+- **Transfer limit to WWOX:** Unpaired traces under chemical ischemia and a two-site thought experiment.
+- [Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](protection_activation_recovery/window264.md) · RP-082
+- **Not medical advice.**

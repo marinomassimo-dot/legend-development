@@ -1612,3 +1612,9 @@ Challenge the shared-sag interpretation on common support. Weaken broad clearanc
 [Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md) · [Paired review](2026-12-29.85.json)
 
 Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
+
+### Cycle 264 · 2026-12-29 18:30:16 UTC
+
+[Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md) · [Paired review](2026-12-29.86.json)
+
+Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.

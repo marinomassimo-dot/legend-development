@@ -695,6 +695,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.85.json"
         }
       ]
+    },
+    "OBJ_264": {
+      "order": 264,
+      "steps": [
+        {
+          "step": "NBCe1 and EAAT joint drive",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Cx30 Cx43 sodium versus K in recipient sites",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Oxidative constraint on transfer at fixed voltage",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Pair timing challenge",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.86.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -904,11 +934,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Galeno v2.0 method b45c98bb9, partial independent. Separate single exposure reports, no paired WWOX. Rat SCI claim needs source and over-both confirmation. Require GSH and matching decay with maintained first response.",
       "updated": "2026-12-29T18:11:54Z"
+    },
+    "264-neutral": {
+      "method": "Blind physical model check. No source-specific priors or proposed sign supplied. Independent before projections.",
+      "question": "Derive compatibility and relative benefits of two uphill transport mechanisms with different charges.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:18:36Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Blind to proposed equation. Independent constant CO2 a^5 k g 10^(3d) criterion and test case. Distinguish driving force from flux and absolute sign.",
+      "updated": "2026-12-29T18:19:17Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 263",
-  "UPDATED_UTC": "2026-12-29T18:15:47Z",
-  "LAST_VERIFIED_BASE": "76920d516",
+  "CURRENT_STATE": "Closed cycle 264",
+  "UPDATED_UTC": "2026-12-29T18:30:16Z",
+  "LAST_VERIFIED_BASE": "67a4dc621",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1084,5 +1123,13 @@
     "decision": "Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake. Separate striatal exposure and neuronal GSH results do not demonstrate pair co-engagement.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T18:15:47Z"
+  },
+  "WAVE_264_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/window264.md#next-four",
+    "review": "2026-12-29.86",
+    "decision": "Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional. No dual exposure, astrocyte recovery and weak activation result in WWOX.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:30:16Z"
   }
 }

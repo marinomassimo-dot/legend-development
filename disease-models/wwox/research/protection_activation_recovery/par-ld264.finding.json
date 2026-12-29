@@ -1,0 +1,27 @@
+{
+  "id": "par-ld264",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 32,
+  "topics": [
+    "SLC1A2",
+    "Redox"
+  ],
+  "related": [
+    "finding:par-tr264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Load dependence",
+  "finding": "The reported apparent Km and Vmax shifts imply 84% residual rate in the low-substrate limit versus 16% at saturation.",
+  "limits": "Michaelis-Menten illustration excludes changing gradients.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-26152695"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "26152695"
+}
