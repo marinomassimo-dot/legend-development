@@ -23,6 +23,50 @@ records, and derived assets remain subject to their original terms.
 | PDBFixer 1.12 | MIT in the retained package metadata | PUBLIC — optional dependency, not redistributed |
 | MDTraj 1.10.3 | LGPL-2.1-or-later; separately licensed subcomponents may apply | MIXED — optional dependency, not redistributed |
 
+## Explore First 3.5 Experimental
+
+**Optional external skill, excluded from distribution.** EF35-GA20-B18C-PLAN, 2026-12-29.
+[Loop 4](LEGEND_LOOP_4.md#galeno-v20) supports a separately authorized local copy.
+LEGEND supplies no licence to install, reproduce, adapt or redistribute this package.
+
+The supplied `Explore-First-3.6-vs-3.5-test.zip` (SHA-256
+`8bb9a41f7efe8d1e1771c9958d33c4684257ffb196ad128acdf0ecb367c2143d`)
+identifies contestant B as Explore First 3.5 Experimental (Codex) in
+`regole_e_punteggi/protocollo.md`. All seven files in `skill/explore-first-3.5/`
+matched the inspected installation byte for byte. Two standalone ZIPs held
+the same files under `explore-first/` (SHA-256
+`669ac9736348eef90f72b7baca60bb17666675e98bff66ff12a7a9315a8bfb96`
+and `b4bd3e6cac41677341d1932c33c55e3addaf782c5102a38340da63d556779acd`).
+
+No rights holder, licence grant, third-party source ledger or definitive credit
+requirements could be established for the entry, interface or five references.
+The Codex label identifies the variant. It does not identify a licensor.
+[OpenAI Europe terms, Content](https://openai.com/policies/eu-terms-of-use/)
+and [Services Agreement §4.1](https://openai.com/policies/services-agreement/)
+address rights between the contracting parties. The applicable agreement,
+inputs and chain of title remain unverified. LEGEND's [MIT licence](LICENSE)
+cannot supply missing third-party rights.
+
+`Explore-First-3.8-fonti.md` covers another release. Its account of sources
+does not clear 3.5. Exclude archives, upstream text and code, prompts, tests,
+answers, datasets and reports. Before any import, document the rights holder's
+grant for intended use, modification and redistribution for each item, trace
+upstream contributions and satisfy their licences, credits, notices and change
+marking requirements. Keep unresolved items out.
+
+Compare SHA-256 from the authorized skill directory. A match establishes
+file identity only.
+
+```text
+70cf0d17f87f6a703b14b23f20042d27124e96b54a579a3316f25bd3eba47d75  SKILL.md
+ed28a976be0b8be1be7743076aba4e6960d8874aea40db095734839417177047  agents/openai.yaml
+3d0d0a8148624601213f90cdc7e8d5aeaef1b01f42ffdf3e2374e11a52058c7d  references/blind-comparison.md
+aec1831768c84704028d11b17e1ebda67e0c219412fa1747601d4b55603e34cc  references/clues-to-hypotheses.md
+650d4dc0d8992cd4eb6170c38cc98faee511697ab1848fa1d4982b8549df460b  references/forecast-review.md
+bd8463a9b329fafcff3e9c173cb823cd900a3b8ae86ebfa6527f9a3ae42a5edd  references/missing-node.md
+1eb424bb41f8121aa86cc727aeabec412f1832217dd0547d71f980b13545a2ab  references/research-choice.md
+```
+
 ## AlphaFold Protein Structure Database
 
 Shipped AlphaFold-derived assets are identified in `DATA_SOURCES.md`.
