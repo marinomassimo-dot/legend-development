@@ -126,4 +126,3 @@ if __name__=='__main__':
     emit('context_modules','series module retained below_one median_FC reference_median draws_as_low draws symbols',summary)
     emit('context_pairs','series gene reference relative_FC supported',checks)
     protein(cache)
-

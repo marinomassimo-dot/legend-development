@@ -149,4 +149,3 @@ for name in tissues:
         se=np.sqrt(m.var(axis=1,ddof=1).mean())
         logs.append([name,feat,*np.round([d.mean()/b.mean(),*np.exp([delta,delta-2.178813*se,delta+2.178813*se])],5)])
 emit('optic_model','tissue feature OHT_vs_NT_on_NAM interaction_geometric model_low model_high',logs)
-

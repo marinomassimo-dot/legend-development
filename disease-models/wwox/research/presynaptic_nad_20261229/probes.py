@@ -13,7 +13,10 @@ def emit(name,header,rows):
     with open(name+'.tsv','w')as f:
         writer=csv.writer(f,delimiter='\t',lineterminator='\n')
         writer.writerow(header.split())
-        for row in rows:writer.writerow([round(x,5)if type(x)==float else x for x in row])
+        for row in rows:
+            values=[round(x,5) if type(x)==float else x for x in row]
+            if values[-1] in (None,''): values[-1]='NA'
+            writer.writerow(values)
 def vals(cols,r,d):return [float(d[c+str(r)]) for c in cols]
 names=['vehicle','challenge','WX-02-37+challenge','WX-02-37','WX-02-17+challenge','WX-02-17','MY-9B+challenge','MY-9B','MY-9A+challenge','MY-9A']
 d=list(sources(2))[1][1]

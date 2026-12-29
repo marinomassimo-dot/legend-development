@@ -8,7 +8,11 @@ def emit(path,cols,records):
     with open(path+'.tsv','w') as f:
         w=csv.writer(f,delimiter='\t',lineterminator='\n')
         w.writerow(cols.split())
-        w.writerows(records)
+        for row in records:
+            # Explicitly mark unavailable trailing fields to preserve the table width.
+            values=list(row)
+            if values[-1] in (None, ''): values[-1]='NA'
+            w.writerow(values)
 def rows(data):
     result={}
     for k,v in data.items():

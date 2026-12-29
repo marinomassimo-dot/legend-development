@@ -35,4 +35,3 @@ for level,x,y,n in zip(('low','intermediate','high'),'CDE','HIJ',(8,12,20)):
 contrast('A549_label','high','Fig. 4f','IHLK',[5]*4)
 contrast('A549_label','FK866','Fig. 4f','JHMK',[5]*4)
 emit('salvage','system arm columns n1 n2 n3 n4 NMN_FC NAD_FC relative_FC omit_low omit_high relative_median',rows)
-

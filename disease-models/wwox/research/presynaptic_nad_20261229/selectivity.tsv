@@ -13,13 +13,13 @@ S1B	66	mean	11810	11810	1	SARM1_C311
 S1B	66	worst_replicate	11810	11810	1	SARM1_C311
 S1B	75	mean	11810	11810	1	SARM1_C311
 S1B	75	worst_replicate	11810	11810	1	SARM1_C311
-S1B	80	mean	11810	11810	0	
-S1B	80	worst_replicate	11810	11810	0	
+S1B	80	mean	11810	11810	0	NA
+S1B	80	worst_replicate	11810	11810	0	NA
 all	50	mean	8014	8014	2	NCAPD3_C631,SARM1_C311
 all	50	worst_replicate	8014	8014	2	NCAPD3_C631,SARM1_C311
 all	66	mean	8014	8014	1	SARM1_C311
 all	66	worst_replicate	8014	8014	1	SARM1_C311
 all	75	mean	8014	8014	1	SARM1_C311
 all	75	worst_replicate	8014	8014	1	SARM1_C311
-all	80	mean	8014	8014	0	
-all	80	worst_replicate	8014	8014	0	
+all	80	mean	8014	8014	0	NA
+all	80	worst_replicate	8014	8014	0	NA
