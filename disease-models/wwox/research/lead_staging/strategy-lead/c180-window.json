@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is preserved plasticity hiding reduced inhibitory control?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 180 · targeted results. PMID 33158959, PMID 34038186, GSE158684 and PMID 42039528.",
+ "causal_statement": "Coagonist or receptor adaptation and disinhibition could preserve an excitatory plasticity readout despite a reduced inhibitory margin.",
+ "falsifier": "Preserved inhibition at matched recruitment and normal recurrent activity alongside recovered plasticity would disfavor hidden disinhibition.",
+ "transfer_limit": "Evidence comes from different preparations and developmental windows. P17 nuclear RNA cannot identify either current or exposure.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/coagonist180.md) · RP-082"
+ ]
+}

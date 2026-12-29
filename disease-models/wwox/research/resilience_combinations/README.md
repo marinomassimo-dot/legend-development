@@ -1108,3 +1108,9 @@ The Slc38a5 contrast is regional. Slc38a2 falls more consistently but lacks pane
 [Does the transporter contrast occur in the same cells?](../protection_activation_recovery/exchange179.md) · [Paired review](2026-12-29.json)
 
 Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its experimental position. The tissue contrast reverses in most endothelial enrichments and neuronal glutamine can change NMDA recruitment.
+
+### Cycle 180 · 2026-12-29 00:36:40 UTC
+
+[Serine racemase and the risk of overcorrecting](../protection_activation_recovery/coagonist180.md) · [Paired review](2026-12-29.02.json)
+
+Keep the P17 nuclear Srr contrast. A generalized shortage loses support in the independent mosaic and organoid comparisons. Retain combination positions.

@@ -7,3 +7,7 @@ Extend the [previous review](CC-20261228-STRATEGY-LEAD-LOOP4-01.md) through RP-0
 ### [Cycle 179 · Does the transporter contrast occur in the same cells?](../protection_activation_recovery/exchange179.md)
 
 Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its experimental position. The tissue contrast reverses in most endothelial enrichments and neuronal glutamine can change NMDA recruitment. Challenge Srr under state matching and in a new family, test synthesis versus clearance and distinguish inhibitory connectivity from excitation. Proposed evidence qualification only.
+
+### [Cycle 180 · Serine racemase and the risk of overcorrecting](../protection_activation_recovery/coagonist180.md)
+
+Keep the P17 nuclear Srr contrast. A generalized shortage loses support in the independent mosaic and organoid comparisons. Retain combination positions. Resolve receptor transcript mixtures, enzyme regulation, developmental windows and tests of energy against recruitment. Proposed evidence qualification only.

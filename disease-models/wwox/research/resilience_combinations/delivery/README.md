@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 180 · 2026-12-29 00:36:40 UTC
+
+[Paired delivery review](2026-12-29.02.json) · [Evidence and decision](../../protection_activation_recovery/coagonist180.md)
+
+Access remains unresolved. Direct coagonist responses differ by stage. Keep the two glutamine partners on hold and the pyruvate comparison conditional.
+
 ### Cycle 179 · 2026-12-29 00:14:50 UTC
 
 [Paired delivery review](2026-12-29.json) · [Evidence and decision](../../protection_activation_recovery/exchange179.md)

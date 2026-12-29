@@ -1,0 +1,29 @@
+{
+  "id": "par-mo180",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coagonist180.md",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "SRR",
+    "Mosaic"
+  ],
+  "related": [
+    "finding:par-bu180",
+    "finding:par-sc180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Independent mosaic",
+  "finding": "Postnatal hippocampal excitatory Srr is 0.980 versus equal control groups, with Wwox RNA 0.609 across 40 represented mice.",
+  "limits": "A mosaic perturbation differs from early extensive loss. RNA cannot quantify protein deficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

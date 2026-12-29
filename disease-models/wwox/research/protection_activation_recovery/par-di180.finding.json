@@ -1,0 +1,30 @@
+{
+  "id": "par-di180",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coagonist180.md",
+  "line": 33,
+  "topics": [
+    "SRR",
+    "NMDA",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ag180",
+    "finding:par-gr180"
+  ],
+  "context": "WWOX · cycle 180 · public research",
+  "endpoint": "Cost of disinhibition",
+  "finding": "Serine racemase loss can increase late spikes yet limit injury in a separate NMDA challenge.",
+  "limits": "Different endpoints, genotypes and exposures. No WWOX rescue inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.02",
+  "evidence_sets": [
+    "pmid-34038186",
+    "pmid-19118183"
+  ],
+  "show_limits": true,
+  "source_blob": "7f9b9e18995593655f09914da8cb1cec880ffdcb",
+  "portfolio": "RP-082",
+  "pmid": "34038186"
+}
