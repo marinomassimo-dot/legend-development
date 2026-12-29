@@ -1,0 +1,34 @@
+{
+  "id": "terminal-nad-pyr",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle6.md",
+  "source_blob": "df7607996326906eec5e77fba0dba3804ea76a81",
+  "line": 35,
+  "topics": [
+    "nicotinamide",
+    "pyruvate",
+    "NAD+",
+    "phosphocreatine",
+    "GSH"
+  ],
+  "related": [
+    "finding:axon-pair",
+    "finding:par-sevcat",
+    "finding:par-sevwt",
+    "finding:terminal-nad-visual",
+    "finding:nadpath-carbon"
+  ],
+  "context": "Mouse glaucoma study. Retinal metabolite comparison distinct from combined treatment panels.",
+  "endpoint": "Retinal nicotinamide signal on pyruvate relative to untreated D2.",
+  "finding": "NAM increased 3.53 times, second of 86 changes by fold. Phosphocreatine moved from 0.917 to 1.240 under alternative scaling.",
+  "limits": "Single primary family indexed under two IDs. No tracer or rate. NAM may increase through faster NAD consumption. Incremental repeat function unresolved.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "glaucoma-33318177",
+    "pmid-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177"
+}

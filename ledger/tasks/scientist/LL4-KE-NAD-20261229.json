@@ -1,0 +1,694 @@
+{
+  "TASK_ID": "LL4-KE-NAD-20261229",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "OBJECTIVE": "LEGEND Loop 4. Which compounds could increase production and reduce consumption of presynaptic NAD+ in WWOX-null neurons without activating SARM1?",
+  "SCOPE": "One timed window, Kepler lead, background Lavoisier and Strategy Lead methods. Persistent sessions only as needed. Public preclinical evidence. No activation of suspended programmes or remote publication.",
+  "START_UTC": "2026-12-29T15:32:58Z",
+  "DEADLINE_UTC": "2026-12-29T18:32:58Z",
+  "ACCEPTANCE_CRITERIA": "Four measured or checked questions per cycle. Local Atlas findings, registries, graph checks, report. End-of-cycle self-review.",
+  "DEPENDENCIES": [
+    "Public evidence",
+    "local graph"
+  ],
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No canonical claim changes.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Sources and contrasts",
+    "Rivals and response",
+    "Findings and graph",
+    "Cycle close and final report"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/presynaptic_nad_20261229/",
+  "CURRENT_STATE": "C12. Four checks documented. Verifying graph, linked evidence and release on local main. Timed window open.",
+  "INTERNAL_EDGES": [
+    "S166 and Table 2 are one study. Mouse sequencing shares one research family."
+  ],
+  "HANDOFFS": {
+    "N1-L": {
+      "method": "Lavoisier, compare denominators and models",
+      "request": "What evidence distinguishes genuine neuronal NAD production?",
+      "status": "received",
+      "agent": "nad_production",
+      "revision": "b18c1a2a5",
+      "evidence": "H-RS-03N/production/FULLTEXT_READ_RECEIPT.local.jsonl",
+      "decision": "NAT-5r detects combined products. SBI peak areas not new NAD in neurons. GNE as preservation comparator."
+    },
+    "N1-S": {
+      "method": "Strategy Lead, closest rival and decision discriminator",
+      "request": "Which compounds limit local consumption without activating SARM1?",
+      "status": "received",
+      "agent": "nad_consumption",
+      "revision": "b18c1a2a5",
+      "evidence": "H-RS-03N/consumption/FULLTEXT_READ_RECEIPT.local.jsonl",
+      "decision": "MY-9B/9A and WX-02-37/17 conditional only. Veto unresolved partial engagement. Require terminal exocytosis."
+    },
+    "N3-L": {
+      "method": "Lavoisier background method, distinct biochemical audit",
+      "agent": "nad_branch",
+      "request": "Does NaAD itself affect SARM1 or regenerate NaMN during loss of NADSYN1? Look for direct nonredundant primary measurements and calibrated limits.",
+      "status": "received",
+      "revision": "f6e48a76172b",
+      "evidence": "PMIDs 16118205, 30257945, 34403688, 35779777, 35198877, 38132878, 38357931. N3L receipts.",
+      "decision": "Separate NaMN inhibition, NaAD pooling and reverse catalysis. No NADSYN1 to SARM1 direction inferred."
+    },
+    "N3-S": {
+      "method": "Strategy Lead background method, independent challenge",
+      "agent": "nad_discriminator",
+      "request": "Where can raising intracellular NAD or a precursor lower work or alter release independently of SARM1? Check direct competing physiology and bridge to compounds.",
+      "status": "received",
+      "revision": "f6e48a76172b",
+      "evidence": "PMC3955179, PMC5289950, PMC6772468 and PMC4143422, targeted partial receipts.",
+      "decision": "Preserve absolute evoked output at comparable workload. A larger PPR can coincide with a weaker first response. Distinguish external purines from retained NAD."
+    },
+    "N6-L": {
+      "method": "Lavoisier method, separate quantitative source audit. Codex default model, high requested.",
+      "request": "Reconcile aggregate NAD and energy response in mmc2-4 for the rat optic pathway. Is an independent animal analysis possible?",
+      "status": "received",
+      "agent": "n6_units",
+      "revision": "5a63796c6a18",
+      "evidence": "PMC8103000 data audit, optical series, cycle6.md.",
+      "decision": "Independent agreement on zero of 73 linked means in each affected SC block and four paired animal codes per arm. Corrected group changes persist, adjusted inference is model sensitive."
+    },
+    "N6-S": {
+      "method": "Strategy Lead, independent comparison, Codex default model, high requested.",
+      "request": "Compare NAM or pyruvate evidence for actual NAD consumption versus recovery and a physiological counterexample in native neural tissue.",
+      "status": "received",
+      "agent": "n6_native",
+      "revision": "5a63796c6a18",
+      "evidence": "PMC2677622 Table 1, PMID 16736046 Figs 3-6, cycle6.md.",
+      "decision": "Pool change and reduced nuclear PAR remain insufficient for dual activity. Independent Welch sensitivity cannot reproduce the mouse flag. No matched evoked output."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Validate production candidates vs endpoints",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle1.md"
+        },
+        {
+          "step": "Audit consumption mechanisms and SARM1 risk",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle1.md"
+        },
+        {
+          "step": "Find actual dual interventions and counterexamples",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle1.md"
+        },
+        {
+          "step": "Check WWOX transfer and presynaptic endpoints",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle1.md"
+        },
+        {
+          "step": "Verify graph, register and close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Which supply and cleavage proteins are measured in synaptic fractions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle2.md"
+        },
+        {
+          "step": "How does the comparison vary with terminal type and region?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle2.md"
+        },
+        {
+          "step": "Is the proposed bottleneck robust to detection and neuronal composition in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle2.md"
+        },
+        {
+          "step": "Could NaR divert precursor or lose an inhibitory intermediate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle2.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Does peptide- and abundance-matched tissue support a specificity claim?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle3.md"
+        },
+        {
+          "step": "Can an amidated route bypass a NaAD bottleneck without harming axons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle3.md"
+        },
+        {
+          "step": "Which stage-specific transcriptional effects could confound the compartmental estimate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle3.md"
+        },
+        {
+          "step": "What alternative predicts lower cleavage without sustainable refill?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle3.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does a lower fractional loss imply lower absolute turnover?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle4.md"
+        },
+        {
+          "step": "Does preserved train delivery exclude lower work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle4.md"
+        },
+        {
+          "step": "Does survival exclude SARM1 activity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle4.md"
+        },
+        {
+          "step": "Can tissue NAD and recovery dissociate over time?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle4.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Does an increased NAMPT readout establish terminal production?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle5.md"
+        },
+        {
+          "step": "Can caffeine or kinase interference preserve NMNAT2 and function?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle5.md"
+        },
+        {
+          "step": "Which consumption probes could increase SARM1 activity during transit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle5.md"
+        },
+        {
+          "step": "Does a CD38 alternative show simultaneous additive benefit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle5.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Can NAM itself reduce a verified consumption route?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle6.md"
+        },
+        {
+          "step": "Can a reduced precursor bypass NAMPT without accumulating a problematic intermediate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle6.md"
+        },
+        {
+          "step": "Which tested combination beats the better component?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle6.md"
+        },
+        {
+          "step": "Does any intervention work in native neural material with evoked function preserved?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle6.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Which WWOX cell types could admit pyruvate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle7.md"
+        },
+        {
+          "step": "Are glycolytic or NMNAT2 delivery constraints selective in WWOX loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle7.md"
+        },
+        {
+          "step": "Can altered maturation or reduced output explain the difference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle7.md"
+        },
+        {
+          "step": "Which pathway remains testable if the deamidated branch is weak?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle7.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Can NaR directly inhibit SARM1 and supply a precursor?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle8.md"
+        },
+        {
+          "step": "Does oxidized substrate concentration change the activation interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle8.md"
+        },
+        {
+          "step": "Can entry and conversion be separated from binding?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle8.md"
+        },
+        {
+          "step": "Are non-orthosteric probes tested against partial activation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle8.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Can CD38 intervention distinguish cleavage from extracellular loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle9.md"
+        },
+        {
+          "step": "How do CD38 and SARM1 differ in independent intact motor and sensory preparations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle9.md"
+        },
+        {
+          "step": "Can blocking consumption undermine repair or activity in developing tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle9.md"
+        },
+        {
+          "step": "Which comparison would justify two mechanisms over one?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle9.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Are individual compound identities and effects distinguishable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle10.md"
+        },
+        {
+          "step": "Does a second intervention earn its place under residual capacity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle10.md"
+        },
+        {
+          "step": "Is there a compartment-specific counterexample and can we quantify its strength?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle10.md"
+        },
+        {
+          "step": "Which earlier effects or assay artifacts veto an apparent gain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle10.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Can partial pharmacological SARM1 inhibition preserve electrical output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle11.md"
+        },
+        {
+          "step": "Does a second assay show activation below protective exposure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle11.md"
+        },
+        {
+          "step": "Can delayed intervention recover a distal energy function and what evidence favors adding production?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle11.md"
+        },
+        {
+          "step": "What changes in WWOX portfolio and shared evidence after this audit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle11.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Which conclusions reproduce when the numerical tables are regenerated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle12.md"
+        },
+        {
+          "step": "Are shared materials and repeated assays linked to the same evidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle12.md"
+        },
+        {
+          "step": "Can each mechanism be rejected separately with comparable work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle12.md"
+        },
+        {
+          "step": "Which missing conditions and evidence must be displayed to the next reader?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/presynaptic_nad_20261229/cycle12.md"
+        },
+        {
+          "step": "Verify sources, update graph and registers, close cycle",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    }
+  },
+  "DEFAULTS_TAKEN": [
+    {
+      "condition": "Specialist support in background",
+      "default_taken": "Two independent method delegates",
+      "why_safe": "Public evidence only. No persistent chat required.",
+      "what_would_have_differed": "Personal judgment or continuity would require a named session."
+    }
+  ],
+  "STOP_LOG": [],
+  "WAVE_1_RESULT": {
+    "verified": "fd14018d7295",
+    "closed": "2026-12-29T16:05:27+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle1.md",
+    "answers": [
+      "NAMPT tracer combines NMN with NAD.",
+      "Only SARM1 C311 passes the shared four-panel 75% rule.",
+      "Low-NAD axon protection can reflect NaMN.",
+      "Vesicle readouts dissociate and equal NMN/NAD does not fix exchange rate."
+    ],
+    "change": "Use separate production and consumption probes, retain functional and kinetic vetoes.",
+    "limits": "No direct WWOX terminal flux.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Which supply and cleavage proteins are measured in synaptic fractions?",
+      "How does the comparison vary with terminal type and region?",
+      "Is the proposed bottleneck robust to detection and neuronal composition in WWOX?",
+      "Could NaR divert precursor or lose an inhibitory intermediate?"
+    ]
+  },
+  "WAVE_2_RESULT": {
+    "verified": "f6e48a76172b",
+    "closed": "2026-12-29T16:25:04+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle2.md",
+    "answers": [
+      "DIA-NN processed report maps all 70 runs, strict joint WWOX/NAMPT/SARM1 detection in 15 of 35 P3.",
+      "All 15 have GFAP and DLG4. No resolved subtype advantage.",
+      "Nadsyn1 0.204 in E-state nuclei, 4 of 997 similar genes as low. Both pools remain confounded.",
+      "Disagreement with tissue and organoids makes impaired amidation a restricted hypothesis."
+    ],
+    "change": "Separate NaMN protection from refill. No subtype selection.",
+    "limits": "Check tissue abundance and precursor use.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Does peptide- and abundance-matched tissue support a specificity claim?",
+      "Can an amidated route bypass a NaAD bottleneck without harming axons?",
+      "Which stage-specific transcriptional effects could confound the compartmental estimate?",
+      "What alternative predicts lower cleavage without sustainable refill?"
+    ]
+  },
+  "PRE_RANK": {
+    "at": "2026-12-29T16:40:00+00:00",
+    "revision": "f30d0901f10d",
+    "method": "Galeno 2.0 in checkout, Kepler review. Explore First 3.5 Experimental, open.",
+    "judgment": "No nomination for clinical feasibility. Profile NAT-5r versus an NMNAT2-preservation probe alone first. Add allosteric SARM1 probe only for excess local cleavage. Exposure to native free active species or specific terminal occupancy necessary for translational extrapolation. Rescue despite absent terminal exposure requires evidence for a distinct indirect route.",
+    "change": "Reprioritize if a compound actually raises labeled terminal NAD, limits SARM1-specific cleavage throughout the exposure cycle and maintains release at equal work. Drop an added compound that contributes nothing over the better single."
+  },
+  "WAVE_3_RESULT": {
+    "verified": "1e367047b05d",
+    "closed": "2026-12-29T16:55:10+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle3.md",
+    "answers": [
+      "Matched tissue peptides and abundance. Only 19/175 comparator symbols detected in any P3.",
+      "Nadsyn1-null mouse liver can use NMN under restricted supply. No direct neural safety.",
+      "Thinning retained 0.203 for Nadsyn1. NMNAT2 lower within marker strata.",
+      "NaAD can arise by base exchange, reverse chemistry possible in vitro."
+    ],
+    "change": "Test final amidation before preferring NaR. No positive selection from nuclear RNA.",
+    "limits": "Net direction and terminal activity unmeasured.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Does a lower fractional loss imply lower absolute turnover?",
+      "Does preserved train delivery exclude lower work?",
+      "Does survival exclude SARM1 activity?",
+      "Can tissue NAD and recovery dissociate over time?"
+    ]
+  },
+  "WAVE_4_RESULT": {
+    "verified": "cc316e3d8fb7",
+    "closed": "2026-12-29T16:59:10+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle4.md",
+    "answers": [
+      "Well data show a smaller fractional loss and 2.364-fold greater appearance of labeled NAD per ATP in a separate set.",
+      "Presynaptic ATP increased after reducing vesicle fusion. A ratio can improve as the first response falls.",
+      "Axonal cADPR can rise without overt degeneration. Check catalytic dependence.",
+      "Tissue NAD and absolute transmission diverge with severity and time."
+    ],
+    "change": "Record absolute turnover per starting terminal and output before recovery ratios.",
+    "limits": "Published wells do not identify animals. No validated local WWOX flux.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Does an increased NAMPT readout establish terminal production?",
+      "Can caffeine or kinase interference preserve NMNAT2 and function?",
+      "Which consumption probes could increase SARM1 activity during transit?",
+      "Does a CD38 alternative show simultaneous additive benefit?"
+    ]
+  },
+  "WAVE_5_RESULT": {
+    "verified": "5a63796c6a18",
+    "closed": "2026-12-29T17:05:12+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle5.md",
+    "answers": [
+      "SBI and FK866 raise the relative tracer shift with opposing label amounts. SBI-dependent PARylation appears after lysis.",
+      "Tissue NAD with caffeine can diverge from NMNAT2 protein and behavior. DLK remains conditional.",
+      "Brain partition coexists with adverse partial exposure for base-exchange inhibitors. No blanket C311 inference.",
+      "NR and apigenin timing in a glial study did not test incremental benefit."
+    ],
+    "change": "Keep production and consumption separate with matched dose trajectory and prompt extraction controls.",
+    "limits": "No demonstrated safe dual action in viable WWOX terminals.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Can NAM itself reduce a verified consumption route?",
+      "Can a reduced precursor bypass NAMPT without accumulating a problematic intermediate?",
+      "Which tested combination beats the better component?",
+      "Does any intervention work in native neural material with evoked function preserved?"
+    ]
+  },
+  "WAVE_6_RESULT": {
+    "verified": "466f9432c70d",
+    "closed": "2026-12-29T17:25:33+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle6.md",
+    "answers": [
+      "Higher NAD and lower PAR in rat cultures leave timing and consumption unresolved. The printed mouse error bars fail a Welch sensitivity.",
+      "NRH can bypass the NMN intermediate in lysate and raise liver NMN and PAR.",
+      "NAM plus pyruvate improved composite structural outcomes, without demonstrated incremental repeated output. Pyruvate elevated NAM 3.53-fold in another contrast.",
+      "A projection field had 4.11 times NAD and 2.05 times ATP under stress with NAM after table reconciliation. The normative response was also large."
+    ],
+    "change": "Test production, energetic coupling and consumption separately. Use the paired-arm anatomy only as context.",
+    "limits": "Four code pairs per condition. Signal origin and free compartmental NAD unknown. No direct WWOX intervention.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Which WWOX cell types could admit pyruvate?",
+      "Are glycolytic or NMNAT2 delivery constraints selective in WWOX loss?",
+      "Can altered maturation or reduced output explain the difference?",
+      "Which pathway remains testable if the deamidated branch is weak?"
+    ]
+  },
+  "WAVE_7_RESULT": {
+    "verified": "d36d2f127124",
+    "closed": "2026-12-29T17:36:36+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle7.md",
+    "answers": [
+      "Slc16a7 remained low in marker-balanced excitatory nuclei and organoids. Mpc1 is not uniformly lower between preparations.",
+      "No broad fall in glycolysis or transport panels in balanced mouse nuclei. Colocalization in one terminal is unresolved.",
+      "With added activity and vesicle breadth matching, Slc16a7 and Mpc1 changes persist. More restrictive matching removes most support and changes the NAMPT sign.",
+      "Human SARM1 and PARP1 to NMNAT2 RNA ratios rose, while mouse hippocampal ratios fell. Direct precursor incorporation remains decisive."
+    ],
+    "change": "Prioritize actual terminal uptake and carbon use alongside NAM. Do not select a consumer inhibitor from RNA.",
+    "limits": "Model, stage and tissue mixture remain distinct. No direct terminal flux.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Can NaR directly inhibit SARM1 and supply a precursor?",
+      "Does oxidized substrate concentration change the activation interpretation?",
+      "Can entry and conversion be separated from binding?",
+      "Are non-orthosteric probes tested against partial activation?"
+    ]
+  },
+  "WAVE_8_RESULT": {
+    "verified": "f67268ae7e7b",
+    "closed": "2026-12-29T17:46:40+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle8.md",
+    "answers": [
+      "NaR directly inhibits recombinant enzyme and contributes to NAD in other cells. Axonal protection failed to restore NAD.",
+      "Exchange rises in 29 of 30 comparisons with two upward NAD steps and one NMN step despite decreasing ratio.",
+      "Kinase capture is separable in HEK cells. One versus zero four-stage detections is uninformative in pooled WWOX nuclei.",
+      "EV-99 supports partial-exposure testing. The result cannot be assigned to MY-9B."
+    ],
+    "change": "Test both parent and metabolic capture, with absolute early cleavage.",
+    "limits": "No matched WWOX flux, function or exposure.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Can CD38 intervention distinguish cleavage from extracellular loss?",
+      "How do CD38 and SARM1 differ in independent intact motor and sensory preparations?",
+      "Can blocking consumption undermine repair or activity in developing tissue?",
+      "Which comparison would justify two mechanisms over one?"
+    ]
+  },
+  "WAVE_9_RESULT": {
+    "verified": "bcdd7d072f40",
+    "closed": "2026-12-29T17:57:05+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle9.md",
+    "answers": [
+      "Facial nerve NAD starts higher after CD38 loss and still falls after injury. 78c has a separate myelin result.",
+      "SARM1 depletion can recover transport in NMNAT2-deficient cortical axons after a delay. CD38 and SARM1 studies are not matched.",
+      "KU 0058948 reduced evoked calcium excess in responding Xrcc1-deficient puncta. Progenitor, repair and plasticity liabilities matter.",
+      "Seek residual absolute depletion after improving supply at preserved work. Potential convergence in series undermines automatic pairing."
+    ],
+    "change": "Keep silent terminals in the denominator. Match activity, preserve repair and distinguish CD38 from axonal cleavage.",
+    "limits": "No direct WWOX causal assignment or combined terminal intervention.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Are individual compound identities and effects distinguishable?",
+      "Does a second intervention earn its place under residual capacity?",
+      "Is there a compartment-specific counterexample and can we quantify its strength?",
+      "Which earlier effects or assay artifacts veto an apparent gain?"
+    ]
+  },
+  "N10_SCREEN_RULE": {
+    "when": "2026-12-29T17:58:47+00:00",
+    "anchor": "PMID 39048544 Data 1. Compound 55, 54, 56, 1, 2, 52 and EGCG partly inspected previously.",
+    "check": "Look across all numbered molecules. Require both single levels above 1.2 and both combinations above each single, above NAM alone, above arithmetic and multiplicative fold references. Sensitivity around 1.2. No inference of synergy. Inspect a favored alternative for independent support and exposure."
+  },
+  "WAVE_10_RESULT": {
+    "verified": "2ee69a1d838c",
+    "closed": "2026-12-29T18:07:03+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle10.md",
+    "answers": [
+      "55 is 1 in the later series. Summary disagrees with source data for 19 of 55 shared numbered IDs.",
+      "Only 39 passes both references in summary and none in the source workbook. No consistent 55 increment.",
+      "NR takes neurites to about 0.46 with Sarm1 intact and 1.72 with deletion in the low Nmnat2 model.",
+      "The whole arm can hide a sign split. Retest and wash identity remain unresolved."
+    ],
+    "change": "Make compartment discordance a stop. Do not select a chemical pair based on the summary.",
+    "limits": "No interaction estimate in independent neural units. Unknown free exposure.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Can partial pharmacological SARM1 inhibition preserve electrical output?",
+      "Does a second assay show activation below protective exposure?",
+      "Can delayed intervention recover a distal energy function and what evidence favors adding production?",
+      "What changes in WWOX portfolio and shared evidence after this audit?"
+    ]
+  },
+  "WAVE_11_RESULT": {
+    "verified": "e9b78a556604",
+    "closed": "2026-12-29T18:12:34+00:00",
+    "source": "disease-models/wwox/research/presynaptic_nad_20261229/cycle11.md",
+    "answers": [
+      "Isothiazole 10 partially preserved mouse sensory amplitudes. Structural preservation was stronger.",
+      "DSRM-3716 had a relative NfL increase at weaker stress. Direct activity and exposure cannot be inferred from survival.",
+      "Delayed DSRM rescued swelling morphology and mitochondrial potential. No proof of output gain over a single mechanism.",
+      "All 73 paired rows in one edition verified. Keep supply and catabolism probes conditional and maintain public holds."
+    ],
+    "change": "Use mild as well as severe stress. Retain 9 NAM or NR combinations with existing limits.",
+    "limits": "No presynaptic benefit demonstrated in WWOX loss.",
+    "release": "Local only. No ranking changes. Run-wide receipt views and release checks at close.",
+    "next_questions": [
+      "Which conclusions reproduce when the numerical tables are regenerated?",
+      "Are shared materials and repeated assays linked to the same evidence?",
+      "Can each mechanism be rejected separately with comparable work?",
+      "Which missing conditions and evidence must be displayed to the next reader?"
+    ]
+  }
+}

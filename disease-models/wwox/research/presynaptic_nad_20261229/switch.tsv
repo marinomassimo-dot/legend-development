@@ -1,0 +1,7 @@
+panel	Sarm1	sample	zero	top	tick	PBS_y	NR_y	PBS	NR	fold	delta	lower_fold	upper_fold
+5b	WT	whole	354	207	15	331	331	2.347	2.347	1.0	0.0	0.826	1.211
+5c	null	whole	670	524	15	629	581	4.212	9.144	2.171	4.932	1.978	2.405
+5e	WT	ganglion	324	201	8	303	262	1.366	4.033	2.952	2.667	2.48	3.647
+5e	WT	neurites	324	201	15	311	318	1.585	0.732	0.462	-0.854	0.154	0.769
+5f	null	ganglion	634	511	8	599	551	2.276	5.398	2.371	3.122	2.128	2.677
+5f	null	neurites	634	511	20	602	579	5.203	8.943	1.719	3.74	1.528	1.964

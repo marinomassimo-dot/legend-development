@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-conflict",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle10.md",
+  "source_blob": "6292d11fea67b6488a370e7926d86e8008bc71cf",
+  "line": 26,
+  "topics": [
+    "NMNAT2",
+    "NAM",
+    "NAD+",
+    "EGCG",
+    "compound-55",
+    "compound-39"
+  ],
+  "related": [
+    "finding:axon-residual",
+    "finding:terminal-nad-supply",
+    "finding:terminal-nad-chemistry"
+  ],
+  "context": "Numbered compounds in the dissociated mouse cortical screen.",
+  "endpoint": "Comparison of summary means against row-level SuppFig6.",
+  "finding": "59 of 220 shared conditions differ beyond rounding or in n. The apparent added gain for number 39 with NAM disappears in the row-level data. Number 55 has no consistent increment.",
+  "limits": "Retesting, normalization and sample linkage unresolved. The same 253 low-level single observations are present in Fig7D. Hold interaction claims.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "nmnat2-39048544"
+  ],
+  "show_limits": true,
+  "pmid": "39048544"
+}

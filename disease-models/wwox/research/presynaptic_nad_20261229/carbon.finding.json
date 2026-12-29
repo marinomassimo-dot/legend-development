@@ -1,0 +1,31 @@
+{
+  "id": "terminal-nad-carbon",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cycle7.md",
+  "source_blob": "39e45739b00ad1f243c1b31defe64ad89cacd0f1",
+  "line": 7,
+  "topics": [
+    "SLC16A7",
+    "MPC1",
+    "SLC2A3",
+    "WWOX",
+    "NMNAT2"
+  ],
+  "related": [
+    "finding:terminal-nad-pyr",
+    "finding:terminal-nad-nuclear",
+    "finding:terminal-nad-output",
+    "finding:nadpath-carbon"
+  ],
+  "context": "One P17 conditional mouse nuclear matrix per arm, common mass 535 per group after additional vesicle and activity marker balance.",
+  "endpoint": "Pyruvate transport transcripts and joint detection in excitatory-enriched nuclei.",
+  "finding": "Slc16a7 and Mpc1 loss/control 0.574 and 0.564. Co-detection 32.24 and 15.69 percent, close to within-stratum marginal predictions.",
+  "limits": "No cellular flux, outcome or coordinated failure established. Markers are not measures of work and stringent matching sharply shrinks support.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

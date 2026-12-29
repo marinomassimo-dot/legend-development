@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-shifts",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle5.md",
+  "source_blob": "2a1d4ac45ee0ddd347a0d1d93a8a0e6addfc04ce",
+  "line": 7,
+  "topics": [
+    "SBI-797812",
+    "FK866",
+    "NAMPT",
+    "NMN",
+    "NAD+",
+    "PARP1"
+  ],
+  "related": [
+    "finding:terminal-nad-turnover",
+    "finding:terminal-nad-flux",
+    "finding:terminal-nad-supply"
+  ],
+  "context": "A549 cells and primary myotubes with NAMPT modulation.",
+  "endpoint": "Fold response of NMN divided by that of NAD in four-hour source data.",
+  "finding": "The relative shift exceeded one in six abundance contrasts. In labeled A549 pools, both SBI and FK866 raised the relative shift despite opposite absolute label responses.",
+  "limits": "The abundance and tracer panels ask different questions. Peak-area ratios do not measure free molar concentrations or SARM1 activity.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-31324777"
+  ],
+  "show_limits": true,
+  "pmid": "31324777"
+}

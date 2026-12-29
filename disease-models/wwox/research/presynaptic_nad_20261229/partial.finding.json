@@ -1,0 +1,28 @@
+{
+  "id": "terminal-nad-partial",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle5.md",
+  "source_blob": "2a1d4ac45ee0ddd347a0d1d93a8a0e6addfc04ce",
+  "line": 34,
+  "topics": [
+    "SARM1",
+    "NAD+",
+    "neurofilament"
+  ],
+  "related": [
+    "finding:terminal-nad-probe",
+    "finding:terminal-nad-stress"
+  ],
+  "context": "Brain-penetrant base-exchange inhibitors in multiple preclinical preparations.",
+  "endpoint": "Free brain partition, viability during partial stress and peripheral nerve injury.",
+  "finding": "Unbound mouse brain partition was 0.33 and 0.61 for 16 and 22. In separate assays, partial exposure to 22 worsened viability and low exposure to 16 increased NfL after nerve injury.",
+  "limits": "Related activation reports may overlap. No direct terminal exposure or prediction for C311 inhibitors. In a separate challenge death precluded low-exposure NfL measurement.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-40529094"
+  ],
+  "show_limits": true,
+  "pmid": "40529094"
+}

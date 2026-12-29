@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-coverage",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle7.md",
+  "source_blob": "39e45739b00ad1f243c1b31defe64ad89cacd0f1",
+  "line": 24,
+  "topics": [
+    "SLC16A7",
+    "MPC1",
+    "MPC2",
+    "NAMPT",
+    "SARM1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:terminal-nad-carbon",
+    "finding:terminal-nad-detection",
+    "finding:terminal-nad-fractions"
+  ],
+  "context": "Normal hippocampus sorted synaptic fractions.",
+  "endpoint": "Five proteins jointly observed with two distinct sequences each.",
+  "finding": "NAMPT SARM1 SLC16A7 MPC1 and MPC2 pass the original screen together in 19 of 35 sorted runs. Six pass an additional quality sensitivity.",
+  "limits": "Shared pool, mixed compartments and quality dependence. No evidence that proteins reside in the same terminal.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pxd054879"
+  ],
+  "show_limits": true,
+  "pmid": "40858553"
+}

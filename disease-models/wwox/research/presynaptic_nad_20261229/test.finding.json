@@ -1,0 +1,47 @@
+{
+  "id": "terminal-nad-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "cycle12.md",
+  "source_blob": "8e9e634b1aa43b2ba496638153164ab3fc3fc6e2",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "NMNAT2",
+    "SARM1",
+    "NAMPT",
+    "NAD+",
+    "NADSYN1"
+  ],
+  "related": [
+    "finding:terminal-nad-branch",
+    "finding:terminal-nad-conflict",
+    "finding:terminal-nad-dsrm",
+    "finding:terminal-nad-switch",
+    "finding:terminal-nad-timing",
+    "finding:terminal-nad-chemistry",
+    "finding:terminal-nad-ratio",
+    "finding:terminal-nad-lesions",
+    "finding:terminal-nad-turnover",
+    "finding:terminal-nad-output",
+    "finding:terminal-nad-fractions",
+    "finding:terminal-nad-visual",
+    "finding:terminal-nad-nerve",
+    "finding:terminal-nad-probe",
+    "finding:terminal-nad-drive",
+    "finding:terminal-nad-capture"
+  ],
+  "context": "WWOX loss as the target model, with direct tissue data and external pharmacological comparators.",
+  "endpoint": "New presynaptic NAD, absolute cleavage and work-matched repeated transmission.",
+  "finding": "Test whether residual local synthesis limitation remains after establishing excess cleavage. Require additional output beyond the better single arm, preserved recruitment and no early SARM1 signal.",
+  "limits": "Proposed decision test. No direct verification of excess SARM1 or rescued terminal flux in WWOX-null neurons. No paired pharmacological efficacy established.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "nmnat2-sarm1-39352636",
+    "pmid-43106601",
+    "nmnat2-39048544"
+  ],
+  "show_limits": true
+}

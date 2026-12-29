@@ -1,0 +1,28 @@
+{
+  "id": "terminal-nad-sampling",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cycle3.md",
+  "source_blob": "79247e78e342cb53947e4c221dfd57f53d7cabb4",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "NADSYN1",
+    "NMNAT2",
+    "NMRK1"
+  ],
+  "related": [
+    "finding:terminal-nad-nuclear",
+    "finding:terminal-nad-branch"
+  ],
+  "context": "GSE158684 common support, 935 pairs per technical draw.",
+  "endpoint": "Equal-depth sensitivity and expected co-detection.",
+  "finding": "Across 2,000 within-stratum redraws and depth thinning, the median excitatory Nadsyn1 ratio was 0.203. Among KO nuclei 0.59 shared Nadsyn1 and Nmrk1 detections were expected under within-stratum independence.",
+  "limits": "One pooled matrix per condition. A zero joint observation does not show strict pathway separation.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

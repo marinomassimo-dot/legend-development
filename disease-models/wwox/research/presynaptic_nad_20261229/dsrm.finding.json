@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-dsrm",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle11.md",
+  "source_blob": "6f3412264a0471670abf6c4f8e0d8b68ccaf7d65",
+  "line": 15,
+  "topics": [
+    "SARM1",
+    "NAD+",
+    "DSRM-3716",
+    "NfL"
+  ],
+  "related": [
+    "finding:axon-delay",
+    "finding:terminal-nad-partial",
+    "finding:terminal-nad-ev99",
+    "finding:terminal-nad-nerve"
+  ],
+  "context": "Mouse sensory axon recovery and human iPSC-derived motor neuron challenge, separate studies.",
+  "endpoint": "Recovery of blebs versus relative NfL release during different degrees of stress.",
+  "finding": "DSRM-3716 supported axonal recovery after a transient mitochondrial insult. Under weaker vacor challenge the same molecule increased relative NfL release to about twice its reference at one intermediate level.",
+  "limits": "Each stress has its own denominator. Different injury and exposure conditions. NfL alone cannot quantify SARM1 activity or repeated transmission.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "sarm1-42380289",
+    "sarm1-33406435"
+  ],
+  "show_limits": true,
+  "pmid": "42380289"
+}

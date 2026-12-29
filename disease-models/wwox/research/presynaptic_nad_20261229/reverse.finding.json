@@ -1,0 +1,33 @@
+{
+  "id": "terminal-nad-reverse",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle3.md",
+  "source_blob": "79247e78e342cb53947e4c221dfd57f53d7cabb4",
+  "line": 17,
+  "topics": [
+    "NaMN",
+    "NaAD",
+    "NADSYN1",
+    "NMNAT2",
+    "SARM1"
+  ],
+  "related": [
+    "finding:terminal-nad-branch",
+    "finding:terminal-nad-flux"
+  ],
+  "context": "Reverse enzyme assays in vitro and separate SARM1 base exchange evidence.",
+  "endpoint": "Does accumulated NaAD identify one route?",
+  "finding": "NaAD may arise through base exchange and can be cleaved by NMNAT under pyrophosphate-rich conditions. NaAD alone cannot localize a failure in forward amidation.",
+  "limits": "The reverse activity ratio is not a fraction converted inside a terminal. No evidence that NADSYN1 insufficiency changes SARM1 in WWOX.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-16118205",
+    "pmid-35198877",
+    "sarm1-34403688",
+    "pmid-30257945"
+  ],
+  "show_limits": true,
+  "pmid": "16118205"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "terminal-nad-probe",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle1.md",
+  "source_blob": "d5579f80e689e7fd9270e63ef40297156f3b7ce1",
+  "line": 19,
+  "topics": [
+    "SARM1",
+    "MY-9B",
+    "WX-02-37",
+    "NCAPD3"
+  ],
+  "related": [
+    "finding:axon-probe",
+    "finding:axon-circuit",
+    "finding:terminal-nad-flux"
+  ],
+  "context": "Two pairs of enantiomers in two non-neural lines and a separate sensory neuron injury assay.",
+  "endpoint": "Joint cysteine competition within shared coverage.",
+  "finding": "Among 8,014 shared sites, only SARM1 C311 passes the >75% active and <25% comparator competition filter across preparations and replicates. NCAPD3 also passes above 50%.",
+  "limits": "Exploratory intersection. No evidence of neuron-specific selectivity, lack of transient activation or recovery of evoked transmission.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "sarm1-c311-35994671"
+  ],
+  "show_limits": true,
+  "pmid": "35994671"
+}

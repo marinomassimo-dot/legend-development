@@ -337,3 +337,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 ## Linked analysis · astrocyte pump reserve
 
 [ATP1A2, ATP1B2 and FXYD1](../drug_repurposing/pump_reserve/README.md) · Follow-up to cycle 241. Retain the joint comparison of local ATP, sodium, potassium and glutamate at matched release and evoked work. The P series has separate numbering. No delivery or functional promotion.
+
+## Linked analysis · presynaptic NAD supply and consumption
+
+[WWOX-null terminal recovery and SARM1](../presynaptic_nad_20261229/README.md) · Following cycle 241, separate new NAD production from slower consumption and reduced work. Test local loss before adding a SARM1 probe. Preserve absolute repeated release per starting population. The linked report includes the conflicting compound 55 source tables and the adverse distal NR response.
