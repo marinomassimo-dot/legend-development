@@ -36,7 +36,7 @@ Include the task ID and last verified revision in the report. Keep operational a
 
 ## Hybrid collaboration
 
-Use the smallest authorized team that covers the questions. Separate the initial readings when independence matters.
+Use the smallest authorized team that covers the questions. Separate the initial readings when independence matters. At each cycle close or handoff, consider [what survives the chat](.claude/skills/legend-session-takeaways/SKILL.md#what-survives-the-chat). Include the question in briefs for fresh readers without changing the requested output.
 
 | Decision need | Route |
 |---|---|
