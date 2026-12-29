@@ -72,6 +72,8 @@ At 20, independently compare a sample of runs (including silent ones when availa
 
 ### Short brief to adapt
 
+Use this brief for a background reader. For the persistent blind peer use the [peer request](#blind-reviewer) below.
+
 > [Request ID] · [requester] · [task or cycle if applicable]. As [reader or method delegate], address [question and comparison]. Use [permitted public inputs, revision and method path/version if relevant]. Withhold [material] until [reveal condition]. Return [requested output] to me here, with the decisive source, limitation and what would change your view. Flag consequential access gaps. Read only. Do not start agents or contact others. [Existing deadline if any.]
 
 Include the [silent closing reflection](.claude/skills/legend-session-takeaways/SKILL.md#what-survives-the-chat) for readers without it. Use it at handoff and cycle close. A consultation adds no timed run or separate feedback submission.
@@ -82,10 +84,21 @@ Include the [silent closing reflection](.claude/skills/legend-session-takeaways/
 
 **Identity across sessions.** The initial A–C list is not a ceiling. For a new authorized Scientist, check the existing Agent Cards and historical assignments before choosing an unused suffix (after `z`, continue with `aa`, `ab`, …). Keep the ID across session changes. For an assigned peer, follow [registration and capability checks](governance/annex_i_bootstrap_deployment.md) before claiming verified access. A profile alone cannot register or wake anyone.
 
-**Blind pass.** Give the [read-only profile](.claude/agents/legend-blind-reviewer.md) and neutral brief to a fresh reader. In Codex supply the profile body directly. Only the verified peer can sign as `scientist-h`. If the peer has seen the answer, use a different authorized reader under their own credit and report the substitution. Keep the key with the requester. Define what is hidden, check filenames, links and metadata for clues, and supply only the permitted first-pass material. Capture the answer before any authorized reveal. A fresh chat still shares the filesystem. For a formal comparison use the [controlled benchmark protocol](framework/protocols/controlled_benchmark_ab.md).
+**Blind pass.** The requester keeps the key and previous verdict. Send the persistent peer a neutral question, what is hidden and only the permitted first-pass material. Check evidence selection, filenames, links and metadata for clues. A fresh chat still shares the filesystem.
 
-**Example request**
+**Before judging each item, `scientist-h` checks for prior exposure.**
 
+- **Clear.** Review personally.
+- **Possible or certain exposure.** Disclose the risk without revealing the answer. The persistent peer dispatches one authorized background reader within the existing budget (`fork_turns="none"` in Codex). Forward the original neutral brief and packet unchanged, without interpretation or history. Supply the [read-only profile](.claude/agents/legend-blind-reviewer.md) body directly in Codex. The reader cannot delegate. If the packet leaks the answer, ask the requester to remask it first.
+
+**On substitution**, leave the first judgment entirely to the reader. Return it verbatim with the reader's own attribution and disclose the substitution. Only the verified peer can sign as `scientist-h`. Keep any later peer assessment separate. If delegation is barred or unavailable, or the reader recognizes the answer, report the blind check as unresolved.
+
+The requester records the first pass before any authorized reveal and integrates it once. For a formal comparison use the [controlled benchmark protocol](framework/protocols/controlled_benchmark_ab.md).
+
+**Example request to the persistent peer**
+
+> Apply the Blind Reviewer procedure. If exposure is possible, dispatch one fresh reader with the neutral brief below.
+>
 > Compare A and B using only the two supplied public tables. Which comparison better separates the proposed mechanisms, or is this undecidable? Return your judgment and the decisive row before seeing the current ranking. Flag any recognition. Do not look up the study or start agents.
 
 ### Galeno v2.0
