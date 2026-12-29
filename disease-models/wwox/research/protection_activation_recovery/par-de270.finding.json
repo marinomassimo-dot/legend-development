@@ -1,0 +1,31 @@
+{
+  "id": "par-de270",
+  "classification": "EXPANSION",
+  "reading_depth": "dataset_only",
+  "source": "access270.md",
+  "line": 23,
+  "topics": [
+    "Lactate",
+    "Creatine",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-pa270",
+    "finding:par-an270",
+    "finding:par-td270"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Decision",
+  "finding": "Keep absolute first and second responses together with arrival probability.",
+  "limits": "No compound comparison in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-41048117",
+    "pmid-30926749"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "41048117"
+}

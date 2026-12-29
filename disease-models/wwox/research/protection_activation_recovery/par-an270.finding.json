@@ -1,0 +1,27 @@
+{
+  "id": "par-an270",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "access270.md",
+  "line": 19,
+  "topics": [
+    "Glucose",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-mi270"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Animal sensitivity",
+  "finding": "Seven positive slices could represent one to five donors.",
+  "limits": "Extreme scenarios change the outcome definition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-41048117"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "41048117"
+}

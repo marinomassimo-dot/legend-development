@@ -875,6 +875,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.91.json"
         }
       ]
+    },
+    "OBJ_270": {
+      "order": 270,
+      "steps": [
+        {
+          "step": "Lactate availability versus access to activity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Resolve HCAR1 proton and carbon mechanisms",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Audit sustained transmission and matched work",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Reassess reserve pairs and the discriminating endpoint",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.92.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -1140,9 +1170,9 @@
       "updated": "2026-12-29T19:52:55Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 269",
-  "UPDATED_UTC": "2026-12-29T19:54:45Z",
-  "LAST_VERIFIED_BASE": "565f9a8ad",
+  "CURRENT_STATE": "Closed cycle 270",
+  "UPDATED_UTC": "2026-12-29T20:00:15Z",
+  "LAST_VERIFIED_BASE": "36673d605",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1366,5 +1396,13 @@
     "decision": "Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently. Keep creatine with pyruvate ahead of lactate as a laboratory contrast. Neither oral pair has verified target exposure.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T19:54:45Z"
+  },
+  "WAVE_270_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/access270.md#next-four",
+    "review": "2026-12-29.92",
+    "decision": "Retain lactate as a state-dependent control and require first and second absolute responses. No new paired delivery result or pediatric inference.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:00:15Z"
   }
 }

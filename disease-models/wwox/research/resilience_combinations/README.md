@@ -1648,3 +1648,9 @@ Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Main
 [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](../protection_activation_recovery/exchange269.md) · [Paired review](2026-12-29.91.json)
 
 Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.
+
+### Cycle 270 · 2026-12-29 20:00:15 UTC
+
+[Cycle 270 · More fuel and less access can coexist](../protection_activation_recovery/access270.md) · [Paired review](2026-12-29.92.json)
+
+Retain lactate as a state-dependent control and require first and second absolute responses.

@@ -113,3 +113,7 @@ Separate cortical interstitium, cleft and cell clocks, then challenge recovery o
 ### [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](../protection_activation_recovery/exchange269.md)
 
 Compare sodium proton exchange by inhibitory subclass, then test the apparent divergence against other mosaic perturbations. Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently. Public mouse RNA and distinct loss models. Exposure and injury findings do not establish benefit in WOREE. See DL-MECH-353.
+
+### [Cycle 270 · More fuel and less access can coexist](../protection_activation_recovery/access270.md)
+
+Separate the need for transport in low glucose from a benefit of adding lactate, then audit how recruitment was measured. Retain lactate as a state-dependent control and require first and second absolute responses. Unrelated mouse studies with different preparations, ages, drives, denominators and endpoints. See DL-MECH-354.

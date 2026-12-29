@@ -7239,3 +7239,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Public mouse RNA and distinct loss models. Exposure and injury findings do not establish benefit in WOREE.
 - [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](protection_activation_recovery/exchange269.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-354 — Can transported lactate support demand while receptor action reduces access to firing?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 270 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** The low-glucose comparison is suggestive but imprecise. Agonist firing evidence remains despite unresolved threshold grid.
+- **Falsifying experiment / counter:** A matched direct comparison must preserve initial and late absolute output. Blocker sensitivity alone cannot select a supplement.
+- **Transfer limit to WWOX:** Unrelated mouse studies with different preparations, ages, drives, denominators and endpoints.
+- [Cycle 270 · More fuel and less access can coexist](protection_activation_recovery/access270.md) · RP-082
+- **Not medical advice.**

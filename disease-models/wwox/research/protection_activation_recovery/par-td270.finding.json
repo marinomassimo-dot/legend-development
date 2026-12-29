@@ -1,0 +1,27 @@
+{
+  "id": "par-td270",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "access270.md",
+  "line": 21,
+  "topics": [
+    "ATP",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-fc267"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Terminal demand",
+  "finding": "Sustained transmission failures show developmental substrate dependence.",
+  "limits": "Mechanism of failures partly inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-34432991"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "34432991"
+}
