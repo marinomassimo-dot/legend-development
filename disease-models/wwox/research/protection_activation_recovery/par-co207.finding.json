@@ -1,0 +1,29 @@
+{
+  "id": "par-co207",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specificity207.md",
+  "line": 12,
+  "topics": [
+    "Pvalb",
+    "PCCA",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-cs207",
+    "finding:par-pv206",
+    "finding:par-as207"
+  ],
+  "context": "WWOX · cycle 207 · public research",
+  "endpoint": "Comparator dependence",
+  "finding": "PV versus excitatory Pcca/Pccb changes from 0.735 to 1.026 on requiring other GABAergic support.",
+  "limits": "Both the supporting mice and weights change. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.29",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "45cc9e50afd08aa94931a29af01fe9dd46d97e95",
+  "portfolio": "RP-081"
+}

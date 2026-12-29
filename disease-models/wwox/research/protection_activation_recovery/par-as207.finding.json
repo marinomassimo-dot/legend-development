@@ -1,0 +1,27 @@
+{
+  "id": "par-as207",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "specificity207.md",
+  "line": 14,
+  "topics": [
+    "Pvalb",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-co207",
+    "finding:par-tm207"
+  ],
+  "context": "WWOX · cycle 207 · public research",
+  "endpoint": "Assignment check",
+  "finding": "Matched control-only splits can produce a contrast of similar magnitude.",
+  "limits": "Control-only selection differs. Conditional exchangeability is unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.29",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "45cc9e50afd08aa94931a29af01fe9dd46d97e95",
+  "portfolio": "RP-081"
+}

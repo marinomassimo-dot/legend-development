@@ -1,0 +1,30 @@
+{
+  "id": "par-pr207",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "specificity207.md",
+  "line": 24,
+  "topics": [
+    "AUT00206",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-fr207",
+    "finding:par-tr207",
+    "finding:par-pr206"
+  ],
+  "context": "WWOX · cycle 207 · public research",
+  "endpoint": "Priority",
+  "finding": "Inhibitory timing may fail downstream of axonal recruitment despite adequate energy.",
+  "limits": "Require late timing, charge and next-train recovery separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.29",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-28099850"
+  ],
+  "show_limits": true,
+  "source_blob": "45cc9e50afd08aa94931a29af01fe9dd46d97e95",
+  "portfolio": "RP-077"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does late inhibition lose its timing despite axonal recruitment?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 207 · targeted results. PMID 28099850 and PMID 38266642.",
+ "causal_statement": "A release delay could limit repeated inhibition after energetic recovery.",
+ "falsifier": "Normal timing and charge per arriving spike despite reduced recruitment would refute a release-delay explanation.",
+ "transfer_limit": "No cortical Wwox late-charge data in these comparisons.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/specificity207.md) · RP-082"
+ ]
+}

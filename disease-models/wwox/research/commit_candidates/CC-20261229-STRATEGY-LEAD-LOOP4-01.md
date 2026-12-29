@@ -115,3 +115,7 @@ The fixed marker shifts do not account for the carboxylase result. Relaxing them
 ### [Cycle 206 · Separate a cell-specific denominator change from a cofactor deficit](../protection_activation_recovery/cofactor206.md)
 
 The bulk ratio does not carry into all hippocampal nuclei. A smaller Pvalb ratio in later cortical mosaic cells is driven by higher Pccb. Compare directly with other inhibitory cells before assigning specificity. Challenge the Pvalb contrast on matched controls and other inhibitory classes across litters. Proposed evidence qualification only.
+
+### [Cycle 207 · A change of comparator changes the Pvalb population](../protection_activation_recovery/specificity207.md)
+
+Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel comparisons on hold. Determine which GABA and circuit endpoints were actually restored in PCCB organoids. Proposed evidence qualification only.
