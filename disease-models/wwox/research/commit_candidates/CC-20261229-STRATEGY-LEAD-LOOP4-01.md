@@ -155,3 +155,7 @@ The apparent threefold Cx43/Cx47 shift depends on lineage references. Lower Gja1
 ### [Cycle 216 · Which component drives the cross-region connexin ratio?](../protection_activation_recovery/tag216.md)
 
 Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 rise. No evidence yet for a channel-directed pair. Challenge co-occurrence of Slc6a11 and Gja1 within cell and model before testing Kv7 and GABA feedback alternatives. Proposed evidence qualification only.
+
+### [Cycle 217 · When one GABA transporter changes two feedback signals](../protection_activation_recovery/feedback217.md)
+
+Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test. Test Slc6a1 numerator, inhibitory composition, transporter reserve and functional counterexamples. Proposed evidence qualification only.

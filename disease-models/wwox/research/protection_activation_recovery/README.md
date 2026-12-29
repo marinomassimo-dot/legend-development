@@ -283,3 +283,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 215 · Different glial junction partners in Wwox models](junction215.md) · The apparent threefold Cx43/Cx47 shift depends on lineage references. Lower Gja1/Gjb6 merits a separate repeated-tag check.
 
 [Cycle 216 · Which component drives the cross-region connexin ratio?](tag216.md) · Prioritize Gja1 and the new Slc6a11 comparator over a presumed forebrain Cx30 rise. No evidence yet for a channel-directed pair.
+
+[Cycle 217 · When one GABA transporter changes two feedback signals](feedback217.md) · Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test.

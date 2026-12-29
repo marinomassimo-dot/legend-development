@@ -1,0 +1,31 @@
+{
+  "id": "par-cp217",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "feedback217.md",
+  "line": 15,
+  "topics": [
+    "SLC6A1",
+    "GABA",
+    "KCNQ2"
+  ],
+  "related": [
+    "finding:par-op217",
+    "finding:par-db216"
+  ],
+  "context": "WWOX · cycle 217 · public research",
+  "endpoint": "Compound check",
+  "finding": "A combination effect on tonic current leaves useful inhibition unresolved.",
+  "limits": "Transfer from isolated current or sensory neurons is uncertain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.39",
+  "evidence_sets": [
+    "pmid-31843812",
+    "pmid-23381899",
+    "pmid-29748663"
+  ],
+  "show_limits": true,
+  "source_blob": "c9988e3fd8d2fee34783c138b9aaac0a46abdc7d",
+  "portfolio": "RP-082",
+  "pmid": "31843812"
+}
