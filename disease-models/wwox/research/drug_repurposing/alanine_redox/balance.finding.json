@@ -1,0 +1,29 @@
+{
+  "id": "ala-redox-balance",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "7338edc126d8dd82aabbbd59846e51e67157c4a8",
+  "line": 25,
+  "topics": [
+    "GLUD1",
+    "GPT2"
+  ],
+  "related": [
+    "finding:ala-gpt2-disposal",
+    "finding:ala-redox-threshold",
+    "finding:ala-redox-opposite"
+  ],
+  "context": "Conditional glial balance model with partial MPC restriction, arbitrary units.",
+  "endpoint": "When must net GDH oxidize glutamate?",
+  "finding": "Cumulative oxidative GDH equals alanine entry minus 0.40 within this closed nitrogen balance.",
+  "limits": "Other routes could change the constraint.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ala-gpt2-bouts-v1",
+    "ala-redox-v1"
+  ],
+  "show_limits": true
+}

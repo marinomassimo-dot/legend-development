@@ -1,0 +1,28 @@
+{
+  "id": "ala-redox-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "7338edc126d8dd82aabbbd59846e51e67157c4a8",
+  "line": 21,
+  "topics": [
+    "GLUL",
+    "GLUD1"
+  ],
+  "related": [
+    "finding:ala-redox-rna",
+    "finding:ala-redox-demand"
+  ],
+  "context": "Regional and organoid RNA.",
+  "endpoint": "Is the glial response general?",
+  "finding": "Within-library Glul/Glud1 ratios give loss/control 1.016 in neuronal deletion hippocampus versus 0.756 in global loss and 1.013 in whole organoids.",
+  "limits": "Mixtures, age, allele and input scales differ.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158681",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true
+}

@@ -718,6 +718,8 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 **L-alanine · conditional substrate probe.** [The GPT2 comparison](../alanine_gpt2/README.md) separates astrocyte recovery from an unresolved extracellular glutamate excursion. Require net glial support and preserved circuit function at matched activity. This is separate from beta-alanine. No ranking change.
 
+**L-alanine · redox follow-up.** [GLUD1, GLUL and NADH disposal](../alanine_redox/README.md) distinguish a conditional input limit from a requirement for more NAD. Compare actual substrate entry, net glutamine transfer and repeated output. No ranking change.
+
 ## Research priorities by question
 
 This editorial shortlist puts the next WWOX research decisions in order, drawing on the comparisons below. Lead with comparisons that can resolve a specific mechanism or change the next experiment. Update the list when new evidence changes that choice. The compound is a probe or comparator for the question, and its individual dossier supplies the evidence and limitations.

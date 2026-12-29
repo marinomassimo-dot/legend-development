@@ -1,0 +1,4 @@
+first	reference	joint	first_lower	tied	first_higher	med_delta	peak_limit	max_reference_only	first_only_at_limit
+fix	fix_pyr	176	0	0	176	0.074952	2.18	64	0
+flex	flex_pyr	226	0	128	98	0.0	2.11	16	16
+glucose_matched_ala	glucose_matched_pyr	176	0	0	176	0.074952	2.18	64	0

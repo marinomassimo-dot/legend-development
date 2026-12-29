@@ -1,0 +1,13 @@
+contrast	feasible	below_2.5	below_3	below_3.5	lower	equal	higher	median_delta_vs_fix
+fix	1504	1024	1024	1504	0	1504	0	0.0
+fix_low	672	544	640	672	0	0	672	0.158333
+glucose_matched_ala	176	128	128	176	0	176	0	0.0
+glucose_matched_pyr	176	128	128	176	176	0	0	-0.074952
+atp	1480	896	1024	1480	0	0	1480	0.033333
+net	1072	768	1024	1072	0	0	1072	0.077333
+recycled	1132	640	768	1132	0	0	1132	0.064
+net_low	688	544	640	688	0	0	688	0.147222
+recycled_low	600	64	576	592	0	0	600	0.222222
+ceiling	1504	1024	1024	1504	0	1504	0	0.0
+ceiling_net	0	0	0	0	0	0	0	NA
+ceiling_recycled	0	0	0	0	0	0	0	NA

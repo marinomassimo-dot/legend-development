@@ -1,0 +1,7 @@
+subset	cap	settings	sink	atp	coupled	both_singles	neither_single_but_coupled
+all	0.05	2048	0	128	128	0	0
+all	0.1	2048	128	256	256	128	0
+all	0.3	2048	256	768	1024	256	256
+pyruvate_feasible	0.05	64	0	32	32	0	0
+pyruvate_feasible	0.1	64	32	64	64	32	0
+pyruvate_feasible	0.3	64	64	64	64	64	0
