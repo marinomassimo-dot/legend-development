@@ -1,0 +1,29 @@
+{
+  "id": "par-cb273",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 17,
+  "topics": [
+    "CO2",
+    "Bicarbonate",
+    "pH"
+  ],
+  "related": [
+    "finding:par-bc273"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "CO2 ambiguity",
+  "finding": "An identical pH decline permits opposite bicarbonate shifts depending on local CO2.",
+  "limits": "Equilibrium example only. Commentary and original are one experiment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-24647960",
+    "pmid-25755844"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "24647960"
+}

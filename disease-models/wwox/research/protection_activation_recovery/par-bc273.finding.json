@@ -1,0 +1,29 @@
+{
+  "id": "par-bc273",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 15,
+  "topics": [
+    "Bicarbonate",
+    "Kv7",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-et273",
+    "finding:par-de272"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "Bicarbonate challenge",
+  "finding": "Bicarbonate pipette contrast gives medians of 12 and 36 spikes per ramp. A separate nominal pH contrast gives 14 and 14.",
+  "limits": "Extreme buffer conditions and small control. XE991 also produced depolarization block.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-24647960"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "24647960"
+}

@@ -965,6 +965,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.94.json"
         }
       ]
+    },
+    "OBJ_273": {
+      "order": 273,
+      "steps": [
+        {
+          "step": "How much neuronal acidification can still be present after glial pH reset, allowing for missing records?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Can cell-type-specific recruitment or release failure be identified in this interval?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Which pH-sensitive conductances can explain a fall in excitability at fixed potassium?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Could a creatine plus substrate gain in late output be explained by changes in pH alone?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.95.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -1239,9 +1269,9 @@
       "updated": "2026-12-29T20:03:27Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 272",
-  "UPDATED_UTC": "2026-12-29T20:12:12Z",
-  "LAST_VERIFIED_BASE": "7474f192e",
+  "CURRENT_STATE": "Closed cycle 273",
+  "UPDATED_UTC": "2026-12-29T20:16:38Z",
+  "LAST_VERIFIED_BASE": "5f14f8f6e",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1489,5 +1519,13 @@
     "decision": "Preserve weak access and matched late output together. No channel-specific or delivery upgrade. Paired substrate access in neuronal compartments remains unverified, independently of stimulus selection.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T20:12:12Z"
+  },
+  "WAVE_273_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/lag273.md#next-four",
+    "review": "2026-12-29.95",
+    "decision": "Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy. No new combination or evidence of joint exposure. Retain the delivery ordering and the feasibility caveats.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:16:38Z"
   }
 }

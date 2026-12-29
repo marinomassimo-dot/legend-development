@@ -125,3 +125,7 @@ Audit paired lactate firing data and whether the genotype comparison supports a 
 ### [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](../protection_activation_recovery/charge272.md)
 
 Contrast the original Wwox current and threshold alignments with a passive duration model and the opposing stimulus predictions. Preserve weak access and matched late output together. No channel-specific or delivery upgrade. Small mixed inhibitory sample, pipette substrates, no direct pair or WWOX recovery experiment. See DL-MECH-356.
+
+### [Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](../protection_activation_recovery/lag273.md)
+
+Assess discordant recovery of glial and neuronal pH under incomplete observation, bicarbonate-sensitive firing, synaptic buffering and two competing explanations for preserved output. Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy. Rat CA3 event summaries and mouse ramps do not identify a WWOX interval or compound effect. See DL-MECH-357.

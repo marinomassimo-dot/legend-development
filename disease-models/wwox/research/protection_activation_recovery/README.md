@@ -403,3 +403,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 271 · Entry into activity and sustaining a driven response are different questions](firing271.md) · Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.
 
 [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](charge272.md) · Preserve weak access and matched late output together. No channel-specific or delivery upgrade.
+
+[Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](lag273.md) · Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.

@@ -1666,3 +1666,9 @@ Preserve improved activity under drive as distinct from entry into activity. Kee
 [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](../protection_activation_recovery/charge272.md) · [Paired review](2026-12-29.94.json)
 
 Preserve weak access and matched late output together. No channel-specific or delivery upgrade.
+
+### Cycle 273 · 2026-12-29 20:16:38 UTC
+
+[Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](../protection_activation_recovery/lag273.md) · [Paired review](2026-12-29.95.json)
+
+Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.

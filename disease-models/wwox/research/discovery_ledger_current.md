@@ -7272,3 +7272,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Small mixed inhibitory sample, pipette substrates, no direct pair or WWOX recovery experiment.
 - [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](protection_activation_recovery/charge272.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-357 — Could neuronal bicarbonate availability alter recruitment when pH alone is insufficient to identify recovery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 273 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** The same intracellular pH shift permits opposite bicarbonate changes at different CO2 levels. Kv7-sensitive recruitment could diverge from the pH signal.
+- **Falsifying experiment / counter:** Preserved weak output despite residual acid challenges sufficiency. Matched local pH, CO2, initial work and an independent substrate effect challenge exclusive buffer attribution.
+- **Transfer limit to WWOX:** Rat CA3 event summaries and mouse ramps do not identify a WWOX interval or compound effect.
+- [Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](protection_activation_recovery/lag273.md) · RP-082
+- **Not medical advice.**
