@@ -1,0 +1,30 @@
+{
+  "id": "par-fc237",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "balance237.md",
+  "line": 9,
+  "topics": [
+    "GSR",
+    "Glutamate",
+    "NADPH"
+  ],
+  "related": [
+    "finding:par-sc237",
+    "finding:par-pd237"
+  ],
+  "context": "WWOX · cycle 237 · public research",
+  "endpoint": "Functional counterexample",
+  "finding": "Reductase activity and uptake can increase together in external astrocyte culture.",
+  "limits": "NADPH was supplied in the assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.59",
+  "evidence_sets": [
+    "pmid-27585449",
+    "pmid-25249939"
+  ],
+  "show_limits": true,
+  "source_blob": "3ab346c26c7b62924465ae0bc75bd3c81303a341",
+  "portfolio": "RP-082",
+  "pmid": "27585449"
+}

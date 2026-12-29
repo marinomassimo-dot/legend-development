@@ -1450,3 +1450,9 @@ Keep the activation hypothesis separate from excess firing. Report all candidate
 [Is the astrocyte ion signature shared across genetic epilepsies?](../protection_activation_recovery/transfer236.md) · [Paired review](2026-12-29.58.json)
 
 Weaken wholesale pathway transfer. Retain the glial support mechanism and challenge the specific GSR versus SLC1A2 divergence.
+
+### Cycle 237 · 2026-12-29 07:16:51 UTC
+
+[A reproducible ratio can hide two different mechanisms](../protection_activation_recovery/balance237.md) · [Paired review](2026-12-29.59.json)
+
+Prioritize the selective SLC1A2 component and test whether a separate GSR response is restricted to P47T cortex.
