@@ -6898,3 +6898,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Exploratory tag-level contrast in one cohort. Tissue expression does not establish astrocyte coupling.
 - [Comparison and replay](protection_activation_recovery/shared240.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-323 — Can weak-input recruitment fail after restoration of local energetic capacity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 241 · GSE158684, GSE215425 and selected results and data of PMID 37040348. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c241-recruitment.json`.
+- **Causal statement:** Glial control of neuronal afterhyperpolarization could limit weak responses even after uptake and energy have recovered.
+- **Falsifying experiment / counter:** Preserved low-input recruitment despite prolonged afterhyperpolarization, or response timing that tracks only the restored ionic gradient, would weaken this account.
+- **Transfer limit to WWOX:** Juvenile nuclear RNA, adult tissue and external Cx30 gain cannot establish Kv7 direction in WOREE.
+- [Input comparison and replay](protection_activation_recovery/recovery241.md) · RP-082
+- **Not medical advice.**
