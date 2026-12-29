@@ -1,0 +1,31 @@
+{
+  "id": "par-jc240",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared240.md",
+  "line": 3,
+  "topics": [
+    "ATP1A2",
+    "SLC1A2",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-tb239",
+    "finding:par-ds216",
+    "finding:par-cp240"
+  ],
+  "context": "WWOX · cycle 240 · public research",
+  "endpoint": "Joint control",
+  "finding": "33/100 shared assignments are as extreme for the three-region pump contrast. Complete tags reverse one region.",
+  "limits": "Tag linkage and sex assignments are inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.62",
+  "evidence_sets": [
+    "pmid-36828035",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "8bb68619038fa1b034f7ebb370fa28444199af72",
+  "portfolio": "RP-082",
+  "pmid": "36828035"
+}

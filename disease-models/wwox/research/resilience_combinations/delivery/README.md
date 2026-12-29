@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 240 · 2026-12-29 07:27:51 UTC
+
+[Paired delivery review](2026-12-29.62.json) · [Evidence and decision](../../protection_activation_recovery/shared240.md)
+
+The acquired epilepsy redox precedent does not demonstrate paired WWOX brain delivery. A creatine salt cannot establish pyruvate exposure.
+
 ### Cycle 239 · 2026-12-29 07:23:38 UTC
 
 [Paired delivery review](2026-12-29.61.json) · [Evidence and decision](../../protection_activation_recovery/pump239.md)

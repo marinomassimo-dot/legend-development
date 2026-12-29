@@ -1,0 +1,32 @@
+{
+  "id": "par-dr240",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shared240.md",
+  "line": 13,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-ac240",
+    "finding:par-rt239",
+    "finding:par-ts235"
+  ],
+  "context": "WWOX · cycle 240 · public research",
+  "endpoint": "Decision for the next comparison",
+  "finding": "The redox pair has an external paired biochemical precedent. The energy comparison still needs delivery and function.",
+  "limits": "No WWOX paired efficacy or effective brain exposure demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.62",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-17997838"
+  ],
+  "show_limits": true,
+  "source_blob": "8bb68619038fa1b034f7ebb370fa28444199af72",
+  "portfolio": "RP-082",
+  "pmid": "31145451"
+}

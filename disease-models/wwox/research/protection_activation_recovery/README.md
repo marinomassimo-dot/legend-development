@@ -329,3 +329,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 238 · Is the astrocyte signal secondary to neuronal loss?](cell238.md) · Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depletion in non-neuronal profiles.
 
 [Cycle 239 · Can another perturbation reproduce the astrocyte pump contrast?](pump239.md) · Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test.
+
+[Cycle 240 · Which signal survives joint regional testing?](shared240.md) · Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.

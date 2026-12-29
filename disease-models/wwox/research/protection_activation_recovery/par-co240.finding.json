@@ -1,0 +1,30 @@
+{
+  "id": "par-co240",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "shared240.md",
+  "line": 7,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "ATP1A2",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-cp240",
+    "finding:par-wh240",
+    "finding:par-tp238"
+  ],
+  "context": "WWOX · cycle 240 · public research",
+  "endpoint": "New association",
+  "finding": "Connexin and pump/transporter log ratios covary within regional profiles after tag and group centering.",
+  "limits": "Only 12 residual dimensions and 8/144 as extreme. Exploratory.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.62",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "8bb68619038fa1b034f7ebb370fa28444199af72",
+  "portfolio": "RP-082"
+}

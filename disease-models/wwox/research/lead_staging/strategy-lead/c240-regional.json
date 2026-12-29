@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does regional connexin organization predict residual transport capacity?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 240 · targeted results. GSE215425, PMID 36828035 and PMID 30963115.",
+ "causal_statement": "Variation in astrocyte connexin balance might alter how local load affects glutamate removal and precision.",
+ "falsifier": "Absence of the association at matched cell state and no local coupling or clearance change would weaken this route.",
+ "transfer_limit": "Exploratory tag-level contrast in one cohort. Tissue expression does not establish astrocyte coupling.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/shared240.md) · RP-082"
+ ]
+}

@@ -1468,3 +1468,9 @@ Keep neuronal specificity as the model annotation. Flag unresolved Wwox RNA depl
 [Can another perturbation reproduce the astrocyte pump contrast?](../protection_activation_recovery/pump239.md) · [Paired review](2026-12-29.61.json)
 
 Reject the mosaic as an independent astrocyte validation. Preserve the pump-versus-surface test.
+
+### Cycle 240 · 2026-12-29 07:27:51 UTC
+
+[Which signal survives joint regional testing?](../protection_activation_recovery/shared240.md) · [Paired review](2026-12-29.62.json)
+
+Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.

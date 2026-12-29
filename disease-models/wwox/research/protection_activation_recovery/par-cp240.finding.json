@@ -1,0 +1,29 @@
+{
+  "id": "par-cp240",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shared240.md",
+  "line": 5,
+  "topics": [
+    "GJA1",
+    "GSR",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:par-jc240",
+    "finding:par-co240",
+    "finding:par-tg216"
+  ],
+  "context": "WWOX · cycle 240 · public research",
+  "endpoint": "Candidate comparison",
+  "finding": "Gja1 relative to astrocyte markers separates better than the pump ratio in a selected panel.",
+  "limits": "Maximum over 13 gives 10/100. No replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.62",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "8bb68619038fa1b034f7ebb370fa28444199af72",
+  "portfolio": "RP-082"
+}
