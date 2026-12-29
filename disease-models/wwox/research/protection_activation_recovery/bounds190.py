@@ -32,8 +32,8 @@ def compute(src,out):
             r=x-U@(U.T@x)
             z=r/(r@r)
             a,b=lo[mask],hi[mask];s=y['SFA'][mask]
-            lower=z@np.where(z>0,a,b)
-            upper=z@np.where(z>0,b,a)
+            lower=z @ np.where(z>0,a,b)
+            upper=z @ np.where(z>0,b,a)
             assert lower-1e-6<=z@s<=upper+1e-6
             result.append([f,gene,len(r),*[round(v,7)for v in [np.median(a),np.median(s),np.median(b),
                            lower,z@a,z@s,z@b,upper]]])
