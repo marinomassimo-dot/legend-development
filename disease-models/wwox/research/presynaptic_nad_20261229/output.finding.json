@@ -1,0 +1,29 @@
+{
+  "id": "terminal-nad-output",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle4.md",
+  "source_blob": "f87a93f0377afd63128e2b7e751898493b719c6f",
+  "line": 26,
+  "topics": [
+    "NAD+",
+    "ATP",
+    "neurotransmission"
+  ],
+  "related": [
+    "finding:terminal-nad-release",
+    "finding:par-at176",
+    "finding:recovery93-timing"
+  ],
+  "context": "Young rat auditory preparation exposed to extracellular NAD.",
+  "endpoint": "Absolute first EPSC charge and paired-pulse ratio.",
+  "finding": "First charge fell to 76 percent while paired-pulse ratio rose from 1.2 to 1.5 in ten cells.",
+  "limits": "The ratio can increase with a smaller first response. Extracellular NAD exposure does not reproduce an intracellular pool change.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-28217084"
+  ],
+  "show_limits": true,
+  "pmid": "28217084"
+}

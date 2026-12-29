@@ -1,0 +1,29 @@
+{
+  "id": "terminal-nad-turnover",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle4.md",
+  "source_blob": "f87a93f0377afd63128e2b7e751898493b719c6f",
+  "line": 7,
+  "topics": [
+    "NAD+",
+    "NAMPT",
+    "SARM1"
+  ],
+  "related": [
+    "finding:terminal-nad-supply",
+    "finding:terminal-nad-flux",
+    "finding:recovery92-axon"
+  ],
+  "context": "Mouse sensory axons with increased NAMPT expression.",
+  "endpoint": "Fractional light NAD loss versus appearance of isotope-labeled NAD.",
+  "finding": "Basal light loss 6.65 versus 8.47 percent per hour. A separate well set shows 2.364-fold greater appearance of labeled NAD relative to ATP at similar fractional labeling.",
+  "limits": "The fractions and amounts answer different questions. Well-level sensitivity, no pairing across the two sources. ATP could itself change.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-27735788"
+  ],
+  "show_limits": true,
+  "pmid": "27735788"
+}
