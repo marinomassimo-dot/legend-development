@@ -1,0 +1,30 @@
+{
+  "id": "astro-carbon-maturation",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 34,
+  "topics": [
+    "MMAA",
+    "MPC1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astro-carbon-mutase",
+    "finding:astro-carbon-transfer",
+    "finding:astro-carbon-rival"
+  ],
+  "context": "Control developmental series and separate kainate injury model.",
+  "endpoint": "Specificity challenge",
+  "finding": "111 of 115 evaluable markers align in development. Kainate also lowers enriched Mmaa and Mpc1 RNA.",
+  "limits": "Neither control identifies cause in juvenile WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse161398-development",
+    "gse272573-development",
+    "gse237321-kainate-astrocytes"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,45 @@
+{
+  "id": "astro-carbon-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 86,
+  "topics": [
+    "Astrocytes",
+    "Glutamine",
+    "PCX",
+    "Triheptanoin"
+  ],
+  "related": [
+    "finding:astro-carbon-sampling",
+    "finding:astro-carbon-odd",
+    "finding:astro-carbon-even",
+    "finding:astro-carbon-import",
+    "finding:astro-carbon-relief",
+    "finding:astro-carbon-recovery",
+    "finding:astro-carbon-delivery",
+    "finding:astro-carbon-energy",
+    "finding:astro-carbon-alanine",
+    "finding:astro-carbon-malate",
+    "finding:astro-carbon-release",
+    "finding:astro-carbon-circuit",
+    "finding:pcx-reserve-decision",
+    "finding:nadc3-decision",
+    "compound:triheptanoin",
+    "compound:l_glutamine"
+  ],
+  "context": "Proposed WWOX comparison after matched repeated activity.",
+  "endpoint": "Is extra carbon limiting?",
+  "finding": "Compare heptanoate with octanoate and background at verified entry. Require net new glutamine release, restored reserves and late inhibitory output without extra excitation.",
+  "limits": "No functional WWOX comparison. Alternative fuels may serve both transmitter systems.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "gse158684-syn1-p17-hippocampus",
+    "pmid23072752",
+    "pmc8414667"
+  ],
+  "show_limits": true
+}

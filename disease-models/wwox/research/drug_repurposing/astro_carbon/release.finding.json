@@ -1,0 +1,33 @@
+{
+  "id": "astro-carbon-release",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 56,
+  "topics": [
+    "GLUL",
+    "SLC38A3",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:astro-carbon-barrier",
+    "finding:astro-carbon-decision",
+    "finding:astro-carbon-mismatch",
+    "finding:astro-carbon-circuit",
+    "finding:pcx-reserve-handoff",
+    "compound:l_glutamine"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype.",
+  "endpoint": "Glutamine output",
+  "finding": "The sign of Slc38a3 is unstable after depth controls. Sodium may support glutamine release while constraining glutamate uptake.",
+  "limits": "External transport data. Glial net flux unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "pmid28272791",
+    "doi-10-1371-journal-pone-0098469"
+  ],
+  "show_limits": true
+}

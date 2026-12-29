@@ -1,0 +1,31 @@
+{
+  "id": "astro-carbon-gaba",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 60,
+  "topics": [
+    "SLC6A11",
+    "ABAT",
+    "ALDH5A1"
+  ],
+  "related": [
+    "finding:astro-carbon-circuit",
+    "finding:astro-carbon-exhaustion",
+    "finding:astro-carbon-release"
+  ],
+  "context": "P17 neuronal Wwox deletion, one hippocampal nuclear pool per genotype. Regional tissue and week-15 organoids.",
+  "endpoint": "GABA utilization",
+  "finding": "Lower coding estimates for three genes in tissue are not consistently retained within selected astrocytes or organoids.",
+  "limits": "Compartment and neuronal contribution unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "gse237321-kainate-astrocytes"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "astro-carbon-rival",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 70,
+  "topics": [
+    "SLC25A4",
+    "ATP1A2",
+    "Maturation"
+  ],
+  "related": [
+    "finding:astro-carbon-mismatch",
+    "finding:astro-carbon-maturation",
+    "finding:astro-carbon-barrier",
+    "finding:astro-carbon-transfer"
+  ],
+  "context": "External development and injury, WWOX organoids.",
+  "endpoint": "Shared reactivity",
+  "finding": "Slc25a4 relative to Atp1a2 more than doubles after kainate in enriched material. In week-15 WWOX organoids the contrast is 0.50.",
+  "limits": "Tissue composition and developmental stage differ.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse237321-kainate-astrocytes",
+    "gse161398-development",
+    "gse272573-development",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}

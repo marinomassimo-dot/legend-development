@@ -1,0 +1,31 @@
+{
+  "id": "astro-carbon-import",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 82,
+  "topics": [
+    "Glutamine",
+    "Astrocytes",
+    "Anaplerosis"
+  ],
+  "related": [
+    "finding:astro-carbon-release",
+    "finding:astro-carbon-circuit",
+    "finding:astro-carbon-recovery",
+    "finding:astro-carbon-decision",
+    "compound:l_glutamine"
+  ],
+  "context": "Conditional glial carbon balance, no fitted WWOX rates. Non-neural isotope tracing is a rival.",
+  "endpoint": "Re-entry versus net export",
+  "finding": "C8 under low PC meets the gross output with re-entry in 1984 settings but meets the full net target in none. Partial net output is possible.",
+  "limits": "Re-entry capacity imposed. No evidence that this happens in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "pmc12020922"
+  ],
+  "show_limits": true
+}

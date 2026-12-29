@@ -1,0 +1,30 @@
+{
+  "id": "astro-carbon-energy",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 80,
+  "topics": [
+    "ATP",
+    "SLC25A4",
+    "PCX"
+  ],
+  "related": [
+    "finding:astro-carbon-transport",
+    "finding:astro-carbon-mismatch",
+    "finding:astro-carbon-recovery",
+    "finding:astro-carbon-decision",
+    "finding:pcx-reserve-workload"
+  ],
+  "context": "Conditional glial carbon balance, no fitted WWOX rates.",
+  "endpoint": "Compartmental ATP balance",
+  "finding": "Reducing net matrix ATP delivery from 7 to 6 model units removes all 1536 remaining C7 successes under low PC.",
+  "limits": "Work and ATP allocation are imposed. No WWOX transport or concentration estimate.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1"
+  ],
+  "show_limits": true
+}

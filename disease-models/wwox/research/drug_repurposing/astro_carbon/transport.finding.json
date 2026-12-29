@@ -1,0 +1,29 @@
+{
+  "id": "astro-carbon-transport",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "c8b3cc82d8a4bc4dc3396a37858265da938d7aa7",
+  "line": 66,
+  "topics": [
+    "SLC25A4",
+    "ATP",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:astro-carbon-mismatch",
+    "finding:astro-carbon-energy",
+    "finding:astro-carbon-release"
+  ],
+  "context": "Mouse culture and acute rat slices outside WWOX.",
+  "endpoint": "ATP sources for transport",
+  "finding": "Ant1 loss lowered glutamate uptake by about 70% in culture. Acute disruption of either source alone spared uptake in slices.",
+  "limits": "Different time scales and preparations. Neither establishes WWOX dependence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc2821056",
+    "pmc3259858"
+  ],
+  "show_limits": true
+}

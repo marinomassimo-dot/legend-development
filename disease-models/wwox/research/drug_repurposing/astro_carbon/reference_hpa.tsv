@@ -1,0 +1,945 @@
+gene	cluster	nCPM
+Pdk4	astrocytes	164.3
+Pdk4	ca1-3 excitatory	0.8
+Pdk4	cge derived interneurons	1.4
+Pdk4	choroid plexus epithelial cells	315.2
+Pdk4	dentate gyrus excitatory	0.4
+Pdk4	oligodendrocytes	64.7
+Pdk4	pericytes	30.7
+Pdk4	vascular endothelial cells	80.5
+Slc25a13	astrocytes	154.8
+Slc25a13	ca1-3 excitatory	26.4
+Slc25a13	cge derived interneurons	62.5
+Slc25a13	choroid plexus epithelial cells	351.0
+Slc25a13	dentate gyrus excitatory	32.3
+Slc25a13	oligodendrocytes	715.0
+Slc25a13	pericytes	152.2
+Slc25a13	vascular endothelial cells	115.5
+Acsm3	astrocytes	8.8
+Acsm3	ca1-3 excitatory	14.2
+Acsm3	cge derived interneurons	14.5
+Acsm3	choroid plexus epithelial cells	10.6
+Acsm3	dentate gyrus excitatory	20.6
+Acsm3	oligodendrocytes	21.1
+Acsm3	pericytes	9.3
+Acsm3	vascular endothelial cells	11.7
+Pdk2	astrocytes	23.7
+Pdk2	ca1-3 excitatory	28.1
+Pdk2	cge derived interneurons	26.0
+Pdk2	choroid plexus epithelial cells	17.0
+Pdk2	dentate gyrus excitatory	33.6
+Pdk2	oligodendrocytes	17.0
+Pdk2	pericytes	27.7
+Pdk2	vascular endothelial cells	13.0
+Slc13a2	astrocytes	0.1
+Slc13a2	ca1-3 excitatory	0.1
+Slc13a2	cge derived interneurons	0.1
+Slc13a2	choroid plexus epithelial cells	0.2
+Slc13a2	dentate gyrus excitatory	0.2
+Slc13a2	oligodendrocytes	0.1
+Slc13a2	pericytes	0.1
+Slc13a2	vascular endothelial cells	0.0
+Slc6a13	astrocytes	4.6
+Slc6a13	ca1-3 excitatory	9.7
+Slc6a13	cge derived interneurons	1.3
+Slc6a13	choroid plexus epithelial cells	7.4
+Slc6a13	dentate gyrus excitatory	3.7
+Slc6a13	oligodendrocytes	2.5
+Slc6a13	pericytes	671.1
+Slc6a13	vascular endothelial cells	4.1
+Mdh1	astrocytes	61.4
+Mdh1	ca1-3 excitatory	145.3
+Mdh1	cge derived interneurons	143.7
+Mdh1	choroid plexus epithelial cells	91.2
+Mdh1	dentate gyrus excitatory	123.7
+Mdh1	oligodendrocytes	73.0
+Mdh1	pericytes	85.8
+Mdh1	vascular endothelial cells	43.2
+Slc38a5	astrocytes	0.4
+Slc38a5	ca1-3 excitatory	2.6
+Slc38a5	cge derived interneurons	0.9
+Slc38a5	choroid plexus epithelial cells	0.0
+Slc38a5	dentate gyrus excitatory	0.3
+Slc38a5	oligodendrocytes	0.4
+Slc38a5	pericytes	5.2
+Slc38a5	vascular endothelial cells	326.1
+Atp1a2	astrocytes	916.2
+Atp1a2	ca1-3 excitatory	0.7
+Atp1a2	cge derived interneurons	1.5
+Atp1a2	choroid plexus epithelial cells	56.7
+Atp1a2	dentate gyrus excitatory	4.9
+Atp1a2	oligodendrocytes	4.3
+Atp1a2	pericytes	5625.5
+Atp1a2	vascular endothelial cells	36.8
+Ndufs1	astrocytes	101.0
+Ndufs1	ca1-3 excitatory	118.0
+Ndufs1	cge derived interneurons	127.8
+Ndufs1	choroid plexus epithelial cells	198.0
+Ndufs1	dentate gyrus excitatory	108.7
+Ndufs1	oligodendrocytes	102.4
+Ndufs1	pericytes	129.3
+Ndufs1	vascular endothelial cells	86.5
+Mpc1	astrocytes	106.5
+Mpc1	ca1-3 excitatory	67.0
+Mpc1	cge derived interneurons	62.7
+Mpc1	choroid plexus epithelial cells	88.3
+Mpc1	dentate gyrus excitatory	42.6
+Mpc1	oligodendrocytes	179.2
+Mpc1	pericytes	52.7
+Mpc1	vascular endothelial cells	38.8
+Cs	astrocytes	26.4
+Cs	ca1-3 excitatory	15.6
+Cs	cge derived interneurons	20.0
+Cs	choroid plexus epithelial cells	36.3
+Cs	dentate gyrus excitatory	17.5
+Cs	oligodendrocytes	17.7
+Cs	pericytes	22.1
+Cs	vascular endothelial cells	18.2
+Me1	astrocytes	166.2
+Me1	ca1-3 excitatory	119.8
+Me1	cge derived interneurons	97.1
+Me1	choroid plexus epithelial cells	65.6
+Me1	dentate gyrus excitatory	155.6
+Me1	oligodendrocytes	62.8
+Me1	pericytes	14.4
+Me1	vascular endothelial cells	49.0
+Pkm	astrocytes	175.1
+Pkm	ca1-3 excitatory	95.6
+Pkm	cge derived interneurons	152.9
+Pkm	choroid plexus epithelial cells	279.5
+Pkm	dentate gyrus excitatory	111.9
+Pkm	oligodendrocytes	43.6
+Pkm	pericytes	127.0
+Pkm	vascular endothelial cells	119.8
+Sdha	astrocytes	35.8
+Sdha	ca1-3 excitatory	30.1
+Sdha	cge derived interneurons	43.2
+Sdha	choroid plexus epithelial cells	50.1
+Sdha	dentate gyrus excitatory	40.6
+Sdha	oligodendrocytes	59.4
+Sdha	pericytes	51.5
+Sdha	vascular endothelial cells	42.7
+Acat1	astrocytes	40.6
+Acat1	ca1-3 excitatory	37.3
+Acat1	cge derived interneurons	53.2
+Acat1	choroid plexus epithelial cells	110.1
+Acat1	dentate gyrus excitatory	51.1
+Acat1	oligodendrocytes	41.6
+Acat1	pericytes	50.8
+Acat1	vascular endothelial cells	88.5
+Slc1a3	astrocytes	2156.9
+Slc1a3	ca1-3 excitatory	1.5
+Slc1a3	cge derived interneurons	5.0
+Slc1a3	choroid plexus epithelial cells	211.1
+Slc1a3	dentate gyrus excitatory	1.8
+Slc1a3	oligodendrocytes	356.7
+Slc1a3	pericytes	1253.4
+Slc1a3	vascular endothelial cells	22.8
+Me2	astrocytes	80.5
+Me2	ca1-3 excitatory	84.8
+Me2	cge derived interneurons	78.7
+Me2	choroid plexus epithelial cells	365.4
+Me2	dentate gyrus excitatory	105.1
+Me2	oligodendrocytes	59.3
+Me2	pericytes	46.3
+Me2	vascular endothelial cells	40.5
+Oxct1	astrocytes	66.2
+Oxct1	ca1-3 excitatory	138.4
+Oxct1	cge derived interneurons	135.6
+Oxct1	choroid plexus epithelial cells	53.1
+Oxct1	dentate gyrus excitatory	69.9
+Oxct1	oligodendrocytes	72.9
+Oxct1	pericytes	68.7
+Oxct1	vascular endothelial cells	55.4
+Dld	astrocytes	33.5
+Dld	ca1-3 excitatory	53.8
+Dld	cge derived interneurons	43.7
+Dld	choroid plexus epithelial cells	54.0
+Dld	dentate gyrus excitatory	39.2
+Dld	oligodendrocytes	33.8
+Dld	pericytes	49.1
+Dld	vascular endothelial cells	36.8
+Fh1	astrocytes	15.1
+Fh1	ca1-3 excitatory	19.1
+Fh1	cge derived interneurons	24.2
+Fh1	choroid plexus epithelial cells	20.8
+Fh1	dentate gyrus excitatory	41.5
+Fh1	oligodendrocytes	22.6
+Fh1	pericytes	23.5
+Fh1	vascular endothelial cells	15.3
+Phgdh	astrocytes	55.3
+Phgdh	ca1-3 excitatory	1.8
+Phgdh	cge derived interneurons	1.7
+Phgdh	choroid plexus epithelial cells	15.0
+Phgdh	dentate gyrus excitatory	4.7
+Phgdh	oligodendrocytes	61.1
+Phgdh	pericytes	6.4
+Phgdh	vascular endothelial cells	2.5
+Crat	astrocytes	10.9
+Crat	ca1-3 excitatory	9.8
+Crat	cge derived interneurons	11.1
+Crat	choroid plexus epithelial cells	10.5
+Crat	dentate gyrus excitatory	3.8
+Crat	oligodendrocytes	6.0
+Crat	pericytes	13.6
+Crat	vascular endothelial cells	6.5
+Slc25a1	astrocytes	15.0
+Slc25a1	ca1-3 excitatory	12.2
+Slc25a1	cge derived interneurons	13.3
+Slc25a1	choroid plexus epithelial cells	8.3
+Slc25a1	dentate gyrus excitatory	8.2
+Slc25a1	oligodendrocytes	18.2
+Slc25a1	pericytes	18.4
+Slc25a1	vascular endothelial cells	9.7
+Aco2	astrocytes	161.0
+Aco2	ca1-3 excitatory	63.7
+Aco2	cge derived interneurons	59.2
+Aco2	choroid plexus epithelial cells	114.2
+Aco2	dentate gyrus excitatory	80.9
+Aco2	oligodendrocytes	51.5
+Aco2	pericytes	54.3
+Aco2	vascular endothelial cells	37.7
+Slc32a1	astrocytes	0.8
+Slc32a1	ca1-3 excitatory	0.4
+Slc32a1	cge derived interneurons	50.0
+Slc32a1	choroid plexus epithelial cells	0.1
+Slc32a1	dentate gyrus excitatory	0.3
+Slc32a1	oligodendrocytes	1.1
+Slc32a1	pericytes	1.1
+Slc32a1	vascular endothelial cells	1.0
+Pgk1	astrocytes	45.6
+Pgk1	ca1-3 excitatory	35.0
+Pgk1	cge derived interneurons	55.8
+Pgk1	choroid plexus epithelial cells	63.4
+Pgk1	dentate gyrus excitatory	33.6
+Pgk1	oligodendrocytes	33.4
+Pgk1	pericytes	76.6
+Pgk1	vascular endothelial cells	92.7
+Slc7a6	astrocytes	31.4
+Slc7a6	ca1-3 excitatory	68.7
+Slc7a6	cge derived interneurons	52.1
+Slc7a6	choroid plexus epithelial cells	224.4
+Slc7a6	dentate gyrus excitatory	78.4
+Slc7a6	oligodendrocytes	16.4
+Slc7a6	pericytes	17.6
+Slc7a6	vascular endothelial cells	54.3
+Slc7a5	astrocytes	24.7
+Slc7a5	ca1-3 excitatory	16.8
+Slc7a5	cge derived interneurons	26.5
+Slc7a5	choroid plexus epithelial cells	20.1
+Slc7a5	dentate gyrus excitatory	11.2
+Slc7a5	oligodendrocytes	1.4
+Slc7a5	pericytes	13.0
+Slc7a5	vascular endothelial cells	972.3
+Slc17a7	astrocytes	3.9
+Slc17a7	ca1-3 excitatory	188.8
+Slc17a7	cge derived interneurons	3.8
+Slc17a7	choroid plexus epithelial cells	18.4
+Slc17a7	dentate gyrus excitatory	206.0
+Slc17a7	oligodendrocytes	3.9
+Slc17a7	pericytes	3.6
+Slc17a7	vascular endothelial cells	5.0
+Slc1a5	astrocytes	0.8
+Slc1a5	ca1-3 excitatory	0.2
+Slc1a5	cge derived interneurons	0.6
+Slc1a5	choroid plexus epithelial cells	0.1
+Slc1a5	dentate gyrus excitatory	0.3
+Slc1a5	oligodendrocytes	0.2
+Slc1a5	pericytes	0.1
+Slc1a5	vascular endothelial cells	0.8
+Etfb	astrocytes	20.6
+Etfb	ca1-3 excitatory	14.4
+Etfb	cge derived interneurons	9.0
+Etfb	choroid plexus epithelial cells	14.5
+Etfb	dentate gyrus excitatory	7.3
+Etfb	oligodendrocytes	43.1
+Etfb	pericytes	31.0
+Etfb	vascular endothelial cells	24.6
+Ogdh	astrocytes	101.1
+Ogdh	ca1-3 excitatory	62.2
+Ogdh	cge derived interneurons	64.1
+Ogdh	choroid plexus epithelial cells	295.5
+Ogdh	dentate gyrus excitatory	71.5
+Ogdh	oligodendrocytes	71.8
+Ogdh	pericytes	62.0
+Ogdh	vascular endothelial cells	56.9
+Slc1a1	astrocytes	11.1
+Slc1a1	ca1-3 excitatory	114.1
+Slc1a1	cge derived interneurons	119.3
+Slc1a1	choroid plexus epithelial cells	49.9
+Slc1a1	dentate gyrus excitatory	148.8
+Slc1a1	oligodendrocytes	8.1
+Slc1a1	pericytes	12.4
+Slc1a1	vascular endothelial cells	477.4
+Slc25a11	astrocytes	20.5
+Slc25a11	ca1-3 excitatory	15.0
+Slc25a11	cge derived interneurons	18.4
+Slc25a11	choroid plexus epithelial cells	13.6
+Slc25a11	dentate gyrus excitatory	9.7
+Slc25a11	oligodendrocytes	20.7
+Slc25a11	pericytes	23.1
+Slc25a11	vascular endothelial cells	18.7
+Slc1a2	astrocytes	4845.0
+Slc1a2	ca1-3 excitatory	81.5
+Slc1a2	cge derived interneurons	135.3
+Slc1a2	choroid plexus epithelial cells	354.9
+Slc1a2	dentate gyrus excitatory	383.7
+Slc1a2	oligodendrocytes	13.6
+Slc1a2	pericytes	30.0
+Slc1a2	vascular endothelial cells	23.9
+Acss3	astrocytes	267.3
+Acss3	ca1-3 excitatory	8.7
+Acss3	cge derived interneurons	5.9
+Acss3	choroid plexus epithelial cells	145.3
+Acss3	dentate gyrus excitatory	33.5
+Acss3	oligodendrocytes	2.4
+Acss3	pericytes	311.2
+Acss3	vascular endothelial cells	4.3
+Slc38a1	astrocytes	423.5
+Slc38a1	ca1-3 excitatory	114.0
+Slc38a1	cge derived interneurons	185.0
+Slc38a1	choroid plexus epithelial cells	26.1
+Slc38a1	dentate gyrus excitatory	49.2
+Slc38a1	oligodendrocytes	92.3
+Slc38a1	pericytes	24.0
+Slc38a1	vascular endothelial cells	8.9
+Ldhb	astrocytes	75.4
+Ldhb	ca1-3 excitatory	29.9
+Ldhb	cge derived interneurons	47.3
+Ldhb	choroid plexus epithelial cells	71.2
+Ldhb	dentate gyrus excitatory	25.0
+Ldhb	oligodendrocytes	39.1
+Ldhb	pericytes	67.8
+Ldhb	vascular endothelial cells	19.7
+Aldh5a1	astrocytes	26.9
+Aldh5a1	ca1-3 excitatory	34.1
+Aldh5a1	cge derived interneurons	48.4
+Aldh5a1	choroid plexus epithelial cells	16.1
+Aldh5a1	dentate gyrus excitatory	28.5
+Aldh5a1	oligodendrocytes	3.6
+Aldh5a1	pericytes	10.7
+Aldh5a1	vascular endothelial cells	12.7
+Pccb	astrocytes	42.1
+Pccb	ca1-3 excitatory	33.7
+Pccb	cge derived interneurons	55.6
+Pccb	choroid plexus epithelial cells	46.9
+Pccb	dentate gyrus excitatory	42.5
+Pccb	oligodendrocytes	124.3
+Pccb	pericytes	30.0
+Pccb	vascular endothelial cells	24.7
+Gls	astrocytes	96.3
+Gls	ca1-3 excitatory	461.2
+Gls	cge derived interneurons	317.9
+Gls	choroid plexus epithelial cells	361.5
+Gls	dentate gyrus excitatory	522.5
+Gls	oligodendrocytes	189.2
+Gls	pericytes	280.0
+Gls	vascular endothelial cells	266.7
+Slc25a12	astrocytes	154.2
+Slc25a12	ca1-3 excitatory	323.2
+Slc25a12	cge derived interneurons	438.7
+Slc25a12	choroid plexus epithelial cells	291.7
+Slc25a12	dentate gyrus excitatory	286.8
+Slc25a12	oligodendrocytes	91.8
+Slc25a12	pericytes	97.2
+Slc25a12	vascular endothelial cells	75.9
+Slc1a4	astrocytes	153.5
+Slc1a4	ca1-3 excitatory	17.1
+Slc1a4	cge derived interneurons	36.4
+Slc1a4	choroid plexus epithelial cells	23.6
+Slc1a4	dentate gyrus excitatory	22.5
+Slc1a4	oligodendrocytes	6.3
+Slc1a4	pericytes	9.1
+Slc1a4	vascular endothelial cells	7.3
+Acadm	astrocytes	59.3
+Acadm	ca1-3 excitatory	57.0
+Acadm	cge derived interneurons	59.3
+Acadm	choroid plexus epithelial cells	87.8
+Acadm	dentate gyrus excitatory	86.1
+Acadm	oligodendrocytes	58.1
+Acadm	pericytes	59.6
+Acadm	vascular endothelial cells	58.3
+Slc16a7	astrocytes	11.5
+Slc16a7	ca1-3 excitatory	147.3
+Slc16a7	cge derived interneurons	121.9
+Slc16a7	choroid plexus epithelial cells	78.3
+Slc16a7	dentate gyrus excitatory	312.8
+Slc16a7	oligodendrocytes	104.2
+Slc16a7	pericytes	26.4
+Slc16a7	vascular endothelial cells	19.7
+Abcd4	astrocytes	49.8
+Abcd4	ca1-3 excitatory	8.5
+Abcd4	cge derived interneurons	35.4
+Abcd4	choroid plexus epithelial cells	26.9
+Abcd4	dentate gyrus excitatory	41.5
+Abcd4	oligodendrocytes	51.0
+Abcd4	pericytes	24.6
+Abcd4	vascular endothelial cells	37.5
+Dlst	astrocytes	31.0
+Dlst	ca1-3 excitatory	24.9
+Dlst	cge derived interneurons	31.1
+Dlst	choroid plexus epithelial cells	40.4
+Dlst	dentate gyrus excitatory	24.1
+Dlst	oligodendrocytes	33.2
+Dlst	pericytes	63.7
+Dlst	vascular endothelial cells	39.2
+Got1	astrocytes	40.7
+Got1	ca1-3 excitatory	61.1
+Got1	cge derived interneurons	71.8
+Got1	choroid plexus epithelial cells	69.0
+Got1	dentate gyrus excitatory	35.0
+Got1	oligodendrocytes	52.5
+Got1	pericytes	22.9
+Got1	vascular endothelial cells	16.7
+Acads	astrocytes	17.3
+Acads	ca1-3 excitatory	4.4
+Acads	cge derived interneurons	5.0
+Acads	choroid plexus epithelial cells	7.8
+Acads	dentate gyrus excitatory	3.8
+Acads	oligodendrocytes	6.9
+Acads	pericytes	3.8
+Acads	vascular endothelial cells	8.0
+Mcee	astrocytes	26.7
+Mcee	ca1-3 excitatory	16.5
+Mcee	cge derived interneurons	18.5
+Mcee	choroid plexus epithelial cells	46.2
+Mcee	dentate gyrus excitatory	16.5
+Mcee	oligodendrocytes	34.5
+Mcee	pericytes	23.0
+Mcee	vascular endothelial cells	17.7
+Got2	astrocytes	17.4
+Got2	ca1-3 excitatory	50.7
+Got2	cge derived interneurons	36.8
+Got2	choroid plexus epithelial cells	103.3
+Got2	dentate gyrus excitatory	34.5
+Got2	oligodendrocytes	28.0
+Got2	pericytes	19.0
+Got2	vascular endothelial cells	19.8
+Echs1	astrocytes	21.9
+Echs1	ca1-3 excitatory	25.3
+Echs1	cge derived interneurons	20.7
+Echs1	choroid plexus epithelial cells	28.7
+Echs1	dentate gyrus excitatory	22.5
+Echs1	oligodendrocytes	31.4
+Echs1	pericytes	24.8
+Echs1	vascular endothelial cells	17.9
+Gad1	astrocytes	12.5
+Gad1	ca1-3 excitatory	1.8
+Gad1	cge derived interneurons	451.1
+Gad1	choroid plexus epithelial cells	23.7
+Gad1	dentate gyrus excitatory	89.1
+Gad1	oligodendrocytes	5.7
+Gad1	pericytes	5.8
+Gad1	vascular endothelial cells	4.8
+Slc7a10	astrocytes	68.9
+Slc7a10	ca1-3 excitatory	4.6
+Slc7a10	cge derived interneurons	0.2
+Slc7a10	choroid plexus epithelial cells	1.8
+Slc7a10	dentate gyrus excitatory	0.1
+Slc7a10	oligodendrocytes	0.4
+Slc7a10	pericytes	0.1
+Slc7a10	vascular endothelial cells	0.7
+Acss2	astrocytes	26.5
+Acss2	ca1-3 excitatory	19.6
+Acss2	cge derived interneurons	19.9
+Acss2	choroid plexus epithelial cells	38.7
+Acss2	dentate gyrus excitatory	21.4
+Acss2	oligodendrocytes	141.4
+Acss2	pericytes	29.4
+Acss2	vascular endothelial cells	35.1
+Gfap	astrocytes	1795.6
+Gfap	ca1-3 excitatory	0.9
+Gfap	cge derived interneurons	3.0
+Gfap	choroid plexus epithelial cells	57.6
+Gfap	dentate gyrus excitatory	2.4
+Gfap	oligodendrocytes	20.3
+Gfap	pericytes	30.1
+Gfap	vascular endothelial cells	47.5
+Cox4i1	astrocytes	72.2
+Cox4i1	ca1-3 excitatory	121.4
+Cox4i1	cge derived interneurons	107.3
+Cox4i1	choroid plexus epithelial cells	118.4
+Cox4i1	dentate gyrus excitatory	61.5
+Cox4i1	oligodendrocytes	130.8
+Cox4i1	pericytes	122.6
+Cox4i1	vascular endothelial cells	111.6
+Acly	astrocytes	21.9
+Acly	ca1-3 excitatory	17.8
+Acly	cge derived interneurons	25.6
+Acly	choroid plexus epithelial cells	22.0
+Acly	dentate gyrus excitatory	19.5
+Acly	oligodendrocytes	24.7
+Acly	pericytes	29.1
+Acly	vascular endothelial cells	32.9
+Pdha1	astrocytes	23.8
+Pdha1	ca1-3 excitatory	25.6
+Pdha1	cge derived interneurons	26.6
+Pdha1	choroid plexus epithelial cells	40.1
+Pdha1	dentate gyrus excitatory	20.1
+Pdha1	oligodendrocytes	17.0
+Pdha1	pericytes	27.0
+Pdha1	vascular endothelial cells	19.7
+Slc6a11	astrocytes	465.8
+Slc6a11	ca1-3 excitatory	2.5
+Slc6a11	cge derived interneurons	57.8
+Slc6a11	choroid plexus epithelial cells	8.8
+Slc6a11	dentate gyrus excitatory	6.2
+Slc6a11	oligodendrocytes	1.5
+Slc6a11	pericytes	1.6
+Slc6a11	vascular endothelial cells	2.4
+Mmachc	astrocytes	4.9
+Mmachc	ca1-3 excitatory	7.3
+Mmachc	cge derived interneurons	5.5
+Mmachc	choroid plexus epithelial cells	3.5
+Mmachc	dentate gyrus excitatory	5.7
+Mmachc	oligodendrocytes	10.0
+Mmachc	pericytes	2.0
+Mmachc	vascular endothelial cells	2.2
+Slc38a2	astrocytes	89.7
+Slc38a2	ca1-3 excitatory	35.7
+Slc38a2	cge derived interneurons	66.4
+Slc38a2	choroid plexus epithelial cells	8.7
+Slc38a2	dentate gyrus excitatory	37.9
+Slc38a2	oligodendrocytes	207.1
+Slc38a2	pericytes	332.5
+Slc38a2	vascular endothelial cells	152.5
+Ldha	astrocytes	24.3
+Ldha	ca1-3 excitatory	40.5
+Ldha	cge derived interneurons	57.1
+Ldha	choroid plexus epithelial cells	20.9
+Ldha	dentate gyrus excitatory	22.6
+Ldha	oligodendrocytes	10.6
+Ldha	pericytes	54.2
+Ldha	vascular endothelial cells	76.8
+Psat1	astrocytes	115.5
+Psat1	ca1-3 excitatory	21.6
+Psat1	cge derived interneurons	9.4
+Psat1	choroid plexus epithelial cells	35.5
+Psat1	dentate gyrus excitatory	11.2
+Psat1	oligodendrocytes	134.0
+Psat1	pericytes	3.0
+Psat1	vascular endothelial cells	3.3
+Gls2	astrocytes	0.1
+Gls2	ca1-3 excitatory	1.4
+Gls2	cge derived interneurons	0.8
+Gls2	choroid plexus epithelial cells	0.6
+Gls2	dentate gyrus excitatory	1.3
+Gls2	oligodendrocytes	0.0
+Gls2	pericytes	0.0
+Gls2	vascular endothelial cells	0.1
+Glul	astrocytes	468.5
+Glul	ca1-3 excitatory	1.5
+Glul	cge derived interneurons	29.1
+Glul	choroid plexus epithelial cells	86.0
+Glul	dentate gyrus excitatory	4.0
+Glul	oligodendrocytes	425.7
+Glul	pericytes	94.3
+Glul	vascular endothelial cells	155.3
+Sucla2	astrocytes	50.0
+Sucla2	ca1-3 excitatory	89.8
+Sucla2	cge derived interneurons	93.4
+Sucla2	choroid plexus epithelial cells	154.2
+Sucla2	dentate gyrus excitatory	84.8
+Sucla2	oligodendrocytes	87.9
+Sucla2	pericytes	79.4
+Sucla2	vascular endothelial cells	55.4
+Gad2	astrocytes	4.3
+Gad2	ca1-3 excitatory	1.6
+Gad2	cge derived interneurons	558.5
+Gad2	choroid plexus epithelial cells	4.1
+Gad2	dentate gyrus excitatory	1.4
+Gad2	oligodendrocytes	5.0
+Gad2	pericytes	4.6
+Gad2	vascular endothelial cells	4.8
+Slc5a6	astrocytes	8.8
+Slc5a6	ca1-3 excitatory	6.9
+Slc5a6	cge derived interneurons	8.5
+Slc5a6	choroid plexus epithelial cells	36.4
+Slc5a6	dentate gyrus excitatory	6.9
+Slc5a6	oligodendrocytes	5.7
+Slc5a6	pericytes	4.8
+Slc5a6	vascular endothelial cells	99.0
+Hadh	astrocytes	26.1
+Hadh	ca1-3 excitatory	23.4
+Hadh	cge derived interneurons	25.8
+Hadh	choroid plexus epithelial cells	36.3
+Hadh	dentate gyrus excitatory	24.0
+Hadh	oligodendrocytes	20.9
+Hadh	pericytes	20.2
+Hadh	vascular endothelial cells	15.5
+Mmab	astrocytes	19.3
+Mmab	ca1-3 excitatory	16.5
+Mmab	cge derived interneurons	19.1
+Mmab	choroid plexus epithelial cells	18.2
+Mmab	dentate gyrus excitatory	10.9
+Mmab	oligodendrocytes	50.2
+Mmab	pericytes	10.8
+Mmab	vascular endothelial cells	11.1
+Etfa	astrocytes	91.7
+Etfa	ca1-3 excitatory	36.5
+Etfa	cge derived interneurons	46.0
+Etfa	choroid plexus epithelial cells	93.5
+Etfa	dentate gyrus excitatory	46.0
+Etfa	oligodendrocytes	62.6
+Etfa	pericytes	81.4
+Etfa	vascular endothelial cells	92.6
+Uqcrc2	astrocytes	136.3
+Uqcrc2	ca1-3 excitatory	92.1
+Uqcrc2	cge derived interneurons	96.0
+Uqcrc2	choroid plexus epithelial cells	124.6
+Uqcrc2	dentate gyrus excitatory	101.4
+Uqcrc2	oligodendrocytes	85.7
+Uqcrc2	pericytes	109.5
+Uqcrc2	vascular endothelial cells	67.1
+Slc13a5	astrocytes	36.6
+Slc13a5	ca1-3 excitatory	0.4
+Slc13a5	cge derived interneurons	0.2
+Slc13a5	choroid plexus epithelial cells	2.2
+Slc13a5	dentate gyrus excitatory	0.2
+Slc13a5	oligodendrocytes	0.3
+Slc13a5	pericytes	9.0
+Slc13a5	vascular endothelial cells	1.2
+Slc16a3	astrocytes	7.2
+Slc16a3	ca1-3 excitatory	5.0
+Slc16a3	cge derived interneurons	4.1
+Slc16a3	choroid plexus epithelial cells	7.2
+Slc16a3	dentate gyrus excitatory	4.9
+Slc16a3	oligodendrocytes	5.8
+Slc16a3	pericytes	4.3
+Slc16a3	vascular endothelial cells	15.6
+Mpc2	astrocytes	15.4
+Mpc2	ca1-3 excitatory	29.5
+Mpc2	cge derived interneurons	37.2
+Mpc2	choroid plexus epithelial cells	23.0
+Mpc2	dentate gyrus excitatory	39.0
+Mpc2	oligodendrocytes	32.0
+Mpc2	pericytes	22.9
+Mpc2	vascular endothelial cells	24.2
+Mut	astrocytes	32.0
+Mut	ca1-3 excitatory	18.1
+Mut	cge derived interneurons	30.0
+Mut	choroid plexus epithelial cells	30.4
+Mut	dentate gyrus excitatory	20.5
+Mut	oligodendrocytes	35.3
+Mut	pericytes	30.6
+Mut	vascular endothelial cells	20.1
+Mdh2	astrocytes	11.6
+Mdh2	ca1-3 excitatory	21.4
+Mdh2	cge derived interneurons	28.6
+Mdh2	choroid plexus epithelial cells	30.6
+Mdh2	dentate gyrus excitatory	19.3
+Mdh2	oligodendrocytes	23.6
+Mdh2	pericytes	48.5
+Mdh2	vascular endothelial cells	20.9
+Glud1	astrocytes	613.4
+Glud1	ca1-3 excitatory	65.1
+Glud1	cge derived interneurons	42.4
+Glud1	choroid plexus epithelial cells	96.4
+Glud1	dentate gyrus excitatory	67.1
+Glud1	oligodendrocytes	98.6
+Glud1	pericytes	130.5
+Glud1	vascular endothelial cells	135.9
+Slc7a11	astrocytes	535.4
+Slc7a11	ca1-3 excitatory	20.6
+Slc7a11	cge derived interneurons	5.2
+Slc7a11	choroid plexus epithelial cells	50.0
+Slc7a11	dentate gyrus excitatory	65.6
+Slc7a11	oligodendrocytes	12.4
+Slc7a11	pericytes	110.7
+Slc7a11	vascular endothelial cells	380.7
+Me3	astrocytes	68.1
+Me3	ca1-3 excitatory	176.6
+Me3	cge derived interneurons	187.8
+Me3	choroid plexus epithelial cells	125.1
+Me3	dentate gyrus excitatory	169.6
+Me3	oligodendrocytes	9.2
+Me3	pericytes	40.8
+Me3	vascular endothelial cells	103.1
+Mmaa	astrocytes	8.6
+Mmaa	ca1-3 excitatory	10.9
+Mmaa	cge derived interneurons	7.9
+Mmaa	choroid plexus epithelial cells	5.5
+Mmaa	dentate gyrus excitatory	7.5
+Mmaa	oligodendrocytes	9.0
+Mmaa	pericytes	7.6
+Mmaa	vascular endothelial cells	10.1
+Acss1	astrocytes	321.8
+Acss1	ca1-3 excitatory	0.4
+Acss1	cge derived interneurons	5.4
+Acss1	choroid plexus epithelial cells	211.4
+Acss1	dentate gyrus excitatory	0.4
+Acss1	oligodendrocytes	44.0
+Acss1	pericytes	29.0
+Acss1	vascular endothelial cells	19.3
+Slc16a1	astrocytes	18.1
+Slc16a1	ca1-3 excitatory	18.5
+Slc16a1	cge derived interneurons	16.8
+Slc16a1	choroid plexus epithelial cells	50.9
+Slc16a1	dentate gyrus excitatory	17.8
+Slc16a1	oligodendrocytes	44.2
+Slc16a1	pericytes	10.3
+Slc16a1	vascular endothelial cells	161.1
+Hk1	astrocytes	70.1
+Hk1	ca1-3 excitatory	87.6
+Hk1	cge derived interneurons	83.2
+Hk1	choroid plexus epithelial cells	167.9
+Hk1	dentate gyrus excitatory	102.7
+Hk1	oligodendrocytes	4.2
+Hk1	pericytes	82.8
+Hk1	vascular endothelial cells	62.7
+Slc6a1	astrocytes	336.9
+Slc6a1	ca1-3 excitatory	4.8
+Slc6a1	cge derived interneurons	677.4
+Slc6a1	choroid plexus epithelial cells	15.5
+Slc6a1	dentate gyrus excitatory	5.1
+Slc6a1	oligodendrocytes	178.6
+Slc6a1	pericytes	2338.2
+Slc6a1	vascular endothelial cells	17.9
+Slc13a3	astrocytes	121.7
+Slc13a3	ca1-3 excitatory	186.5
+Slc13a3	cge derived interneurons	73.0
+Slc13a3	choroid plexus epithelial cells	39.7
+Slc13a3	dentate gyrus excitatory	72.4
+Slc13a3	oligodendrocytes	281.1
+Slc13a3	pericytes	11.5
+Slc13a3	vascular endothelial cells	11.5
+Hlcs	astrocytes	124.4
+Hlcs	ca1-3 excitatory	256.0
+Hlcs	cge derived interneurons	177.6
+Hlcs	choroid plexus epithelial cells	214.5
+Hlcs	dentate gyrus excitatory	350.3
+Hlcs	oligodendrocytes	141.6
+Hlcs	pericytes	99.3
+Hlcs	vascular endothelial cells	189.4
+Bdh1	astrocytes	53.1
+Bdh1	ca1-3 excitatory	71.5
+Bdh1	cge derived interneurons	78.4
+Bdh1	choroid plexus epithelial cells	93.6
+Bdh1	dentate gyrus excitatory	88.5
+Bdh1	oligodendrocytes	24.0
+Bdh1	pericytes	6.8
+Bdh1	vascular endothelial cells	4.3
+Adora1	astrocytes	38.4
+Adora1	ca1-3 excitatory	30.0
+Adora1	cge derived interneurons	5.7
+Adora1	choroid plexus epithelial cells	2.8
+Adora1	dentate gyrus excitatory	37.1
+Adora1	oligodendrocytes	67.4
+Adora1	pericytes	1.2
+Adora1	vascular endothelial cells	1.8
+Suclg1	astrocytes	44.1
+Suclg1	ca1-3 excitatory	61.3
+Suclg1	cge derived interneurons	52.5
+Suclg1	choroid plexus epithelial cells	79.3
+Suclg1	dentate gyrus excitatory	62.6
+Suclg1	oligodendrocytes	76.7
+Suclg1	pericytes	70.5
+Suclg1	vascular endothelial cells	43.6
+Gpt2	astrocytes	129.5
+Gpt2	ca1-3 excitatory	34.7
+Gpt2	cge derived interneurons	38.2
+Gpt2	choroid plexus epithelial cells	56.5
+Gpt2	dentate gyrus excitatory	25.9
+Gpt2	oligodendrocytes	47.6
+Gpt2	pericytes	3.0
+Gpt2	vascular endothelial cells	3.8
+Idh3a	astrocytes	38.2
+Idh3a	ca1-3 excitatory	57.7
+Idh3a	cge derived interneurons	44.5
+Idh3a	choroid plexus epithelial cells	62.3
+Idh3a	dentate gyrus excitatory	51.0
+Idh3a	oligodendrocytes	31.3
+Idh3a	pericytes	26.8
+Idh3a	vascular endothelial cells	19.8
+Acsm1	astrocytes	0.8
+Acsm1	ca1-3 excitatory	0.9
+Acsm1	cge derived interneurons	0.7
+Acsm1	choroid plexus epithelial cells	0.4
+Acsm1	dentate gyrus excitatory	1.0
+Acsm1	oligodendrocytes	2.3
+Acsm1	pericytes	0.0
+Acsm1	vascular endothelial cells	0.3
+Acsf2	astrocytes	48.8
+Acsf2	ca1-3 excitatory	0.3
+Acsf2	cge derived interneurons	0.3
+Acsf2	choroid plexus epithelial cells	12.7
+Acsf2	dentate gyrus excitatory	0.3
+Acsf2	oligodendrocytes	0.6
+Acsf2	pericytes	8.1
+Acsf2	vascular endothelial cells	10.2
+Acaa2	astrocytes	14.6
+Acaa2	ca1-3 excitatory	2.3
+Acaa2	cge derived interneurons	1.3
+Acaa2	choroid plexus epithelial cells	17.4
+Acaa2	dentate gyrus excitatory	3.1
+Acaa2	oligodendrocytes	8.5
+Acaa2	pericytes	15.6
+Acaa2	vascular endothelial cells	13.1
+Gpt	astrocytes	38.0
+Gpt	ca1-3 excitatory	1.3
+Gpt	cge derived interneurons	0.7
+Gpt	choroid plexus epithelial cells	12.7
+Gpt	dentate gyrus excitatory	2.1
+Gpt	oligodendrocytes	0.6
+Gpt	pericytes	0.5
+Gpt	vascular endothelial cells	1.8
+Srr	astrocytes	10.6
+Srr	ca1-3 excitatory	6.6
+Srr	cge derived interneurons	9.9
+Srr	choroid plexus epithelial cells	13.2
+Srr	dentate gyrus excitatory	8.3
+Srr	oligodendrocytes	17.2
+Srr	pericytes	8.3
+Srr	vascular endothelial cells	7.6
+Cd320	astrocytes	12.4
+Cd320	ca1-3 excitatory	9.4
+Cd320	cge derived interneurons	19.2
+Cd320	choroid plexus epithelial cells	14.7
+Cd320	dentate gyrus excitatory	7.6
+Cd320	oligodendrocytes	8.8
+Cd320	pericytes	11.6
+Cd320	vascular endothelial cells	325.7
+Slc3a2	astrocytes	174.5
+Slc3a2	ca1-3 excitatory	21.2
+Slc3a2	cge derived interneurons	40.2
+Slc3a2	choroid plexus epithelial cells	22.1
+Slc3a2	dentate gyrus excitatory	23.1
+Slc3a2	oligodendrocytes	19.7
+Slc3a2	pericytes	46.8
+Slc3a2	vascular endothelial cells	218.1
+Lmbrd1	astrocytes	159.1
+Lmbrd1	ca1-3 excitatory	173.8
+Lmbrd1	cge derived interneurons	197.3
+Lmbrd1	choroid plexus epithelial cells	198.0
+Lmbrd1	dentate gyrus excitatory	367.7
+Lmbrd1	oligodendrocytes	221.1
+Lmbrd1	pericytes	166.6
+Lmbrd1	vascular endothelial cells	146.6
+Mmadhc	astrocytes	13.8
+Mmadhc	ca1-3 excitatory	17.6
+Mmadhc	cge derived interneurons	28.5
+Mmadhc	choroid plexus epithelial cells	27.6
+Mmadhc	dentate gyrus excitatory	24.9
+Mmadhc	oligodendrocytes	26.5
+Mmadhc	pericytes	36.1
+Mmadhc	vascular endothelial cells	36.8
+Btd	astrocytes	125.9
+Btd	ca1-3 excitatory	69.2
+Btd	cge derived interneurons	84.9
+Btd	choroid plexus epithelial cells	54.4
+Btd	dentate gyrus excitatory	87.7
+Btd	oligodendrocytes	152.9
+Btd	pericytes	23.8
+Btd	vascular endothelial cells	59.3
+Etfdh	astrocytes	115.4
+Etfdh	ca1-3 excitatory	87.9
+Etfdh	cge derived interneurons	92.0
+Etfdh	choroid plexus epithelial cells	72.7
+Etfdh	dentate gyrus excitatory	73.2
+Etfdh	oligodendrocytes	109.1
+Etfdh	pericytes	65.7
+Etfdh	vascular endothelial cells	39.0
+Pcx	astrocytes	72.2
+Pcx	ca1-3 excitatory	30.8
+Pcx	cge derived interneurons	17.8
+Pcx	choroid plexus epithelial cells	23.0
+Pcx	dentate gyrus excitatory	24.7
+Pcx	oligodendrocytes	31.6
+Pcx	pericytes	10.4
+Pcx	vascular endothelial cells	2.6
+Tomm20	astrocytes	27.7
+Tomm20	ca1-3 excitatory	100.0
+Tomm20	cge derived interneurons	101.4
+Tomm20	choroid plexus epithelial cells	50.0
+Tomm20	dentate gyrus excitatory	98.4
+Tomm20	oligodendrocytes	85.2
+Tomm20	pericytes	54.8
+Tomm20	vascular endothelial cells	45.8
+Pcca	astrocytes	281.8
+Pcca	ca1-3 excitatory	250.5
+Pcca	cge derived interneurons	180.6
+Pcca	choroid plexus epithelial cells	649.6
+Pcca	dentate gyrus excitatory	315.0
+Pcca	oligodendrocytes	299.7
+Pcca	pericytes	526.3
+Pcca	vascular endothelial cells	638.0
+Gldc	astrocytes	38.8
+Gldc	ca1-3 excitatory	9.9
+Gldc	cge derived interneurons	13.5
+Gldc	choroid plexus epithelial cells	14.9
+Gldc	dentate gyrus excitatory	0.9
+Gldc	oligodendrocytes	1.3
+Gldc	pericytes	0.7
+Gldc	vascular endothelial cells	1.3
+Abat	astrocytes	95.5
+Abat	ca1-3 excitatory	71.8
+Abat	cge derived interneurons	139.3
+Abat	choroid plexus epithelial cells	79.7
+Abat	dentate gyrus excitatory	47.8
+Abat	oligodendrocytes	33.9
+Abat	pericytes	16.4
+Abat	vascular endothelial cells	15.1
+Slc25a10	astrocytes	3.5
+Slc25a10	ca1-3 excitatory	2.1
+Slc25a10	cge derived interneurons	2.6
+Slc25a10	choroid plexus epithelial cells	6.5
+Slc25a10	dentate gyrus excitatory	1.0
+Slc25a10	oligodendrocytes	3.0
+Slc25a10	pericytes	1.1
+Slc25a10	vascular endothelial cells	1.3
+Acsm5	astrocytes	8.1
+Acsm5	ca1-3 excitatory	0.1
+Acsm5	cge derived interneurons	0.1
+Acsm5	choroid plexus epithelial cells	1.3
+Acsm5	dentate gyrus excitatory	0.2
+Acsm5	oligodendrocytes	0.2
+Acsm5	pericytes	1.6
+Acsm5	vascular endothelial cells	0.4
+Tcn2	astrocytes	9.6
+Tcn2	ca1-3 excitatory	0.5
+Tcn2	cge derived interneurons	6.3
+Tcn2	choroid plexus epithelial cells	3.6
+Tcn2	dentate gyrus excitatory	0.2
+Tcn2	oligodendrocytes	3.5
+Tcn2	pericytes	5.4
+Tcn2	vascular endothelial cells	120.8
+Slc38a3	astrocytes	25.8
+Slc38a3	ca1-3 excitatory	0.0
+Slc38a3	cge derived interneurons	1.1
+Slc38a3	choroid plexus epithelial cells	5.0
+Slc38a3	dentate gyrus excitatory	0.0
+Slc38a3	oligodendrocytes	6.4
+Slc38a3	pericytes	17.7
+Slc38a3	vascular endothelial cells	71.5
+Acadsb	astrocytes	61.6
+Acadsb	ca1-3 excitatory	57.1
+Acadsb	cge derived interneurons	58.2
+Acadsb	choroid plexus epithelial cells	57.9
+Acadsb	dentate gyrus excitatory	56.2
+Acadsb	oligodendrocytes	66.9
+Acadsb	pericytes	37.0
+Acadsb	vascular endothelial cells	25.4
+Ogdhl	astrocytes	28.2
+Ogdhl	ca1-3 excitatory	23.1
+Ogdhl	cge derived interneurons	23.9
+Ogdhl	choroid plexus epithelial cells	82.3
+Ogdhl	dentate gyrus excitatory	30.2
+Ogdhl	oligodendrocytes	1.9
+Ogdhl	pericytes	1.4
+Ogdhl	vascular endothelial cells	2.0
+Vdac1	astrocytes	31.6
+Vdac1	ca1-3 excitatory	77.6
+Vdac1	cge derived interneurons	67.3
+Vdac1	choroid plexus epithelial cells	68.3
+Vdac1	dentate gyrus excitatory	53.0
+Vdac1	oligodendrocytes	32.8
+Vdac1	pericytes	45.3
+Vdac1	vascular endothelial cells	41.4
+Acsm4	astrocytes	0.2
+Acsm4	ca1-3 excitatory	0.8
+Acsm4	cge derived interneurons	1.9
+Acsm4	choroid plexus epithelial cells	0.1
+Acsm4	dentate gyrus excitatory	1.0
+Acsm4	oligodendrocytes	0.2
+Acsm4	pericytes	3.5
+Acsm4	vascular endothelial cells	0.1
