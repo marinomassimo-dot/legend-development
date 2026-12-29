@@ -1,0 +1,29 @@
+{
+  "id": "pump-reserve-joint",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "P1.md",
+  "source_blob": "2fd57c6bd158eb69a4e23d2354841c5869bb6427",
+  "line": 47,
+  "topics": [
+    "CKB",
+    "ATP1A2",
+    "ATP1B2",
+    "Creatine"
+  ],
+  "related": [
+    "finding:pump-reserve-subunits",
+    "finding:pump-reserve-buffer",
+    "finding:ck-glul-loading"
+  ],
+  "context": "Juvenile mouse hippocampus, neuronal deletion, one nuclear pool per group.",
+  "endpoint": "Does Ckb show new coordination with the subunits?",
+  "finding": "Apparent triple detection gain shrinks to +0.33 and -0.45 percentage points after marginal adjustment at two depths.",
+  "limits": "Same two pools across technical resampling.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

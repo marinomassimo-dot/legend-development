@@ -333,3 +333,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 240 · Which signal survives joint regional testing?](shared240.md) · Prioritize regional coupling and recruitment tests above a generic ATP1A2 deficit. Preserve both rank orders.
 
 [Cycle 241 · When would an energy gain improve glutamate handling?](recovery241.md) · Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold. [Replay](replay241.md)
+
+## Linked analysis · astrocyte pump reserve
+
+[ATP1A2, ATP1B2 and FXYD1](../drug_repurposing/pump_reserve/README.md) · Follow-up to cycle 241. Retain the joint comparison of local ATP, sodium, potassium and glutamate at matched release and evoked work. The P series has separate numbering. No delivery or functional promotion.

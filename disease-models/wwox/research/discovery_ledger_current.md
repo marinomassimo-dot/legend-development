@@ -6909,3 +6909,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Juvenile nuclear RNA, adult tissue and external Cx30 gain cannot establish Kv7 direction in WOREE.
 - [Input comparison and replay](protection_activation_recovery/recovery241.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-324 — Conditional use of extra ATP by the perisynaptic astrocyte pump pool
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · SCI_CODEX, LL4-PUMP-20261229, GSE158684 and conditional workload models in disease-models/wwox/research/drug_repurposing/pump_reserve/README.md. Appended by `discovery_lead.py`.
+- **Causal statement:** Reduced active local sodium pump reserve could leave high ATP and impaired ion clearance together, especially when reduced glutamate transport lowers the sodium load.
+- **Falsifying experiment / counter:** Normal local maximal flux and normal ion and glutamate recovery at matched release, repeated evoked output and energetic state would remove the proposed local pump bottleneck.
+- **Transfer limit to WWOX:** One hippocampal pool per group, neuronal deletion, no observed pump substitution. Transport and energetic inputs in the model are assumed.
+- [Decision and replay](drug_repurposing/pump_reserve/README.md)
+- **Not medical advice.**

@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-replacement",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P5.md",
+  "source_blob": "624bbb3189253bcb92071b4ede005dbb0e367952",
+  "line": 13,
+  "topics": [
+    "ATP1A1",
+    "ATP1A2",
+    "ATP1B2"
+  ],
+  "related": [
+    "finding:pump-reserve-alpha-one",
+    "finding:pump-reserve-rat-check",
+    "finding:pump-reserve-reversal"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "What if alpha1 restores every missing unit?",
+  "finding": "Total alpha1 would need to reach a median 1.94 times its original maximum over the sampled designs.",
+  "limits": "No RNA calibration. Active surface pools unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

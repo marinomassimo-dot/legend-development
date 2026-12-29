@@ -1,0 +1,29 @@
+{
+  "id": "pump-reserve-ceiling",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P3.md",
+  "source_blob": "a0b0bb437656cf12f2216b1e36171b7de99402f1",
+  "line": 7,
+  "topics": [
+    "ATP",
+    "ATP1A2",
+    "Sodium"
+  ],
+  "related": [
+    "finding:pump-reserve-partners",
+    "finding:pump-reserve-repeat",
+    "finding:nhe-load-budget"
+  ],
+  "context": "Clamped ions. ATP response extrapolated from rat tissue.",
+  "endpoint": "Can ATP restore the reference rate?",
+  "finding": "At 1 to 1.5 mM ATP with an assumed half-response of 1.02 mM, at least 83.2% capacity is needed for full instantaneous recovery.",
+  "limits": "Conditional bound only. RNA does not set functional capacity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229",
+    "pmid42270056"
+  ],
+  "show_limits": true
+}

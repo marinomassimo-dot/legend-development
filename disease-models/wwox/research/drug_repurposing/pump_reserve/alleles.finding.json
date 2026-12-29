@@ -1,0 +1,27 @@
+{
+  "id": "pump-reserve-alleles",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P1.md",
+  "source_blob": "2fd57c6bd158eb69a4e23d2354841c5869bb6427",
+  "line": 37,
+  "topics": [
+    "ATP1A2",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-site",
+    "finding:pump-reserve-decision"
+  ],
+  "context": "Mouse ATP1A2 alleles in cortical and hippocampal preparations.",
+  "endpoint": "Does reduced alpha2 necessarily slow clearance?",
+  "finding": "W887R cortex has slower K-associated decay. G301R hippocampal clearance differences were unresolved.",
+  "limits": "Regions, methods and alleles differ.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pmc4967947",
+    "pmid28787093"
+  ],
+  "show_limits": true
+}

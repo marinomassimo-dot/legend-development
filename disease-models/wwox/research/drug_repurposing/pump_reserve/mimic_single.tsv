@@ -1,0 +1,13 @@
+mode	deficit	cut	n	eligible	pass_both
+Na	energy	0.05	834	834	43
+Na	energy	0.1	834	834	6
+Na	energy	0.2	834	834	0
+Na	mixed	0.05	946	946	7
+Na	mixed	0.1	946	946	1
+Na	mixed	0.2	946	946	0
+K	energy	0.05	914	914	1
+K	energy	0.1	914	914	0
+K	energy	0.2	914	914	0
+K	mixed	0.05	981	981	0
+K	mixed	0.1	981	981	0
+K	mixed	0.2	981	981	0

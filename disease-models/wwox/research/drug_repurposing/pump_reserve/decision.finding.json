@@ -1,0 +1,35 @@
+{
+  "id": "pump-reserve-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "bd117e48e39b0770f6a906fc6bda6b7af10a2a65",
+  "line": 5,
+  "topics": [
+    "ATP1A2",
+    "ATP1B2",
+    "FXYD1",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:pump-reserve-subunits",
+    "finding:pump-reserve-alpha-one",
+    "finding:pump-reserve-false-saving",
+    "finding:pump-reserve-split",
+    "finding:pump-reserve-functional",
+    "finding:pump-reserve-timing",
+    "finding:nhe-load-decision"
+  ],
+  "context": "Juvenile neuronal Wwox deletion, external biology and simulated challenges.",
+  "endpoint": "Could astrocytes convert additional ATP into useful recovery?",
+  "finding": "Prioritize remaining local flux at adequate ATP and useful repeated output with equal release. High ATP can accompany less work.",
+  "limits": "No direct WWOX surface, clearance or drug-response measurements.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

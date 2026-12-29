@@ -1,0 +1,30 @@
+{
+  "id": "pump-reserve-recovery",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery.md",
+  "source_blob": "226c6380eb5ac13637f0fdde50bffb4e1ee14db4",
+  "line": 7,
+  "topics": [
+    "CKB",
+    "Creatine",
+    "ATP",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-increment",
+    "finding:pump-reserve-buffer",
+    "finding:pump-reserve-trap",
+    "finding:ck-glul-peak"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "Could store recharging compete with transport?",
+  "finding": "Suppressing modeled PCr recharging after the train reduced the extra K burden in 25 of 25 selected profiles.",
+  "limits": "Exploratory subset. Disabling storage changes demand. Functional loss remains unproven.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}

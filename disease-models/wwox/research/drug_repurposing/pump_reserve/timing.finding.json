@@ -1,0 +1,28 @@
+{
+  "id": "pump-reserve-timing",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "P7.md",
+  "source_blob": "9833cdf24eef6f8c74599f9720a06ed7bb16c970",
+  "line": 17,
+  "topics": [
+    "ATP",
+    "CKB",
+    "Potassium"
+  ],
+  "related": [
+    "finding:pump-reserve-decision",
+    "finding:pump-reserve-phases",
+    "finding:pump-reserve-functional"
+  ],
+  "context": "Illustrative one-volume model with fixed ion inputs. No fitted WWOX parameter.",
+  "endpoint": "Does faster decay capture the energetic gain?",
+  "finding": "Among 119 Na-rich refill-limited designs with a lower late K burden, 91 lack a five-point increase in fractional removal.",
+  "limits": "Not a direct measurement of repeated functional output.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "pump-kinetics-20261229"
+  ],
+  "show_limits": true
+}
