@@ -163,3 +163,7 @@ Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imp
 ### [Cycle 218 · A common transporter ratio conceals three different numerators](../protection_activation_recovery/transport218.md)
 
 Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold. Challenge the hippocampal exception, compare GAD2 with GAD1 and test the cost of sustaining inhibitory traffic. Proposed evidence qualification only.
+
+### [Cycle 219 · Is GABA reserve preferentially altered in hippocampus?](../protection_activation_recovery/regional219.md)
+
+Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve. Resolve coding identity, maturation, composition and activity-dependent demand. Proposed evidence qualification only.

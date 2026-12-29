@@ -1,0 +1,27 @@
+{
+  "id": "par-nc219",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "regional219.md",
+  "line": 5,
+  "topics": [
+    "SLC6A1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-sp219",
+    "finding:par-mc218"
+  ],
+  "context": "WWOX · cycle 219 · public research",
+  "endpoint": "Negative control",
+  "finding": "One control comparison shifts from 0.738 to 1.038 after reserving cells for the negative control.",
+  "limits": "The effective samples changed. Five thousand splits are not replicate animals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.41",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "a24fe213e7591bfa6c7a1d6fe02e3d2060905c71",
+  "portfolio": "RP-081"
+}

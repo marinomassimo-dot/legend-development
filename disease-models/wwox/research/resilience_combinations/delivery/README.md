@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 219 · 2026-12-29 05:52:55 UTC
+
+[Paired delivery review](2026-12-29.41.json) · [Evidence and decision](../../protection_activation_recovery/regional219.md)
+
+Label transfer can fail even with precursor present. No new joint-exposure case for the two glutamine comparisons.
+
 ### Cycle 218 · 2026-12-29 05:49:16 UTC
 
 [Paired delivery review](2026-12-29.40.json) · [Evidence and decision](../../protection_activation_recovery/transport218.md)

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is the cortical GAD65 shift a useful reserve or a response to demand?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 219 · targeted results. GSE158682, PMID 42039528 and PMID 20664610.",
+ "causal_statement": "A shift to GAD65 could help maintain directly synthesized terminal GABA during intense activity.",
+ "falsifier": "Loss of the shift within comparable interneurons or unchanged late release after accounting for initial recruitment would weaken this model.",
+ "transfer_limit": "Bulk and mosaic samples differ. The shift is reversed in human organoids.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/regional219.md) · RP-082"
+ ]
+}

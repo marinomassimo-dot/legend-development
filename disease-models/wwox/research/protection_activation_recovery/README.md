@@ -287,3 +287,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 217 · When one GABA transporter changes two feedback signals](feedback217.md) · Keep the GABA pair on hold. Similar forebrain shifts of GAT3 and Cx43 do not imply shared regulation. GAT1 warrants a separate test.
 
 [Cycle 218 · A common transporter ratio conceals three different numerators](transport218.md) · Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold.
+
+[Cycle 219 · Is GABA reserve preferentially altered in hippocampus?](regional219.md) · Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve.
