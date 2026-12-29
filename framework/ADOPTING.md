@@ -19,7 +19,7 @@ flowchart LR
     end
     subgraph SKILL[".claude/ — reusable, one file to retune"]
         S1["16 disease-agnostic skills"]
-        S2["5 subagents"]
+        S2["6 subagents"]
         S3["priority matrix<br/><i>axes are JSON data</i>"]
     end
     subgraph DIS["disease-models/&lt;yours&gt;/ — you write this"]

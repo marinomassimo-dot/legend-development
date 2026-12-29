@@ -20,7 +20,7 @@ In a writable run, keep the following in that same contract. Save it before disp
 |---|---|
 | Window | Scope, original UTC start and deadline, assigned lead, permitted collaborators and current mandate state |
 | Active cycle | Cycle number, four questions, step status, verified sources, pending work and the next action |
-| Handoffs | Request ID, specialist or independent reader, question, dispatch state, reply status and evidence pointer |
+| Handoffs | Request ID, specialist, delegate or independent reader, question, dispatch state, reply status and evidence pointer |
 | Close | Findings, decision changes, actual release status and a pointer to the next four questions |
 
 Include the task ID and last verified revision in the report. Keep operational addresses and private material out of Git. For read-only work, give the operator a handoff within the permitted channel. A successor needs that handoff to recover unrecorded progress.
@@ -55,15 +55,35 @@ At 20, independently compare a sample of runs (including silent ones when availa
 
 ## Hybrid collaboration
 
-Use the smallest authorized team that covers the questions. Separate the initial readings when independence matters. At each cycle close or handoff, consider [what survives the chat](.claude/skills/legend-session-takeaways/SKILL.md#what-survives-the-chat). Include the question in briefs for fresh readers without changing the requested output.
+**LEGEND Hybrid Delegation** works inside and outside timed runs. Any authorized requester can use it. If you can settle the question yourself, do so. Otherwise choose the smallest contribution that could change the decision. For routine work the actor running the task dispatches directly. These routes are alternatives.
 
-| Decision need | Route |
+| What is missing? | Who to ask |
 |---|---|
-| Prior negative results, longitudinal comparisons, changes to a specialist's assessment | Consult the established chat. Ask what changed since a dated assessment. |
-| Independent forecast, recalculation, counterexample or bounded parallel task | Give an authorized background reader a self-contained public brief. For a blind review withhold the preferred answer and prior votes. |
-| A disagreement could change the next experiment or ranking | Use both. Collect independent answers first. Resolve the difference against sources or state which measurement is missing. |
+| An independent check, calculation or alternative explanation | **Independent reader.** Give a fresh reader the question and permitted evidence. When masking matters, request a [blind review](#blind-reviewer). |
+| A specialist's method that another reader can apply | **Specialist delegate.** The requester briefs a fresh reader directly with the relevant public method. Use the [WWOX examples](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md#specialist-contacts) or the equivalent for your project. |
+| First-hand continuity, unresolved disagreement or a decision that needs the specialist's own judgment | **Persistent specialist.** Use the [verified chat](#codex-queue). Ask what changed since a dated decision. Respect a named request for the person. |
 
-For fresh Codex readers use `fork_turns="none"`. Inherit history only when entirely public and materially useful. Fresh context does not isolate a shared filesystem. Exclude private files and pass only public, de-identified material. Keep background messages inside the agent team. Count each study family once across readers.
+**Protect ongoing work.** Contact a persistent specialist when their input could change the decision or the operator requests them. Group routine follow-ups for the next natural break. A specialist receiving one during a cycle can finish the current comparison first. Flag an issue for immediate attention if it could invalidate work in progress or change a decision due before that break. Operator instructions and stops take precedence. Continue independent work while replies are pending. If a reader is unavailable, handle what you can and label the gap.
+
+**The requester owns the handoff.** Follow the existing [delegation budget](framework/protocols/delegation_budget.md). For background work use a fresh context (`fork_turns="none"` in Codex), public inputs and the relevant method at the assigned revision. Never forward a parent transcript. A delegate contributes under their own attribution, without the specialist's identity, authority or private memory. The requester reconciles the result once in the existing task, preserving dissent and counting each evidence family once. If both readings matter, collect the independent view before sharing prior judgments.
+
+### Short brief to adapt
+
+> [Request ID] · [requester] · [task or cycle if applicable]. As [reader or method delegate], address [question and comparison]. Use [permitted public inputs, revision and method path/version if relevant]. Withhold [material] until [reveal condition]. Return [requested output] to me here, with the decisive source, limitation and what would change your view. Flag consequential access gaps. Read only. Do not start agents or contact others. [Existing deadline if any.]
+
+Include the [silent closing reflection](.claude/skills/legend-session-takeaways/SKILL.md#what-survives-the-chat) for readers without it. Use it at handoff and cycle close. A consultation adds no timed run or separate feedback submission.
+
+### Blind Reviewer
+
+**Scientist peer.** The operator-designated Blind Reviewer has `ACTOR_ID=scientist-h` and the [shared Scientist contract](roles/scientist.md). The reviewer owns the scientific judgment, can dissent and has the same review rights and responsibilities as any Scientist. Blindness belongs to the assignment. Formal peer review follows the contract. A routine blind check creates no approval step.
+
+**Identity across sessions.** The initial A–C list is not a ceiling. For a new authorized Scientist, check the existing Agent Cards and historical assignments before choosing an unused suffix (after `z`, continue with `aa`, `ab`, …). Keep the ID across session changes. For an assigned peer, follow [registration and capability checks](governance/annex_i_bootstrap_deployment.md) before claiming verified access. A profile alone cannot register or wake anyone.
+
+**Blind pass.** Give the [read-only profile](.claude/agents/legend-blind-reviewer.md) and neutral brief to a fresh reader. In Codex supply the profile body directly. Only the verified peer can sign as `scientist-h`. If the peer has seen the answer, use a different authorized reader under their own credit and report the substitution. Keep the key with the requester. Define what is hidden, check filenames, links and metadata for clues, and supply only the permitted first-pass material. Capture the answer before any authorized reveal. A fresh chat still shares the filesystem. For a formal comparison use the [controlled benchmark protocol](framework/protocols/controlled_benchmark_ab.md).
+
+**Example request**
+
+> Compare A and B using only the two supplied public tables. Which comparison better separates the proposed mechanisms, or is this undecidable? Return your judgment and the decisive row before seeing the current ranking. Flag any recognition. Do not look up the study or start agents.
 
 ### Galeno v2.0
 

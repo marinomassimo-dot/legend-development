@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 AGENTS = ROOT / ".claude" / "agents"
 EXPECTED = {
     "fulltext-dossier.md": "fulltext-dossier",
+    "legend-blind-reviewer.md": "legend-blind-reviewer",
     "legend-deepdive.md": "legend-deepdive",
     "research-group-analyst.md": "research-group-analyst",
     "study-intake-triage.md": "study-intake-triage",
@@ -43,6 +44,11 @@ class AgentPipelineContractTests(unittest.TestCase):
             "Reusable agents referenced by the public pipeline are missing:\n"
             + "\n".join(missing),
         )
+
+    def test_blind_reviewer_has_read_only_tools(self) -> None:
+        profile = (AGENTS / "legend-blind-reviewer.md").read_text(encoding="utf-8")
+        tools = re.findall(r"^tools:\s*(.+)$", frontmatter(profile), re.MULTILINE)
+        self.assertEqual(["Read"], tools)
 
     def test_agent_frontmatter_and_public_paths(self) -> None:
         failures = []

@@ -30,6 +30,8 @@ The `model` and `effort` parameters are requests. Read them back after the deleg
 
 ## 2 · Concurrency
 
+Use [LEGEND Hybrid Delegation](../../LEGEND_LOOP_4.md#hybrid-collaboration) to choose between an independent reader, a method delegate and a persistent specialist.
+
 One delegate active while the main session works. A second only when the capacity that day
 justifies it, with the reason written in the task record. No recursive delegation: the brief says "do not
 start agents". A resume (`SendMessage`) or an escalation is a launch and counts against the same limit.
