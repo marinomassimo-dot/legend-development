@@ -1150,3 +1150,9 @@ The fixed four-gene contrast is uncommon. Flexible marker selection and weak evi
 [Separating kinase balance from channel state and calcium-dependent release](../protection_activation_recovery/composition186.md) · [Paired review](2026-12-29.08.json)
 
 The SST kinase pattern persists across matching choices. The channel result has exceptions. Weaken the calcium bypass rationale for lactate plus pyruvate while retaining both positions.
+
+### Cycle 187 · 2026-12-29 02:13:51 UTC
+
+[Separating late inhibition, delayed release and transmitter clearance](../protection_activation_recovery/timing187.md) · [Paired review](2026-12-29.09.json)
+
+A rare SST pattern coexists with clearer PV target RNA depletion. Total charge cannot identify restored timing. Retain the timing and interaction controls.

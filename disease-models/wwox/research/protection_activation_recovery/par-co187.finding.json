@@ -1,0 +1,29 @@
+{
+  "id": "par-co187",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "timing187.md",
+  "line": 13,
+  "topics": [
+    "KATP",
+    "CKMT1",
+    "SST"
+  ],
+  "related": [
+    "finding:par-cb187",
+    "finding:par-se185",
+    "finding:par-md187"
+  ],
+  "context": "WWOX · cycle 187 · public research",
+  "endpoint": "Calibration outcome",
+  "finding": "SST shows an unusual joint contrast, PV shows clearer Wwox RNA reduction.",
+  "limits": "Exploratory selection. No calibrated probability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.09",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b769c051f8b0b3cff39532b9e64b9e43b1227b3c",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-cb187",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "timing187.md",
+  "line": 11,
+  "topics": [
+    "SST",
+    "WWOX",
+    "PV",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-up187",
+    "finding:par-co187",
+    "finding:par-ex185"
+  ],
+  "context": "WWOX · cycle 187 · public research",
+  "endpoint": "Within-study calibration",
+  "finding": "89.87 million reassignments cover 3,733 perturbation-by-class comparisons.",
+  "limits": "Conditional sensitivity to sparse labels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.09",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b769c051f8b0b3cff39532b9e64b9e43b1227b3c",
+  "portfolio": "RP-081"
+}
