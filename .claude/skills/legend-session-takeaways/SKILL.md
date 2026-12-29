@@ -17,6 +17,8 @@ Every agent, including delegates, asks this question silently at the end of each
 
 > **If this chat disappeared tomorrow, would LEGEND still know how to do what we just learned?**
 
+When useful, ask what a fresh delegate would still need to reach a sound decision. Preserve the method without giving away the answer to a future blind review.
+
 If nothing transferable emerged, or a fresh reader can already find and use it, move on. Otherwise, consider what would change a future decision or prevent a repeated mistake. A failed approach can be just as useful as a successful one.
 
 Within scope, make the smallest useful improvement where the next agent will look. A corrected example, a link to a tested method or removing obsolete guidance may suffice. Keep the reason, evidence and limits clear. If writing is outside the brief, pass a useful gap through the existing handoff when permitted. Protect confidential material.

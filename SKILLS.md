@@ -1,6 +1,6 @@
 # Skills & agents — what this system can actually do
 
-The reasoning power of LEGEND does not live in one big prompt. It lives in **27 composable skills** and **5 reusable subagents** that call each other in a defined order, each with its own gate, its own output contract and — where it exists — its own runnable code.
+LEGEND combines **27 composable skills** with **6 reusable subagents** in the public catalogue. Choose the tools that fit the question.
 
 This page is the catalogue. It exists because a skill is only useful if you can find it.
 
@@ -105,12 +105,13 @@ The dotted arrow is the point of the whole system: a batch does not only add kno
 | [`legend-discovery-method`](.claude/skills/legend-discovery-method/SKILL.md) | An **optional** toolkit of seven reasoning primitives (enumerate the baseline, diverge, connect domains, preregister, compress an experiment, recursive reread, adversarial re-retrieval) for questions that need more than a direct lookup. Gates nothing; using one primitive alone is the normal case. | SPECIFIED |
 | [`legend-dashboard`](.claude/skills/legend-dashboard/SKILL.md) | Obsidian-friendly status and navigation notes over the Markdown workspace. | SPECIFIED |
 
-## The 5 reusable agents
+## Reusable agents
 
 Skills dispatch bounded work to subagents, each with its own tool scope. They live in [`.claude/agents/`](.claude/agents/) and are verified by [`scripts/test_agent_pipeline_contract.py`](scripts/test_agent_pipeline_contract.py) — a skill may not name an agent that does not exist.
 
 | Agent | Role |
 |---|---|
+| [`legend-blind-reviewer`](.claude/agents/legend-blind-reviewer.md) | Optional fresh judgment on a masked question. The requester keeps the key and records the first answer before revealing it. See [Hybrid Delegation](LEGEND_LOOP_4.md#hybrid-collaboration). |
 | [`study-intake-triage`](.claude/agents/study-intake-triage.md) | Bibliographic dedup/disambiguation over large lists. |
 | [`wwox-scout`](.claude/agents/wwox-scout.md) | Recency-first literature sweep across PubMed and grey literature, returning a triaged candidate list with the source of each hit. |
 | [`research-group-analyst`](.claude/agents/research-group-analyst.md) | Assesses the group behind a paper and disambiguates author identity **before** a deep dive, from public sources only. |

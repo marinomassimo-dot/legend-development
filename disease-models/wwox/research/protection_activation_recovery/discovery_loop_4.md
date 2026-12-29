@@ -10,14 +10,18 @@ Use the [shared LEGEND Loop 4 procedure](../../../../LEGEND_LOOP_4.md) for the t
 
 ## Specialist contacts
 
-These display names help locate the right conversation. Verify the live binding with the [Codex procedure](../../../../LEGEND_LOOP_4.md#codex-queue) on each handoff. Roles and permissions come from the operator and the existing contracts.
+For [Hybrid Delegation](../../../../LEGEND_LOOP_4.md#hybrid-collaboration), borrow a question below or use the named chat when continuity matters. Verify [live contacts](../../../../LEGEND_LOOP_4.md#codex-queue) before sending. A display name grants no role or permissions.
 
-| Chat | Also known as | Contribution |
+| Specialist | Alias or ID | A question a delegate can take on independently |
 |---|---|---|
-| Kepler | Keplero | Primary sources, replication, shared samples and counterexamples |
-| Lavoisier | SCI_CODEX | Causal alternatives, quantitative balances and transfer across models |
-| Galeno | LEGEND · Galeno | Exposure in the relevant compartment, delivery, feasibility and trade-offs |
-| Brunelleschi | Galileo | Harness engineering when separately requested. Keep this consultation outside the routine scientific trio. |
+| Strategy Lead | — | Which competing explanation would change the next comparison? Identify the smallest discriminating observation and a simpler alternative. |
+| Kepler | Keplero | Which primary result could overturn the claim? Locate it and check for shared samples. |
+| Lavoisier | SCI_CODEX | Does the contrast survive a different denominator, sample definition or model? Quantify what changes. |
+| Galeno | LEGEND · Galeno | Could the active form reach the relevant compartment? Use the [Galeno v2.0 brief](../../../../LEGEND_LOOP_4.md#galeno-v20) for exposure and pediatric feasibility. |
+| [Blind Reviewer](../../../../LEGEND_LOOP_4.md#blind-reviewer) | `scientist-h` | Which account fits the permitted evidence before seeing the previous verdict? Disclose any recognition. |
+| Brunelleschi | Galileo | When separately requested, can an existing tool solve the problem? Identify the smallest reproducible check. Outside the routine scientific trio. |
+
+**Example.** Kepler can ask a Strategy Lead delegate which finding would reverse a proposed comparison. For an open review, point to the dated decision in the [cycle index](README.md), including prior negatives and the reason to reopen. For a blind review, withhold that history and the paired rankings until the first answer is recorded. Attribute the proposal to the delegate. Ask Strategy Lead directly if the original reasoning is still material.
 
 ## Close the cycle
 
