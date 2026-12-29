@@ -1,0 +1,29 @@
+{
+  "id": "par-su249",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "subunit249.md",
+  "line": 13,
+  "topics": [
+    "KCNQ2",
+    "KCNQ5",
+    "Retigabine"
+  ],
+  "related": [
+    "finding:par-vi249",
+    "finding:par-ro249"
+  ],
+  "context": "WWOX · cycle 249 · public research",
+  "endpoint": "Subunit challenge",
+  "finding": "Reduced PV retigabine response after Kcnq2 loss and mixed assemblies challenge a unique Kv7.5 assignment.",
+  "limits": "A response to an opener cannot by itself assign subunit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.71",
+  "evidence_sets": [
+    "pmid-35691372",
+    "pmid-35320039"
+  ],
+  "show_limits": true,
+  "source_blob": "277085b0a3294a7d6e4e2338212fbf71923f1ae5",
+  "portfolio": "RP-082"
+}

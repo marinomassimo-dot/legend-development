@@ -347,3 +347,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 247 · Can bicarbonate move in opposite directions within one astrocyte?](local247.md) · Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.
 
 [Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](redox248.md) · Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
+
+[Cycle 249 · Cycle 249 · A larger relative increase need not identify the affected interneuron](subunit249.md) · Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.

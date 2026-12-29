@@ -6986,3 +6986,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One mouse perturbation dataset, no protein or current in deficient cells. Small guide counts.
 - [Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](protection_activation_recovery/redox248.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-331 — Does a higher relative change in Pvalb cells identify an excessive inhibitory-cell Kv7.5 brake?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 249 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Low baseline and mixed Kv7 complexes can create an apparent selective change without excess functional current.
+- **Falsifying experiment / counter:** Comparable absolute changes across interneurons challenge subtype specificity. An opposite change in VIP output could reverse the circuit prediction.
+- **Transfer limit to WWOX:** Post hoc within a single mosaic study. No verified WWOX-specific PV channel current.
+- [Cycle 249 · A larger relative increase need not identify the affected interneuron](protection_activation_recovery/subunit249.md) · RP-082
+- **Not medical advice.**

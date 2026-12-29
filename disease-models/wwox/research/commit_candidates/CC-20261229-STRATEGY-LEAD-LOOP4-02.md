@@ -29,3 +29,7 @@ Brief matched acidification alone did not reproduce severe uncoupling. A local t
 ### [Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](../protection_activation_recovery/redox248.md)
 
 In a postnatal mosaic, cortical Pvalb Kcnq5 is higher and Gpx1 lower than two control sets, with little change in Kcnq2 plus Kcnq3. Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens. One mouse perturbation dataset, no protein or current in deficient cells. Small guide counts. See DL-MECH-330.
+
+### [Cycle 249 · Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md)
+
+Pvalb Kcnq5 RNA remains higher in a mosaic mouse after matching shared animals. The apparent extra rise relative to other interneurons depends on scale. Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation. Post hoc within a single mosaic study. No verified WWOX-specific PV channel current. See DL-MECH-331.

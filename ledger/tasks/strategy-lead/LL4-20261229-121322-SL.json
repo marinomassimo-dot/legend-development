@@ -245,6 +245,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.70.json"
         }
       ]
+    },
+    "OBJ_249": {
+      "order": 249,
+      "steps": [
+        {
+          "step": "Matched animal and guide controls on Kcnq5 and Gpx1",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Synapse specificity and Baylor transfer",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Oxidative stress versus compensated gain",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Comparator that distinguishes electrode recruitment and timing",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.71.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -310,11 +340,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "delivery248 verified Galeno v2.0 e1b5ebe25 independent of rankings. Different route/age measures and SFN uptake interaction. No evidence of paired WOREE brain exposure, no clinical inference.",
       "updated": "2026-12-29T13:20:38Z"
+    },
+    "249-K5": {
+      "method": "Independent fresh scientific challenge, background reader",
+      "question": "Alternative explanation for Kv7.5 RNA plus redox sensitivity and what connects to Baylor.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:30:18Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review kv249. Goff Fig6 cortical VIP enrichment and little PV RNA, Jing Fig7D PV Kv7.2 contribution. Distinguish intrinsic firing and late inhibitory output before inferring Kv7.5. No direct WWOX subunit evidence.",
+      "updated": "2026-12-29T13:34:19Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 248",
-  "UPDATED_UTC": "2026-12-29T13:24:50Z",
-  "LAST_VERIFIED_BASE": "a7b62ea54",
+  "CURRENT_STATE": "Closed cycle 249",
+  "UPDATED_UTC": "2026-12-29T13:36:15Z",
+  "LAST_VERIFIED_BASE": "62de48b0d",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -370,5 +409,13 @@
     "decision": "Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens. No paired brain exposure advantage. Verify free SFN species with NAC and distinguish IV tracer from absorbed pyruvate.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T13:24:50Z"
+  },
+  "WAVE_249_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/subunit249.md#next-four",
+    "review": "2026-12-29.71",
+    "decision": "Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation. No pair-specific delivery change. Channel engagement and useful timed output remain separate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:36:15Z"
   }
 }

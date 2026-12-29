@@ -1522,3 +1522,9 @@ Measure local bicarbonate direction and sodium cost. Keep creatine combinations 
 [Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](../protection_activation_recovery/redox248.md) · [Paired review](2026-12-29.70.json)
 
 Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
+
+### Cycle 249 · 2026-12-29 13:36:14 UTC
+
+[Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md) · [Paired review](2026-12-29.71.json)
+
+Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
