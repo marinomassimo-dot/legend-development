@@ -1,0 +1,37 @@
+{
+  "id": "terminal-nad-capture",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle8.md",
+  "source_blob": "38bc5e31f57cfa9cae04c64d14d89bee288abda1",
+  "line": 15,
+  "topics": [
+    "NaR",
+    "SLC29A1",
+    "SLC29A2",
+    "SLC29A4",
+    "NMRK1",
+    "NMRK2",
+    "NADSYN1",
+    "NMNAT2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:terminal-nad-branch",
+    "finding:terminal-nad-nar",
+    "finding:terminal-nad-nuclear"
+  ],
+  "context": "Transport in HEK293 cells and a separate coverage check in mouse GSE158684.",
+  "endpoint": "Kinase-dependent disappearance of extracellular NaR and RNA coverage.",
+  "finding": "Carrier overexpression alone gave no clear NaR depletion. With NRK2, consumption became measurable. The four-stage panel appeared in 1 control and 0 S-KO excitatory nuclei.",
+  "limits": "Transporter localization, free NaR and metabolic capture are unmeasured in WWOX terminals. One pool per group, expected joint detection below one in both.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-33573263",
+    "pmid-26385918",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33573263"
+}

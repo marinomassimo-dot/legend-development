@@ -1,0 +1,30 @@
+{
+  "id": "terminal-nad-ratio",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle8.md",
+  "source_blob": "38bc5e31f57cfa9cae04c64d14d89bee288abda1",
+  "line": 23,
+  "topics": [
+    "NAD+",
+    "NMN",
+    "SARM1",
+    "NMNAT2"
+  ],
+  "related": [
+    "finding:terminal-nad-flux",
+    "finding:terminal-nad-turnover",
+    "finding:terminal-nad-nar"
+  ],
+  "context": "Representative recombinant SARM1 grid, 15 to 360 micromolar submatrix.",
+  "endpoint": "PC6 exchange when NAD rises two grid steps and NMN rises one.",
+  "finding": "The NMN to NAD ratio fell in 30 comparisons. Exchange rose in 29 and exceeded a 10 percent rise with and without background correction in 22.",
+  "limits": "Overlapping technical comparisons from one grid. Substrate effects can explain a faster reaction without greater enzyme activation. Hydrolysis and repeat responses remain necessary.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-43106601"
+  ],
+  "show_limits": true,
+  "pmid": "43106601"
+}

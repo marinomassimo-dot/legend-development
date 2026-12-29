@@ -1,0 +1,29 @@
+{
+  "id": "terminal-nad-detection",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle3.md",
+  "source_blob": "79247e78e342cb53947e4c221dfd57f53d7cabb4",
+  "line": 7,
+  "topics": [
+    "NMNAT2",
+    "NAMPT",
+    "WWOX",
+    "SARM1"
+  ],
+  "related": [
+    "finding:terminal-nad-fractions",
+    "finding:terminal-nad-supply"
+  ],
+  "context": "Normal hippocampal mouse proteomics. One processed study with 49 tissue runs and 35 sorted runs.",
+  "endpoint": "Match sequence count, tissue intensity and detection support.",
+  "finding": "NMNAT2 was detected in 46 of 49 tissue runs and none of 35 sorted runs. Only 19 of 175 comparable proteins were detected in any sorted run.",
+  "limits": "Coverage cannot establish distal depletion. Anatomical runs reuse biological material and the peers include non-synaptic proteins.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pxd054879"
+  ],
+  "show_limits": true,
+  "pmid": "40858553"
+}

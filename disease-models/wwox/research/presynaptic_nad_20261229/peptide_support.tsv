@@ -1,0 +1,81 @@
+scope	symbol	n_tissue_groups	tissue_peptides_max	n_syn_groups	syn_peptides_max	comparators_exact_tissue_peptides	in_syn
+region	WWOX	1	8	1	2	300	198
+region	SARM1	1	33	1	14	38	32
+region	NAMPT	1	25	1	10	57	50
+region	NMNAT1	1	2	0		830	164
+region	NMNAT2	1	2	0		830	164
+region	NMNAT3	1	4	0		463	156
+region	NADSYN1	0		0		0	0
+region	NMRK1	0		0		0	0
+region	NMRK2	0		0		0	0
+region	NAPRT	1	9	1	1	267	170
+region	QPRT	0		0		0	0
+region	NADK	1	3	0		593	154
+region	CD38	1	6	0		369	180
+region	BST1	0		0		0	0
+region	PARP1	2	22	1	1	0	0
+region	PARP2	1	1	0		1794	253
+region	PNP	1	16	1	2	135	116
+region	SIRT1	1	2	0		830	164
+region	SIRT2	1	34	0		35	29
+region	NUDT12	1	4	0		463	156
+region	FKBP8	1	9	1	7	267	170
+region	ENPP1	1	8	0		300	198
+region	NT5E	1	6	0		369	180
+region	MAP3K12	1	2	0		830	164
+region	MAP3K13	1	3	0		593	154
+region	STMN2	1	2	1	4	830	164
+region	SLC25A51	1	15	1	7	140	109
+region	CKB	1	35	1	27	39	34
+region	VAMP2	1	11	1	14	242	168
+region	SYN1	1	61	1	65	4	4
+region	SYT1	1	45	1	43	13	13
+region	SYP	1	11	1	9	242	168
+region	SNAP25	1	41	1	51	17	16
+region	DLG4	3	50	2	43	0	0
+region	HOMER1	1	36	1	32	26	23
+region	CAMK2A	2	52	2	44	0	0
+region	ALDH1L1	2	50	0		0	0
+region	AQP4	2	8	1	5	0	0
+region	MBP	2	25	1	1	0	0
+region	GFAP	1	64	0		3	3
+layer	WWOX	1	8	1	2	300	194
+layer	SARM1	1	33	1	14	38	32
+layer	NAMPT	1	25	1	10	57	48
+layer	NMNAT1	1	2	0		830	161
+layer	NMNAT2	1	2	0		830	161
+layer	NMNAT3	1	4	0		463	153
+layer	NADSYN1	0		0		0	0
+layer	NMRK1	0		0		0	0
+layer	NMRK2	0		0		0	0
+layer	NAPRT	1	9	1	1	267	163
+layer	QPRT	0		0		0	0
+layer	NADK	1	3	0		593	150
+layer	CD38	1	6	0		369	173
+layer	BST1	0		0		0	0
+layer	PARP1	2	22	1	1	0	0
+layer	PARP2	1	1	0		1794	245
+layer	PNP	1	16	1	2	135	103
+layer	SIRT1	1	2	0		830	161
+layer	SIRT2	1	34	0		35	27
+layer	NUDT12	1	4	0		463	153
+layer	FKBP8	1	9	1	7	267	163
+layer	ENPP1	1	8	0		300	194
+layer	NT5E	1	6	0		369	173
+layer	MAP3K12	1	2	0		830	161
+layer	MAP3K13	1	3	0		593	150
+layer	STMN2	1	2	1	4	830	161
+layer	SLC25A51	1	15	1	7	140	104
+layer	CKB	1	35	0		39	30
+layer	VAMP2	1	11	1	14	242	164
+layer	SYN1	1	61	1	65	4	4
+layer	SYT1	1	45	1	43	13	13
+layer	SYP	1	11	1	9	242	164
+layer	SNAP25	1	41	1	51	17	13
+layer	DLG4	3	50	1	43	0	0
+layer	HOMER1	1	36	1	32	26	21
+layer	CAMK2A	2	52	1	2	0	0
+layer	ALDH1L1	2	50	0		0	0
+layer	AQP4	2	8	1	5	0	0
+layer	MBP	2	25	0		0	0
+layer	GFAP	1	64	0		3	3

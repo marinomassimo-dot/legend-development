@@ -1,0 +1,29 @@
+{
+  "id": "terminal-nad-flux",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle1.md",
+  "source_blob": "d5579f80e689e7fd9270e63ef40297156f3b7ce1",
+  "line": 41,
+  "topics": [
+    "SARM1",
+    "NAD+",
+    "NMN",
+    "NMNAT2"
+  ],
+  "related": [
+    "finding:axon-circuit",
+    "finding:nadpath-distal"
+  ],
+  "context": "Recombinant SARM1 reporter grid in Supplement p. 13.",
+  "endpoint": "Rate at two nearly equal NMN to NAD ratios.",
+  "finding": "At ratios 0.1200 and 0.1203 the reported exchange rates were 8.46 and 16.6 RFU/s. At fixed NMN, increasing NAD raised the rate in 23 of 42 consecutive comparisons in the selected subgrid.",
+  "limits": "One representative grid. The assay depends on substrate and does not establish hydrolytic flux or neuronal toxicity.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-43106601"
+  ],
+  "show_limits": true,
+  "pmid": "43106601"
+}

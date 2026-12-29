@@ -383,3 +383,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 263 · Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](trade263.md) · Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
 
 [Cycle 264 · Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](window264.md) · Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
+
+## Linked analysis · presynaptic NAD supply and consumption
+
+[WWOX-null terminal recovery and SARM1](../presynaptic_nad_20261229/README.md) · Following cycle 241, separate new NAD production from slower consumption and reduced work. Test local loss before adding a SARM1 probe. Preserve absolute repeated release per starting population. The linked report includes the conflicting compound 55 source tables and the adverse distal NR response.

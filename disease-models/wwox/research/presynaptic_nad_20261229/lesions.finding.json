@@ -1,0 +1,34 @@
+{
+  "id": "terminal-nad-lesions",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle9.md",
+  "source_blob": "45e64d596e2f30cdb621e19183e8f4bced59c097",
+  "line": 15,
+  "topics": [
+    "PARP1",
+    "XRCC1",
+    "NAD+",
+    "SARM1",
+    "KU0058948"
+  ],
+  "related": [
+    "finding:repair-xrcc1",
+    "finding:repair-choice",
+    "finding:axon-nuclear",
+    "finding:terminal-nad-output"
+  ],
+  "context": "Neural Xrcc1 deficiency. Repeated presynaptic calcium imaging in dissociated hippocampal cultures.",
+  "endpoint": "Integrated response at retained synapses after three trains.",
+  "finding": "Graphical loss to matched control ratios were about 2.25 without and 0.83 with chronic KU 0058948. Regions below threshold were removed. Normalization of selected responses does not establish recruitment.",
+  "limits": "Three or four animals per group. No per-terminal NAD, neurotransmitter release, direct WWOX intervention or proof of normal repair.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "xrcc1-33932076",
+    "parp-28095779",
+    "pmid-34811483"
+  ],
+  "show_limits": true,
+  "pmid": "33932076"
+}

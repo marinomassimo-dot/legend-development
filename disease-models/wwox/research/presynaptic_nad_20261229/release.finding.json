@@ -1,0 +1,31 @@
+{
+  "id": "terminal-nad-release",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle1.md",
+  "source_blob": "d5579f80e689e7fd9270e63ef40297156f3b7ce1",
+  "line": 37,
+  "topics": [
+    "NAMPT",
+    "NMN",
+    "NAD+",
+    "SARM1"
+  ],
+  "related": [
+    "finding:terminal-nad-flux",
+    "finding:nadpath-distal",
+    "finding:axon-circuit"
+  ],
+  "context": "Neuromuscular junctions in a mouse projection-neuron Nampt deletion.",
+  "endpoint": "Stimulated vesicle dye uptake and release.",
+  "finding": "NMN improved group means for uptake and subsequent dye loss relative to the deletion. Fractions of the control gap recovered differed across readouts.",
+  "limits": "Different terminal subsets. No direct terminal NAD or SARM1 measurement, no WWOX contrast. A low-NMNAT2 context can invert the distal effect of a different precursor.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-31919382",
+    "nmnat2-sarm1-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "31919382"
+}

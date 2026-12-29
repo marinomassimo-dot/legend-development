@@ -1,0 +1,30 @@
+{
+  "id": "terminal-nad-stress",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle4.md",
+  "source_blob": "f87a93f0377afd63128e2b7e751898493b719c6f",
+  "line": 31,
+  "topics": [
+    "NAD+",
+    "SARM1",
+    "cADPR",
+    "NMNAT1"
+  ],
+  "related": [
+    "finding:axon-marker",
+    "finding:terminal-nad-flux",
+    "finding:terminal-nad-probe"
+  ],
+  "context": "Mouse axons under mitochondrial stress.",
+  "endpoint": "cADPR and NAD before overt loss.",
+  "finding": "A SARM1-dependent elevation of cADPR and loss of NAD were detectable without comparable degeneration.",
+  "limits": "Survival alone cannot rule out activity. Dependence requires controls, and the stressor is not WWOX loss.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "sarm1-marker-32087251"
+  ],
+  "show_limits": true,
+  "pmid": "32087251"
+}

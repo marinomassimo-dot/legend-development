@@ -1,0 +1,29 @@
+{
+  "id": "terminal-nad-nerve",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle11.md",
+  "source_blob": "6f3412264a0471670abf6c4f8e0d8b68ccaf7d65",
+  "line": 7,
+  "topics": [
+    "SARM1",
+    "NAD+",
+    "paclitaxel"
+  ],
+  "related": [
+    "finding:axon-nerve",
+    "finding:terminal-nad-timing",
+    "finding:terminal-nad-switch"
+  ],
+  "context": "Mouse peripheral neuropathy, isothiazole 10.",
+  "endpoint": "Normalized sensory action potential amplitude protection.",
+  "finding": "The recorded protection of amplitude was 44.7% at day nine and 23.1% at day fifteen. The same study saw more complete preservation of small fiber anatomy.",
+  "limits": "Age-matched standards, repeated recordings and separate genetic comparisons. No activation-free terminal recovery in WWOX has been demonstrated.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "sarm1-33964142"
+  ],
+  "show_limits": true,
+  "pmid": "33964142"
+}

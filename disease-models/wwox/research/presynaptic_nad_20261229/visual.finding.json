@@ -1,0 +1,31 @@
+{
+  "id": "terminal-nad-visual",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle6.md",
+  "source_blob": "df7607996326906eec5e77fba0dba3804ea76a81",
+  "line": 13,
+  "topics": [
+    "NAD+",
+    "ATP",
+    "NADH",
+    "nicotinamide",
+    "ADP"
+  ],
+  "related": [
+    "finding:terminal-nad-output",
+    "finding:terminal-nad-turnover",
+    "finding:axon-pair"
+  ],
+  "context": "Rat superior colliculus in ocular hypertension. Four paired codes per condition in one dataset.",
+  "endpoint": "NAM relative to untreated tissue, original normalized rows.",
+  "finding": "NAD and ATP signals increased 4.11 and 2.05 times. In two contrasts means followed original feature order rather than sorted labels. Recalculation preserves the t statistics on eight sides.",
+  "limits": "No presynaptic localization or flux. Signals remain low against treated normotensive tissue. Exact permutation on codes with 73-feature adjustment leaves both unresolved.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-33932867"
+  ],
+  "show_limits": true,
+  "pmid": "33932867"
+}

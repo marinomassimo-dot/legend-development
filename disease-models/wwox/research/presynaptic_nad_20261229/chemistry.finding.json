@@ -1,0 +1,33 @@
+{
+  "id": "terminal-nad-chemistry",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle10.md",
+  "source_blob": "6292d11fea67b6488a370e7926d86e8008bc71cf",
+  "line": 51,
+  "topics": [
+    "NAD+",
+    "NMNAT2",
+    "NAMPT",
+    "compound-55",
+    "3f",
+    "4f"
+  ],
+  "related": [
+    "finding:terminal-nad-conflict",
+    "finding:terminal-nad-switch",
+    "finding:terminal-nad-turnover"
+  ],
+  "context": "Comparison of two cortical screens and matched chemical reference.",
+  "endpoint": "NAD assay signal during NAMPT inhibition.",
+  "finding": "Number 55 is designated 1 in the later series. Retained signal under FK866 justifies distinguishing 3f from 4f but cannot show direct terminal synthesis or inhibition of cleavage.",
+  "limits": "RNA and total NAD(H) cannot validate target occupancy. Different protocols and samples. No concentration at WWOX boutons or evidence of preserved transmission.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "nmnat2-39048544",
+    "pmid-41982735"
+  ],
+  "show_limits": true,
+  "pmid": "41982735"
+}

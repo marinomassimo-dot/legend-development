@@ -1,0 +1,30 @@
+{
+  "id": "terminal-nad-types",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle2.md",
+  "source_blob": "5fca297331acc59d529ce249063c0b7368bb25d5",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "GAD2",
+    "CAMK2A",
+    "SARM1",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:terminal-nad-fractions",
+    "finding:axon-circuit"
+  ],
+  "context": "Normal mouse hippocampus, sorted synaptosomes versus mixed reference.",
+  "endpoint": "Direct excitatory versus inhibitory comparison.",
+  "finding": "Gad2-labeled synaptosomes were enriched for WWOX over P2 (log2 0.660, adjusted p 0.0218). Camk2a versus Gad2 remained unresolved (−0.431, adjusted p 0.233).",
+  "limits": "Comparing significance against a common control is insufficient for a subtype claim. No mutant or enzyme flux here.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pxd039946"
+  ],
+  "show_limits": true,
+  "pmid": "37918396"
+}

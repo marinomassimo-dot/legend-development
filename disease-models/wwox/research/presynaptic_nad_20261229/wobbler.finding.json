@@ -1,0 +1,28 @@
+{
+  "id": "terminal-nad-wobbler",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle5.md",
+  "source_blob": "2a1d4ac45ee0ddd347a0d1d93a8a0e6addfc04ce",
+  "line": 24,
+  "topics": [
+    "caffeine",
+    "NMNAT2",
+    "NAD+"
+  ],
+  "related": [
+    "finding:terminal-nad-turnover",
+    "finding:terminal-nad-output"
+  ],
+  "context": "Wobbler mutant mice, cervical cord and a separate behavioral time series.",
+  "endpoint": "Tissue NAD and NMNAT2 protein at P41, earlier motor outcome.",
+  "finding": "Caffeine preserved tissue NAD without a resolved NMNAT2 protein increase. The early grip improvement did not persist.",
+  "limits": "Four per arm for the biochemical comparison. Late behavioral floor and unmatched time windows. No evidence of terminal catalytic gain.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-40931339"
+  ],
+  "show_limits": true,
+  "pmid": "40931339"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "terminal-nad-switch",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle10.md",
+  "source_blob": "6292d11fea67b6488a370e7926d86e8008bc71cf",
+  "line": 7,
+  "topics": [
+    "NAD+",
+    "NMNAT2",
+    "NR",
+    "SARM1",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:terminal-nad-release",
+    "finding:terminal-nad-timing",
+    "finding:nadpath-distal",
+    "finding:recovery93-partial",
+    "finding:terminal-nad-organoid"
+  ],
+  "context": "Sympathetic ganglia and neurites with genetically low Nmnat2 in mice.",
+  "endpoint": "NR to vehicle graphical ratios of NAD per mg on day seven.",
+  "finding": "With Sarm1 intact, ganglionic NAD increased about 2.95-fold while neurites decreased to about 0.46. Without Sarm1, neurites increased about 1.72-fold.",
+  "limits": "Three or four measurements per dissected condition. Genetic deletion cannot establish partial inhibitor safety or a rescue in WWOX boutons.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "nmnat2-sarm1-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "39352636"
+}

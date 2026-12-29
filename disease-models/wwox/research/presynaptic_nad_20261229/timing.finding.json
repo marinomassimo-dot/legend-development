@@ -1,0 +1,33 @@
+{
+  "id": "terminal-nad-timing",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle9.md",
+  "source_blob": "45e64d596e2f30cdb621e19183e8f4bced59c097",
+  "line": 40,
+  "topics": [
+    "SARM1",
+    "NMNAT2",
+    "NAD+",
+    "APP",
+    "NB-7"
+  ],
+  "related": [
+    "finding:recovery93-transport",
+    "finding:ribose-distal",
+    "finding:terminal-nad-stress",
+    "finding:receiver-damage"
+  ],
+  "context": "Mouse cortical axons lacking NMNAT2. Same nominal start of SARM1 knockdown, different times of assessment.",
+  "endpoint": "Anterograde APP velocity relative to control reagent.",
+  "finding": "With start on day five, approximate velocity ratios were 0.97 on day eight and 2.41 on day twelve. The extent of depletion and developmental window varied.",
+  "limits": "Independent culture counts unresolved. Axonal cargo transport does not measure repeated release, SARM1 catalysis or local synthesis.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-38282024",
+    "parp-sarm1-41997149"
+  ],
+  "show_limits": true,
+  "pmid": "38282024"
+}
