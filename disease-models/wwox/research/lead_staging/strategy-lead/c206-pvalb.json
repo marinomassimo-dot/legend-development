@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does a Pvalb-specific change of the beta subunit precede a failure of inhibitory persistence?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 206 · targeted results. PMID 42039528 and GSE158684.",
+ "causal_statement": "Pccb could increase in surviving Pvalb cells, moving the RNA ratio without loss of Pcca and without improving late recruitment.",
+ "falsifier": "Comparable changes in disjoint matched classes or a sign reversal on robust normalization would undermine specificity.",
+ "transfer_limit": "A mosaic subgroup is not an enzyme assay and is not an independent early knockout replication.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/cofactor206.md) · RP-082"
+ ]
+}

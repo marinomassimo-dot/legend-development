@@ -1,0 +1,28 @@
+{
+  "id": "par-mo206",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "cofactor206.md",
+  "line": 36,
+  "topics": [
+    "CoA",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-fc206",
+    "finding:par-tr205"
+  ],
+  "context": "WWOX · cycle 206 · public research",
+  "endpoint": "Molecular identity",
+  "finding": "Extracellular CoA can be hydrolysed and rebuilt via a precursor.",
+  "limits": "The species delivered to neurons in the functional study is unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.28",
+  "evidence_sets": [
+    "pmid-26322826"
+  ],
+  "show_limits": true,
+  "source_blob": "6863e0dd9a6a093ce9fcc3275d61c402eca6f92c",
+  "portfolio": "RP-077",
+  "pmid": "26322826"
+}

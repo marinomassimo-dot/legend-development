@@ -1264,3 +1264,9 @@ Pcca relative to Pccb remains lower across annotation choices. Higher relative P
 [Test cell composition against bounded changes in tissue RNA](../protection_activation_recovery/mixture205.md) · [Paired review](2026-12-29.27.json)
 
 The fixed marker shifts do not account for the carboxylase result. Relaxing them permits the Pcca/Pccb changes. Keep the cofactor comparisons on hold.
+
+### Cycle 206 · 2026-12-29 04:51:18 UTC
+
+[Separate a cell-specific denominator change from a cofactor deficit](../protection_activation_recovery/cofactor206.md) · [Paired review](2026-12-29.28.json)
+
+The bulk ratio does not carry into all hippocampal nuclei. A smaller Pvalb ratio in later cortical mosaic cells is driven by higher Pccb. Compare directly with other inhibitory cells before assigning specificity.

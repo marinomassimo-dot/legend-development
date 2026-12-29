@@ -261,3 +261,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 204 · Separate a subunit ratio from reduced carboxylase activity](subunits204.md) · Pcca relative to Pccb remains lower across annotation choices. Higher relative Pccb accounts for much of the cortex contrast. Hold thiamine with biotin, retain the C7 qualification.
 
 [Cycle 205 · Test cell composition against bounded changes in tissue RNA](mixture205.md) · The fixed marker shifts do not account for the carboxylase result. Relaxing them permits the Pcca/Pccb changes. Keep the cofactor comparisons on hold.
+
+[Cycle 206 · Separate a cell-specific denominator change from a cofactor deficit](cofactor206.md) · The bulk ratio does not carry into all hippocampal nuclei. A smaller Pvalb ratio in later cortical mosaic cells is driven by higher Pccb. Compare directly with other inhibitory cells before assigning specificity.

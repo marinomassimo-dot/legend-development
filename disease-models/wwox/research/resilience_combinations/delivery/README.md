@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 206 · 2026-12-29 04:51:18 UTC
+
+[Paired delivery review](2026-12-29.28.json) · [Evidence and decision](../../protection_activation_recovery/cofactor206.md)
+
+Extracellular CoA can yield a transferable precursor. No evidence that this establishes intact delivery, matrix exposure or a paired functional increment.
+
 ### Cycle 205 · 2026-12-29 04:45:14 UTC
 
 [Paired delivery review](2026-12-29.27.json) · [Evidence and decision](../../protection_activation_recovery/mixture205.md)

@@ -1,0 +1,29 @@
+{
+  "id": "par-tc206",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cofactor206.md",
+  "line": 15,
+  "topics": [
+    "PANK2",
+    "PCCA",
+    "PCCB"
+  ],
+  "related": [
+    "finding:par-pn206",
+    "finding:par-md206",
+    "finding:par-pv206"
+  ],
+  "context": "WWOX · cycle 206 · public research",
+  "endpoint": "Transfer check",
+  "finding": "Later mosaic hippocampal excitatory cells do not reproduce the lower early Pank2 ratio. The Pcca/Pccb ratio varies by class.",
+  "limits": "Reference comparison depends on perturbation strength and survivor composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.28",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "6863e0dd9a6a093ce9fcc3275d61c402eca6f92c",
+  "portfolio": "RP-081"
+}
