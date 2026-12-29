@@ -275,3 +275,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 211 · Stable overall firing does not imply a repeatable response to higher activity](stability211.md) · Firing levels persist but the sign of a higher-rate change in coordination rarely persists beyond chance. Separate plasticity from metabolic recovery.
 
 [Cycle 212 · Is there a narrow temporal signal after local rate control?](precision212.md) · The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone.
+
+[Cycle 213 · A better fraction can survive a held-out electrode despite lost output](fraction213.md) · A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output.

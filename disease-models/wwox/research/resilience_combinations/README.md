@@ -1306,3 +1306,9 @@ Firing levels persist but the sign of a higher-rate change in coordination rarel
 [Is there a narrow temporal signal after local rate control?](../protection_activation_recovery/precision212.md) · [Paired review](2026-12-29.34.json)
 
 The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone.
+
+### Cycle 213 · 2026-12-29 05:24:21 UTC
+
+[A better fraction can survive a held-out electrode despite lost output](../protection_activation_recovery/fraction213.md) · [Paired review](2026-12-29.35.json)
+
+A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output.

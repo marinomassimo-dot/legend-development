@@ -1,0 +1,30 @@
+{
+  "id": "par-ix213",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "fraction213.md",
+  "line": 9,
+  "topics": [
+    "AUT00206",
+    "Firing",
+    "Synchrony"
+  ],
+  "related": [
+    "finding:par-kv212",
+    "finding:par-of213",
+    "finding:par-rc213"
+  ],
+  "context": "WWOX · cycle 213 · public research",
+  "endpoint": "Index boundary",
+  "finding": "Fixed-window jitter-corrected fraction times rate is needed to recover an absolute event rate.",
+  "limits": "AUT1 summary means cannot establish this product in paired recordings.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.35",
+  "evidence_sets": [
+    "pmid-34539351"
+  ],
+  "show_limits": true,
+  "source_blob": "e7713948bb1cea5df3bbd776c52ae9bf2f1d6bc8",
+  "portfolio": "RP-082",
+  "pmid": "34539351"
+}

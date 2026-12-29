@@ -1,0 +1,30 @@
+{
+  "id": "par-rc213",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "fraction213.md",
+  "line": 15,
+  "topics": [
+    "AUT00206",
+    "Perampanel",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-op213",
+    "finding:par-ix213",
+    "finding:par-of213"
+  ],
+  "context": "WWOX · cycle 213 · public research",
+  "endpoint": "Research choice",
+  "finding": "A high remaining temporal fraction could coexist with impaired late inhibitory charge per original command.",
+  "limits": "Absolute work and benefit over both components remain to be shown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.35",
+  "evidence_sets": [
+    "pmid-34539351",
+    "pmid-33854132"
+  ],
+  "show_limits": true,
+  "source_blob": "e7713948bb1cea5df3bbd776c52ae9bf2f1d6bc8",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-of213",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "fraction213.md",
+  "line": 5,
+  "topics": [
+    "Timing",
+    "Selection"
+  ],
+  "related": [
+    "finding:par-ch213",
+    "finding:par-ac213",
+    "finding:par-ix213"
+  ],
+  "context": "WWOX · cycle 213 · public research",
+  "endpoint": "Output and fraction",
+  "finding": "In constructed thinning, the fraction improves on a distinct channel in 35/42 while median absolute retention is 48.6%.",
+  "limits": "The absolute loss is imposed. Transfer of relative enrichment is empirical.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.35",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "e7713948bb1cea5df3bbd776c52ae9bf2f1d6bc8",
+  "portfolio": "RP-082"
+}

@@ -139,3 +139,7 @@ Firing levels persist but the sign of a higher-rate change in coordination rarel
 ### [Cycle 212 · Is there a narrow temporal signal after local rate control?](../protection_activation_recovery/precision212.md)
 
 The millisecond result depends on local rate conditioning and central-event handling. Do not select Cx36 or Kv3 support from synchrony alone. Challenge a relative improvement using absolute event counts, selective suppression and evoked endpoints. Proposed evidence qualification only.
+
+### [Cycle 213 · A better fraction can survive a held-out electrode despite lost output](../protection_activation_recovery/fraction213.md)
+
+A relative gain reached a held-out electrode in 35/42 recordings under constructed spike loss. Require absolute timely output. Separate sensory recruitment, conduction and cortical persistence in direct WWOX measurements. Proposed evidence qualification only.
