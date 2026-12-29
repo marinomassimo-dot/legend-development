@@ -1,0 +1,31 @@
+{
+  "id": "par-fe231",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mito231.md",
+  "line": 11,
+  "topics": [
+    "ABAT",
+    "Iron",
+    "mtDNA"
+  ],
+  "related": [
+    "finding:par-mc231",
+    "finding:par-cb230"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Competing roles",
+  "finding": "Structural iron-sulfur binding and a mitochondrial salvage phenotype coexist.",
+  "limits": "No causal link between the two or direct WWOX evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "pmid-14534310",
+    "pmid-25738457",
+    "pmid-26110556"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-077",
+  "pmid": "14534310"
+}

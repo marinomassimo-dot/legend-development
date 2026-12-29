@@ -311,3 +311,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 229 · A cofactor ratio can rise even when active cofactor falls](chem229.md) · Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory function.
 
 [Cycle 230 · GABA disposal is a rival to precursor failure](peer230.md) · Keep GABA disposal separate from production. An elevated pool need not improve inhibition.
+
+[Cycle 231 · A shunt ratio separates cortical classes mainly through the comparator](mito231.md) · The subclass contrast warrants localization outside Pvalb. Withhold an inference of mitochondrial rescue.

@@ -1,0 +1,30 @@
+{
+  "id": "par-fu231",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "mito231.md",
+  "line": 15,
+  "topics": [
+    "BHB",
+    "ATP",
+    "Glucose"
+  ],
+  "related": [
+    "finding:par-ti231",
+    "finding:par-en208"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Fuel test",
+  "finding": "Both serum BHB and glucose change with diet in the knockout model.",
+  "limits": "Separate measurements. No verified fuel-specific increase in evoked work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "pmid-18199435",
+    "pmid-19168117"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-077",
+  "pmid": "18199435"
+}

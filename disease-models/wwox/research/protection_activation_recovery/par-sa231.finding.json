@@ -1,0 +1,29 @@
+{
+  "id": "par-sa231",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mito231.md",
+  "line": 7,
+  "topics": [
+    "Pvalb",
+    "ABAT",
+    "ALDH5A1"
+  ],
+  "related": [
+    "finding:par-re230",
+    "finding:par-dc231",
+    "finding:par-cs207"
+  ],
+  "context": "WWOX · cycle 231 · public research",
+  "endpoint": "Same animals",
+  "finding": "The ratio of Wwox-associated fold changes exceeds one on common animals across 36 related estimates.",
+  "limits": "Post hoc screen. Repeated measures are dependent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.53",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b3177a563e6aa2dca69e45de2ce7b27c34d5e1ab",
+  "portfolio": "RP-081"
+}

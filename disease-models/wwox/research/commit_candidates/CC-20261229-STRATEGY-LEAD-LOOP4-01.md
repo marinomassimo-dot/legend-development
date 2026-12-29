@@ -211,3 +211,7 @@ Retain a WT ratio effect. Do not infer more usable PLP or useful inhibitory func
 ### [Cycle 230 · GABA disposal is a rival to precursor failure](../protection_activation_recovery/peer230.md)
 
 Keep GABA disposal separate from production. An elevated pool need not improve inhibition. Challenge mitochondrial specificity, within-animal PV differences, carbon disposal and activity-dependent failure. Proposed evidence qualification only.
+
+### [Cycle 231 · A shunt ratio separates cortical classes mainly through the comparator](../protection_activation_recovery/mito231.md)
+
+The subclass contrast warrants localization outside Pvalb. Withhold an inference of mitochondrial rescue. Challenge residual subclasses, cofactor sequestration, lysine flux direction and functional timing. Proposed evidence qualification only.
