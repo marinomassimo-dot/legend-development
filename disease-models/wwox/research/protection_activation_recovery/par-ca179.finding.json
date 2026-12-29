@@ -1,0 +1,30 @@
+{
+  "id": "par-ca179",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange179.md",
+  "line": 15,
+  "topics": [
+    "WWOX",
+    "SLC7A5",
+    "SLC38A2",
+    "SLC3A2"
+  ],
+  "related": [
+    "finding:par-dr179",
+    "finding:par-ag179",
+    "finding:par-ef179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Cell assignment",
+  "finding": "Endothelium-enriched nuclei give 0.538 for Slc7a5 and 1.221 for Slc38a2. Excitatory nuclei give 0.610 for Slc38a2.",
+  "limits": "Single pools, low counts and nuclear RNA. Endothelial transport cannot be read from tissue ratios.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could reduced neuronal serine conversion and clearance coexist?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 179 · targeted results. PMID 32661027, PMID 34038186 and GSE158684.",
+ "causal_statement": "Reduced neuronal D-serine production might coexist with slower neuronal clearance. Total tissue serine and synaptic coagonist activity could then diverge.",
+ "falsifier": "Normal local production and uptake at matched cell state would disfavor this explanation. A glycine-only effect would redirect the coagonist question.",
+ "transfer_limit": "Single pooled Wwox nuclei and separate mouse models. No local metabolite measurement.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/exchange179.md) · RP-082"
+ ]
+}

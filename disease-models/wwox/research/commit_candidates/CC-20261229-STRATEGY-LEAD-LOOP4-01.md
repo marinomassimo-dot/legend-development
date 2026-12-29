@@ -1,0 +1,9 @@
+# CC-20261229-STRATEGY-LEAD-LOOP4-01 · Functional recovery and metabolic exchange
+
+**Actor** Strategy Lead · **target_wm_version** next after WM_v8.4_2026-12-19 subject to batch inventory · **Change class** MINOR, evidence boundary only. Pending adjudication.
+
+Extend the [previous review](CC-20261228-STRATEGY-LEAD-LOOP4-01.md) through RP-082. Preserve evidence families and the distinction between mechanisms, measured function and exposure. Targeted results only. Keep the four canonical registries under batch control. No clinical claim.
+
+### [Cycle 179 · Does the transporter contrast occur in the same cells?](../protection_activation_recovery/exchange179.md)
+
+Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its experimental position. The tissue contrast reverses in most endothelial enrichments and neuronal glutamine can change NMDA recruitment. Challenge Srr under state matching and in a new family, test synthesis versus clearance and distinguish inhibitory connectivity from excitation. Proposed evidence qualification only.

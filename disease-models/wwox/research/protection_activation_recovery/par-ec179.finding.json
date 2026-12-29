@@ -1,0 +1,31 @@
+{
+  "id": "par-ec179",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "exchange179.md",
+  "line": 33,
+  "topics": [
+    "PHGDH",
+    "SRR",
+    "D-serine",
+    "Glycine"
+  ],
+  "related": [
+    "finding:par-bb179",
+    "finding:par-se179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Exposure countercheck",
+  "finding": "L-serine provision affected brain D-serine differently with and without a primary synthesis lesion. Glycine may also support NMDA responses.",
+  "limits": "Different mouse perturbations. No proof of useful recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-20966073",
+    "pmid-31548413"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-082",
+  "pmid": "20966073"
+}

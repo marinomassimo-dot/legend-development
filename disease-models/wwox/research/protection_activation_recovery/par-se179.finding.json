@@ -1,0 +1,30 @@
+{
+  "id": "par-se179",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange179.md",
+  "line": 31,
+  "topics": [
+    "WWOX",
+    "SRR",
+    "PHGDH",
+    "PSAT1"
+  ],
+  "related": [
+    "finding:par-ml179",
+    "finding:par-ec179",
+    "finding:par-ia179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Serine branch",
+  "finding": "A lower nuclear Phgdh contrasts with higher Psat1. Excitatory Srr falls to 0.508 in the two pools.",
+  "limits": "Exploratory aggregate contrasts. Independent state-specific replication and metabolites are missing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-081"
+}

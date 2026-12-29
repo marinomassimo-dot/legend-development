@@ -1,0 +1,30 @@
+{
+  "id": "par-dr179",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange179.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "SLC7A5",
+    "SLC38A2"
+  ],
+  "related": [
+    "finding:par-sh178",
+    "finding:par-ca179"
+  ],
+  "context": "WWOX · cycle 179 · public research",
+  "endpoint": "Direct ratio",
+  "finding": "Direct Slc7a5/Slc38a2 ratio is higher across P47T regions and P17 neuronal deletion but falls to 0.836 in Nestin hippocampus.",
+  "limits": "A cortical omission crosses one. Several tissues share tags.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6cacf297c40f254e797b7a01b3b5e0be0e54644d",
+  "portfolio": "RP-081"
+}

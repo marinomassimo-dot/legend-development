@@ -207,3 +207,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 177 · What reaches the interneuron?](profiles177.md) · Prioritize developmental substrate delivery and distinguish donor export from extracellular processing. Hold both combination orders.
 
 [Cycle 178 · Which substrate signal transfers to P47T?](transfer178.md) · The Slc38a5 contrast is regional. Slc38a2 falls more consistently but lacks panel-level separation. Add a serine competition check to glutamine comparisons and retain both orders.
+
+[Cycle 179 · Does the transporter contrast occur in the same cells?](exchange179.md) · Weaken the selective-inhibition rationale for glutamine plus pyruvate. Hold its experimental position. The tissue contrast reverses in most endothelial enrichments and neuronal glutamine can change NMDA recruitment.
