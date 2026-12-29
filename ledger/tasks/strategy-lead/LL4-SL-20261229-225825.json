@@ -135,6 +135,39 @@
         }
       ],
       "finished": "2026-12-29T23:40:02Z"
+    },
+    "OBJ_277": {
+      "order": 277,
+      "started": "2026-12-29T23:41:13Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/target276.md",
+      "steps": [
+        {
+          "step": "Does a previous positive input leave an afterpotential in Pvalb cells that differs from excitatory and Sst cells once actual work is matched?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/burden277.md"
+        },
+        {
+          "step": "Can the available recordings distinguish a genuine voltage recovery from a drifting baseline or a spike near the end of the command?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/burden277.md"
+        },
+        {
+          "step": "Is the apparent Slc17a6 dependence reproduced within neuronal data and distinct from other markers of cell state?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/burden277.md"
+        },
+        {
+          "step": "Which modulator or metabolic partner could restore useful recruitment if the target is common afferent drive rather than an intrinsic PV current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/burden277.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.99.json"
+        }
+      ],
+      "finished": "2026-12-29T23:50:18Z"
     }
   },
   "HANDOFFS": [
@@ -198,10 +231,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does a previous positive input leave an afterpotential in Pvalb cells that differs from excitatory and Sst cells once actual work is matched? ",
+  "NEXT_ACTION": "Can RNA improve prediction of membrane recovery in new animals once spike timing, work, cell class and recording quality are known? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-29T23:40:18Z",
-  "LAST_VERIFIED_BASE": "91f436593da02c7e89e67bf29b545ad06a86db5d",
+  "UPDATED_UTC": "2026-12-29T23:50:18Z",
+  "LAST_VERIFIED_BASE": "4b17d546c0e6c26c70bc42b4f5edb95143b1b1de",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -227,7 +260,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/target276.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/burden277.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -272,6 +305,29 @@
       "par-cov276",
       "par-th276",
       "par-pair276"
+    ]
+  },
+  "WAVE_277_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/burden277.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/burden277.md#next-four",
+    "review": "2026-12-29.99",
+    "decision": "Voltage changes cannot identify a differential recovery defect when work hardly overlaps. Separate extra drive to interneurons from extra release onto pyramidal cells. A GluN2C/D PAM remains a probe. No change in demonstrated central exposure or delivery priority for the Kv3 pair.",
+    "status": "Local on research branch",
+    "utc": "2026-12-29T23:50:18Z",
+    "reviewed_pairs": [
+      "aut00206-creatine"
+    ],
+    "graph": [
+      "par-time277",
+      "par-load277",
+      "par-drift277",
+      "par-support277",
+      "par-v2277",
+      "par-gate277",
+      "par-pam277",
+      "par-release277",
+      "par-gof277",
+      "par-pair277"
     ]
   }
 }

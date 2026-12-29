@@ -7316,3 +7316,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Bounds are conditional on paired summary definitions and apply only to the published non-Wwox sample.
 - [Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](protection_activation_recovery/target276.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-361 — Does the greater late voltage dip in Pvalb cells identify slower recovery at equal work?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 277 · RP-082.
+- **Causal statement:** A small increase above each cell’s firing threshold can impose very different workloads across families.
+- **Falsifying experiment / counter:** Match current, timing, work and membrane condition, then require a second evoked response. Separate pre- from postsynaptic target effects.
+- **Transfer limit to WWOX:** One pair meets the strict Pvalb–IT comparison at +20 pA. No estimate transferable to WWOX.
+- [Cycle 277 · Which neuron is asked to do more work?](protection_activation_recovery/burden277.md) · RP-082
+- **Not medical advice.**

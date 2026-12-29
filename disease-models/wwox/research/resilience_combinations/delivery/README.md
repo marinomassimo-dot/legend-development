@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 277 · 2026-12-29 23:50:18 UTC
+
+[Paired delivery review](2026-12-29.99.json) · [Evidence and decision](../../protection_activation_recovery/burden277.md)
+
+A GluN2C/D PAM remains a probe. No change in demonstrated central exposure or delivery priority for the Kv3 pair.
+
 ### Cycle 276 · 2026-12-29 23:40:02 UTC
 
 [Paired delivery review](2026-12-29.98.json) · [Evidence and decision](../../protection_activation_recovery/target276.md)

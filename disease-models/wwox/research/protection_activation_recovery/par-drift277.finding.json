@@ -1,0 +1,27 @@
+{
+  "id": "par-drift277",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "burden277.md",
+  "line": 19,
+  "topics": [
+    "PVALB",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-load277"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Internal control",
+  "finding": "Pvalb threshold late voltage difference falls from 0.598 to 0.134 mV in magnitude using the preceding subthreshold step as control.",
+  "limits": "Order and voltage effects remain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

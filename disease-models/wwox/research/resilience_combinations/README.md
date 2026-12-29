@@ -1690,3 +1690,9 @@ Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate co
 [Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](../protection_activation_recovery/target276.md) · [Paired review](2026-12-29.98.json)
 
 A larger paired-pulse ratio can conceal weaker absolute second excitation of interneurons. Keep AUT00206 pairs on hold until deficient drive is separated from intrinsic firing.
+
+### Cycle 277 · 2026-12-29 23:50:18 UTC
+
+[Cycle 277 · Which neuron is asked to do more work?](../protection_activation_recovery/burden277.md) · [Paired review](2026-12-29.99.json)
+
+Voltage changes cannot identify a differential recovery defect when work hardly overlaps. Separate extra drive to interneurons from extra release onto pyramidal cells.
