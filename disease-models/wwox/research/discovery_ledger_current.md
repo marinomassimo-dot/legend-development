@@ -6249,3 +6249,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Fitted bulk fractions, forced splice choices and high bath substrate concentrations do not establish a WWOX mechanism.
 - [Comparison and replay](protection_activation_recovery/subunits181.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-264 — Can one mixture predict the other receptor cassette?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 182 · targeted results. GSE77243, GSE158681, GSE158682 and PMID 31831521. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c182-split.json`.
+- **Causal statement:** A change in cell state, age or class-specific receptor use beyond a two-source mixture may explain divergent N1 and C1 signals.
+- **Falsifying experiment / counter:** If a matched reference fits both baseline and joint shifts using independently measured class weights without a within-class change, no extra splice mechanism is required.
+- **Transfer limit to WWOX:** Adult and juvenile RNA differ in region, processing and age. The joint comparison is retrospective and does not phase transcripts.
+- [Comparison and replay](protection_activation_recovery/mixture182.md) · RP-082
+- **Not medical advice.**
