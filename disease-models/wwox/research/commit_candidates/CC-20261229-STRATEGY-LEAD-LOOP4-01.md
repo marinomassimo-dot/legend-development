@@ -67,3 +67,7 @@ Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 ex
 ### [Cycle 194 · A developmental signature with a limited time window](../protection_activation_recovery/interval194.md)
 
 Increase interest in a restricted age-related component. Withhold an age estimate and retain separate inhibitory and energy tests. Challenge the signal with age-specific, cell-resolved long reads and examine the ATP2B3 and Slc25a25 comparison. Proposed evidence qualification only.
+
+### [Cycle 195 · A cell-resolved developmental reference changes the interpretation](../protection_activation_recovery/classes195.md)
+
+The strongest interpretable Nptn and Gabrg2 developmental comparison is in excitatory layers. No direct assignment to PV cells. Keep energy and GABA comparisons conditional. Audit the coding change in Slc25a25, distinguish Slc25a23, and test the sign of a compartment-specific energy prediction. Proposed evidence qualification only.

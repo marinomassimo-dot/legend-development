@@ -239,3 +239,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 193 · A cortical developmental comparison with two reversible exceptions](development193.md) · Treat Kcnc1, Gabrg2 and Nptn as a candidate maturation pattern. The two Grin1 exceptions share one influential library. Keep the Kv3 pairs and triple on hold.
 
 [Cycle 194 · A developmental signature with a limited time window](interval194.md) · Increase interest in a restricted age-related component. Withhold an age estimate and retain separate inhibitory and energy tests.
+
+[Cycle 195 · A cell-resolved developmental reference changes the interpretation](classes195.md) · The strongest interpretable Nptn and Gabrg2 developmental comparison is in excitatory layers. No direct assignment to PV cells. Keep energy and GABA comparisons conditional.
