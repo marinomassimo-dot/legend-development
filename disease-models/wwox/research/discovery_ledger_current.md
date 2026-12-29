@@ -6282,3 +6282,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Target engagement uncertain in SST. The channels and enzymes are RNA observations and reference physiology is external.
 - [Comparison and replay](protection_activation_recovery/partners184.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-267 — Is kinase localization more informative than bulk reserve?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 185 · targeted results. PMID 42039528, PMID 20445106 and PMID 11729098. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c185-local.json`.
+- **Causal statement:** Mitochondrial proximity might condition whether local ATP-sensitive channels respond to phosphocreatine during repeated inhibitory activity.
+- **Falsifying experiment / counter:** Comparable channel behavior and late charge at matched calcium and demand across terminal occupancy despite verified changes of local CK flux would weaken the proposal.
+- **Transfer limit to WWOX:** The joint RNA contrast was selected after inspection. Retinal localization and cardiac KATP evidence do not demonstrate cortical coupling.
+- [Comparison and replay](protection_activation_recovery/selection185.md) · RP-082
+- **Not medical advice.**
