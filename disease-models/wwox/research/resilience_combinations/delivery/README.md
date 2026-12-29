@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 208 · 2026-12-29 05:05:08 UTC
+
+[Paired delivery review](2026-12-29.30.json) · [Evidence and decision](../../protection_activation_recovery/pool208.md)
+
+α-KG is an organoid comparator with unresolved neuronal delivery. No pair promoted.
+
 ### Cycle 207 · 2026-12-29 05:00:56 UTC
 
 [Paired delivery review](2026-12-29.29.json) · [Evidence and decision](../../protection_activation_recovery/specificity207.md)

@@ -1,0 +1,28 @@
+{
+  "id": "par-en208",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pool208.md",
+  "line": 16,
+  "topics": [
+    "PCCB",
+    "ATP",
+    "Succinyl-CoA"
+  ],
+  "related": [
+    "finding:par-rg208",
+    "finding:par-pr207"
+  ],
+  "context": "WWOX · cycle 208 · public research",
+  "endpoint": "Energy",
+  "finding": "Lower ATP and succinyl-CoA coexist with a higher oxidant signal in U2F.",
+  "limits": "No evidence for a joint response of these measures to added substrate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.30",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "5a63d71fee49b1b09c73c9fa362a520ef96e4602",
+  "portfolio": "RP-077"
+}

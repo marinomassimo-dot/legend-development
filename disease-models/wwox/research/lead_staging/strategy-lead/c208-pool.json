@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does a rise in GABA predict sustained inhibitory output beyond a parallel rise in controls?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 208 · targeted results. PMID 37620341 and PMID 34634460.",
+ "causal_statement": "A precursor could enlarge the detectable GABA pool in both groups without specifically restoring late inhibition.",
+ "falsifier": "A selective improvement versus treated controls in late inhibitory charge at matched recruitment and timing would challenge a pool-only effect.",
+ "transfer_limit": "PCCB knockdown organoids have no WWOX-specific functional rescue measurement.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/pool208.md) · RP-082"
+ ]
+}

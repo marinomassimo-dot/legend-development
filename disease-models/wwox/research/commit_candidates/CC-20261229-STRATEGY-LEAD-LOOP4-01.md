@@ -119,3 +119,7 @@ The bulk ratio does not carry into all hippocampal nuclei. A smaller Pvalb ratio
 ### [Cycle 207 · A change of comparator changes the Pvalb population](../protection_activation_recovery/specificity207.md)
 
 Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel comparisons on hold. Determine which GABA and circuit endpoints were actually restored in PCCB organoids. Proposed evidence qualification only.
+
+### [Cycle 208 · Which GABA deficit closes?](../protection_activation_recovery/pool208.md)
+
+α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established. Audit the independence of spike and firing readouts, index coverage and functional relevance. Proposed evidence qualification only.

@@ -1,0 +1,29 @@
+{
+  "id": "par-rg208",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pool208.md",
+  "line": 5,
+  "topics": [
+    "PCCB",
+    "GABA",
+    "Alpha-ketoglutarate"
+  ],
+  "related": [
+    "finding:par-cp208",
+    "finding:par-se208",
+    "finding:par-en208"
+  ],
+  "context": "WWOX · cycle 208 · public research",
+  "endpoint": "Recalculation",
+  "finding": "Comparing both treated arms gives +21%, +9%, −35% and +45% closure of the baseline GABA gap.",
+  "limits": "Shared controls and unknown batch structure limit inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.30",
+  "evidence_sets": [
+    "pmid-37620341"
+  ],
+  "show_limits": true,
+  "source_blob": "5a63d71fee49b1b09c73c9fa362a520ef96e4602",
+  "portfolio": "RP-082"
+}
