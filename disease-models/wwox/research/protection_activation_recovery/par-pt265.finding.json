@@ -1,0 +1,32 @@
+{
+  "id": "par-pt265",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recruitment265.md",
+  "line": 25,
+  "topics": [
+    "KCNQ5",
+    "KCNQ2",
+    "KCNA1",
+    "HCN2",
+    "KCNJ11",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-tf265",
+    "finding:par-re265"
+  ],
+  "context": "WWOX · cycle 265 · public research",
+  "endpoint": "Perturbed cortex",
+  "finding": "Postnatal Pvalb Kcnq5 abundance exceeds two controls by over one third. Kcnq2 and Kcna1 are close to reference.",
+  "limits": "Reuses mosaic profiles, not same-cell function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.87",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "6dec40d6105c7817de49fc5c071128639b621a9d",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

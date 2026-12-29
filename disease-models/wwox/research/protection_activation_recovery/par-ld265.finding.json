@@ -1,0 +1,28 @@
+{
+  "id": "par-ld265",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recruitment265.md",
+  "line": 15,
+  "topics": [
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-lt265",
+    "finding:par-wa265"
+  ],
+  "context": "WWOX · cycle 265 · public research",
+  "endpoint": "Load test",
+  "finding": "Raw +20 pA latency gives 5.19 percent error reduction while +20 pA counts do not improve.",
+  "limits": "Cells differ in distance above threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.87",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "6dec40d6105c7817de49fc5c071128639b621a9d",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

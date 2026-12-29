@@ -1,0 +1,4 @@
+outcome	n	distinct_K	pooled_r	group_values_agree	within_K_SS	within_r
+falls	36	3	-0.8121997	1	0.0	undefined
+distance_per_bout	21	3	0.6843436	1	0.0	undefined
+bout_count	22	3	0.1827762	0	0.0	undefined

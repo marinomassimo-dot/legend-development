@@ -1,0 +1,32 @@
+{
+  "id": "par-cs244",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "program244.md",
+  "line": 19,
+  "topics": [
+    "HCAR2",
+    "Microglia",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-hr244",
+    "finding:par-bg244"
+  ],
+  "context": "WWOX · cycle 244 · public research",
+  "endpoint": "Cell-source objection",
+  "finding": "Microgliosis can confound higher bulk Hcar2. No Hcar2 UMI was observed in either juvenile nuclear pool.",
+  "limits": "Sparse nuclear RNA cannot establish absence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.66",
+  "evidence_sets": [
+    "pmid-36828035",
+    "pmid-35320002",
+    "pmid-41305866",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "4023f2e5196100e74eed2425eed00b4234c9ba00",
+  "portfolio": "RP-082",
+  "pmid": "36828035"
+}

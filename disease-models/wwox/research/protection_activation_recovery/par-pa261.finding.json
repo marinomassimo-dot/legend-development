@@ -1,0 +1,31 @@
+{
+  "id": "par-pa261",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 29,
+  "topics": [
+    "WWOX",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-rx261",
+    "finding:par-ni261",
+    "finding:par-wm261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Pair audit",
+  "finding": "Check paired redox and energy support against weak recruitment, propagation and late inhibition independently.",
+  "limits": "No verified WWOX pair response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-35079122",
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "35079122"
+}

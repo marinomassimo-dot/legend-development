@@ -1,0 +1,27 @@
+{
+  "id": "par-dn268",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "return268.md",
+  "line": 20,
+  "topics": [
+    "pH",
+    "Neurons"
+  ],
+  "related": [
+    "finding:par-cl268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Denominator sensitivity",
+  "finding": "Assuming nested observations, counting unavailable neuron times as zero leaves 2.583 and 1.429.",
+  "limits": "A late missing astrocyte can reverse the second extreme comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-27358457"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

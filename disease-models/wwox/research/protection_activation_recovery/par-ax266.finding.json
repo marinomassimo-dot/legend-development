@@ -1,0 +1,30 @@
+{
+  "id": "par-ax266",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "independent266.md",
+  "line": 31,
+  "topics": [
+    "PVALB",
+    "KCNA1",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-ra266",
+    "finding:par-tr266"
+  ],
+  "context": "WWOX · cycle 266 · public research",
+  "endpoint": "Axonal alternative",
+  "finding": "Kv1-sensitive delay remains distinct from regional Kv7.5 effects.",
+  "limits": "Different physiological tests and cell types.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.88",
+  "evidence_sets": [
+    "pmid-18466749",
+    "pmid-25649132"
+  ],
+  "show_limits": true,
+  "source_blob": "bd93d3c13080a378f5e771402ad3ad6fc0a697aa",
+  "portfolio": "RP-082",
+  "pmid": "18466749"
+}

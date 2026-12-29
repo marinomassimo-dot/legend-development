@@ -1,0 +1,28 @@
+{
+  "id": "par-co250",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "search250.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "KCNQ5",
+    "GPX1"
+  ],
+  "related": [
+    "finding:par-ds250",
+    "finding:par-ro249"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Co-detection",
+  "finding": "Six double detections vs 6.17 expected under conditional independence in 98 Pvalb profiles.",
+  "limits": "Only nine profiles can change the intersection at fixed stratum margins.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

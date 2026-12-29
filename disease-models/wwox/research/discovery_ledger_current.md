@@ -6931,3 +6931,355 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** A conditional mouse study with one released nuclear matrix per arm and non-WWOX injury evidence cannot predict amidation, presynaptic NAD or release in human WWOX-null neurons. Bulk tissue and organoids challenge generalization.
 - [Analysis and competing explanations](presynaptic_nad_20261229/cycle2.md)
 - **Not medical advice.**
+
+### DL-MECH-326 — Can the extracellular pH response outlast the need for energy support?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 242 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A lag in glial bicarbonate handling could change the threshold for a second weak input after fuel use recovers.
+- **Falsifying experiment / counter:** At equal first work, normal pH before the missed response or persistence of the failure after verified pH correction weighs against this route.
+- **Transfer limit to WWOX:** The time course comes from induced transporter reduction in a separate mouse model. The RNA comparisons cannot assign its sign in WWOX.
+- [Does an astrocyte protect pH at the expense of weak recruitment?](protection_activation_recovery/state242.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-327 — Does a transient overlap of acid and potassium shifts change the sign of a weak-input response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 243 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** During early recovery the same current may suppress somatic firing while preserving axonal conduction under load.
+- **Falsifying experiment / counter:** No phase-by-compartment divergence after matching potassium, voltage, input, pH and release would weaken this explanation.
+- **Transfer limit to WWOX:** The trajectories, channel assays and train recordings come from different preparations.
+- [Which part of the extracellular pH response persists?](protection_activation_recovery/phase243.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-328 — Does a glial state shift change ketone sensitivity independently of neuronal ketone oxidation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 244 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A higher bulk receptor signal could reflect a reactive myeloid state while dentate channels change in another compartment.
+- **Falsifying experiment / counter:** If identified neurons alone show the increase and a matching receptor-dependent effect at fixed uptake, downgrade the myeloid explanation.
+- **Transfer limit to WWOX:** P47T is partial loss in older tissue. Juvenile nuclei cannot resolve the receptor.
+- [Does the glial pH signal survive matching and where is the ketone receptor?](protection_activation_recovery/program244.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-329 — Can substrate replacement hide an early deficit behind preserved integrated output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 245 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Initial recruitment may fall while later responses compensate. Weak access can dissociate from reserve.
+- **Falsifying experiment / counter:** If glucose-matched additive fuel leaves weak and late recruitment unchanged, discount the substitution result.
+- **Transfer limit to WWOX:** External field data do not establish an effect in juvenile WWOX tissue.
+- [Can bulk glial changes and ketone responses be assigned to one mechanism?](protection_activation_recovery/contrast245.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-330 — Does patterned activation recruit a purinergic limitation despite higher adenine nucleotide availability?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 246 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** High-frequency fatigue may coexist with a normal first response and depend on activity-linked A1 engagement.
+- **Falsifying experiment / counter:** Lower measured reserve before loss of recruitment with unchanged adenosine and no effect of A1 disruption would favor energetic demand.
+- **Transfer limit to WWOX:** External recovery from slice preparation and pharmacological disinhibition cannot establish a WWOX phenotype.
+- [When do stronger inputs reveal two different pH responses?](protection_activation_recovery/split246.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-331 — Can bicarbonate flux reverse within a single astrocyte before its electrical coupling fails?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 247 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Near a burst, depolarization could favor entry while adjacent regions export bicarbonate. Delayed sodium accumulation can reverse the local gain.
+- **Falsifying experiment / counter:** Matched measurements showing the same flux sign across sites during the voltage split would weaken local reversal.
+- **Transfer limit to WWOX:** Independent external datasets combined only for bounds. Membrane potential and ion changes were not measured together.
+- [Can bicarbonate move in opposite directions within one astrocyte?](protection_activation_recovery/local247.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-332 — Does redox stress amplify an inhibitory-cell Kv7.5 constraint while Kv7.2 and Kv7.3 RNA remain stable?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 248 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A subunit-specific response may lower interneuron recruitment under demand and simultaneously preserve timing or protection.
+- **Falsifying experiment / counter:** No matched channel-current and redox change despite a verified transcript signal would reject an abundance-based mechanism.
+- **Transfer limit to WWOX:** One mouse perturbation dataset, no protein or current in deficient cells. Small guide counts.
+- [Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](protection_activation_recovery/redox248.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-333 — Does a higher relative change in Pvalb cells identify an excessive inhibitory-cell Kv7.5 brake?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 249 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Low baseline and mixed Kv7 complexes can create an apparent selective change without excess functional current.
+- **Falsifying experiment / counter:** Comparable absolute changes across interneurons challenge subtype specificity. An opposite change in VIP output could reverse the circuit prediction.
+- **Transfer limit to WWOX:** Post hoc within a single mosaic study. No verified WWOX-specific PV channel current.
+- [Cycle 249 · A larger relative increase need not identify the affected interneuron](protection_activation_recovery/subunit249.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-334 — Can an energetic recovery process itself temporarily limit PV axon transmission?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 250 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Electrogenic pump recovery not offset by HCN may reduce spike propagation even when ATP is maintained.
+- **Falsifying experiment / counter:** No effect on native propagation delay or failure during measured pump recovery at equal work would weaken this explanation.
+- **Transfer limit to WWOX:** Distinct cell types and experiments. No direct Wwox PV axon measurement.
+- [Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](protection_activation_recovery/search250.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-335 — Can renewed pump work limit a weak second response before ion gradients reach baseline?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 251 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** If the time course of extracellular potassium masks pump current, changing glial buffering can change response timing even when ATP is sufficient.
+- **Falsifying experiment / counter:** An unchanged response trajectory after separating electrogenic current, potassium and intracellular pH would weaken this route.
+- **Transfer limit to WWOX:** Extracellular peak times derive from rat hippocampus. Axonal HCN subtype and timing in WWOX remain open.
+- [Cycle 251 · An effective recovery process can temporarily make firing harder](protection_activation_recovery/pump251.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-336 — Could rapid glial clearance remove compensation for electrogenic pump recovery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 252 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Reducing extracellular K can uncover a transient outward bias while reducing the K-dependent pump component.
+- **Falsifying experiment / counter:** Identical voltage across the K trajectories after matched sodium and activation would defeat this explanation there.
+- **Transfer limit to WWOX:** Pump affinity and K responses were obtained in different preparations. Scenarios are not measured WWOX parameters.
+- [Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](protection_activation_recovery/boundary252.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-337 — Does restoring energy return timed inhibitory transmission when propagation remains incomplete?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 253 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Extra pump-linked hyperpolarization could slow late axonal arrival even if the spike count at the soma recovers.
+- **Falsifying experiment / counter:** A normal late latency and failure distribution at matched work despite a large voltage shift would weaken the mechanism.
+- **Transfer limit to WWOX:** One published rat study, separate mouse microdialysis data, no demonstrated neuronal link in WWOX.
+- [Cycle 253 · A slower successful spike and a failed spike need different denominators](protection_activation_recovery/arrival253.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-338 — Does restoring energy support initial access or only performance after recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 254 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Noradrenergic signalling could alter neuronal pH or extracellular volume even in the absence of a detectable astrocytic pH excursion.
+- **Falsifying experiment / counter:** Response invariance across verified state shifts at matched work would weaken this route.
+- **Transfer limit to WWOX:** Physiological mice and dissociated cells, distinct compartments and timing. No WWOX intervention.
+- [Cycle 254 · Potassium can modify performance without identifying the pH signal](protection_activation_recovery/state254.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-339 — Which state transition would explain different activity while energy is still available?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 255 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A higher exit rate may reduce state occupancy even if many episodes start. Direct cortical pH or redox attribution requires separate measurements.
+- **Falsifying experiment / counter:** Loss of the duration contrast when censored bouts are reconstructed would defeat the persistence reading.
+- **Transfer limit to WWOX:** Two-hour non-WWOX summaries and separate pooled mouse nuclear data. No attribution to a clinical event.
+- [Cycle 255 · When occupied time changes, check the denominator for staying and entering](protection_activation_recovery/duration255.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-340 — Could neuronal bicarbonate handling and glial redox supply change in parallel without a common glial transport defect?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 256 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** An excitatory subtype may have a load-dependent pH response even if resting pH and chloride extrusion are preserved.
+- **Falsifying experiment / counter:** A replicated normal subtype-specific NBCe1-dependent pH response at matched physiological load would weaken this route.
+- **Transfer limit to WWOX:** One mouse pool per condition. Restricted mixture assumptions, no confirmed neuronal surface isoform or interaction.
+- [Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](protection_activation_recovery/source256.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-341 — Can cortical terminal usage diverge while hippocampal Slc4a4 changes without a terminal shift?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 257 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** If the terminal contrast persists at matched lineage, test compartment-specific surface transporter and sodium-dependent recovery.
+- **Falsifying experiment / counter:** Loss of the contrast with direct junctions or maturation adjustment would favor allocation or composition.
+- **Transfer limit to WWOX:** Estimated RNA in a single mouse cohort. The complementary neuronal localization study and delivery studies did not model WWOX loss.
+- [Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](protection_activation_recovery/tails257.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-342 — Can local chemical buffering change functional output while RNA and a bulk electrode miss the mechanism?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 258 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A later test response may include excess spikes despite a normal field pH trace. Local regulation and neuronal access should be distinguished from amplitude.
+- **Falsifying experiment / counter:** Unchanged command fidelity and surface current under relevant pH excursions would weaken the local-buffer candidate.
+- **Transfer limit to WWOX:** Healthy cell assignments share one source. No direct Wwox junction support, causal variant attribution or selective functional effect of a combination.
+- [Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](protection_activation_recovery/resolution258.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-343 — Could shifts in cellular contribution mimic a selective bicarbonate route while energy remains present but unusable?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 259 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** If increased glucose reflects failed use, the astroglial acid shift should coincide with loss of the evoked turnover response and impaired downstream recruitment despite available substrate.
+- **Falsifying experiment / counter:** An unchanged turnover response and preserved recruitment at matched delivered input would weaken this explanation. A change in cellular recovery alone can also shift a tissue fraction.
+- **Transfer limit to WWOX:** External untreated mouse references. One pooled hippocampal nuclear preparation per genotype, bulk estimates with uncertain paths and heterogeneous acid challenges.
+- [Cycle 259 · When available glucose and active glucose use diverge](protection_activation_recovery/origin259.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-344 — Can ionic recovery and access to inhibitory substrate separate when sodium redistributes before the pH signal decays?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 260 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Depending on the local glutamine pool and acid retention, Na spread might limit local export while increasing drive at another site.
+- **Falsifying experiment / counter:** Rising usable glutamine at matched work without improved late inhibition weakens a supply-first account. Preserved local flux despite separation of Na and pH weakens transport reversal.
+- **Transfer limit to WWOX:** Conditional transport calculations and cross-model studies. One mouse nuclear pool per arm and sparse glial support in a separate mosaic resource.
+- [Cycle 260 · Can a sodium signal change who receives glutamine?](protection_activation_recovery/boundary260.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-345 — Does larger Wwox sag identify an HCN gain that should redirect the energy comparison?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 261 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A shared-channel countermodel reproduces much of the group separation. An opposing K current can mask electrophysiological rescue.
+- **Falsifying experiment / counter:** Equal voltage history with a persistent excess isolated current would defeat the simplest passive explanation.
+- **Transfer limit to WWOX:** Scenarios from means, differently assigned mouse nuclei and external redox or channel preparations.
+- [Cycle 261 · When a doubling of voltage sag needs little change in channel gain](protection_activation_recovery/voltage261.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-346 — Should comparisons match current, minimum potential or excursion before selection of a pH-sensitive channel?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 262 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** In cortical IT neurons an apparent sag gap shrinks on matched excursion, yet persists after matching the absolute trough in a different subset.
+- **Falsifying experiment / counter:** A gap on matched trajectories and isolated shifted currents would support a channel change. Less uptake may have opposite effects on different responses.
+- **Transfer limit to WWOX:** Healthy motor cortex reassessment with a fixed sweep order. External uptake and timing studies in other regions.
+- [Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](protection_activation_recovery/excursion262.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-347 — What if astrocyte pH looks better because inward bicarbonate transport has spent a limiting sodium gradient?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 263 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Physiological sign depends on local compartment, timing and coupled gradients. The same cell comparison also distinguishes excursion from voltage.
+- **Falsifying experiment / counter:** Improved uptake despite an unfavorable calculated shift would point to active kinetic or release effects. No elevation in a biochemical surrogate suffices.
+- **Transfer limit to WWOX:** Time-unaligned ischemia peaks, non-Wwox cortex and a separate injury model.
+- [Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](protection_activation_recovery/trade263.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-348 — Can equalizing sodium make a neighboring input worse even as a volume-weighted ionic metric improves?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 264 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Charge-balanced sharing lowers a two-site mean while sacrificing part of the receiver gradient. The two control timing projections also disagree about when bicarbonate drive recovers.
+- **Falsifying experiment / counter:** Better local recruitment and direct local clearance after matching workload could defeat the detrimental interpretation. Kinetics may dominate the equilibrium change.
+- **Transfer limit to WWOX:** Unpaired traces under chemical ischemia and a two-site thought experiment.
+- [Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](protection_activation_recovery/window264.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-349 — Can an expression change affect the timing of a response more than its count?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 265 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Room-temperature same-cell data support a latency question. Passive resistance explains much more of the current threshold and two transfer checks fail.
+- **Falsifying experiment / counter:** Loss of residual timing information after matching overdrive, or inconsistent external predictions, argues against using the RNA feature to direct intervention.
+- **Transfer limit to WWOX:** Public control neurons and separate Wwox transcript data cannot establish functional transfer.
+- [Cycle 265 · First-spike timing and current threshold can select different explanations](protection_activation_recovery/recruitment265.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-350 — Would exonic Kcnq5 predict inhibitory recruitment outside the motor discovery context?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 266 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Detection carries much of the motor signal. Across mice in independent visual cortex the exon feature slightly worsens the selected prediction.
+- **Falsifying experiment / counter:** Reopen with matched genotype, location and direct current or target-selective change improving the assigned outcome. Threshold and late inhibition must both be accounted for.
+- **Transfer limit to WWOX:** Unrelated mouse preparations, recording grids and separate Wwox nuclear expression.
+- [Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](protection_activation_recovery/independent266.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-351 — Does the extracellular acid tail predict the sign of a functional potassium brake?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 267 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Both projections give modest outward current changes at fixed voltage. Voltage tracking can reverse a potassium offset. Native redox signaling may sustain firing.
+- **Falsifying experiment / counter:** Revisit if local pH, potassium and voltage predict the response with cell-specific current and arrival measurements.
+- **Transfer limit to WWOX:** Cross-preparation current scenarios, specialized terminals and different interventions. No WWOX flux measurement.
+- [Cycle 267 · Could a small cortical acid tail change a potassium brake?](protection_activation_recovery/current267.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-352 — Could neuronal acidity last beyond astrocyte alkalinization and transiently limit useful activity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 268 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Rat hippocampal timing summaries support a longer neuronal interval, including conditional moment bounds. A1 blockade leaves residual suppression.
+- **Falsifying experiment / counter:** Match event duration and animal before using absolute time. Require input, extracellular adenosine and simultaneous compartment readouts.
+- **Transfer limit to WWOX:** Other models, selected recordings, indirect transfer to WOREE and S0859 also inhibits MCT transport.
+- [Cycle 268 · A cell may normalize its pH while another remains acidified](protection_activation_recovery/return268.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-353 — Does Wwox perturbation reduce sodium proton exchange RNA in parvalbumin cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 269 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Neither prespecified direction transferred. A secondary Lamp5 contrast depends on sampling and recurs with other perturbations.
+- **Falsifying experiment / counter:** Reconsider with direct terminal pH, surface transport, sodium and release per successful impulse compared within subclasses.
+- **Transfer limit to WWOX:** Public mouse RNA and distinct loss models. Exposure and injury findings do not establish benefit in WOREE.
+- [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](protection_activation_recovery/exchange269.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-354 — Can transported lactate support demand while receptor action reduces access to firing?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 270 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** The low-glucose comparison is suggestive but imprecise. Agonist firing evidence remains despite unresolved threshold grid.
+- **Falsifying experiment / counter:** A matched direct comparison must preserve initial and late absolute output. Blocker sensitivity alone cannot select a supplement.
+- **Transfer limit to WWOX:** Unrelated mouse studies with different preparations, ages, drives, denominators and endpoints.
+- [Cycle 270 · More fuel and less access can coexist](protection_activation_recovery/access270.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-355 — Is the positive lactate effect under established drive consistent within cells and specific to KATP?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 271 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Increased firing is reliable across the selected rows. A direct WT versus KO comparison is substantially less decisive.
+- **Falsifying experiment / counter:** Reconsider with animal-level substrate interaction, preserved initial access and paired functional recovery.
+- **Transfer limit to WWOX:** Repeated cortical recordings and an unlinked genotype series without absolute starting rates.
+- [Cycle 271 · Entry into activity and sustaining a driven response are different questions](protection_activation_recovery/firing271.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-356 — Can suprathreshold firing gain hide a loss of initial recruitment in a Wwox circuit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 272 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Wwox input comparisons depend on alignment. A separate gain change can in principle reverse the direction of a comparison under tonic drive.
+- **Falsifying experiment / counter:** Require preserved first access across absolute commands and sustained inhibition at matched delivered work. Reject the passive scale as a quantitative predictor.
+- **Transfer limit to WWOX:** Small mixed inhibitory sample, pipette substrates, no direct pair or WWOX recovery experiment.
+- [Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](protection_activation_recovery/charge272.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-357 — Could neuronal bicarbonate availability alter recruitment when pH alone is insufficient to identify recovery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 273 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** The same intracellular pH shift permits opposite bicarbonate changes at different CO2 levels. Kv7-sensitive recruitment could diverge from the pH signal.
+- **Falsifying experiment / counter:** Preserved weak output despite residual acid challenges sufficiency. Matched local pH, CO2, initial work and an independent substrate effect challenge exclusive buffer attribution.
+- **Transfer limit to WWOX:** Rat CA3 event summaries and mouse ramps do not identify a WWOX interval or compound effect.
+- [Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](protection_activation_recovery/lag273.md) · RP-082
+- **Not medical advice.**

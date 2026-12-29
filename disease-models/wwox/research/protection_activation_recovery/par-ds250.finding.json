@@ -1,0 +1,27 @@
+{
+  "id": "par-ds250",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "search250.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-mx249"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Distribution",
+  "finding": "Detection and positive intensity contribute to Pvalb Kcnq5 ratios 1.416 and 1.457 in the larger matched sample.",
+  "limits": "Detection is not a measure of a cell switching phenotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

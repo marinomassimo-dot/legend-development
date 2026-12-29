@@ -1,0 +1,30 @@
+{
+  "id": "par-ka267",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "current267.md",
+  "line": 23,
+  "topics": [
+    "KCNJ11",
+    "ABCC8",
+    "PIP2",
+    "pH"
+  ],
+  "related": [
+    "finding:par-li267"
+  ],
+  "context": "WWOX · cycle 267 · public research",
+  "endpoint": "KATP alternative",
+  "finding": "Receptor signaling and intracellular acidity can alter ATP sensitivity of distinct channel preparations.",
+  "limits": "No direct astrocyte assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.89",
+  "evidence_sets": [
+    "pmid-10611378",
+    "pmid-12205184"
+  ],
+  "show_limits": true,
+  "source_blob": "721d1594fdde1157237eb036e9dc1546f1a6010d",
+  "portfolio": "RP-082",
+  "pmid": "10611378"
+}

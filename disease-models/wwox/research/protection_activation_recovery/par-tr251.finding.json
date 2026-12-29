@@ -1,0 +1,31 @@
+{
+  "id": "par-tr251",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pump251.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "KCNQ5",
+    "GPX1",
+    "GSS"
+  ],
+  "related": [
+    "finding:par-se250"
+  ],
+  "context": "WWOX · cycle 251 · public research",
+  "endpoint": "Transfer",
+  "finding": "Higher Kcnq5 with lower Gpx1 and Gss fails to generalize to all other Wwox models.",
+  "limits": "Tissue mixtures, genotype and stage differ. Single human line.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.73",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "bc7e78a404665f0f66efbc271d5412db16bd58c1",
+  "portfolio": "RP-082"
+}

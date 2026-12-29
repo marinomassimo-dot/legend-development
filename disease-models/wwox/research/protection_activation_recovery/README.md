@@ -338,6 +338,70 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 [ATP1A2, ATP1B2 and FXYD1](../drug_repurposing/pump_reserve/README.md) · Follow-up to cycle 241. Retain the joint comparison of local ATP, sodium, potassium and glutamate at matched release and evoked work. The P series has separate numbering. No delivery or functional promotion.
 
+[Cycle 242 · Does an astrocyte protect pH at the expense of weak recruitment?](state242.md) · Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.
+
+[Cycle 243 · Which part of the extracellular pH response persists?](phase243.md) · Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.
+
+[Cycle 244 · Does the glial pH signal survive matching and where is the ketone receptor?](program244.md) · Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects.
+
+[Cycle 245 · Can bulk glial changes and ketone responses be assigned to one mechanism?](contrast245.md) · Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.
+
+[Cycle 246 · When do stronger inputs reveal two different pH responses?](split246.md) · Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts.
+
+[Cycle 247 · Can bicarbonate move in opposite directions within one astrocyte?](local247.md) · Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.
+
+[Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](redox248.md) · Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
+
+[Cycle 249 · A larger relative increase need not identify the affected interneuron](subunit249.md) · Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
+
+[Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](search250.md) · Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.
+
+[Cycle 251 · An effective recovery process can temporarily make firing harder](pump251.md) · Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
+
+[Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](boundary252.md) · Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
+
+[Cycle 253 · A slower successful spike and a failed spike need different denominators](arrival253.md) · Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
+
+[Cycle 254 · Potassium can modify performance without identifying the pH signal](state254.md) · Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
+
+[Cycle 255 · When occupied time changes, check the denominator for staying and entering](duration255.md) · Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
+
+[Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](source256.md) · Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
+
+[Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](tails257.md) · Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
+
+[Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](resolution258.md) · Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
+
+[Cycle 259 · When available glucose and active glucose use diverge](origin259.md) · Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
+
+[Cycle 260 · Can a sodium signal change who receives glutamine?](boundary260.md) · Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
+
+[Cycle 261 · When a doubling of voltage sag needs little change in channel gain](voltage261.md) · Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
+
+[Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](excursion262.md) · Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
+
+[Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](trade263.md) · Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
+
+[Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](window264.md) · Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
+
 ## Linked analysis · presynaptic NAD supply and consumption
 
 [WWOX-null terminal recovery and SARM1](../presynaptic_nad_20261229/README.md) · Following cycle 241, separate new NAD production from slower consumption and reduced work. Test local loss before adding a SARM1 probe. Preserve absolute repeated release per starting population. The linked report includes the conflicting compound 55 source tables and the adverse distal NR response.
+
+[Cycle 265 · First-spike timing and current threshold can select different explanations](recruitment265.md) · Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.
+
+[Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](independent266.md) · Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.
+
+[Cycle 267 · Could a small cortical acid tail change a potassium brake?](current267.md) · Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
+
+[Cycle 268 · A cell may normalize its pH while another remains acidified](return268.md) · Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.
+
+[Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](exchange269.md) · Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.
+
+[Cycle 270 · More fuel and less access can coexist](access270.md) · Retain lactate as a state-dependent control and require first and second absolute responses.
+
+[Cycle 271 · Entry into activity and sustaining a driven response are different questions](firing271.md) · Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.
+
+[Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](charge272.md) · Preserve weak access and matched late output together. No channel-specific or delivery upgrade.
+
+[Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](lag273.md) · Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.

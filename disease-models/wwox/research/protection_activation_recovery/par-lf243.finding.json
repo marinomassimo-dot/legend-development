@@ -1,0 +1,30 @@
+{
+  "id": "par-lf243",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "phase243.md",
+  "line": 23,
+  "topics": [
+    "Kv7",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-vc243",
+    "finding:par-sc243"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Late failures",
+  "finding": "Kv7 blockade increased early EPSC but reduced late EPSC at the auditory calyx.",
+  "limits": "Extreme train frequency does not establish a cortical threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-35256530",
+    "pmid-31044170"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "35256530"
+}

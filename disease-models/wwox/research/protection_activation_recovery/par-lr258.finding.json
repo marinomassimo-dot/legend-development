@@ -1,0 +1,29 @@
+{
+  "id": "par-lr258",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 9,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes",
+    "PROX1"
+  ],
+  "related": [
+    "finding:par-jo258",
+    "finding:par-lo257"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Healthy long reads",
+  "finding": "C share is higher in astrocytes than excitatory cells in eight healthy visual cortex comparisons and higher than granule neurons in eight hippocampal comparisons.",
+  "limits": "Fractional estimates, two samples per age, no loss contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "38594596"
+}

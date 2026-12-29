@@ -1,0 +1,29 @@
+{
+  "id": "par-sp246",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "split246.md",
+  "line": 9,
+  "topics": [
+    "SLC4A4",
+    "GJA1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-mc246",
+    "finding:par-bg244"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "Specificity test",
+  "finding": "17 of 2466 profile-neighbor pairs reach the mean signed correlation contrast.",
+  "limits": "Reused genes and split reference instability. No causal inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082"
+}

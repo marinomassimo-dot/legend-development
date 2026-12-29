@@ -1,0 +1,30 @@
+{
+  "id": "par-to242",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "state242.md",
+  "line": 37,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "BHB",
+    "Kv7"
+  ],
+  "related": [
+    "finding:par-ea242",
+    "finding:par-ox242"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "Trade-off",
+  "finding": "Control free reactants in the redox comparison and avoid assuming additivity of two channel-active components.",
+  "limits": "Cellular uptake is not paired WOREE exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082",
+  "pmid": "20541518"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-ox267",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "current267.md",
+  "line": 25,
+  "topics": [
+    "KCNQ2",
+    "Redox",
+    "Retigabine"
+  ],
+  "related": [
+    "finding:par-li267"
+  ],
+  "context": "WWOX · cycle 267 · public research",
+  "endpoint": "Redox cost",
+  "finding": "Peroxide raised sympathetic threshold. Opening M channels reduced dye uptake in a separate injury test.",
+  "limits": "Protection and firing in separate settings.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.89",
+  "evidence_sets": [
+    "pmid-17024175"
+  ],
+  "show_limits": true,
+  "source_blob": "721d1594fdde1157237eb036e9dc1546f1a6010d",
+  "portfolio": "RP-082",
+  "pmid": "17024175"
+}

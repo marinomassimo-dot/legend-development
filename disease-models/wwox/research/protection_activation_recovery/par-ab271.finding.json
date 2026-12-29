@@ -1,0 +1,27 @@
+{
+  "id": "par-ab271",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "firing271.md",
+  "line": 7,
+  "topics": [
+    "Lactate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-de270"
+  ],
+  "context": "WWOX · cycle 271 · public research",
+  "endpoint": "Absolute firing",
+  "finding": "Under established drive 15 of 16 cells increase firing on lactate addition.",
+  "limits": "High substrate and selected active cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.93",
+  "evidence_sets": [
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "05a0118a72c17db87d4e1b5f90bedd691db242e5",
+  "portfolio": "RP-082",
+  "pmid": "34766906"
+}

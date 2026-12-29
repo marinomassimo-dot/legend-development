@@ -1,0 +1,30 @@
+{
+  "id": "par-de242",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "state242.md",
+  "line": 7,
+  "topics": [
+    "SLC4A4",
+    "Astrocyte",
+    "Potassium"
+  ],
+  "related": [
+    "finding:nbc-ph-inside",
+    "finding:par-ju241"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "Opposing demands",
+  "finding": "Astrocyte bicarbonate transport can participate in potassium-linked metabolic activation and extracellular pH buffering in different states.",
+  "limits": "Different models. No dual measurement in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "pmid-21976511",
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082",
+  "pmid": "21976511"
+}

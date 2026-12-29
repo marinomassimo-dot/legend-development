@@ -1,0 +1,27 @@
+{
+  "id": "par-op254",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "state254.md",
+  "line": 17,
+  "topics": [
+    "Potassium",
+    "Recruitment",
+    "Persistence"
+  ],
+  "related": [
+    "finding:par-mo254"
+  ],
+  "context": "WWOX · cycle 254 · public research",
+  "endpoint": "Opportunity",
+  "finding": "Distance per bout rose. The upper step in count changed sign with one omission.",
+  "limits": "Bout count does not measure isolated attempts or equal opportunity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.76",
+  "evidence_sets": [
+    "pmid-37774097"
+  ],
+  "show_limits": true,
+  "source_blob": "0012c4eb23f90cf382f58fd0fe8157fc06329b46",
+  "portfolio": "RP-082"
+}

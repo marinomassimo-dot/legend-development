@@ -1,0 +1,29 @@
+{
+  "id": "par-jb242",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "state242.md",
+  "line": 13,
+  "topics": [
+    "SLC4A4",
+    "ATP1A2",
+    "KCNJ10",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-ju241",
+    "finding:par-de242"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "Juvenile balance",
+  "finding": "Slc4a4/Atp1a2 is 0.986 in matched juvenile pools whereas Slc4a4/Slc1a2 is 0.450 times control.",
+  "limits": "One pool per group. Conditioning on detection may bias comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082"
+}

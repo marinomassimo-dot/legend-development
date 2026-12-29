@@ -1,0 +1,28 @@
+{
+  "id": "par-re265",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recruitment265.md",
+  "line": 23,
+  "topics": [
+    "GPX1",
+    "GSR",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-lt265"
+  ],
+  "context": "WWOX · cycle 265 · public research",
+  "endpoint": "Redox check",
+  "finding": "Resting antioxidant transcript panel failed to improve main-series prediction of current threshold and latency.",
+  "limits": "Activity-dependent capacity remains unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.87",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "6dec40d6105c7817de49fc5c071128639b621a9d",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

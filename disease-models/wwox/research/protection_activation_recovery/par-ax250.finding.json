@@ -1,0 +1,30 @@
+{
+  "id": "par-ax250",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "search250.md",
+  "line": 27,
+  "topics": [
+    "HCN1",
+    "PVALB",
+    "Potassium",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-ii250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Axonal alternative",
+  "finding": "HCN block caused distal propagation failures and lower evoked inhibition in separate hippocampal studies despite contrasting prefrontal miniature data.",
+  "limits": "Effects differ by region and stimulus. Pump isoform not resolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-32382046",
+    "pmid-39378096",
+    "pmid-34709375"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

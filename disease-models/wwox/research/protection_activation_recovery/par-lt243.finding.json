@@ -1,0 +1,29 @@
+{
+  "id": "par-lt243",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "phase243.md",
+  "line": 9,
+  "topics": [
+    "SLC4A4",
+    "pH",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-er243",
+    "finding:par-la242"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Late interval",
+  "finding": "At seconds 70–90 the proportion with a negative shift is equal, 10/14 vs 5/7.",
+  "limits": "Mean sizes differ. Common drift remains possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

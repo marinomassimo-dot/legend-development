@@ -1,0 +1,27 @@
+{
+  "id": "par-fa266",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "independent266.md",
+  "line": 25,
+  "topics": [
+    "PVALB",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-tr266"
+  ],
+  "context": "WWOX · cycle 266 · public research",
+  "endpoint": "Failed commands",
+  "finding": "Including failures as a penalty still gives 1.08 percent worse error.",
+  "limits": "Later check, missing stimulus excluded.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.88",
+  "evidence_sets": [
+    "pmid-33186530"
+  ],
+  "show_limits": true,
+  "source_blob": "bd93d3c13080a378f5e771402ad3ad6fc0a697aa",
+  "portfolio": "RP-082",
+  "pmid": "33186530"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-dd257",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tails257.md",
+  "line": 27,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:par-jc257"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Delivery decision",
+  "finding": "No quantifiable conjugate in 96 serial CSF samples after stabilized SFN alone in an adult study.",
+  "limits": "No coadministration. CSF does not establish tissue exclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "pmid-39028412",
+    "pmid-34202008"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082",
+  "pmid": "39028412"
+}

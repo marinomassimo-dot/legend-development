@@ -1,0 +1,28 @@
+{
+  "id": "par-ts243",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "phase243.md",
+  "line": 11,
+  "topics": [
+    "Recovery",
+    "pH"
+  ],
+  "related": [
+    "finding:par-lt243",
+    "finding:par-er243"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Time search",
+  "finding": "The early contrast is less sensitive to window choice than the late contrast under an exchangeability diagnostic.",
+  "limits": "All 116280 allocations reuse the same data. The diagnostic assumes exchangeable traces.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

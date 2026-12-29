@@ -1,0 +1,28 @@
+{
+  "id": "par-oc255",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "duration255.md",
+  "line": 7,
+  "topics": [
+    "Wakefulness",
+    "Potassium",
+    "EEG"
+  ],
+  "related": [
+    "finding:par-mo254"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Randomized contrast",
+  "finding": "The lower perfusate K arm had less waking time. The difference survived single omissions.",
+  "limits": "Parallel mouse arms, two-hour observations. No WWOX inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "pmid-37774097"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082",
+  "pmid": "37774097"
+}

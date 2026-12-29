@@ -1,0 +1,29 @@
+{
+  "id": "par-al260",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 23,
+  "topics": [
+    "GJA1",
+    "Glutamine",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-dl260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Alternate route",
+  "finding": "Glutamine transfer through a Cx43 hemichannel can sustain excitation. Distinguish this from spread between cells.",
+  "limits": "No selective Wwox inhibitory rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-22411007",
+    "pmid-35136061"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "22411007"
+}

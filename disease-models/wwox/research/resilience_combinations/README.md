@@ -1480,3 +1480,195 @@ Prioritize regional coupling and recruitment tests above a generic ATP1A2 defici
 [When would an energy gain improve glutamate handling?](../protection_activation_recovery/recovery241.md) · [Paired review](2026-12-29.63.json)
 
 Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold.
+
+### Cycle 242 · 2026-12-29 12:31:31 UTC
+
+[Does an astrocyte protect pH at the expense of weak recruitment?](../protection_activation_recovery/state242.md) · [Paired review](2026-12-29.64.json)
+
+Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.
+
+### Cycle 243 · 2026-12-29 12:39:50 UTC
+
+[Which part of the extracellular pH response persists?](../protection_activation_recovery/phase243.md) · [Paired review](2026-12-29.65.json)
+
+Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.
+
+### Cycle 244 · 2026-12-29 12:51:56 UTC
+
+[Does the glial pH signal survive matching and where is the ketone receptor?](../protection_activation_recovery/program244.md) · [Paired review](2026-12-29.66.json)
+
+Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects.
+
+### Cycle 245 · 2026-12-29 12:59:04 UTC
+
+[Can bulk glial changes and ketone responses be assigned to one mechanism?](../protection_activation_recovery/contrast245.md) · [Paired review](2026-12-29.67.json)
+
+Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.
+
+### Cycle 246 · 2026-12-29 13:07:40 UTC
+
+[When do stronger inputs reveal two different pH responses?](../protection_activation_recovery/split246.md) · [Paired review](2026-12-29.68.json)
+
+Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts.
+
+### Cycle 247 · 2026-12-29 13:14:56 UTC
+
+[Can bicarbonate move in opposite directions within one astrocyte?](../protection_activation_recovery/local247.md) · [Paired review](2026-12-29.69.json)
+
+Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.
+
+### Cycle 248 · 2026-12-29 13:24:50 UTC
+
+[Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](../protection_activation_recovery/redox248.md) · [Paired review](2026-12-29.70.json)
+
+Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
+
+### Cycle 249 · 2026-12-29 13:36:14 UTC
+
+[Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md) · [Paired review](2026-12-29.71.json)
+
+Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
+
+### Cycle 250 · 2026-12-29 13:49:18 UTC
+
+[Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](../protection_activation_recovery/search250.md) · [Paired review](2026-12-29.72.json)
+
+Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.
+
+### Cycle 251 · 2026-12-29 13:58:02 UTC
+
+[Cycle 251 · An effective recovery process can temporarily make firing harder](../protection_activation_recovery/pump251.md) · [Paired review](2026-12-29.73.json)
+
+Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
+
+### Cycle 252 · 2026-12-29 14:08:00 UTC
+
+[Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md) · [Paired review](2026-12-29.74.json)
+
+Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
+
+### Cycle 253 · 2026-12-29 14:18:11 UTC
+
+[Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md) · [Paired review](2026-12-29.75.json)
+
+Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
+
+### Cycle 254 · 2026-12-29 14:30:26 UTC
+
+[Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md) · [Paired review](2026-12-29.76.json)
+
+Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
+
+### Cycle 255 · 2026-12-29 14:45:52 UTC
+
+[Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md) · [Paired review](2026-12-29.77.json)
+
+Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
+
+### Cycle 256 · 2026-12-29 14:56:54 UTC
+
+[Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md) · [Paired review](2026-12-29.78.json)
+
+Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
+
+### Cycle 257 · 2026-12-29 15:11:51 UTC
+
+[Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md) · [Paired review](2026-12-29.79.json)
+
+Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
+
+### Cycle 258 · 2026-12-29 15:57:58 UTC
+
+[Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](../protection_activation_recovery/resolution258.md) · [Paired review](2026-12-29.80.json)
+
+Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
+
+### Cycle 259 · 2026-12-29 17:10:40 UTC
+
+[Cycle 259 · When available glucose and active glucose use diverge](../protection_activation_recovery/origin259.md) · [Paired review](2026-12-29.81.json)
+
+Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
+
+### Cycle 260 · 2026-12-29 17:29:55 UTC
+
+[Cycle 260 · Can a sodium signal change who receives glutamine?](../protection_activation_recovery/boundary260.md) · [Paired review](2026-12-29.82.json)
+
+Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
+
+### Cycle 261 · 2026-12-29 17:44:01 UTC
+
+[Cycle 261 · When a doubling of voltage sag needs little change in channel gain](../protection_activation_recovery/voltage261.md) · [Paired review](2026-12-29.83.json)
+
+Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
+
+### Cycle 262 · 2026-12-29 18:05:51 UTC
+
+[Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](../protection_activation_recovery/excursion262.md) · [Paired review](2026-12-29.84.json)
+
+Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
+
+### Cycle 263 · 2026-12-29 18:15:47 UTC
+
+[Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](../protection_activation_recovery/trade263.md) · [Paired review](2026-12-29.85.json)
+
+Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
+
+### Cycle 264 · 2026-12-29 18:30:16 UTC
+
+[Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md) · [Paired review](2026-12-29.86.json)
+
+Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
+
+### Cycle 265 · 2026-12-29 18:42:44 UTC
+
+[Cycle 265 · First-spike timing and current threshold can select different explanations](../protection_activation_recovery/recruitment265.md) · [Paired review](2026-12-29.87.json)
+
+Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.
+
+### Cycle 266 · 2026-12-29 19:28:33 UTC
+
+[Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](../protection_activation_recovery/independent266.md) · [Paired review](2026-12-29.88.json)
+
+Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.
+
+### Cycle 267 · 2026-12-29 19:35:40 UTC
+
+[Cycle 267 · Could a small cortical acid tail change a potassium brake?](../protection_activation_recovery/current267.md) · [Paired review](2026-12-29.89.json)
+
+Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
+
+### Cycle 268 · 2026-12-29 19:43:17 UTC
+
+[Cycle 268 · A cell may normalize its pH while another remains acidified](../protection_activation_recovery/return268.md) · [Paired review](2026-12-29.90.json)
+
+Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.
+
+### Cycle 269 · 2026-12-29 19:54:45 UTC
+
+[Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](../protection_activation_recovery/exchange269.md) · [Paired review](2026-12-29.91.json)
+
+Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.
+
+### Cycle 270 · 2026-12-29 20:00:15 UTC
+
+[Cycle 270 · More fuel and less access can coexist](../protection_activation_recovery/access270.md) · [Paired review](2026-12-29.92.json)
+
+Retain lactate as a state-dependent control and require first and second absolute responses.
+
+### Cycle 271 · 2026-12-29 20:05:26 UTC
+
+[Cycle 271 · Entry into activity and sustaining a driven response are different questions](../protection_activation_recovery/firing271.md) · [Paired review](2026-12-29.93.json)
+
+Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.
+
+### Cycle 272 · 2026-12-29 20:12:12 UTC
+
+[Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](../protection_activation_recovery/charge272.md) · [Paired review](2026-12-29.94.json)
+
+Preserve weak access and matched late output together. No channel-specific or delivery upgrade.
+
+### Cycle 273 · 2026-12-29 20:16:38 UTC
+
+[Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](../protection_activation_recovery/lag273.md) · [Paired review](2026-12-29.95.json)
+
+Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.

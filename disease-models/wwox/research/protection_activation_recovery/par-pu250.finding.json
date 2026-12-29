@@ -1,0 +1,29 @@
+{
+  "id": "par-pu250",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "search250.md",
+  "line": 29,
+  "topics": [
+    "KATP",
+    "ATP",
+    "Potassium",
+    "HCN1"
+  ],
+  "related": [
+    "finding:par-ax250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Pump cost",
+  "finding": "An electrical pump effect and an ATP-dependent potassium response can both limit activation.",
+  "limits": "Different preparations and indirect evidence for the energetic component.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-21653873",
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

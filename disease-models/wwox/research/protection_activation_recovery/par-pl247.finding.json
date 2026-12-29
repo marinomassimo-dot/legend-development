@@ -1,0 +1,29 @@
+{
+  "id": "par-pl247",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 23,
+  "topics": [
+    "ADORA1",
+    "ATP",
+    "Adenosine"
+  ],
+  "related": [
+    "finding:par-pc247",
+    "finding:par-mr246"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Pattern limit",
+  "finding": "Burst stimulation revealed a higher purine sensor integral without a detected difference in potentiation.",
+  "limits": "Metabolite sensitivity and unmatched stimulus counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-21508245"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "21508245"
+}

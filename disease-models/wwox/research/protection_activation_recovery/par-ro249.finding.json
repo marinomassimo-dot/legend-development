@@ -1,0 +1,29 @@
+{
+  "id": "par-ro249",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunit249.md",
+  "line": 7,
+  "topics": [
+    "GPX1",
+    "GSR",
+    "Glutathione",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-mx249",
+    "finding:par-gx248"
+  ],
+  "context": "WWOX · cycle 249 · public research",
+  "endpoint": "Redox check",
+  "finding": "Gpx1 ratios 0.578 and 0.690 in Pvalb profiles, with a lower synthesis sum but higher Gsr.",
+  "limits": "Only 21 targeted Gpx1 UMIs. No enzyme, redox or single-cell coupling result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.71",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "277085b0a3294a7d6e4e2338212fbf71923f1ae5",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-tr259",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "origin259.md",
+  "line": 28,
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "PPP3CA"
+  ],
+  "related": [
+    "finding:par-rg259",
+    "finding:par-mi259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Transfer check",
+  "finding": "A common Ptbp1-like shift does not explain the three S cortex event directions. Nptn inclusion estimates fell across four mouse contrasts.",
+  "limits": "Annotated TPM paths and different ages, tissues and genotypes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse294763"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082"
+}

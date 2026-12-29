@@ -1,0 +1,29 @@
+{
+  "id": "par-rt260",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "boundary260.md",
+  "line": 31,
+  "topics": [
+    "WWOX",
+    "SLC38A1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-dn260",
+    "finding:par-pr260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Reuptake challenge",
+  "finding": "A sparse glial Slc38a1 increase survives some mixture checks but becomes dependent on a single profile under an alternative gate.",
+  "limits": "No evidence of actual glial reuptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "gse158684",
+    "pmid-25673846"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082"
+}

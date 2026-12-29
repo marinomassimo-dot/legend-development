@@ -1,0 +1,27 @@
+{
+  "id": "par-en264",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 34,
+  "topics": [
+    "SLC4A4",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-ts264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Energy cost",
+  "finding": "An ATP sensor fell 10.4% versus 8.6% under the two slice conditions.",
+  "limits": "Three animals per arm and no matched functional benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-38067105"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

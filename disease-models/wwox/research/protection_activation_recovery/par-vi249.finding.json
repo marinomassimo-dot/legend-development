@@ -1,0 +1,28 @@
+{
+  "id": "par-vi249",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "subunit249.md",
+  "line": 11,
+  "topics": [
+    "KCNQ5",
+    "VIP",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-rg249"
+  ],
+  "context": "WWOX · cycle 249 · public research",
+  "endpoint": "Subtype rival",
+  "finding": "Increased current in VIP cells could have a different net effect from increased PV current.",
+  "limits": "Adult expression and seizure perturbation in separate studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.71",
+  "evidence_sets": [
+    "pmid-31282864",
+    "pmid-28041880"
+  ],
+  "show_limits": true,
+  "source_blob": "277085b0a3294a7d6e4e2338212fbf71923f1ae5",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-sd246",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split246.md",
+  "line": 27,
+  "topics": [
+    "Adenosine",
+    "ADORA1",
+    "pH",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-mr246",
+    "finding:par-tp246",
+    "finding:par-fe246"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "State dependence",
+  "finding": "Intracellular acidification can recruit A1-dependent suppression under disinhibition.",
+  "limits": "No identified astrocyte source, no shared demonstration with WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "pmid-19625534"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082",
+  "pmid": "19625534"
+}

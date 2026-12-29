@@ -1,0 +1,30 @@
+{
+  "id": "par-ir273",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 19,
+  "topics": [
+    "GABA",
+    "pH",
+    "Interneuron"
+  ],
+  "related": [
+    "finding:par-cb273",
+    "finding:par-ic272"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "Input versus release",
+  "finding": "Inhibitory measures respond to local buffering even with unchanged bulk pH. Large bulk acid shifts can also depress transmission.",
+  "limits": "Different preparations and miniature versus spontaneous events.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-17321506",
+    "pmid-21106843"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "17321506"
+}

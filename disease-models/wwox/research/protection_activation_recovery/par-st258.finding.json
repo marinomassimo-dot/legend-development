@@ -1,0 +1,26 @@
+{
+  "id": "par-st258",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 23,
+  "topics": [
+    "SLC4A4",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-as258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Specificity test",
+  "finding": "22 of 100 related coding path contrasts reach the same aggregate fold. Three of 35 layouts reach the geometric fold.",
+  "limits": "Post hoc controls, shared cohort, no significance test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082"
+}

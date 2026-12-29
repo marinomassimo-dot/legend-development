@@ -1,0 +1,27 @@
+{
+  "id": "par-rv263",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "trade263.md",
+  "line": 9,
+  "topics": [
+    "HCN1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-co263"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Residual voltage",
+  "finding": "A 4.4 mV initial voltage difference becomes a trough or excursion difference depending on the match.",
+  "limits": "Conditional on sample support and class.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

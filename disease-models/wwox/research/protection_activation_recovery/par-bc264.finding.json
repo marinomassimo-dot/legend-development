@@ -1,0 +1,29 @@
+{
+  "id": "par-bc264",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 14,
+  "topics": [
+    "SLC4A4",
+    "SLC1A2",
+    "pH"
+  ],
+  "related": [
+    "finding:par-wi264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Boundary crossing",
+  "finding": "A five percent change in the CO2 ratio opens a narrow 1.05 mV interval in one sensitivity scenario.",
+  "limits": "The voltage and CO2 changes required may never occur.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-38067105",
+    "pmid-9822723"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

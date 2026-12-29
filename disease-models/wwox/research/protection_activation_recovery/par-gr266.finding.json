@@ -1,0 +1,27 @@
+{
+  "id": "par-gr266",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "independent266.md",
+  "line": 5,
+  "topics": [
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-lt265"
+  ],
+  "context": "WWOX · cycle 266 · public research",
+  "endpoint": "Command grid",
+  "finding": "Adjusting current and fitted offset retains a 3.92 percent motor timing prediction gain.",
+  "limits": "The fitted offset derives from firing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.88",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "bd93d3c13080a378f5e771402ad3ad6fc0a697aa",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

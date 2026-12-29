@@ -1,0 +1,27 @@
+{
+  "id": "par-id273",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 9,
+  "topics": [
+    "pH",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-mb273"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "Identifiability",
+  "finding": "If simultaneous pairs have other margins no positive population floor is established.",
+  "limits": "No sustained recovery or physiological weak input test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-27358457"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

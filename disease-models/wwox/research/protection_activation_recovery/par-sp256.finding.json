@@ -1,0 +1,27 @@
+{
+  "id": "par-sp256",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source256.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "Astrocytes",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:par-id255"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Span control",
+  "finding": "Wwox remained unusual among expression- and coding-span-matched transcripts in broad lineage gates.",
+  "limits": "Descriptive neighbors do not control locus-specific recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

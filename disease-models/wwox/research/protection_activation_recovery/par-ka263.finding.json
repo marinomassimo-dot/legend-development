@@ -1,0 +1,30 @@
+{
+  "id": "par-ka263",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "trade263.md",
+  "line": 27,
+  "topics": [
+    "KCNJ10",
+    "SLC1A2",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-pr263",
+    "finding:par-or262"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Kinetic alternative",
+  "finding": "Voltage-dependent transporter kinetics could explain weaker local removal without a change in substrate abundance.",
+  "limits": "Separate local voltage and somatic clamp comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-35084774",
+    "pmid-35484406"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "35084774"
+}

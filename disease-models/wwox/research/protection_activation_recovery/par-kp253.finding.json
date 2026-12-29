@@ -1,0 +1,26 @@
+{
+  "id": "par-kp253",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "arrival253.md",
+  "line": 23,
+  "topics": [
+    "Potassium",
+    "Norepinephrine"
+  ],
+  "related": [
+    "finding:par-mg252"
+  ],
+  "context": "WWOX · cycle 253 · public research",
+  "endpoint": "Spatial contrast",
+  "finding": "The high potassium perfusate site had higher NE in both awake mouse two-probe contrasts.",
+  "limits": "Twenty-minute collection and incomplete pairing across readouts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.75",
+  "evidence_sets": [
+    "pmid-37774097"
+  ],
+  "show_limits": true,
+  "source_blob": "e6b2bb9e9bcc06f10cbae9bf49555bc5a23a89ac",
+  "portfolio": "RP-082"
+}

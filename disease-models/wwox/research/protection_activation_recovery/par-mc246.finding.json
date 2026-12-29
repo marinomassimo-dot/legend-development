@@ -1,0 +1,27 @@
+{
+  "id": "par-mc246",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split246.md",
+  "line": 7,
+  "topics": [
+    "SLC4A4",
+    "GJA1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-sb245"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "Mutant contrast",
+  "finding": "Positive Slc4a4 and Gja1 correlations in P47T persist after individual omissions with regional size centering.",
+  "limits": "Small selected groups and repeated tags.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082"
+}

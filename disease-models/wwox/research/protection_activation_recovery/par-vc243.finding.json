@@ -1,0 +1,28 @@
+{
+  "id": "par-vc243",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "phase243.md",
+  "line": 19,
+  "topics": [
+    "KCNQ2",
+    "Kv7",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-sg242"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Voltage contrast",
+  "finding": "Retigabine increased the axonal volley at high K with no detected effect at 2.5 mM.",
+  "limits": "Short-term recordings and different perturbations. No demonstration of ordinary functional gain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-16840518"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "16840518"
+}
