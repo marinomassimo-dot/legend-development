@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is kinase localization more informative than bulk reserve?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 185 · targeted results. PMID 42039528, PMID 20445106 and PMID 11729098.",
+ "causal_statement": "Mitochondrial proximity might condition whether local ATP-sensitive channels respond to phosphocreatine during repeated inhibitory activity.",
+ "falsifier": "Comparable channel behavior and late charge at matched calcium and demand across terminal occupancy despite verified changes of local CK flux would weaken the proposal.",
+ "transfer_limit": "The joint RNA contrast was selected after inspection. Retinal localization and cardiac KATP evidence do not demonstrate cortical coupling.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/selection185.md) · RP-082"
+ ]
+}

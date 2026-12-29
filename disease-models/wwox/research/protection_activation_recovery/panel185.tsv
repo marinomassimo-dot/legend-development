@@ -1,0 +1,17 @@
+setting	class	pool	markers	controls	spread	at_least	q025	median	q975	genes
+main	interaction	panel	26	425	1.909151	401	1.851915	2.625412	5.500871	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+main	interaction	matched_variation	13	425	1.909151	69	1.325535	1.680104	2.278645	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+main	SST	panel	26	425	1.72321	400	1.669768	2.259671	3.924764	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+main	SST	matched_variation	14	425	1.72321	79	1.292149	1.558448	1.988948	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2a,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+low	interaction	panel	26	447	1.894748	427	1.82493	2.565829	4.975657	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+low	interaction	matched_variation	13	447	1.894748	78	1.348794	1.663552	2.209931	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+low	SST	panel	26	447	1.714701	422	1.644224	2.172521	3.842253	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+low	SST	matched_variation	14	447	1.714701	79	1.304294	1.549407	1.962777	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2a,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+high	interaction	panel	26	496	1.933827	481	1.917307	2.840929	7.054854	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+high	interaction	matched_variation	13	496	1.933827	124	1.362898	1.721995	2.445101	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+high	SST	panel	26	496	1.74759	481	1.742605	2.361014	4.574689	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+high	SST	matched_variation	14	496	1.74759	132	1.328349	1.607746	2.183917	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2a,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+guide	interaction	panel	26	382	1.780212	379	1.918786	2.808065	5.95066	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+guide	interaction	matched_variation	13	382	1.780212	144	1.352768	1.697607	2.39491	Ckb,Ckmt1,Mpc1,Slc38a1,Ldhb,Gls,Grin1,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+guide	SST	panel	26	382	1.775543	364	1.727144	2.371478	4.343951	Wwox,Ckb,Ckmt1,Kcnj11,Abcc8,Mpc1,Mpc2,Sirt3,Slc6a8,Slc38a1,Slc38a2,Ldha,Ldhb,Oxct1,Bdh1,Srr,Gls,Grin1,Grin2a,Grin2b,Grin2d,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
+guide	SST	matched_variation	15	382	1.775543	87	1.306111	1.615352	2.142634	Ckb,Ckmt1,Mpc1,Slc38a1,Slc38a2,Ldhb,Gls,Grin1,Grin2a,Grin2b,Syt1,Kcnc1,Kcnc2,Gad1,Slc32a1
