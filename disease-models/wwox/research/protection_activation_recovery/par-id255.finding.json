@@ -1,0 +1,29 @@
+{
+  "id": "par-id255",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "duration255.md",
+  "line": 27,
+  "topics": [
+    "WWOX",
+    "Astrocytes",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:par-cp255",
+    "finding:par-so255"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Identity warning",
+  "finding": "Low Wwox signal in astrocyte-enriched nuclei challenges a simple lineage assignment.",
+  "limits": "CC1 protein validation addresses another glial compartment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "gse158684",
+    "pmid-33914858"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082"
+}

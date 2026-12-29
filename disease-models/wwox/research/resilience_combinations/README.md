@@ -1558,3 +1558,9 @@ Keep spike timing, failures and postsynaptic output as separate endpoints. Do no
 [Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md) · [Paired review](2026-12-29.76.json)
 
 Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
+
+### Cycle 255 · 2026-12-29 14:45:52 UTC
+
+[Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md) · [Paired review](2026-12-29.77.json)
+
+Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.

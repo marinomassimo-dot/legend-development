@@ -7052,3 +7052,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Physiological mice and dissociated cells, distinct compartments and timing. No WWOX intervention.
 - [Cycle 254 · Potassium can modify performance without identifying the pH signal](protection_activation_recovery/state254.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-337 — Which state transition would explain different activity while energy is still available?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 255 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** A higher exit rate may reduce state occupancy even if many episodes start. Direct cortical pH or redox attribution requires separate measurements.
+- **Falsifying experiment / counter:** Loss of the duration contrast when censored bouts are reconstructed would defeat the persistence reading.
+- **Transfer limit to WWOX:** Two-hour non-WWOX summaries and separate pooled mouse nuclear data. No attribution to a clinical event.
+- [Cycle 255 · When occupied time changes, check the denominator for staying and entering](protection_activation_recovery/duration255.md) · RP-082
+- **Not medical advice.**

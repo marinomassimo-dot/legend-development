@@ -1,0 +1,7 @@
+pulse_mM	arm	control_rate	control_amp	rate	amp	rate_ratio	amp_ratio	implied_duration_ratio	amp_ratio_minus_break_even
+5	ambiguous_middle	0.44	0.92	0.42	0.92	0.9545455	1.0	1.047619	0.0454545
+5	NA_plus_TTX	0.44	0.92	0.42	0.91	0.9545455	0.9891304	1.0362319	0.034585
+15	ambiguous_middle	0.87	2.56	0.7	2.52	0.8045977	0.984375	1.2234375	0.1797773
+15	NA_plus_TTX	0.87	2.56	0.65	2.49	0.7471264	0.9726563	1.301863	0.2255298
+30	ambiguous_middle	1.42	5.99	0.8	5.94	0.5633803	0.9916528	1.7601836	0.4282725
+30	NA_plus_TTX	1.42	5.99	0.9	5.76	0.6338028	0.9616027	1.5171953	0.3277999

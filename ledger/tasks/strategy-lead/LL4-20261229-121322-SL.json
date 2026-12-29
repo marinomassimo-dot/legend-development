@@ -425,6 +425,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.76.json"
         }
       ]
+    },
+    "OBJ_255": {
+      "order": 255,
+      "steps": [
+        {
+          "step": "Separate state entry, duration and spectral amplitude in the public sleep data.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Compare clearance by time, slope and mass at matched peak load.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Test WWOX population support for glial and neuronal pH control.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Choose a functional antioxidant and energy comparison conditional on preserved recruitment.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.77.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -526,11 +556,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Independent public review adr254. Counterexamples in mouse olfactory glia and opposed K recovery measures. Separate concentration, volume, K mass and cell pH. PMID 42013853 abstract and doi:10.1186/s12964-026-03055-z Results, no WWOX inference.",
       "updated": "2026-12-29T14:27:16Z"
+    },
+    "255-b": {
+      "method": "Independent blind method, no access to paper, plot labels, RNA or decision",
+      "question": "Infer feasible state-specific durations from marginal summary bounds before accepting a duration assignment.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:34:15Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh blinded method reader blind255, concealed labels and verdict, no recognition. W maps to V conditional on complete accounting. Bounds are necessary only and per-state risk times are missing. No peer ID or independent dataset.",
+      "updated": "2026-12-29T14:35:23Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 254",
-  "UPDATED_UTC": "2026-12-29T14:30:27Z",
-  "LAST_VERIFIED_BASE": "be375ae7b",
+  "CURRENT_STATE": "Closed cycle 255",
+  "UPDATED_UTC": "2026-12-29T14:45:52Z",
+  "LAST_VERIFIED_BASE": "090cd9d9c",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -634,5 +673,13 @@
     "decision": "Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state. No paired cortical exposure evidence. Performance conditional on an assigned concentration does not establish a delivery advantage.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T14:30:27Z"
+  },
+  "WAVE_255_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/duration255.md#next-four",
+    "review": "2026-12-29.77",
+    "decision": "Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal. Neither a shift in wake occupancy nor a nuclear transcript can improve a joint exposure estimate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:45:52Z"
   }
 }

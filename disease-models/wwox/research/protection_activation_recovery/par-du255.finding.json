@@ -1,0 +1,27 @@
+{
+  "id": "par-du255",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "duration255.md",
+  "line": 9,
+  "topics": [
+    "Wakefulness",
+    "Persistence"
+  ],
+  "related": [
+    "finding:par-oc255"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Duration audit",
+  "finding": "A visible duration assignment conflicts with the minimum implied wake fraction under complete time accounting.",
+  "limits": "Boundary episodes, definitions and table linkage unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "pmid-37774097"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082",
+  "pmid": "37774097"
+}

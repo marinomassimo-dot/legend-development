@@ -53,3 +53,7 @@ Public PV source tables show reproducible additional latency among successes but
 ### [Cycle 254 · Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md)
 
 Assigned potassium shifts late monoamine levels and fixed-speed performance in separate experiments. No within-arm K variation exists in the motor scatterplots. Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state. Physiological mice and dissociated cells, distinct compartments and timing. No WWOX intervention. See DL-MECH-336.
+
+### [Cycle 255 · Cycle 255 · When occupied time changes, check the denominator for staying and entering](../protection_activation_recovery/duration255.md)
+
+In a public mouse vigilance experiment, segment-weighted persistence is more stable to missing linkage than entry rate. Pooled Wwox RNA also shows opposing redox directions. Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal. Two-hour non-WWOX summaries and separate pooled mouse nuclear data. No attribution to a clinical event. See DL-MECH-337.

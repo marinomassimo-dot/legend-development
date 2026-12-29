@@ -359,3 +359,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 253 · Cycle 253 · A slower successful spike and a failed spike need different denominators](arrival253.md) · Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
 
 [Cycle 254 · Cycle 254 · Potassium can modify performance without identifying the pH signal](state254.md) · Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
+
+[Cycle 255 · Cycle 255 · When occupied time changes, check the denominator for staying and entering](duration255.md) · Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
