@@ -1,0 +1,30 @@
+{
+  "id": "par-sa203",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "donor203.md",
+  "line": 37,
+  "topics": [
+    "PCCA",
+    "PCCB",
+    "Biotin"
+  ],
+  "related": [
+    "finding:par-ec203",
+    "finding:par-fp203"
+  ],
+  "context": "WWOX · cycle 203 · public research",
+  "endpoint": "New discrepancy",
+  "finding": "P17 coding Pcca relative to Pccb is roughly halved in S hippocampus and cortex. Test subunit imbalance against transcript composition.",
+  "limits": "Post hoc contrast. Organoid ratios do not follow the same direction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.25",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "58f123a66e1b7c05949b78c473cbb43eefb995a2",
+  "portfolio": "RP-081"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-st203",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "donor203.md",
+  "line": 35,
+  "topics": [
+    "PCCA",
+    "PCCB",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-ec203",
+    "finding:par-sa203"
+  ],
+  "context": "WWOX · cycle 203 · public research",
+  "endpoint": "Scope test",
+  "finding": "The P47T cortical relative reduction persists on omissions but the size depends on the reference. Cerebellum has opposite direction.",
+  "limits": "Repeated regions and exploratory margins.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.25",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "58f123a66e1b7c05949b78c473cbb43eefb995a2",
+  "portfolio": "RP-081"
+}

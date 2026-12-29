@@ -99,3 +99,7 @@ The strongest new lead is glial coupling in hippocampus. Two nuclear classifiers
 ### [Cycle 202 · Separate ketone rescue from glucose withdrawal and altered firing](../protection_activation_recovery/baseline202.md)
 
 The thalamic experiment does not identify a selective benefit of BHB. Retain the three paired positions and distinguish the C5 intervention from BHB. Audit C7 parent exposure, C5 handling and functional evidence against a C4 route. Proposed evidence qualification only.
+
+### [Cycle 203 · A C5 relay can consume the cofactor it might restore](../protection_activation_recovery/donor203.md)
+
+Weaken the immediate donor rationale for triheptanoin with D-BHB. Preserve exploratory position for a delayed or direct route. A new Pcca to Pccb subunit question remains. Audit Pcca and Pccb isoforms, composition, biotin and assembly before changing the comparison. Proposed evidence qualification only.

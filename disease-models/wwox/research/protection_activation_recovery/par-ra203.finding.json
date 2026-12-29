@@ -1,0 +1,30 @@
+{
+  "id": "par-ra203",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "donor203.md",
+  "line": 7,
+  "topics": [
+    "Triheptanoin",
+    "Ketones",
+    "Propionyl-CoA"
+  ],
+  "related": [
+    "finding:par-id202",
+    "finding:par-fp203"
+  ],
+  "context": "WWOX · cycle 203 · public research",
+  "endpoint": "Route ambiguity",
+  "finding": "Direct C7 and liver C5 routes can deliver the same terminal three labelled carbons. Distinct metabolite enrichments cannot be read as fractional conversion.",
+  "limits": "No cell-specific or route-specific rate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.25",
+  "evidence_sets": [
+    "pmid-23072752",
+    "pmid-19666922"
+  ],
+  "show_limits": true,
+  "source_blob": "58f123a66e1b7c05949b78c473cbb43eefb995a2",
+  "portfolio": "RP-082",
+  "pmid": "23072752"
+}
