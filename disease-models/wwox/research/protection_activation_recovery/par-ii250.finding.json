@@ -1,0 +1,29 @@
+{
+  "id": "par-ii250",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "search250.md",
+  "line": 25,
+  "topics": [
+    "HCN1",
+    "KCNQ2",
+    "PVALB",
+    "Kir"
+  ],
+  "related": [
+    "finding:par-mu250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Input",
+  "finding": "Peak voltage can respond differently to weak and strong inputs under HCN and M-current interaction.",
+  "limits": "Kir evidence in PV and M-current interaction in pyramidal neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-41974795",
+    "pmid-19363490"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

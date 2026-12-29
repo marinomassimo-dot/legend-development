@@ -33,3 +33,7 @@ In a postnatal mosaic, cortical Pvalb Kcnq5 is higher and Gpx1 lower than two co
 ### [Cycle 249 · Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md)
 
 Pvalb Kcnq5 RNA remains higher in a mosaic mouse after matching shared animals. The apparent extra rise relative to other interneurons depends on scale. Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation. Post hoc within a single mosaic study. No verified WWOX-specific PV channel current. See DL-MECH-331.
+
+### [Cycle 250 · Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](../protection_activation_recovery/search250.md)
+
+Kcnq5 elevation is distributed across Pvalb profiles. The joint Gpx1 signal loses exceptional status under equal readout selection. Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available. Distinct cell types and experiments. No direct Wwox PV axon measurement. See DL-MECH-332.

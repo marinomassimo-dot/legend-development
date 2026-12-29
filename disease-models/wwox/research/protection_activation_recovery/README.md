@@ -349,3 +349,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](redox248.md) · Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
 
 [Cycle 249 · Cycle 249 · A larger relative increase need not identify the affected interneuron](subunit249.md) · Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
+
+[Cycle 250 · Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](search250.md) · Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.

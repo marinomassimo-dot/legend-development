@@ -275,6 +275,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.71.json"
         }
       ]
+    },
+    "OBJ_250": {
+      "order": 250,
+      "steps": [
+        {
+          "step": "How do detection, intensity and inhibitory subtype affect the Kcnq5 result?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "When do muscarinic gating, peroxide and shunting predict opposing effects?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "What separates weak input effects of Kir, HCN and KATP from Kv7?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "Can paired support improve first recruitment at a cost to spike timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.72.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -349,11 +379,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Independent public review kv249. Goff Fig6 cortical VIP enrichment and little PV RNA, Jing Fig7D PV Kv7.2 contribution. Distinguish intrinsic firing and late inhibitory output before inferring Kv7.5. No direct WWOX subunit evidence.",
       "updated": "2026-12-29T13:34:19Z"
+    },
+    "250-BR": {
+      "method": "Blind Reviewer method, no shared context. Aggregate diagnostics only.",
+      "question": "What meaning can be attached to a joint threshold count when outcomes were selected after inspection? Name a stronger adversarial test.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:42:26Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind250 fresh blind audit. Hidden names, verdict, predictions. No recognition. Four-threshold dominance can be sparse for ordinary points. Compare maximum of weakest empirical percentiles across all ordered feature pairs per focal label. No functional claims.",
+      "updated": "2026-12-29T13:43:45Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 249",
-  "UPDATED_UTC": "2026-12-29T13:36:15Z",
-  "LAST_VERIFIED_BASE": "62de48b0d",
+  "CURRENT_STATE": "Closed cycle 250",
+  "UPDATED_UTC": "2026-12-29T13:49:18Z",
+  "LAST_VERIFIED_BASE": "3d94852f4",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -417,5 +456,13 @@
     "decision": "Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation. No pair-specific delivery change. Channel engagement and useful timed output remain separate.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T13:36:15Z"
+  },
+  "WAVE_250_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/search250.md#next-four",
+    "review": "2026-12-29.72",
+    "decision": "Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available. Keep delivery constraints unchanged. Transcript selection and control pharmacology supply no new combination exposure evidence.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:49:18Z"
   }
 }

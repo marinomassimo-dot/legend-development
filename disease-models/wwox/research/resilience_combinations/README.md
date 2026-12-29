@@ -1528,3 +1528,9 @@ Prioritize the subtype test and antioxidant turnover. Inhibition alone can impro
 [Cycle 249 · A larger relative increase need not identify the affected interneuron](../protection_activation_recovery/subunit249.md) · [Paired review](2026-12-29.71.json)
 
 Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
+
+### Cycle 250 · 2026-12-29 13:49:18 UTC
+
+[Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](../protection_activation_recovery/search250.md) · [Paired review](2026-12-29.72.json)
+
+Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.

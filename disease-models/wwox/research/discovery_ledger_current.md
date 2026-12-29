@@ -6997,3 +6997,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Post hoc within a single mosaic study. No verified WWOX-specific PV channel current.
 - [Cycle 249 · A larger relative increase need not identify the affected interneuron](protection_activation_recovery/subunit249.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-332 — Can an energetic recovery process itself temporarily limit PV axon transmission?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 250 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Electrogenic pump recovery not offset by HCN may reduce spike propagation even when ATP is maintained.
+- **Falsifying experiment / counter:** No effect on native propagation delay or failure during measured pump recovery at equal work would weaken this explanation.
+- **Transfer limit to WWOX:** Distinct cell types and experiments. No direct Wwox PV axon measurement.
+- [Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](protection_activation_recovery/search250.md) · RP-082
+- **Not medical advice.**
