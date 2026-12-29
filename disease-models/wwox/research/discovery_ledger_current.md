@@ -6920,3 +6920,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One hippocampal pool per group, neuronal deletion, no observed pump substitution. Transport and energetic inputs in the model are assumed.
 - [Decision and replay](drug_repurposing/pump_reserve/README.md)
 - **Not medical advice.**
+
+### DL-MECH-325 — H-RS-03N. Terminal protection with incomplete NAD replenishment
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Kepler LL4-KE-NAD-20261229. Public GSE158684 secondary analysis in presynaptic_nad_20261229/cycle2.md and PMID 34403688, Figs. 1–2 and 4–5. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/terminal-nad.json`.
+- **Causal statement:** If WWOX-deficient excitatory neurons retain a limited final NaAD amidation capacity, a deamidated precursor might damp SARM1 through NaMN without sufficient new NAD for repeated transmission. The isolated nuclear RNA shift is a reason to challenge this premise.
+- **Falsifying experiment / counter:** Retire the conversion explanation if NaAD-to-NAD transfer is intact after accounting for entry, compartment and work, or if no local deficit exists. Separate reduced SARM1-dependent cleavage from greater initial reserve.
+- **Transfer limit to WWOX:** A conditional mouse study with one released nuclear matrix per arm and non-WWOX injury evidence cannot predict amidation, presynaptic NAD or release in human WWOX-null neurons. Bulk tissue and organoids challenge generalization.
+- [Analysis and competing explanations](presynaptic_nad_20261229/cycle2.md)
+- **Not medical advice.**
