@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 257 · 2026-12-29 15:11:51 UTC
+
+[Paired delivery review](2026-12-29.79.json) · [Evidence and decision](../../protection_activation_recovery/tails257.md)
+
+Disposition weakens for simultaneous exposure. Reversible conversion and sparse adult CSF quantification leave use in the same neural compartment unverified.
+
 ### Cycle 256 · 2026-12-29 14:56:54 UTC
 
 [Paired delivery review](2026-12-29.78.json) · [Evidence and decision](../../protection_activation_recovery/source256.md)

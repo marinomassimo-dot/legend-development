@@ -1570,3 +1570,9 @@ Compare weak recruitment, continued activity and re-entry separately. Audit glia
 [Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md) · [Paired review](2026-12-29.78.json)
 
 Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
+
+### Cycle 257 · 2026-12-29 15:11:51 UTC
+
+[Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md) · [Paired review](2026-12-29.79.json)
+
+Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.

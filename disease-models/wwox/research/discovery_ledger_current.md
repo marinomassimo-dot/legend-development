@@ -7074,3 +7074,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One mouse pool per condition. Restricted mixture assumptions, no confirmed neuronal surface isoform or interaction.
 - [Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](protection_activation_recovery/source256.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-339 — Can cortical terminal usage diverge while hippocampal Slc4a4 changes without a terminal shift?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 257 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** If the terminal contrast persists at matched lineage, test compartment-specific surface transporter and sodium-dependent recovery.
+- **Falsifying experiment / counter:** Loss of the contrast with direct junctions or maturation adjustment would favor allocation or composition.
+- **Transfer limit to WWOX:** Estimated RNA in a single mouse cohort. The complementary neuronal localization study and delivery studies did not model WWOX loss.
+- [Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](protection_activation_recovery/tails257.md) · RP-082
+- **Not medical advice.**

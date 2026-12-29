@@ -363,3 +363,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 255 · Cycle 255 · When occupied time changes, check the denominator for staying and entering](duration255.md) · Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
 
 [Cycle 256 · Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](source256.md) · Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
+
+[Cycle 257 · Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](tails257.md) · Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.

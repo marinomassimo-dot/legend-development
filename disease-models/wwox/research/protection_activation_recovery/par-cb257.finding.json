@@ -1,0 +1,30 @@
+{
+  "id": "par-cb257",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "tails257.md",
+  "line": 21,
+  "topics": [
+    "SLC7A11",
+    "pH",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-vw257",
+    "finding:par-su256"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Chemical bound",
+  "finding": "Single monoanion chemistry alone permits at most 10.7 percent gain under a 0.044 unit external shift.",
+  "limits": "Fixed substrate and affinity. Local changes and transporter regulation unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "pmid-6113240",
+    "pmid-2858219"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082",
+  "pmid": "6113240"
+}

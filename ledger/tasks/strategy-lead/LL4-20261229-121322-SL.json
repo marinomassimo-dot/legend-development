@@ -485,6 +485,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.78.json"
         }
       ]
+    },
+    "OBJ_257": {
+      "order": 257,
+      "steps": [
+        {
+          "step": "Cross-check dentate expression in Hipposeq and audit identifiable Slc4a4 splice features in Wwox tissue.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Evaluate neuronal bicarbonate direction under physiological load and matched K.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Separate extracellular pH sensitivity of cystine exchange from Slc7a11 abundance.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Evaluate pair selection conditional on extracellular chemistry, uptake and target access.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.79.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -604,11 +634,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Bic256 independent physiology, public targeted results. PMID 21562261 verified via PMC3135169. Quantify neuronal NBCe1 versus extracellular and astrocyte pH without inferring chloride rescue from protein. Contrasts in PMID 37881493.",
       "updated": "2026-12-29T14:55:11Z"
+    },
+    "257-exposure": {
+      "method": "Fresh Galeno-method 2.0 public review",
+      "question": "Does chemistry of NAC or sulforaphane change effective exposure to their partner before reaching a neural compartment?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:58:53Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "delivery257 verified Galeno v2.0 e1b5ebe25, full public mandate, no ranks. SFN-NAC reversible but no proof of joint delivery. PMC8508668 Fig2A-B mixed vs single, PMID31145451 Fig3 redox advantage.",
+      "updated": "2026-12-29T15:05:58Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 256",
-  "UPDATED_UTC": "2026-12-29T14:56:55Z",
-  "LAST_VERIFIED_BASE": "6af199e32",
+  "CURRENT_STATE": "Closed cycle 257",
+  "UPDATED_UTC": "2026-12-29T15:11:51Z",
+  "LAST_VERIFIED_BASE": "24f558b16",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -728,5 +767,13 @@
     "decision": "Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure. No effective paired neuronal concentrations were established. Changes in EPSCs crossed direction in a non-WWOX circuit.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T14:56:55Z"
+  },
+  "WAVE_257_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/tails257.md#next-four",
+    "review": "2026-12-29.79",
+    "decision": "Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison. Disposition weakens for simultaneous exposure. Reversible conversion and sparse adult CSF quantification leave use in the same neural compartment unverified.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T15:11:51Z"
   }
 }

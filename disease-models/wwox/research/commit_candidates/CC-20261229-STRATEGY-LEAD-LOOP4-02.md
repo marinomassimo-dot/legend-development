@@ -61,3 +61,7 @@ In a public mouse vigilance experiment, segment-weighted persistence is more sta
 ### [Cycle 256 · Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](../protection_activation_recovery/source256.md)
 
 Dentate-like excitatory Slc4a4 has a larger loss than outside the gate and survives a conditional contamination bound. Glial Gsr and Gclc rise while Slc7a11 falls. Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure. One mouse pool per condition. Restricted mixture assumptions, no confirmed neuronal surface isoform or interaction. See DL-MECH-338.
+
+### [Cycle 257 · Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](../protection_activation_recovery/tails257.md)
+
+Dentate Slc4a4 has independent expression support. B/C terminal estimates diverge in cortex. Sodium recovery may affect late transport direction. Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison. Estimated RNA in a single mouse cohort. The complementary neuronal localization study and delivery studies did not model WWOX loss. See DL-MECH-339.
