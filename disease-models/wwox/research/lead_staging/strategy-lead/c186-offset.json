@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can calcium temporarily offset declining terminal energy?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 186 · targeted results. PMID 34190042, PMID 31862210, PMID 36274588 and PMID 38758651.",
+ "causal_statement": "Weaker mitochondrial calcium uptake may increase early release while limiting the reserve available for subsequent inhibition.",
+ "falsifier": "Preserved local energetics and unchanged residual calcium despite impaired recovery of late inhibition would weaken this explanation.",
+ "transfer_limit": "Contrasting excitatory systems and one PV positioning model. No evidence that this explains the Wwox subtype result.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/composition186.md) · RP-082"
+ ]
+}

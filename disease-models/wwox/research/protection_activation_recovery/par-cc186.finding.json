@@ -1,0 +1,29 @@
+{
+  "id": "par-cc186",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "composition186.md",
+  "line": 21,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-se185",
+    "finding:par-ac186",
+    "finding:par-sc186"
+  ],
+  "context": "WWOX · cycle 186 · public research",
+  "endpoint": "Conditional comparison",
+  "finding": "Kinase deviations are more distinctive than channel deviations under conditional linear fits.",
+  "limits": "Shared expression data. Not a causal or prospective test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.08",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "71e8717881d4841cb7d94796610f4d96a4a73879",
+  "portfolio": "RP-081"
+}

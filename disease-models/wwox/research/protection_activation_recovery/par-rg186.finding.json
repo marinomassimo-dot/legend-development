@@ -1,0 +1,28 @@
+{
+  "id": "par-rg186",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "composition186.md",
+  "line": 13,
+  "topics": [
+    "SST",
+    "WWOX",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-bg185",
+    "finding:par-oi186"
+  ],
+  "context": "WWOX · cycle 186 · public research",
+  "endpoint": "Robustness grid",
+  "finding": "696 settings per perturbation cover cellular and technical differences.",
+  "limits": "Repeated observations from one mosaic study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.08",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "71e8717881d4841cb7d94796610f4d96a4a73879",
+  "portfolio": "RP-081"
+}

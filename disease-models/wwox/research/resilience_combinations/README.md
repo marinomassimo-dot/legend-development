@@ -1144,3 +1144,9 @@ Both creatine kinase transcripts and both KATP partners distinguish cell context
 [Testing the kinase and KATP contrast against alternative perturbations](../protection_activation_recovery/selection185.md) · [Paired review](2026-12-29.07.json)
 
 The fixed four-gene contrast is uncommon. Flexible marker selection and weak evidence of Wwox depletion in SST limit specificity. Keep reserve comparisons conditional.
+
+### Cycle 186 · 2026-12-29 02:00:08 UTC
+
+[Separating kinase balance from channel state and calcium-dependent release](../protection_activation_recovery/composition186.md) · [Paired review](2026-12-29.08.json)
+
+The SST kinase pattern persists across matching choices. The channel result has exceptions. Weaken the calcium bypass rationale for lactate plus pyruvate while retaining both positions.

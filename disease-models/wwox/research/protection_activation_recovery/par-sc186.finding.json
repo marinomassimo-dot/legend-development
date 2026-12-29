@@ -1,0 +1,28 @@
+{
+  "id": "par-sc186",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "composition186.md",
+  "line": 15,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "SST"
+  ],
+  "related": [
+    "finding:par-ks185",
+    "finding:par-rg186"
+  ],
+  "context": "WWOX · cycle 186 · public research",
+  "endpoint": "Surviving contrast",
+  "finding": "SST kinase fold ratio remains under one across all settings. Wwox itself changes direction.",
+  "limits": "Survivor and post-perturbation selection remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.08",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "71e8717881d4841cb7d94796610f4d96a4a73879",
+  "portfolio": "RP-077"
+}
