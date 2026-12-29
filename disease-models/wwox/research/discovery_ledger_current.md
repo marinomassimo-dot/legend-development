@@ -7283,3 +7283,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Rat CA3 event summaries and mouse ramps do not identify a WWOX interval or compound effect.
 - [Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](protection_activation_recovery/lag273.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-358 — Can weak recruitment fail after the target chloride signal has returned?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 274 · RP-082.
+- **Causal statement:** Residual conductance or acid-dependent transmission may limit weak responses after a chloride signal subsides.
+- **Falsifying experiment / counter:** At equal input, match reversal, conductance, pH and preceding work. Failure of arriving spikes or of release without any target abnormality redirects the comparison.
+- **Transfer limit to WWOX:** Median curves in non-Wwox slices cannot determine seconds or paired function.
+- [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](protection_activation_recovery/ion274.md) · RP-082
+- **Not medical advice.**

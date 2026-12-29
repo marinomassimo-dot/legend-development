@@ -1672,3 +1672,9 @@ Preserve weak access and matched late output together. No channel-specific or de
 [Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](../protection_activation_recovery/lag273.md) · [Paired review](2026-12-29.95.json)
 
 Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.
+
+### Cycle 274 · 2026-12-29 23:22:08 UTC
+
+[Cycle 274 · The largest acid shift and the latest recovery occur in different cells](../protection_activation_recovery/ion274.md) · [Paired review](2026-12-29.96.json)
+
+Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery.

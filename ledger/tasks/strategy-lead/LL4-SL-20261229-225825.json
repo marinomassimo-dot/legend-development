@@ -1,0 +1,147 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "strategy-lead",
+  "PRIORITY": "Operator",
+  "ACCEPTANCE_CRITERIA": "Four linked decisions and next questions per cycle, local registries, graph, paired timestamped rankings, report, self-evaluation.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent reader when consequential. No clinical claims.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Plan before each new analysis",
+    "Link four answers and remaining uncertainty",
+    "Validate derived views and paired decisions",
+    "Close window and report"
+  ],
+  "TASK_ID": "LL4-SL-20261229-225825",
+  "OBJECTIVE": "LEGEND Loop 4. Eight hybrid hours with fresh strategic perspectives. Start from the four questions of cycle 273.",
+  "SCOPE": "Public disease-level research only. Kepler, Lavoisier, Galeno and independent readers. No patient data, clinical guidance, lab restart or periodic automation. Check local and remote release separately.",
+  "START_UTC": "2026-12-29T22:58:25Z",
+  "DEADLINE_UTC": "2026-12-30T06:58:25Z",
+  "BASE": "837f600c1",
+  "DEPENDENCIES": [
+    "93f5de138 / cycle 273 local only",
+    "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery on task/sl-loop4-274",
+  "INTERNAL_EDGES": [
+    "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_274": {
+      "order": 274,
+      "started": "2026-12-29T23:00:37Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/lag273.md",
+      "steps": [
+        {
+          "step": "Does a delayed weak response in Wwox tissue track intracellular bicarbonate, CO2 or pH once potassium and glial pH have normalized?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md"
+        },
+        {
+          "step": "Which cell fails first during this interval, an inhibitory neuron at recruitment, its terminal at release or the target at native chloride?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md"
+        },
+        {
+          "step": "Does varying the time between identical weak inputs expose a Kv7 or HCN signature at comparable membrane voltage and energy state?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md"
+        },
+        {
+          "step": "Does creatine with pyruvate improve both first access and repeated inhibition beyond either constituent once lactate, local buffering and substrate utilization are accounted for?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.96.json"
+        }
+      ],
+      "finished": "2026-12-29T23:22:08Z"
+    }
+  },
+  "HANDOFFS": [
+    {
+      "id": "LL4-274-LA",
+      "reader": "Lavoisier",
+      "brief": "Discriminate recruitment from pre and postsynaptic changes under pH stress at native chloride.",
+      "method": "Named persistent peer, existing setting, public only",
+      "state": "answered",
+      "utc": "2026-12-29T23:00:37Z",
+      "evidence": "Lavoisier separates spike arrival, release, chloride and input conductance. PMID 22496577 and 25392490. Test absolute restraint rather than IPSP voltage alone.",
+      "last_update": "2026-12-29T23:17:14Z"
+    },
+    {
+      "id": "LL4-274-KE",
+      "reader": "Kepler",
+      "brief": "Independent counterexample to neuronal acidosis preventing useful firing and release. Separate CO2 and HCO3.",
+      "method": "Persistent peer alongside named Lavoisier. Distinct voltage and release questions and available capacity for two named consultations. No nested agents.",
+      "state": "answered",
+      "utc": "2026-12-29T23:11:47Z",
+      "evidence": "Kepler identifies purines as a competing explanation under hypercapnia. Figures 4 and 5A of Dulla 2005, plus 2009. Blocking A1 may also remove burst restraint.",
+      "last_update": "2026-12-29T23:17:14Z"
+    },
+    {
+      "id": "LL4-274-GA",
+      "reader": "Galeno",
+      "brief": "Could complementary substrates influence local pH and weak recruitment beyond their component-only effects? Check CNS forms, coexposure and comparators.",
+      "method": "Named persistent peer Galeno 2.0, open first read. Kepler returned, Lavoisier pending.",
+      "state": "answered",
+      "utc": "2026-12-29T23:14:46Z",
+      "evidence": "Galeno 2.0 plus Explore First 3.5. Keep rankings. PMID 25538552 Figure 4C-F shows preserved oscillation frequency can coexist with weaker amplitude. Prior ranking exposure declared.",
+      "last_update": "2026-12-29T23:19:46Z"
+    },
+    {
+      "id": "LL4-F01",
+      "reader": "Independent strategic reader",
+      "brief": "Starting from the original question and evidence, where would the next two hours be best invested?",
+      "method": "Fork with no inherited conversation or access to the prior path. First strategic interruption.",
+      "state": "answered",
+      "utc": "2026-12-29T23:17:14Z",
+      "evidence": "F01 suggested preserving discrimination at matched false alarm rates. Compare recruitment-only sufficiency with native chloride failure after firing recovers. No paired intervention inferred.",
+      "last_update": "2026-12-29T23:17:57Z"
+    }
+  ],
+  "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
+  "NEXT_ACTION": "Does a common Slc4a8 or Slc4a10 abundance signal survive region, neuronal denominators, P47T and organoid comparisons? ",
+  "CURRENT_STATE": "IN_PROGRESS",
+  "UPDATED_UTC": "2026-12-29T23:22:08Z",
+  "LAST_VERIFIED_BASE": "7fd82bf9c5bf5b6521921c8189ddd26e56892a0e",
+  "WAVE_274_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
+    "review": "2026-12-29.96",
+    "decision": "Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery. Creatine plus pyruvate retains delivery rank 9. Replacing glucose with pyruvate can maintain oscillations at lower amplitude. Neither coexposure nor benefit at matched substrate use is known.",
+    "status": "Local on research branch",
+    "utc": "2026-12-29T23:22:08Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "ov350-creatine",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-ion274",
+      "par-med274",
+      "par-lag274",
+      "par-vivo274",
+      "par-rev274",
+      "par-cond274",
+      "par-ih274",
+      "par-wash274",
+      "par-gam274",
+      "par-hit274"
+    ]
+  },
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four"
+}

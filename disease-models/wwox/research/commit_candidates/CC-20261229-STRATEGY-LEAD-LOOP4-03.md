@@ -1,0 +1,7 @@
+# CC-20261229-STRATEGY-LEAD-LOOP4-03 · Cell-specific recovery and functional recruitment
+
+**Actor** Strategy Lead · **target_wm_version** next after WM_v8.4_2026-12-19 subject to batch inventory · **Change class** MINOR, evidence boundaries only. Pending independent review. Public RP-082 follow-up. Research only.
+
+### [Cycle 274 · The largest acid shift and the latest recovery occur in different cells](../protection_activation_recovery/ion274.md)
+
+Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery. Median curves in non-Wwox slices cannot determine seconds or paired function.

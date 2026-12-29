@@ -1,0 +1,28 @@
+{
+  "id": "par-ion274",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ion274.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "Chloride",
+    "pH"
+  ],
+  "related": [
+    "finding:par-et273"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Cell-specific excursion",
+  "finding": "Median peak acid shifts are larger in PV than pyramidal cells. PV chloride shifts vary widely.",
+  "limits": "Mouse discharges in organotypic slices. Repeated events share neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-37034992"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "37034992"
+}
