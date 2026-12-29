@@ -1,0 +1,30 @@
+{
+  "id": "par-pe201",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sources201.md",
+  "line": 13,
+  "topics": [
+    "KCNJ10",
+    "SLC2A1",
+    "SLC16A1"
+  ],
+  "related": [
+    "finding:par-tc200",
+    "finding:par-ke201"
+  ],
+  "context": "WWOX · cycle 201 · public research",
+  "endpoint": "Profile comparison",
+  "finding": "Kcnj10 relative to profile neighbours is lower in cortex and higher in hippocampus. The two access genes diverge.",
+  "limits": "Comparison with similar profiles does not recover true tissue composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.23",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "d3d52f80b9f69f4aa099f96019894863a66237c4",
+  "portfolio": "RP-081"
+}

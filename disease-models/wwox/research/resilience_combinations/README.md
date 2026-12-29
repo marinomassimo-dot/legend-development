@@ -1234,3 +1234,9 @@ Keep the Wwox delay. Separate synchrony and recruitment and require a common ref
 [A transport phenotype in Kir4.1 deficiency does not transfer as a single Wwox signature](../protection_activation_recovery/glial200.md) · [Paired review](2026-12-29.22.json)
 
 Weaken the shared transporter rationale for creatine plus lactate. Distinguish reduced myelin amount from impaired delivery at the remaining surface.
+
+### Cycle 201 · 2026-12-29 04:20:20 UTC
+
+[Which cells account for substrate transfer signals?](../protection_activation_recovery/sources201.md) · [Paired review](2026-12-29.23.json)
+
+The strongest new lead is glial coupling in hippocampus. Two nuclear classifiers support lower astrocyte Gja1, while oligodendroglial Gjc2 depends on selection. Leave mechanistic and delivery positions in place.

@@ -1,0 +1,29 @@
+{
+  "id": "par-dr201",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "sources201.md",
+  "line": 31,
+  "topics": [
+    "GJA1",
+    "GJC2",
+    "Resilience"
+  ],
+  "related": [
+    "finding:par-ga201",
+    "finding:par-ki200",
+    "finding:par-en201"
+  ],
+  "context": "WWOX · cycle 201 · public research",
+  "endpoint": "Transfer prediction",
+  "finding": "An interrupted handoff could reduce local support despite preserved substrate at the vessel. Compare terminal transfer at matched demand and glial area.",
+  "limits": "No evidence yet for coupling failure in Wwox.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.23",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "d3d52f80b9f69f4aa099f96019894863a66237c4",
+  "portfolio": "RP-077"
+}
