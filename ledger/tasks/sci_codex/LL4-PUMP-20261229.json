@@ -12,8 +12,8 @@
   "deadline": "2026-12-29T16:20:03+00:00",
   "base": "aefb1fc055520fbe6bb3292e48eff1db0cd93335",
   "source": "User-selected extension of finding:nhe-load-decision, contextual overlap with RP-082 cycle 241, 08:20:42 UTC. Independent P series within pump_reserve.",
-  "CURRENT_STATE": "IN_PROGRESS",
-  "MANDATE_STATE": "OPEN",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
   "AUTHORISED_QUEUE": {
     "OBJ_1": {
       "order": 1,
@@ -291,20 +291,23 @@
         },
         {
           "step": "Check gain sensitivity, finalize the Atlas and bilateral ranking check.",
-          "status": "IN_PROGRESS",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/equal_hits.tsv and pump_reserve/paired.tsv"
         },
         {
           "step": "Close the cycle, review both comparison orders, record four successors.",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "pump_reserve/P8.md"
         }
       ]
-    }
+    },
+    "MANDATE_STATE": "COMPLETE"
   },
   "CHECKPOINT": {
-    "last_verified_result": "P8 matched fractional gain analysis, both orders held. 2026-12-29T16:15:11+00:00",
-    "first_incomplete_work": "Verify derived graph, evidence and registry, then close the timed analysis."
+    "last_verified_result": "504e77f6f67cba0869a556e352ca9ec973fce051. Atlas decision found, 46 findings and 135 links checked. Interactive map 71 views, 272 directed connections, 320 calculator checks. Public-source analysis only. Local delivery, no publication.",
+    "first_incomplete_work": "None in this window. Four unstarted questions in pump_reserve/P8.md. A separate mandate is required to start another window."
   },
   "handoffs": {
     "PB01": {
@@ -346,5 +349,8 @@
   "WAVE_4_RESULT": "P4 shared basal input weakens conditional benefits. Ion reference matters. Both orders held, no release. Next four at pump_reserve/P4.md.",
   "WAVE_5_RESULT": "P5 alpha1 compensation indeterminate. Partner advantage reverses by reference. Conditional energy-only and maximum-only responses diverge. Both orders held, no release. Next four at pump_reserve/P5.md.",
   "WAVE_6_RESULT": "P6 less work can mimic rescue. Require matched release and direct uptake with preserved responses. Both orders held, no release. Next four at pump_reserve/P6.md.",
-  "WAVE_7_RESULT": "P7 alpha3 to beta1 also shifts but alpha3 alone changes sign. Peak and decay dissociate even in the one-domain model. Both orders held, no release. Next four at pump_reserve/P7.md."
+  "WAVE_7_RESULT": "P7 alpha3 to beta1 also shifts but alpha3 alone changes sign. Peak and decay dissociate even in the one-domain model. Both orders held, no release. Next four at pump_reserve/P7.md.",
+  "WAVE_8_RESULT": "P8 equal fractional gains favor reserve early and supply late in eight blocks. No measured WWOX treatment response, no release. Both orders held, 73 reconciled per cycle. Next four at pump_reserve/P8.md.",
+  "closed_utc": "2026-12-29T16:20:14+00:00",
+  "review": "Masked reviews changed detection and basal assumptions. Prior familiarity limits blindness. See pump_reserve/README.md. Recheck assumptions on independent function before any compound claim."
 }
