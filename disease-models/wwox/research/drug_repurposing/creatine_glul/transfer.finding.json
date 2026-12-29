@@ -1,0 +1,31 @@
+{
+  "id": "ck-glul-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 23,
+  "topics": [
+    "SLC38A3",
+    "SLC38A5",
+    "GLUL"
+  ],
+  "related": [
+    "finding:ck-glul-location",
+    "finding:ck-glul-release",
+    "finding:ck-glul-sensitivity"
+  ],
+  "context": "Whole tissue and organoid RNA.",
+  "endpoint": "Is transporter RNA low relative to GLUL?",
+  "finding": "Combined ratio 0.504 in Syn deletion cortex and 0.517 in week-15 human organoids versus 0.979 in Syn deletion hippocampus.",
+  "limits": "Cell mixtures and stages differ. Not transport.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true
+}

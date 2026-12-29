@@ -1,0 +1,30 @@
+{
+  "id": "ck-glul-export",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 40,
+  "topics": [
+    "GLUL",
+    "Glutamine",
+    "Creatine"
+  ],
+  "related": [
+    "finding:ck-glul-primary",
+    "finding:ck-glul-release",
+    "finding:ck-glul-decision",
+    "finding:ala-redox-demand"
+  ],
+  "context": "Two bouts of modeled glial work with full PCr recharge.",
+  "endpoint": "Can reserve raise maximal timely glutamine output?",
+  "finding": "At work 8 additional storage raises the maximum in 64 and 32 settings. A cap of 0.30 removes those gains.",
+  "limits": "Assumed reserve and uptake. No WWOX flux, exposure or electrophysiology.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ck-glul-storage-v1"
+  ],
+  "show_limits": true
+}

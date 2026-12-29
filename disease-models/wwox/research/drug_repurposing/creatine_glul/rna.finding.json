@@ -1,0 +1,29 @@
+{
+  "id": "ck-glul-rna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "d400bff36afbc22cc68d27ca08cf8ea6af8f2c1d",
+  "line": 11,
+  "topics": [
+    "CKB",
+    "GLUL",
+    "Creatine"
+  ],
+  "related": [
+    "finding:ck-glul-entry",
+    "finding:ck-glul-sensitivity",
+    "finding:ck-glul-transfer",
+    "finding:ala-redox-rna"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "How do Ckb and Glul change?",
+  "finding": "Weighted RNA ratios in astrocyte-enriched nuclei are 1.47 for Ckb and 1.56 for Glul.",
+  "limits": "Reactive and compositional effects remain possible.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

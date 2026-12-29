@@ -1,0 +1,17 @@
+gate	condition	n	Glul	Ckb	Slc6a8	exporters	Glul_Ckb	Glul_Ckb_Slc6a8	Glul_Ckb_export	Glul_Ckb_export_Slc6a8
+full	control	227	143	161	18	37	109	9	23	2
+full	loss	191	136	150	13	23	116	5	18	0
+clean	control	106	68	73	6	20	48	1	12	0
+clean	loss	92	67	75	4	11	59	2	9	0
+wide	control	421	202	262	39	54	142	12	28	2
+wide	loss	363	177	245	30	31	142	8	21	0
+basic	control	227	143	161	18	37	109	9	23	2
+basic	loss	191	136	150	13	23	116	5	18	0
+noTtr	control	24	13	14	0	2	9	0	1	0
+noTtr	loss	166	119	130	11	21	100	4	16	0
+ex	control	302	30	160	49	4	17	3	1	0
+ex	loss	191	31	121	47	4	20	3	1	0
+vascular	control	60	19	21	4	12	8	0	3	0
+vascular	loss	85	25	36	12	18	12	3	5	1
+oligo	control	24	6	12	3	1	3	1	0	0
+oligo	loss	28	6	14	5	0	1	0	0	0
