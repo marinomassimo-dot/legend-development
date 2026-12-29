@@ -1,0 +1,30 @@
+{
+  "id": "par-lb252",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary252.md",
+  "line": 25,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "Potassium",
+    "Extracellular space"
+  ],
+  "related": [
+    "finding:par-bo252",
+    "finding:par-vo251"
+  ],
+  "context": "WWOX · cycle 252 · public research",
+  "endpoint": "Load boundary",
+  "finding": "Astroglial connexin loss increased normalized K at maximal drive. Space changes provide a competing mechanism.",
+  "limits": "Insufficient for a weak-input or gain-of-coupling claim.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.74",
+  "evidence_sets": [
+    "pmid-16707796",
+    "pmid-21536893"
+  ],
+  "show_limits": true,
+  "source_blob": "07ea46e6cf477373586a2d86c0da89656e733664",
+  "portfolio": "RP-082"
+}

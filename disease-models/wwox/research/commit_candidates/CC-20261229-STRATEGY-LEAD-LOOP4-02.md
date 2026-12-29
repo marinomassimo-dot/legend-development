@@ -41,3 +41,7 @@ Kcnq5 elevation is distributed across Pvalb profiles. The joint Gpx1 signal lose
 ### [Cycle 251 · Cycle 251 · An effective recovery process can temporarily make firing harder](../protection_activation_recovery/pump251.md)
 
 The cortical Pvalb transcript pair does not transfer uniformly. An electrical cost of pumping can outlast the first response. Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating. Extracellular peak times derive from rat hippocampus. Axonal HCN subtype and timing in WWOX remain open. See DL-MECH-333.
+
+### [Cycle 252 · Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md)
+
+Potassium-dependent depolarization can offset pump-associated suppression. Blocker experiments and compartment-specific pH prevent a single interpretation. Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling. Pump affinity and K responses were obtained in different preparations. Scenarios are not measured WWOX parameters. See DL-MECH-334.

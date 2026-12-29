@@ -1540,3 +1540,9 @@ Measure the terminal after recruitment. A hyperpolarizing recovery current can i
 [Cycle 251 · An effective recovery process can temporarily make firing harder](../protection_activation_recovery/pump251.md) · [Paired review](2026-12-29.73.json)
 
 Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
+
+### Cycle 252 · 2026-12-29 14:08:00 UTC
+
+[Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md) · [Paired review](2026-12-29.74.json)
+
+Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.

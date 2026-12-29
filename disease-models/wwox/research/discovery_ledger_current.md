@@ -7019,3 +7019,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Extracellular peak times derive from rat hippocampus. Axonal HCN subtype and timing in WWOX remain open.
 - [Cycle 251 · An effective recovery process can temporarily make firing harder](protection_activation_recovery/pump251.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-334 — Could rapid glial clearance remove compensation for electrogenic pump recovery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 252 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Reducing extracellular K can uncover a transient outward bias while reducing the K-dependent pump component.
+- **Falsifying experiment / counter:** Identical voltage across the K trajectories after matched sodium and activation would defeat this explanation there.
+- **Transfer limit to WWOX:** Pump affinity and K responses were obtained in different preparations. Scenarios are not measured WWOX parameters.
+- [Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](protection_activation_recovery/boundary252.md) · RP-082
+- **Not medical advice.**

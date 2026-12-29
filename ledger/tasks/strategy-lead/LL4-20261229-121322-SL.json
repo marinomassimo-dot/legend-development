@@ -335,6 +335,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.73.json"
         }
       ]
+    },
+    "OBJ_252": {
+      "order": 252,
+      "steps": [
+        {
+          "step": "Could efficient potassium clearance unmask pump-driven inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "Is a relevant activity-linked pH shift localized inside axons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "When does extracellular volume distort coupling or potassium readouts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "Which pair preserves activation without increasing unprompted output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.74.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -418,11 +448,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "blind250 fresh blind audit. Hidden names, verdict, predictions. No recognition. Four-threshold dominance can be sparse for ordinary points. Compare maximum of weakest empirical percentiles across all ordered feature pairs per focal label. No functional claims.",
       "updated": "2026-12-29T13:43:45Z"
+    },
+    "252-AX": {
+      "method": "Independent public physiology reader. No prior answers shown.",
+      "question": "What direct axonal measurement could discriminate a pH-induced HCN delay from ordinary pump recovery? Seek opposite or absent primary effect.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:59:07Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "axon252 targeted primary. PMID in PMC3021129 mouse motor terminal pH biphasic, preterminal no detected acidification. Bodzeta Figs 2H-I & reported S3B-C central cytosolic and active-zone reporters diverge. Matched local pH, sodium load, pump and HCN current. No WWOX mediation.",
+      "updated": "2026-12-29T14:05:48Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 251",
-  "UPDATED_UTC": "2026-12-29T13:58:02Z",
-  "LAST_VERIFIED_BASE": "669b65b49",
+  "CURRENT_STATE": "Closed cycle 252",
+  "UPDATED_UTC": "2026-12-29T14:08:00Z",
+  "LAST_VERIFIED_BASE": "703565b92",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -502,5 +541,13 @@
     "decision": "Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating. No new paired delivery result. Retain conditional exposure tiers.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T13:58:02Z"
+  },
+  "WAVE_252_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/boundary252.md#next-four",
+    "review": "2026-12-29.74",
+    "decision": "Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling. No pair-specific exposure change. Meclofenamate is a confounded assay probe only.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:08:00Z"
   }
 }
