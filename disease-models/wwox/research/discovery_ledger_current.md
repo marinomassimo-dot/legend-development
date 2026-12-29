@@ -6953,3 +6953,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External field data do not establish an effect in juvenile WWOX tissue.
 - [Can bulk glial changes and ketone responses be assigned to one mechanism?](protection_activation_recovery/contrast245.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-328 — Does patterned activation recruit a purinergic limitation despite higher adenine nucleotide availability?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 246 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** High-frequency fatigue may coexist with a normal first response and depend on activity-linked A1 engagement.
+- **Falsifying experiment / counter:** Lower measured reserve before loss of recruitment with unchanged adenosine and no effect of A1 disruption would favor energetic demand.
+- **Transfer limit to WWOX:** External recovery from slice preparation and pharmacological disinhibition cannot establish a WWOX phenotype.
+- [When do stronger inputs reveal two different pH responses?](protection_activation_recovery/split246.md) · RP-082
+- **Not medical advice.**

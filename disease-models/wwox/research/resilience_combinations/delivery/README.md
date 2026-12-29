@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 246 · 2026-12-29 13:07:40 UTC
+
+[Paired delivery review](2026-12-29.68.json) · [Evidence and decision](../../protection_activation_recovery/split246.md)
+
+Keep delivery tiers for lactate combinations. Mechanistic caution propagates without inferring lower absorption.
+
 ### Cycle 245 · 2026-12-29 12:59:04 UTC
 
 [Paired delivery review](2026-12-29.67.json) · [Evidence and decision](../../protection_activation_recovery/contrast245.md)

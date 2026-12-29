@@ -155,6 +155,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.67.json"
         }
       ]
+    },
+    "OBJ_246": {
+      "order": 246,
+      "steps": [
+        {
+          "step": "Mutant correlations and unrelated astrocyte comparisons",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Compartment-specific fast versus residual pH",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Oxidative supply and weak recruitment at constant glucose",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Distinguish extracellular pH versus A1 and peroxide chemistry",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.68.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -193,11 +223,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Independent public review. Microgliosis challenges cell identity. CA1 ketone glycerides vs niacin differ in direction (Zampieri et al., Fig. 6). Same-work comparison against pyruvate needed. See program244.md.",
       "updated": "2026-12-29T12:48:47Z"
+    },
+    "246-access": {
+      "method": "Independent background scientist using free reading and Explore First",
+      "question": "Constant glucose substrate and initial access. Seek a dissociation in non-WWOX or WWOX.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:59:53Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review, targeted. Herrera-López et al. doi:10.1371/journal.pone.0242309 recurrent CA3 versus mossy fiber input, zur Nedden 2011 salvage and A1, Ruusuvuori 2010 lactate and early pH. External circuits only.",
+      "updated": "2026-12-29T13:05:16Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 245",
-  "UPDATED_UTC": "2026-12-29T12:59:04Z",
-  "LAST_VERIFIED_BASE": "9abde9d60",
+  "CURRENT_STATE": "Closed cycle 246",
+  "UPDATED_UTC": "2026-12-29T13:07:40Z",
+  "LAST_VERIFIED_BASE": "885fcb578",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -229,5 +268,13 @@
     "decision": "Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs. Exposure tiers preserved. Pyruvate substitution and excess drug in buffer cannot define paired brain exposure.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T12:59:04Z"
+  },
+  "WAVE_246_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/split246.md#next-four",
+    "review": "2026-12-29.68",
+    "decision": "Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts. Keep delivery tiers for lactate combinations. Mechanistic caution propagates without inferring lower absorption.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:07:40Z"
   }
 }

@@ -17,3 +17,7 @@ Slc4a4 and Gja1 stay low across matched references in P47T. Hippocampal Hcar2 is
 ### [Cycle 245 · Can bulk glial changes and ketone responses be assigned to one mechanism?](../protection_activation_recovery/contrast245.md)
 
 Hippocampal Hcar2 survives library normalization in P47T. Little usable juvenile coverage. Gja1 and Slc4a4 covariance depends on reference. Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs. External field data do not establish an effect in juvenile WWOX tissue. See DL-MECH-327.
+
+### [Cycle 246 · When do stronger inputs reveal two different pH responses?](../protection_activation_recovery/split246.md)
+
+Mutant conditional glial correlations are stronger in bulk. Astrocyte pH responses diverge by cell. Increased adenine pools can accompany stronger inhibition. Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts. External recovery from slice preparation and pharmacological disinhibition cannot establish a WWOX phenotype. See DL-MECH-328.

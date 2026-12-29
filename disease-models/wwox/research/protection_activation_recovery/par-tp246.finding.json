@@ -1,0 +1,28 @@
+{
+  "id": "par-tp246",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split246.md",
+  "line": 13,
+  "topics": [
+    "Astrocytes",
+    "pH",
+    "SLC4A4"
+  ],
+  "related": [
+    "finding:par-mc246"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "Two populations",
+  "finding": "Mean stimulus-evoked fluorescence grows in magnitude in both acidifying and alkalinizing CA1 astrocyte groups.",
+  "limits": "Cells are selected on response and clustered without animal linkage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

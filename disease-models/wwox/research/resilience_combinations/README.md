@@ -1504,3 +1504,9 @@ Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguis
 [Can bulk glial changes and ketone responses be assigned to one mechanism?](../protection_activation_recovery/contrast245.md) · [Paired review](2026-12-29.67.json)
 
 Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.
+
+### Cycle 246 · 2026-12-29 13:07:40 UTC
+
+[When do stronger inputs reveal two different pH responses?](../protection_activation_recovery/split246.md) · [Paired review](2026-12-29.68.json)
+
+Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts.
