@@ -7184,3 +7184,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Unpaired traces under chemical ischemia and a two-site thought experiment.
 - [Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](protection_activation_recovery/window264.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-349 — Can an expression change affect the timing of a response more than its count?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 265 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Room-temperature same-cell data support a latency question. Passive resistance explains much more of the current threshold and two transfer checks fail.
+- **Falsifying experiment / counter:** Loss of residual timing information after matching overdrive, or inconsistent external predictions, argues against using the RNA feature to direct intervention.
+- **Transfer limit to WWOX:** Public control neurons and separate Wwox transcript data cannot establish functional transfer.
+- [Cycle 265 · First-spike timing and current threshold can select different explanations](protection_activation_recovery/recruitment265.md) · RP-082
+- **Not medical advice.**

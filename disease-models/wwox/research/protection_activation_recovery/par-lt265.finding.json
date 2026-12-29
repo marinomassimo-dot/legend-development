@@ -1,0 +1,27 @@
+{
+  "id": "par-lt265",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recruitment265.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-cu265"
+  ],
+  "context": "WWOX · cycle 265 · public research",
+  "endpoint": "Latency",
+  "finding": "Adding Kcnq5 exonic abundance reduces +20 pA log latency prediction error by 5.25 percent at room temperature.",
+  "limits": "Only 50 of 96 held-out mice improve.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.87",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "6dec40d6105c7817de49fc5c071128639b621a9d",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

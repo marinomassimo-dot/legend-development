@@ -1618,3 +1618,9 @@ Retain conditional fuel comparisons. Require concurrent ion and pH measurements 
 [Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md) · [Paired review](2026-12-29.86.json)
 
 Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
+
+### Cycle 265 · 2026-12-29 18:42:44 UTC
+
+[Cycle 265 · First-spike timing and current threshold can select different explanations](../protection_activation_recovery/recruitment265.md) · [Paired review](2026-12-29.87.json)
+
+Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.

@@ -93,3 +93,7 @@ Intracellular pH protection may spend a sodium gradient needed for glutamate upt
 ### [Cycle 264 · Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](../protection_activation_recovery/window264.md)
 
 Voltage improvements on the bicarbonate and glutamate sides can oppose one another. A joint criterion exposes when no voltage can increase both driving forces. Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional. Unpaired traces under chemical ischemia and a two-site thought experiment. See DL-MECH-348.
+
+### [Cycle 265 · First-spike timing and current threshold can select different explanations](../protection_activation_recovery/recruitment265.md)
+
+Same-cell recordings in motor cortex distinguish current threshold and first-spike timing. Kcnq5 exon signal improves one near-threshold latency prediction but fails transfer. Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative. Public control neurons and separate Wwox transcript data cannot establish functional transfer. See DL-MECH-349.

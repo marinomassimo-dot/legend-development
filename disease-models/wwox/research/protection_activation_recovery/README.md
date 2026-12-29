@@ -387,3 +387,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 ## Linked analysis · presynaptic NAD supply and consumption
 
 [WWOX-null terminal recovery and SARM1](../presynaptic_nad_20261229/README.md) · Following cycle 241, separate new NAD production from slower consumption and reduced work. Test local loss before adding a SARM1 probe. Preserve absolute repeated release per starting population. The linked report includes the conflicting compound 55 source tables and the adverse distal NR response.
+
+[Cycle 265 · First-spike timing and current threshold can select different explanations](recruitment265.md) · Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.

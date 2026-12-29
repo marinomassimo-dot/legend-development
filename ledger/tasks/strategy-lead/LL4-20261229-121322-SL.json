@@ -725,6 +725,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.86.json"
         }
       ]
+    },
+    "OBJ_265": {
+      "order": 265,
+      "steps": [
+        {
+          "step": "Join measured recruitment and passive properties in the same mouse cortical cells.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Test whether Kcnq5 or its alternatives predict threshold in the Pvalb family beyond known context.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Distinguish a redox association from cell subtype, access and quality.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Translate signs back to Wwox profiles and conditional comparisons.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.87.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -943,11 +973,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Blind to proposed equation. Independent constant CO2 a^5 k g 10^(3d) criterion and test case. Distinguish driving force from flux and absolute sign.",
       "updated": "2026-12-29T18:19:17Z"
+    },
+    "265-threshold": {
+      "method": "Blind Reviewer, independent blank method reader. Withhold signs, gene prioritization, study and preliminary results.",
+      "question": "Which matched transport domains could generalize to low recruitment threshold and latency, conditional on cell type and passive resistance?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:32:36Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "threshold265 declared no recognition. Predicted Kcna1 best for latency then current and least for voltage, Kcnq2 alternative. Concern residual maturation and subtype. No prior data.",
+      "updated": "2026-12-29T18:33:17Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 264",
-  "UPDATED_UTC": "2026-12-29T18:30:16Z",
-  "LAST_VERIFIED_BASE": "67a4dc621",
+  "CURRENT_STATE": "Closed cycle 265",
+  "UPDATED_UTC": "2026-12-29T18:42:44Z",
+  "LAST_VERIFIED_BASE": "67b1dfaf6",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1131,5 +1170,13 @@
     "decision": "Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional. No dual exposure, astrocyte recovery and weak activation result in WWOX.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T18:30:16Z"
+  },
+  "WAVE_265_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md#next-four",
+    "review": "2026-12-29.87",
+    "decision": "Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative. There is no new paired exposure or WWOX delivery observation.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:42:44Z"
   }
 }
