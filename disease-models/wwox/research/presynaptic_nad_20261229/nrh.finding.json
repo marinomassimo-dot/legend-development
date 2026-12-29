@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-nrh",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle6.md",
+  "source_blob": "df7607996326906eec5e77fba0dba3804ea76a81",
+  "line": 47,
+  "topics": [
+    "NRH",
+    "NMNH",
+    "NADH",
+    "ADK",
+    "NMN",
+    "PARP1"
+  ],
+  "related": [
+    "finding:terminal-nad-shifts",
+    "finding:terminal-nad-branch",
+    "finding:terminal-nad-stress"
+  ],
+  "context": "Neuro2a lysate and separate mouse liver experiments.",
+  "endpoint": "Transfer from reduced precursor and liver PAR response.",
+  "finding": "Tracer supports a route independent of the NMN intermediate in lysate. In liver NMN rose and PAR accumulated.",
+  "limits": "No local NAD consumption measurement. Reduced precursor does not guarantee safety under impaired adenylation or NADH oxidation.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-32694608"
+  ],
+  "show_limits": true,
+  "pmid": "32694608"
+}

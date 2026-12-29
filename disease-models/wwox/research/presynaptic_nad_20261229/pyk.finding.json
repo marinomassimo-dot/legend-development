@@ -1,0 +1,29 @@
+{
+  "id": "terminal-nad-pyk",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle6.md",
+  "source_blob": "df7607996326906eec5e77fba0dba3804ea76a81",
+  "line": 51,
+  "topics": [
+    "SARM1",
+    "MAP3K12",
+    "glycolysis"
+  ],
+  "related": [
+    "finding:terminal-nad-stress",
+    "finding:terminal-nad-output",
+    "finding:terminal-nad-pyr"
+  ],
+  "context": "Fly motor neurons with reduced pyruvate kinase.",
+  "endpoint": "Spontaneous synapse damage versus degeneration after cutting.",
+  "finding": "Reduced kinase caused synaptic pathology but delayed degeneration after injury. Tagged Sarm1 was reduced in the axon and overexpression removed the delay.",
+  "limits": "Genetic perturbation, not pyruvate supplementation. No mammalian synaptic recovery measurement.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-40505722"
+  ],
+  "show_limits": true,
+  "pmid": "40505722"
+}
