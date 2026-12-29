@@ -1,0 +1,28 @@
+{
+  "id": "par-cv210",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coordination210.md",
+  "line": 3,
+  "topics": [
+    "Organoid",
+    "Coverage"
+  ],
+  "related": [
+    "finding:par-ob209",
+    "finding:par-rt210"
+  ],
+  "context": "WWOX · cycle 210 · public research",
+  "endpoint": "Coverage",
+  "finding": "43 of 45 public records have at least 600 seconds. Of these 38 pass the original spike thresholds on the common segment.",
+  "limits": "Duration and counts are measured. Original artifact selection is unavailable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.32",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "04c505f8cc9eaab4c99f78db5845f2e10e50b50d",
+  "portfolio": "RP-081",
+  "pmid": "43149623"
+}

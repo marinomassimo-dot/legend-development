@@ -269,3 +269,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 208 · Which GABA deficit closes?](pool208.md) · α-KG increases lysate GABA in both controls and PCCB knockdowns. No functional rescue or new pair established.
 
 [Cycle 209 · Counting spikes twice and losing observability](observability209.md) · 168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.
+
+[Cycle 210 · Faster spontaneous activity can coexist with weaker temporal coordination](coordination210.md) · Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.

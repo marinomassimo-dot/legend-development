@@ -1,0 +1,27 @@
+{
+  "id": "par-sn210",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coordination210.md",
+  "line": 9,
+  "topics": [
+    "STTC",
+    "Selection"
+  ],
+  "related": [
+    "finding:par-cv210",
+    "finding:par-wr210"
+  ],
+  "context": "WWOX · cycle 210 · public research",
+  "endpoint": "Sensitivity",
+  "finding": "Changing window length and channel coverage affects source medians.",
+  "limits": "Descriptive dependence within one archive.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.32",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "04c505f8cc9eaab4c99f78db5845f2e10e50b50d",
+  "portfolio": "RP-081"
+}

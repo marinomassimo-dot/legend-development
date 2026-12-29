@@ -1288,3 +1288,9 @@ Withdraw Pvalb specificity as support for a PCC deficit. Keep channel and fuel c
 [Counting spikes twice and losing observability](../protection_activation_recovery/observability209.md) · [Paired review](2026-12-29.31.json)
 
 168 spike and rate entries in one line are algebraically redundant. Require preserved evoked output for both perampanel pairs.
+
+### Cycle 210 · 2026-12-29 05:13:10 UTC
+
+[Faster spontaneous activity can coexist with weaker temporal coordination](../protection_activation_recovery/coordination210.md) · [Paired review](2026-12-29.32.json)
+
+Faster halves have weaker coordination in 20/43 organoids. Preserve evoked work as a separate outcome for creatine combinations.

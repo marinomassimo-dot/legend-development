@@ -1,0 +1,28 @@
+{
+  "id": "par-wr210",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coordination210.md",
+  "line": 7,
+  "topics": [
+    "STTC",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-rt210",
+    "finding:par-sn210",
+    "finding:par-tc210"
+  ],
+  "context": "WWOX · cycle 210 · public research",
+  "endpoint": "Within recordings",
+  "finding": "20 of 43 organoids have lower STTC in the half with more spikes.",
+  "limits": "Six of 16 source medians negative. Two windows cannot establish reproducibility.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.32",
+  "evidence_sets": [
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "04c505f8cc9eaab4c99f78db5845f2e10e50b50d",
+  "portfolio": "RP-082"
+}

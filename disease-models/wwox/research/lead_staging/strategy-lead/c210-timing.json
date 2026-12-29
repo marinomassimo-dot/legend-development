@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Is the sign of a rate–coordination association repeatable within a neural preparation?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 210 · targeted results. PMID 43149623 and PMID 25339742.",
+ "causal_statement": "A stable coupling phenotype could persist in subsequent time windows under the same channel support.",
+ "falsifier": "Opposite or near-random concordance of the signs in later windows would weaken its use as a stable marker.",
+ "transfer_limit": "Spontaneous organoids do not assay stimulus recovery and are not WWOX-specific.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/coordination210.md) · RP-082"
+ ]
+}

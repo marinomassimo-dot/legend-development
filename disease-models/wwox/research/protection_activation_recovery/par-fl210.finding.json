@@ -1,0 +1,31 @@
+{
+  "id": "par-fl210",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coordination210.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "Organoid",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-tr209",
+    "finding:par-wr210",
+    "finding:par-cc210"
+  ],
+  "context": "WWOX · cycle 210 · public research",
+  "endpoint": "Functional limit",
+  "finding": "Burst and spike increases alone cannot establish functional coordination.",
+  "limits": "No transfer from dysplasia or unperturbed organoids to WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.32",
+  "evidence_sets": [
+    "pmid-34957478",
+    "pmid-43149623"
+  ],
+  "show_limits": true,
+  "source_blob": "04c505f8cc9eaab4c99f78db5845f2e10e50b50d",
+  "portfolio": "RP-082",
+  "pmid": "34957478"
+}
