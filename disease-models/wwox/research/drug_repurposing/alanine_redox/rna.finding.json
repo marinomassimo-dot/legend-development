@@ -1,0 +1,27 @@
+{
+  "id": "ala-redox-rna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "7338edc126d8dd82aabbbd59846e51e67157c4a8",
+  "line": 11,
+  "topics": [
+    "GLUD1",
+    "GLUL"
+  ],
+  "related": [
+    "finding:ala-redox-instability",
+    "finding:ala-redox-transfer",
+    "finding:ala-gpt2-cells"
+  ],
+  "context": "Mouse hippocampus after neuronal Wwox loss, P17, one pool per group.",
+  "endpoint": "What RNA is available?",
+  "finding": "Astrocyte-enriched Glud1 and Glul loss/control ratios are 1.15 and 1.56, versus 1.04 and 1.27 with stricter exclusion.",
+  "limits": "Selection sensitivity in two pools. Function is unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

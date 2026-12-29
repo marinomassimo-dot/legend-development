@@ -1,0 +1,28 @@
+{
+  "id": "ala-redox-counter",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "7338edc126d8dd82aabbbd59846e51e67157c4a8",
+  "line": 39,
+  "topics": [
+    "Alanine",
+    "MPC1"
+  ],
+  "related": [
+    "finding:ala-redox-crossover",
+    "finding:ala-redox-separation"
+  ],
+  "context": "Conditional glial balance model with partial MPC restriction, arbitrary units.",
+  "endpoint": "Does flexible entry preserve reversal?",
+  "finding": "At ceiling 2.20 allowing variable entry gives 304 vs 80 successes in the original 2048 settings.",
+  "limits": "Optional inputs can be omitted. Exploratory grid. No genotype fit or electrophysiology.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ala-gpt2-bouts-v1",
+    "ala-redox-v1"
+  ],
+  "show_limits": true
+}

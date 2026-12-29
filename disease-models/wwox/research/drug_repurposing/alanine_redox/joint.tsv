@@ -1,0 +1,7 @@
+first	second	jointly_feasible	first_lower	tied	first_higher	min_delta	median_delta	max_delta
+fix	fix_pyr	176	0	0	176	0.00179	0.07495	0.08
+flex	flex_pyr	226	0	128	98	0.0	0.0	0.03822
+flex	base	128	0	128	0	0.0	0.0	0.0
+fix	fix_low	672	672	0	0	-0.24459	-0.15833	-0.104
+fix	fix_nadhfree	1336	104	0	1232	-0.03532	0.075	0.10193
+flex	flex_noox	128	64	64	0	-0.06474	-0.018	0.0

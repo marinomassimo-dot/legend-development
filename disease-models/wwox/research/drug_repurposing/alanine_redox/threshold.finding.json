@@ -1,0 +1,30 @@
+{
+  "id": "ala-redox-threshold",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "7338edc126d8dd82aabbbd59846e51e67157c4a8",
+  "line": 27,
+  "topics": [
+    "NADH",
+    "MPC1",
+    "Alanine"
+  ],
+  "related": [
+    "finding:ala-redox-balance",
+    "finding:ala-redox-crossover",
+    "finding:ala-redox-separation"
+  ],
+  "context": "Conditional glial balance model with partial MPC restriction, arbitrary units.",
+  "endpoint": "How much extra NADH turnover is necessary?",
+  "finding": "Across 176 jointly feasible fixed inputs, peak minima are higher with alanine by a median 0.075 units.",
+  "limits": "Duplicate access ceilings. A small difference may not matter away from a boundary.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ala-gpt2-bouts-v1",
+    "ala-redox-v1"
+  ],
+  "show_limits": true
+}

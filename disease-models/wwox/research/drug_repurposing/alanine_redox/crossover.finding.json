@@ -1,0 +1,30 @@
+{
+  "id": "ala-redox-crossover",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "7338edc126d8dd82aabbbd59846e51e67157c4a8",
+  "line": 29,
+  "topics": [
+    "Alanine",
+    "NADH"
+  ],
+  "related": [
+    "finding:ala-redox-threshold",
+    "finding:ala-redox-counter",
+    "finding:ala-redox-decision",
+    "finding:ala-gpt2-paired"
+  ],
+  "context": "Conditional glial balance model with partial MPC restriction, arbitrary units.",
+  "endpoint": "Can fixed entry change the preferred substrate?",
+  "finding": "Of 1024 distinct corners at 2.20, fixed 0.30 gives 64 vs 24 and 0.40 gives 0 vs 32 for alanine vs pyruvate plus nitrogen.",
+  "limits": "Post hoc boundary. Exploratory grid. No genotype fit or electrophysiology.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-29.1",
+  "evidence_sets": [
+    "astro-carbon-scenario-v1",
+    "ala-gpt2-bouts-v1",
+    "ala-redox-v1"
+  ],
+  "show_limits": true
+}
