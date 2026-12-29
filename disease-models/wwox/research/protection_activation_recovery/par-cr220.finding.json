@@ -1,0 +1,31 @@
+{
+  "id": "par-cr220",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity220.md",
+  "line": 7,
+  "topics": [
+    "SST",
+    "Pvalb",
+    "GAD1",
+    "GAD2"
+  ],
+  "related": [
+    "finding:par-age220",
+    "finding:par-mx220"
+  ],
+  "context": "WWOX · cycle 220 · public research",
+  "endpoint": "Cell reference",
+  "finding": "SST/PV Gad2/Gad1 is 4.31 in a visual cortex reference.",
+  "limits": "Ribosome association cannot quantify terminal enzyme.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.42",
+  "evidence_sets": [
+    "pmid-26958833",
+    "gse77243"
+  ],
+  "show_limits": true,
+  "source_blob": "4b18bc1b08054b87a928afb584e637c2bcd9aca0",
+  "portfolio": "RP-081",
+  "pmid": "26958833"
+}

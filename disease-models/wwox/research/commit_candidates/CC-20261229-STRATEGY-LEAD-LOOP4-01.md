@@ -167,3 +167,7 @@ Weaken extrapolation of tonic-current synergy to sustained function. The ganaxol
 ### [Cycle 219 · Is GABA reserve preferentially altered in hippocampus?](../protection_activation_recovery/regional219.md)
 
 Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve. Resolve coding identity, maturation, composition and activity-dependent demand. Proposed evidence qualification only.
+
+### [Cycle 220 · GAD balance follows cell identity more strongly than the sampled light states](../protection_activation_recovery/identity220.md)
+
+Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed. Challenge a shared reference mixture with a held-out feature. Audit transfer and cofactor supply. Proposed evidence qualification only.

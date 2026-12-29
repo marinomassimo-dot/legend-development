@@ -1,0 +1,29 @@
+{
+  "id": "par-cd220",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "identity220.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "GAD1",
+    "GAD2"
+  ],
+  "related": [
+    "finding:par-sy219",
+    "finding:par-age220"
+  ],
+  "context": "WWOX · cycle 220 · public research",
+  "endpoint": "Coding test",
+  "finding": "Retaining long coding entries gives a 1.998 cortical and 1.298 hippocampal Gad2/Gad1 fold.",
+  "limits": "Effective length is a sensitivity proxy only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.42",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "4b18bc1b08054b87a928afb584e637c2bcd9aca0",
+  "portfolio": "RP-082"
+}

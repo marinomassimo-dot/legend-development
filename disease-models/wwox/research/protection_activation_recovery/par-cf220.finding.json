@@ -1,0 +1,31 @@
+{
+  "id": "par-cf220",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity220.md",
+  "line": 13,
+  "topics": [
+    "PLP",
+    "GAD2",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-dm220",
+    "finding:par-pc219"
+  ],
+  "context": "WWOX · cycle 220 · public research",
+  "endpoint": "Cofactor",
+  "finding": "Enzymatic PLP sensitivity raises a capacity question.",
+  "limits": "Extract activation does not imply brain PLP limitation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.42",
+  "evidence_sets": [
+    "pmid-1988566",
+    "pmid-9391152",
+    "pmid-7633329"
+  ],
+  "show_limits": true,
+  "source_blob": "4b18bc1b08054b87a928afb584e637c2bcd9aca0",
+  "portfolio": "RP-082",
+  "pmid": "1988566"
+}

@@ -289,3 +289,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 218 · A common transporter ratio conceals three different numerators](transport218.md) · Weaken extrapolation of tonic-current synergy to sustained function. The ganaxolone plus tiagabine comparison remains on hold.
 
 [Cycle 219 · Is GABA reserve preferentially altered in hippocampus?](regional219.md) · Downgrade regional specificity of the GAT1 signal. Test the origin of the Gad2/Gad1 shift before attributing an inhibitory reserve.
+
+[Cycle 220 · GAD balance follows cell identity more strongly than the sampled light states](identity220.md) · Prioritize a shared change of inhibitory composition over a simple age shift for the two GABA contrasts. Neither mechanism is confirmed.

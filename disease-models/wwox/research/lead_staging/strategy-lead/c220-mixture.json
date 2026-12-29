@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can one inhibitory composition explain the two GABA ratios and predict another feature?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 220 · targeted results. GSE77243 and GSE158682.",
+ "causal_statement": "A higher SST contribution at the expense of PV could alter both synthesis and transporter ratios.",
+ "falsifier": "A third independent feature inconsistent with any mixture fitting both ratios would reject the fixed reference model.",
+ "transfer_limit": "Adult RiboTag constraints cannot exclude a different juvenile mixture.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/identity220.md) · RP-082"
+ ]
+}

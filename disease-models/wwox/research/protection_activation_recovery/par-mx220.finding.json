@@ -1,0 +1,30 @@
+{
+  "id": "par-mx220",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "identity220.md",
+  "line": 9,
+  "topics": [
+    "SST",
+    "SLC6A1",
+    "SLC32A1"
+  ],
+  "related": [
+    "finding:par-cr220",
+    "finding:par-cd220",
+    "finding:par-mc218"
+  ],
+  "context": "WWOX · cycle 220 · public research",
+  "endpoint": "Second prediction",
+  "finding": "A larger SST contribution could increase Gad2/Gad1 and decrease Slc6a1/Slc32a1.",
+  "limits": "Single Slc32a1 intron and a reference age mismatch.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.42",
+  "evidence_sets": [
+    "gse77243",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "4b18bc1b08054b87a928afb584e637c2bcd9aca0",
+  "portfolio": "RP-081"
+}

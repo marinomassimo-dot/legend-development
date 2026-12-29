@@ -1,0 +1,30 @@
+{
+  "id": "par-age220",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity220.md",
+  "line": 5,
+  "topics": [
+    "GAD1",
+    "GAD2",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-cd220",
+    "finding:par-cr220"
+  ],
+  "context": "WWOX · cycle 220 · public research",
+  "endpoint": "Age reference",
+  "finding": "Mean-junction Gad2/Gad1 at P7 is 1.068 times P15.",
+  "limits": "Two libraries per age in a separate study and no exact P17 match.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.42",
+  "evidence_sets": [
+    "pmid-29875359",
+    "srp055008"
+  ],
+  "show_limits": true,
+  "source_blob": "4b18bc1b08054b87a928afb584e637c2bcd9aca0",
+  "portfolio": "RP-081",
+  "pmid": "29875359"
+}

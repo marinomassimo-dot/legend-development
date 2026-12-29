@@ -1,0 +1,29 @@
+{
+  "id": "par-dm220",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "identity220.md",
+  "line": 11,
+  "topics": [
+    "GAD2",
+    "GAD1",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-mx220",
+    "finding:par-rl219"
+  ],
+  "context": "WWOX · cycle 220 · public research",
+  "endpoint": "Direction of demand",
+  "finding": "Opposite demand manipulations both increase the ratio of published means but change evoked release in opposite directions.",
+  "limits": "Different durations and few cultures. Ratio is derived.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.42",
+  "evidence_sets": [
+    "pmid-26241953"
+  ],
+  "show_limits": true,
+  "source_blob": "4b18bc1b08054b87a928afb584e637c2bcd9aca0",
+  "portfolio": "RP-082",
+  "pmid": "26241953"
+}
