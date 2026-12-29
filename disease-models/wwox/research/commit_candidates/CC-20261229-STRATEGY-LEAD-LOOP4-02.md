@@ -45,3 +45,7 @@ The cortical Pvalb transcript pair does not transfer uniformly. An electrical co
 ### [Cycle 252 · Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md)
 
 Potassium-dependent depolarization can offset pump-associated suppression. Blocker experiments and compartment-specific pH prevent a single interpretation. Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling. Pump affinity and K responses were obtained in different preparations. Scenarios are not measured WWOX parameters. See DL-MECH-334.
+
+### [Cycle 253 · Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md)
+
+Public PV source tables show reproducible additional latency among successes but a concentrated failure burden. Both local K probe conditions show greater NE on the high side. Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number. One published rat study, separate mouse microdialysis data, no demonstrated neuronal link in WWOX. See DL-MECH-335.

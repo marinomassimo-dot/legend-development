@@ -1546,3 +1546,9 @@ Measure the interval between pump-dependent voltage recovery, neuron pH and evok
 [Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](../protection_activation_recovery/boundary252.md) · [Paired review](2026-12-29.74.json)
 
 Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
+
+### Cycle 253 · 2026-12-29 14:18:11 UTC
+
+[Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md) · [Paired review](2026-12-29.75.json)
+
+Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.

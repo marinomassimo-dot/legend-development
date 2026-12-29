@@ -355,3 +355,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 251 · Cycle 251 · An effective recovery process can temporarily make firing harder](pump251.md) · Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
 
 [Cycle 252 · Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](boundary252.md) · Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
+
+[Cycle 253 · Cycle 253 · A slower successful spike and a failed spike need different denominators](arrival253.md) · Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.

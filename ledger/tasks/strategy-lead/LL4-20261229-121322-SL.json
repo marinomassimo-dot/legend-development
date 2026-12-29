@@ -365,6 +365,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.74.json"
         }
       ]
+    },
+    "OBJ_253": {
+      "order": 253,
+      "steps": [
+        {
+          "step": "What changes first in PV output under HCN blockade, conduction speed or failures?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Are pump-sensitive voltage and failures paired within the same axons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Is the K to norepinephrine link local and how finely was it measured?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Which pair warrants a change in function or exposure priority?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.75.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -459,9 +489,9 @@
       "updated": "2026-12-29T14:05:48Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 252",
-  "UPDATED_UTC": "2026-12-29T14:08:00Z",
-  "LAST_VERIFIED_BASE": "703565b92",
+  "CURRENT_STATE": "Closed cycle 253",
+  "UPDATED_UTC": "2026-12-29T14:18:12Z",
+  "LAST_VERIFIED_BASE": "c550f4dd4",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -549,5 +579,13 @@
     "decision": "Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling. No pair-specific exposure change. Meclofenamate is a confounded assay probe only.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T14:08:00Z"
+  },
+  "WAVE_253_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/arrival253.md#next-four",
+    "review": "2026-12-29.75",
+    "decision": "Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number. No new paired delivery result. Local perturbation evidence cannot establish useful joint exposure.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:18:12Z"
   }
 }

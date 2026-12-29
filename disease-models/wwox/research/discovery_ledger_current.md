@@ -7030,3 +7030,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Pump affinity and K responses were obtained in different preparations. Scenarios are not measured WWOX parameters.
 - [Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](protection_activation_recovery/boundary252.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-335 — Does restoring energy return timed inhibitory transmission when propagation remains incomplete?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 253 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Extra pump-linked hyperpolarization could slow late axonal arrival even if the spike count at the soma recovers.
+- **Falsifying experiment / counter:** A normal late latency and failure distribution at matched work despite a large voltage shift would weaken the mechanism.
+- **Transfer limit to WWOX:** One published rat study, separate mouse microdialysis data, no demonstrated neuronal link in WWOX.
+- [Cycle 253 · A slower successful spike and a failed spike need different denominators](protection_activation_recovery/arrival253.md) · RP-082
+- **Not medical advice.**
