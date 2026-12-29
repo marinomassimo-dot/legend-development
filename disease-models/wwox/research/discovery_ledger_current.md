@@ -6304,3 +6304,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Contrasting excitatory systems and one PV positioning model. No evidence that this explains the Wwox subtype result.
 - [Comparison and replay](protection_activation_recovery/composition186.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-269 — Could more inhibitory charge conceal less timely inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 187 · targeted results. PMID 31806492, PMID 20927409 and PMID 9705998. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/strategy-lead/c187-tail.json`.
+- **Causal statement:** A delayed input, asynchronous release or slowed uptake could prolong current while reducing precision at the next command.
+- **Falsifying experiment / counter:** Recovery of time-locked output, first response and next-command reliability with unchanged delayed components would weaken this explanation.
+- **Transfer limit to WWOX:** Physiology outside WWOX. Illustrative waveforms cannot determine the process in a patient or a disease model.
+- [Comparison and replay](protection_activation_recovery/timing187.md) · RP-082
+- **Not medical advice.**
