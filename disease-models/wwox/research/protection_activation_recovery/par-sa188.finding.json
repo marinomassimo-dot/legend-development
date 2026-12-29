@@ -1,0 +1,28 @@
+{
+  "id": "par-sa188",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "predict188.md",
+  "line": 25,
+  "topics": [
+    "CACNA1G",
+    "SST",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-re188",
+    "finding:par-fh186"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "SST alternative",
+  "finding": "Cacna1g predicts adaptation among SST types in both regions. A faster initial response could explain this.",
+  "limits": "Type-level relationship only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-42894700"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-082"
+}

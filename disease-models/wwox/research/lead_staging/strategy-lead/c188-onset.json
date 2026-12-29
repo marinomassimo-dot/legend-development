@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Can a high initial discharge mimic failure to sustain a response?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 188 · targeted results. PMID 42894700 and PMID 33186530.",
+ "causal_statement": "A calcium-dependent early burst could increase fractional adaptation without lowering the absolute later firing rate.",
+ "falsifier": "Persistence of the association at a matched initial rate with reduced absolute later output and impaired next-train function would weaken the early-burst explanation.",
+ "transfer_limit": "External mouse type averages, selective inclusion and differing protocols. No established WWOX effect.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/predict188.md) · RP-082"
+ ]
+}

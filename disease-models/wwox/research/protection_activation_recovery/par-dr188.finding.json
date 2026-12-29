@@ -1,0 +1,30 @@
+{
+  "id": "par-dr188",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "predict188.md",
+  "line": 31,
+  "topics": [
+    "AUT00206",
+    "Retigabine",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rp188",
+    "finding:par-nd187"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "Exposure and drive",
+  "finding": "Separate a shift in threshold from adaptation at equal relative drive.",
+  "limits": "Different models and no proof of joint exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-27512022"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-082",
+  "pmid": "38266642"
+}
