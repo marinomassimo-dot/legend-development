@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 269 · 2026-12-29 19:54:45 UTC
+
+[Paired delivery review](2026-12-29.91.json) · [Evidence and decision](../../protection_activation_recovery/exchange269.md)
+
+Keep creatine with pyruvate ahead of lactate as a laboratory contrast. Neither oral pair has verified target exposure.
+
 ### Cycle 268 · 2026-12-29 19:43:17 UTC
 
 [Paired delivery review](2026-12-29.90.json) · [Evidence and decision](../../protection_activation_recovery/return268.md)

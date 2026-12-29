@@ -1,0 +1,29 @@
+{
+  "id": "par-ex269",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange269.md",
+  "line": 27,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-co269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Paired exposure",
+  "finding": "Creatine pyruvate does not establish circulating pyruvate exposure. IV lactate evidence is from injury.",
+  "limits": "No paired neuronal exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-17997838",
+    "pmid-24477453"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "17997838"
+}

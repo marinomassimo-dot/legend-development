@@ -1,0 +1,28 @@
+{
+  "id": "par-sp269",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "exchange269.md",
+  "line": 19,
+  "topics": [
+    "LAMP5",
+    "PVALB",
+    "SLC9A1"
+  ],
+  "related": [
+    "finding:par-st269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Specificity challenge",
+  "finding": "87 of 925 coverage-matched labels meet both additive contrasts.",
+  "limits": "Overlapping controls and retrospective subgroup choice.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

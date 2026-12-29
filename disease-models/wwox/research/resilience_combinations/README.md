@@ -1642,3 +1642,9 @@ Keep candidate status. Measure voltage together with potassium and pH. Early rec
 [Cycle 268 · A cell may normalize its pH while another remains acidified](../protection_activation_recovery/return268.md) · [Paired review](2026-12-29.90.json)
 
 Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.
+
+### Cycle 269 · 2026-12-29 19:54:45 UTC
+
+[Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](../protection_activation_recovery/exchange269.md) · [Paired review](2026-12-29.91.json)
+
+Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.

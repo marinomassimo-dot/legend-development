@@ -845,6 +845,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.90.json"
         }
       ]
+    },
+    "OBJ_269": {
+      "order": 269,
+      "steps": [
+        {
+          "step": "Assess neuronal sodium proton exchange during recovery",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Test exchange pathways in independent Wwox RNA contexts",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Identify conditions for sodium or calcium cost of restoring pH",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Separate proton coupled supply from reserve",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.91.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -1099,11 +1129,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "blind268 masked first pass, agreement conditional. Under nesting and nonnegativity, M minimum 2.583 vs 1.388 and C missing A must exceed 5.660 plus 34.09 times missing B mean. Linkage and absolute durations lacking. Method attribution only.",
       "updated": "2026-12-29T19:40:45Z"
+    },
+    "269-G": {
+      "method": "Specialist delegate Galeno v2.0 at bc3c5f2ea",
+      "question": "Does the new concern with pH and MCT transport change the delivery interpretation of creatine-pyruvate versus creatine-lactate under matched glucose? Human central exposure priority.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T19:48:37Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "delivery269 Galeno 2.0 at bc3c5f2ea. Targeted results and abstracts. Atlas unavailable, local cycle 241 after first judgment. Keep creatine plus pyruvate as first of two lab comparisons, lactate active comparator. No paired delivery improvement. PMID 37634883, 24477453, 17997838, 35247821, 23951229.",
+      "updated": "2026-12-29T19:52:55Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 268",
-  "UPDATED_UTC": "2026-12-29T19:43:17Z",
-  "LAST_VERIFIED_BASE": "665940bdf",
+  "CURRENT_STATE": "Closed cycle 269",
+  "UPDATED_UTC": "2026-12-29T19:54:45Z",
+  "LAST_VERIFIED_BASE": "565f9a8ad",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -1319,5 +1358,13 @@
     "decision": "Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks. Require monocarboxylate flux controls before interpreting bicarbonate pharmacology.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T19:43:17Z"
+  },
+  "WAVE_269_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/exchange269.md#next-four",
+    "review": "2026-12-29.91",
+    "decision": "Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently. Keep creatine with pyruvate ahead of lactate as a laboratory contrast. Neither oral pair has verified target exposure.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:54:45Z"
   }
 }

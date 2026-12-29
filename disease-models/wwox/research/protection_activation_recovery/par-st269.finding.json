@@ -1,0 +1,28 @@
+{
+  "id": "par-st269",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "exchange269.md",
+  "line": 17,
+  "topics": [
+    "LAMP5",
+    "PVALB",
+    "SLC9A1"
+  ],
+  "related": [
+    "finding:par-ot269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Subclass comparison",
+  "finding": "Paired analyses show a larger contribution from lower Lamp5 values than from higher PV values.",
+  "limits": "Secondary selection and detection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

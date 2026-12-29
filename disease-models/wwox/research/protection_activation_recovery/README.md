@@ -395,3 +395,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 267 · Could a small cortical acid tail change a potassium brake?](current267.md) · Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
 
 [Cycle 268 · A cell may normalize its pH while another remains acidified](return268.md) · Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.
+
+[Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](exchange269.md) · Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.

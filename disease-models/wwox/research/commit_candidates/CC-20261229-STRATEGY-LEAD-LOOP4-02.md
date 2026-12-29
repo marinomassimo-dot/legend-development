@@ -109,3 +109,7 @@ Transfer the recorded acid tail to two voltage-dependent M-current scenarios and
 ### [Cycle 268 · A cell may normalize its pH while another remains acidified](../protection_activation_recovery/return268.md)
 
 Separate cortical interstitium, cleft and cell clocks, then challenge recovery ordering with changing observation counts. Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks. Other models, selected recordings, indirect transfer to WOREE and S0859 also inhibits MCT transport. See DL-MECH-352.
+
+### [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](../protection_activation_recovery/exchange269.md)
+
+Compare sodium proton exchange by inhibitory subclass, then test the apparent divergence against other mosaic perturbations. Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently. Public mouse RNA and distinct loss models. Exposure and injury findings do not establish benefit in WOREE. See DL-MECH-353.

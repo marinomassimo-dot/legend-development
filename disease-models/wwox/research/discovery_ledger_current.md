@@ -7228,3 +7228,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Other models, selected recordings, indirect transfer to WOREE and S0859 also inhibits MCT transport.
 - [Cycle 268 · A cell may normalize its pH while another remains acidified](protection_activation_recovery/return268.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-353 — Does Wwox perturbation reduce sodium proton exchange RNA in parvalbumin cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 269 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Neither prespecified direction transferred. A secondary Lamp5 contrast depends on sampling and recurs with other perturbations.
+- **Falsifying experiment / counter:** Reconsider with direct terminal pH, surface transport, sodium and release per successful impulse compared within subclasses.
+- **Transfer limit to WWOX:** Public mouse RNA and distinct loss models. Exposure and injury findings do not establish benefit in WOREE.
+- [Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](protection_activation_recovery/exchange269.md) · RP-082
+- **Not medical advice.**
