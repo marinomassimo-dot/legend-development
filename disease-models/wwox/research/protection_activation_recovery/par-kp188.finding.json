@@ -1,0 +1,30 @@
+{
+  "id": "par-kp188",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "predict188.md",
+  "line": 17,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "Adaptation"
+  ],
+  "related": [
+    "finding:par-up187",
+    "finding:par-li188"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "Kinase prediction",
+  "finding": "Adding the kinase ratio to class does not improve held-out type prediction.",
+  "limits": "Healthy mouse type aggregates. No PCr dynamics.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-33186530",
+    "pmid-42894700",
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-077"
+}

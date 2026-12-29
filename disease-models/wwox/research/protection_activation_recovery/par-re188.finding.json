@@ -1,0 +1,28 @@
+{
+  "id": "par-re188",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "predict188.md",
+  "line": 23,
+  "topics": [
+    "KCNC2",
+    "KCNC1",
+    "Transfer"
+  ],
+  "related": [
+    "finding:par-ch188",
+    "finding:par-sa188"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "Regional reversal",
+  "finding": "A fixed visual Kcnc2 slope worsened error in motor cortex.",
+  "limits": "Recording and selection differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-42894700"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-082"
+}

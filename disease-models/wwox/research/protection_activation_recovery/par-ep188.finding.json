@@ -1,0 +1,29 @@
+{
+  "id": "par-ep188",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "predict188.md",
+  "line": 9,
+  "topics": [
+    "Adaptation",
+    "SST",
+    "PV"
+  ],
+  "related": [
+    "finding:par-nd187",
+    "finding:par-sl188"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "Endpoint",
+  "finding": "Published dAdap quantifies firing slowdown during maintained input.",
+  "limits": "Not a between-train recovery measure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-42894700"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-082",
+  "pmid": "42894700"
+}

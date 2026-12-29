@@ -1,0 +1,28 @@
+{
+  "id": "par-sl188",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "predict188.md",
+  "line": 11,
+  "topics": [
+    "Firing",
+    "Survival",
+    "Adaptation"
+  ],
+  "related": [
+    "finding:par-ep188",
+    "finding:par-li188"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "Selection",
+  "finding": "Filters can omit cells that cease firing early.",
+  "limits": "Exact code version for tables uncertain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-42894700"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-081"
+}

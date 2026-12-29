@@ -39,3 +39,7 @@ The SST kinase pattern persists across matching choices. The channel result has 
 ### [Cycle 187 · Separating late inhibition, delayed release and transmitter clearance](../protection_activation_recovery/timing187.md)
 
 A rare SST pattern coexists with clearer PV target RNA depletion. Total charge cannot identify restored timing. Retain the timing and interaction controls. Seek independent Patch-seq support for within-class adaptation and compare energetic and channel predictors before revisiting compounds. Proposed evidence qualification only.
+
+### [Cycle 188 · Testing kinase and channel predictors of firing adaptation](../protection_activation_recovery/predict188.md)
+
+The kinase ratio loses predictive value after accounting for class. Kv3.2 prediction varies by region. Check SST Cacna1g within types before considering a mechanistic shift. Test the within-type motor signal, waveform and interval measures, donor sensitivity and compound implications. Proposed evidence qualification only.

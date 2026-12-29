@@ -225,3 +225,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 186 · Separating kinase balance from channel state and calcium-dependent release](composition186.md) · The SST kinase pattern persists across matching choices. The channel result has exceptions. Weaken the calcium bypass rationale for lactate plus pyruvate while retaining both positions.
 
 [Cycle 187 · Separating late inhibition, delayed release and transmitter clearance](timing187.md) · A rare SST pattern coexists with clearer PV target RNA depletion. Total charge cannot identify restored timing. Retain the timing and interaction controls.
+
+[Cycle 188 · Testing kinase and channel predictors of firing adaptation](predict188.md) · The kinase ratio loses predictive value after accounting for class. Kv3.2 prediction varies by region. Check SST Cacna1g within types before considering a mechanistic shift.

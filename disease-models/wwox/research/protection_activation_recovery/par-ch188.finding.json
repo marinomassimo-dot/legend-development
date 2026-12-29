@@ -1,0 +1,29 @@
+{
+  "id": "par-ch188",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "predict188.md",
+  "line": 19,
+  "topics": [
+    "KCNC2",
+    "KCNC1",
+    "Adaptation"
+  ],
+  "related": [
+    "finding:par-kp188",
+    "finding:par-re188"
+  ],
+  "context": "WWOX · cycle 188 · public research",
+  "endpoint": "Channel prediction",
+  "finding": "Kcnc2 reduced prediction error in visual types after adjusting for class.",
+  "limits": "Exploratory screen with small type counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.10",
+  "evidence_sets": [
+    "pmid-42894700",
+    "pmid-33186530"
+  ],
+  "show_limits": true,
+  "source_blob": "28a5a9a154dcd75e4a430fcc4aacb9aea605a2a4",
+  "portfolio": "RP-082"
+}
