@@ -1,0 +1,34 @@
+{
+  "id": "terminal-nad-drive",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle9.md",
+  "source_blob": "45e64d596e2f30cdb621e19183e8f4bced59c097",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "NMDA",
+    "NAD+",
+    "PARP1",
+    "SARM1"
+  ],
+  "related": [
+    "finding:par-fxcontact",
+    "finding:par-layers",
+    "finding:terminal-nad-output",
+    "finding:terminal-nad-lesions"
+  ],
+  "context": "Conditional Wwox mouse neocortex, human organoid calcium and separate non-WWOX neuronal cultures.",
+  "endpoint": "Comparator for miniature event frequency and effect of lower glutamatergic drive on NAD.",
+  "finding": "The S-KO frequency distribution differed from WT but not from heterozygotes. In separate primary cultures NMDA antagonism raised NAD while PARP activity and DNA end labeling decreased.",
+  "limits": "Lower drive can mimic an energetic gain. No direct excess in matched presynaptic calcium, PARP or NAD consumption has been established in WWOX loss.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-42397075",
+    "pmid-10677544"
+  ],
+  "show_limits": true,
+  "pmid": "34634460"
+}

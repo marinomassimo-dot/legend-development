@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-reserve",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle9.md",
+  "source_blob": "45e64d596e2f30cdb621e19183e8f4bced59c097",
+  "line": 30,
+  "topics": [
+    "CD38",
+    "NAD+",
+    "NR",
+    "78c"
+  ],
+  "related": [
+    "finding:terminal-nad-output",
+    "finding:terminal-nad-branch",
+    "finding:terminal-nad-organoid"
+  ],
+  "context": "Mouse facial nerve after axotomy. Separate CD38 inhibitor comparison in spinal cord lesions.",
+  "endpoint": "Tissue NAD on day seven relative to the starting group.",
+  "finding": "Cd38-null nerve retained about 45 percent of its starting NAD versus 40 percent in WT even though the endpoint was about 2.18-fold higher. NR was studied separately in WT.",
+  "limits": "Graphical estimates with overlapping reading sensitivity. No within-animal loss rates, no paired intervention and no presynaptic compartment.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-33082370",
+    "pmid-34493542",
+    "pmid-26856703"
+  ],
+  "show_limits": true,
+  "pmid": "33082370"
+}
