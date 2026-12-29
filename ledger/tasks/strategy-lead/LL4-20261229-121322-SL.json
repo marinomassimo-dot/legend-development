@@ -305,6 +305,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.72.json"
         }
       ]
+    },
+    "OBJ_251": {
+      "order": 251,
+      "steps": [
+        {
+          "step": "Do independent Wwox models preserve both the Kcnq5 and antioxidant directions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "Does electrogenic pump recovery itself block recruitment independent of ATP?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "How can astrocyte pH or K buffering change their relative timing with HCN?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "Which pair warrants a control for useful late output at equal first work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.73.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -390,9 +420,9 @@
       "updated": "2026-12-29T13:43:45Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 250",
-  "UPDATED_UTC": "2026-12-29T13:49:18Z",
-  "LAST_VERIFIED_BASE": "3d94852f4",
+  "CURRENT_STATE": "Closed cycle 251",
+  "UPDATED_UTC": "2026-12-29T13:58:02Z",
+  "LAST_VERIFIED_BASE": "669b65b49",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -464,5 +494,13 @@
     "decision": "Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available. Keep delivery constraints unchanged. Transcript selection and control pharmacology supply no new combination exposure evidence.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T13:49:18Z"
+  },
+  "WAVE_251_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/pump251.md#next-four",
+    "review": "2026-12-29.73",
+    "decision": "Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating. No new paired delivery result. Retain conditional exposure tiers.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:58:02Z"
   }
 }

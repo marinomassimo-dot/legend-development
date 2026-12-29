@@ -37,3 +37,7 @@ Pvalb Kcnq5 RNA remains higher in a mosaic mouse after matching shared animals. 
 ### [Cycle 250 · Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](../protection_activation_recovery/search250.md)
 
 Kcnq5 elevation is distributed across Pvalb profiles. The joint Gpx1 signal loses exceptional status under equal readout selection. Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available. Distinct cell types and experiments. No direct Wwox PV axon measurement. See DL-MECH-332.
+
+### [Cycle 251 · Cycle 251 · An effective recovery process can temporarily make firing harder](../protection_activation_recovery/pump251.md)
+
+The cortical Pvalb transcript pair does not transfer uniformly. An electrical cost of pumping can outlast the first response. Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating. Extracellular peak times derive from rat hippocampus. Axonal HCN subtype and timing in WWOX remain open. See DL-MECH-333.

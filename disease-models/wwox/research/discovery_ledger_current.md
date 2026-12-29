@@ -7008,3 +7008,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Distinct cell types and experiments. No direct Wwox PV axon measurement.
 - [Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](protection_activation_recovery/search250.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-333 — Can renewed pump work limit a weak second response before ion gradients reach baseline?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 251 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** If the time course of extracellular potassium masks pump current, changing glial buffering can change response timing even when ATP is sufficient.
+- **Falsifying experiment / counter:** An unchanged response trajectory after separating electrogenic current, potassium and intracellular pH would weaken this route.
+- **Transfer limit to WWOX:** Extracellular peak times derive from rat hippocampus. Axonal HCN subtype and timing in WWOX remain open.
+- [Cycle 251 · An effective recovery process can temporarily make firing harder](protection_activation_recovery/pump251.md) · RP-082
+- **Not medical advice.**
