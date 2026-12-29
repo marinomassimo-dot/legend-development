@@ -395,6 +395,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.75.json"
         }
       ]
+    },
+    "OBJ_254": {
+      "order": 254,
+      "steps": [
+        {
+          "step": "Reconstruct monoamine responses against potassium and contemporaneous controls.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Separate locomotor state, opportunity and precision with source-level data.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Identify the feedback from noradrenaline to astrocyte pH, potassium uptake and extracellular volume.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Distinguish buffering from excess suppression for substrate plus recruitment modulation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.76.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -487,11 +517,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "axon252 targeted primary. PMID in PMC3021129 mouse motor terminal pH biphasic, preterminal no detected acidification. Bodzeta Figs 2H-I & reported S3B-C central cytosolic and active-zone reporters diverge. Matched local pH, sodium load, pump and HCN current. No WWOX mediation.",
       "updated": "2026-12-29T14:05:48Z"
+    },
+    "254-ne": {
+      "method": "Independent physiological review, public sources, fresh context",
+      "question": "Is there a direct signed effect of noradrenaline on astroglial potassium, pH and volume?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:19:51Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review adr254. Counterexamples in mouse olfactory glia and opposed K recovery measures. Separate concentration, volume, K mass and cell pH. PMID 42013853 abstract and doi:10.1186/s12964-026-03055-z Results, no WWOX inference.",
+      "updated": "2026-12-29T14:27:16Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 253",
-  "UPDATED_UTC": "2026-12-29T14:18:12Z",
-  "LAST_VERIFIED_BASE": "c550f4dd4",
+  "CURRENT_STATE": "Closed cycle 254",
+  "UPDATED_UTC": "2026-12-29T14:30:27Z",
+  "LAST_VERIFIED_BASE": "be375ae7b",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -587,5 +626,13 @@
     "decision": "Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number. No new paired delivery result. Local perturbation evidence cannot establish useful joint exposure.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T14:18:12Z"
+  },
+  "WAVE_254_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/state254.md#next-four",
+    "review": "2026-12-29.76",
+    "decision": "Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state. No paired cortical exposure evidence. Performance conditional on an assigned concentration does not establish a delivery advantage.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:30:27Z"
   }
 }

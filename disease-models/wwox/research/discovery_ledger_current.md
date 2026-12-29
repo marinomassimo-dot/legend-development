@@ -7041,3 +7041,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One published rat study, separate mouse microdialysis data, no demonstrated neuronal link in WWOX.
 - [Cycle 253 · A slower successful spike and a failed spike need different denominators](protection_activation_recovery/arrival253.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-336 — Does restoring energy support initial access or only performance after recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 254 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Noradrenergic signalling could alter neuronal pH or extracellular volume even in the absence of a detectable astrocytic pH excursion.
+- **Falsifying experiment / counter:** Response invariance across verified state shifts at matched work would weaken this route.
+- **Transfer limit to WWOX:** Physiological mice and dissociated cells, distinct compartments and timing. No WWOX intervention.
+- [Cycle 254 · Potassium can modify performance without identifying the pH signal](protection_activation_recovery/state254.md) · RP-082
+- **Not medical advice.**

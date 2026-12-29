@@ -49,3 +49,7 @@ Potassium-dependent depolarization can offset pump-associated suppression. Block
 ### [Cycle 253 · Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md)
 
 Public PV source tables show reproducible additional latency among successes but a concentrated failure burden. Both local K probe conditions show greater NE on the high side. Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number. One published rat study, separate mouse microdialysis data, no demonstrated neuronal link in WWOX. See DL-MECH-335.
+
+### [Cycle 254 · Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md)
+
+Assigned potassium shifts late monoamine levels and fixed-speed performance in separate experiments. No within-arm K variation exists in the motor scatterplots. Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state. Physiological mice and dissociated cells, distinct compartments and timing. No WWOX intervention. See DL-MECH-336.

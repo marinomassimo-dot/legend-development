@@ -1552,3 +1552,9 @@ Compare potassium, space, local pH and spike transfer concurrently. No unqualifi
 [Cycle 253 · A slower successful spike and a failed spike need different denominators](../protection_activation_recovery/arrival253.md) · [Paired review](2026-12-29.75.json)
 
 Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
+
+### Cycle 254 · 2026-12-29 14:30:26 UTC
+
+[Cycle 254 · Potassium can modify performance without identifying the pH signal](../protection_activation_recovery/state254.md) · [Paired review](2026-12-29.76.json)
+
+Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
