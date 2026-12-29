@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Could more inhibitory charge conceal less timely inhibition?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 187 · targeted results. PMID 31806492, PMID 20927409 and PMID 9705998.",
+ "causal_statement": "A delayed input, asynchronous release or slowed uptake could prolong current while reducing precision at the next command.",
+ "falsifier": "Recovery of time-locked output, first response and next-command reliability with unchanged delayed components would weaken this explanation.",
+ "transfer_limit": "Physiology outside WWOX. Illustrative waveforms cannot determine the process in a patient or a disease model.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/timing187.md) · RP-082"
+ ]
+}

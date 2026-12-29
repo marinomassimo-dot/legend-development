@@ -1,0 +1,30 @@
+{
+  "id": "par-nd187",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "timing187.md",
+  "line": 33,
+  "topics": [
+    "Inhibition",
+    "Release",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-rs187",
+    "finding:par-cd184",
+    "finding:par-iq187"
+  ],
+  "context": "WWOX · cycle 187 · public research",
+  "endpoint": "Next discriminator",
+  "finding": "Measure precise second responses and event decay independently of total charge.",
+  "limits": "No WWOX intervention established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.09",
+  "evidence_sets": [
+    "pmid-20927409",
+    "pmid-9705998"
+  ],
+  "show_limits": true,
+  "source_blob": "b769c051f8b0b3cff39532b9e64b9e43b1227b3c",
+  "portfolio": "RP-082"
+}

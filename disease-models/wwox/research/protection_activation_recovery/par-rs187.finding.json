@@ -1,0 +1,29 @@
+{
+  "id": "par-rs187",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing187.md",
+  "line": 31,
+  "topics": [
+    "CCK",
+    "GABA",
+    "Release"
+  ],
+  "related": [
+    "finding:par-iq187",
+    "finding:par-io187"
+  ],
+  "context": "WWOX · cycle 187 · public research",
+  "endpoint": "Release split",
+  "finding": "Synchronous and asynchronous components can respond differently under kainate.",
+  "limits": "CCK synapses in a separate model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.09",
+  "evidence_sets": [
+    "pmid-20720128"
+  ],
+  "show_limits": true,
+  "source_blob": "b769c051f8b0b3cff39532b9e64b9e43b1227b3c",
+  "portfolio": "RP-082",
+  "pmid": "20720128"
+}

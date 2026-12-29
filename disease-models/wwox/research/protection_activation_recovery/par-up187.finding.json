@@ -1,0 +1,29 @@
+{
+  "id": "par-up187",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing187.md",
+  "line": 9,
+  "topics": [
+    "SST",
+    "CKB",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:par-sc186",
+    "finding:par-cb187"
+  ],
+  "context": "WWOX · cycle 187 · public research",
+  "endpoint": "Unpaired extension",
+  "finding": "Additional sources preserve the direction of SST kinase divergence but provide only five new target profiles.",
+  "limits": "Four additional mice in two litters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.09",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b769c051f8b0b3cff39532b9e64b9e43b1227b3c",
+  "portfolio": "RP-081",
+  "pmid": "42039528"
+}

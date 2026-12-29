@@ -1,0 +1,28 @@
+{
+  "id": "par-md187",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "timing187.md",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "Transcript",
+    "SST"
+  ],
+  "related": [
+    "finding:par-oi186",
+    "finding:par-dl187"
+  ],
+  "context": "WWOX · cycle 187 · public research",
+  "endpoint": "Measurement dependence",
+  "finding": "SST Wwox fold changes from 1.120 to 0.966 using detection alone.",
+  "limits": "Convenience panel. Sparse profiles.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.09",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b769c051f8b0b3cff39532b9e64b9e43b1227b3c",
+  "portfolio": "RP-081"
+}
