@@ -58,7 +58,7 @@ See [capabilities and maturity](SKILLS.md), the [drug-repurposing roadmap](disea
 
 - **Explore:** [Dashboard](https://marinomassimo-dot.github.io/legend-development/) · [WWOX disease model](disease-models/wwox/disease_model.md) · [Mission and objectives](disease-models/wwox/mission.md)
 - **Get started:** [FAQ](FAQ.md) · [Operator manual](framework/manuals/operator_manual.md)
-- [LEGEND Loop 4](LEGEND_LOOP_4.md) combines four research questions per cycle, a duration chosen by the operator and independent checks alongside ongoing specialist work.
+- [LEGEND Loop 4](LEGEND_LOOP_4.md) keeps one lead across the operator's chosen time window. Each cycle explores four questions. [Fresh readers](LEGEND_LOOP_4.md#fresh-perspectives-during-the-run) reconsider where to invest the remaining time and explore pharmacological opportunities when findings warrant it.
 - **Build on LEGEND:** [Contributing](CONTRIBUTING.md) · [Adapt to another disease](framework/ADOPTING.md)
 
 ## Quick start after cloning

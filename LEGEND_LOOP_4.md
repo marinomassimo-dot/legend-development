@@ -2,7 +2,7 @@
 
 > Run LEGEND Loop 4 for **X hours**, starting from the last four open questions.
 
-The operator chooses the duration and may specify questions, collaborators or a narrower scope. Recognize “LEGEND Discovery Loop 4” and “LEGEND Loop 4 per X ore” as the same request. **Each cycle covers four questions.** A request for two hours may cover several complete cycles. A question about the method starts nothing.
+The operator chooses **X** and may specify questions, collaborators or a narrower scope. “LEGEND Discovery Loop 4”, “LEGEND Loop 4 per X ore” and “X ore ibride con discontinuità intellettuale” use the same [hybrid rhythm](#fresh-perspectives-during-the-run) by default. **Each cycle covers four questions.** Several cycles can fit in one window. A question about the method starts nothing.
 
 ## Start or resume
 
@@ -19,7 +19,7 @@ In a writable run, keep the following in that same contract. Save it before disp
 | What the next session needs | What to preserve |
 |---|---|
 | Window | Scope, original UTC start and deadline, assigned lead, permitted collaborators and current mandate state |
-| Active cycle | Cycle number, four questions, step status, verified sources, pending work and the next action |
+| Active cycle | Cycle number, four questions, step status, verified sources and pending work. Carry forward the provisional choice, any open objection and the next observation that could change it. |
 | Handoffs | Request ID, specialist, delegate or independent reader, question, dispatch state, reply status and evidence pointer |
 | Close | Findings, decision changes, actual release status and a pointer to the next four questions |
 
@@ -27,12 +27,40 @@ Include the task ID and last verified revision in the report. Keep operational a
 
 **Recovery example.** Three questions have evidence. The fourth has a queued request. Verify the three pointers, look for a reply with the recorded request ID, then finish the fourth question and close the cycle. If the deadline has passed, leave the next four questions in the report. If the run is paused or cancelled, leave it untouched.
 
+## Fresh perspectives during the run
+
+**Keep one lead and one deadline.** Reconsider direction once per flexible stretch of work, while there is time to act. In a long run, start with roughly two-hour stretches. Adjust at natural breaks, after a surprise or when one explanation dominates. A short run can use a single reflection at a cycle boundary. These reflections add no timer, task, extra cycle or feedback submission.
+
+**Reconsider the next investment.** Use these questions privately, without a written questionnaire.
+
+1. Which initial belief have I abandoned?
+2. Which hypothesis survives only by adding more assumptions?
+3. Which promising direction have I neglected?
+4. Starting now, would I spend the next hour the same way?
+5. If my main theory were entirely wrong, which results would I keep?
+6. Which compounds or combinations have become interesting because of what we learned?
+7. Which question could materially change the Foundation's priorities?
+
+**Ask a fresh reader periodically.** While the lead continues, use [Hybrid Delegation](#hybrid-collaboration) with an empty context for each new perspective. Limit the scientific brief to the operator's original objective, permitted evidence including contrary findings, key experimental results and remaining resources. Keep the lead's preferences, conclusions, rankings and search history hidden. Check filenames, links and metadata for clues. Restrict the reader to the packet and include the usual scope, deadline and return instructions.
+
+> Imagine encountering this problem today. Where would you invest the next two hours, or the remaining time if shorter? Which scientific or pharmacological opportunity looks most promising? What observation would change that choice?
+
+The reader proposes a direction. Use the separate [Blind Reviewer](#blind-reviewer) procedure to judge a specific claim. Collect the proposal before sharing the lead's choice. Keep, redirect or simplify the plan. Note consequential changes and unresolved objections in the existing task record. On resume, check prior handoffs before dispatching again. Under solo or resource limits, reconsider locally and identify any missing independent view.
+
+**Explore pharmacological possibilities after a consequential finding.** When a result opens or changes a plausible intervention, ask a fresh method delegate to explore it within the remaining budget. Use [Explore First and Galeno](#galeno-v20) with their access and attribution rules. Start with free judgment, then use Explore First to widen the search.
+
+> Follow the mechanism forward. Then imagine useful neuronal function has returned. Work back freely from that state. What else could have changed, even at a distant point in the network? Consider new compounds, repurposing, pairs or triples, a partner that offsets a trade-off, or a simpler explanation. What would distinguish these possibilities?
+
+Use Galeno to check target exposure and feasibility after ideas emerge. For a promising combination, ask what each partner adds beyond the others and what might worsen. A simpler mechanism or no new compound is a useful outcome. Keep proposals separate from evidence of benefit. Respect the shared [delegation budget](framework/protocols/delegation_budget.md), ordinarily one active delegate at a time.
+
+**Preserve intuition, expand imagination and keep the way back to the simplest explanation open.**
+
 ## One complete cycle
 
 - Begin with an unrestricted assessment. Revisit it with Explore First when available. From a possible later state, reason backwards to alternative explanations, then forwards to a different prediction. Ask which observation could change the decision. Retain the simpler explanation when it fits.
 - Develop **all four** directions, giving extra attention to the intersection most likely to change the next comparison. Record a new measurement, primary-source check or explicit negative result per direction. Identify shared samples, opposing evidence and transfer limits. Mark unresolved comparisons explicitly.
 - Near cycle close, consider a blind pass on one consequential judgment, including apparent consensus. Record the lead’s provisional view privately before dispatch, then reconcile once or mark pending without delaying closure.
-- Update the relevant records, verify their derived views and name the next four questions. Report one row per completed cycle with all four findings, changes in priority, outstanding gaps and publication status. A partial cycle stays visible as partial.
+- When choosing the next four questions, use any [fresh perspective](#fresh-perspectives-during-the-run) available. Update the relevant records and verify their derived views. Report one row per completed cycle with all four findings, changes in priority, outstanding gaps and publication status. A partial cycle stays visible as partial.
 - Start the next cycle only while authorized and before the original deadline. At expiry finish only the cycle already underway, then report. A pause or stop takes precedence. For a 09:00–11:00 UTC run resumed at 10:40, only 20 minutes remain for starting work. A new chat never resets the clock.
 - At the **end of the whole timed run**, after the usual Atlas, graph, registry and operator updates, apply the [Harness Feedback Loop](#harness-feedback-loop) if open. Never delay the report for delivery.
 
