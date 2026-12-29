@@ -1,0 +1,37 @@
+{
+  "id": "terminal-nad-branch",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "cycle2.md",
+  "source_blob": "5fca297331acc59d529ce249063c0b7368bb25d5",
+  "line": 39,
+  "topics": [
+    "WWOX",
+    "NADSYN1",
+    "NaR",
+    "NMNAT2",
+    "NaAD",
+    "NaMN",
+    "SARM1",
+    "NAD+"
+  ],
+  "related": [
+    "finding:terminal-nad-nuclear",
+    "finding:terminal-nad-flux",
+    "finding:terminal-nad-supply"
+  ],
+  "context": "An indirect model of deamidated precursor use in a subset of WWOX-deficient neurons.",
+  "endpoint": "Separate SARM1 restraint from actual replenishment.",
+  "finding": "If terminal NaAD amidation is limiting, NaR could preserve axons via NaMN yet fail to rebuild NAD. Test conversion independently of precursor delivery.",
+  "limits": "Bulk tissue and organoids do not reproduce the selected nuclear decrease. Retire this explanation if conversion is intact. No efficacy claim.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "pmid-34403688"
+  ],
+  "show_limits": true
+}

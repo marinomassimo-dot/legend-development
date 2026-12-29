@@ -1,0 +1,32 @@
+{
+  "id": "terminal-nad-fractions",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cycle2.md",
+  "source_blob": "5fca297331acc59d529ce249063c0b7368bb25d5",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "NAMPT",
+    "SARM1",
+    "NMNAT2",
+    "DLG4",
+    "GFAP"
+  ],
+  "related": [
+    "finding:terminal-nad-probe",
+    "finding:terminal-nad-types",
+    "finding:axon-circuit"
+  ],
+  "context": "Normal mouse hippocampal synaptosomes. Seven anatomical samples per replicate index, five biological replicate labels.",
+  "endpoint": "At least two peptide sequences per gene after strict filtering of processed DIA-NN records.",
+  "finding": "Of 35 sorted runs, 35 supported NAMPT, 33 SARM1 and 15 WWOX. All 15 joint detections also supported DLG4 and GFAP.",
+  "limits": "Bulk fractions can retain associated material. No identification of the same bouton or of presynaptic activity. Absence of NMNAT2 under limited coverage is inconclusive.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pxd054879"
+  ],
+  "show_limits": true,
+  "pmid": "40858553"
+}
