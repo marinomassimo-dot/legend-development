@@ -1,0 +1,28 @@
+{
+  "id": "par-sc224",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "markers224.md",
+  "line": 3,
+  "topics": [
+    "Lamp5",
+    "Sncg",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-sr223",
+    "finding:par-app224"
+  ],
+  "context": "WWOX · cycle 224 · public research",
+  "endpoint": "Screen",
+  "finding": "Marker selection used only a cortical reference and included neuronal and non-neuronal comparators.",
+  "limits": "The marker panels overlap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.46",
+  "evidence_sets": [
+    "gse115746"
+  ],
+  "show_limits": true,
+  "source_blob": "436801709ddfb0fae4d87621e389f9b59fd62957",
+  "portfolio": "RP-081"
+}

@@ -297,3 +297,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 222 · Which GABA contrast remains unexplained after allowing continuous mixtures?](continuous222.md) · Split the follow-up by model. The pooled reference points to a different residual in P17 versus P47T. Neither establishes the limiting pathway.
 
 [Cycle 223 · A fourth contribution removes the adult transport conflict in two cortical references](expanded223.md) · Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile fits P47T in both areas. The juvenile GAD contrast remains unexplained.
+
+[Cycle 224 · A five-gene sum passes a test that several components fail](markers224.md) · Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers.

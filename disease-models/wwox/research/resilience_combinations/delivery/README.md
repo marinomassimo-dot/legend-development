@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 224 · 2026-12-29 06:19:18 UTC
+
+[Paired delivery review](2026-12-29.46.json) · [Evidence and decision](../../protection_activation_recovery/markers224.md)
+
+Ganaxolone plus tiagabine stays on hold. Preserved onset is compatible with diminished late cortical activity. No direct paired exposure result.
+
 ### Cycle 223 · 2026-12-29 06:12:48 UTC
 
 [Paired delivery review](2026-12-29.45.json) · [Evidence and decision](../../protection_activation_recovery/expanded223.md)

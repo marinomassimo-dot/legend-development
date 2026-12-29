@@ -1,0 +1,30 @@
+{
+  "id": "par-fl224",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "markers224.md",
+  "line": 7,
+  "topics": [
+    "Sncg",
+    "Col14a1",
+    "Pde11a"
+  ],
+  "related": [
+    "finding:par-app224",
+    "finding:par-au224",
+    "finding:par-ma224"
+  ],
+  "context": "WWOX · cycle 224 · public research",
+  "endpoint": "Internal failure",
+  "finding": "Individual Sncg, Col14a1 and Pde11a folds conflict with the four selected ratios.",
+  "limits": "Conditional on the transferability of adult reference profiles.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.46",
+  "evidence_sets": [
+    "gse115746",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "436801709ddfb0fae4d87621e389f9b59fd62957",
+  "portfolio": "RP-081"
+}

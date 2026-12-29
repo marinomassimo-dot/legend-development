@@ -1372,3 +1372,9 @@ Split the follow-up by model. The pooled reference points to a different residua
 [A fourth contribution removes the adult transport conflict in two cortical references](../protection_activation_recovery/expanded223.md) · [Paired review](2026-12-29.45.json)
 
 Weaken attribution of the adult contrast to uptake. A fourth inhibitory profile fits P47T in both areas. The juvenile GAD contrast remains unexplained.
+
+### Cycle 224 · 2026-12-29 06:19:18 UTC
+
+[A five-gene sum passes a test that several components fail](../protection_activation_recovery/markers224.md) · [Paired review](2026-12-29.46.json)
+
+Downgrade confidence in a uniform change in the fourth contribution. Composite fits obscure discrepancies between individual markers.

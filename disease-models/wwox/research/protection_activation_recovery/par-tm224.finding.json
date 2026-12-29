@@ -1,0 +1,31 @@
+{
+  "id": "par-tm224",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "markers224.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "SLC6A1",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ti223",
+    "finding:par-cp224"
+  ],
+  "context": "WWOX · cycle 224 · public research",
+  "endpoint": "Two clocks",
+  "finding": "Duration of silent intervals, active periods and evoked readiness can diverge.",
+  "limits": "Different preparations and incomplete cell sampling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.46",
+  "evidence_sets": [
+    "pmid-24062646",
+    "pmid-32406934",
+    "pmid-19403750"
+  ],
+  "show_limits": true,
+  "source_blob": "436801709ddfb0fae4d87621e389f9b59fd62957",
+  "portfolio": "RP-082",
+  "pmid": "24062646"
+}

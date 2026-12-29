@@ -1,0 +1,29 @@
+{
+  "id": "par-cp224",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "markers224.md",
+  "line": 15,
+  "topics": [
+    "GABA",
+    "Timing",
+    "Ganaxolone"
+  ],
+  "related": [
+    "finding:par-tm224",
+    "finding:par-ie218"
+  ],
+  "context": "WWOX · cycle 224 · public research",
+  "endpoint": "Compound check",
+  "finding": "A spared start does not imply preservation of sustained activity during neurosteroid exposure.",
+  "limits": "Allopregnanolone is a mechanistic comparator alone.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.46",
+  "evidence_sets": [
+    "pmid-42589596"
+  ],
+  "show_limits": true,
+  "source_blob": "436801709ddfb0fae4d87621e389f9b59fd62957",
+  "portfolio": "RP-082",
+  "pmid": "42589596"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-ma224",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "markers224.md",
+  "line": 11,
+  "topics": [
+    "Sncg",
+    "Crispld1",
+    "Gpr6"
+  ],
+  "related": [
+    "finding:par-fl224",
+    "finding:par-rr223"
+  ],
+  "context": "WWOX · cycle 224 · public research",
+  "endpoint": "Marker ambiguity",
+  "finding": "Alternate sources and regulation can change the marker panel.",
+  "limits": "No proof of contamination in the Wwox study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.46",
+  "evidence_sets": [
+    "pmid-40403729",
+    "pmid-17934457",
+    "pmid-21088695"
+  ],
+  "show_limits": true,
+  "source_blob": "436801709ddfb0fae4d87621e389f9b59fd62957",
+  "portfolio": "RP-081",
+  "pmid": "40403729"
+}

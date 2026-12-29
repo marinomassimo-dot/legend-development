@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Does impaired maintenance coexist with preserved access to a new response?",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Strategy Lead · cycle 224 · targeted results. PMID 19403750, PMID 24062646 and PMID 42589596.",
+ "causal_statement": "A mechanism limiting ongoing activity could spare the initial afferent response to a subsequent input.",
+ "falsifier": "Uniform loss of early recruitment and longer refractory time accounting for late failures would weaken selective loss of maintenance.",
+ "transfer_limit": "Published experiments involve different compounds and intact non-WWOX preparations.",
+ "links": [
+  "[Comparison and replay](protection_activation_recovery/markers224.md) · RP-082"
+ ]
+}
