@@ -1510,3 +1510,9 @@ Measure first recruitment separately from sustained output. Retain glucose and a
 [When do stronger inputs reveal two different pH responses?](../protection_activation_recovery/split246.md) · [Paired review](2026-12-29.68.json)
 
 Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts.
+
+### Cycle 247 · 2026-12-29 13:14:56 UTC
+
+[Can bicarbonate move in opposite directions within one astrocyte?](../protection_activation_recovery/local247.md) · [Paired review](2026-12-29.69.json)
+
+Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.

@@ -1,0 +1,29 @@
+{
+  "id": "par-sc247",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 13,
+  "topics": [
+    "Sodium",
+    "Astrocytes",
+    "SLC4A4"
+  ],
+  "related": [
+    "finding:par-vc247"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Sodium contrast",
+  "finding": "Mean sodium transients differ between cortex and hippocampus and peaks may lag voltage.",
+  "limits": "Different stimulation and sampling from voltage study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-30737311",
+    "pmid-19858225"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "30737311"
+}

@@ -343,3 +343,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 245 · Can bulk glial changes and ketone responses be assigned to one mechanism?](contrast245.md) · Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.
 
 [Cycle 246 · When do stronger inputs reveal two different pH responses?](split246.md) · Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts.
+
+[Cycle 247 · Can bicarbonate move in opposite directions within one astrocyte?](local247.md) · Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.

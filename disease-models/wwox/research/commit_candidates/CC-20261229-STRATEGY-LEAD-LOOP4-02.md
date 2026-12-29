@@ -21,3 +21,7 @@ Hippocampal Hcar2 survives library normalization in P47T. Little usable juvenile
 ### [Cycle 246 · When do stronger inputs reveal two different pH responses?](../protection_activation_recovery/split246.md)
 
 Mutant conditional glial correlations are stronger in bulk. Astrocyte pH responses diverge by cell. Increased adenine pools can accompany stronger inhibition. Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts. External recovery from slice preparation and pharmacological disinhibition cannot establish a WWOX phenotype. See DL-MECH-328.
+
+### [Cycle 247 · Can bicarbonate move in opposite directions within one astrocyte?](../protection_activation_recovery/local247.md)
+
+Brief matched acidification alone did not reproduce severe uncoupling. A local transport reversal is physically possible under narrow assumptions. Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes. Independent external datasets combined only for bounds. Membrane potential and ion changes were not measured together. See DL-MECH-329.

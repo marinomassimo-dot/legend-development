@@ -6964,3 +6964,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** External recovery from slice preparation and pharmacological disinhibition cannot establish a WWOX phenotype.
 - [When do stronger inputs reveal two different pH responses?](protection_activation_recovery/split246.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-329 — Can bicarbonate flux reverse within a single astrocyte before its electrical coupling fails?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-29 · Strategy Lead · cycle 247 · public reanalysis and targeted references in RP-082.
+- **Causal statement:** Near a burst, depolarization could favor entry while adjacent regions export bicarbonate. Delayed sodium accumulation can reverse the local gain.
+- **Falsifying experiment / counter:** Matched measurements showing the same flux sign across sites during the voltage split would weaken local reversal.
+- **Transfer limit to WWOX:** Independent external datasets combined only for bounds. Membrane potential and ion changes were not measured together.
+- [Can bicarbonate move in opposite directions within one astrocyte?](protection_activation_recovery/local247.md) · RP-082
+- **Not medical advice.**

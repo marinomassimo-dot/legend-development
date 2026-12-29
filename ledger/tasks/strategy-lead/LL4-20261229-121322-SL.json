@@ -185,6 +185,36 @@
           "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.68.json"
         }
       ]
+    },
+    "OBJ_247": {
+      "order": 247,
+      "steps": [
+        {
+          "step": "Test pH versus calcium in astrocyte coupling",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "NBCe1 directional switches during voltage and sodium changes",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "Spacing versus nucleotide scarcity and purinergic feedback",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "Seek energy support with preserved afferent selectivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.69.json"
+        }
+      ]
     }
   },
   "HANDOFFS": {
@@ -232,11 +262,20 @@
       "runtime": "Codex blank context. Host model. No further delegation.",
       "evidence": "Independent public review, targeted. Herrera-López et al. doi:10.1371/journal.pone.0242309 recurrent CA3 versus mossy fiber input, zur Nedden 2011 salvage and A1, Ruusuvuori 2010 lactate and early pH. External circuits only.",
       "updated": "2026-12-29T13:05:16Z"
+    },
+    "247-direction": {
+      "method": "Blind method, independent fresh context. Equations and outcomes withheld.",
+      "question": "Thermodynamic NBC transfer direction using public ionic values, no source or labels.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:09:28Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh blinded read without prior knowledge or formula. 1:2 ideal E=-70.77 mV. Predicted outward at -83, inward at -68.7 for fixed ions. Sensitivity to Na and CO2. Not an observed switch.",
+      "updated": "2026-12-29T13:10:11Z"
     }
   },
-  "CURRENT_STATE": "Closed cycle 246",
-  "UPDATED_UTC": "2026-12-29T13:07:40Z",
-  "LAST_VERIFIED_BASE": "885fcb578",
+  "CURRENT_STATE": "Closed cycle 247",
+  "UPDATED_UTC": "2026-12-29T13:14:56Z",
+  "LAST_VERIFIED_BASE": "ff1d52d5c",
   "WAVE_242_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
@@ -276,5 +315,13 @@
     "decision": "Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts. Keep delivery tiers for lactate combinations. Mechanistic caution propagates without inferring lower absorption.",
     "status": "Local, pending integration",
     "utc": "2026-12-29T13:07:40Z"
+  },
+  "WAVE_247_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/local247.md#next-four",
+    "review": "2026-12-29.69",
+    "decision": "Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes. No new paired delivery data. Experimental tissue exposure and restoration of reservoir size are separate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:14:56Z"
   }
 }
