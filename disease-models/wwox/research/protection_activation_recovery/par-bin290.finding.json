@@ -1,0 +1,27 @@
+{
+  "id": "par-bin290",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "failure290.md",
+  "line": 23,
+  "topics": [
+    "Pvalb",
+    "Optotagging",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-new289"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Early edge",
+  "finding": "Three of five paired Pvalb session peaks sit at the nominal end of the short pulse.",
+  "limits": "Nominal timing and spikes cannot separate all artifacts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082"
+}

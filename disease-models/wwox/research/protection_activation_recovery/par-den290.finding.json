@@ -1,0 +1,28 @@
+{
+  "id": "par-den290",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "Myelin",
+    "Contact"
+  ],
+  "related": [
+    "finding:par-miss290"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Connection denominator",
+  "finding": "Only the interpretation as totals reproduces the published 78 attempts and nominal p value.",
+  "limits": "Conflicting spreadsheet label. Both approaches retain direction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-35001871"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "35001871"
+}

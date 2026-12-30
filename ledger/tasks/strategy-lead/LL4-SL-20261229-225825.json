@@ -564,6 +564,39 @@
         }
       ],
       "finished": "2026-12-30T03:37:54Z"
+    },
+    "OBJ_290": {
+      "order": 290,
+      "started": "2026-12-30T03:38:51Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/contrast289.md",
+      "steps": [
+        {
+          "step": "Can the early timing window distinguish optical activation from a recording artifact, and does the response to white persist across anatomically comparable populations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/failure290.md"
+        },
+        {
+          "step": "Can a measured delay arise in the axon rather than at release, and how should loss of myelin or HCN function change the interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/failure290.md"
+        },
+        {
+          "step": "Is there direct evidence that ALCAR or alpha-lipoic acid preserves repeated inhibitory output, alone or in combination, after controlling recruitment and clearance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/failure290.md"
+        },
+        {
+          "step": "Which finding would separate an HCN-sensitive timing defect from a Kv3 firing defect or altered energetic support in Wwox inhibitory cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/failure290.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.13.json"
+        }
+      ],
+      "finished": "2026-12-30T03:45:53Z"
     }
   },
   "HANDOFFS": [
@@ -799,10 +832,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can the early timing window distinguish optical activation from a recording artifact, and does the response to white persist across anatomically comparable populations? ",
+  "NEXT_ACTION": "Do within-probe coincidences survive comparisons with separate trials at the same intensity and the same pulse position? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T03:37:54Z",
-  "LAST_VERIFIED_BASE": "7d363013b87c31346090f1388f92e622d974f0c4",
+  "UPDATED_UTC": "2026-12-30T03:45:53Z",
+  "LAST_VERIFIED_BASE": "a85e7bfdc56c4176fbf578baa686faeb01aaac58",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -828,7 +861,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/contrast289.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/failure290.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1201,6 +1234,31 @@
       "par-new289",
       "par-flip289",
       "par-mismatch289"
+    ]
+  },
+  "WAVE_290_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/failure290.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/failure290.md#next-four",
+    "review": "2026-12-30.13",
+    "decision": "Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the two-component comparison for within-train output. Separate missing events from successful timing. Unchanged feasibility for ALCAR with alpha-lipoic acid and tissue-only NB6 with pyruvate. No matched WWOX target exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T03:45:53Z",
+    "reviewed_pairs": [
+      "alcar-ala",
+      "nb6-pyruvate"
+    ],
+    "graph": [
+      "par-vel290",
+      "par-lat290",
+      "par-miss290",
+      "par-den290",
+      "par-ap290",
+      "par-alc290",
+      "par-rest290",
+      "par-bin290",
+      "par-flash290",
+      "par-node290",
+      "par-criterion290"
     ]
   }
 }

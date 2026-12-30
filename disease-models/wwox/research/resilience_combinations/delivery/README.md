@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 290 · 2026-12-30 03:45:53 UTC
+
+[Paired delivery review](2026-12-30.13.json) · [Evidence and decision](../../protection_activation_recovery/failure290.md)
+
+Unchanged feasibility for ALCAR with alpha-lipoic acid and tissue-only NB6 with pyruvate. No matched WWOX target exposure.
+
 ### Cycle 289 · 2026-12-30 03:37:54 UTC
 
 [Paired delivery review](2026-12-30.12.json) · [Evidence and decision](../../protection_activation_recovery/contrast289.md)

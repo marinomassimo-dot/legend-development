@@ -7459,3 +7459,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The animal reference does not identify a disease effect. NB6 is a research probe with no established pediatric delivery.
 - [Cycle 289 · Which contrast actually survives the change of measurement?](protection_activation_recovery/contrast289.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-374 — Does normal latency exclude loss of inhibitory output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 290 · RP-082.
+- **Causal statement:** A necessary contact may fail entirely and be absent from the sample of successful events.
+- **Falsifying experiment / counter:** Check same-pair failures and later transmission, light timing and sodium-channel contrasts in matched guide groups.
+- **Transfer limit to WWOX:** No disease-specific rescue can be inferred from these models or control measures.
+- [Cycle 290 · What survives when transmission starts to fail?](protection_activation_recovery/failure290.md) · RP-082
+- **Not medical advice.**

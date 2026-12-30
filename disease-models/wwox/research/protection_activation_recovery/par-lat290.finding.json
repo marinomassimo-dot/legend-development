@@ -1,0 +1,27 @@
+{
+  "id": "par-lat290",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 7,
+  "topics": [
+    "Myelin",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-vel290"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Latency only",
+  "finding": "Actual latency against myelinated length yields r² 0.183.",
+  "limits": "An observational total delay cannot localize the source.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-33704414"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "33704414"
+}

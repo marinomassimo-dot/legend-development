@@ -1768,3 +1768,9 @@ Compare CPR1-B and trans-MiM111 separately with creatine at equal research posit
 [Cycle 289 · Which contrast actually survives the change of measurement?](../protection_activation_recovery/contrast289.md) · [Paired review](2026-12-30.12.json)
 
 Weaken the bulk RNA rationale for the two mitofusin combinations. Add NB6 plus pyruvate as a tissue-only timing comparison at equal research position 24.
+
+### Cycle 290 · 2026-12-30 03:45:53 UTC
+
+[Cycle 290 · What survives when transmission starts to fail?](../protection_activation_recovery/failure290.md) · [Paired review](2026-12-30.13.json)
+
+Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the two-component comparison for within-train output. Separate missing events from successful timing.
