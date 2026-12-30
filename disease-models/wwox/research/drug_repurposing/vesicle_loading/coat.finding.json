@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-coat",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL21.md",
+  "source_blob": "db953e801c59aa6e0e8609a79ebb978b319b474f",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-loading-joint",
+    "finding:vesicle-loading-trafficking",
+    "finding:vesicle-loading-assembly"
+  ],
+  "context": "Cortical PV, 95 Wwox profiles and eight litters.",
+  "endpoint": "Could lower uncoating RNA relative to coat markers reflect the reference?",
+  "finding": "The joint ratio was 0.934 and 0.906 against two arms. Dnajc6 against vesicle markers was 1.006 and 1.022.",
+  "limits": "No observation of coats on vesicles, ATP demand or a specific uncoating defect. Other gates disagree.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

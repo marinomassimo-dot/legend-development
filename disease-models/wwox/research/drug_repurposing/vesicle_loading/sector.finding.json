@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-loading-sector",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL7.md",
+  "source_blob": "d38408e3f8b4442b9f746d5ab529adb915076496",
+  "line": 3,
+  "topics": [
+    "GABA",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-loading-pv",
+    "finding:pump-reserve-decision"
+  ],
+  "context": "P17 pooled hippocampal nuclei matched on depth and state.",
+  "endpoint": "Does the membrane sector shift specify a GABA terminal defect?",
+  "finding": "Lower V0 relative to V1 also occurs under excitatory and astrocytic gates.",
+  "limits": "One pool per arm, no Atp6v0c counts, no complex assembly or pump activity measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

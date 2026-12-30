@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-assembly",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL10.md",
+  "source_blob": "c2de50653812857eeddcf50a357ac47957583e24",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "ATP",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:vesicle-loading-subunit",
+    "finding:vesicle-loading-pv"
+  ],
+  "context": "Mosaic isocortical PV support after state matching.",
+  "endpoint": "Which candidate for assembly is less sensitive to small litters?",
+  "finding": "When at least ten support units per litter were required, Wdr7 remained at 0.858 and Vma21 moved to 0.977 relative to controls.",
+  "limits": "Exploratory screen with five retained litters. No localization, protein or activity inference. Other models disagree.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}
