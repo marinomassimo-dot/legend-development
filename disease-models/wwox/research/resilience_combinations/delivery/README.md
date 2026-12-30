@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 294 · 2026-12-30 04:24:24 UTC
+
+[Paired delivery review](2026-12-30.17.json) · [Evidence and decision](../../protection_activation_recovery/cost294.md)
+
+Hold relutrigine plus creatine. Peak inhibition changes under repeated activation. No active ranking change.
+
 ### Cycle 293 · 2026-12-30 04:13:05 UTC
 
 [Paired delivery review](2026-12-30.16.json) · [Evidence and decision](../../protection_activation_recovery/channel293.md)

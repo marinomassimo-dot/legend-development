@@ -696,6 +696,39 @@
         }
       ],
       "finished": "2026-12-30T04:13:05Z"
+    },
+    "OBJ_294": {
+      "order": 294,
+      "started": "2026-12-30T04:13:45Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/channel293.md",
+      "steps": [
+        {
+          "step": "How much independent coverage of Fgf14 first-exon choice does one complete P47T cerebellar run block provide? Keep zero events visible.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cost294.md"
+        },
+        {
+          "step": "Do the two junctions of the Scn8a D/N contrast agree, and what is the best neutral comparison for a shift in developmental composition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cost294.md"
+        },
+        {
+          "step": "Can a fault in late inhibition be attributed to sodium-driven spike failure if transmission is already abnormal at low drive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cost294.md"
+        },
+        {
+          "step": "Which route would make a useful alternative to simply raising sodium availability when both weak and strong drive matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cost294.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.17.json"
+        }
+      ],
+      "finished": "2026-12-30T04:24:24Z"
     }
   },
   "HANDOFFS": [
@@ -958,13 +991,23 @@
       "utc": "2026-12-30T04:08:55Z",
       "evidence": "Anonymous reader recognized the general problem only. Retain the tissue probe ordering but hold both combinations until energy, recruitment and late output can be separated.",
       "last_update": "2026-12-30T04:09:55Z"
+    },
+    {
+      "id": "LL4-294-GA",
+      "reader": "Galeno",
+      "brief": "Weight exposure and assess whether to hold a candidate that reduces persistent current with a separate buffer.",
+      "method": "Specialist continuity with the preceding two probes. Public only. Latest personal assignment resolved.",
+      "state": "answered",
+      "utc": "2026-12-30T04:15:26Z",
+      "evidence": "Galeno recommends H until the persistent current and residual energy deficit are demonstrated. Use-dependent peak inhibition narrows the margin. PMID 35037706.",
+      "last_update": "2026-12-30T04:18:28Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "How much independent coverage of Fgf14 first-exon choice does one complete P47T cerebellar run block provide? Keep zero events visible. ",
+  "NEXT_ACTION": "Does the Gabrg2 difference hold on new technical reads when skip tags distinguish a separate component? Contrast both sodium and Fgf14 checks again. ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T04:13:05Z",
-  "LAST_VERIFIED_BASE": "06c41c1273a839360a1831b21413c5cebd3c2ed7",
+  "UPDATED_UTC": "2026-12-30T04:24:24Z",
+  "LAST_VERIFIED_BASE": "cbf795061a41cbcc7bf138efeb45e2cf395fa6b1",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -990,7 +1033,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/channel293.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/cost294.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1457,6 +1500,32 @@
       "par-flip293",
       "par-fail293",
       "par-hold293"
+    ]
+  },
+  "WAVE_294_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/cost294.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/cost294.md#next-four",
+    "review": "2026-12-30.17",
+    "decision": "Add relutrigine plus creatine on hold. Separate the pre-existing synaptic loss from a further deficit under high drive. Check Gabrg2 inclusion before proposing a receptor partner. Hold relutrigine plus creatine. Peak inhibition changes under repeated activation. No active ranking change.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T04:24:24Z",
+    "reviewed_pairs": [
+      "relutrigine-creatine",
+      "pw1028-creatine",
+      "pw0204-creatine"
+    ],
+    "graph": [
+      "par-ref294",
+      "par-bound294",
+      "par-criterion294",
+      "par-pause294",
+      "par-bouton294",
+      "par-window294",
+      "par-endpoint294",
+      "par-age294",
+      "par-cb294",
+      "par-four294",
+      "par-gaba294"
     ]
   }
 }

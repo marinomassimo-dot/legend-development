@@ -81,3 +81,7 @@ No prioritization change from Fgf14. Scn8a junction checks become more informati
 ### [Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](../protection_activation_recovery/channel293.md)
 
 Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tissue comparator. No active position moves. Genetic counterexample in a different disorder. Source columns are not mice and one discrepancy remains.
+
+### [Cycle 294 · When failure begins before high demand](../protection_activation_recovery/cost294.md)
+
+Add relutrigine plus creatine on hold. Separate the pre-existing synaptic loss from a further deficit under high drive. Check Gabrg2 inclusion before proposing a receptor partner. The seven P47T animals are a separate model from the sodium-channel counterexample. No measured coexposure.

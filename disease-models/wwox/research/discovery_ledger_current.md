@@ -7503,3 +7503,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Genetic counterexample in a different disorder. Source columns are not mice and one discrepancy remains.
 - [Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](protection_activation_recovery/channel293.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-378 — Can a short interruption preserve late inhibitory transmission after accounting for a baseline loss?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 294 · RP-082.
+- **Causal statement:** Short recovery intervals might retain spike availability. Proton redistribution may itself alter release.
+- **Falsifying experiment / counter:** Check voltage, terminal pH, postsynaptic criteria and sparse exon observations before activating a pair.
+- **Transfer limit to WWOX:** The seven P47T animals are a separate model from the sodium-channel counterexample. No measured coexposure.
+- [Cycle 294 · When failure begins before high demand](protection_activation_recovery/cost294.md) · RP-082
+- **Not medical advice.**
