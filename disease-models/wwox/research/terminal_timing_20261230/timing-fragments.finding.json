@@ -1,0 +1,28 @@
+{
+  "id": "timing-fragments",
+  "source": "n17.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "P47T",
+    "ATP2B2"
+  ],
+  "related": [
+    "finding:timing-split",
+    "finding:timing-reversal"
+  ],
+  "context": "Two selected GSE215425 adult hippocampal labels, two acquisitions within each label and both ends of each run, 172-base Atp2b2 entrance.",
+  "endpoint": "Technical disagreement under uncertain mate overlap",
+  "finding": "Second minus first in the two extremes has the same sign at either end. Allowing all same-path overlap gives \u221239.85 to \u221214.55 points within WT M2 and +5.15 to +27.70 within P47T M6.",
+  "limits": "Selection favored large R1 changes. Assumes consistent, mutually exclusive branch calls. No molecular deduplication, independent replication or claim about other labels.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "d31b41cdb96c9e16cca401bf10f6d3e4955e1ad8",
+  "line": 22,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

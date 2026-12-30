@@ -9,7 +9,7 @@ def run():
     with (root/(t+'.tsv')).open()as f:return list(csv.DictReader(f,delimiter='\t'))
   with tempfile.TemporaryDirectory() as temp:
     d=Path(temp)
-    inp='chain observed shared qc postnatal normal normal_by_label mapping panel cdf'.split()
+    inp='chain observed shared qc postnatal normal normal_by_label mapping panel cdf other_mate'.split()
     for t in inp:shutil.copyfile(root/(t+'.tsv'),d/(t+'.tsv'))
     checks=[]
     def execute(s,*args):
@@ -21,7 +21,11 @@ def run():
     execute('offset',d)
     for s in ('adult','guard','mixture','odds','rates','boundary','scale'):execute(s,d,d)
     execute('choices',d)
+    execute('verify_selection')
     execute('technical',d,d)
+    import orientation
+    orientation.estimate(d)
+    execute('fragment_bounds',d)
     execute('org',root.parent/'inhibitory_charge_20261230',d)
     for t in sorted(d.glob('*.tsv')):
         if t.stem in inp:continue

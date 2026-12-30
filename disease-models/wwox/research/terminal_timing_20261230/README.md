@@ -39,3 +39,12 @@ Each row gives four results and the remaining decision boundary. All rows are lo
 | [14](n14.md) | One-second modeled gap 0.366 to 0.081 | Split unusually large for Atp2b2 | Other donors also sensitive | Use absolute and fractional return | Control initial depression depth |
 | [15](n15.md) | 95 supported PV profiles | Total pumps near reference | 6/95 jointly low | 338/1,015 assignments at least as high vs both controls | No specific total-RNA pattern |
 | [16](n16.md) | Shared cohorts traced | Two separate provisional mechanisms | Initial replay passed | Graph identifier corrected | Keep provenance visible |
+| [17](n17.md) | Predominant read orientation retains reversal | Other mate confirms both selected extremes | Selecting markers is sensitive to either WT female | Unknown mate overlap leaves the two extreme signs intact | Keep technical limitation, require independent functional data |
+
+## Verification and provenance
+
+[Reproduction](reproduction.md) distinguishes a small offline check from research replay. The offline route recalculates 27 tables. The [orientation supplement](n17.md) adds four R2 acquisitions to the QC evidence without enlarging the primary group denominators. A [second implementation](verify_selection.py) checks 22 settings against individual junction counts. The first QC tag failure, the corrected Snap25 exit and the dependence on marker selection remain traceable.
+
+[Attribution](n1.md), [pharmacology](pharmacology.md) and [midpoint perspective](n10.md). Kepler led the analyses, applying Explore First 3.5 Experimental after first judgment to consider timing, contact mix, competing endings, unwanted rebound and assay dependence. Three separate contributions generated alternatives. Their scope included a Galeno v2.0 pharmacology check. No formal blind verdict. Targeted coverage of papers is recorded separately from data calculations. The [next four questions](n17.md#four-questions-left-open) remain unassigned.
+
+[Provisional protein mechanism](../lead_staging/scientist/timing-ending.json) and [provisional return mechanism](../lead_staging/scientist/timing-pause.json). The first can fail while the second survives. The converse is also possible.
