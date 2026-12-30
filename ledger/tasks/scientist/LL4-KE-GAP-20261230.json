@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Test selection, independent libraries, denominators and mechanism.",
+  "CURRENT_STATE": "Test transcript identity, scaling, discriminating sequence and development.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -165,6 +165,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
         }
       ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Which selections and single counts drive Cplx1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Does it transfer to P17 bulk or organoids?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Is the direction robust to functional denominators?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Would lower complexin favor small or delayed output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -201,6 +231,14 @@
     "decision": "Type-specific physiology remains unidentified. Test the complexin lead.",
     "gap": "One pool per group, anchors collapse.",
     "next": "Test selection, independent libraries, denominators and mechanism.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T23:16:35+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md",
+    "decision": "Keep complexin-dependent timing separate from evidence of protein loss.",
+    "gap": "Syn2 mismatch exceeds common normalization.",
+    "next": "Test transcript identity, scaling, discriminating sequence and development.",
     "release": "Local only"
   }
 }
