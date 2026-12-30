@@ -626,7 +626,8 @@
           "evidence": "inhibition_return/IR17.md Conclusion and next questions"
         }
       ]
-    }
+    },
+    "MANDATE_STATE": "COMPLETE"
   },
   "CHECKPOINT": {
     "last_verified_result": "47 findings, 135 declared links. 84 interactive views. First response after the short gap survives the recorded somatic timing and missingness stress in external mouse recordings. Cause unresolved. DL-MECH-389, RP-077 and RP-082.",
