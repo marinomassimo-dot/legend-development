@@ -105,3 +105,7 @@ Keep both combinations held. Challenge the apparent Syt2 loss against full count
 ### [Cycle 299 · Two release sensors and a reversal of priority](../protection_activation_recovery/sensor299.md)
 
 Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold. Secondary search with multiple comparisons. Reference synapses and bulk RNA cannot localize the affected synapse.
+
+### [Cycle 300 · When late excitation recruits inhibition](../protection_activation_recovery/circuit300.md)
+
+Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure. Guide identity is not protein loss. Multiple tissue contrasts reuse the same mice.

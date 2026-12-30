@@ -457,3 +457,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](cortex298.md) · Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity.
 
 [Cycle 299 · Two release sensors and a reversal of priority](sensor299.md) · Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold.
+
+[Cycle 300 · When late excitation recruits inhibition](circuit300.md) · Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure.

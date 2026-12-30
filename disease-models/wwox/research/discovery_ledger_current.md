@@ -7569,3 +7569,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Secondary search with multiple comparisons. Reference synapses and bulk RNA cannot localize the affected synapse.
 - [Cycle 299 · Two release sensors and a reversal of priority](protection_activation_recovery/sensor299.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-384 — Does reduced Syt7 preferentially affect the source of excitation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 300 · RP-082.
+- **Causal statement:** A delayed response can be a route to recruit inhibition as well as an extra excitatory load.
+- **Falsifying experiment / counter:** Check six excitatory subclasses and two inhibitory subclasses against alternate references and perturbations, then other models.
+- **Transfer limit to WWOX:** Guide identity is not protein loss. Multiple tissue contrasts reuse the same mice.
+- [Cycle 300 · When late excitation recruits inhibition](protection_activation_recovery/circuit300.md) · RP-082
+- **Not medical advice.**

@@ -1828,3 +1828,9 @@ Keep both combinations held. Challenge the apparent Syt2 loss against full count
 [Cycle 299 · Two release sensors and a reversal of priority](../protection_activation_recovery/sensor299.md) · [Paired review](2026-12-30.22.json)
 
 Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold.
+
+### Cycle 300 · 2026-12-30 06:27:55 UTC
+
+[Cycle 300 · When late excitation recruits inhibition](../protection_activation_recovery/circuit300.md) · [Paired review](2026-12-30.23.json)
+
+Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure.

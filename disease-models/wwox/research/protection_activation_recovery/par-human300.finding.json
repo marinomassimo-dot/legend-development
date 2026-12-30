@@ -1,0 +1,30 @@
+{
+  "id": "par-human300",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "circuit300.md",
+  "line": 23,
+  "topics": [
+    "SYT7",
+    "Organoid",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-size300",
+    "finding:par-other300"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Transfer boundary",
+  "finding": "The cortical deletion contrast does not generalize to all other mouse deletions or to median-scaled human organoid RNA.",
+  "limits": "Single human line and strong reference dependence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082"
+}

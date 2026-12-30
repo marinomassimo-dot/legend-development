@@ -1,0 +1,27 @@
+{
+  "id": "par-other300",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "circuit300.md",
+  "line": 19,
+  "topics": [
+    "Syt7",
+    "Mosaic",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-both300"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Comparator sensitivity",
+  "finding": "The PV to SST difference appears more unusual against the safe-targeting arm. Wwox RNA is near one in the SST comparison.",
+  "limits": "Guide assignment cannot quantify protein loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082"
+}

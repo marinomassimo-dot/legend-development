@@ -894,6 +894,39 @@
         }
       ],
       "finished": "2026-12-30T06:20:28Z"
+    },
+    "OBJ_300": {
+      "order": 300,
+      "started": "2026-12-30T06:23:27Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/sensor299.md",
+      "steps": [
+        {
+          "step": "Does the postnatal Syt7 contrast appear in cells supplying excitation to inhibitory neurons or elsewhere, after matching by cell class, animal and depth?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/circuit300.md"
+        },
+        {
+          "step": "Do label differences between PV and SST survive a direct same-animal comparison and comparison against unrelated perturbations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/circuit300.md"
+        },
+        {
+          "step": "Which circuit experiment tests whether reduced delayed release impairs recruitment of inhibition and how far does it transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/circuit300.md"
+        },
+        {
+          "step": "Is Syt7 a preferential change in P47T relative to comparable genes and in another public WWOX model, or a marker of a broader state?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/circuit300.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.23.json"
+        }
+      ],
+      "finished": "2026-12-30T06:27:55Z"
     }
   },
   "HANDOFFS": [
@@ -1209,10 +1242,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the postnatal Syt7 contrast appear in cells supplying excitation to inhibitory neurons or elsewhere, after matching by cell class, animal and depth? ",
+  "NEXT_ACTION": "Can differences in guide capture or composition explain the apparent PV to SST contrast in Syt7? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:20:28Z",
-  "LAST_VERIFIED_BASE": "3508ae3777edc83eca6ae1c0ff43f151d6586575",
+  "UPDATED_UTC": "2026-12-30T06:27:55Z",
+  "LAST_VERIFIED_BASE": "bc5f4c8603cd07ecfc2f30e264857441c08ce8bf",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1238,7 +1271,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/sensor299.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/circuit300.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1853,6 +1886,29 @@
       "par-cell299",
       "par-ca299",
       "par-hold299"
+    ]
+  },
+  "WAVE_300_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/circuit300.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/circuit300.md#next-four",
+    "review": "2026-12-30.23",
+    "decision": "Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure. Both combinations keep their delivery positions.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:27:55Z",
+    "reviewed_pairs": [
+      "roscovitine-egta-am",
+      "aut00206-pyruvate"
+    ],
+    "graph": [
+      "par-loop300",
+      "par-gain300",
+      "par-caution300",
+      "par-input300",
+      "par-both300",
+      "par-other300",
+      "par-size300",
+      "par-human300",
+      "par-decision300"
     ]
   }
 }
