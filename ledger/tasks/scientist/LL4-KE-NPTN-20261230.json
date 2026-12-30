@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Initial judgment. Conditioning on chloride entry should separate some charge loss from availability. Explore First 3.5 Experimental alternative. Altered presynaptic recruitment or desensitization may mimic dependence on voltage.",
+  "CURRENT_STATE": "Initial view. A pump effect might change delivery rather than recipient conductance. Explore First 3.5 Experimental alternative. Cell class and developmental stage could reverse transfer, and messenger abundance can miss pump stabilization.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -267,18 +267,48 @@
       "steps": [
         {
           "step": "Which cell class differences depend on test potential?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
         },
         {
           "step": "Do conductance gains improve integrated charge?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
         },
         {
           "step": "Test unit sensitivity and mapping.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
         },
         {
           "step": "How far does the conclusion travel?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Where is PMCA2a found and excluded?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What does selective deletion do to pumps?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is splice-specific support identifiable in WWOX?",
+          "status": "TODO"
+        },
+        {
+          "step": "How would this change interpretation of a second compound?",
           "status": "TODO"
         },
         {
@@ -345,6 +375,14 @@
     "decision": "Reject a simple quantitative transfer from recovery after bulk loading to the first second.",
     "gap": "Separate assays, no local ionic dynamics.",
     "next": "Test under different driving forces.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T16:52:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md",
+    "decision": "Keep ionic branch conditional. Do not equate greater GABA-A conductance with more useful charge.",
+    "gap": "Unlinked cell sets and test discrepancy. Voltage is an imperfect separation.",
+    "next": "Check pump deployment and splicing.",
     "release": "Local only"
   }
 }
