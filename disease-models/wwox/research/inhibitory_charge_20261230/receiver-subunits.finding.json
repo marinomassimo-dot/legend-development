@@ -1,0 +1,36 @@
+{
+  "id": "receiver-subunits",
+  "source": "n5.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "GABRB2",
+    "GABRB3",
+    "Np65"
+  ],
+  "related": [
+    "finding:receiver-isoforms",
+    "finding:receiver-mosaic",
+    "finding:receiver-calcium"
+  ],
+  "context": "Selected after human splice panel. Same human organoids, P17 mouse tissue and pooled nuclei, separate perturbation screen.",
+  "endpoint": "Whether \u03b22/\u03b23 shifts persist within comparable recipients",
+  "finding": "\u03b22/\u03b23 declined in organoids and S-KO tissue, but the ratio was 0.978 in matched excitatory nuclei and changed direction across recipient classes. Keep subunit composition as a tissue clue.",
+  "limits": "Guide perturbations do not establish null status. Only one pooled matrix per arm and different tissues. No inference of pentamer composition or contact efficacy.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243",
+    "geo-gse158681",
+    "geo-gse158682",
+    "geo-gse158684",
+    "pmid-42039528",
+    "pmid-34406874"
+  ],
+  "source_blob": "4a0949e0a7ee882f9d7100cdbd0fd593c13871de",
+  "line": 3,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

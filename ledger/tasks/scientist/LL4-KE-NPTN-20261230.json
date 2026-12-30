@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Low beta2 relative to beta3 and gamma2 is a tissue clue in the selected human panel. A recipient-specific explanation needs directional transfer at matched maturation. Disagreement across contexts would limit attribution.",
+  "CURRENT_STATE": "Useful recovery needs spike timing and absence of delayed harm. Identify the minimum existing observations that could distinguish this from compensating for a deficit created by the first compound.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -43,6 +43,11 @@
       "utc": "2026-12-30T15:03:35+00:00",
       "status": "received",
       "detail": "Independent method delegate n2delivery. Galeno 2.0 and Explore First 3.5 Experimental, pre-existing KCC2 context, no blind vote. Flagged AUT041206 formulation effects and precursor CETSA. Verify each, integrate in compound comparison."
+    },
+    "N6-F": {
+      "utc": "2026-12-30T16:35:39+00:00",
+      "status": "dispatched",
+      "detail": "Empty-context neutral packet, one fresh planning assessment, medium requested, no tools, no further delegation, due by 16:43 UTC. Suggest next use of the remaining window."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -172,18 +177,48 @@
       "steps": [
         {
           "step": "Does the author pipeline support the same ratio?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
         },
         {
           "step": "Does this transfer to S-KO tissue?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
         },
         {
           "step": "Does it hold at similar excitatory state and depth?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
         },
         {
           "step": "Could the inhibitory compartment or a different model reverse it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Which functional margin is required?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do aggregate outcomes identify the joint response?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does conditioning on input generate a misleading benefit?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which measurement could most alter the causal interpretation?",
           "status": "TODO"
         },
         {
@@ -226,6 +261,14 @@
     "decision": "Track sign and magnitude and count triggered bursts. Add common calcium history as rival to a dual lesion.",
     "gap": "Different neuronal contexts and no paired WWOX observation.",
     "next": "Test beta subunit composition against coding models, authors, tissue and nuclei at matched state.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T16:35:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md",
+    "decision": "Do not transfer tissue beta subunit ratios to all target cells. Separate inputs and deployment of receptors.",
+    "gap": "Composition, nuclear measurement and weak Wwox RNA response to guide all limit transfer.",
+    "next": "Obtain a fresh prioritization and test causal comparison limits.",
     "release": "Local only"
   }
 }
