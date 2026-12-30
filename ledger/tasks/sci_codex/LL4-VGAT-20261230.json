@@ -843,7 +843,8 @@
           "evidence": "vesicle_loading/VL23.md Next four and README.md"
         }
       ]
-    }
+    },
+    "MANDATE_STATE": "COMPLETE"
   },
   "CHECKPOINT": {
     "last_verified_result": "Storage and fractional discharge are not identified by current. Conditional comparisons only. Reconciled 232 single and 88 pair records and 24 graph findings. Replayed 110 tables. A separate VL15 trace replay verified 47 of 52 blocks before the deadline.",
