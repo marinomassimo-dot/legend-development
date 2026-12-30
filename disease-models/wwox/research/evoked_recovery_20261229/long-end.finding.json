@@ -1,0 +1,30 @@
+{
+  "id": "evoked-long-end",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "k6.md",
+  "source_blob": "65bab9bdca1632741f4646b3dac8413a0e3d2749",
+  "line": 42,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A8",
+    "SLC4A10"
+  ],
+  "related": [
+    "finding:evoked-scale",
+    "finding:evoked-exons"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Six libraries, long coding end and alternative terminal sequence",
+  "finding": "The long SLC4A8 coding terminus has 1.834-fold relative RNA support in WWOX KO organoids versus control. The short coding end has just 1–6 hits per library.",
+  "limits": "Short sequence is intronic in the longer transcript. No mature switch, translation or ion flux inferred.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243",
+    "pmid-18577713",
+    "pmid-23409100"
+  ],
+  "show_limits": true
+}

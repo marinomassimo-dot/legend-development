@@ -4,7 +4,7 @@ from region import tab
 from scipy.optimize import linprog
 import csv,itertools
 symbols='SYN1 SNAP25 SYT1 SLC17A7 GAD1 SLC4A8 SLC4A10 DCX KCNQ2 HCN2 SLC12A5 SLC12A2 SLC6A8'.split()
-def means(d):
+def means(d,names=symbols,details=False):
     a=load(d)
     use=lambda k,name:a['@'+k]==a[k].index(name)
     tel=use('annot_region_rev2','Dorsal telencephalon')|use('annot_region_rev2','Ventral telencephalon')
@@ -18,7 +18,7 @@ def means(d):
     age=a['@organoid_age_days']
     keep=(age>=75)&(age<=135)&use('disease','healthy')&use('suspension_type','cell')&(labels>=0)
     ids=np.flatnonzero(keep)
-    x=np.expm1(np.stack([gene(d,k)[ids] for k in symbols],axis=1).astype(float))
+    x=np.expm1(np.stack([gene(d,k)[ids] for k in names],axis=1).astype(float))
     u=a['@total_counts'][ids]
     rec=x*u[:,None]/1e6
     cols='publication bio_sample cell_line assay_differentiation assay_type_differentiation assay_sc organoid_age_days'.split()
@@ -50,7 +50,9 @@ def means(d):
                 r=rec[sl][w>0]
                 r=r[r>0]
                 if not len(r) or (np.abs(r-np.round(r))<.002).mean()<=.99:continue
-                yield [study,grp[h[0]],l,t,model,bins,''.join(str(j) for j in sub),count],wt@x[sl]/count
+                index=[study,grp[h[0]],l,t,model,bins,''.join(str(j) for j in sub),count]
+                if details:yield index,wt@x[sl]/count,(q,wcls,w,x[sl])
+                else:yield index,wt@x[sl]/count
 def measure(x,lo,hi,floor):
     # Minimize sum of absolute changes in weights / 2. Two probability simplexes.
     k=len(x)

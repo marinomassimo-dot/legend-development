@@ -1,0 +1,7 @@
+group	seconds	plotted_loss	bar_length	example_loss	absolute_residual_in_bar_lengths
+control	1	8.8584	1.6027	7.729	0.7047
+control	3	1.3528	0.8468	0.9909	0.4274
+control	5	-0.4761	1.0553	0.5035	0.9282
+exposed	1	15.5178	3.1491	18.3048	0.885
+exposed	3	8.8022	2.4948	6.9001	0.7624
+exposed	5	4.5354	1.8175	3.6686	0.4769

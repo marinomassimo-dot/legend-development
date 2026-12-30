@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active K6. Original clock retained.",
+  "CURRENT_STATE": "Active K7. Original clock retained.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -106,6 +106,28 @@
       "evidence": "Independent empty-context packet reader prioritized repeated inhibition with measured pH recovery. An improvement in pH alone does not resolve recruitment and native chloride.",
       "impact": "Start from direct public paired physiology, challenge RNA denominators concurrently. Defer specific transporter attribution.",
       "at_received": "2026-12-30T02:51:14Z"
+    },
+    "K6-G": {
+      "method": "Independent Galeno v2.0 background, empty context. Public only.",
+      "revision": "d4cc8e126",
+      "request": "Is a late volley effect of acetazolamide informative about attainable selective exposure in axons, and is a better control available?",
+      "status": "received",
+      "reader": "k6_galeno",
+      "at_dispatched": "2026-12-30T03:10:50Z",
+      "evidence": "PMID 37748571 Fig 1, PMID 17267572 extracellular probe and PMID 12049802 abstract. Deeper terminal depression and inconsistent denominators.",
+      "impact": "Compare recovery conditional on preceding loss. Check the extracellular action separately.",
+      "at_received": "2026-12-30T03:17:02Z"
+    },
+    "K6-L": {
+      "method": "Independent Lavoisier method reader with empty context. Single public paper.",
+      "revision": "d4cc8e126",
+      "request": "Does the CA1 fiber volley comparison resolve a change in recovery kinetics independently of the preceding loss?",
+      "status": "received",
+      "reader": "k6_lavoisier",
+      "at_dispatched": "2026-12-30T03:17:02Z",
+      "evidence": "PMID 37748571 Fig 1d–f. Independent quantitative reader sees opposite rankings of absolute and fractional rebound. Discloses prior receipt counts. Time-shifted comparison warrants follow-up.",
+      "impact": "Rate unresolved. Check individual matched paths and preserve absolute and conditional outcomes. Count as attributed sensitivity only.",
+      "at_received": "2026-12-30T03:19:57Z"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -265,18 +287,48 @@
       "steps": [
         {
           "step": "Is preserved terminal pH necessary for repeated inhibitory output in any public matched physiology comparison?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
         },
         {
           "step": "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
         },
         {
           "step": "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
         },
         {
           "step": "Which functional effect would redirect the comparison of buffers, currents and fuel support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Does increased long-end SLC4A8 RNA survive explicit competition with the short transcript and intronic RNA?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?",
           "status": "TODO"
         },
         {
@@ -379,6 +431,25 @@
       "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
       "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
       "Which functional effect would redirect the comparison of buffers, currents and fuel support?"
+    ]
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T04:14:07Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md",
+    "findings": [
+      "No evidence that a common pH target is necessary",
+      "Absolute and fractional rebound disagree and common rates can reproduce early means",
+      "GAD1 and GAD2 yield different fit counts. Long coding terminus rises",
+      "System A interference has markedly different effects by stimulation pattern"
+    ],
+    "change": "Compare matched recruitment, transmitter supply and RNA termini.",
+    "limits": "No direct WWOX activity rescue or identifiable short isoform.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does increased long-end SLC4A8 RNA survive explicit competition with the short transcript and intronic RNA?",
+      "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
+      "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
+      "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?"
     ]
   }
 }

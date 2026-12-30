@@ -1,0 +1,32 @@
+{
+  "id": "evoked-scale",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "k6.md",
+  "source_blob": "65bab9bdca1632741f4646b3dac8413a0e3d2749",
+  "line": 25,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "GAD1",
+    "GAD2",
+    "SLC32A1",
+    "SLC4A8"
+  ],
+  "related": [
+    "finding:evoked-mixture",
+    "finding:evoked-exons"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Healthy human organoid mixture sensitivity over ten descriptions",
+  "finding": "Joint fits with the same four markers and both carriers range from 2–3 of 21 using GAD1 to 14 of 21 using GAD2 at the 5% reference floor.",
+  "limits": "Coverage and marker scale matter. The floor is a fraction of the highest class expression and cannot estimate a cell fraction.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243",
+    "hnoca-2024",
+    "pmid-34268881"
+  ],
+  "show_limits": true
+}
