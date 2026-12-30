@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active K8. Original clock retained.",
+  "CURRENT_STATE": "K8 scientific record reconciled. Final graph, ledger, local landing, operator report and end-window evaluation pending.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -161,6 +161,17 @@
       "evidence": "K7-L, packet-only Lavoisier method reader. Camk2a and Dlx must co-occur in at least 19 dual-Gad-only nuclei.",
       "impact": "Measure actual overlap and minimum common support, no localization by the broad gate or the small contrary exclusion.",
       "at_received": "2026-12-30T05:51:12Z"
+    },
+    "K8-F": {
+      "method": "Fresh perspective, empty context, packet only, default Codex model, high review effort requested. Choice separately recorded before dispatch.",
+      "revision": "f768508ce",
+      "request": "Choose a decisive next contrast for repeated useful inhibition after observing subfield discordance and multiple signs of precursor effects.",
+      "status": "received",
+      "reader": "k8_fresh",
+      "at_dispatched": "2026-12-30T06:31:57Z",
+      "evidence": "Packet only. Focus CA1 alone in the second study using all possible animals, mouse omissions and verified Wwox RNA direction before requiring DG. Do not equate mosaic and developmental deletion.",
+      "impact": "Add within-mouse checks and maturity proxy if informative. Keep common CA1–DG restrictions separate from CA1 eligibility.",
+      "at_received": "2026-12-30T06:32:44Z"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -380,23 +391,28 @@
       "steps": [
         {
           "step": "How much does allowing a genomic competitor change the estimated terminal RNA where measured, and what is unresolved?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
         },
         {
           "step": "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
         },
         {
           "step": "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
         },
         {
           "step": "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
         },
         {
           "step": "Verify records and next four",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
         }
       ]
     }
@@ -532,6 +548,25 @@
       "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
       "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
       "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?"
+    ]
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T06:59:56Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md",
+    "findings": [
+      "Carrier-read selection reproduces long SLC4A8 within 0.35% but inflates SLC4A10 by 1.72 to 2.35 times. Reject the joint filtered comparison.",
+      "CA1-like Slc38a2 decrease in P17 without regional replication. Aggregate guide sign depends on support",
+      "Greater vesicle density could mask less GABA per vesicle. Glutamine can augment NMDA transmission",
+      "Require native inhibition and output per attempt before assigning benefit"
+    ],
+    "change": "Compare transmission and inhibition after comparable prior work.",
+    "limits": "One P17 pool each. No direct WWOX substrate response.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does the CA1 versus dentate Slc38a2 difference recur per animal at matched state with independently verified loss and regional identity?",
+      "Do local glutamine uptake and extracellular D-serine change in opposite ways during the same recovery interval?",
+      "Does terminal GABA per successful arrival recover before, with or after the recovery of native inhibition and weak-input discrimination?",
+      "Is a deficit still present at matched prior work and pH that creatine plus pyruvate resolves beyond each constituent, without stronger recurrent excitation?"
     ]
   }
 }

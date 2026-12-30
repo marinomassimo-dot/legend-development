@@ -1,0 +1,28 @@
+{
+  "id": "evoked-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k8.md",
+  "source_blob": "15a07d02bdcdb89202b9ddec8dc0886fe80d29df",
+  "line": 23,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC38A2",
+    "CA1"
+  ],
+  "related": [
+    "finding:evoked-subfield",
+    "finding:evoked-pair"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Guide-assigned neurons, profile matching within animals",
+  "finding": "In mosaic hippocampal excitatory profiles, Slc38a2 falls from a relative estimate of 1.094 to 1.003 after restricting to the same 33 mice, then 0.929 with state matching. The two controls differ in direction.",
+  "limits": "The CA1-only comparison has insufficient support. A guide is not confirmed complete loss. State may depend on the perturbation.",
+  "attribution": "LEGEND Kepler with independent review K8-F",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

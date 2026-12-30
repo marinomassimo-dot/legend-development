@@ -1,0 +1,28 @@
+{
+  "id": "evoked-retained",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k8.md",
+  "source_blob": "15a07d02bdcdb89202b9ddec8dc0886fe80d29df",
+  "line": 5,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A8",
+    "SLC4A10"
+  ],
+  "related": [
+    "finding:evoked-competition",
+    "finding:evoked-long-end"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Carrier-sensitive reads in the six human organoid libraries.",
+  "finding": "Carrier-read selection reproduces long SLC4A8 within 0.35% but inflates SLC4A10 by 1.72 to 2.35 times. Reject the joint filtered comparison.",
+  "limits": "Only one library in the unfiltered genomic extension. No group inference from it. The original and short-reference comparisons cover all six libraries.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

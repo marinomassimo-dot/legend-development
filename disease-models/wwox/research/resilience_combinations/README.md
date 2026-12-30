@@ -1480,3 +1480,5 @@ Prioritize regional coupling and recruitment tests above a generic ATP1A2 defici
 [When would an energy gain improve glutamate handling?](../protection_activation_recovery/recovery241.md) · [Paired review](2026-12-29.63.json)
 
 Keep the two leading comparisons conditional. Retigabine plus BHB weakens if afterhyperpolarization is already prolonged and stays on hold.
+
+[Kepler parallel review, 2026-12-30T06:59:56Z](../evoked_recovery_20261229/README.md#closing-comparison) · [Both research orders](../evoked_recovery_20261229/parallel_orders.tsv) · 84 comparisons on working revision `82f2459e0`. No additional movement. This preserves the numbered cycle sequence.
