@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-buffer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VL22.md",
+  "source_blob": "a8737a8cb7caa8f0143398300a06ef38a669baa4",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "Creatine",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-loading-joint",
+    "finding:vesicle-loading-kinase"
+  ],
+  "context": "Juvenile hippocampal nuclei and older PV guide profiles.",
+  "endpoint": "Is creatine transport RNA preserved across selections?",
+  "finding": "Slc6a8 ratios were 0.565 or 1.612 with only three or six loss UMIs. The older matched PV ratio was 1.144.",
+  "limits": "The juvenile pools have no animal-level replication. RNA cannot assign reserve, recharge or creatine uptake.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-speed",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL11.md",
+  "source_blob": "76be3f6ae8b7e8c2e0f58f2b17726f609a6080b2",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:inhibition-return-window",
+    "finding:vesicle-loading-mimic"
+  ],
+  "context": "Non-WWOX mouse visual cortex PV to excitatory recordings at 50 Hz.",
+  "endpoint": "Could one slow, fixed-pool filling process account for recovery?",
+  "finding": "First return relative to initial response rose from 0.506 to 0.785 between 125 ms and four seconds. The fixed 40 s model allows a gain of only 0.046.",
+  "limits": "Model transfers a timescale from a different preparation. Faster uptake, deployment of prefilled vesicles and postsynaptic recovery remain possible.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse",
+    "vgat-return-20261230"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-cotransmit",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "paradox.md",
+  "source_blob": "4cd17d506014a20cf325d0a3fa489ace5d131d11",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "Glutamate",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:vesicle-loading-substrate",
+    "finding:vesicle-loading-pv"
+  ],
+  "context": "GABA and glutamate co-detection check. P17 hippocampal inhibitory profiles.",
+  "endpoint": "Is there support for a comparison of the VGLUT3 subpopulation?",
+  "finding": "Only one control and zero KO profiles also detected Cck, Cnr1 and Slc17a8 after filtering.",
+  "limits": "Inadequate detection cannot show anatomical loss or establish dual release. One sample pool per group.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

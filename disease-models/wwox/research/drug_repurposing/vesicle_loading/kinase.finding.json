@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-kinase",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "kinase.md",
+  "source_blob": "76a210bb664fa1e95e0b7eac405b264472eb1095",
+  "line": 22,
+  "topics": [
+    "ATP",
+    "Pyruvate",
+    "Glycolysis"
+  ],
+  "related": [
+    "finding:vesicle-loading-substrate",
+    "finding:vesicle-loading-sector"
+  ],
+  "context": "P17 neuronal deletion, hippocampal TPM. Two control and three KO libraries.",
+  "endpoint": "Does a higher total Pkm estimate indicate increased complete coding RNA?",
+  "finding": "All transcripts give 1.299, complete M1 and M2 transcripts together 0.807. Excluding only Pkm-208 gives 0.708.",
+  "limits": "Pkm-208 has incomplete CDS annotation. Transcript assignment and tissue mixture remain uncertain. No protein, local ATP or drug response evidence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

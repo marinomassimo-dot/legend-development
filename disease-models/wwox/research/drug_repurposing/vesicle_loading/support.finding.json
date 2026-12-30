@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-support",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL19.md",
+  "source_blob": "e93a45115b8f85b3abd3889c6035ee72c896a3e5",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "Glutamine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:vesicle-loading-substrate",
+    "finding:vesicle-loading-cotransmit"
+  ],
+  "context": "P17 single hippocampal pools, alternate inhibitory selections.",
+  "endpoint": "Does the carrier ratio alone establish priority for glutamine over pyruvate?",
+  "finding": "The Slc38a1/Slc16a7 ratio of ratios changed from 1.590 to 0.843 with an extended glial exclusion. Shared weight fell from 37 to 25.",
+  "limits": "A common-support effect. The other gate does not flip. No flux or response measured. Withdraw carrier-only ordering.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

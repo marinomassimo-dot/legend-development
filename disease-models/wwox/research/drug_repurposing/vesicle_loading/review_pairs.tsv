@@ -1,0 +1,89 @@
+id	membership	initial_mechanism	closing_mechanism	edition_change	initial_delivery	closing_delivery	delivery_edition_change	initial_tier	closing_tier	additional_mechanism_shift	additional_delivery_shift	decision
+nam-creatine	shared	6	6	0	1	1	0	A	A	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+ascorbate-tocopherol	shared	6	6	0	1	1	0	A	A	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-sfn	shared	1	1	0	3	3	0	B	B	0	0	No matched evidence for an additional shift from this loading analysis.
+b2-ubiquinol	shared	3	3	0	3	3	0	B	B	0	0	No matched evidence for an additional shift from this loading analysis.
+creatine-coq	shared	6	6	0	3	3	0	B	B	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nac-probenecid	shared	6	6	0	3	3	0	B	B	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-creatine	shared	14	14	0	3	3	0	B	B	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+bhb-creatine	shared	14	14	0	3	3	0	B	B	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nam-pyruvate	shared	1	1	0	9	9	0	C	C	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+creatine-pyruvate	shared	3	3	0	9	9	0	C	C	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-nac	shared	3	3	0	9	9	0	C	C	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nr-creatine	shared	14	14	0	9	9	0	C	C	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+alcar-creatine	shared	14	14	0	9	9	0	C	C	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nam-nac	shared	24	24	0	9	9	0	C	C	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-ascorbate	shared	24	24	0	9	9	0	C	C	0	0	No matched evidence for an additional shift from this loading analysis.
+alcar-ala	shared	6	6	0	9	9	0	C	C	0	0	No matched evidence for an additional shift from this loading analysis.
+b2-naca	shared	6	6	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from this loading analysis.
+omaveloxolone-aebsf	shared	6	6	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from this loading analysis.
+pyruvate-dca	shared	6	6	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nr-pyruvate	shared	14	14	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-sfn	shared	14	14	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+thiamine-pyruvate	shared	14	14	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nam-pyruvate-coq	shared	21	21	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+b2-ubiquinol-creatine	shared	21	21	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+creatine-pyruvate-nac	shared	21	21	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+lactate-pyruvate	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-ag1	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nam-my9b	shared	24	24	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from this loading analysis.
+pyruvate-az67	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-s1qel	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+creatine-lactate	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+ag1-gsk2795039	shared	24	24	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from this loading analysis.
+tic-nac	shared	24	24	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from this loading analysis.
+sfn-creatine	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+gln-pyruvate	shared	24	24	0	17	17	0	D	D	0	0	Require conversion, absolute inhibitory recovery and a parallel excitatory control. VL17 and VL19.
+creatine-lactate-pyruvate	shared	39	39	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+c7-bhb	shared	39	39	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from this loading analysis.
+cpr1b-creatine	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+mim111-creatine	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nb6-pyruvate	shared	24	24	0	17	17	0	D	D	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+b2-ascorbate	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+b2-coq	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+b2-idebenone	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+b2-vatiquinone	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-ceftriaxone	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+thiamine-biotin	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nadph-nac	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nam-sfn	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nam-pyruvate-sfn	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-nb4746	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+aut00206-pyruvate	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+aut00206-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+aut00206-pyruvate-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+perampanel-ubiquinol	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+ov350-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nac-sfn-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+selenite-nac	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+selenite-tocopherol	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-sb3ct	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+gln-creatine	shared							H	H	0	0	Require conversion, absolute inhibitory recovery and a parallel excitatory control. VL17 and VL19.
+gln-perampanel	shared							H	H	0	0	Require conversion, absolute inhibitory recovery and a parallel excitatory control. VL17 and VL19.
+creatine-ala	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+nv354-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+tatbck-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+ggc-sfn	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-dmf	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+sfn-selenite	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+nac-jnj54175446	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+bbp671-bhb	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+retigabine-bhb	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+b5-pz2891	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+c10-perampanel	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+c8-c10	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+ganaxolone-tiagabine	shared							H	H	0	0	Opposite effects of uptake and clearance possible. VL14 and VL18.
+pyruvate-s3qel2	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-gpt	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pyruvate-ddl920	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+eu1180453-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+zln005-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+8015p2-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pw1028-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+pw0204-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+relutrigine-creatine	shared							H	H	0	0	Conditional energy comparison. Demand, reserve and recharge separately. VL19 and VL22.
+roscovitine-egta-am	shared							H	H	0	0	No matched evidence for an additional shift from this loading analysis.
+aut00206-ov350	added								H	0	0	No matched evidence for an additional shift from this loading analysis.
+aut00206-ov4071	added								H	0	0	No matched evidence for an additional shift from this loading analysis.
+ganaxolone-ov350	added								H	0	0	Postsynaptic comparator. Native driving force and return required. VL23.
+azd7325-ov350	added								H	0	0	No matched evidence for an additional shift from this loading analysis.

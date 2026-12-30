@@ -1,0 +1,13 @@
+sample	arm	profiles	units	Slc17a8_UMI	detected	with_both_Gad	Cck_and_Cnr1	with_Cck_Cnr1	with_Cck_Cnr1_both_Gad	with_Pvalb	with_Syt2
+nuclear_all	control	3182	1	30	24	9	158	6	4	1	1
+nuclear_all	loss	2920	1	32	23	8	162	4	3	0	0
+nuclear_inhib	control	74	1	6	3	3	4	1	1	1	0
+nuclear_inhib	loss	58	1	1	1	1	4	0	0	0	0
+Isocortex	Non_target	24057	74	740	327	317	5672	107	101	172	144
+Isocortex	Safe_target	9741	74	232	131	125	2277	46	45	71	62
+Isocortex	Wwox	201	57	4	4	4	44	1	1	3	1
+Isocortex	other_guides	356430	74	11042	4769	4553	83635	1483	1453	2792	2452
+HIP	Non_target	1859	73	573	109	107	385	40	40	71	26
+HIP	Safe_target	777	71	302	55	54	151	23	22	33	13
+HIP	Wwox	21	18	10	3	2	5	0	0	3	1
+HIP	other_guides	27824	74	10112	1934	1891	5309	559	551	1238	549
