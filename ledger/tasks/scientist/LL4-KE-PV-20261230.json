@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Challenge recovery and splice stability, separate families and validate.",
+  "CURRENT_STATE": "Provenance, replay, graph and reader verification",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -441,6 +441,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
         }
       ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Challenge the return response with a direct inhibitory substitution result.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "Can random allocation of available reads plausibly produce the pump discrepancy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "Does the apparent reversal follow a local coverage distortion or a small number of labels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "What can be carried into the graph without counting new replicates?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -548,6 +578,14 @@
     "decision": "Check all four regions and correct the Snap25 exit denominator",
     "gap": "Bulk splice change lacks evidence for a large linear effect in inhibitory terminals.",
     "next": "Challenge recovery and splice stability, separate families and validate.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-30T21:45:33+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md",
+    "decision": "Separate depression depth from return kinetics and flag disproportionate acquisition shifts",
+    "gap": "Technical model is conditional, sensor physiology from other preparations",
+    "next": "Provenance, replay, graph and reader verification",
     "release": "Local only"
   }
 }

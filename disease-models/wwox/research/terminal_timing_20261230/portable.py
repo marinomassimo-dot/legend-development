@@ -16,6 +16,9 @@ def run():
         p=subprocess.run([sys.executable,'-B',root/(s+'.py'),*args],check=True,cwd=d,env={**os.environ,'PYTHONHASHSEED':'0'})
     execute('phase_sensitivity',d)
     execute('shift',d)
+    execute('return_window',d)
+    execute('bounds',d,d)
+    execute('offset',d)
     for s in ('adult','guard','mixture','odds','rates','boundary','scale'):execute(s,d,d)
     execute('org',root.parent/'inhibitory_charge_20261230',d)
     for t in sorted(d.glob('*.tsv')):

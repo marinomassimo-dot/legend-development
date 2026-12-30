@@ -16,6 +16,8 @@ def replay(d,out):
  job('resolution',a,out)
  job('detector',a,b,out)
  job('identity',a,out)
+ job('neighbors',a,b,out)
+ job('return_window',out)
  job('postnatal',d/'geo',a,out)
  job('age',d/'jog',out)
  job('shift',out)
@@ -30,6 +32,7 @@ def replay(d,out):
  matrix=d/'GSE215425_processed_data.csv.gz'
  job('boundary',out,out)
  job('scale',out,out)
+ job('technical',out,out)
  job('matching',matrix,out,out)
  job('prior',matrix,out)
  if (src/'outside_result.tsv').exists():job('outside',d/'extra','collect',out)
