@@ -1,0 +1,89 @@
+id	mechanism	delivery	tier	mechanism_shift	delivery_shift	assessment
+nam-creatine	6	1	A	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+ascorbate-tocopherol	6	1	A	0	0	No incremental qualification evidence from these branch tests.
+nac-sfn	1	3	B	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+b2-ubiquinol	3	3	B	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+creatine-coq	6	3	B	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nac-probenecid	6	3	B	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+nac-creatine	14	3	B	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+bhb-creatine	14	3	B	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nam-pyruvate	1	9	C	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+creatine-pyruvate	3	9	C	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pyruvate-nac	3	9	C	0	0	Separate ATP recovery and thiol supply. No added effect of the pair tested in the cited terminal work. VT17, VT48.
+nr-creatine	14	9	C	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+alcar-creatine	14	9	C	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nam-nac	24	9	C	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+nac-ascorbate	24	9	C	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+alcar-ala	6	9	C	0	0	No incremental qualification evidence from these branch tests.
+b2-naca	6	17	D	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+omaveloxolone-aebsf	6	17	D	0	0	No incremental qualification evidence from these branch tests.
+pyruvate-dca	6	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nr-pyruvate	14	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pyruvate-sfn	14	17	D	0	0	No measured additional cargo recovery at comparable input. Separate delayed induction and source cell. VT11–14.
+thiamine-pyruvate	14	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nam-pyruvate-coq	21	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+b2-ubiquinol-creatine	21	17	D	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+creatine-pyruvate-nac	21	17	D	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+lactate-pyruvate	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pyruvate-ag1	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nam-my9b	24	17	D	0	0	No incremental qualification evidence from these branch tests.
+pyruvate-az67	24	17	D	0	0	Target elevation conditional on context, ATP-coupled respiration unresolved in transfer. VT29–33.
+pyruvate-s1qel	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+creatine-lactate	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+ag1-gsk2795039	24	17	D	0	0	No incremental qualification evidence from these branch tests.
+tic-nac	24	17	D	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+sfn-creatine	24	17	D	0	0	No measured additional cargo recovery at comparable input. Separate delayed induction and source cell. VT11–14.
+gln-pyruvate	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+creatine-lactate-pyruvate	39	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+c7-bhb	39	17	D	0	0	No incremental qualification evidence from these branch tests.
+cpr1b-creatine	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+mim111-creatine	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nb6-pyruvate	24	17	D	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+b2-ascorbate	NA	NA	H	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+b2-coq	NA	NA	H	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+b2-idebenone	NA	NA	H	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+b2-vatiquinone	NA	NA	H	0	0	Available GSR RNA does not establish a flavin or NADPH limit, nor augmentation of a partner. VT7, VT26, VT30.
+nac-ceftriaxone	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+thiamine-biotin	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+nadph-nac	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+nam-sfn	NA	NA	H	0	0	No measured additional cargo recovery at comparable input. Separate delayed induction and source cell. VT11–14.
+nam-pyruvate-sfn	NA	NA	H	0	0	No measured additional cargo recovery at comparable input. Separate delayed induction and source cell. VT11–14.
+pyruvate-nb4746	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+aut00206-pyruvate	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+aut00206-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+aut00206-pyruvate-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+perampanel-ubiquinol	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+ov350-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nac-sfn-creatine	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+selenite-nac	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+selenite-tocopherol	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+nac-sb3ct	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+gln-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+gln-perampanel	NA	NA	H	0	0	Separate recruitment, content, fusion, postsynaptic gradient and excitatory cost. VT16–18, VT43, VT48.
+creatine-ala	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+nv354-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+tatbck-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+ggc-sfn	NA	NA	H	0	0	Separate precursor entry, cleavage and GSS from recycling and direct peroxide effects. VT10–13, VT46.
+nac-dmf	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+sfn-selenite	NA	NA	H	0	0	No measured additional cargo recovery at comparable input. Separate delayed induction and source cell. VT11–14.
+nac-jnj54175446	NA	NA	H	0	0	NAC as reference only. High-exposure assembly prevention, contrary tracer release. Require post-deficit recovery over singles. VT16, VT37–39, VT48.
+bbp671-bhb	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+retigabine-bhb	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+b5-pz2891	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+c10-perampanel	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+c8-c10	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+ganaxolone-tiagabine	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+pyruvate-s3qel2	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pyruvate-gpt	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pyruvate-ddl920	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+eu1180453-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+zln005-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+8015p2-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pw1028-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+pw0204-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+relutrigine-creatine	NA	NA	H	0	0	Only for an actual local energy deficit. ATP supply alone need not restore proton transport. VT17, VT40.
+roscovitine-egta-am	NA	NA	H	0	0	No incremental qualification evidence from these branch tests.
+aut00206-ov350	NA	NA	H	0	0	Separate recruitment, content, fusion, postsynaptic gradient and excitatory cost. VT16–18, VT43, VT48.
+aut00206-ov4071	NA	NA	H	0	0	Separate recruitment, content, fusion, postsynaptic gradient and excitatory cost. VT16–18, VT43, VT48.
+ganaxolone-ov350	NA	NA	H	0	0	Separate recruitment, content, fusion, postsynaptic gradient and excitatory cost. VT16–18, VT43, VT48.
+azd7325-ov350	NA	NA	H	0	0	Separate recruitment, content, fusion, postsynaptic gradient and excitatory cost. VT16–18, VT43, VT48.

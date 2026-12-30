@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-thiol-calibration",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT52.md",
+  "source_blob": "509e323f9276d3b845bb4b275dc087b3d2ec5d71",
+  "line": 5,
+  "topics": [
+    "Glutathione",
+    "V-ATPase",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-pv",
+    "finding:vesicle-thiol-selection",
+    "finding:vesicle-thiol-target-check"
+  ],
+  "context": "Held-out litter halves and two perturbation labels per pathway.",
+  "endpoint": "Can expression similarity recover the class of known targets?",
+  "finding": "Balanced accuracy 0.527 by shared mass and 0.500 by litter with the two controls pooled.",
+  "limits": "Four non-Wwox targets in the same eight litters. No classification of biological cause or drug responsiveness.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

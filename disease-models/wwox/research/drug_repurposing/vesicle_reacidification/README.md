@@ -8,6 +8,8 @@ The strongest remaining molecular observation is a **regional RNA allocation cha
 
 **The first question worth resolving** is how many sealed inhibitory vesicles are uncoated at the same age since retrieval and how many of the uncoated vesicles then generate an early gradient. Preserve failures in the denominator. Relate this to absolute sustained and recovery inhibition after comparable prior work. Count actual arrivals, calcium successes and membrane fusions separately. A restored gradient may increase excitatory output too. [Underlying release question](../vesicle_loading/README.md) · [Parallel analysis](../../vesicle_recovery_20261230/README.md)
 
+**Follow-up.** [Assembly and the fraction active in time](../vesicle_thiol/README.md) adds a separate measurement after coat departure and tests the cellular transfer of a rotor RNA imbalance.
+
 ## Map of the decision
 
 Solid arrows show measured contrasts in the indicated preparation. Dashed arrows with a question mark form the removable hypothesis layer. No line between assays is evidence of mediation.

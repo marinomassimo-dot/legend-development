@@ -1,0 +1,7 @@
+mode	width	Zw_controls	Pgd_controls	pairs	both_negative	both_at_least_weaker	each_at_least_own
+KD	0.5	251	142	35642	3311	3	1
+KD	1	484	308	148908	11519	17	6
+KD	2	891	602	535839	43498	54	27
+gain	0.5	290	247	71630	4212	20933	4844
+gain	1	548	450	246477	13735	71708	16571
+gain	2	972	852	827485	50437	248329	55363

@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-pv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT7.md",
+  "source_blob": "339ce7fdc63abf39c6199200f4b774d98e2bb649",
+  "line": 5,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-thiol-carrier"
+  ],
+  "context": "Cortical PV-labelled profiles in a mouse mosaic screen, 98 matched Wwox profiles.",
+  "endpoint": "Is glutathione synthesis RNA preserved?",
+  "finding": "The summed synthesis readout is 0.799 and 0.800 relative to two controls.",
+  "limits": "Assigned guides, sparse counts and related samples. Neither knockout completeness nor redox flux follows.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

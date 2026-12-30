@@ -1,0 +1,13 @@
+table	sheet	tab	rows	contrasts	column_names
+2	1	A) Synapse-Enriched Proteins	10067	30536	Camk2a_P2_Label/Camk2a_P2_log2FC/Camk2a_P2_FC_adjpvalue,Gad2_P2_Label/Gad2_P2_log2FC/Gad2_P2_FC_adjpvalue,Syn1_P2_Label/Syn1_P2_log2FC/Syn1_P2_FC_adjpvalue,Camk_Gad2_Label/Camk_Gad2_log2FC/Camk_Gad2_FC_adjpvalue,Camk2_Syn1_Label/Camk2_Syn1_log2FC/Camk2_Syn1_FC_adjpvalue,Gad2_Syn1_Label/Gad2_Syn1_log2FC/Gad2_Syn1_FC_adjpvalue,DAT_Label/DAT_log2FC/DAT_FC_adjpvalue
+4	1	A) HC subfields Synapse Enr.	1085	1830	DG_Label/DG_log2FC/DG_FC_adjpvalue,CA1_Label/CA1_log2FC/CA1_FC_adjpvalue,CA3_Label/CA3_log2FC/CA3_FC_adjpvalue
+4	2	B) unsorted CA3-vs-CA1	1900	1900	Label/log2FC/adj.pvalue/-/MissingPercentage/ImputationPercentage
+4	3	C) unsorted DG-vs-CA1	2120	2120	Label/log2FC/adj.pvalue/-/MissingPercentage/ImputationPercentage
+4	4	D) unsorted DG-vs-CA3	1889	1889	Label/log2FC/adj.pvalue/-/MissingPercentage/ImputationPercentage
+4	5	E) Gad2+ CA1-vs-CA3	1885	1885	Label/log2FC/adj.pvalue/FC_adjpvalue/MissingPercentage/ImputationPercentage
+4	6	F) Gad2+ CA1-vs-DG	2044	2044	Label/log2FC/adj.pvalue/FC_adjpvalue/MissingPercentage/ImputationPercentage
+4	7	G) Gad2+ CA3-vs-DG	1883	1883	Label/log2FC/adj.pvalue/FC_adjpvalue/MissingPercentage/ImputationPercentage
+5	1	A) Cortical Inhibitory Enriched	1062	5970	Gad2_PV_Label/Gad2_PV_log2FC/Gad2_PV_FC_adjpvalue,Gad2_SST_Label/Gad2_SST_log2FC/Gad2_SST_FC_adjpvalue,Gad2_VIP_Label/Gad2_VIP_log2FC/Gad2_VIP_FC_adjpvalue,P2_Gad2_Label/P2_Gad2_log2FC/P2_Gad2_FC_adjpvalue,P2_PV_Label/P2_PV_log2FC/P2_PV_FC_adjpvalue,P2_SST_Label/P2_SST_log2FC/P2_SST_FC_adjpvalue,P2_VIP_Label/P2_VIP_log2FC/P2_VIP_FC_adjpvalue,PV_SST_Label/PV_SST_log2FC/PV_SST_FC_adjpvalue,PV_VIP_Label/PV_VIP_log2FC/PV_VIP_FC_adjpvalue,VIP_SST_Label/VIP_SST_log2FC/VIP_SST_FC_adjpvalue
+5	2	B) SST-vs-VIP	2193	2192	Label/log2FC/adj.pvalue/FC_adjpvalue/MissingPercentage/ImputationPercentage
+5	3	C) SST-vs-PV	2182	2180	Label/log2FC/adj.pvalue/FC_adjpvalue/MissingPercentage/ImputationPercentage
+5	4	D) PV-vs-VIP	2170	2168	Label/log2FC/adj.pvalue/FC_adjpvalue/MissingPercentage/ImputationPercentage
