@@ -51,14 +51,14 @@ def scatter(page,out):
             # Estimates only. One common delay or direct latency, no pair-specific calibration.
             x=m[mask];y=l[mask]/(lat[mask]-lag)
             path=l[mask];cov=np.stack([np.ones(len(x)),path],1)
-            def resid(z):return z-cov@np.linalg.lstsq(cov,z,rcond=None)[0]
+            def resid(z):return z-cov @ np.linalg.lstsq(cov,z,rcond=None)[0]
             for label,u,w in [('velocity',x,y),('length_residual',resid(x),resid(y)),('fraction',x/path,y),('observed_latency',x,lat[mask])]:
                 r=pearsonr(u,w);omit=[]
                 for i in range(len(x)):
                     ii=np.arange(len(x))!=i
                     if label=='length_residual':
                         cc=cov[ii]
-                        def re(z):return z[ii]-cc@np.linalg.lstsq(cc,z[ii],rcond=None)[0]
+                        def re(z):return z[ii]-cc @ np.linalg.lstsq(cc,z[ii],rcond=None)[0]
                         a,b=re(x),re(y)
                     else:a,b=u[ii],w[ii]
                     omit.append(np.corrcoef(a,b)[0,1])

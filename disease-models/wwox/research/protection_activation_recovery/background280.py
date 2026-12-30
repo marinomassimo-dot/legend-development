@@ -64,7 +64,7 @@ def run(q,out):
                 mix=np.stack([np.bincount(category[keep&(org==o)],minlength=len(labs))[good]for o in np.unique(org[keep])])
                 mix=mix[mix.sum(1)>=30].astype(float);mix/=mix.sum(1,keepdims=True)
                 for geom,h in [('observed_hull',mix),('simplex',np.eye(len(good)))]:
-                    base=P@mix.mean(0)
+                    base=P @ mix.mean(0)
                     assert base.min()>0
                     possible=(P@h.T)/base[:,None]
                     keys=list(stable)

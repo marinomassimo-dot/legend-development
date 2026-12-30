@@ -57,7 +57,7 @@ def main(o):
                 take=(a==c)&(w>0)
                 den=w[take];v=x[take];n=counts[take]
                 full=den@v/den.sum()
-                s=den@np.sign(n)/den.sum()
+                s=den @ np.sign(n)/den.sum()
                 keep=den.sum()>den
                 leave=((den@v-den[keep]*v[keep])/(den.sum()-den[keep]))if keep.any()else [np.nan]
                 rows.extend([len(v),int((n>0).sum()),full,s,min(leave),max(leave),max(den*v)/sum(den*v) if full>0 else np.nan])
