@@ -333,6 +333,39 @@
         }
       ],
       "finished": "2026-12-30T00:50:35Z"
+    },
+    "OBJ_283": {
+      "order": 283,
+      "started": "2026-12-30T00:51:39Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/combined282.md",
+      "steps": [
+        {
+          "step": "Does the apparent KLF5 disagreement between inhibitory nuclei and tissue persist in independent mosaic perturbation data and after conditioning on subtype composition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clearance283.md"
+        },
+        {
+          "step": "Which of the five stress markers is carried by glial, vascular or neuronal populations in reference tissue and in the Wwox data?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clearance283.md"
+        },
+        {
+          "step": "Can altered uptake alone produce the apparent GABA improvement and how would each ingredient affect transport or tonic inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clearance283.md"
+        },
+        {
+          "step": "Is there direct evidence that ALCAR or alpha-lipoic acid alone changes inhibitory activity or seizure liability in a way that overturns this comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clearance283.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.06.json"
+        }
+      ],
+      "finished": "2026-12-30T01:00:13Z"
     }
   },
   "HANDOFFS": [
@@ -468,10 +501,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the apparent KLF5 disagreement between inhibitory nuclei and tissue persist in independent mosaic perturbation data and after conditioning on subtype composition? ",
+  "NEXT_ACTION": "Does the cortical Pvalb Klf5 result survive cell-state matching and perturbation controls beyond a comparison to non-targeting guides? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T00:50:35Z",
-  "LAST_VERIFIED_BASE": "19de7f73b2f8a16d197c5ef8e9d432ce89828864",
+  "UPDATED_UTC": "2026-12-30T01:00:13Z",
+  "LAST_VERIFIED_BASE": "c70e0d6f94b7f8fa62d3b9deab5fbc96aa4c6056",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -497,7 +530,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/combined282.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/clearance283.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -685,6 +718,28 @@
       "par-mrs282",
       "par-expo282",
       "par-test282"
+    ]
+  },
+  "WAVE_283_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/clearance283.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/clearance283.md#next-four",
+    "review": "2026-12-30.06",
+    "decision": "Selective inhibitory support weakens. A slower GABA clearance could imitate the signal. Pvalb Klf5 RNA is lower against both controls in an independent perturbation resource. Retain ALCAR and alpha-lipoic acid at position 9, C. The counterexamples do not establish risk under achievable joint exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T01:00:13Z",
+    "reviewed_pairs": [
+      "alcar-ala"
+    ],
+    "graph": [
+      "par-all283",
+      "par-pvc283",
+      "par-bulk283",
+      "par-bal283",
+      "par-dir283",
+      "par-mode283",
+      "par-cost283",
+      "par-late283",
+      "par-pair283"
     ]
   }
 }

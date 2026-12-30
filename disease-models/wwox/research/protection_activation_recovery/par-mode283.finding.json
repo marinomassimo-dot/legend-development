@@ -1,0 +1,31 @@
+{
+  "id": "par-mode283",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clearance283.md",
+  "line": 15,
+  "topics": [
+    "SLC6A1",
+    "Inhibition",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-dir283",
+    "finding:par-bal283"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "Physiological counterexample",
+  "finding": "Uptake can persist during recurrent discharges. Inhibiting GAT-1 curtailed later cortical activity.",
+  "limits": "Distinct preparations. Neither constituent identified as a GAT-1 blocker.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "pmid-25798861",
+    "pmid-24062646",
+    "pmid-18054861"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082",
+  "pmid": "25798861"
+}

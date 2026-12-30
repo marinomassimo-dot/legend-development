@@ -1,0 +1,27 @@
+{
+  "id": "par-bal283",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clearance283.md",
+  "line": 11,
+  "topics": [
+    "Clearance",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-tox282"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "GABA balance",
+  "finding": "Halving an illustrative removal rate can raise net accumulation 24.5 percent despite fixed output.",
+  "limits": "Illustration without fitting an observed rate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "pmid-33097921"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082",
+  "pmid": "33097921"
+}

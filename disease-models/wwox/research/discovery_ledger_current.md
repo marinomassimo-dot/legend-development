@@ -7382,3 +7382,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Two related human studies and disease-dependent RNA parallels. No WWOX efficacy or joint CNS exposure.
 - [Cycle 282 · A paired intervention in developing inhibitory neurons](protection_activation_recovery/combined282.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-367 — Can a GABA signal indicate the opposite of useful functional recovery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 283 · RP-082.
+- **Causal statement:** Selective inhibitory recovery should persist after accounting for differential removal.
+- **Falsifying experiment / counter:** Challenge the cellular origin and the selectivity of the effect. Compare net accumulation and actual output.
+- **Transfer limit to WWOX:** No direct WWOX functional test or combination pharmacokinetics.
+- [Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](protection_activation_recovery/clearance283.md) · RP-082
+- **Not medical advice.**

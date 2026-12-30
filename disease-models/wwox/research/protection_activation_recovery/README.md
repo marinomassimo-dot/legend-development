@@ -423,3 +423,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](later281.md) · At similar first amplitudes, later inhibition separates projections. At 20 Hz 48/169 connections change direction between ratio and difference, all with at least one wrong-sign denominator.
 
 [Cycle 282 · A paired intervention in developing inhibitory neurons](combined282.md) · Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open.
+
+[Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](clearance283.md) · Selective inhibitory support weakens. A slower GABA clearance could imitate the signal. Pvalb Klf5 RNA is lower against both controls in an independent perturbation resource.

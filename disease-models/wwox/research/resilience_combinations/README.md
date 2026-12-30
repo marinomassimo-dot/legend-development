@@ -1726,3 +1726,9 @@ At similar first amplitudes, later inhibition separates projections. At 20 Hz 48
 [Cycle 282 · A paired intervention in developing inhibitory neurons](../protection_activation_recovery/combined282.md) · [Paired review](2026-12-30.05.json)
 
 Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open.
+
+### Cycle 283 · 2026-12-30 01:00:13 UTC
+
+[Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](../protection_activation_recovery/clearance283.md) · [Paired review](2026-12-30.06.json)
+
+Selective inhibitory support weakens. A slower GABA clearance could imitate the signal. Pvalb Klf5 RNA is lower against both controls in an independent perturbation resource.
