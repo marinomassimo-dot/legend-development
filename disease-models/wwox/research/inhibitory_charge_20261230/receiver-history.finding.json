@@ -1,0 +1,37 @@
+{
+  "id": "receiver-history",
+  "source": "n1.md",
+  "classification": "HYPOTHESIS",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "Np65",
+    "PMCA",
+    "KCC2",
+    "OV350",
+    "AUT00206"
+  ],
+  "related": [
+    "finding:par-fork304",
+    "finding:par-sharing306"
+  ],
+  "context": "WWOX neuronal loss and independent hippocampal physiology, no tested WWOX combination.",
+  "endpoint": "Late reversal after matched impulse counts",
+  "finding": "Burst timing could alter later chloride handling via GABA-B-dependent feedback even if early recruitment returns. Test delayed reversal, membrane transport capacity and useful spike suppression separately.",
+  "limits": "Hypothesis in WWOX. Rat CA3 organotypic slices, unmatched release, no direct pair or WWOX-specific gradient. Receptor and release defects remain plausible.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-43099216",
+    "pmid-28450542",
+    "pmid-34810232",
+    "pmid-42387534",
+    "pmid-17170045"
+  ],
+  "source_blob": "e0c342159dc100ce08b0e7f1a98cf8cee3534364",
+  "line": 27,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

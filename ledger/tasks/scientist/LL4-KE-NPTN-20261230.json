@@ -1,0 +1,112 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "TASK_ID": "LL4-KE-NPTN-20261230",
+  "OBJECTIVE": "Determine whether Np65, PMCA or KCC2 can account for impaired inhibition in WWOX-null neurons, and whether OV350 adds functional benefit to AUT00206.",
+  "SCOPE": "Kepler, operator selected question. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T14:43:06Z",
+  "DEADLINE_UTC": "2026-12-30T17:43:06Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "DEPENDENCIES": [
+    "Public aggregate sources",
+    "115d0ae39",
+    "Prior local contrasts cross-checked before reuse"
+  ],
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
+  "CURRENT_STATE": "A conserved cassette loss would support transfer within tissue, opposite shifts or sparse coverage would redirect.",
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "HANDOFFS": {
+    "N1-F": {
+      "utc": "2026-12-30T14:46:41+00:00",
+      "status": "received",
+      "detail": "Fresh design judgment with disclosed prior exposure to assessment about Cl. No blindness claim. Preserve presynaptic Ca decay per successful spike and test K recovery. Integrated in n1."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "What is measured directly in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "What dissociates receptor organization from duration?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "Does Ca clearance localize the deficit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "How would native ion changes be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Human NPTN Ig1 usage?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does the ATP2B3 event track it?",
+          "status": "TODO"
+        },
+        {
+          "step": "GABRG2 and chloride transporters?",
+          "status": "TODO"
+        },
+        {
+          "step": "Do region, composition or denominators explain apparent agreement?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
+        }
+      ]
+    }
+  },
+  "INITIAL_POSITION": "Reduced receptor organization is plausible but unidentified. Only impaired native gradient recovery with residual function to recover after AUT justifies the OV add-on. Free initial judgment before structured comparisons.",
+  "SINAPSI": "2026-12-30 11:04 CET edition, response already recorded in LL4-KE-VES-20261230. Round 1 applies the receptor and energy/effect distinction by separating spike, GABA per arrival and actual exclusion of an unwanted spike. Before: early peak vs duration. Added: delayed reversal at equal stimulus count. Retire this explanation under normal native recovery. PMID 28450542 Fig 7, n1.md section 4. No duplicate event-cost estimate.",
+  "METHOD": "Explore First 3.5 Experimental after first judgment. Proposals are separate from observations. No funding or screening promotion.",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T14:55:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md",
+    "decision": "Separate spontaneous amplitude from kinetic and late ionic failures. Add the delayed readout.",
+    "gap": "No native WWOX gradient or release-matched receptor assay.",
+    "next": "Test transcript specificity in human public organoid libraries.",
+    "release": "Local only"
+  }
+}
