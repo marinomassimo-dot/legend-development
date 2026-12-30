@@ -1,0 +1,29 @@
+{
+  "id": "receiver-kcc",
+  "source": "n2.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "KCC2",
+    "SLC12A5",
+    "OV350"
+  ],
+  "related": [
+    "finding:receiver-isoforms",
+    "finding:receiver-history"
+  ],
+  "context": "GSE156243, same six organoid libraries and single background.",
+  "endpoint": "Junctions compatible with long KCC2 coding sequences",
+  "finding": "KO/control was 1.961 for gene-level splice reads per million and 3.537 for hits compatible with long CDS models. The simple tissue-wide RNA shortage explanation is weak.",
+  "limits": "Exploratory annotation filter. One site with eight hits met the strict exclusive rule. Cell mixture, heterogeneity, no phase, no surface transport or chloride kinetics.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "04a6e952666c4b8a442b3dd37363f30dce141bb0",
+  "line": 23,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

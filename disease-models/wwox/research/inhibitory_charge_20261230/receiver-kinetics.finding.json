@@ -1,0 +1,29 @@
+{
+  "id": "receiver-kinetics",
+  "source": "n7.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "KCC2",
+    "OV350"
+  ],
+  "related": [
+    "finding:receiver-late",
+    "finding:receiver-history"
+  ],
+  "context": "Mouse cortical pyramidal cells, isolated currents. KCC2 overexpression in distinct train and load experiments.",
+  "endpoint": "Tenth peak relative to first at 10 Hz versus time constants after chloride loading",
+  "finding": "Measured 46.79% versus 71.82%. Transferring the two mean fitted time constants to a single linear pool with shared nonnegative loading projects at most 48.61% for the enhanced group.",
+  "limits": "Different preparations and voltages, unverified local loading. Challenges only the simple model. Neither WWOX nor drug exposure.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-30874549"
+  ],
+  "source_blob": "831a547a4e46289977ec23302d7d838d78407522",
+  "line": 21,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

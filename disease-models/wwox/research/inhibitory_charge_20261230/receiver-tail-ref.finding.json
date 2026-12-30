@@ -1,0 +1,31 @@
+{
+  "id": "receiver-tail-ref",
+  "source": "n10.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "PMCA",
+    "ATP2B2",
+    "Pvalb",
+    "GABA"
+  ],
+  "related": [
+    "finding:receiver-tail",
+    "finding:receiver-calcium"
+  ],
+  "context": "Same P17 bulk libraries as the Atp2b2 terminal analysis, sensitivity to cell state and host transcript selection.",
+  "endpoint": "Tail relative to fast-spiking population markers",
+  "finding": "Fold versus five markers is 0.771 in S hippocampus and 0.737 in S cortex but 1.363 in global hippocampal loss. Pvalb alone reverses the hippocampal S comparison.",
+  "limits": "Markers change with development and calcium buffering. Shared samples and possible transcript allocation effects. No per-terminal readout.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "13a4304b35e19d7582f8e2c3f32280eceaabcfdf",
+  "line": 20,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

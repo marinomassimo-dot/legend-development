@@ -1,0 +1,5 @@
+panel	selection	phase	all	group_only	complete	all_delta	group_delta	complete_delta	group_shift	within_shift	total_shift
+4b	pre	post	15	10	10	2.7054973	2.1874441	2.1874441	-0.51805317	0	-0.51805317
+4b	pre	late	15	10	10	-0.084994	-0.099985	-0.099985	-0.014991	0	-0.014991
+4d	post	pre	12	4	4	0.538765	0.5059125	0.5059125	-0.0328525	0	-0.0328525
+4d	post	late	12	4	4	0.79733708	0.57475	0.57475	-0.22258708	0	-0.22258708

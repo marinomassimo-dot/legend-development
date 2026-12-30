@@ -1,0 +1,35 @@
+{
+  "id": "receiver-calcium",
+  "source": "n4.md",
+  "classification": "HYPOTHESIS",
+  "topics": [
+    "WWOX",
+    "Np65",
+    "PMCA",
+    "KCC2",
+    "GABA",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:receiver-history",
+    "finding:receiver-optical"
+  ],
+  "context": "Separate neuronal experiments on calcium, chloride, glutamate and receptor clustering.",
+  "endpoint": "Whether calcium exposure precedes both conductance and driving force changes",
+  "finding": "A common excitatory calcium history might disperse GABA-A receptors and weaken chloride extrusion. Separate entry from clearance at matched work before attributing either effect to PMCA.",
+  "limits": "No paired WWOX observation. Moderate NMDA receptor activation can potentiate inhibition. PMCA-dependent alkalinization may enhance NMDA current. Temporal alignment matters.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-20823221",
+    "pmid-21532577",
+    "pmid-25609607",
+    "pmid-24894704",
+    "pmid-35639277"
+  ],
+  "source_blob": "6a860b2cea55bd0b82b504a963bbf1d602cbf177",
+  "line": 26,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

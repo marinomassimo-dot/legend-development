@@ -1,0 +1,30 @@
+{
+  "id": "receiver-site",
+  "source": "n13.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "KCC2",
+    "OV350",
+    "AUT00206"
+  ],
+  "related": [
+    "finding:receiver-partner",
+    "finding:receiver-late"
+  ],
+  "context": "Acute heterologous measurements and a distinct female Mecp2 model reported at abstract depth.",
+  "endpoint": "Phosphorylation as proposed indicator of transporter activation",
+  "finding": "HEK S940 was 95.3% of control with an unresolved difference. A developmental conference abstract reports an increase. Neither establishes that the marker is necessary for activity.",
+  "limits": "Different biological systems. Conference and preprint reports potentially overlap. No direct WWOX combination evidence.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-36889319",
+    "pmid-41648302"
+  ],
+  "source_blob": "d7315a304013c002d9875706b8f1eb13f81da92d",
+  "line": 17,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

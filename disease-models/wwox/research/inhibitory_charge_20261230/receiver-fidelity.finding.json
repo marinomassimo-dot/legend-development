@@ -1,0 +1,30 @@
+{
+  "id": "receiver-fidelity",
+  "source": "n3.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "AUT00206",
+    "KCNC1",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:receiver-history"
+  ],
+  "context": "Kcnc1 mouse firing and selected seizure data, reverse perturbation in different mice.",
+  "endpoint": "Firing fidelity, transmission and regression after selection",
+  "finding": "AUT00206 improved PV firing in eight cells from four mice. In six selected mice, seizure means fell 13.9 to 4.0/day with paired p=0.1441. A fixed-rate Poisson selection effect is too small in expectation to explain that mean drop.",
+  "limits": "Seizure clustering violates the reference model. Different ages for physiology, no drug rescue of WWOX transmission demonstrated. Per-arrival release may change.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-15917463"
+  ],
+  "source_blob": "08317f706396456ce4ef11cf58a644ea5f870da1",
+  "line": 11,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

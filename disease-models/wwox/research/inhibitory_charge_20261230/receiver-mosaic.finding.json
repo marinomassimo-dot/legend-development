@@ -1,0 +1,29 @@
+{
+  "id": "receiver-mosaic",
+  "source": "mosaic.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "KCC2",
+    "PMCA",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:receiver-kcc"
+  ],
+  "context": "Postnatal mouse brain mosaic, assigned targets in two cortical subclasses within mice and litters.",
+  "endpoint": "Held-out perturbation recognition and cell class specificity",
+  "finding": "Hiding targeted genes reduced cosine recognition from 275 to 40 of 630 correlated assignments versus non-targeting controls. Slc12a2/Slc12a5 interaction depended on control after tighter matching.",
+  "limits": "Perturbed cells do not certify Wwox null. Eight reused litters, selected panel and sparse detection. Transport and inhibition unmeasured.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "source_blob": "6a07772798675b443917626cb3759d0be72bc447",
+  "line": 3,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

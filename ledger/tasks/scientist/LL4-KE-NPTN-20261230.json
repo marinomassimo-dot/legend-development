@@ -1,0 +1,649 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "TASK_ID": "LL4-KE-NPTN-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. Determine whether Np65, PMCA or KCC2 can account for impaired inhibition in WWOX-null neurons, and whether OV350 adds functional benefit to AUT00206.",
+  "SCOPE": "Kepler, operator selected question. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T14:43:06Z",
+  "DEADLINE_UTC": "2026-12-30T17:43:06Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "DEPENDENCIES": [
+    "Public aggregate sources",
+    "115d0ae39",
+    "Prior local contrasts cross-checked before reuse"
+  ],
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "HANDOFFS": {
+    "N1-F": {
+      "utc": "2026-12-30T14:46:41+00:00",
+      "status": "received",
+      "detail": "Fresh design judgment with disclosed prior exposure to assessment about Cl. No blindness claim. Preserve presynaptic Ca decay per successful spike and test K recovery. Integrated in n1."
+    },
+    "N2-G": {
+      "utc": "2026-12-30T15:03:35+00:00",
+      "status": "received",
+      "detail": "Independent method delegate n2delivery. Galeno 2.0 and Explore First 3.5 Experimental, pre-existing KCC2 context, no blind vote. Flagged AUT041206 formulation effects and precursor CETSA. Verify each, integrate in compound comparison."
+    },
+    "N6-F": {
+      "utc": "2026-12-30T16:36:27+00:00",
+      "status": "received",
+      "detail": "n6fresh, short neutral packet. Disclosed earlier knowledge of unverified native chloride impairment and no verdict on this comparison. Not blind. Retain the proposed early versus late target response per successful spike and challenge selection induced by recruitment. Methods only."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "What is measured directly in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "What dissociates receptor organization from duration?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "Does Ca clearance localize the deficit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "How would native ion changes be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Human NPTN Ig1 usage?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        },
+        {
+          "step": "Does the ATP2B3 event track it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        },
+        {
+          "step": "GABRG2 and chloride transporters?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        },
+        {
+          "step": "Do region, composition or denominators explain apparent agreement?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "What does AUT recover per stimulus?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n3.md"
+        },
+        {
+          "step": "Which KCC2 evidence belongs to OV350?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n3.md"
+        },
+        {
+          "step": "What is the actual add-on contrast?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n3.md"
+        },
+        {
+          "step": "Which exposure, potassium and transfer constraints could disqualify the pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does altered Cl precede or follow activity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        },
+        {
+          "step": "How would scaffold loss differ from receptor loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        },
+        {
+          "step": "Can calcium handling explain altered recovery despite preserved KCC2 abundance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        },
+        {
+          "step": "Where is an added inhibitory window useful rather than costly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Does the author pipeline support the same ratio?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        },
+        {
+          "step": "Does this transfer to S-KO tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        },
+        {
+          "step": "Does it hold at similar excitatory state and depth?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        },
+        {
+          "step": "Could the inhibitory compartment or a different model reverse it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Which functional margin is required?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        },
+        {
+          "step": "Do aggregate outcomes identify the joint response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        },
+        {
+          "step": "Does conditioning on input generate a misleading benefit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        },
+        {
+          "step": "Which measurement could most alter the causal interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "How large is the difference on a ten-pulse train?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        },
+        {
+          "step": "What does the recovery trajectory itself support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        },
+        {
+          "step": "Can equal peak establish equal effective challenge?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        },
+        {
+          "step": "Can a single slow time constant account for the fast contrast?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Which cell class differences depend on test potential?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        },
+        {
+          "step": "Do conductance gains improve integrated charge?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        },
+        {
+          "step": "Test unit sensitivity and mapping.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        },
+        {
+          "step": "How far does the conclusion travel?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Where is PMCA2a found and excluded?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        },
+        {
+          "step": "What does selective deletion do to pumps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        },
+        {
+          "step": "Is splice-specific support identifiable in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        },
+        {
+          "step": "How would this change interpretation of a second compound?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Does decay annotation give a rival explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        },
+        {
+          "step": "What happens with PV and interneuron references?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        },
+        {
+          "step": "Check exact version, neighboring models and sampling.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        },
+        {
+          "step": "Which decision survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "What does parvalbumin loss do during trains?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        },
+        {
+          "step": "Does late release move the same way?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        },
+        {
+          "step": "Can calcium decay separate a buffer from a pump?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        },
+        {
+          "step": "What would this mean for OV350 after AUT00206?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Test a conditional developmental deletion for shared changes.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        },
+        {
+          "step": "Check transfer to Wwox guide cells.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        },
+        {
+          "step": "Test target and cross-comparisons with reference guides.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        },
+        {
+          "step": "Which comparison could change a combination decision?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Find joint EEG and performance support.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        },
+        {
+          "step": "Assess comparator and sampling.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        },
+        {
+          "step": "Does it establish chloride action in the disease model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        },
+        {
+          "step": "What decision about adding OV350 survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Take away all expression evidence.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        },
+        {
+          "step": "Invert the apparent partner effect and test harm avoidance.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        },
+        {
+          "step": "Define a useful response with a common denominator.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        },
+        {
+          "step": "Check which discriminator can change selection.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Audit source families and outcomes.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
+        },
+        {
+          "step": "Check reproducibility of priority contrasts.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
+        },
+        {
+          "step": "Check visibility and limitations on derived cards.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
+        },
+        {
+          "step": "Preserve a falsifiable next decision and remaining gap.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
+        }
+      ]
+    }
+  },
+  "INITIAL_POSITION": "Reduced receptor organization is plausible but unidentified. Only impaired native gradient recovery with residual function to recover after AUT justifies the OV add-on. Free initial judgment before structured comparisons.",
+  "SINAPSI": "2026-12-30 11:04 CET edition, response already recorded in LL4-KE-VES-20261230. Round 1 applies the receptor and energy/effect distinction by separating spike, GABA per arrival and actual exclusion of an unwanted spike. Before: early peak vs duration. Added: delayed reversal at equal stimulus count. Retire this explanation under normal native recovery. PMID 28450542 Fig 7, n1.md section 4. No duplicate event-cost estimate.",
+  "METHOD": "Explore First 3.5 Experimental after first judgment. Proposals are separate from observations. No funding or screening promotion.",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T14:55:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n1.md",
+    "decision": "Separate spontaneous amplitude from kinetic and late ionic failures. Add the delayed readout.",
+    "gap": "No native WWOX gradient or release-matched receptor assay.",
+    "next": "Test transcript specificity in human public organoid libraries.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T16:14:43+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md",
+    "decision": "Weaker inference to a universal Np65 or KCC2 shortage. Separate share, abundance, compartment and function.",
+    "gap": "No linked full-length transcripts or protein or native Cl measurement. Mosaic phenotype fails reference stress.",
+    "next": "Test AUT and OV against release, pharmacology, actual partner and translation.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T16:19:57+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n3.md",
+    "decision": "Guard against response per arrival and conditioning on seizure burden. AUT00206 is a comparator only. OV350 improved a separate drug comparison.",
+    "gap": "Neither drug nor the combination has direct WWOX transfer, free co-exposure or human target engagement verified.",
+    "next": "Test temporal and calcium alternatives including a substrate change caused by the first compound.",
+    "release": "Local only"
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T16:28:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md",
+    "decision": "Track sign and magnitude and count triggered bursts. Add common calcium history as rival to a dual lesion.",
+    "gap": "Different neuronal contexts and no paired WWOX observation.",
+    "next": "Test beta subunit composition against coding models, authors, tissue and nuclei at matched state.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T16:35:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n5.md",
+    "decision": "Do not transfer tissue beta subunit ratios to all target cells. Separate inputs and deployment of receptors.",
+    "gap": "Composition, nuclear measurement and weak Wwox RNA response to guide all limit transfer.",
+    "next": "Obtain a fresh prioritization and test causal comparison limits.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T16:41:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md",
+    "decision": "A matched estimator supports prevention of late harm. Do not equate this with net benefit. Require same-command joint response.",
+    "gap": "Acute seizure conditional on persistence, non-drug interventions and distinct animals by delay.",
+    "next": "Compare within-train depression and longer recovery constants from the same source, separate preparations.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T16:49:12+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md",
+    "decision": "Reject a simple quantitative transfer from recovery after bulk loading to the first second.",
+    "gap": "Separate assays, no local ionic dynamics.",
+    "next": "Test under different driving forces.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T16:52:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n8.md",
+    "decision": "Keep ionic branch conditional. Do not equate greater GABA-A conductance with more useful charge.",
+    "gap": "Unlinked cell sets and test discrepancy. Voltage is an imperfect separation.",
+    "next": "Check pump deployment and splicing.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T17:01:41+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md",
+    "decision": "Recover a previously filtered Atp2b2 transcript, conditional indicator only.",
+    "gap": "Possible RNA decay and PV developmental composition, no evidence of local protein.",
+    "next": "Stress-test against within-library reference panels.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-30T17:05:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md",
+    "decision": "Strong enough to test timing but opposite marker-relative RNA in global loss. Hold any transfer to pump failure.",
+    "gap": "RNA identity and shifts of the marker denominator.",
+    "next": "Check calcium-dependent redistribution during versus after stimulation.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-30T17:08:48+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md",
+    "decision": "Separate early half-time, late response and performance. A buffer change could mimic pump failure.",
+    "gap": "Differing preparations and intervention types.",
+    "next": "Check coordinated development in a public genetic comparison.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-30T17:12:50+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md",
+    "decision": "Joint state remains plausible but insensitive transfer controls prevent adjudication.",
+    "gap": "PV nuclear readouts cannot establish receiver synaptic function.",
+    "next": "Check a developmental pharmacology comparator directly.",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-30T17:15:31+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md",
+    "decision": "Retain functional interest. Do not require phosphorylation as a proxy for response.",
+    "gap": "Conference and preprint abstracts, neuronal engagement and sampling unresolved.",
+    "next": "Synthesize causal sequence and prespecify stopping conditions for the add-on.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-30T17:16:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md",
+    "decision": "Comparison against both singles can still miss a return to the unperturbed state. Require all three comparisons.",
+    "gap": "Not a clean factorial. No direct drug pair data.",
+    "next": "Reproduce analyses and weigh what remains unknown.",
+    "release": "Local only"
+  },
+  "VERIFICATION": {
+    "map_revision": "5dd2cd423",
+    "brief_revision": "8adb1fe58",
+    "source_cards": 18,
+    "briefs": 18,
+    "map_cards_found": 18,
+    "related_questions": 37,
+    "replay_extended": 62,
+    "replay_portable": 8,
+    "portable_checks": "20 duration margins, 32 pump ratios and kinetic model bounds",
+    "primary_inputs": "28 targeted readings across 26 PMIDs, separate abstract-level checks and public data reuse.",
+    "independent_review": "Three additional background perspectives including a method check. No certified blind adjudication. No decision to promote a compound or to fund research.",
+    "warnings": "16 nonblocking cross-reference warnings. See local scientific lint.",
+    "report": "disease-models/wwox/research/inhibitory_charge_20261230/README.md"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-30T17:43:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md",
+    "decision": "Retain the conditional combination only if residual native chloride failure survives matched input and useful function improves over both singles and untreated. Withhold assignment to Np65, PMCA or KCC2.",
+    "gap": "No verified direct pair or matched native measurements in WWOX. Evidence limited by transfer and shared samples.",
+    "next": "Unassigned questions in n15.md. No standing activity.",
+    "release": "Local only"
+  },
+  "CLOSE": {
+    "at": "2026-12-30T17:43:14+00:00",
+    "scope": "Window closed. Fifteen cycles and sixty questions in three hours. Local retrospective public data review with 62 tables and 18 indexed findings.",
+    "handoff": "disease-models/wwox/research/inhibitory_charge_20261230/README.md"
+  }
+}
