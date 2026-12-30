@@ -34,9 +34,9 @@
   "CURRENT_STATE": "No obligatory sign for total release. Distinguish displaced transmission from diminished output and a recipient-only failure before looking at compounds.",
   "HANDOFFS": {
     "G1-F": {
-      "utc": "2026-12-30T22:56:40+00:00",
-      "status": "dispatching",
-      "detail": "Fresh independent method reader at host model, medium requested. Open decision, no prior ranking provided."
+      "utc": "2026-12-30T22:58:39+00:00",
+      "status": "received",
+      "detail": "gapfresh. Explore First 3.5 Experimental, requested medium. Prior exposure to GAD65 and conditional spike output. Count commanded pulses as well as successful ones, test loss of protective tonic activity (PMID 24962993), inspect Allen raw time coverage. Independent interpretation, no blind vote."
     }
   },
   "AUTHORISED_QUEUE": {
