@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "No known pharmacological resolution. Before closure, try to disprove a necessary terminal defect using the measured controls and check whether an indirect candidate earns a change in status.",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -58,7 +58,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_1": {
       "order": 1,
       "steps": [
@@ -484,23 +484,28 @@
       "steps": [
         {
           "step": "Can a competing uptake route explain the perisomatic evidence?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
         },
         {
           "step": "Which support for retrieval survives absolute-output normalization?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
         },
         {
           "step": "Which measurements distinguish surface pumping from loading and expenditure?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
         },
         {
           "step": "Does any candidate meet the WWOX target, compartment, work and risk criteria?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
         }
       ]
     }
@@ -540,6 +545,10 @@
       "after": "Sections 3.2 and 3.5. Test residual cost per fusion versus cost per released GABA with recruitment fixed, before comparing third-response reserve with and without a first workload. Preserve early, late and failed events. Prioritize energy denominator over another VGAT screen.",
       "opposition": "Density is not flux. Lower content can suppress cycling. Third-response changes can reflect slow vesicle availability or postsynaptic shifts.",
       "discriminator": "Equal cumulative successful fusion, cargo, firing and calcium in the matched second train. Consider a primary recovery limit only if energy divergence precedes independent third release loss. Restrict conclusions if no direct joint data."
+    },
+    "update": {
+      "request": "SINAPSI-20261230-R1-KE",
+      "response": "V9, V14. Count total expenditure and released GABA on the same window and use a separate denominator for the native inhibitory effect. No joint measurements located."
     }
   },
   "WAVE_4_RESULT": {
@@ -629,5 +638,29 @@
     "gap": "No calorimetric or phasic WWOX rescue. Exposure, terminal transport and actual work remain open.",
     "next": "Check the compartment and drug decision against remaining limitations, reconcile route, coverage and publication.",
     "release": "Local only"
+  },
+  "VERIFICATION": {
+    "revision": "b604d67bf",
+    "source_cards": 15,
+    "map_cards_found": 15,
+    "replay_extended": 48,
+    "replay_portable": 23,
+    "primary_inputs": "targeted only",
+    "independent_review": "Four background perspectives. No certified blind adjudication. No decisive compound or funding decision to advance.",
+    "warnings": "16 nonblocking cross-reference or conflict warnings. See local scientific lint.",
+    "report": "disease-models/wwox/research/vesicle_recovery_20261230/README.md"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-30T14:07:08+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md",
+    "decision": "Retain the linked uncoating and matched cost hypotheses. Salvage effect and drug transfer not established. No candidate promotion.",
+    "gap": "No matched fusions and phasic delivery in WWOX. Regional and model limits persist.",
+    "next": "Window closed. Reassess upon independent direct evidence only under a new mandate.",
+    "release": "Local only"
+  },
+  "CLOSE": {
+    "at": "2026-12-30T14:07:09+00:00",
+    "scope": "15 local cycles, 15 classified findings, two open hypotheses, 48 reproduced tables including 23 portable. No public release, no clinical or funding recommendation. No standing activity.",
+    "handoff": "disease-models/wwox/research/vesicle_recovery_20261230/README.md"
   }
 }
