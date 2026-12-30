@@ -1,0 +1,30 @@
+{
+  "id": "inhibition-return-forecast",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR10.md",
+  "source_blob": "232a274e4b3734f0779f9bc71cfeb5d54a9d2b3d",
+  "line": 15,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-range",
+    "finding:inhibition-return-window",
+    "finding:inhibition-return-transfer",
+    "finding:inhibition-return-duration"
+  ],
+  "context": "Held-out specimen prefixes in two panels of the same Allen release.",
+  "endpoint": "Can the first returning voltage predict subsequent positions?",
+  "finding": "A common first-pulse factor underestimated later amplitudes by 0.070 mV on average across 22 groups. An error of 0.072 mV persisted after four seconds.",
+  "limits": "In eight other specimen groups the mean error was 0.014 mV and one omission reversed it. This does not identify a chloride shift or release failure.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse",
+    "allen-synphys-21-mouse-v1-patch"
+  ],
+  "show_limits": true
+}
