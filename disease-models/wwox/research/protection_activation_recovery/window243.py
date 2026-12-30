@@ -3,6 +3,11 @@ Only animal-averaged trajectories. All scopes reuse the same 21 columns.
 Usage: python3 window243.py 41467_2020_18756_MOESM4_ESM.xlsx OUT
 """
 import sys
+
+if __name__ == "__main__" and any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+    print(__doc__)
+    raise SystemExit(0)
+
 import hashlib
 from pathlib import Path
 import itertools

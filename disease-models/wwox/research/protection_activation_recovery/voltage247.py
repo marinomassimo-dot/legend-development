@@ -2,11 +2,16 @@
 Published group summaries are never treated as coincident measurements.
 Units mM, mV. Equal dissociation constants at the two interfaces.
 """
+import sys
+
+if __name__ == "__main__" and any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+    print(__doc__)
+    raise SystemExit(0)
+
 import csv
 from itertools import product
 from math import exp,log
 from pathlib import Path
-import sys
 VT=26.7
 NAO=156.3
 def reversal(nai,dp,co2):

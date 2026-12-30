@@ -1,5 +1,11 @@
-"""Public UCSC mosaic. Same atlas and reader as 265. Run from repository root with CACHE OUT."""
-import sys,hashlib,json
+"""Public UCSC mosaic. Same atlas and reader as 265. Run python3 mosaic283.py CACHE OUT from the repository root."""
+import sys
+
+if __name__ == "__main__" and any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+    print(__doc__)
+    raise SystemExit(0)
+
+import hashlib,json
 from pathlib import Path
 import numpy as np
 from balance227 import support

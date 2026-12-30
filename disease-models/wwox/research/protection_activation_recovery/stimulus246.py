@@ -1,10 +1,15 @@
 """Public GSE215425 × profiles of GSE52564 and source data of PMID 33033238 Fig 2d.
 Run python3 stimulus246.py XLSX OUT from root. See cycles 242, 244.
 """
+import sys
+
+if __name__ == "__main__" and any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+    print(__doc__)
+    raise SystemExit(0)
+
 import csv
 import hashlib
 from pathlib import Path
-import sys
 import numpy as np
 from ph242 import save,SHA,workbook
 from repeated216 import counts, design, labels, tagsets, REGIONS

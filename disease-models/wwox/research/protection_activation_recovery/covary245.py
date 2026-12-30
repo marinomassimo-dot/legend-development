@@ -1,7 +1,13 @@
 """Public WWOX cohorts. Run python3 covary245.py OUT from root.
 Pinned inputs and symbol handling from cycles 176 and 178.
 """
-import csv, gzip, sys
+import sys
+
+if __name__ == "__main__" and any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+    print(__doc__)
+    raise SystemExit(0)
+
+import csv, gzip
 from pathlib import Path
 import numpy as np
 from variant178 import counts, REGIONS, labels, PATH

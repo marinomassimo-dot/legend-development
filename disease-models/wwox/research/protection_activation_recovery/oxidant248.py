@@ -1,7 +1,13 @@
 """Public UCSC mosaic. From root, python3 oxidant248.py CACHE OUT.
 Fetch listed public features with statecell and the adjacent hash manifest.
 """
-import json,sys,hashlib
+import sys
+
+if __name__ == "__main__" and any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+    print(__doc__)
+    raise SystemExit(0)
+
+import json,hashlib
 from pathlib import Path
 import numpy as np
 from balance227 import support
