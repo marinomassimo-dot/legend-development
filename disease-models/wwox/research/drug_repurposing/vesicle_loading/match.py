@@ -50,7 +50,7 @@ class Screen:
  def by_litter(self,glob,ws):
     ll=np.unique(self.lit)
     ind=[np.array([(self.lit[i]==l)*w for l in ll]) for i,w in zip(glob,ws)]
-    return np.array([a@self.cols[i] for a,i in zip(ind,glob)]),np.array([a.sum(axis=1) for a in ind])
+    return np.array([a @ self.cols[i] for a,i in zip(ind,glob)]),np.array([a.sum(axis=1) for a in ind])
 
 def fold(x):
  with np.errstate(divide='ignore',invalid='ignore'):

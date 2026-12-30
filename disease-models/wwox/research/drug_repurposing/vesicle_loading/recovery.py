@@ -66,7 +66,7 @@ def blocks(v,rep,seed):
     y=[v.mean(0)[None,...],(v.sum(0)-v)/(n-1)]
     if rep:
         W=np.random.default_rng(seed).multinomial(n,[1/n]*n,size=rep)/n
-        y.append((W@v.reshape(n,-1)).reshape(rep,*v.shape[1:]))
+        y.append((W @ v.reshape(n,-1)).reshape(rep,*v.shape[1:]))
     return np.vstack(y)
 def fit(z,dt):
     train,test=target(z)
