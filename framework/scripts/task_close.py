@@ -38,6 +38,7 @@ it refuses and names the `safe_push.py` command to run first. It fetches and pus
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import os
 import shlex
@@ -106,7 +107,29 @@ def warn_parallel_leads(destination, base, tip, path):
                   "Stage specs, assign on main and reconcile links.", file=sys.stderr)
 
 
-def protect_ignored(destination: Path, tip: str) -> None:
+def warn_open_queues(destination: Path, tip: str, changed: list[str]) -> None:
+    """Inspect only incoming task blobs. Never evaluate unblock conditions or edit a queue."""
+    for path in changed:
+        if not re.fullmatch(r"ledger/tasks/[^/]+/[^/]+\.json", path):
+            continue
+        from mandate_continuity import load_active_queues
+        try:
+            record = json.loads(git(["cat-file", "blob", f"{tip}:{path}"], destination))
+            if not isinstance(record, dict) or "COMPLETE" not in (
+                    record.get("CURRENT_STATE"), record.get("MANDATE_STATE")):
+                continue
+            if not load_active_queues(record):
+                continue
+            reason = "task marked COMPLETE with an open queue"
+        except GitError:
+            continue  # Deleted on this branch.
+        except (ValueError, RecursionError):
+            reason = "cannot verify queue state"
+        print(f"Review {reason} before landing. Run python3 framework/scripts/"
+              f"mandate_continuity.py status --record {shlex.quote(path)}", file=sys.stderr)
+
+
+def protect_ignored(destination: Path, tip: str) -> list[str]:
     """Check ignored files and directory/file collisions before Git touches main.
 
     --no-overwrite-ignore alone does not protect every non-fast-forward merge strategy.
@@ -124,6 +147,7 @@ def protect_ignored(destination: Path, tip: str) -> None:
         for target in filter(None, changed):
             if local == target or target.startswith(local + "/") or local.startswith(target + "/"):
                 raise GitError(f"landing would overlap ignored material on main: {local}")
+    return changed
 
 
 class LandedButNotRegenerated(GitError):
@@ -238,7 +262,8 @@ def close_task(start: Path, remove_worktree: bool = False,
         commands.append(["git", "-C", str(destination), "worktree", "remove", str(source)])
     clean(source, remove_worktree)
     clean(destination)
-    protect_ignored(destination, tip)
+    changed = protect_ignored(destination, tip)
+    warn_open_queues(destination, tip, changed)
     checked_main = git(["rev-parse", "HEAD"], destination).strip()
     stale = check_freshness(source, tip, checked_main, stale_because)
     regenerate = ["python3", "framework/scripts/candidate_tree_freshness.py", "--repo",

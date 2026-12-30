@@ -22,4 +22,4 @@ class AlignmentCoverage(unittest.TestCase):
             path.write_text(header+row*2)
             with self.assertRaisesRegex(ValueError,'duplicate'):
                 verify(path,folder)
-if __name__=='__main__':unittest.main()
+if __name__=='__main__':unittest.main(verbosity=2)
