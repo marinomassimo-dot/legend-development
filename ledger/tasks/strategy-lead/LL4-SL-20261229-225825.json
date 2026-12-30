@@ -828,6 +828,39 @@
         }
       ],
       "finished": "2026-12-30T05:54:19Z"
+    },
+    "OBJ_298": {
+      "order": 298,
+      "started": "2026-12-30T05:57:27Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/same297.md",
+      "steps": [
+        {
+          "step": "Does cortex in the mouse P47T model resolve the Fgf14 form that was sparse in cerebellum, including internal sequence checks?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortex298.md"
+        },
+        {
+          "step": "Do the two flanks of the sodium-channel exon agree with each other and with the pattern predicted from existing transcript models?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortex298.md"
+        },
+        {
+          "step": "Is either Gabrg2 or Nptn driven by the same component in cortex as in cerebellum when the common animal labels are retained?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortex298.md"
+        },
+        {
+          "step": "Which readout in the deletion model could discriminate a change in relative splice usage from a change in inhibitory cell representation or compensation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortex298.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.21.json"
+        }
+      ],
+      "finished": "2026-12-30T06:01:52Z"
     }
   },
   "HANDOFFS": [
@@ -1123,10 +1156,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does cortex in the mouse P47T model resolve the Fgf14 form that was sparse in cerebellum, including internal sequence checks? ",
+  "NEXT_ACTION": "Does cortical Syt2 remain low across the complete P47T counts and appropriate cell and release references, including the seven labels shared between regions? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T05:54:19Z",
-  "LAST_VERIFIED_BASE": "7ccb402e5141f6035f4d0e71bb0ec2bcdc0fab29",
+  "UPDATED_UTC": "2026-12-30T06:01:52Z",
+  "LAST_VERIFIED_BASE": "f690c6f458287a63ef1468059b05cf22f6f96903",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1152,7 +1185,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/same297.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/cortex298.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1720,6 +1753,29 @@
       "par-series297",
       "par-split297",
       "par-transfer297"
+    ]
+  },
+  "WAVE_298_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/cortex298.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/cortex298.md#next-four",
+    "review": "2026-12-30.21",
+    "decision": "Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity. No new delivery evidence.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:01:52Z",
+    "reviewed_pairs": [
+      "pw1028-creatine",
+      "ganaxolone-tiagabine"
+    ],
+    "graph": [
+      "par-prim298",
+      "par-fg298",
+      "par-side298",
+      "par-paths298",
+      "par-region298",
+      "par-converge298",
+      "par-shift298",
+      "par-terminal298",
+      "par-test298"
     ]
   }
 }

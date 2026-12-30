@@ -97,3 +97,7 @@ Time has value as a comparator. Preserve the two branch-specific laboratory cont
 ### [Cycle 297 · Shared recovery in time and between cells](../protection_activation_recovery/same297.md)
 
 Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support. Reference circuits and a different genotype. One matched comparison on one side in most connections.
+
+### [Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](../protection_activation_recovery/cortex298.md)
+
+Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity. Adult P47T and P17 neuronal deletion are separate models and technical repeat blocks are dependent.

@@ -1,0 +1,30 @@
+{
+  "id": "par-terminal298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 23,
+  "topics": [
+    "Syt2",
+    "Pvalb",
+    "Release"
+  ],
+  "related": [
+    "finding:par-converge298",
+    "finding:par-same297"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Terminal alternative",
+  "finding": "The first P47T cortical block contains 16 versus four Syt2 tag hits. P17 deletion cortex is low under vesicle controls, variable relative to Pvalb.",
+  "limits": "Rare tag and changing cell composition. The two data types measure different quantities.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425",
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

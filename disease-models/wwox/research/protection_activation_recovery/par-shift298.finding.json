@@ -1,0 +1,29 @@
+{
+  "id": "par-shift298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 21,
+  "topics": [
+    "Scn8a",
+    "Scn2a",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-side298",
+    "finding:par-path293"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Channel divergence",
+  "finding": "P17 cortical deletion estimates for sodium channel exon choice go in opposite directions.",
+  "limits": "Path sensitivity remains.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

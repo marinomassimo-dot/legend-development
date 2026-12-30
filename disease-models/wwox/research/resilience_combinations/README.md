@@ -1816,3 +1816,9 @@ Time has value as a comparator. Preserve the two branch-specific laboratory cont
 [Cycle 297 · Shared recovery in time and between cells](../protection_activation_recovery/same297.md) · [Paired review](2026-12-30.20.json)
 
 Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support.
+
+### Cycle 298 · 2026-12-30 06:01:52 UTC
+
+[Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](../protection_activation_recovery/cortex298.md) · [Paired review](2026-12-30.21.json)
+
+Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity.

@@ -453,3 +453,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](interval296.md) · Time has value as a comparator. Preserve the two branch-specific laboratory contrasts without inferring an energetic defect.
 
 [Cycle 297 · Shared recovery in time and between cells](same297.md) · Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support.
+
+[Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](cortex298.md) · Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity.

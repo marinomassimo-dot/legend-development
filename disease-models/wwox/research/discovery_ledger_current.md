@@ -7547,3 +7547,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Reference circuits and a different genotype. One matched comparison on one side in most connections.
 - [Cycle 297 · Shared recovery in time and between cells](protection_activation_recovery/same297.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-382 — Does an RNA fraction identify the same affected process across models?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 298 · RP-082.
+- **Causal statement:** A similar change of fractions could reflect different tissue contributions and distinct absolute changes.
+- **Falsifying experiment / counter:** Use the same regional labels and check the contributing sequence paths and absolute counts.
+- **Transfer limit to WWOX:** Adult P47T and P17 neuronal deletion are separate models and technical repeat blocks are dependent.
+- [Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](protection_activation_recovery/cortex298.md) · RP-082
+- **Not medical advice.**

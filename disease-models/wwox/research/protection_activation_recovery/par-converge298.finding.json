@@ -1,0 +1,29 @@
+{
+  "id": "par-converge298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 19,
+  "topics": [
+    "Nptn",
+    "Gabrg2",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-region298",
+    "finding:par-me195"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Coding paths",
+  "finding": "Estimated Nptn inclusion falls in four deletion contrasts. Gabrg2 contributions differ across alleles.",
+  "limits": "Composition, age and quantification remain unresolved. Reuses earlier cortical estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

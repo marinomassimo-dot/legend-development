@@ -1,0 +1,28 @@
+{
+  "id": "par-side298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 9,
+  "topics": [
+    "Scn2a",
+    "Scn8a",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-prim298",
+    "finding:par-path293"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "One-sided evidence",
+  "finding": "The neonatal tags for each sodium channel are seen on only one boundary.",
+  "limits": "No reliable switch direction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}
