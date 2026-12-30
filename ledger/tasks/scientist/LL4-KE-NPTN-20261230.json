@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Initial view. Improved performance in a different genetic disorder might challenge global suppression. Explore First 3.5 Experimental alternative. Time windows and controls could separate seizure effects from changes in state.",
+  "CURRENT_STATE": "First view. A residual ionic failure is a necessary entry criterion for a transporter explanation. Explore First 3.5 Experimental alternative. Restoration of timing can itself spare or increase the chloride load, altering the apparent value of a second probe.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -417,18 +417,48 @@
       "steps": [
         {
           "step": "Find joint EEG and performance support.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
         },
         {
           "step": "Assess comparator and sampling.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
         },
         {
           "step": "Does it establish chloride action in the disease model?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
         },
         {
           "step": "What decision about adding OV350 survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Take away all expression evidence.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Invert the apparent partner effect and test harm avoidance.",
+          "status": "TODO"
+        },
+        {
+          "step": "Define a useful response with a common denominator.",
+          "status": "TODO"
+        },
+        {
+          "step": "Check which discriminator can change selection.",
           "status": "TODO"
         },
         {
@@ -535,6 +565,14 @@
     "decision": "Joint state remains plausible but insensitive transfer controls prevent adjudication.",
     "gap": "PV nuclear readouts cannot establish receiver synaptic function.",
     "next": "Check a developmental pharmacology comparator directly.",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-30T17:15:31+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n13.md",
+    "decision": "Retain functional interest. Do not require phosphorylation as a proxy for response.",
+    "gap": "Conference and preprint abstracts, neuronal engagement and sampling unresolved.",
+    "next": "Synthesize causal sequence and prespecify stopping conditions for the add-on.",
     "release": "Local only"
   }
 }
