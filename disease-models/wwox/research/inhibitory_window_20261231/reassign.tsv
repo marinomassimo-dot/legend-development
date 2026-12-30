@@ -1,0 +1,17 @@
+label	set	relative_to_Cplx2	low	high
+S_KO_	coding	0.532745	0.414227	0.721315
+S_KO_	coding+alternate	0.796583	0.743231	0.901656
+S_KO_	coding+alternate+nested	0.933995	0.846913	1.04344
+S_KO_	all	0.933837	0.846966	1.043417
+N_KO_	coding	0.778099	0.66386	0.911996
+N_KO_	coding+alternate	0.873718	0.787194	0.969751
+N_KO_	coding+alternate+nested	0.960492	0.906518	1.017679
+N_KO_	all	0.961813	0.908216	1.018573
+KO_	coding	0.767317	0.671892	0.825839
+KO_	coding+alternate	0.838037	0.780598	0.888388
+KO_	coding+alternate+nested	0.85776	0.826287	0.894138
+KO_	all	0.85835	0.82732	0.894646
+CRTX_S_KO_	coding	1.208235	0.822594	1.505915
+CRTX_S_KO_	coding+alternate	1.405018	0.999627	1.699651
+CRTX_S_KO_	coding+alternate+nested	1.405018	0.999627	1.699651
+CRTX_S_KO_	all	1.404214	0.999115	1.698566

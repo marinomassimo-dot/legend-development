@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Local sequence, coding ends, orthogonal support and consequence.",
+  "CURRENT_STATE": "Audit 32 draws, early response, residual and probe baseline.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -255,6 +255,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
         }
       ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Is the genomic sequence compatible with internal priming?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Where is the coding stop?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Does an independent public resource support a cleavage site?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Does it alter the timing comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -315,6 +345,14 @@
     "decision": "Do not infer a retained intron from the assigned terminal fragment.",
     "gap": "The observed proximal endpoint could be technical.",
     "next": "Local sequence, coding ends, orthogonal support and consequence.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T23:24:15+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md",
+    "decision": "The molecular shortcut fails. Return to the time window.",
+    "gap": "A brain-wide polyA cluster cannot exclude a developmental end.",
+    "next": "Audit 32 draws, early response, residual and probe baseline.",
     "release": "Local only"
   }
 }
