@@ -20,6 +20,20 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.baseline("second", **(ref | change))
 
+    def test_same_group_label_can_hide_different_weighting(self):
+        # Same group and row IDs, but pooling gives the larger unit more weight.
+        units = ((0, 0, 0), (8,))
+        pooled = sum(map(sum, units)) / sum(map(len, units))
+        equal = sum(sum(u) / len(u) for u in units) / len(units)
+        self.assertEqual((pooled, equal), (2, 4))
+        ref = dict(axes=(("group", 1),), reference_axes=(("group", 1),),
+                   settings=("row", "unit", "group"), reference_settings=("row", "unit", "group"),
+                   observed=equal, expected=equal, atol=0)
+        checks.baseline("contrast", **ref)
+        for change in (dict(observed=pooled), dict(settings=("row", "group"))):
+            with self.assertRaises(ValueError):
+                checks.baseline("contrast", **(ref | change))
+
     def test_endpoint_preserves_multiplicity_and_flags_only_full_row_repeats(self):
         # Both columns have the same set of values but different counts.
         rows = [(1, 2), (1, 2), (2, 1)]
@@ -95,6 +109,23 @@ class Checks(unittest.TestCase):
         for keys in ([1, 1], [196]):
             with self.assertRaises(ValueError):
                 replay(keys, [])
+
+    def test_replay_inventory_stays_fixed_as_outputs_arrive(self):
+        outputs = {"a", "b"}
+        expected = frozenset(outputs)
+        outputs.add("later")
+        fresh = {"a"}
+
+        def replay():
+            return checks.coverage("files", expected, fresh, required=["cache"], available=["cache"])
+
+        self.assertEqual(replay()["status"], "partial")
+        fresh.add("b")
+        self.assertEqual(replay()["status"], "complete")
+        self.assertEqual(outputs - expected, {"later"})
+        fresh.update(outputs)
+        with self.assertRaises(ValueError):
+            replay()
 
     def test_preflight_before_git_add(self):
         with tempfile.TemporaryDirectory() as tmp:
