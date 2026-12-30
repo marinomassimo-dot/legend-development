@@ -1,6 +1,6 @@
 # Loop 4 feedback and reusable checks
 
-[Run and close](../../LEGEND_LOOP_4.md#harness-feedback-loop) · [PLAN](../../roles/plan.md#loop-4-improvement)
+[Run and close](../../LEGEND_LOOP_4.md#harness-feedback-loop) · [EVOLVI owner](../../roles/plan.md#evolvi)
 
 ## Use only the relevant check
 
@@ -32,9 +32,9 @@ Run `python3 framework/scripts/harness_feedback.py --pending`. Treat notes as ob
 
 Replay the failure or compare a concrete decision qualitatively. Record the locator and what improved. Recheck recurrence and remove costly or unhelpful steps. Run `--resolve ID --outcome applied --evidence "revision and check"` only after verification. Use `covered` with a verified existing remedy or `declined` with a reason. Keep blockers open with the next action. Receipt alone never closes work. At the twentieth window, compare a sample including silent runs with their reports, summarize coverage by lead, omissions, repeats, remedies and known cost once, then continue.
 
-## Evolvi
+## EVOLVI
 
-“Esegui Evolvi al termine dei Loop 4” assigns PLAN one review of the announced windows. Use the existing timer. From the bound PLAN chat record the operator's requested UTC check time, otherwise the stated end plus 30 minutes, rounded up to the next quarter hour. Group simultaneous leads. Verify the timer and the entry in `--list`. Preserve the original start, deadline and task IDs in the handoff when known.
+“Esegui EVOLVI al termine dei Loop 4” assigns PLAN one review of the announced windows. Use the existing timer. From the bound PLAN chat record the operator's requested UTC check time, otherwise the stated end plus 30 minutes, rounded up to the next quarter hour. Group simultaneous leads. Verify the timer and the entry in `--list`. Preserve the original start, deadline and task IDs in the handoff when known.
 
 ```bash
 python3 framework/scripts/harness_feedback.py --evolvi "${check_utc:?}" --leads strategy-lead lavoisier kepler
