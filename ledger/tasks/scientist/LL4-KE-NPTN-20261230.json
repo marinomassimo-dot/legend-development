@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Integration in progress. Scientific card revision 5dd2cd423 verified. Preserve trial support and matched comparator in the decision report.",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -51,7 +51,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_1": {
       "order": 1,
       "steps": [
@@ -477,23 +477,28 @@
       "steps": [
         {
           "step": "Audit source families and outcomes.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
         },
         {
           "step": "Check reproducibility of priority contrasts.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
         },
         {
           "step": "Check visibility and limitations on derived cards.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
         },
         {
           "step": "Preserve a falsifiable next decision and remaining gap.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md"
         }
       ]
     }
@@ -612,5 +617,33 @@
     "gap": "Not a clean factorial. No direct drug pair data.",
     "next": "Reproduce analyses and weigh what remains unknown.",
     "release": "Local only"
+  },
+  "VERIFICATION": {
+    "map_revision": "5dd2cd423",
+    "brief_revision": "8adb1fe58",
+    "source_cards": 18,
+    "briefs": 18,
+    "map_cards_found": 18,
+    "related_questions": 37,
+    "replay_extended": 62,
+    "replay_portable": 8,
+    "portable_checks": "20 duration margins, 32 pump ratios and kinetic model bounds",
+    "primary_inputs": "28 targeted readings across 26 PMIDs, separate abstract-level checks and public data reuse.",
+    "independent_review": "Three additional background perspectives including a method check. No certified blind adjudication. No decision to promote a compound or to fund research.",
+    "warnings": "16 nonblocking cross-reference warnings. See local scientific lint.",
+    "report": "disease-models/wwox/research/inhibitory_charge_20261230/README.md"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-30T17:43:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n15.md",
+    "decision": "Retain the conditional combination only if residual native chloride failure survives matched input and useful function improves over both singles and untreated. Withhold assignment to Np65, PMCA or KCC2.",
+    "gap": "No verified direct pair or matched native measurements in WWOX. Evidence limited by transfer and shared samples.",
+    "next": "Unassigned questions in n15.md. No standing activity.",
+    "release": "Local only"
+  },
+  "CLOSE": {
+    "at": "2026-12-30T17:43:14+00:00",
+    "scope": "Window closed. Fifteen cycles and sixty questions in three hours. Local retrospective public data review with 62 tables and 18 indexed findings.",
+    "handoff": "disease-models/wwox/research/inhibitory_charge_20261230/README.md"
   }
 }
