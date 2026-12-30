@@ -8,6 +8,11 @@ Nothing is invented: every cell is a verbatim cell of a package table or a catal
 never an acquired datum. `--no-link` rebuilds the rows without the package reader (ablation: what the generator held before)."""
 import csv, json, re, sys
 from pathlib import Path
+
+if __name__ == "__main__" and ("--help" in sys.argv[1:] or "-h" in sys.argv[1:]):
+    print("usage: conditional_proposals.py [--no-link]\n\n" + __doc__)
+    raise SystemExit(0)
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
 DR = HERE.parent
