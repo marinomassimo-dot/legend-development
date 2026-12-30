@@ -1858,3 +1858,5 @@ Prefer the direction of Nptn for validation, not a directional receptor interven
 [Cycle 304 · Which recovery is worth pursuing?](../protection_activation_recovery/last304.md) · [Paired review](2026-12-30.27.json)
 
 Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.
+
+[Kepler parallel review, 2026-12-30T06:59:56Z](../evoked_recovery_20261229/README.md#closing-comparison) · [Both research orders](../evoked_recovery_20261229/parallel_orders.tsv) · 84 comparisons on working revision `82f2459e0`. No additional movement. This preserves the numbered cycle sequence.

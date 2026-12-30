@@ -1,0 +1,31 @@
+{
+  "id": "evoked-regional",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k1.md",
+  "source_blob": "03df9d2b9e4e8202a9fb869501e4b69420402841",
+  "line": 17,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "CA1",
+    "CA3"
+  ],
+  "related": [
+    "finding:par-opposed",
+    "finding:evoked-pair"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Matched nuclear detection and abundance",
+  "finding": "Adora1 was lower in both CA1-like and CA3-like nuclei in conditional mouse hippocampus across 12 regional assignments. A mosaic guide screen gave the opposite sign.",
+  "limits": "One pooled P17 matrix per arm, external regional labels and no synapse-specific receptor measurement.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse74985-hipposeq",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

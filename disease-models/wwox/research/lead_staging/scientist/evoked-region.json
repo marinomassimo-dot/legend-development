@@ -1,0 +1,13 @@
+{
+ "kind": "BIO",
+ "title": "Slc38a2 signal could be larger in CA1-like excitatory profiles than in dentate-like profiles",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-20261229-232329. Reanalysis of GSE158684 with GSE74985 markers and independent challenge from the public mouse guide screen, evoked_recovery_20261229/k8.md.",
+ "causal_statement": "In the P17 conditional model, a regional difference in excitatory precursor handling could alter the response to glutamine even with conserved inhibitory terminal uptake. Nuclear Slc38a2 and extracellular D-serine provide separate predictions.",
+ "falsifier": "Drop regional priority if independent animals with verified deletion, regional identity and matched maturation do not reproduce the CA1 versus dentate interaction. Drop the transport explanation if protein localization and substrate flux are preserved at matched activity.",
+ "transfer_limit": "One pool per group, post hoc subfield labels and uncertain exposure. The independent mosaic has insufficient CA1 overlap and a state-dependent aggregate sign. RNA is not transport, vesicle content, excitation or inhibitory function.",
+ "links": [
+  "[Evidence, discordant model and decision](evoked_recovery_20261229/k8.md)"
+ ]
+}

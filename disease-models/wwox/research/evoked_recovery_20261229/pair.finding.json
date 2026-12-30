@@ -1,0 +1,29 @@
+{
+  "id": "evoked-pair",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k2.md",
+  "source_blob": "1055abb607bd459d4a51957052dcb85cd5ce45b7",
+  "line": 9,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A10",
+    "SLC4A8",
+    "PVALB"
+  ],
+  "related": [
+    "finding:evoked-regional",
+    "finding:evoked-charge"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Matched mosaic RNA per mouse, ratio of group means",
+  "finding": "In cortical profiles from the same 45 mice the relative Slc4a10 to Slc4a8 guide-associated fold was 1.039 in glutamatergic and 0.876 in PV profiles.",
+  "limits": "Not exclusive to Wwox, not verified loss in each cell. Hippocampal GABA support inadequate. No protein or flux readout.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

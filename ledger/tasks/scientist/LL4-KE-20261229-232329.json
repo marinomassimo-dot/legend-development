@@ -1,0 +1,581 @@
+{
+  "TASK_ID": "LL4-KE-20261229-232329",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "OBJECTIVE": "LEGEND Loop 4. Which process constrains useful evoked recovery in WWOX loss, and which pharmacological comparison can distinguish it?",
+  "SCOPE": "Kepler parallel follow-up to 273. Public disease-level evidence. Lavoisier and Galeno methods in fresh contexts. No resumption of other programmes or publication.",
+  "START_UTC": "2026-12-29T23:23:29Z",
+  "DEADLINE_UTC": "2026-12-30T07:23:29Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle, challenge prior explanation, update scientific graph, portfolio, decision registers and review ranks. End-window self-assessment for operator and plan.",
+  "DEPENDENCIES": [
+    "Public sources",
+    "93f5de138 handoff",
+    "837f600c1 shared base"
+  ],
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Primary checks",
+    "Independent reappraisal",
+    "Compound contrasts",
+    "Verification and closure"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
+  "CURRENT_STATE": "K1 through K8 complete. Local consolidation only. No standing authorization, public release, or restart.",
+  "INTERNAL_EDGES": [
+    "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
+  ],
+  "HANDOFFS": {
+    "K1-L": {
+      "method": "Lavoisier independent method delegate",
+      "request": "Identify first measurable failure of recruitment, release or postsynaptic inhibition. Recheck denominator and comparable work.",
+      "status": "received",
+      "revision": "837f600c1",
+      "reader": "k1_lavoisier",
+      "evidence": "PMCID PMC8609180 Table 1 and Fig 4, AES 2026 1.019",
+      "impact": "Separate recruitment and spike transfer. Preserve native chloride and the event denominator."
+    },
+    "K1-G": {
+      "method": "Galeno v2.0 background",
+      "request": "Exposure and feasibility of energy substrate comparisons and levetiracetam as a transporter probe.",
+      "status": "received",
+      "revision": "837f600c1",
+      "reader": "k1_galeno",
+      "evidence": "PMIDs 42421547 18165320 17997838 with K1-G locators",
+      "impact": "Plasma creatine is not joint pyruvate exposure. Separate SV2A from a putative bicarbonate transport effect."
+    },
+    "K3-F": {
+      "method": "Empty context. Direction proposal from a neutral packet of public observations only.",
+      "request": "Which new two-hour investment would clarify useful evoked recovery across the four questions?",
+      "revision": "86a8135c6",
+      "reader": "k3_fresh",
+      "status": "received",
+      "at_dispatched": "2026-12-30T00:54:03Z",
+      "evidence": "Independent reasoning only, public K1-K3 aggregate packet. No new observations.",
+      "impact": "Audit availability of direct paired WWOX recruitment and inhibition, then split late failures from charge on successful events. If no paired recordings retain the gap. If transfer is preserved redirect to spike recruitment.",
+      "at_received": "2026-12-30T00:54:30Z"
+    },
+    "K4-L": {
+      "method": "Independent Lavoisier method reader. Fresh context, medium. Public material only.",
+      "revision": "61e6a109e",
+      "request": "Compare excitatory and inhibitory localization and functional sign for SLC4A8 versus SLC4A10. Seek a dissociation that changes which cell class to test.",
+      "status": "received",
+      "reader": "k4_lavoisier",
+      "at_dispatched": "2026-12-30T02:25:31Z",
+      "evidence": "PMID 21593314 Figs 2 4 5 6 and 37459438 Figs 4C and 5, K4-L independent focused checks.",
+      "impact": "Contrast excitatory and inhibitory terminals. Separate a failing early response from late endurance. Check comparable stimulus before interpreting ratios to volley.",
+      "at_received": "2026-12-30T02:28:10Z"
+    },
+    "K4-G": {
+      "method": "Independent Galeno v2.0 background, medium, explicit fresh-context method brief.",
+      "revision": "61e6a109e",
+      "request": "Can a pharmacological comparison discriminate excitatory SLC4A8 from inhibitory SLC4A10 effects without confounding useful function?",
+      "status": "received",
+      "reader": "k4_galeno",
+      "at_dispatched": "2026-12-30T02:28:21Z",
+      "evidence": "Galeno 2.0. PMID 42967927 Figure 5 and 21593314 Fig 5F targeted, 11133997 and 26027796 abstracts.",
+      "impact": "DIDS engages SLC4A10 but SLC4A8 is sensitive. S0859 interferes with fuel carriers. Require matched human probe controls before assigning a terminal mechanism.",
+      "at_received": "2026-12-30T02:31:11Z"
+    },
+    "K4-Q": {
+      "status": "received",
+      "method": "Independent mathematical check, own attribution, no peer identity. Empty context high effort. Prior estimate archived privately.",
+      "request": "Bound possible retention under a common amplitude multiplier with arbitrary censoring. Separate event summaries and recording-level reporting.",
+      "reader": "k4_check",
+      "revision": "61e6a109e",
+      "at_dispatched": "2026-12-30T02:34:50Z",
+      "evidence": "Independent algebra only. The reader derived a maximum retention near 0.681 and minimum required SD near 34.94 pA, without receiving a prior answer.",
+      "impact": "Agreement conditional on units. Retain the bound as a model check only. Do not assign a change in production.",
+      "at_received": "2026-12-30T02:35:38Z"
+    },
+    "K5-F": {
+      "method": "Independent strategic reader, empty context, packet only",
+      "revision": "da65e06bb",
+      "request": "Where invest next two hours given mixed neuronal, reference and activity findings?",
+      "status": "received",
+      "reader": "k5_fresh",
+      "at_dispatched": "2026-12-30T02:50:34Z",
+      "evidence": "Independent empty-context packet reader prioritized repeated inhibition with measured pH recovery. An improvement in pH alone does not resolve recruitment and native chloride.",
+      "impact": "Start from direct public paired physiology, challenge RNA denominators concurrently. Defer specific transporter attribution.",
+      "at_received": "2026-12-30T02:51:14Z"
+    },
+    "K6-G": {
+      "method": "Independent Galeno v2.0 background, empty context. Public only.",
+      "revision": "d4cc8e126",
+      "request": "Is a late volley effect of acetazolamide informative about attainable selective exposure in axons, and is a better control available?",
+      "status": "received",
+      "reader": "k6_galeno",
+      "at_dispatched": "2026-12-30T03:10:50Z",
+      "evidence": "PMID 37748571 Fig 1, PMID 17267572 extracellular probe and PMID 12049802 abstract. Deeper terminal depression and inconsistent denominators.",
+      "impact": "Compare recovery conditional on preceding loss. Check the extracellular action separately.",
+      "at_received": "2026-12-30T03:17:02Z"
+    },
+    "K6-L": {
+      "method": "Independent Lavoisier method reader with empty context. Single public paper.",
+      "revision": "d4cc8e126",
+      "request": "Does the CA1 fiber volley comparison resolve a change in recovery kinetics independently of the preceding loss?",
+      "status": "received",
+      "reader": "k6_lavoisier",
+      "at_dispatched": "2026-12-30T03:17:02Z",
+      "evidence": "PMID 37748571 Fig 1d–f. Independent quantitative reader sees opposite rankings of absolute and fractional rebound. Discloses prior receipt counts. Time-shifted comparison warrants follow-up.",
+      "impact": "Rate unresolved. Check individual matched paths and preserve absolute and conditional outcomes. Count as attributed sensitivity only.",
+      "at_received": "2026-12-30T03:19:57Z"
+    },
+    "K7-F": {
+      "method": "Independent strategic reader, fresh context, packet only",
+      "revision": "db72647b4",
+      "request": "Choose next investment from four strands with opposing transporter shifts, model sensitivity and stimulation timing.",
+      "status": "received",
+      "reader": "k7_fresh",
+      "at_dispatched": "2026-12-30T04:46:31Z",
+      "evidence": "Independent packet reader prioritizes pH-sensitive inhibition in repeated activity. Class contrast common despite uncommon joint shift.",
+      "impact": "Check uptake and synaptic charge independently. Route arrival failure to interval channels, energetic impairment to single fuels. Identify missing joint endpoints.",
+      "at_received": "2026-12-30T04:46:59Z"
+    },
+    "K7-G": {
+      "method": "Independent Galeno v2 method and optional Explore First. Codex default model, high review effort requested.",
+      "revision": "db72647b4",
+      "request": "Which intervention or discriminator, if any, follows from transporter divergence and changes with exposure, loading, substrate, developmental stage or compartment?",
+      "status": "received",
+      "reader": "k7_access",
+      "at_dispatched": "2026-12-30T05:33:49Z",
+      "evidence": "K7, Galeno 2.0 and Explore First 3.5. PMC2910168 Figs 2,3,6 and PMC5094305 Fig 2. Developmental dependence and limited interstitial delivery.",
+      "impact": "Contrast recovery-only and continuous local access while testing acute loss. Reject transfer from peripheral exposure.",
+      "at_received": "2026-12-30T05:43:44Z"
+    },
+    "K7-L": {
+      "method": "Independent Lavoisier-style statistical critique. Codex default, high review effort requested.",
+      "revision": "db72647b4",
+      "request": "Does a Slc38a2 decrease in putative inhibitory cells warrant transport or maturity interpretation? Identify any major calculation or ascertainment risk in the matched analysis.",
+      "status": "received",
+      "reader": "k7_identity",
+      "at_dispatched": "2026-12-30T05:50:12Z",
+      "evidence": "K7-L, packet-only Lavoisier method reader. Camk2a and Dlx must co-occur in at least 19 dual-Gad-only nuclei.",
+      "impact": "Measure actual overlap and minimum common support, no localization by the broad gate or the small contrary exclusion.",
+      "at_received": "2026-12-30T05:51:12Z"
+    },
+    "K8-F": {
+      "method": "Fresh perspective, empty context, packet only, default Codex model, high review effort requested. Choice separately recorded before dispatch.",
+      "revision": "f768508ce",
+      "request": "Choose a decisive next contrast for repeated useful inhibition after observing subfield discordance and multiple signs of precursor effects.",
+      "status": "received",
+      "reader": "k8_fresh",
+      "at_dispatched": "2026-12-30T06:31:57Z",
+      "evidence": "Packet only. Focus CA1 alone in the second study using all possible animals, mouse omissions and verified Wwox RNA direction before requiring DG. Do not equate mosaic and developmental deletion.",
+      "impact": "Add within-mouse checks and maturity proxy if informative. Keep common CA1–DG restrictions separate from CA1 eligibility.",
+      "at_received": "2026-12-30T06:32:44Z"
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Does a delayed weak response in Wwox tissue track intracellular bicarbonate, CO2 or pH once potassium and glial pH have normalized?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
+        },
+        {
+          "step": "Which cell fails first during this interval, an inhibitory neuron at recruitment, its terminal at release or the target at native chloride?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
+        },
+        {
+          "step": "Does varying the time between identical weak inputs expose a Kv7 or HCN signature at comparable membrane voltage and energy state?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
+        },
+        {
+          "step": "Does creatine with pyruvate improve both first access and repeated inhibition beyond either constituent once lactate, local buffering and substrate utilization are accounted for?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
+        },
+        {
+          "step": "Reconcile and verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Does a paired cortical cell-class comparison recapitulate the effect seen in the hippocampus?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Which part of the transporter ratio drives it, and how common is the pattern across unrelated guide assignments?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Can one acidic compartment improve release while worsening the postsynaptic response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Is levetiracetam an informative bicarbonate probe in the relevant compartment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Does the cortical separation survive a background comparison using identical animal support for each assignment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        },
+        {
+          "step": "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        },
+        {
+          "step": "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        },
+        {
+          "step": "Which delivery or timing constraint separates a useful energy probe from generic suppression?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does a different transcript assignment algorithm and read length preserve the transporter and channel contrasts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        },
+        {
+          "step": "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        },
+        {
+          "step": "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        },
+        {
+          "step": "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Does the disagreement at ADORA1 reflect position in the transcript or mainly sparse junction coverage, and does it affect SLC16A7?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        },
+        {
+          "step": "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        },
+        {
+          "step": "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        },
+        {
+          "step": "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Is preserved terminal pH necessary for repeated inhibitory output in any public matched physiology comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        },
+        {
+          "step": "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        },
+        {
+          "step": "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        },
+        {
+          "step": "Which functional effect would redirect the comparison of buffers, currents and fuel support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Does increased long-end SLC4A8 RNA survive explicit competition with the short transcript and intronic RNA?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        },
+        {
+          "step": "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        },
+        {
+          "step": "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        },
+        {
+          "step": "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "How much does allowing a genomic competitor change the estimated terminal RNA where measured, and what is unresolved?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
+        },
+        {
+          "step": "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
+        },
+        {
+          "step": "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
+        },
+        {
+          "step": "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md"
+        }
+      ]
+    }
+  },
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-29T23:44:19Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k1.md",
+    "findings": [
+      "Lower Adora1 survives alternative CA1 and CA3 marker choices.",
+      "Interneuron threshold-to-peak amplitude and recruitment can diverge.",
+      "Slc4a8 challenge increases paired facilitation despite lower population spikes.",
+      "Plasma creatine does not establish simultaneous brain pyruvate exposure."
+    ],
+    "change": "Separate evoked recruitment and terminal transfer.",
+    "limits": "Single pooled mouse matrix per condition. No verified WWOX functional rescue.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does a paired cortical cell-class comparison recapitulate the effect seen in the hippocampus?",
+      "Which part of the transporter ratio drives it, and how common is the pattern across unrelated guide assignments?",
+      "Can one acidic compartment improve release while worsening the postsynaptic response?",
+      "Is levetiracetam an informative bicarbonate probe in the relevant compartment?"
+    ]
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-29T23:44:19Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k2.md",
+    "findings": [
+      "Paired cortical Slc4a10/Slc4a8 contrast 1.186 in 45 mice.",
+      "157/1935 other assignments separate at least as far with common depth cuts.",
+      "Conditional sample product below 78% of WT despite partial frequency gain.",
+      "Levetiracetam is not a selective test of neuronal bicarbonate transport."
+    ],
+    "change": "Prioritize per-cell charge and native output over miniature frequency alone.",
+    "limits": "No hippocampal PV transfer. Separate models and no proof of terminal pH recovery.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does the cortical separation survive a background comparison using identical animal support for each assignment?",
+      "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
+      "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
+      "Which delivery or timing constraint separates a useful energy probe from generic suppression?"
+    ]
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T02:25:03Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md",
+    "findings": [
+      "253/1874 paired assignments as far",
+      "Both individual PV terms cross one across double omissions",
+      "0.445 on human coding-compatible junctions relative to 0.408 in published counts",
+      "Tenfold blocker mismatch across functional and biochemical tests"
+    ],
+    "change": "Inspect the larger SLC4A8 term and preserve an arrival versus transfer distinction.",
+    "limits": "Single organoid background. Matched terminal physiology absent from retrieved reports.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does a different transcript assignment algorithm and read length preserve the transporter and channel contrasts?",
+      "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
+      "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
+      "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?"
+    ]
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T02:41:47Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md",
+    "findings": [
+      "Cropping barely alters 0.431",
+      "19/26 feasible to 0/26 on adding synaptic constraints, sensitive to tolerance",
+      "Conditional 0.681 bound does not identify event production",
+      "S0859 can suppress fuel transport, DIDS hits both candidates"
+    ],
+    "change": "Test a richer mixture and measure terminal transfer.",
+    "limits": "Reference uncertainty and current denominators remain open.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does the disagreement at ADORA1 reflect position in the transcript or mainly sparse junction coverage, and does it affect SLC16A7?",
+      "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
+      "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
+      "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?"
+    ]
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T02:52:27Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md",
+    "findings": [
+      "Coding and tail support a fall in the ADORA1 to ADK ratio",
+      "Mixture misfit conditional on GAD1 and SLC4A8",
+      "Even seven of twelve WT splits with single-state control pair lack strict fit",
+      "Use local pH calibration and separate scission from reacidification"
+    ],
+    "change": "Test absolute repeated inhibition with measured acid recovery.",
+    "limits": "Unknown local physiology and mixture uncertainty.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Is preserved terminal pH necessary for repeated inhibitory output in any public matched physiology comparison?",
+      "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
+      "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
+      "Which functional effect would redirect the comparison of buffers, currents and fuel support?"
+    ]
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T04:14:07Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k6.md",
+    "findings": [
+      "No evidence that a common pH target is necessary",
+      "Absolute and fractional rebound disagree and common rates can reproduce early means",
+      "GAD1 and GAD2 yield different fit counts. Long coding terminus rises",
+      "System A interference has markedly different effects by stimulation pattern"
+    ],
+    "change": "Compare matched recruitment, transmitter supply and RNA termini.",
+    "limits": "No direct WWOX activity rescue or identifiable short isoform.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does increased long-end SLC4A8 RNA survive explicit competition with the short transcript and intronic RNA?",
+      "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
+      "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
+      "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?"
+    ]
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T06:10:47Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md",
+    "findings": [
+      "Explicit short transcript leaves long RNA at 1.633. Genomic competition pending K8",
+      "Transporter directions depend on scale and cellular identity. No clear excess co-occurrence",
+      "Nine markers need a baseline below the initial five percent floor",
+      "Acute substrate effects and later transmitter supply can diverge"
+    ],
+    "change": "Check excitatory cost and delivery timing.",
+    "limits": "Weak overlap on cellular identity. Further reference sensitivity pending.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "How much does allowing a genomic competitor change the estimated terminal RNA where measured, and what is unresolved?",
+      "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
+      "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
+      "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?"
+    ]
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T06:59:56Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k8.md",
+    "findings": [
+      "Carrier-read selection reproduces long SLC4A8 within 0.35% but inflates SLC4A10 by 1.72 to 2.35 times. Reject the joint filtered comparison.",
+      "CA1-like Slc38a2 decrease in P17 without regional replication. Aggregate guide sign depends on support",
+      "Greater vesicle density could mask less GABA per vesicle. Glutamine can augment NMDA transmission",
+      "Require native inhibition and output per attempt before assigning benefit"
+    ],
+    "change": "Compare transmission and inhibition after comparable prior work.",
+    "limits": "One P17 pool each. No direct WWOX substrate response.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does the CA1 versus dentate Slc38a2 difference recur per animal at matched state with independently verified loss and regional identity?",
+      "Do local glutamine uptake and extracellular D-serine change in opposite ways during the same recovery interval?",
+      "Does terminal GABA per successful arrival recover before, with or after the recovery of native inhibition and weak-input discrimination?",
+      "Is a deficit still present at matched prior work and pH that creatine plus pyruvate resolves beyond each constituent, without stronger recurrent excitation?"
+    ]
+  },
+  "CLOSE": {
+    "scientific_review_utc": "2026-12-30T07:15:14Z",
+    "decision": "Assess preserved weak-input recruitment and effective late inhibition under matched work. Regional RNA is exploratory. No additional reorder.",
+    "control": "All twelve restricted runs matched to the full input settings. Reject joint filtered inference. Only one full genomic-competitor library completed.",
+    "index": "disease-models/wwox/research/evoked_recovery_20261229/README.md",
+    "next_four": "disease-models/wwox/research/evoked_recovery_20261229/k8.md#next-four",
+    "ranking": "disease-models/wwox/research/evoked_recovery_20261229/parallel_orders.tsv",
+    "release": "Local. Two proposals referred for review. No clinical or publication authority. Operator report and feedback recorded separately at end of window."
+  }
+}

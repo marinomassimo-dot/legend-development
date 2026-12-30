@@ -1,0 +1,32 @@
+{
+  "id": "evoked-exons",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k5.md",
+  "source_blob": "1fa557f7a65c6f34d46f7c89a30824b2dbba55c2",
+  "line": 5,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "ADK",
+    "SLC4A8",
+    "SLC4A10",
+    "SLC16A7",
+    "MPC1"
+  ],
+  "related": [
+    "finding:evoked-regional",
+    "finding:evoked-junction"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "KO/control ratio of within-library RNA ratios in human organoids",
+  "finding": "Within coding sequence and downstream regions, SLC4A10 relative to SLC4A8 gives 0.425 and 0.453, ADORA1 relative to ADK gives 0.783 and 0.718.",
+  "limits": "Same two reference and four KO libraries. Incomplete competition, overlapping assignments and sparse SLC16A7 coding coverage.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

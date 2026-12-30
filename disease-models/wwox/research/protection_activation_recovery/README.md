@@ -467,3 +467,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 303 · The animal labels that change the conclusion](robust303.md) · Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts.
 
 [Cycle 304 · Which recovery is worth pursuing?](last304.md) · Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.
+
+[Kepler parallel series from cycle 273](../evoked_recovery_20261229/README.md) · Distinguish restored event supply from effective inhibition. The separate K numbers preserve the ordered series above.

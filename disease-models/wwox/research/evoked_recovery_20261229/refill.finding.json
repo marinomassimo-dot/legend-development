@@ -1,0 +1,29 @@
+{
+  "id": "evoked-refill",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "k6.md",
+  "source_blob": "65bab9bdca1632741f4646b3dac8413a0e3d2749",
+  "line": 46,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "glutamine",
+    "pyruvate"
+  ],
+  "related": [
+    "finding:evoked-mixed-recovery",
+    "finding:evoked-charge"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Transferred rat CA1 evidence",
+  "finding": "System A blockade reduced inhibitory charge by 52% versus 16% on replaying two patterns in the same six cells. Compare demands at matched arrivals.",
+  "limits": "Burst history and workload co-vary. No WWOX model or direct test of fuel support.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-16914680"
+  ],
+  "show_limits": true
+}

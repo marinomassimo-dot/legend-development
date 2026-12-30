@@ -1,0 +1,13 @@
+{
+ "kind": "MECH",
+ "title": "Recovery of event number before recovery of effective inhibitory output",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-20261229-232329. Conditional sample bounds from PMID 37459438 Supplementary Table 4 and opposing transporter signals in evoked_recovery_20261229/k2.md.",
+ "causal_statement": "In WWOX loss, an intervention that restores terminal event supply could still leave a shorter effective inhibitory response. Recovery of release and recovery of native inhibition could therefore separate after comparable input.",
+ "falsifier": "At comparable weak recruitment and confirmed terminal arrivals, reject the proposed downstream limitation if recovered event supply is accompanied by normal integrated inhibition and late suppression at native chloride. If only axonal arrival fails, test propagation first.",
+ "transfer_limit": "The bound concerns miniature currents in a different gene deletion under a recording chloride load. The mouse RNA contrasts do not measure transport, synaptic charge, event supply or native inhibition. A competitor is failure to recruit inhibitory cells before any terminal impairment.",
+ "links": [
+  "[Evidence, calculation and alternatives](evoked_recovery_20261229/k2.md)"
+ ]
+}

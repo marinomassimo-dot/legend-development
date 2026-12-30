@@ -1,0 +1,33 @@
+{
+  "id": "evoked-confound",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "k4.md",
+  "source_blob": "e48e836e7de4332f3eb47182d32a556fb7bc8ef0",
+  "line": 31,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A10",
+    "SLC4A8",
+    "SLC16A7",
+    "DIDS",
+    "S0859"
+  ],
+  "related": [
+    "finding:evoked-probe",
+    "finding:evoked-junction"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Human transporter controls and competing metabolic effects",
+  "finding": "DIDS-sensitive transport in both systems and S0859 inhibition of monocarboxylate transport weaken attribution to a specific bicarbonate carrier.",
+  "limits": "Different assays. No matched selectivity or WWOX functional rescue.",
+  "attribution": "LEGEND Kepler with independent Galeno method reader K4-G",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-42967927",
+    "pmid-11133997",
+    "pmid-26027796"
+  ],
+  "show_limits": true
+}
