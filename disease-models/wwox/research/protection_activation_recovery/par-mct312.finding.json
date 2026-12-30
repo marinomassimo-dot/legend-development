@@ -1,0 +1,30 @@
+{
+  "id": "par-mct312",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "parallel312.md",
+  "line": 34,
+  "topics": [
+    "BSG",
+    "MCT2",
+    "NPTN",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-transfer312",
+    "finding:par-partners311"
+  ],
+  "context": "WWOX · cycle 312 · public research",
+  "endpoint": "Transport challenge",
+  "finding": "Added Np55 failed to improve lactate uptake in oocytes expressing MCT2, despite functional effects of neuroplastin and basigin depletion.",
+  "limits": "Neither neuronal uptake nor control of transport at physiological expression resolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.35",
+  "evidence_sets": [
+    "pmid-24260123"
+  ],
+  "show_limits": true,
+  "source_blob": "d680c7921093d78e00113cf6b037858de7fb2b09",
+  "portfolio": "RP-082",
+  "pmid": "24260123"
+}

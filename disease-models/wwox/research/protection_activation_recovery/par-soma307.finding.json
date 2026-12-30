@@ -1,0 +1,29 @@
+{
+  "id": "par-soma307",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window307.md",
+  "line": 15,
+  "topics": [
+    "AZD7325",
+    "Gabra2",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-aligned306",
+    "finding:par-phasic307"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Perisomatic comparator",
+  "finding": "Perisomatic evoked decay increased from 20.2 to 25.4 ms under AZD7325, with similar distal means. Strain changed the response in a separate mutant comparison.",
+  "limits": "Mouse hippocampus, no proof of spatial interaction in that contrast, cortical transfer or PV selectivity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-31045243"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "31045243"
+}

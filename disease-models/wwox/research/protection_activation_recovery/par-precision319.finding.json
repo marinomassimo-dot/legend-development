@@ -1,0 +1,28 @@
+{
+  "id": "par-precision319",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 5,
+  "topics": [
+    "Axon",
+    "Timing",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-transfer319"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Precision limit",
+  "finding": "All individual ratios separated at reported precision, but a five microsecond perturbation per timestamp allows overlap in six cross-panel comparisons.",
+  "limits": "Forty-two comparisons from thirteen records. Sensitivity bound, no measurement error estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "32382046"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-mixture314",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ambiguity314.md",
+  "line": 20,
+  "topics": [
+    "Cerebellum",
+    "P47T",
+    "NPTN",
+    "BSG"
+  ],
+  "related": [
+    "finding:par-panel313",
+    "finding:par-transfer312"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Composition challenge",
+  "finding": "In a seven-class screen the first 14 markers require a discrepancy factor of 1.109 in cerebellum, unchanged upon adding both targets.",
+  "limits": "Cortical reference, flexible mixtures and refitting. Not out-of-sample validation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "gse52564",
+    "gse215425",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082"
+}

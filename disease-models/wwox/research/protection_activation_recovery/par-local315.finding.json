@@ -1,0 +1,30 @@
+{
+  "id": "par-local315",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "delayed315.md",
+  "line": 32,
+  "topics": [
+    "GABA",
+    "EAAT3",
+    "EAAT2",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-rest314",
+    "finding:par-bypass313"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Spatial control",
+  "finding": "Increased evoked quantal amplitude in dendritic CA1 under glial uptake inhibition depended on additional transporter activity. A tracer did not label perisomatic GABA varicosities.",
+  "limits": "Pharmacology and anatomy provide different endpoints. No perisomatic functional exclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "pmid-19338018"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082",
+  "pmid": "19338018"
+}

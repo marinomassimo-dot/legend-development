@@ -1,0 +1,30 @@
+{
+  "id": "par-supply319",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 15,
+  "topics": [
+    "SLC38A1",
+    "Glutamine",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-boundary319",
+    "finding:par-regulation318",
+    "finding:par-paired316"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Glutamine route",
+  "finding": "Slc38a1 loss reduced newly labelled GABA. Glutamine increased perisomatic staining in depolarized control slices with no equivalent gain established in knockout.",
+  "limits": "Strong sustained depolarization, fields nested in experiments, no second response recorded.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-32668809"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "32668809"
+}

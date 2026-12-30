@@ -1,0 +1,28 @@
+{
+  "id": "par-boundary319",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "lags319.md",
+  "line": 13,
+  "topics": [
+    "GAT1",
+    "VMAT2",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-feedback319"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Transfer boundary",
+  "finding": "Nigral dopamine terminals depend on GABA uptake and a noncanonical vesicular route.",
+  "limits": "Abstract only. Cannot import the obligate dependence into GAD-containing terminals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-35443174"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "35443174"
+}

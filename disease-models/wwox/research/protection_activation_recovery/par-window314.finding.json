@@ -1,0 +1,30 @@
+{
+  "id": "par-window314",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "ambiguity314.md",
+  "line": 9,
+  "topics": [
+    "NPTN",
+    "BSG",
+    "Cortex",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-support314",
+    "finding:par-coding313"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Adversarial sensitivity",
+  "finding": "The cortical contrast needs about 1.21 percent change in ideal within-gene window distributions to include unity, versus about 0.05 percent in hippocampus.",
+  "limits": "Adversarial model bounds with fixed gene read mass. No measured assignment error or probability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082"
+}

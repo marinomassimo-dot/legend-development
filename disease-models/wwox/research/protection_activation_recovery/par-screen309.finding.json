@@ -1,0 +1,29 @@
+{
+  "id": "par-screen309",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "target309.md",
+  "line": 19,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "Pvalb",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-prox309",
+    "finding:par-transfer308"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Cortical challenge",
+  "finding": "Pvalb Gabrd relative to Gabrg2 is 1.035 or 1.039 in the cortical Wwox guide contrast. The excitatory ratio is near unity.",
+  "limits": "Wwox RNA itself is near unity in the latter contrast. Mosaic postnatal guide labels do not establish protein loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082"
+}

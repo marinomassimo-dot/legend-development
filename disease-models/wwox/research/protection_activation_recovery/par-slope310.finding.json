@@ -1,0 +1,30 @@
+{
+  "id": "par-slope310",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "recruit310.md",
+  "line": 19,
+  "topics": [
+    "GABA-A",
+    "Shunting",
+    "Fluctuations"
+  ],
+  "related": [
+    "finding:par-window310",
+    "finding:par-regular310"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Simple countermodel",
+  "finding": "Input correlation time can reverse the initial direction of a passive voltage threshold occupancy change.",
+  "limits": "Passive stationary model fails to reproduce excitation for another relevant reversal. No spiking rates inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "pmid-21730957",
+    "pmid-24344272"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082",
+  "pmid": "21730957"
+}

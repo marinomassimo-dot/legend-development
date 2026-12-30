@@ -1,0 +1,29 @@
+{
+  "id": "par-rival318",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history318.md",
+  "line": 9,
+  "topics": [
+    "Lamotrigine",
+    "Interneurons",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-drugs318",
+    "finding:par-versus317"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Practical rival",
+  "finding": "Compound inhibition was 51.6 percent of control. First unitary amplitude was 128 percent with high uncertainty in six directly driven rat pairs.",
+  "limits": "Different experiments with high internal chloride. Cannot conclude preserved transmission or selective HCN engagement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "pmid-27455251"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082",
+  "pmid": "27455251"
+}

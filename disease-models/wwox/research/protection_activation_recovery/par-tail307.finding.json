@@ -1,0 +1,30 @@
+{
+  "id": "par-tail307",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window307.md",
+  "line": 21,
+  "topics": [
+    "GABA-A",
+    "Timing",
+    "Chloride"
+  ],
+  "related": [
+    "finding:par-kinetic306",
+    "finding:par-phasic307",
+    "finding:par-soma307"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Timing control",
+  "finding": "An equal-area response can leave less area after one reference decay constant. A fraction plus absolute late integral tests a different property from peak.",
+  "limits": "Monoexponential illustration. Physiological summation and asynchronous release remain alternatives.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-24554721"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}

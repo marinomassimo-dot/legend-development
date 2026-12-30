@@ -1,0 +1,29 @@
+{
+  "id": "par-physical308",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange308.md",
+  "line": 7,
+  "topics": [
+    "KCC2",
+    "Chloride",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-ov305",
+    "finding:par-clock305"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Physical control",
+  "finding": "Raising external potassium increased inferred intracellular chloride in a low pipette chloride example.",
+  "limits": "Imposed potassium step in mature rat neocortex, not a WWOX transport or drug experiment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "pmid-11050128"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082",
+  "pmid": "11050128"
+}

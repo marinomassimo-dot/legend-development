@@ -1,0 +1,35 @@
+{
+  "id": "par-partners307",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window307.md",
+  "line": 31,
+  "topics": [
+    "OV350",
+    "Ganaxolone",
+    "AZD7325",
+    "GABA-A",
+    "Chloride"
+  ],
+  "related": [
+    "finding:par-exposure307",
+    "finding:par-tail307",
+    "finding:par-ov305",
+    "finding:par-fork306"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Partner test",
+  "finding": "Lengthening a pathologically short current might reveal a second chloride limitation. Compare each modulator with vehicle before testing an additional component.",
+  "limits": "Requires functional receptors, measured decay defect and demonstrated incremental benefit. No WWOX coexposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-31045243",
+    "pmid-27743930",
+    "pmid-38672476"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "31045243"
+}

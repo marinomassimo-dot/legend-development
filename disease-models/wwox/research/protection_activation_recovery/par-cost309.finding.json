@@ -1,0 +1,31 @@
+{
+  "id": "par-cost309",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target309.md",
+  "line": 32,
+  "topics": [
+    "KCC2",
+    "Chloride",
+    "Potassium",
+    "pH"
+  ],
+  "related": [
+    "finding:par-flux309",
+    "finding:par-exchange308"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Finite reservoir",
+  "finding": "A finite-reservoir model admits better late chloride recovery with greater late external potassium. A small pH difference can mask reversal.",
+  "limits": "Conserved chloride, idealized sink, sensitivity analysis only. No fitted drug parameter.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "pmid-20211979",
+    "pmid-37537840"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082",
+  "pmid": "20211979"
+}

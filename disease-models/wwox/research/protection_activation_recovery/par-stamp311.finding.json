@@ -1,0 +1,27 @@
+{
+  "id": "par-stamp311",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "precision311.md",
+  "line": 7,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-missing310"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Source audit",
+  "finding": "Only four of 24 single short-gap responses lacking slope times had a peak time and none an onset time.",
+  "limits": "Published source rates unavailable for these records. Single-spike count remains distinct from timing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082"
+}

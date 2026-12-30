@@ -1,0 +1,28 @@
+{
+  "id": "par-before306",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "sharing306.md",
+  "line": 35,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-test304"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Prevention control",
+  "finding": "Joint pretreatment prevented reported behavioral and redox shifts after a tryptophan challenge.",
+  "limits": "No single-agent arms or inhibitory terminal refill measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-22081291"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "22081291"
+}

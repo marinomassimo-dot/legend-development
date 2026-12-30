@@ -1,0 +1,30 @@
+{
+  "id": "par-after315",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "delayed315.md",
+  "line": 34,
+  "topics": [
+    "GABA-A",
+    "Glutamate",
+    "Recovery",
+    "Hypothalamus"
+  ],
+  "related": [
+    "finding:par-local315",
+    "finding:par-modes314"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Time course",
+  "finding": "Ten minutes after glutamate washout mouse hypothalamic firing was 1.32 versus 2.58 Hz initially. The late fall was absent during GABA-A or uptake blockade.",
+  "limits": "Bath challenge, six cells, a specific circuit. No simultaneous energy measurements or WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "pmid-38154957"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082",
+  "pmid": "38154957"
+}

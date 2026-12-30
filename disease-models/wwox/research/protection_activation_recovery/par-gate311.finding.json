@@ -1,0 +1,34 @@
+{
+  "id": "par-gate311",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "precision311.md",
+  "line": 42,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Np65",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-partners311",
+    "finding:par-resolution311",
+    "finding:par-precursor311",
+    "finding:par-input311"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Decision",
+  "finding": "An alternate partner may preserve some membrane functions yet leave a separate inhibition defect despite improved timing.",
+  "limits": "Look for maintained pump function with impaired direct target response at comparable surface expression and chloride.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "pmid-28779130",
+    "pmid-43099216",
+    "pmid-29056295"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082",
+  "pmid": "28779130"
+}

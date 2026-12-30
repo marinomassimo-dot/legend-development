@@ -1,0 +1,30 @@
+{
+  "id": "par-regional308",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange308.md",
+  "line": 29,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "P47T",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-subunit308"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Regional exception",
+  "finding": "Lower relative Gabrd recurs in P17 forebrain and P47T cerebral samples. The P47T cerebellum does not reproduce the reduction.",
+  "limits": "Use region and study as distinct contexts. Cell composition remains unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082"
+}

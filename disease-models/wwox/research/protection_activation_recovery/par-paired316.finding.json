@@ -1,0 +1,29 @@
+{
+  "id": "par-paired316",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "order316.md",
+  "line": 11,
+  "topics": [
+    "SLC1A1",
+    "SLC38A1",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-separation315",
+    "finding:par-frequency316"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Same animals",
+  "finding": "Relative PV versus SST guide-associated ratios 0.948 to 0.979 for two precursor transporters. Each litter-omission range includes one.",
+  "limits": "Twenty shared animals. Nuclear expression cannot establish uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082"
+}

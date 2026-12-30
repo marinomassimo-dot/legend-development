@@ -1,0 +1,28 @@
+{
+  "id": "par-spread310",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recruit310.md",
+  "line": 7,
+  "topics": [
+    "GABRD",
+    "GABRG2",
+    "Pvalb",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-screen309"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Label comparison",
+  "finding": "Only 31 of 1815 other guide labels had as low a Pvalb Wwox RNA ratio versus non-targeting controls. For Gabrd relative to Gabrg2, 560 were as high.",
+  "limits": "Empirical comparison among active perturbations, no calibrated null.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-near306",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sharing306.md",
+  "line": 13,
+  "topics": [
+    "PMCA",
+    "Np65",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-np305"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Near peak",
+  "finding": "Mean peak reporter values were similar in a dendrite comparison but the W135R condition took about 31% longer to reach the 90% decay point than wild type.",
+  "limits": "Segments are nested. Similar reporter peaks do not equalize calcium entry.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-42387534"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "42387534"
+}

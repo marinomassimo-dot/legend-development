@@ -1,0 +1,29 @@
+{
+  "id": "par-thal310",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recruit310.md",
+  "line": 11,
+  "topics": [
+    "Thalamus",
+    "GABRD",
+    "GABRG2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-spread310",
+    "finding:par-opposed309"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Thalamic comparison",
+  "finding": "Wwox-labelled subclass 151 has near-unity Gabrd despite a reduction under the Gabrd guide.",
+  "limits": "Eight litters, mosaic. Five Gabrd molecules in the reticular-region inhibitory comparison cannot bridge the gap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082"
+}

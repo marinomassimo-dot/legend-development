@@ -1,0 +1,32 @@
+{
+  "id": "par-transfer312",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "parallel312.md",
+  "line": 19,
+  "topics": [
+    "NPTN",
+    "BSG",
+    "SCAR12",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-paired312",
+    "finding:par-bsg311"
+  ],
+  "context": "WWOX · cycle 312 · public research",
+  "endpoint": "Transfer",
+  "finding": "Lower relative Nptn in two mouse models includes a cerebellar contrast with higher Nptn against a synaptic reference. Single-line organoids diverge.",
+  "limits": "Bulk tissue. Neither protein loss nor compensatory activity established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.35",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "d680c7921093d78e00113cf6b037858de7fb2b09",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-energy307",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "window307.md",
+  "line": 33,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-before306",
+    "finding:par-reserve305"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Energy cross-check",
+  "finding": "Use pyruvate as a simpler energy control and verify GABA production when adding creatine.",
+  "limits": "Separate non-WWOX systems, high experimental concentrations and a channel-blocking stimulus.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-17290782",
+    "pmid-1971006"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "17290782"
+}

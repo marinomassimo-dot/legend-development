@@ -1,0 +1,29 @@
+{
+  "id": "par-modes314",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ambiguity314.md",
+  "line": 37,
+  "topics": [
+    "GAD65",
+    "GABA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-matched314",
+    "finding:par-probability312"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Different modes",
+  "finding": "In mouse amygdala GAD65 deletion increased miniature frequency while spontaneous frequency and evoked currents fell.",
+  "limits": "Different modes of release and cell samples, three to four animals. No event-by-event quantification of filling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "pmid-24663011"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082",
+  "pmid": "24663011"
+}

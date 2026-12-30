@@ -1,0 +1,27 @@
+{
+  "id": "par-deep308",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange308.md",
+  "line": 27,
+  "topics": [
+    "GABRA2",
+    "GABRD",
+    "Sampling"
+  ],
+  "related": [
+    "finding:par-subunit308"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Detection",
+  "finding": "At a common shallow depth, the Gabra2 normalized signal partitions differently between positive frequency and intensity.",
+  "limits": "Detection and positive intensity are mathematical functions of the same sparse counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082"
+}

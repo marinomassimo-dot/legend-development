@@ -1,0 +1,32 @@
+{
+  "id": "par-recipient309",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target309.md",
+  "line": 57,
+  "topics": [
+    "OV350",
+    "GABA-A",
+    "Pvalb",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-cell309",
+    "finding:par-opposed309",
+    "finding:par-output309"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Decision",
+  "finding": "An intervention that helps a principal neuron limit excess spikes might reduce inhibitory recruitment through a separate recipient.",
+  "limits": "Require preserved recruitment, native inhibition and useful timing in the same context.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "pmid-24027099",
+    "pmid-37448697"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082",
+  "pmid": "24027099"
+}

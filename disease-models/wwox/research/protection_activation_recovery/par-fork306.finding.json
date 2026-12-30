@@ -1,0 +1,31 @@
+{
+  "id": "par-fork306",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sharing306.md",
+  "line": 39,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-kinetic306",
+    "finding:par-margin306",
+    "finding:par-rule305"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Decision",
+  "finding": "An apparent firing rescue could leave a gap in late inhibition if surface receptor composition accelerates decay.",
+  "limits": "Require measured late restraint, useful detection and two localized failures before the pair advances.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-24554721",
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}

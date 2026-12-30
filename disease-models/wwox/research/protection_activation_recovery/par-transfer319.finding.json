@@ -1,0 +1,30 @@
+{
+  "id": "par-transfer319",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 3,
+  "topics": [
+    "HCN",
+    "Axon",
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ar253",
+    "finding:par-gaps318"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Transfer test",
+  "finding": "The extra delay under block grew 2.52-fold across a train at distal recordings versus 5.98-fold to synaptic onset.",
+  "limits": "Timing estimates use different recordings and success selection. Cannot estimate release delay by subtraction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "32382046"
+}

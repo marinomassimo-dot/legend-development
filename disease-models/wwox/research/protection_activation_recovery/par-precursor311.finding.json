@@ -1,0 +1,33 @@
+{
+  "id": "par-precursor311",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "precision311.md",
+  "line": 40,
+  "topics": [
+    "GAD65",
+    "GABA",
+    "Glutamine",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-bsg311",
+    "finding:par-window310",
+    "finding:par-reserve305"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Precursor alternative",
+  "finding": "No pronounced reduction of Gad2 RNA in this Pvalb guide contrast. GAD65-null metabolic changes do not isolate vesicle filling.",
+  "limits": "Activity and release per successful spike are unobserved. Uptake inhibition also changes tonic targets.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "pmid-20664610",
+    "pmid-12679782",
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082",
+  "pmid": "20664610"
+}

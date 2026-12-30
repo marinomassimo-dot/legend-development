@@ -1,0 +1,30 @@
+{
+  "id": "par-order316",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "order316.md",
+  "line": 3,
+  "topics": [
+    "GABA",
+    "Timing",
+    "Excitation",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-net315",
+    "finding:par-after315"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Spike order",
+  "finding": "Inhibitory potentiation after both orders of pairing accompanied by opposite output changes in separate series. Test probability rose by 39 or fell by 46 percentage points.",
+  "limits": "Starting probabilities, excitation and cell samples differed. Timing protocols in mouse auditory cortex, no WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "pmid-25843405"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082",
+  "pmid": "25843405"
+}

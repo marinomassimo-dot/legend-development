@@ -1,0 +1,30 @@
+{
+  "id": "par-opposed309",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "target309.md",
+  "line": 55,
+  "topics": [
+    "Ganaxolone",
+    "GAT-1",
+    "Thalamus"
+  ],
+  "related": [
+    "finding:par-circuit309",
+    "finding:par-tonic307"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Regional challenge",
+  "finding": "Loss and gain of tonic inhibition both have experimental links to spike-wave activity across distinct models.",
+  "limits": "Absence models do not establish the favorable sign of tonic modulation in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "pmid-38287860",
+    "pmid-19966779"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082",
+  "pmid": "38287860"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-vascular315",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "delayed315.md",
+  "line": 16,
+  "topics": [
+    "Vasculature",
+    "NPTN",
+    "BSG"
+  ],
+  "related": [
+    "finding:par-weights315",
+    "finding:par-panel313"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Limiting family",
+  "finding": "Removing vascular markers reduced the twofold-bound discrepancy most. Target cost varied with donor reference.",
+  "limits": "Marker families are correlated and could change with genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "gse215425",
+    "ucsc-mouse-nervous-system-cerebellum"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082"
+}

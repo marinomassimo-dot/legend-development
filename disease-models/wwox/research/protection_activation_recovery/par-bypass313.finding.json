@@ -1,0 +1,29 @@
+{
+  "id": "par-bypass313",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "filling313.md",
+  "line": 45,
+  "topics": [
+    "GABA",
+    "Vesicle filling",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-fusion313",
+    "finding:par-ambient313"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Bypass control",
+  "finding": "Cytosolic GABA restoration can separate precursor supply from filling with direct monitoring of fusion and receptor response.",
+  "limits": "Timing correspondence in cerebellum does not localize a cortical WWOX defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "pmid-29562170"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082",
+  "pmid": "29562170"
+}
