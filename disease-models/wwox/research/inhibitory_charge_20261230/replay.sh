@@ -31,3 +31,7 @@ for t in *.tsv map.sha256 pump.sha256 pump_gtf.sha256;do
 done
 echo "$n tables and digests matched"
 date -u
+mkdir "$O/context"
+python3 -B context.py "$B" "$O/context"
+for t in context/*.tsv;do cmp "$t" "$O/$t";done
+echo "Context extension matched"

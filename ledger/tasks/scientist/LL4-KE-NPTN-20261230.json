@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "First judgment. A maturation difference may explain the relative decline. Explore First 3.5 Experimental alternative. Reference sets enriched for other decay-tagged neuronal RNA could track the change. Compare against both. Check locus-specific assignment.",
+  "CURRENT_STATE": "First view. More residual calcium might facilitate within-train output. Explore First 3.5 Experimental alternative. Less slow buffering can also reduce later release. The functional sign may change with the window.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -327,18 +327,48 @@
       "steps": [
         {
           "step": "Does decay annotation give a rival explanation?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
         },
         {
           "step": "What happens with PV and interneuron references?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
         },
         {
           "step": "Check exact version, neighboring models and sampling.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
         },
         {
           "step": "Which decision survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "What does parvalbumin loss do during trains?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does late release move the same way?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can calcium decay separate a buffer from a pump?",
+          "status": "TODO"
+        },
+        {
+          "step": "What would this mean for OV350 after AUT00206?",
           "status": "TODO"
         },
         {
@@ -421,6 +451,14 @@
     "decision": "Recover a previously filtered Atp2b2 transcript, conditional indicator only.",
     "gap": "Possible RNA decay and PV developmental composition, no evidence of local protein.",
     "next": "Stress-test against within-library reference panels.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-30T17:05:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n10.md",
+    "decision": "Strong enough to test timing but opposite marker-relative RNA in global loss. Hold any transfer to pump failure.",
+    "gap": "RNA identity and shifts of the marker denominator.",
+    "next": "Check calcium-dependent redistribution during versus after stimulation.",
     "release": "Local only"
   }
 }
