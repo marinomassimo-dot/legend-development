@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-sv2",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VL16.md",
+  "source_blob": "6a0c6f9faf3655a3573a66ef5fac275d87b4d075",
+  "line": 3,
+  "topics": [
+    "GABA",
+    "VGAT",
+    "Levetiracetam"
+  ],
+  "related": [
+    "finding:vesicle-loading-trafficking",
+    "finding:vesicle-loading-mimic"
+  ],
+  "context": "Other models including mouse Bin1 depletion in culture and rat CA1.",
+  "endpoint": "Does an increase in staining show an improvement in GABA loading?",
+  "finding": "Levetiracetam increased vGAT puncta in depleted cultures. The separate extracellular GABA comparison did not test that drug effect.",
+  "limits": "Neurites nested in three experiments. In another preparation late inhibitory currents fell with levetiracetam. No WWOX-specific rescue demonstrated.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-40674214",
+    "pmid-22292611"
+  ],
+  "show_limits": true
+}

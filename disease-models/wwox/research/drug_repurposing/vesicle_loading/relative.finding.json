@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-relative",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VL1.md",
+  "source_blob": "4ed87dd182f44d19ccfbf10dada6e57c66c98c09",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "GAD65",
+    "VGAT"
+  ],
+  "related": [
+    "finding:inhibition-return-release"
+  ],
+  "context": "Juvenile neuronal Wwox deletion, cortex and hippocampus, complete coding proxy.",
+  "endpoint": "How does Slc32a1 compare with longer Gad2 transcripts?",
+  "finding": "Geometric Slc32a1/Gad2 changes were 0.556 and 0.729 relative to control.",
+  "limits": "Fewer than five libraries per arm. Either partner and cell composition can move. No per-vesicle measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

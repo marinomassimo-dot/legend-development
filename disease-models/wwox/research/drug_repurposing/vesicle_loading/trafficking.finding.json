@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-trafficking",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VL16.md",
+  "source_blob": "6a0c6f9faf3655a3573a66ef5fac275d87b4d075",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "VGAT",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-loading-pv",
+    "finding:vesicle-loading-uptake"
+  ],
+  "context": "P17 pooled nuclei and older cortical PV guide profiles.",
+  "endpoint": "Is the bulk Bin1 decrease present in defined inhibitory selections?",
+  "finding": "Bin1 was 1.905 and 1.154 of control in P17 gates and 1.088 and 1.046 in later PV against two references.",
+  "limits": "Overlapping gates and distinct ages. The measurements do not identify a terminal isoform or drug response.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-specificity",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL3.md",
+  "source_blob": "2e3be95aecd4b256409c81c376775b399df63eca",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "VGAT",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-loading-relative"
+  ],
+  "context": "Same P17 deletion, hippocampus then cortex.",
+  "endpoint": "Is the apparent decrease selective for Slc32a1?",
+  "finding": "Relative to 50 expression and coding-length neighbors the estimates become 1.026 and 0.960.",
+  "limits": "Neighbor selection is imperfect. The same libraries inform calibration and the target. No equivalence inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-loading-uptake",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL14.md",
+  "source_blob": "d0bc0ec4a16fe347183f69ed2958ba3de85ae82e",
+  "line": 3,
+  "topics": [
+    "GABA",
+    "GAT-1"
+  ],
+  "related": [
+    "finding:vesicle-loading-substrate"
+  ],
+  "context": "Slc6a1 at plasma membrane versus Slc32a1 on the vesicle.",
+  "endpoint": "Does reduced GABA recapture follow across models?",
+  "finding": "Juvenile tissue Slc6a1 relative to Slc32a1 was lower in neuronal deletion. Later PV Slc6a1 was 1.063 of controls.",
+  "limits": "Changing denominators and age. Uptake direction, neuron versus glia and terminal energetics are unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "shi-2026-whole-brain-perturb",
+    "gse156243"
+  ],
+  "show_limits": true
+}

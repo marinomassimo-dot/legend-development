@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-subunit",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VL8.md",
+  "source_blob": "fffebd1bda9c9aa06c6969363003a75b9443769c",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "ATP",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-loading-sector"
+  ],
+  "context": "Juvenile neuronal deletion and week-15 cerebral organoids.",
+  "endpoint": "Is ATP6V0B exceptional after screening pump subunits?",
+  "finding": "The organoid ratio was 0.747. A comparably low residual for some pump subunit occurred in nine of fifteen label allocations under one matching rule.",
+  "limits": "Candidate selected post hoc. Two control and four KO libraries from one experiment. No evidence of selective impairment of inhibitory vesicles.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243"
+  ],
+  "show_limits": true
+}
