@@ -8108,3 +8108,29 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Reference check](inhibitory_charge_20261230/n10.md)
 - [Buffer alternative](inhibitory_charge_20261230/n11.md)
 - **Not medical advice.**
+
+### DL-MECH-431 — A competing ATP2B2 ending could uncouple an RNA marker from terminal calcium recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-PV-20261230. Normal mouse processed long reads linked to PMID 38594596, compared with GSE158681, GSE158682, GSE215425 and GSE156243. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/timing-ending.json`.
+- **Causal statement:** If a 172-base inclusion can terminate on distinct paths, redistribution among those paths in a subset of inhibitory cells might preserve a marker while altering the protein that determines terminal calcium recovery. An unproductive transcript or cell mixture can account for the marker with no change in pump function.
+- **Falsifying experiment / counter:** Retire the protein route if reciprocal local changes do not alter terminal protein identity or pump activity. If calcium clearance and delayed release remain normal at matched arrivals, remove the proposed link to loss of the next response.
+- **Transfer limit to WWOX:** Most joint direct tags in labelled inhibitory cells map to one barcode. The adult allele fails technical stability for entry. No evidence of translation of the competing path in WWOX loss.
+- [Competing exits](terminal_timing_20261230/n7.md)
+- [Cell support](terminal_timing_20261230/n11.md)
+- [Technical challenge](terminal_timing_20261230/n14.md)
+- **Not medical advice.**
+
+### DL-MECH-432 — Inhibition can miss the return interval from either side
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-PV-20261230. PMID 34634460 Table 1 and Fig. 6, external contrasts PMID 20927409 Figs. 6 and 8 and PMID 27486107 Figs. 3 to 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/timing-pause.json`.
+- **Causal statement:** In neuronal Wwox loss, excess delayed inhibitory release after recovered presynaptic recruitment could suppress the first required response. A competing history is discharge synchronized to the end of inhibition. Both can coexist and change the value of more reliable PV firing.
+- **Falsifying experiment / counter:** Drop excess delayed delivery if matched arriving impulses give normal delayed release and recipient suppression. Drop the offset account if blank-trial spikes and their synchrony remain normal after aligning to the end of measured conductance. Require the evoked response to recover independently.
+- **Transfer limit to WWOX:** The Wwox pulse is imposed current. Other studies use a separate buffer mutation, paired trains or an optically recruited preparation. No benefit or harm from a drug combination demonstrated.
+- [Paired response](terminal_timing_20261230/n1.md)
+- [Return and threshold](terminal_timing_20261230/n12.md)
+- [Functional distinction](terminal_timing_20261230/n14.md)
+- **Not medical advice.**
