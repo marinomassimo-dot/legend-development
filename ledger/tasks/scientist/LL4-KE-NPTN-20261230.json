@@ -12,7 +12,7 @@
     "on_exhaust": "PARK"
   },
   "TASK_ID": "LL4-KE-NPTN-20261230",
-  "OBJECTIVE": "Determine whether Np65, PMCA or KCC2 can account for impaired inhibition in WWOX-null neurons, and whether OV350 adds functional benefit to AUT00206.",
+  "OBJECTIVE": "LEGEND Loop 4. Determine whether Np65, PMCA or KCC2 can account for impaired inhibition in WWOX-null neurons, and whether OV350 adds functional benefit to AUT00206.",
   "SCOPE": "Kepler, operator selected question. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
   "START_UTC": "2026-12-30T14:43:06Z",
   "DEADLINE_UTC": "2026-12-30T17:43:06Z",
@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "First view. The specific presynaptic carrier is uncertain and useful output missing. Explore First 3.5 Experimental alternative. Evidence overlap or a misleading denominator may explain apparent convergences.",
+  "CURRENT_STATE": "Integration in progress. Scientific card revision 5dd2cd423 verified. Preserve trial support and matched comparator in the decision report.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],

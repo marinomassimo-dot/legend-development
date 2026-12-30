@@ -1,0 +1,15 @@
+{
+ "kind": "MECH",
+ "title": "A chloride intervention could offset a cost of increased inhibitory recruitment without restoring net function",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-NPTN-20261230. Reanalysis of PMID 30874549 Figs. 4–5 and S7, transfer assumptions challenged with PMID 28450542 and PMID 32769979.",
+ "causal_statement": "Increasing spike arrivals could improve early inhibition while imposing a later ionic burden. KCC2 potentiation could merely cancel this added burden. Improved native inhibition over both components and the unperturbed comparator requires effective release and sufficient transport reserve at the actual potassium gradient.",
+ "falsifier": "Reject a cost-only explanation if the joint condition improves both exclusion of unwanted spikes and correct next responses above both singles and the unperturbed state at matched workload. Drop the transporter explanation if an ionic deficit is absent or persists despite a functional gain.",
+ "transfer_limit": "Mouse seizure-conditioned stimulation and transporter expression are distinct from AUT00206 and OV350. Neither the WWOX ionic premise nor the pair has been verified.",
+ "links": [
+  "[Estimator and timing](inhibitory_charge_20261230/n6.md)",
+  "[Timing constraint](inhibitory_charge_20261230/n7.md)",
+  "[All margins](inhibitory_charge_20261230/n14.md)"
+ ]
+}
