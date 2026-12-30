@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Test the adult hypothesis on completed samples.",
+  "CURRENT_STATE": "Audit shared labels and cell denominators.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -38,6 +38,16 @@
       "utc": "2026-12-30T18:34:48+00:00",
       "status": "received",
       "detail": "Independent perspective pvfirst, prior exposure to chloride question. Check proximal versus distal contact mix, event rise, charge and detection separately. No traces used by reader. No blind adjudication."
+    },
+    "T10-G": {
+      "utc": "2026-12-30T19:51:01+00:00",
+      "status": "received",
+      "detail": "gtime10, requested host model and medium effort, Galeno v2.0 and Explore First 3.5 Experimental, revision acc646982. Prior Feng exposure, independent proposal only. Require PV spike deficit first, check GABA per success and preservation of next weak recruitment, avoid ratio rescue. No blind adjudication."
+    },
+    "T10-F": {
+      "utc": "2026-12-30T20:26:20+00:00",
+      "status": "received",
+      "detail": "midpointpv, requested host model and medium effort, Explore First 3.5 Experimental. Abstract review only. New independent direction: post-inhibitory rebound synchrony at offset even if spikes suppressed during input. Compare state dependence and next recruitment. If absent revisit filling. No blind adjudication."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -311,6 +321,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
         }
       ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Verify complete adult acquisitions and group denominators.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Test the original directional comparison for both genes.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Test omission, absolute scale and sex balance.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Check whether a repeat or second join reverses the call.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -386,6 +426,14 @@
     "decision": "Human direct exits are observable but too sparse to transfer protein direction.",
     "gap": "One cell line and one to three reads in individual libraries.",
     "next": "Test the adult hypothesis on completed samples.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-30T20:53:34+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md",
+    "decision": "Retire the common adult pump decrease. Two technical acquisitions reverse both signs.",
+    "gap": "One mixed RNA label. The strongest non-pump markers were exploratory.",
+    "next": "Audit shared labels and cell denominators.",
     "release": "Local only"
   }
 }
