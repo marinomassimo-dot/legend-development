@@ -1,0 +1,29 @@
+{
+  "id": "par-su261",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "voltage261.md",
+  "line": 25,
+  "topics": [
+    "PVALB",
+    "KCNQ5",
+    "GPX1"
+  ],
+  "related": [
+    "finding:par-mo261",
+    "finding:par-mx249"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Subtype control",
+  "finding": "Pvalb Kcnq5 and Gpx1 move apart in the reused screen while Hcn2 stays near unity.",
+  "limits": "Gpx1 sparse and selected, no independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-rarity301",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "refine301.md",
+  "line": 17,
+  "topics": [
+    "Doc2a",
+    "Doc2b",
+    "Syt7"
+  ],
+  "related": [
+    "finding:par-marker301",
+    "finding:par-dock301"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "A competing sensor",
+  "finding": "Too few Doc2 molecules support a compensation claim.",
+  "limits": "Sparse nuclear RNA and control dependence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082"
+}

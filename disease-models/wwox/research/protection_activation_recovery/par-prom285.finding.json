@@ -1,0 +1,29 @@
+{
+  "id": "par-prom285",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "promoter285.md",
+  "line": 15,
+  "topics": [
+    "PPARGC1A",
+    "ESRRG",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-rar285"
+  ],
+  "context": "WWOX · cycle 285 · public research",
+  "endpoint": "Promoter interval",
+  "finding": "One shared PGC and ERRgamma interval spans all three tightly clustered Wwox starts.",
+  "limits": "Bulk cortex at P12. No simultaneous occupancy inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.08",
+  "evidence_sets": [
+    "pmid-40669459",
+    "gse256442"
+  ],
+  "show_limits": true,
+  "source_blob": "c23f28a7a941ea0b4aef099b16ce510cd746654a",
+  "portfolio": "RP-082",
+  "pmid": "40669459"
+}

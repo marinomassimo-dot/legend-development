@@ -1,0 +1,28 @@
+{
+  "id": "par-pv287",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mobility287.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "SNPH",
+    "MYO6"
+  ],
+  "related": [
+    "finding:par-renew287",
+    "finding:par-fac287"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Pvalb compartment",
+  "finding": "Modest Snph reduction accompanies a Myo6 increase under Wwox guides.",
+  "limits": "Nuclear abundance does not measure local positioning.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082"
+}

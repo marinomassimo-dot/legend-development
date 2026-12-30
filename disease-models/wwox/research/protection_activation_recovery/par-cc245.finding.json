@@ -1,0 +1,29 @@
+{
+  "id": "par-cc245",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast245.md",
+  "line": 25,
+  "topics": [
+    "Pyruvate",
+    "Peroxide",
+    "pH"
+  ],
+  "related": [
+    "finding:par-fr245",
+    "finding:par-sb245"
+  ],
+  "context": "WWOX · cycle 245 · public research",
+  "endpoint": "Chemical control",
+  "finding": "Pyruvate consumed half of peroxide within two minutes in a cell-free comparison.",
+  "limits": "Unresolved contribution in physiological conditions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.67",
+  "evidence_sets": [
+    "pmid-9364052"
+  ],
+  "show_limits": true,
+  "source_blob": "ad95e022e30e044a00f9ddffa4446ee57bb6bf99",
+  "portfolio": "RP-082",
+  "pmid": "9364052"
+}

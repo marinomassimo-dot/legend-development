@@ -1,0 +1,27 @@
+{
+  "id": "par-trans289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 5,
+  "topics": [
+    "Myo6",
+    "Snph",
+    "RNA"
+  ],
+  "related": [
+    "finding:par-tissue288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Cortical decomposition",
+  "finding": "Removing ENSMUST00000139981 alone shifts cortical Snph/Myo6 from 0.921 to 1.584.",
+  "limits": "Gene ratio by geometric means. Three mutant and four control libraries.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

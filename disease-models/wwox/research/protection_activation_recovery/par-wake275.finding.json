@@ -1,0 +1,30 @@
+{
+  "id": "par-wake275",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "split275.md",
+  "line": 39,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-gain275",
+    "finding:par-pre275"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Combination consequence",
+  "finding": "Compare absolute weak responses and no-input events at matched recent activity before interpreting increased gain.",
+  "limits": "Rat experiments disagree on direction. No dual-substrate test here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "pmid-18541342",
+    "pmid-12560125"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082",
+  "pmid": "18541342"
+}

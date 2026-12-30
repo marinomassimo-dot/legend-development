@@ -1,0 +1,28 @@
+{
+  "id": "par-site295",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history295.md",
+  "line": 11,
+  "topics": [
+    "Gabrg2",
+    "Gabrb3",
+    "Modulation"
+  ],
+  "related": [
+    "finding:par-sleep295"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Kinase counterexample",
+  "finding": "Two gamma-2 phosphorylation sites did not explain all kinase sensitivity of a steroid effect.",
+  "limits": "Kinase inhibition in expressed receptors with THDOC.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-25278033"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "25278033"
+}

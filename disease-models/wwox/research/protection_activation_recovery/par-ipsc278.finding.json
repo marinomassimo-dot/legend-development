@@ -1,0 +1,29 @@
+{
+  "id": "par-ipsc278",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "fork278.md",
+  "line": 7,
+  "topics": [
+    "GRIN2D",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-pam277",
+    "finding:par-release277"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Omitted failures",
+  "finding": "The PAM lowered 50 ms paired ratios from 0.73 to 0.63 in dentate recordings that excluded failures.",
+  "limits": "Electrical stimulation, chloride imposed, non-Wwox slices.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-42501328"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "42501328"
+}

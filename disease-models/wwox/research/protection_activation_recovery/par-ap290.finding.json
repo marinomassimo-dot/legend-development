@@ -1,0 +1,29 @@
+{
+  "id": "par-ap290",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 13,
+  "topics": [
+    "Inhibition",
+    "Timing",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-den290",
+    "finding:par-miss290"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Second or fifth",
+  "finding": "Normalized second responses decrease in a subset. The fifth pulse comparison is deletion sensitive.",
+  "limits": "No linked absolute output or established animal clusters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-35001871"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "35001871"
+}

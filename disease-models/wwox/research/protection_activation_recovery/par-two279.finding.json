@@ -1,0 +1,30 @@
+{
+  "id": "par-two279",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 13,
+  "topics": [
+    "Composition",
+    "NPY",
+    "POU3F4"
+  ],
+  "related": [
+    "finding:par-org279",
+    "finding:par-kor279"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "One change of mixture",
+  "finding": "A simple excitatory to MGE/CGE shift predicts the opposite NPY and POU3F4 signs.",
+  "limits": "Conditional on two fixed profiles and direction transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "pmid-31619793",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082",
+  "pmid": "31619793"
+}

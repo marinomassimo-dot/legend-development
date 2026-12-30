@@ -1,0 +1,27 @@
+{
+  "id": "par-org279",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 11,
+  "topics": [
+    "GAD1",
+    "NPY",
+    "POU3F4"
+  ],
+  "related": [
+    "finding:par-sizes279"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "What needs explaining",
+  "finding": "GABA markers rise against synaptic markers while NPY and POU3F4 fall.",
+  "limits": "Four KO versus two control libraries. A zero requires an arithmetic comparison for POU3F4.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082"
+}

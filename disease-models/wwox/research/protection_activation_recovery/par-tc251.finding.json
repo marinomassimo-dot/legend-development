@@ -1,0 +1,27 @@
+{
+  "id": "par-tc251",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "pump251.md",
+  "line": 19,
+  "topics": [
+    "pH",
+    "Potassium",
+    "Extracellular space"
+  ],
+  "related": [
+    "finding:par-ec251"
+  ],
+  "context": "WWOX · cycle 251 · public research",
+  "endpoint": "Three clocks",
+  "finding": "At P3–4 mean K peak followed alkalinization by 6.1 s. The order reversed at P21+ in rat hippocampus.",
+  "limits": "Different experimental groups. Peak timing does not measure return to baseline.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.73",
+  "evidence_sets": [
+    "pmid-30357826"
+  ],
+  "show_limits": true,
+  "source_blob": "bc7e78a404665f0f66efbc271d5412db16bd58c1",
+  "portfolio": "RP-082"
+}

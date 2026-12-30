@@ -1,0 +1,29 @@
+{
+  "id": "par-et273",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 11,
+  "topics": [
+    "pH",
+    "Astrocyte",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ex273",
+    "finding:par-id273"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "Electrical timing",
+  "finding": "Lag optimization improves both voltage correlations. Neuronal pH still tracks neuronal voltage less closely than astrocyte pH.",
+  "limits": "Cannot infer causation of the next response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-27358457"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

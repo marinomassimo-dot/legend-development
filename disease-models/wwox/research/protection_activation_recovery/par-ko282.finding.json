@@ -1,0 +1,29 @@
+{
+  "id": "par-ko282",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "combined282.md",
+  "line": 19,
+  "topics": [
+    "Microglia",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-tox282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Direct disease context",
+  "finding": "Fewer PV and NPY positive cells and microglial activation occur in Wwox null hippocampus.",
+  "limits": "Co-occurrence does not identify a causal order.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-30290271",
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "30290271"
+}

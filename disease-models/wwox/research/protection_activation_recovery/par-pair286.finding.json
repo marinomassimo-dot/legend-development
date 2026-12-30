@@ -1,0 +1,32 @@
+{
+  "id": "par-pair286",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "coupling286.md",
+  "line": 27,
+  "topics": [
+    "AMPK",
+    "Creatine",
+    "ZLN005",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-pc286",
+    "finding:par-anch286",
+    "finding:par-pair285"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Pair decision",
+  "finding": "Distinguish preserved induction and evoked recruitment from a stable pool. Compare retiming with more inhibition.",
+  "limits": "No pair data. Replay cannot resolve native chloride transport.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "pmid-30368077",
+    "pmid-33020662"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082",
+  "pmid": "30368077"
+}

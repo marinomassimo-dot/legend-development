@@ -1,0 +1,33 @@
+{
+  "id": "par-sp247",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 17,
+  "topics": [
+    "SLC4A4",
+    "Glutamate",
+    "KCNJ10"
+  ],
+  "related": [
+    "finding:par-dt247",
+    "finding:par-vc247",
+    "finding:par-sc247",
+    "finding:par-sb245"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Spatial prediction",
+  "finding": "Opposite directions in active and nearby astrocyte membrane are physically possible in an illustrative mixed-source state.",
+  "limits": "Changing the pH difference by 0.027 can eliminate inward drive in that scenario.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-38067105",
+    "pmid-35484406",
+    "pmid-30737311"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

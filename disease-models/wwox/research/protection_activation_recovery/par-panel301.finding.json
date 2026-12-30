@@ -1,0 +1,28 @@
+{
+  "id": "par-panel301",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "refine301.md",
+  "line": 15,
+  "topics": [
+    "Vesicle",
+    "Syt7",
+    "Sv2a"
+  ],
+  "related": [
+    "finding:par-coverage301",
+    "finding:par-both300"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Other targets",
+  "finding": "Reference perturbations related to release do not show a common direction of Syt7 class shift.",
+  "limits": "Seventeen comparisons with different support.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082"
+}

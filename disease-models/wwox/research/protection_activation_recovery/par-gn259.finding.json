@@ -1,0 +1,29 @@
+{
+  "id": "par-gn259",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "origin259.md",
+  "line": 30,
+  "topics": [
+    "WWOX",
+    "PTBP1",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-tr259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Generalization",
+  "finding": "119 of 236 selected coding events agreed in direction in S cortex and the separate Ptbp1 comparison. Marginal signs predict a similar proportion.",
+  "limits": "No independent validation or proof against a cell-specific effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse294763"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082"
+}

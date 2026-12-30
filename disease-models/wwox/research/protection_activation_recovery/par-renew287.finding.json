@@ -1,0 +1,29 @@
+{
+  "id": "par-renew287",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "mobility287.md",
+  "line": 9,
+  "topics": [
+    "SNPH",
+    "Miro1",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-inj287"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Injury",
+  "finding": "Increased mobility improved energy or potential after axonal insult in two related studies.",
+  "limits": "No repeated inhibitory output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "pmid-27268498",
+    "pmid-28472658"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082",
+  "pmid": "27268498"
+}

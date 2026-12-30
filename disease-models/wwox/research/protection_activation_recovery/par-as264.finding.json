@@ -1,0 +1,28 @@
+{
+  "id": "par-as264",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "window264.md",
+  "line": 24,
+  "topics": [
+    "SLC1A2",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-ts264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Absolute scale",
+  "finding": "A 47-fold rise can leave the zero-drive level below an independent CA1 ambient estimate under one chosen intracellular scale.",
+  "limits": "No local measurement in the source projection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-17804634",
+    "pmid-9822723"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "17804634"
+}

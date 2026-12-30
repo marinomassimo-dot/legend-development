@@ -1,0 +1,28 @@
+{
+  "id": "par-wm261",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 15,
+  "topics": [
+    "GABA",
+    "pH"
+  ],
+  "related": [
+    "finding:par-sg261",
+    "finding:par-ls260"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Weak versus maximal",
+  "finding": "Broad extracellular acidity reduces submaximal GABA current despite preserved maximal current.",
+  "limits": "Weak input need not imply unsaturated synapses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-24780768"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "24780768"
+}

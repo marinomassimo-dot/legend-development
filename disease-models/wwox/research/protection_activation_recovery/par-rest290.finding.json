@@ -1,0 +1,28 @@
+{
+  "id": "par-rest290",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 19,
+  "topics": [
+    "ALCAR",
+    "Vesicles",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-alc290"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Between trains",
+  "finding": "No detected acceleration of EPSC recovery with ALCAR in that same study.",
+  "limits": "Uncertain magnitude. Distinguish active transmission and recovery at rest.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-29656010"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "29656010"
+}

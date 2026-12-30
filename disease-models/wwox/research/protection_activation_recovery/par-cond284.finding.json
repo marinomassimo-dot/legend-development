@@ -1,0 +1,27 @@
+{
+  "id": "par-cond284",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "signal284.md",
+  "line": 5,
+  "topics": [
+    "KLF5",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-pvc283"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "Pvalb conditioning",
+  "finding": "Klf5 direction survives state stratification but some leave-litter contrasts cross one.",
+  "limits": "Class assignment and marker conditioning can remove true effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-pair282",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "combined282.md",
+  "line": 7,
+  "topics": [
+    "ALCAR",
+    "Lipoate",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-test281",
+    "finding:par-gad281"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Pair in developing interneurons",
+  "finding": "The combination increased GABA under acute challenge in both backgrounds. At a later time the contrast persisted in the group with a residual deficit.",
+  "limits": "No explicit interaction or constituent arms in the GABA comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-33097921"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "33097921"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-pd243",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "phase243.md",
+  "line": 31,
+  "topics": [
+    "BHB",
+    "Creatine",
+    "Kv7"
+  ],
+  "related": [
+    "finding:par-ff243",
+    "finding:par-ph243"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Paired decision",
+  "finding": "An energy gain with lower initial output cannot establish improved recruitment at equal input.",
+  "limits": "The slice and brain MRS values are not exposure equivalents.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-42574076",
+    "pmid-42465365"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "42574076"
+}

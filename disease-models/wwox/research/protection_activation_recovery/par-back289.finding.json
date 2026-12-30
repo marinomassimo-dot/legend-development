@@ -1,0 +1,29 @@
+{
+  "id": "par-back289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 29,
+  "topics": [
+    "Myo6",
+    "Annotation",
+    "Specificity"
+  ],
+  "related": [
+    "finding:par-map289",
+    "finding:par-region289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Background",
+  "finding": "Three of 50 nearest cortical genes match or exceed the coding-share decrease on the TPM scale, compared to 13 of 50 by approximate fragment weight.",
+  "limits": "Post hoc background comparison. Same libraries.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

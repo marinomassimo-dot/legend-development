@@ -1,0 +1,29 @@
+{
+  "id": "par-dock301",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "refine301.md",
+  "line": 7,
+  "topics": [
+    "Syt7",
+    "Docking",
+    "Doc2a"
+  ],
+  "related": [
+    "finding:par-site301",
+    "finding:par-slow299"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Another clock",
+  "finding": "Docked numbers are close before stimulation but diverge 14 ms after a spike.",
+  "limits": "Mean per synaptic profile. No WWOX response or metabolic attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "pmid-38536730"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082",
+  "pmid": "38536730"
+}

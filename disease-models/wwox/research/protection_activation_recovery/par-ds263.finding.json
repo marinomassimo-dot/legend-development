@@ -1,0 +1,27 @@
+{
+  "id": "par-ds263",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "trade263.md",
+  "line": 11,
+  "topics": [
+    "HCN1",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-rv263"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Held-out steps",
+  "finding": "On disjoint steps the reduction in the IT contrast is 0.098 mV with a range spanning zero.",
+  "limits": "Fixed-order interpolation, shared source.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-sl266",
+  "classification": "EXPANSION",
+  "reading_depth": "dataset_only",
+  "source": "independent266.md",
+  "line": 35,
+  "topics": [
+    "Retigabine",
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-fa266",
+    "finding:par-ch266",
+    "finding:par-ww266"
+  ],
+  "context": "WWOX · cycle 266 · public research",
+  "endpoint": "Selection",
+  "finding": "Weaken selection from a transferable exon-latency premise. Require direct local and functional evidence.",
+  "limits": "Paired exposure and inhibitory output unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.88",
+  "evidence_sets": [
+    "pmid-33186530",
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "bd93d3c13080a378f5e771402ad3ad6fc0a697aa",
+  "portfolio": "RP-082",
+  "pmid": "33186530"
+}

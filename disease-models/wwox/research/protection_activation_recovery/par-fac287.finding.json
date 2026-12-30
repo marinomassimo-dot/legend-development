@@ -1,0 +1,29 @@
+{
+  "id": "par-fac287",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "mobility287.md",
+  "line": 11,
+  "topics": [
+    "SNPH",
+    "Calcium",
+    "Facilitation"
+  ],
+  "related": [
+    "finding:par-renew287",
+    "finding:par-anch286"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Apparent functional gain",
+  "finding": "Loss of Snph facilitates responses during stimulation. Residual calcium is an alternative to increased energy.",
+  "limits": "Cell culture. Evidence on recovery is from a different train.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "pmid-18191227"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082",
+  "pmid": "18191227"
+}

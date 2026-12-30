@@ -1,0 +1,30 @@
+{
+  "id": "par-b292",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "accessory292.md",
+  "line": 17,
+  "topics": [
+    "Scn8a",
+    "Scn2a",
+    "Wwox",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-a292",
+    "finding:par-nav291"
+  ],
+  "context": "WWOX · cycle 292 · public research",
+  "endpoint": "A different exon",
+  "finding": "Scn8a D-path share rises about five points in two S tissues while D-path TPM decreases.",
+  "limits": "Annotation and sample size limitations. No increased protein inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.15",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "044c2ab2fb08733dd9d8b0d8bab19408763290f0",
+  "portfolio": "RP-082"
+}

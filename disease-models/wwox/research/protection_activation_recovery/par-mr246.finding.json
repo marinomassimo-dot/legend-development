@@ -1,0 +1,30 @@
+{
+  "id": "par-mr246",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split246.md",
+  "line": 23,
+  "topics": [
+    "Adenosine",
+    "ATP",
+    "ADORA1",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ps246",
+    "finding:par-fr245"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "More reserve",
+  "finding": "Restored slice adenine pools coexisted with less potentiation after a tetanus. A1 blockade changed the comparison.",
+  "limits": "Separate biochemical groups and detection only with stronger bursts. No implication for NAD supplementation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "pmid-21508245"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082",
+  "pmid": "21508245"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-ox263",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "trade263.md",
+  "line": 31,
+  "topics": [
+    "SLC1A2",
+    "SLC1A3",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-ka263"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Oxidation route",
+  "finding": "Thiol-sensitive uptake suggests another source of slow recovery after redistribution.",
+  "limits": "No NAC-specific or Wwox functional result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-7910203",
+    "pmid-9215707"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "7910203"
+}

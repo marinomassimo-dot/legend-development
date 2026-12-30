@@ -1,0 +1,27 @@
+{
+  "id": "par-region298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 15,
+  "topics": [
+    "Nptn",
+    "Gabrg2",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-paths298"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Common-label sensitivity",
+  "finding": "Restricting cortex to seven common labels reduces Gabrg2 and Nptn fraction contrasts.",
+  "limits": "Tissue pairing from labels only. One male mutant.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

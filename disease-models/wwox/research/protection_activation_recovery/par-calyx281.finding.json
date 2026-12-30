@@ -1,0 +1,29 @@
+{
+  "id": "par-calyx281",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "later281.md",
+  "line": 27,
+  "topics": [
+    "ATP",
+    "Recovery",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-long281",
+    "finding:par-deplete280"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "Oxidative supply",
+  "finding": "Direct presynaptic ATP depletion disturbed transmission. Slower replenishment is model-based.",
+  "limits": "Excitatory auditory terminal. No evidence of selective inhibitory support.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "pmid-29430661"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082",
+  "pmid": "29430661"
+}

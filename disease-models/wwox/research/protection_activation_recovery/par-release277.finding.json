@@ -1,0 +1,29 @@
+{
+  "id": "par-release277",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "burden277.md",
+  "line": 33,
+  "topics": [
+    "GRIN2D",
+    "Recruitment",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-pam277",
+    "finding:par-cov276"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Input terminal",
+  "finding": "The same PAM enhanced paired-pulse facilitation onto CA1 pyramidal cells. CA3 GluN1 loss removed detected enhancement in mature tissue.",
+  "limits": "Separate conditions and related investigators. No net network estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-43044834"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "43044834"
+}

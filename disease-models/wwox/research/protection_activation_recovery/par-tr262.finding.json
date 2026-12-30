@@ -1,0 +1,28 @@
+{
+  "id": "par-tr262",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "excursion262.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "SST",
+    "HCN1"
+  ],
+  "related": [
+    "finding:par-cs262"
+  ],
+  "context": "WWOX · cycle 262 · public research",
+  "endpoint": "Transfer",
+  "finding": "Signed reduction in six room-temperature groups coexists with opposite residual differences in L5 IT and Sst.",
+  "limits": "Cells and mice overlap across analyses. No disease estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.84",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "a7540fa716d9ff037cfac80c8a45dddb8778c9d7",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

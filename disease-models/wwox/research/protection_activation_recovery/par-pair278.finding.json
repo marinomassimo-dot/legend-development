@@ -1,0 +1,33 @@
+{
+  "id": "par-pair278",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "fork278.md",
+  "line": 19,
+  "topics": [
+    "GRIN2D",
+    "Creatine",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-form278",
+    "finding:par-circuit278",
+    "finding:par-fixed278",
+    "finding:par-alt278"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Why creatine",
+  "finding": "Only test reserve after isolating useful recruitment. Require improved transmission per command rather than per retained trial.",
+  "limits": "No WWOX intervention or coexposure verified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-42501328",
+    "pmid-43044834",
+    "pmid-32538088"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "42501328"
+}

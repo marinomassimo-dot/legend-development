@@ -1,0 +1,29 @@
+{
+  "id": "par-ts264",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 22,
+  "topics": [
+    "SLC4A4",
+    "SLC1A2"
+  ],
+  "related": [
+    "finding:par-tc264",
+    "finding:par-wi264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Time structure",
+  "finding": "At 120 s the first synthetic profile favors NBC gain and EAAT loss under all 36 timing and analysis settings.",
+  "limits": "Shared example inputs and fixed glutamate ratio.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-38067105",
+    "pmid-9822723"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

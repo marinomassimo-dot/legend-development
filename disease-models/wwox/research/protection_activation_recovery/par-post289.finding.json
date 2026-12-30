@@ -1,0 +1,30 @@
+{
+  "id": "par-post289",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast289.md",
+  "line": 15,
+  "topics": [
+    "Myo6",
+    "AMPA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-receptor288",
+    "finding:par-back289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Postsynaptic rival",
+  "finding": "A postsynaptic role for Myo6 could alter stimulus-dependent receptor trafficking separately from mitochondrial capture.",
+  "limits": "Distinct knockout and brain region. No WWOX-dependent biochemical evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-15657400",
+    "pmid-31269433"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "15657400"
+}

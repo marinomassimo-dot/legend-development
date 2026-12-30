@@ -1,0 +1,27 @@
+{
+  "id": "par-coverage301",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "refine301.md",
+  "line": 11,
+  "topics": [
+    "Control",
+    "Syt7",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-other300"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Guide coverage",
+  "finding": "Guide matching changes the two-class reference contrast even after the Wwox arm cancels algebraically.",
+  "limits": "Different supports to be checked.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082"
+}

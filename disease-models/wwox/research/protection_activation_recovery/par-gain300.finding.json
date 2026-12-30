@@ -1,0 +1,28 @@
+{
+  "id": "par-gain300",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "circuit300.md",
+  "line": 9,
+  "topics": [
+    "Syt7",
+    "Cortex",
+    "Transfer"
+  ],
+  "related": [
+    "finding:par-loop300"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Output can also increase",
+  "finding": "Corticocortical inputs recruit different targets. Syt7 loss removed late enhancement of principal-cell excitability.",
+  "limits": "Cell comparison and genetic comparisons are distinct.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "pmid-34519352"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082",
+  "pmid": "34519352"
+}

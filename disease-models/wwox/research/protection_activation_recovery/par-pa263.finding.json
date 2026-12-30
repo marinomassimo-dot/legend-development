@@ -1,0 +1,30 @@
+{
+  "id": "par-pa263",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "trade263.md",
+  "line": 33,
+  "topics": [
+    "SLC1A2",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-ox263",
+    "finding:par-pb262"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Pair comparison",
+  "finding": "A rat injury pair result and different responses to uptake modulation leave the incremental neural benefit open.",
+  "limits": "Injury locomotion and clearance across separate models.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-33841104",
+    "pmid-27834383",
+    "pmid-22956831"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "33841104"
+}

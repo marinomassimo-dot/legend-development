@@ -1,0 +1,28 @@
+{
+  "id": "par-fgf291",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "driver291.md",
+  "line": 27,
+  "topics": [
+    "Fgf14",
+    "Scn8a",
+    "SST",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-nav291"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Alternative denominator",
+  "finding": "A channel-associated factor may matter more than the modest sodium subunit contrast.",
+  "limits": "RNA direction is denominator dependent. No channel function measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082"
+}

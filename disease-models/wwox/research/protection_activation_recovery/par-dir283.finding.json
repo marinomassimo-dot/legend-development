@@ -1,0 +1,31 @@
+{
+  "id": "par-dir283",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "clearance283.md",
+  "line": 13,
+  "topics": [
+    "SLC6A1",
+    "ALCAR"
+  ],
+  "related": [
+    "finding:par-pvc283",
+    "finding:par-bal283"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "Transport direction",
+  "finding": "Inhibition of carnitine entry by GABA does not establish reciprocal ALCAR inhibition of GABA uptake.",
+  "limits": "Parent carnitine and acetyl species differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "pmid-2747840",
+    "pmid-7630861",
+    "pmid-3393261",
+    "pmid-11277932"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082",
+  "pmid": "2747840"
+}

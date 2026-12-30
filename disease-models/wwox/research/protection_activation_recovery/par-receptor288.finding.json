@@ -1,0 +1,30 @@
+{
+  "id": "par-receptor288",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 11,
+  "topics": [
+    "TRAK1",
+    "GABA",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:par-sst288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Competing mechanisms",
+  "finding": "Receptor availability and mitochondrial supply are distinct live explanations. More mitofusin did not restore morphology after Trak1 depletion in HeLa cells.",
+  "limits": "Receptor observations are abstract level. Interventions and cell type differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-28924745",
+    "pmid-16380713",
+    "pmid-33119838"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "28924745"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-sel264",
+  "classification": "EXPANSION",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 36,
+  "topics": [
+    "Glutamate",
+    "Redox",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-en264",
+    "finding:par-ld264",
+    "finding:par-sh264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Selection",
+  "finding": "Test energetic and redox recovery against weak activation after a strong event at both locations.",
+  "limits": "Separate injury, sensor and transport endpoints.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-38067105",
+    "pmid-24556569",
+    "pmid-26152695"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

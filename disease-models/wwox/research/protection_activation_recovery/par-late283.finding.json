@@ -1,0 +1,32 @@
+{
+  "id": "par-late283",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clearance283.md",
+  "line": 19,
+  "topics": [
+    "Activation",
+    "GABA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-cost283",
+    "finding:par-bulk283",
+    "finding:par-pvc283",
+    "finding:par-bal283"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "Discriminating observation",
+  "finding": "Require matched spikes, measured clearance and late physiological suppression, alongside excitation.",
+  "limits": "No WWOX pair result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "pmid-33097921",
+    "pmid-24062646"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082",
+  "pmid": "33097921"
+}

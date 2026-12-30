@@ -1,0 +1,27 @@
+{
+  "id": "par-rsk279",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 19,
+  "topics": [
+    "KATP",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-alt278"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Which error matters",
+  "finding": "Across 90 one-mouse omissions squared and absolute error move in opposite directions. Clipping reverses the squared benefit.",
+  "limits": "IT neurons. The endpoint is voltage after one pulse, not access to a second stimulus.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

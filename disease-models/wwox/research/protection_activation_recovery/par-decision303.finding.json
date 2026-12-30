@@ -1,0 +1,30 @@
+{
+  "id": "par-decision303",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "robust303.md",
+  "line": 21,
+  "topics": [
+    "Recovery",
+    "Timing",
+    "Neuroplastin"
+  ],
+  "related": [
+    "finding:par-sense303",
+    "finding:par-control303",
+    "finding:par-demand301"
+  ],
+  "context": "WWOX · cycle 303 · public research",
+  "endpoint": "Decision",
+  "finding": "Compare pause and recruitment route before choosing between energy support and calcium recovery.",
+  "limits": "Conditional research comparison only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.26",
+  "evidence_sets": [
+    "whole-brain-perturb",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "355c8825afdda558adf8d3b0dbb90a313a38ded4",
+  "portfolio": "RP-082"
+}

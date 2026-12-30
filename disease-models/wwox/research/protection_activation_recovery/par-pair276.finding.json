@@ -1,0 +1,31 @@
+{
+  "id": "par-pair276",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target276.md",
+  "line": 40,
+  "topics": [
+    "Kv3",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-cov276",
+    "finding:par-th276",
+    "finding:par-sub276"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Decision",
+  "finding": "Test upstream drive before adding a firing modulator to a substrate.",
+  "limits": "No paired therapeutic evidence or cell-specific causal attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "pmid-16343787",
+    "pmid-27522071"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082",
+  "pmid": "16343787"
+}

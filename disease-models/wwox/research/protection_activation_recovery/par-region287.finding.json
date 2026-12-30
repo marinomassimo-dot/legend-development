@@ -1,0 +1,29 @@
+{
+  "id": "par-region287",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mobility287.md",
+  "line": 19,
+  "topics": [
+    "SNPH",
+    "MYO6",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-pv287",
+    "finding:par-sst287"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Region check",
+  "finding": "Myo6 declines in both P17 regions relative to four mitochondrial markers.",
+  "limits": "Regional tissue cannot resolve guide-defined Pvalb cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082"
+}

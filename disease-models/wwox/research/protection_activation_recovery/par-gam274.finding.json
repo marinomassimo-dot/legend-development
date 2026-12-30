@@ -1,0 +1,28 @@
+{
+  "id": "par-gam274",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ion274.md",
+  "line": 38,
+  "topics": [
+    "Pyruvate",
+    "Gamma",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-cond274"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Fuel counterexample",
+  "finding": "Oscillations can persist with reduced amplitude on pyruvate replacement.",
+  "limits": "Rat CA3. No combination or glucose add-on test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-25538552"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "25538552"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-pyr289",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast289.md",
+  "line": 49,
+  "topics": [
+    "HCN",
+    "CA1",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-sub289",
+    "finding:par-post289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Non-target effect",
+  "finding": "The nanobody changed resting potential and sag decay in pyramidal neurons.",
+  "limits": "Four animals. Pairing is unresolved. No direct interneuron timing endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-43105255"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "43105255"
+}

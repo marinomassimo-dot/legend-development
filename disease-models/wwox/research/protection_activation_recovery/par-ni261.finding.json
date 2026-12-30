@@ -1,0 +1,29 @@
+{
+  "id": "par-ni261",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "voltage261.md",
+  "line": 11,
+  "topics": [
+    "HCN1",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-ct261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Non-identification",
+  "finding": "Activation and start assumptions move the inferred relative scale across one.",
+  "limits": "Bounds from sensitivity examples, no biological distribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-36129187",
+    "pmid-36453454",
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "36129187"
+}

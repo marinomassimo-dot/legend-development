@@ -1,0 +1,31 @@
+{
+  "id": "par-circuit278",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "fork278.md",
+  "line": 13,
+  "topics": [
+    "GRIN2D",
+    "Recruitment",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-cond278",
+    "finding:par-release277"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Alternative route",
+  "finding": "CA1 excitatory facilitation cannot be subtracted from a dentate inhibitory response.",
+  "limits": "Different measurements with overlapping investigators.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-43044834",
+    "pmid-40560934",
+    "pmid-42501328"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "43044834"
+}

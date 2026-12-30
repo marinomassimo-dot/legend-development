@@ -1,0 +1,28 @@
+{
+  "id": "par-scale302",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 21,
+  "topics": [
+    "Grin2d",
+    "Sst",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-reverse301",
+    "finding:par-fixed301"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Magnitude and direction",
+  "finding": "Relative Grin2d change favors the glutamatergic group but its absolute expression remains much lower.",
+  "limits": "Few molecules and litter sensitivity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

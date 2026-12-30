@@ -1,0 +1,27 @@
+{
+  "id": "par-tags299",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor299.md",
+  "line": 15,
+  "topics": [
+    "Syt2",
+    "Coverage",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-terminal298"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "Full counts",
+  "finding": "The 0.243 short sample contrast differs from a 0.952 arithmetic whole-gene comparison.",
+  "limits": "Different measurements in the same parietal samples.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082"
+}

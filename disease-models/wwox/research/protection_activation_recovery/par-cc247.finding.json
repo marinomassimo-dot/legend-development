@@ -1,0 +1,30 @@
+{
+  "id": "par-cc247",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "local247.md",
+  "line": 27,
+  "topics": [
+    "Creatine",
+    "NMDA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-pl247",
+    "finding:par-ps246"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Creatine counterexamples",
+  "finding": "Creatine can accompany secondary spikes or lower baseline output in different rat slice studies.",
+  "limits": "Indexed abstracts only. No pair or WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-18541342",
+    "pmid-12560125"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "18541342"
+}

@@ -1,0 +1,3 @@
+voltage_measure	records	with_failure	min_r	max_r	min_group_delta_mV	max_group_delta_mV	top2_deficit_share	top4_deficit_share
+delta	12	7	-0.7720397	0.8513468	-6.9820229	6.49624	0.6719975	0.9581562
+level	12	7	-0.7458617	0.8965135	-10.0059686	8.8855629	0.6719975	0.9581562

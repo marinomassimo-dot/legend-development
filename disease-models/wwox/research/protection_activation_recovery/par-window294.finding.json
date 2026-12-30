@@ -1,0 +1,29 @@
+{
+  "id": "par-window294",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 13,
+  "topics": [
+    "Relutrigine",
+    "Scn8a",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ref294",
+    "finding:par-criterion294"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Sodium alternative",
+  "finding": "The peak-to-persistent ratio at 10 Hz is 1.92 for fitted midpoints but 3.28 at half absolute effect.",
+  "limits": "Different assays. No free pediatric margin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-35037706"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "35037706"
+}

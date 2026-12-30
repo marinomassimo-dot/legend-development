@@ -1,0 +1,29 @@
+{
+  "id": "par-org275",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split275.md",
+  "line": 23,
+  "topics": [
+    "SLC4A8",
+    "SLC4A10",
+    "Organoids"
+  ],
+  "related": [
+    "finding:par-syn275",
+    "finding:par-tag275"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Human challenge",
+  "finding": "Human organoid ratio 2.451, opposite to mouse cortex. H9 merged table lacks the SLC4A10 symbol.",
+  "limits": "WiBR3 has two controls. H9 has one merged column per state.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "gse156243",
+    "gse126075"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082"
+}

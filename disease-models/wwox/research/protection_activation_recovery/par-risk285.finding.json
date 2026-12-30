@@ -1,0 +1,29 @@
+{
+  "id": "par-risk285",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "promoter285.md",
+  "line": 31,
+  "topics": [
+    "PPARGC1A",
+    "PVALB",
+    "Escalation"
+  ],
+  "related": [
+    "finding:par-tim284",
+    "finding:par-split285"
+  ],
+  "context": "WWOX · cycle 285 · public research",
+  "endpoint": "A possible cost of restoring firing",
+  "finding": "PV-specific deletion delays first seizure-like transition in a provoked preparation with more preceding events.",
+  "limits": "No reciprocal drug effect established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.08",
+  "evidence_sets": [
+    "pmid-34788174"
+  ],
+  "show_limits": true,
+  "source_blob": "c23f28a7a941ea0b4aef099b16ce510cd746654a",
+  "portfolio": "RP-082",
+  "pmid": "34788174"
+}

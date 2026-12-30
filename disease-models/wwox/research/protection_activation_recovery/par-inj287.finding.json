@@ -1,0 +1,28 @@
+{
+  "id": "par-inj287",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "mobility287.md",
+  "line": 7,
+  "topics": [
+    "SNPH",
+    "Demyelination",
+    "Activity"
+  ],
+  "related": [
+    "finding:par-anch286"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Activity burden",
+  "finding": "Increased injury under loss of anchoring after demyelination. Sodium channel block reduced injury.",
+  "limits": "Preserved activity not established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "pmid-24958879"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082",
+  "pmid": "24958879"
+}

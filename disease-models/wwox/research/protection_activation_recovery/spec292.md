@@ -1,0 +1,6 @@
+# Cycle 292 · Accessory-protein transfer, prospective checks within the exploratory loop
+
+1. Different first exons could have opposite effects or be a very minor component of total Fgf14. Check the two Ensembl r92 coding paths separately in deposited P17 estimates, and against direct junctions of the public P47T allelic mouse series. Primary site is the alternative first-exon junction. Additional non-junction signatures in the unique coding interval only assess sensitivity. Check Scn8a and Scn2a exon 5 boundaries, Scn8a skipped coding exon 18, common markers and the previously measured Nptn cassette. Use both strands, the first six million read-one sequences per available run, aggregate by experiment before comparing. Start with cerebellum, then cortex, one technical run per animal before its partner. Count post hoc sensitivities separately. No equivalence inference from sparse markers.
+2. Contrast effects on sodium availability with direct preterminal calcium evidence, especially where excitatory and inhibitory models differ.
+3. Test the Fgf14 contrast under replacement by alternative reference controls and assess guide label strength across cell classes.
+4. Ask when a structural gain could still leave phasic inhibition weak. No addition on the basis of an accessory-protein interaction alone.

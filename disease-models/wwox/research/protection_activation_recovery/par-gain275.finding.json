@@ -1,0 +1,29 @@
+{
+  "id": "par-gain275",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split275.md",
+  "line": 37,
+  "topics": [
+    "Recruitment",
+    "Adenosine",
+    "Gain"
+  ],
+  "related": [
+    "finding:par-pur275",
+    "finding:par-hit274"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Baseline sensitivity",
+  "finding": "A separate baseline rise can make a sustained reduction look almost recovered. Distinguish absolute and conditioned changes.",
+  "limits": "Illustrative rescaling across groups. No paired estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "pmid-16364904"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082",
+  "pmid": "16364904"
+}

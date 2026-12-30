@@ -1,0 +1,30 @@
+{
+  "id": "par-ls260",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 35,
+  "topics": [
+    "GABA",
+    "SLC38A1",
+    "pH"
+  ],
+  "related": [
+    "finding:par-rt260",
+    "finding:par-pr260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Receiver and supply",
+  "finding": "Preserved maximal GABA response can coexist with reduced submaximal responses. Check receptor efficacy alongside precursor use.",
+  "limits": "Different circuits, strong acid challenge and possible buffer effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-32668809",
+    "pmid-24780768"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "32668809"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-mismatch289",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 59,
+  "topics": [
+    "Timing",
+    "Movement",
+    "Optotagging"
+  ],
+  "related": [
+    "finding:par-state289",
+    "finding:par-flip289",
+    "finding:par-task288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Support failure",
+  "finding": "None of the 18 held-out animal by polarity cells supported the movement comparison in ten-trial blocks.",
+  "limits": "Cannot infer a lack of state effects. The optical window may miss early arrivals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

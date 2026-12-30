@@ -1,0 +1,26 @@
+{
+  "id": "par-coverage280",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-flat279"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Archive scope",
+  "finding": "No passing fit among 85,503 zero-spike command opportunities. Another 86,890 single counts lack spike time.",
+  "limits": "Command opportunities can share drivers.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082"
+}

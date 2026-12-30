@@ -1,0 +1,27 @@
+{
+  "id": "par-spec288",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specimen288.md",
+  "line": 59,
+  "topics": [
+    "Optotagging",
+    "Pvalb",
+    "Sst"
+  ],
+  "related": [
+    "finding:par-fixed287"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Screen fragility",
+  "finding": "Paired screening retained 38 of 133 candidates and none in four negative timings.",
+  "limits": "Only two Pvalb and zero Sst animals support the comparison after screening.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082"
+}

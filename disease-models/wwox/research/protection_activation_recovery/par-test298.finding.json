@@ -1,0 +1,32 @@
+{
+  "id": "par-test298",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 25,
+  "topics": [
+    "Syt2",
+    "Fgf14",
+    "Gabrg2"
+  ],
+  "related": [
+    "finding:par-terminal298",
+    "finding:par-fg298",
+    "finding:par-shift298",
+    "finding:par-decision295"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Decision",
+  "finding": "Assess terminal composition and release timing before treating RNA changes as a deficit.",
+  "limits": "No joint exposure or benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425",
+    "gse158682",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

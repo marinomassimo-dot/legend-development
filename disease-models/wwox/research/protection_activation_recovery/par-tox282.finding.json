@@ -1,0 +1,29 @@
+{
+  "id": "par-tox282",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "combined282.md",
+  "line": 9,
+  "topics": [
+    "GABA",
+    "Inhibition",
+    "Clearance"
+  ],
+  "related": [
+    "finding:par-pair282",
+    "finding:par-rvs281"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "What was measured",
+  "finding": "The spike-sensitive measurement is medium accumulation after prolonged depolarization. Early delivery can diverge from late transmission.",
+  "limits": "No late train or postsynaptic endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-33097921"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "33097921"
+}

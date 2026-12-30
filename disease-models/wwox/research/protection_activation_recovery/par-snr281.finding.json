@@ -1,0 +1,26 @@
+{
+  "id": "par-snr281",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "later281.md",
+  "line": 9,
+  "topics": [
+    "Noise",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rvs281"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "Sensitivity",
+  "finding": "A higher signal restriction leaves 3 disagreements among just 64 of 169 pairs.",
+  "limits": "Selection may exclude weak functional responses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082"
+}

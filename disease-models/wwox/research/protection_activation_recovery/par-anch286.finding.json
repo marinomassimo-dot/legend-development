@@ -1,0 +1,30 @@
+{
+  "id": "par-anch286",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "coupling286.md",
+  "line": 23,
+  "topics": [
+    "ATP",
+    "AMPK",
+    "MYO6",
+    "SNPH"
+  ],
+  "related": [
+    "finding:par-pre286",
+    "finding:par-mix286"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Local recruitment",
+  "finding": "Myo6 manipulations speed excitatory recovery with syntaphilin present.",
+  "limits": "Different stimulus for ATP. Not an inhibitory or WWOX preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "pmid-33020662"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082",
+  "pmid": "33020662"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-sleep295",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "history295.md",
+  "line": 9,
+  "topics": [
+    "Gabrg2",
+    "Splicing",
+    "Modulation"
+  ],
+  "related": [
+    "finding:par-gaba294",
+    "finding:par-igcomp"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Pharmacological counterexample",
+  "finding": "Gamma-2 long-form loss did not blunt all modulators. Two sedative effects increased.",
+  "limits": "Sleep and affinity cannot resolve useful inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-10880692"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "10880692"
+}

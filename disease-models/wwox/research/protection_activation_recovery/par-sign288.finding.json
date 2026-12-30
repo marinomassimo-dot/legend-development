@@ -1,0 +1,28 @@
+{
+  "id": "par-sign288",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specimen288.md",
+  "line": 63,
+  "topics": [
+    "Pvalb",
+    "Recruitment",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-one288",
+    "finding:par-spec288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Apparent persistence",
+  "finding": "Median late versus early changes reversed between flash polarities in all five main Pvalb mice.",
+  "limits": "Two mice retained by paired criteria. Starting-state comparisons lack common support.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082"
+}

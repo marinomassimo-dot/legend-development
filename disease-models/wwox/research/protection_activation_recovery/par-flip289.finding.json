@@ -1,0 +1,29 @@
+{
+  "id": "par-flip289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 57,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-new289",
+    "finding:par-all289",
+    "finding:par-sign288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Transfer failed for the two-sign claim",
+  "finding": "Only two of three supported paired Pvalb sessions retain the two directions by median. None retain both by mean.",
+  "limits": "White-flash decline recurs. No disease or inhibitory specificity established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

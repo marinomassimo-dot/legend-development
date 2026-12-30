@@ -1,0 +1,28 @@
+{
+  "id": "par-su256",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source256.md",
+  "line": 23,
+  "topics": [
+    "SLC7A11",
+    "GSR",
+    "GCLC"
+  ],
+  "related": [
+    "finding:par-mi256",
+    "finding:par-rs255"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Supply mismatch",
+  "finding": "Astrocyte-enriched Gsr and Gclc rose despite lower Slc7a11. No uniform redox shift across lineages.",
+  "limits": "Sparse genes, no new synthesis or uptake measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-sub276",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "target276.md",
+  "line": 15,
+  "topics": [
+    "SLC4A8",
+    "PVALB",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-exc276"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Unresolved source",
+  "finding": "The inhibitory comparison retains six mutant Slc4a8 UMIs with marker matching and one with stricter selection.",
+  "limits": "No reliable direction or PV assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082"
+}

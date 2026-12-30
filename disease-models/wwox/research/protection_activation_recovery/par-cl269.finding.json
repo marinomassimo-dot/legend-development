@@ -1,0 +1,28 @@
+{
+  "id": "par-cl269",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange269.md",
+  "line": 5,
+  "topics": [
+    "SLC9A1",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-de268"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Presynaptic clue",
+  "finding": "PV deletion of Nhe1 reduced miniature frequency despite larger amplitude.",
+  "limits": "Not per spike. Alkalinization did not restore frequency in the Results.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-30541023"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "30541023"
+}

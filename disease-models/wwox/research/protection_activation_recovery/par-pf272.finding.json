@@ -1,0 +1,29 @@
+{
+  "id": "par-pf272",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "charge272.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "Recruitment",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-vd272",
+    "finding:par-vt267"
+  ],
+  "context": "WWOX · cycle 272 · public research",
+  "endpoint": "Passive failure",
+  "finding": "Passive long-input means overshoot a command already producing clear spikes in each pyramidal group.",
+  "limits": "Insufficient for estimating empirical rheobase or subtype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.94",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "527a4338c50421d4e57cc6d7635d6b8ca8bcbb39",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

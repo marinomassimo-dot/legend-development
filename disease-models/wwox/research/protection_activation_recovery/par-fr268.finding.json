@@ -1,0 +1,28 @@
+{
+  "id": "par-fr268",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "return268.md",
+  "line": 22,
+  "topics": [
+    "Astrocytes",
+    "Neurons",
+    "pH"
+  ],
+  "related": [
+    "finding:par-dn268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Fraction after two durations",
+  "finding": "Late fraction lower bounds in neurons exceed upper bounds in astrocytes in both scenarios at two event lengths.",
+  "limits": "Conditional on equal weights, nesting and reported SEM. No absolute-time inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-27358457"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

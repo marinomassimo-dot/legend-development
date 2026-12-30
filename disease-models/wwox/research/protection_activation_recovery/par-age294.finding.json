@@ -1,0 +1,29 @@
+{
+  "id": "par-age294",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 17,
+  "topics": [
+    "Splicing",
+    "Scn8a",
+    "Scn2a"
+  ],
+  "related": [
+    "finding:par-path293"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Developmental control",
+  "finding": "The fifth-exon proportions change with age in both mouse genes. Human A and N voltage midpoints shift on both activation and inactivation.",
+  "limits": "Not a stage correction in mouse cerebellum.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-34425903",
+    "pmid-38771640"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "34425903"
+}

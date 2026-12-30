@@ -1,0 +1,33 @@
+{
+  "id": "par-test281",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "later281.md",
+  "line": 29,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-hypox281",
+    "finding:par-gad281",
+    "finding:par-calyx281",
+    "finding:par-del281"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "Decision",
+  "finding": "Test reserve and precursor effects against measured suppression of firing after matched recruitment.",
+  "limits": "No effective coexposure demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "pmid-1316953",
+    "pmid-1971006",
+    "pmid-29430661"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082",
+  "pmid": "1316953"
+}

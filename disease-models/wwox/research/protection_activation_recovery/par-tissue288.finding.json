@@ -1,0 +1,30 @@
+{
+  "id": "par-tissue288",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specimen288.md",
+  "line": 37,
+  "topics": [
+    "SNPH",
+    "MYO6",
+    "Organoid"
+  ],
+  "related": [
+    "finding:par-guide288",
+    "finding:par-region287"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Human and whole-tissue challenge",
+  "finding": "Organoid SNPH/MYO6 moves opposite to the mouse guide-labelled Pvalb result. Coding annotation changes the mouse cortical direction.",
+  "limits": "Tissue composition and transcript allocation unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "gse156243",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082"
+}

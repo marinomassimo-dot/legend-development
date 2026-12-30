@@ -1,0 +1,28 @@
+{
+  "id": "par-pam277",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "burden277.md",
+  "line": 31,
+  "topics": [
+    "GRIN2D",
+    "Interneurons",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ei276"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Target cell",
+  "finding": "Charge increased onto interneurons but pyramidal compound depolarization fell from 5.5 to 4 mV.",
+  "limits": "P11–15 mouse CA1. Interneurons not PV-specific.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-40560934"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "40560934"
+}

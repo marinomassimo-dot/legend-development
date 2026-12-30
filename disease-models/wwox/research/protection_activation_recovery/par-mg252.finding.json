@@ -1,0 +1,27 @@
+{
+  "id": "par-mg252",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary252.md",
+  "line": 7,
+  "topics": [
+    "Potassium",
+    "Recruitment",
+    "Excitability"
+  ],
+  "related": [
+    "finding:par-tc251"
+  ],
+  "context": "WWOX · cycle 252 · public research",
+  "endpoint": "Measured gain",
+  "finding": "A local K increment near 0.7 mM depolarized cortical pyramidal neurons by 4.2 mV and altered threshold distance.",
+  "limits": "No evidence of cortical PV axon or WWOX transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.74",
+  "evidence_sets": [
+    "pmid-31365863"
+  ],
+  "show_limits": true,
+  "source_blob": "07ea46e6cf477373586a2d86c0da89656e733664",
+  "portfolio": "RP-082"
+}

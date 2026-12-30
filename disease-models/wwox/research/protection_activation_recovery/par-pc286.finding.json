@@ -1,0 +1,30 @@
+{
+  "id": "par-pc286",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "coupling286.md",
+  "line": 25,
+  "topics": [
+    "AMPK",
+    "Creatine",
+    "CKB"
+  ],
+  "related": [
+    "finding:par-pre286"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Buffer countercheck",
+  "finding": "Direct PCr inhibition loses support with purification. Keep indirect regulation open.",
+  "limits": "Renal transport and intracellular localization do not establish terminal uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "pmid-16278246",
+    "pmid-24727412",
+    "pmid-20462973"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082",
+  "pmid": "16278246"
+}

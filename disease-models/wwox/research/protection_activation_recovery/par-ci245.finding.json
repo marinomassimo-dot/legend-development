@@ -1,0 +1,28 @@
+{
+  "id": "par-ci245",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "contrast245.md",
+  "line": 9,
+  "topics": [
+    "HCAR2",
+    "Microglia",
+    "CST7"
+  ],
+  "related": [
+    "finding:par-no245",
+    "finding:par-cs244"
+  ],
+  "context": "WWOX · cycle 245 · public research",
+  "endpoint": "Cell identity",
+  "finding": "Reactive-marker association weakens within mutant hippocampus.",
+  "limits": "No assignment to neurons or microglia.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.67",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "ad95e022e30e044a00f9ddffa4446ee57bb6bf99",
+  "portfolio": "RP-082"
+}

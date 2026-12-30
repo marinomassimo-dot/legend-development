@@ -1,0 +1,28 @@
+{
+  "id": "par-rs255",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "duration255.md",
+  "line": 31,
+  "topics": [
+    "GSR",
+    "GCLC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-id255",
+    "finding:par-tr255"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Redox split",
+  "finding": "Gsr and Gclc means rose in the astrocyte-enriched gate and fell in excitatory-enriched profiles.",
+  "limits": "Small glial counts, no functional rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082"
+}

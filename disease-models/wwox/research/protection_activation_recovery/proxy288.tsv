@@ -1,0 +1,4 @@
+assumption	mass_ratio	molar_ratio	hypothetical_index	low_corner	high_corner	potency_ratio
+reported_free	1.8786611	1.8038637	0.5314956	0.1717965	1.6483582	3.3939394
+from_rounded_binding	1.865356	1.7910883	0.5277314	0.1705798	1.6366841	3.3939394
+total	3.1743777	3.0479924	0.8980692	0.290285	2.7852344	3.3939394

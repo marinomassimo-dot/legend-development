@@ -1,0 +1,28 @@
+{
+  "id": "par-spec275",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "split275.md",
+  "line": 21,
+  "topics": [
+    "SCAR12",
+    "Composition",
+    "SLC4A10"
+  ],
+  "related": [
+    "finding:par-tag275"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Specificity check",
+  "finding": "Of 2500 reference-matched ratios, 113 moved as far in all three regions, 279 on average.",
+  "limits": "Overlapping comparison genes. No test of causality.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082"
+}

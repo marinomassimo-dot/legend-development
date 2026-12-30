@@ -1,0 +1,27 @@
+{
+  "id": "par-overlap295",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history295.md",
+  "line": 23,
+  "topics": [
+    "Splicing",
+    "Gabrg2",
+    "Nptn"
+  ],
+  "related": [
+    "finding:par-library295"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Overlapping words",
+  "finding": "In 76-base reference words, 23 of 47 Gabrg2 inclusion start positions can support the other boundary as well.",
+  "limits": "Start geometry without a uniform sampling assumption.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082"
+}

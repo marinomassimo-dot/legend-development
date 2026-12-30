@@ -1,0 +1,28 @@
+{
+  "id": "par-rev284",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "signal284.md",
+  "line": 15,
+  "topics": [
+    "Wwox",
+    "PPARGC1A",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-four284",
+    "finding:par-trunc284"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "Reverse question",
+  "finding": "Wwox RNA falls to 0.779 and 0.781 across controls under Ppargc1a guides. Test the reverse association.",
+  "limits": "Screen lead with 87 Wwox UMIs. No evidence yet of direct regulation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082"
+}

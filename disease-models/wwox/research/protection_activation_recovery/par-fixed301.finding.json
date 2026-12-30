@@ -1,0 +1,29 @@
+{
+  "id": "par-fixed301",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "refine301.md",
+  "line": 19,
+  "topics": [
+    "Control",
+    "Sst",
+    "Syt7"
+  ],
+  "related": [
+    "finding:par-coverage301",
+    "finding:par-panel301",
+    "finding:par-marker301"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Fixed target check",
+  "finding": "Holding target nuclei and weights fixed, the class ratio moves from 1.357 to 1.126 against one comparator only.",
+  "limits": "Neither choice is proven unbiased.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082"
+}

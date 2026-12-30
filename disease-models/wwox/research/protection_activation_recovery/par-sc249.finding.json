@@ -1,0 +1,27 @@
+{
+  "id": "par-sc249",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunit249.md",
+  "line": 5,
+  "topics": [
+    "KCNQ5",
+    "PVALB",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:par-mx249"
+  ],
+  "context": "WWOX · cycle 249 · public research",
+  "endpoint": "Scale challenge",
+  "finding": "Pvalb minus other interneuron changes are −1.97 and −4.53 CPM despite higher relative ratios.",
+  "limits": "Low reference levels amplify relative change. CPM is compositional.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.71",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "277085b0a3294a7d6e4e2338212fbf71923f1ae5",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-ado289",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "contrast289.md",
+  "line": 17,
+  "topics": [
+    "Adenosine",
+    "Creatine",
+    "Energy"
+  ],
+  "related": [
+    "finding:par-depart288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Counterexample to sufficient reserve",
+  "finding": "Raising cytosolic phosphocreatine did not prevent synaptic depression during uncoupling in one slice report.",
+  "limits": "Extreme metabolic challenge. No kinetics for native activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-9017669"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "9017669"
+}

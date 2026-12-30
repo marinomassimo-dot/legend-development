@@ -1,0 +1,35 @@
+{
+  "id": "par-criterion290",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 29,
+  "topics": [
+    "Kv3",
+    "HCN",
+    "Energy",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-node290",
+    "finding:par-ap290",
+    "finding:par-rest290",
+    "finding:par-flash290",
+    "finding:par-fit289"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Decision criteria",
+  "finding": "Use output per command with failures alongside distal delay and energy in successful trials.",
+  "limits": "Conditional research comparison only. The causal direction is unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-33704414",
+    "pmid-35001871",
+    "pmid-29656010"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "33704414"
+}

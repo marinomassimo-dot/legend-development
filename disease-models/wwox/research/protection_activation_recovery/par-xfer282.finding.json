@@ -1,0 +1,30 @@
+{
+  "id": "par-xfer282",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "combined282.md",
+  "line": 23,
+  "topics": [
+    "Microglia",
+    "THBS1",
+    "TNFAIP3"
+  ],
+  "related": [
+    "finding:par-rna282",
+    "finding:par-lp280"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Concordance and contradiction",
+  "finding": "P47T hippocampus shows all five directions, but TNFAIP3 and THBS1 decrease in P17 neuronal deletion cortex.",
+  "limits": "Models, mixtures, regions and age differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "gse215425",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082"
+}

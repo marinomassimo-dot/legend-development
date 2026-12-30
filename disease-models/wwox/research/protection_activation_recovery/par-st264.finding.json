@@ -1,0 +1,27 @@
+{
+  "id": "par-st264",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 16,
+  "topics": [
+    "SLC4A4",
+    "Sodium"
+  ],
+  "related": [
+    "finding:par-bc264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Stoichiometry",
+  "finding": "Changing the assumed bicarbonate stoichiometry can close the window again.",
+  "limits": "No native isoform or stoichiometry assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-38067105"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

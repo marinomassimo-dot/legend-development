@@ -1,0 +1,29 @@
+{
+  "id": "par-p47292",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "accessory292.md",
+  "line": 21,
+  "topics": [
+    "Scn8a",
+    "Fgf14",
+    "Wwox",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-a292",
+    "finding:par-label292"
+  ],
+  "context": "WWOX · cycle 292 · public research",
+  "endpoint": "Allelic check",
+  "finding": "Four regions show lower median-normalized Fgf14 in P47T mice, but specificity falls relative to Scn1a and Scn2a.",
+  "limits": "Overlapping animals. One variant male in cerebellum.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.15",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "044c2ab2fb08733dd9d8b0d8bab19408763290f0",
+  "portfolio": "RP-082"
+}

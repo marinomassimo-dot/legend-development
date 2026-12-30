@@ -1,0 +1,31 @@
+{
+  "id": "par-peak288",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 31,
+  "topics": [
+    "Mitofusin",
+    "Exposure",
+    "Potency"
+  ],
+  "related": [
+    "finding:par-nerve288",
+    "finding:par-exposure288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Sensitivity to the endpoint",
+  "finding": "The ordering by molar brain exposure reverses on scaling to the nominal peripheral potency.",
+  "limits": "CNS transfer of a peripheral potency estimate is hypothetical.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-34415150",
+    "pmid-36507849",
+    "pmid-39284622"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "34415150"
+}
