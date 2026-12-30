@@ -1,0 +1,28 @@
+{
+  "id": "timing-boundary",
+  "source": "n13.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SNAP25",
+    "P47T"
+  ],
+  "related": [
+    "finding:timing-mixture",
+    "finding:timing-flag"
+  ],
+  "context": "Adult hippocampal P47T, common acceptor for Snap25 exon 5 exits.",
+  "endpoint": "Corrected secondary comparison",
+  "finding": "Excluding the alternative entry from the exit denominator changes the estimated exit difference from \u22127.29 to \u22124.06 points. The primary entrance remains \u22124.32.",
+  "limits": "Correction replaces the old exit magnitude. Same libraries, distinct local measurements. Neither establishes terminal output.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "618bd26037d26d577379bcebdff61d2eb4c90f8a",
+  "line": 30,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

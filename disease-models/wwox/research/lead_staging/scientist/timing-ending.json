@@ -1,0 +1,15 @@
+{
+  "kind": "MECH",
+  "title": "A competing ATP2B2 ending could uncouple an RNA marker from terminal calcium recovery",
+  "tag": "IPOTESI",
+  "status": "open",
+  "source": "Kepler LL4-KE-PV-20261230. Normal mouse processed long reads linked to PMID 38594596, compared with GSE158681, GSE158682, GSE215425 and GSE156243.",
+  "causal_statement": "If a 172-base inclusion can terminate on distinct paths, redistribution among those paths in a subset of inhibitory cells might preserve a marker while altering the protein that determines terminal calcium recovery. An unproductive transcript or cell mixture can account for the marker with no change in pump function.",
+  "falsifier": "Retire the protein route if reciprocal local changes do not alter terminal protein identity or pump activity. If calcium clearance and delayed release remain normal at matched arrivals, remove the proposed link to loss of the next response.",
+  "transfer_limit": "Most joint direct tags in labelled inhibitory cells map to one barcode. The adult allele fails technical stability for entry. No evidence of translation of the competing path in WWOX loss.",
+  "links": [
+    "[Competing exits](terminal_timing_20261230/n7.md)",
+    "[Cell support](terminal_timing_20261230/n11.md)",
+    "[Technical challenge](terminal_timing_20261230/n14.md)"
+  ]
+}

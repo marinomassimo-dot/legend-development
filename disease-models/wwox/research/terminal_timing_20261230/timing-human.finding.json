@@ -1,0 +1,28 @@
+{
+  "id": "timing-human",
+  "source": "n9.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "PMCA"
+  ],
+  "related": [
+    "finding:timing-ending",
+    "finding:receiver-tail"
+  ],
+  "context": "Human WWOX loss, six organoid libraries.",
+  "endpoint": "Alternative ATP2B2 exit",
+  "finding": "One direct exit observation across two controls and seven across four loss libraries leave a per-cell splice shift unresolved.",
+  "limits": "One stem-cell background, sparse reads and changing denominator. No terminal protein observation.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "b0dd4f95175eb18217e87ac176d75a6cdb9d8567",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

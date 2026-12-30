@@ -1,0 +1,5 @@
+srr	allele	n	q20	codon_q30	entire_exon	exact_ge45	offsets	max_at_offset
+SRR21892155	WT	6	6	6	2	5	3	3
+SRR21892155	P47T	4	3	4	3	4	3	2
+SRR21892156	WT	3	3	3	2	2	3	1
+SRR21892156	P47T	3	3	3	1	3	3	1

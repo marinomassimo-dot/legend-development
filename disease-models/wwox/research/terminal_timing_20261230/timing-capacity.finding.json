@@ -1,0 +1,30 @@
+{
+  "id": "timing-capacity",
+  "source": "n13.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SNAP25",
+    "GABA"
+  ],
+  "related": [
+    "finding:timing-boundary",
+    "finding:timing-pause"
+  ],
+  "context": "Linear mixture of the two SNAP-25 forms with unchanged total protein.",
+  "endpoint": "Output sensitivity to a uniform shift",
+  "finding": "Even assigning zero activity to the alternative form gives a 4.57% fall on the entrance scale. Striatal inhibitory first peaks were unresolved between isoform rescues in another study.",
+  "limits": "A conditional illustration only. Excitatory charge, nonlinear assembly and changes in rare terminals cannot be equated to an inhibitory Wwox response.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425",
+    "pmid-17728451",
+    "pmid-19043548"
+  ],
+  "source_blob": "618bd26037d26d577379bcebdff61d2eb4c90f8a",
+  "line": 34,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

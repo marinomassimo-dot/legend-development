@@ -1,0 +1,27 @@
+{
+  "id": "timing-barcode",
+  "source": "n11.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:timing-ending"
+  ],
+  "context": "Normal hippocampal mouse data. Same read and local path in two processed views.",
+  "endpoint": "Concentration of the 172-only signal",
+  "finding": "In the joint read restriction, 25 of 26 inhibitory direct tags are in one barcode. The two processed views are not nested.",
+  "limits": "Seven complete labelled libraries. Distinct tags are not independent animals, PV identity or evidence of translated product.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "source_blob": "8ebeaf76ed440bcdac865082d5c37f3a26437c4c",
+  "line": 24,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

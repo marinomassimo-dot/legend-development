@@ -1,0 +1,30 @@
+{
+  "id": "timing-age",
+  "source": "n6.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "NPTN",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:receiver-isoforms",
+    "finding:timing-pumps"
+  ],
+  "context": "P17 Syn hippocampus compared with normal excitatory P14\u2013P21 reference slopes.",
+  "endpoint": "Single maturation offset for Nptn and Gabrg2",
+  "finding": "The measured tissue shifts would require \u22124.96 versus \u22121.16 days on a linear share scale. A global knockout contrast is closer on log odds.",
+  "limits": "Equivalent displacements only. Mixed cell types, sparse control series and assay-dependent slopes cannot date the mutant cells.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682",
+    "pmid-38594596"
+  ],
+  "source_blob": "0ded1bf33fc73483646c38fa1a6ae8e8109f34d3",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

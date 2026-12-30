@@ -1,0 +1,30 @@
+{
+  "id": "timing-ending",
+  "source": "n7.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "PMCA",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:receiver-tail",
+    "finding:timing-bridge"
+  ],
+  "context": "Normal mouse hippocampal long-read alignments at Atp2b2, eight libraries.",
+  "endpoint": "What follows the 172-base exon",
+  "finding": "187 of 239 classified 172-containing paths go directly to the terminal exon and 52 contain a second exon. The entry alone does not identify a unique ending.",
+  "limits": "Strong leverage by one library. Different terminal sequence predictions and internal immunogen similarity do not establish translation or antibody cross-reactivity.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-38594596",
+    "pmid-19025983"
+  ],
+  "source_blob": "45699cdf3c1ad76259d6e415a9f081bd124c865f",
+  "line": 11,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}
