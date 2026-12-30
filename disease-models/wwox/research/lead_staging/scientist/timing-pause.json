@@ -1,0 +1,15 @@
+{
+  "kind": "MECH",
+  "title": "Inhibition can miss the return interval from either side",
+  "tag": "IPOTESI",
+  "status": "open",
+  "source": "Kepler LL4-KE-PV-20261230. PMID 34634460 Table 1 and Fig. 6, external contrasts PMID 20927409 Figs. 6 and 8 and PMID 27486107 Figs. 3 to 6.",
+  "causal_statement": "In neuronal Wwox loss, excess delayed inhibitory release after recovered presynaptic recruitment could suppress the first required response. A competing history is discharge synchronized to the end of inhibition. Both can coexist and change the value of more reliable PV firing.",
+  "falsifier": "Drop excess delayed delivery if matched arriving impulses give normal delayed release and recipient suppression. Drop the offset account if blank-trial spikes and their synchrony remain normal after aligning to the end of measured conductance. Require the evoked response to recover independently.",
+  "transfer_limit": "The Wwox pulse is imposed current. Other studies use a separate buffer mutation, paired trains or an optically recruited preparation. No benefit or harm from a drug combination demonstrated.",
+  "links": [
+    "[Paired response](terminal_timing_20261230/n1.md)",
+    "[Return and threshold](terminal_timing_20261230/n12.md)",
+    "[Functional distinction](terminal_timing_20261230/n14.md)"
+  ]
+}

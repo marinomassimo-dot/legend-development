@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Verify atlas, provisional mechanisms, replay and report",
+  "CURRENT_STATE": "No undirected vote counting. A check must retain contrary source and failed forecast. Verify actual links and replay before closing.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -499,6 +499,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "steps": [
+        {
+          "step": "What remains after separating evidence by origin?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does the provisional explanation have an explicit alternative and a functional falsifier?",
+          "status": "TODO"
+        },
+        {
+          "step": "Do source and table checks reproduce the corrected observations?",
+          "status": "TODO"
+        },
+        {
+          "step": "Are limits, links, classifications and decision visible to readers?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }

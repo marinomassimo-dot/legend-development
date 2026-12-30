@@ -1,0 +1,29 @@
+{
+  "id": "timing-release",
+  "source": "n12.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:timing-pause",
+    "finding:timing-retention"
+  ],
+  "context": "Cortical pyramidal measurements in neuronal Wwox deletion, compared with a separate optical model.",
+  "endpoint": "Remaining voltage gap and unwanted spikes after inhibition",
+  "finding": "Only 0.90 mV of the 4.08 mV difference in the group-mean gap to threshold after a pulse comes from rebound. Score blank intervals and requested inputs separately.",
+  "limits": "Different measurement conditions. No threshold at offset, no matched native inhibition and no proof of rebound spikes. Optical results depend on seizure state.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-27486107"
+  ],
+  "source_blob": "7c3f3b73c2db2e1fdbded58e2a1935b35a536687",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

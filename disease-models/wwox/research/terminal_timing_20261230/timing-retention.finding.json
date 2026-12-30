@@ -1,0 +1,27 @@
+{
+  "id": "timing-retention",
+  "source": "n2.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:timing-pause",
+    "finding:receiver-site"
+  ],
+  "context": "Wwox neuronal deletion, cortical spontaneous currents. Published plot, conditional calculation.",
+  "endpoint": "Fraction of events compatible with pure omission",
+  "finding": "Across the tested thresholds and pixel margins, the most permissive bound on the retained fraction is 0.491 if all remaining events are unchanged. The printed frequency ratio is 0.816.",
+  "limits": "The time and cell weighting of rate and event distributions is unknown. Different animals, imposed chloride and detection limit transfer. No inference of cell loss.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "source_blob": "7792197fc12d16432b0f691d2e630bfc808f880d",
+  "line": 17,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

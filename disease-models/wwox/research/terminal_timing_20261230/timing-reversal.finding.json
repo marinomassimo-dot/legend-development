@@ -1,0 +1,29 @@
+{
+  "id": "timing-reversal",
+  "source": "n10.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "ATP6V0A1",
+    "P47T"
+  ],
+  "related": [
+    "finding:timing-pumps",
+    "finding:timing-collision"
+  ],
+  "context": "Adult P47T hippocampus. Two acquisitions within each of ten labels.",
+  "endpoint": "Stability of the planned entrance contrasts",
+  "finding": "Atp2b2 moves from \u22125.10 to +11.03 percentage points and Atp6v0a1 from \u22121.13 to +0.97. Withdraw a stable joint decrease for this comparison.",
+  "limits": "Conditional on deposited labels. Technical runs share material. Neither this adult allele nor a local entrance is a direct replicate of P17 deletion.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "551b056671fb6057d354b704076facfa32582c4d",
+  "line": 21,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

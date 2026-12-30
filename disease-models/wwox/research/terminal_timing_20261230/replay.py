@@ -43,4 +43,5 @@ def replay(d,out):
     if p.stem=='coverage':continue
     q=out/p.name
     print(p.name,'ok' if q.is_file()and q.read_bytes()==p.read_bytes()else 'CHECK')
+    assert q.is_file()and q.read_bytes()==p.read_bytes(),p.name
 if __name__=='__main__':replay(*[Path(t).resolve()for t in sys.argv[1:]])

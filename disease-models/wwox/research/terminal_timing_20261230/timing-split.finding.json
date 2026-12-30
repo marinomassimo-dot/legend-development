@@ -1,0 +1,28 @@
+{
+  "id": "timing-split",
+  "source": "n14.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "ATP6V0A1"
+  ],
+  "related": [
+    "finding:timing-flag",
+    "finding:timing-reversal"
+  ],
+  "context": "Adult mouse hippocampal technical repeats. Fixed informative depths within labels.",
+  "endpoint": "Read allocation discrepancy",
+  "finding": "The Atp2b2 acquisition gap is 16.13 points against 5.40 conditional SD. Atp6v0a1 gives 2.09 versus 1.74. The former remains large without F4.",
+  "limits": "Post hoc contrast. Finite read allocation assumes exchangeability. Several other sites also deviate. Not a genotype test.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "9aa74ef7a605f4db3176e9379bbdd9016a1119aa",
+  "line": 24,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}
