@@ -46,7 +46,7 @@ def main():
         for name,*params in steps:
             if args.only and name not in args.only:continue
             print('checking',name,flush=True)
-            subprocess.run([sys.executable,'-B','-c',CODE,out,name+'.py',*params],cwd=ROOT,
+            subprocess.run([sys.executable,'-B','-c',CODE,out,ROOT/(name+'.py'),*params],cwd=ROOT,
                            env=dict(os.environ,OPENBLAS_NUM_THREADS='1'),check=True)
         generated={f.name for f in Path(out).glob('*.tsv')}
         expected={f.name for f in ROOT.glob('*.tsv')}-{'decisions.tsv'}

@@ -615,20 +615,21 @@
         },
         {
           "step": "Test the alternative of a variable postsynaptic effect and consolidate registers",
-          "status": "IN_PROGRESS",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 4, identical failure distributions and target pairs"
         },
         {
           "step": "Review both orders, Atlas, evidence and next questions",
-          "status": "TODO",
+          "status": "IN_PROGRESS",
           "owner": "SCI_CODEX"
         }
       ]
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR17 inhibition_return/IR17.md section 3, patch-seq and later response",
-    "first_incomplete_work": "Section 4 and review of public decision, rankings, registers and derived views",
+    "last_verified_result": "IR17 inhibition_return/IR17.md section 4, identical failure distributions and target pairs",
+    "first_incomplete_work": "Consolidate all grades against the newest shared ranks, verify the published-data replay and the final linked maps, close this window only",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
     "last_close": "2026-12-30T06:51:17Z"
   },

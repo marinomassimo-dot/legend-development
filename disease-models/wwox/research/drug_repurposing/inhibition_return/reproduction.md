@@ -34,3 +34,14 @@ python3 -B replay.py "$CACHE" "$FILES"
 The IR notes are targeted figure, section, data and code checks. They do not constitute a complete read of every referenced article. No new whole-paper registry claim is made. Eligibility, rejection, omission and changes to controls are recorded beside each result. A classifier threshold in a synthetic challenge is a decision rule for that calculation. Monte Carlo repetitions are not biological replicates. The synthetic timing and ion analyses have no individual or clinical interpretation.
 
 If the medium SQLite release was discarded after extraction, use `--cached-only` for the offline replay. This checks 136 of 196 rate-control rows. The other 60 need the original previous-pulse and recording-time fields from the medium database. The small release lacks these records. The restricted check reports that exclusion and never overwrites the full table. Use the full replay with the medium database to check all rows. [Reconciliation](reconcile.py) uses the independent closing edition in addition to the frozen opening decision series.
+
+## 4. Independent arithmetic and map checks
+
+[Direct contrast checks](check_contrasts.py) rebuild 18 amplitude and moment estimates from the extracted pulses by an alternative implementation, including explicit ordered triples in place of dynamic programming. This checks analysis code on the same recorded observations. It gives no independent replication of the biology. The [record preflight](check_records.py) verifies local identifiers and links. Supplying the generated HTML Atlas also checks the actual exported evidence links.
+
+```bash
+python3 -B check_contrasts.py "$CACHE/paired.npz"
+python3 -B check_records.py "$ATLAS"
+```
+
+All 17 first-profile numerical outputs agreed byte for byte with the corresponding starts of the original series after recompilation. That check covers one profile per series. The other profiles enter the aggregate replay from cached output.
