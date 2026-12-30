@@ -7536,3 +7536,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Reference circuit only. Fitted voltage components are not native inhibition or charge.
 - [Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](protection_activation_recovery/interval296.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-381 — Can a direction at both early and later positions describe a reliable recovery within a connection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 297 · RP-082.
+- **Causal statement:** Common restoration of firing and release would predict sustained improvement in the same connections.
+- **Falsifying experiment / counter:** Separate order and gap layouts, require the same cell and test a different channel disorder for compensation.
+- **Transfer limit to WWOX:** Reference circuits and a different genotype. One matched comparison on one side in most connections.
+- [Cycle 297 · Shared recovery in time and between cells](protection_activation_recovery/same297.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,27 @@
+{
+  "id": "par-series297",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "same297.md",
+  "line": 23,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-cost297"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Intermediate gaps",
+  "finding": "A return gain at four seconds versus 125 ms is frequent while individual ordered increases through five gaps are rare.",
+  "limits": "Unmatched state in a common protocol subset.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082"
+}

@@ -451,3 +451,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 295 · Can channel history or receptor composition change the sign?](history295.md) · Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lower fraction coexists with increased inclusion tags. Keep the pair held.
 
 [Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](interval296.md) · Time has value as a comparator. Preserve the two branch-specific laboratory contrasts without inferring an energetic defect.
+
+[Cycle 297 · Shared recovery in time and between cells](same297.md) · Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support.

@@ -1,0 +1,28 @@
+{
+  "id": "par-impact297",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "same297.md",
+  "line": 15,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-joint297",
+    "finding:par-pregap296"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Sensitivity",
+  "finding": "After subtraction of the corresponding baseline, 15 of 25 retain both increases.",
+  "limits": "The same connections. No physiological threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082"
+}

@@ -795,6 +795,39 @@
         }
       ],
       "finished": "2026-12-30T05:44:52Z"
+    },
+    "OBJ_297": {
+      "order": 297,
+      "started": "2026-12-30T05:49:12Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/interval296.md",
+      "steps": [
+        {
+          "step": "How many of the same Pvalb output connections improve on the ninth and later impulses? Does this survive subtraction of the corresponding baseline fit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/same297.md"
+        },
+        {
+          "step": "Can we pair incoming and outgoing measurements at the same interneuron, in the same slice and even across the same two cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/same297.md"
+        },
+        {
+          "step": "Which part of the interval dependence is visible at intermediate gaps and does that establish persistent output in the same connection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/same297.md"
+        },
+        {
+          "step": "Which functional rescue could make excitability support worth testing before transmitter or energy support, with ordinary synaptic depression as an alternative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/same297.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.20.json"
+        }
+      ],
+      "finished": "2026-12-30T05:54:19Z"
     }
   },
   "HANDOFFS": [
@@ -1090,10 +1123,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "How many of the same Pvalb output connections improve on the ninth and later impulses? Does this survive subtraction of the corresponding baseline fit? ",
+  "NEXT_ACTION": "Does cortex in the mouse P47T model resolve the Fgf14 form that was sparse in cerebellum, including internal sequence checks? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T05:44:52Z",
-  "LAST_VERIFIED_BASE": "0c4cbf122efa0e9ed3971e1f99e3d8cb4c556589",
+  "UPDATED_UTC": "2026-12-30T05:54:19Z",
+  "LAST_VERIFIED_BASE": "7ccb402e5141f6035f4d0e71bb0ec2bcdc0fab29",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1119,7 +1152,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/interval296.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/same297.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1664,6 +1697,29 @@
       "par-tail296",
       "par-reverse296",
       "par-test296"
+    ]
+  },
+  "WAVE_297_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/same297.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/same297.md#next-four",
+    "review": "2026-12-30.20",
+    "decision": "Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support. No movement for the two excitability combinations.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T05:54:19Z",
+    "reviewed_pairs": [
+      "aut00206-pyruvate",
+      "pw1028-creatine"
+    ],
+    "graph": [
+      "par-comp297",
+      "par-ax297",
+      "par-joint297",
+      "par-impact297",
+      "par-cost297",
+      "par-same297",
+      "par-series297",
+      "par-split297",
+      "par-transfer297"
     ]
   }
 }

@@ -93,3 +93,7 @@ Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lo
 ### [Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](../protection_activation_recovery/interval296.md)
 
 Time has value as a comparator. Preserve the two branch-specific laboratory contrasts without inferring an energetic defect. Reference circuit only. Fitted voltage components are not native inhibition or charge.
+
+### [Cycle 297 · Shared recovery in time and between cells](../protection_activation_recovery/same297.md)
+
+Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support. Reference circuits and a different genotype. One matched comparison on one side in most connections.
