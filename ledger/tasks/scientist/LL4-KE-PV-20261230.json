@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Provenance, replay, graph and reader verification",
+  "CURRENT_STATE": "Verify atlas, provisional mechanisms, replay and report",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -471,6 +471,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
         }
       ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Check published animal mapping and retrieved pump coverage.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Are both pump totals low within Wwox-labelled cortical PV cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Is paired lower-tail support greater than marginal shifts predict?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Challenge a PV-specific interpretation with SST cells, pump relatives and comparable perturbations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -586,6 +616,14 @@
     "decision": "Separate depression depth from return kinetics and flag disproportionate acquisition shifts",
     "gap": "Technical model is conditional, sensor physiology from other preparations",
     "next": "Provenance, replay, graph and reader verification",
+    "release": "Local only"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-30T21:49:27+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md",
+    "decision": "Joint low pump signal depends on the selected reference in a cortical mosaic",
+    "gap": "Total genes rather than isoforms in a later mosaic screen",
+    "next": "Verify atlas, provisional mechanisms, replay and report",
     "release": "Local only"
   }
 }

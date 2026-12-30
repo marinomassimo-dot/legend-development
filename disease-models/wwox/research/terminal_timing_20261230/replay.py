@@ -16,6 +16,7 @@ def replay(d,out):
  job('resolution',a,out)
  job('detector',a,b,out)
  job('identity',a,out)
+ job('paired_state',d/'mosaic',out)
  job('neighbors',a,b,out)
  job('return_window',out)
  job('postnatal',d/'geo',a,out)
