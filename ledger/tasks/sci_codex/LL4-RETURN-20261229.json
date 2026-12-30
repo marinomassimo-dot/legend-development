@@ -12,8 +12,8 @@
   "deadline": "2026-12-30T07:22:48+00:00",
   "base": "837f600c1b52031d6f82f0bdbf23bc19d119dd3e",
   "source": "Operator-selected follow-up LL4-274-LA, expanding Q2 at 93f5de138 lag273. Independent local series IR, no overlap in numbering with RP-082.",
-  "CURRENT_STATE": "ACTIVE",
-  "MANDATE_STATE": "ACTIVE",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
   "AUTHORISED_QUEUE": {
     "OBJ_1": {
       "order": 1,
@@ -599,45 +599,47 @@
           "step": "Cross-sweep dispersion at the first return",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR17.md section 1, moment and gap"
+          "evidence": "inhibition_return/IR17.md section 1"
         },
         {
           "step": "Background, selection and leverage challenge",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR17.md section 2, same subset with competing noise models"
+          "evidence": "inhibition_return/IR17.md section 2"
         },
         {
           "step": "Contrast later positions and the different prefix set",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR17.md section 3, patch-seq and later response"
+          "evidence": "inhibition_return/IR17.md section 3"
         },
         {
           "step": "Test the alternative of a variable postsynaptic effect and consolidate registers",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR17.md section 4, identical failure distributions and target pairs"
+          "evidence": "inhibition_return/IR17.md section 4"
         },
         {
           "step": "Review both orders, Atlas, evidence and next questions",
-          "status": "IN_PROGRESS",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md Conclusion and next questions"
         }
       ]
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR17 inhibition_return/IR17.md section 4, identical failure distributions and target pairs",
-    "first_incomplete_work": "Consolidate all grades against the newest shared ranks, verify the published-data replay and the final linked maps, close this window only",
-    "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T06:51:17Z"
+    "last_verified_result": "47 findings, 135 declared links. 84 interactive views. First response after the short gap survives the recorded somatic timing and missingness stress in external mouse recordings. Cause unresolved. DL-MECH-389, RP-077 and RP-082.",
+    "first_incomplete_work": "None within this mandate. Subsequent research questions remain inactive.",
+    "independent_update": "17 audits on the frozen 73 entries. 84 in the reconciled edition, 40 ordered and 44 held. Base single-agent scores retained across 232 rows. No publication.",
+    "last_close": "2026-12-30T07:22:50Z"
   },
   "handoffs": {
     "IR-K1": {
       "role": "Kepler",
       "question": "Independent terminal output contrast and denominator",
-      "state": "No identified reply after delivery and one recovery. Separate published-data analysis K6 at db72647b4 is used as context only. No attribution of agreement."
+      "state": "No identified reply after delivery and one recovery. Separate published-data analysis K6 at db72647b4 is used as context only. No attribution of agreement.",
+      "parallel_close": "Separate work ff769205f. Both orders checked against parallel_orders.tsv. Same 84/84 IDs and both positions agree for every row after normalizing hold. Shared edition, no independent efficacy claim."
     },
     "IR-G1": {
       "role": "Galeno",
@@ -925,5 +927,22 @@
       }
     ],
     "STOP_LOG": []
-  }
+  },
+  "WAVE_17_RESULT": {
+    "outcome": "IR17. A variance-based inference about release failed robustness across background, fit and specimen checks. Shared timing and covariance cannot identify the failed stage. No additional score or rank changes. See exact edition comparison in reconciled.tsv.",
+    "artifacts": [
+      "inhibition_return/IR17.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A loss of release and an intermittent target failure can share a voltage distribution.",
+        "default_taken": "Compare distinct-sweep moments, two targets and missing trials, then keep the contact-level question open.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Assuming a fixed postsynaptic response would have promoted the release hypothesis."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "closed_utc": "2026-12-30T07:22:51+00:00",
+  "review": "See session_evaluations/2026-12-30_inhibition_return.md. Reader context limits blinding. Galeno replied. Kepler K6 used separately without inferring an answer. One timed window, no continuing activity."
 }
