@@ -13,6 +13,8 @@ reasons=[
      'Higher plasma creatine did not establish pyruvate delivery.'),
     ('2026-12-30T00:39:44Z','Require absolute late output. A rate increase can coexist with incomplete recovered charge.',
      'Neither mixed RNA nor a CSF pH change resolves exposure at inhibitory terminals.'),
+    ('2026-12-30T02:25:03Z','Different blocker conditions prevent assigning a functional gain to faster refill.',
+     'Coding splice support does not demonstrate target access, especially for sparse SLC16A7.'),
 ]
 with (src/'paired_orders.tsv').open('w') as f:
     write=csv.writer(f,delimiter='\t',lineterminator='\n').writerow

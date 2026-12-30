@@ -1,0 +1,29 @@
+{
+  "id": "evoked-sparse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k3.md",
+  "source_blob": "7b066d6cbdec85738930e5ca23f6f4e781a574ff",
+  "line": 19,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "ADK",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:evoked-regional",
+    "finding:evoked-junction"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "RNA processing sensitivity",
+  "finding": "The ADORA1/ADK decrease was absent on coding junctions. Eight SLC16A7 splice reads across six libraries leave the energy transporter comparison open.",
+  "limits": "Sparse allocation, mixed cells and no target engagement measurement. Neither a verified reversal nor a null.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

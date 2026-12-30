@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "K3. Await authenticated read coverage on six public organoid libraries. Cross-check two algorithms, strand and read length. Same six samples as GSE156243. No efficacy attribution.",
+  "CURRENT_STATE": "Active K4. Original clock retained.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -51,6 +51,17 @@
       "reader": "k1_galeno",
       "evidence": "PMIDs 42421547 18165320 17997838 with K1-G locators",
       "impact": "Plasma creatine is not joint pyruvate exposure. Separate SV2A from a putative bicarbonate transport effect."
+    },
+    "K3-F": {
+      "method": "Empty context. Direction proposal from a neutral packet of public observations only.",
+      "request": "Which new two-hour investment would clarify useful evoked recovery across the four questions?",
+      "revision": "86a8135c6",
+      "reader": "k3_fresh",
+      "status": "received",
+      "at_dispatched": "2026-12-30T00:54:03Z",
+      "evidence": "Independent reasoning only, public K1-K3 aggregate packet. No new observations.",
+      "impact": "Audit availability of direct paired WWOX recruitment and inhibition, then split late failures from charge on successful events. If no paired recordings retain the gap. If transfer is preserved redirect to spike recruitment.",
+      "at_received": "2026-12-30T00:54:30Z"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -130,12 +141,39 @@
         },
         {
           "step": "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
         },
         {
           "step": "Which delivery or timing constraint separates a useful energy probe from generic suppression?",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does a different transcript assignment algorithm and read length preserve the transporter and channel contrasts?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?",
+          "status": "TODO"
         },
         {
           "step": "Verify records and next four",
@@ -180,6 +218,25 @@
       "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
       "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
       "Which delivery or timing constraint separates a useful energy probe from generic suppression?"
+    ]
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T02:25:03Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md",
+    "findings": [
+      "253/1874 paired assignments as far",
+      "Both individual PV terms cross one across double omissions",
+      "0.445 on human coding-compatible junctions relative to 0.408 in published counts",
+      "Tenfold blocker mismatch across functional and biochemical tests"
+    ],
+    "change": "Inspect the larger SLC4A8 term and preserve an arrival versus transfer distinction.",
+    "limits": "Single organoid background. Matched terminal physiology absent from retrieved reports.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does a different transcript assignment algorithm and read length preserve the transporter and channel contrasts?",
+      "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
+      "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
+      "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?"
     ]
   }
 }

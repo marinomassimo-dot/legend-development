@@ -1,0 +1,28 @@
+{
+  "id": "evoked-junction",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k3.md",
+  "source_blob": "7b066d6cbdec85738930e5ca23f6f4e781a574ff",
+  "line": 15,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A10",
+    "SLC4A8"
+  ],
+  "related": [
+    "finding:evoked-pair",
+    "finding:evoked-common"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Geometric ratio in six human organoid libraries",
+  "finding": "In WiBR3 organoids KO/control SLC4A10 relative to SLC4A8 was 0.445 on coding-compatible junctions and 0.408 in the published matrix.",
+  "limits": "Same six libraries, one background. The decline in SLC4A10 alone disappears on a synaptic RNA reference. No direct transport evidence.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}
