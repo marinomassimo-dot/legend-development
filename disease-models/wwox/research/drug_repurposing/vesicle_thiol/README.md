@@ -43,6 +43,8 @@ flowchart TD
 
 Six organoid libraries represent one parental line. The nuclear dataset has one hippocampal pool per genotype. Cortical PV-labelled profiles come from another, later guide experiment, with two comparators in shared animals. They do not constitute a complete WWOX-null PV cohort. F/D is a relative expression measure. It cannot identify assembled protein or transport activity.
 
+In a [conditional sensitivity analysis](VT55.md), sampling 98 profiles could readily miss a 20% drop across cells or a larger effect restricted to a subset. Uniform thinning to 59.4% of F was usually detectable. This is a simulation on the available controls. It cannot establish the strength of the perturbation in living cells.
+
 ## Which alternatives survive?
 
 * **Energy.** A late ATP value misses earlier demand. A benefit that disappears after matching the work performed can be explained by lower demand. Pyruvate can alter both energy and redox balance.
@@ -109,6 +111,7 @@ Each linked note contains four results, their limits, the decision and the next 
 | [VT52](VT52.md) Can these RNA profiles even identify the known class? | four distinct labels · 70 directed halves · weights and controls · threshold not met | Pathway classifier fails held-enzyme and held-litter calibration. No proximity-based attribution. |
 | [VT53](VT53.md) Could a larger assembled fraction still leave vesicles unfilled? | Native rat brain Fig 1d, 4a-d · duty.tsv Fig 4e-g mismatch · duty_limit.tsv · VT53, active fraction and gradient | Assembly can improve without useful acidification. Duty-cycle sensitivity added to the discriminator. |
 | [VT54](VT54.md) Is the failed pathway calibration just failure to detect the targets? | own_support.tsv and path_support.tsv · own_target.tsv · own_target.tsv own_rank · own_shared.tsv | Cognate RNA suppression is visible in all five groups. It does not validate downstream class recovery. |
+| [VT55](VT55.md) Would 98 PV-labelled profiles miss a shift as large as the organoid ratio? | 75 control strata with both arms · 50,000 draws under each donor definition · Restricted vs uniform RNA loss · Mass and litter results in visibility_pv.tsv | A uniform organoid-sized RNA shift would be hard to hide under control resampling. A smaller or restricted effect is easy to miss. |
 
 ## Scope and credit
 

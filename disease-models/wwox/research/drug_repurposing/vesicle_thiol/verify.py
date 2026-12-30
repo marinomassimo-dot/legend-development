@@ -20,7 +20,7 @@ def two_sided(t,df):
     return integrate(h-math.atan(abs(t)/math.sqrt(df)))/integrate(h)
 def main():
     fs=list(root.glob('*.tsv'))
-    assert len(fs)==205
+    assert len(fs)==206
     for p in fs:
         with p.open() as f:
             it=csv.reader(f,delimiter='\t');h=next(it)
@@ -68,6 +68,11 @@ def main():
         close((float(r['correct_A'])+float(r['correct_B']))/2,r['balanced'])
     for r in table('shaft_random'):
         assert int(r['hits'])<=int(r['max_hits'])<=int(r['n'])
+    for r in table('visibility_pv'):
+        if r['weighting']=='profiles_in_litter':continue
+        t=one('shaft_cells',subset='PV',depth=5,state=0,method=r['weighting'],feature='Atp6v1f_Atp6v1d')
+        close(r['observed'],t['W_over_NT' if r['comparator']=='1' else 'W_over_ST'])
+        if r['scenario']=='unchanged': close(r['below_unchanged025'],.025,.0001)
     print('Paired denominators, label support, classification and assignment tails checked')
     g=table('portfolio_single');pairs=table('portfolio_pairs')
     assert sorted(collections.Counter(r['goal']for r in g).values())==[116,116]
@@ -76,7 +81,7 @@ def main():
     assert all(r['mechanism_shift']==r['delivery_shift']=='0'for r in pairs)
     nodes=[json.loads(p.read_bytes())for p in root.glob('*.finding.json')]
     ids={r['id'] for r in nodes}
-    assert len(nodes)==len(ids)==36
+    assert len(nodes)==len(ids)==37
     for r in nodes:
         body=(root/r['source']).read_bytes()
         assert hashlib.sha1(b'blob '+str(len(body)).encode()+b'\0'+body).hexdigest()==r['source_blob']

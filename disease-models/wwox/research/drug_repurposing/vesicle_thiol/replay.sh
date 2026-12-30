@@ -78,6 +78,7 @@ go mate_test
 go path_test "$D"
 go duty "$CACHE/modes.xlsx"
 go own_target "$D"
+go visibility_pv "$D"
 python3 "$V/contrast_plot.py" > "$job/contrast.svg"
 cmp "$job/contrast.svg" "$V/contrast.svg"
 failed=0

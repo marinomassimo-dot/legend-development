@@ -17,6 +17,7 @@
     "finding:vesicle-thiol-exposure",
     "finding:vesicle-thiol-pumping",
     "finding:vesicle-thiol-dispersion",
+    "finding:vesicle-thiol-visibility-pv",
     "finding:vesicle-thiol-duty",
     "finding:vesicle-thiol-calibration",
     "finding:vesicle-thiol-events",
