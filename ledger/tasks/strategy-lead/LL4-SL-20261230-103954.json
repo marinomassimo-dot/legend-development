@@ -275,18 +275,51 @@
       "steps": [
         {
           "step": "Can the P47T cerebellar ratio be explained by changes in vascular, glial or synaptic composition rather than compensation in a neuron?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/filling313.md"
         },
         {
           "step": "Which Nptn and Bsg coding paths and protein domains account for the difference between all-transcript and coding-only estimates?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/filling313.md"
         },
         {
           "step": "Is there a measured neuronal separation between release probability, vesicle content and receptor availability, with a way to challenge the GAD65 interpretation?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/filling313.md"
         },
         {
           "step": "Which comparison has the strongest evidence of target exposure and preserved output if presynaptic supply is limiting while direct responses are intact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/filling313.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.36.json"
+        }
+      ],
+      "finished": "2026-12-30T11:51:44Z"
+    },
+    "OBJ_314": {
+      "order": 314,
+      "started": "2026-12-30T11:51:57Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/filling313.md",
+      "steps": [
+        {
+          "step": "Does the cortical relative Np65 signal survive estimates from uniquely assignable sequence and plausible cross-assignment among the basigin transcripts?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can wild-type cell reference data bound whether a shift among neurons, glia and vascular cells explains the P47T pattern?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is there direct evidence that a GAD65 deficit reduces release probability while vesicle filling is maintained, and can it coexist with an energy deficit?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which intervention could improve transmitter supply without increasing tonic inhibition if glutamine entry is intact?",
           "status": "TODO"
         },
         {
@@ -356,10 +389,20 @@
       "utc": "2026-12-30T11:32:37Z",
       "evidence": "No outside lookup, prior general familiarity. Check imposed chloride before native recruitment and determine actual target restraint. The 305 result makes synaptic retention or vesicle delivery relevant. Carry the independent release control into 312.",
       "last_update": "2026-12-30T11:33:12Z"
+    },
+    {
+      "id": "SL313-PH",
+      "reader": "Fresh pharmacological reader",
+      "brief": "Presynaptic GABA supply at fixed arrival and target response. Independent comparison, exposure and rejection.",
+      "method": "Empty context, Explore First 3.5 and Galeno 2.0 requested, public only",
+      "state": "returned",
+      "utc": "2026-12-30T11:46:01Z",
+      "evidence": "Public Galeno 2.0 and Explore First 3.5 reading, prior topic exposure acknowledged. Separate cytosolic GABA recovery and direct uptake before proposing partners. PMID 29562170, 12612025, 19175401 and 36334048 checked independently. No blind claim.",
+      "last_update": "2026-12-30T11:49:54Z"
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Can the P47T cerebellar ratio be explained by changes in vascular, glial or synaptic composition rather than compensation in a neuron? ",
+  "NEXT_ACTION": "Does the cortical relative Np65 signal survive estimates from uniquely assignable sequence and plausible cross-assignment among the basigin transcripts? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -370,8 +413,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T11:45:09Z",
-  "LAST_VERIFIED_BASE": "6ef53909580519ff746ba6bcb0c110b92d52a7e7",
+  "UPDATED_UTC": "2026-12-30T11:51:57Z",
+  "LAST_VERIFIED_BASE": "826bd0e6cc47f6ab321c785b61d48d2796e62539",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -396,7 +439,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/parallel312.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/filling313.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -546,6 +589,31 @@
       "par-probability312",
       "par-potency312",
       "par-comparison312"
+    ]
+  },
+  "WAVE_313_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/filling313.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/filling313.md#next-four",
+    "review": "2026-12-30.36",
+    "decision": "Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain. No change to the four delivery positions. The exposure observations do not justify adding a partner.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T11:51:44Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "gln-creatine",
+      "aut00206-ov350",
+      "ganaxolone-tiagabine"
+    ],
+    "graph": [
+      "par-panel313",
+      "par-coding313",
+      "par-flip313",
+      "par-ig313",
+      "par-fusion313",
+      "par-ambient313",
+      "par-bypass313",
+      "par-entry313",
+      "par-control313"
     ]
   }
 }

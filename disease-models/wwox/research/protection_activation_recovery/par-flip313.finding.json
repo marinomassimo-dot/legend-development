@@ -1,0 +1,29 @@
+{
+  "id": "par-flip313",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "filling313.md",
+  "line": 35,
+  "topics": [
+    "BSG",
+    "MCT2",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-coding313",
+    "finding:par-mct312"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Two sources of ambiguity",
+  "finding": "Nptn relative to Bsg changes from 0.603 for all coding paths to 1.474 when the denominator retains Bsg-201 and Bsg-205.",
+  "limits": "Post hoc structural comparison. No inference of inactivity of omitted transcripts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082"
+}

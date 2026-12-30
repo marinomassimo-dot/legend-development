@@ -1,0 +1,31 @@
+{
+  "id": "par-ambient313",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "filling313.md",
+  "line": 43,
+  "topics": [
+    "Vigabatrin",
+    "GABA",
+    "Tonic inhibition",
+    "GAD65"
+  ],
+  "related": [
+    "finding:par-fusion313",
+    "finding:par-signal311"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Metabolic counterexample",
+  "finding": "Inhibition of degradation can raise tonic background despite inconsistent miniature changes and smaller evoked currents in another model.",
+  "limits": "Different rat preparations. Second study abstract only. No rescue or isoform identification.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "pmid-11533137",
+    "pmid-12612025"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082",
+  "pmid": "11533137"
+}

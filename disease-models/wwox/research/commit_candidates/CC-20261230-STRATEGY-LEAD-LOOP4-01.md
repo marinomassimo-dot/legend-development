@@ -29,3 +29,7 @@ Retain the release alternative and test the pump and receptor functions independ
 ### [Cycle 312 · Shared pump support and selective synaptic loss](../protection_activation_recovery/parallel312.md)
 
 Keep terminal supply in contention. Separate release potency and target competence from frequency. One screen, bulk RNA, distant organs and a transport blockade. No WWOX neuronal flux.
+
+### [Cycle 313 · Identifying the denominator before choosing a supply intervention](../protection_activation_recovery/filling313.md)
+
+Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain. Short-read ambiguity, composition, different regions, species and readouts. No neuronal coexposure data.

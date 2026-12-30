@@ -1,0 +1,30 @@
+{
+  "id": "par-entry313",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "filling313.md",
+  "line": 49,
+  "topics": [
+    "Glutamine",
+    "Exposure",
+    "Excitation"
+  ],
+  "related": [
+    "finding:par-comparison312",
+    "finding:par-bypass313"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Glutamine constraint",
+  "finding": "Adult MELAS CSF glutamine rose, yet extra glutamine supported recurrent discharges in a separate rat model.",
+  "limits": "No transfer of concentration or threshold between preparations or to WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "pmid-19175401",
+    "pmid-36334048"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082",
+  "pmid": "19175401"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-coding313",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "filling313.md",
+  "line": 23,
+  "topics": [
+    "NPTN",
+    "BSG",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-transfer312",
+    "finding:par-panel313"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Coding paths",
+  "finding": "The coding restriction primarily changes the numerator in both P17 regions.",
+  "limits": "Similar metadata do not bound sequence ambiguity, tissue or other batch effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082"
+}

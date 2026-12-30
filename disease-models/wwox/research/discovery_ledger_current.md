@@ -7748,3 +7748,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One screen, bulk RNA, distant organs and a transport blockade. No WWOX neuronal flux.
 - [Cycle 312 · Shared pump support and selective synaptic loss](protection_activation_recovery/parallel312.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-399 — Could one region retain a robust Np65-related signal while another reflects uncertain basigin assignment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 313 · RP-082.
+- **Causal statement:** A separate limit in filling could mask successful activation or changes in background GABA.
+- **Falsifying experiment / counter:** Measure uniquely assignable sequence. A target deficit with preserved transmitter and fusion would redirect the comparison.
+- **Transfer limit to WWOX:** Short-read ambiguity, composition, different regions, species and readouts. No neuronal coexposure data.
+- [Cycle 313 · Identifying the denominator before choosing a supply intervention](protection_activation_recovery/filling313.md) · RP-082
+- **Not medical advice.**

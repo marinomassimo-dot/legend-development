@@ -1,0 +1,29 @@
+{
+  "id": "par-fusion313",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "filling313.md",
+  "line": 41,
+  "topics": [
+    "GABA",
+    "Vesicle filling",
+    "Exocytosis"
+  ],
+  "related": [
+    "finding:par-probability312",
+    "finding:par-potency312"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Release control",
+  "finding": "In rat culture reduced miniature size coexisted with preserved preloaded dye loss and differing dye uptake.",
+  "limits": "Boutons across coverslips, not identified Pvalb terminals. Inhibiting acidification does not identify a WWOX lesion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "pmid-10811737"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082",
+  "pmid": "10811737"
+}
