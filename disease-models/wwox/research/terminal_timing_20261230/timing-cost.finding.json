@@ -10,7 +10,7 @@
     "KCC2"
   ],
   "related": [
-    "finding:timing-release",
+    "finding:timing-offset",
     "finding:timing-depth",
     "finding:receiver-partner"
   ],
