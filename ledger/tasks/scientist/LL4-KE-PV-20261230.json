@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Test a coordinated change at P17 without treating regions as replication.",
+  "CURRENT_STATE": "Test transcript assignment and developmental alternatives.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -131,6 +131,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
         }
       ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Separate total from allocation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Compare within and between group associations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Add a separate event family.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Check whether loss of mature identity suffices.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -158,6 +188,14 @@
     "decision": "Keep postnatal estimates separate from the adult read test.",
     "gap": "No verified postnatal source reads, adult sex labels conflict with protocol.",
     "next": "Test a coordinated change at P17 without treating regions as replication.",
+    "release": "Local only"
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T18:53:27+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md",
+    "decision": "The Nestin comparison separates the two pump allocations. Inspect the receptor-associated alternative.",
+    "gap": "Different models share a project. No compartment or protein identity.",
+    "next": "Test transcript assignment and developmental alternatives.",
     "release": "Local only"
   }
 }
