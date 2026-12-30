@@ -425,3 +425,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 282 · A paired intervention in developing inhibitory neurons](combined282.md) · Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open.
 
 [Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](clearance283.md) · Selective inhibitory support weakens. A slower GABA clearance could imitate the signal. Pvalb Klf5 RNA is lower against both controls in an independent perturbation resource.
+
+[Cycle 284 · A smaller first inhibitory response can look more sustainable](signal284.md) · Klf5 is a weakly specific lead. Conditional PGC-1α loss highlights release timing. Ppargc1a perturbation in Pvalb nuclei unexpectedly accompanies lower Wwox RNA.

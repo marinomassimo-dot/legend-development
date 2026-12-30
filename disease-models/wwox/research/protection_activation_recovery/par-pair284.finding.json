@@ -1,0 +1,31 @@
+{
+  "id": "par-pair284",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "signal284.md",
+  "line": 3,
+  "topics": [
+    "Inhibition",
+    "PVALB",
+    "Kv3"
+  ],
+  "related": [
+    "finding:par-clocks284",
+    "finding:par-tim284",
+    "finding:par-rev284"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "Decision",
+  "finding": "Keep early charge, jitter, late firing control and state re-entry separate.",
+  "limits": "No pharmacological restoration established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "pmid-24769433",
+    "pmid-40669459"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082",
+  "pmid": "24769433"
+}

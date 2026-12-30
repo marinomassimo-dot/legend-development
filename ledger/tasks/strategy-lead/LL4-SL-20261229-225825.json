@@ -366,6 +366,39 @@
         }
       ],
       "finished": "2026-12-30T01:00:13Z"
+    },
+    "OBJ_284": {
+      "order": 284,
+      "started": "2026-12-30T01:01:25Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/clearance283.md",
+      "steps": [
+        {
+          "step": "Does the cortical Pvalb Klf5 result survive cell-state matching and perturbation controls beyond a comparison to non-targeting guides?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/signal284.md"
+        },
+        {
+          "step": "Which experimentally established regulators of Pvalb maturation or output could account for the difference, including alternatives to KLF5?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/signal284.md"
+        },
+        {
+          "step": "Can greater release of glutamate by alpha-lipoic acid preferentially recruit inhibitory neurons, and what would predict harmful recurrent excitation instead?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/signal284.md"
+        },
+        {
+          "step": "Which published measures distinguish impaired maintenance of cortical activity from slower switching back to a responsive state after inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/signal284.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.07.json"
+        }
+      ],
+      "finished": "2026-12-30T01:07:46Z"
     }
   },
   "HANDOFFS": [
@@ -501,10 +534,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the cortical Pvalb Klf5 result survive cell-state matching and perturbation controls beyond a comparison to non-targeting guides? ",
+  "NEXT_ACTION": "Is lower Wwox after Ppargc1a perturbation exceptional in the screen, including after accounting for a general expression shift or Pvalb identity loss? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T01:00:13Z",
-  "LAST_VERIFIED_BASE": "c70e0d6f94b7f8fa62d3b9deab5fbc96aa4c6056",
+  "UPDATED_UTC": "2026-12-30T01:07:46Z",
+  "LAST_VERIFIED_BASE": "f90f4da6ff762795d5e9f6e0368f11f9e461486e",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -530,7 +563,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/clearance283.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/signal284.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -740,6 +773,30 @@
       "par-cost283",
       "par-late283",
       "par-pair283"
+    ]
+  },
+  "WAVE_284_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/signal284.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/signal284.md#next-four",
+    "review": "2026-12-30.07",
+    "decision": "Klf5 is a weakly specific lead. Conditional PGC-1α loss highlights release timing. Ppargc1a perturbation in Pvalb nuclei unexpectedly accompanies lower Wwox RNA. No drug exposure or change in delivery feasibility supported.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T01:07:46Z",
+    "reviewed_pairs": [
+      "alcar-ala",
+      "aut00206-pyruvate"
+    ],
+    "graph": [
+      "par-cond284",
+      "par-spec284",
+      "par-pgc284",
+      "par-trunc284",
+      "par-four284",
+      "par-rev284",
+      "par-tim284",
+      "par-glut284",
+      "par-clocks284",
+      "par-pair284"
     ]
   }
 }

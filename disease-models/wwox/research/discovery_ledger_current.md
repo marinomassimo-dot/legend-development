@@ -7393,3 +7393,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No direct WWOX functional test or combination pharmacokinetics.
 - [Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](protection_activation_recovery/clearance283.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-368 — Do Pvalb cells show a coupled loss of maturation and timed release?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 284 · RP-082.
+- **Causal statement:** A maturational problem might affect both fast firing and synchronization.
+- **Falsifying experiment / counter:** Stratify by state and compare four targets against measured guide perturbations, then check functional counterexamples.
+- **Transfer limit to WWOX:** No drug test. A different developmental perturbation cannot be transferred directly.
+- [Cycle 284 · A smaller first inhibitory response can look more sustainable](protection_activation_recovery/signal284.md) · RP-082
+- **Not medical advice.**

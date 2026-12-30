@@ -1732,3 +1732,9 @@ Add ALCAR plus alpha-lipoic acid at equal research position 6. Human development
 [Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](../protection_activation_recovery/clearance283.md) · [Paired review](2026-12-30.06.json)
 
 Selective inhibitory support weakens. A slower GABA clearance could imitate the signal. Pvalb Klf5 RNA is lower against both controls in an independent perturbation resource.
+
+### Cycle 284 · 2026-12-30 01:07:46 UTC
+
+[Cycle 284 · A smaller first inhibitory response can look more sustainable](../protection_activation_recovery/signal284.md) · [Paired review](2026-12-30.07.json)
+
+Klf5 is a weakly specific lead. Conditional PGC-1α loss highlights release timing. Ppargc1a perturbation in Pvalb nuclei unexpectedly accompanies lower Wwox RNA.
