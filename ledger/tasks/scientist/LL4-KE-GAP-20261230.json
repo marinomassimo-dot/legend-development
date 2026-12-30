@@ -31,12 +31,17 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Test identity, Syn2, maturity and averaging.",
+  "CURRENT_STATE": "Test selection, independent libraries, denominators and mechanism.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
       "status": "received",
       "detail": "gapfresh. Explore First 3.5 Experimental, requested medium. Prior exposure to GAD65 and conditional spike output. Count commanded pulses as well as successful ones, test loss of protective tonic activity (PMID 24962993), inspect Allen raw time coverage. Independent interpretation, no blind vote."
+    },
+    "G4-P": {
+      "utc": "2026-12-30T23:12:40+00:00",
+      "status": "received",
+      "detail": "gap4p at c673e6b4e. Medium requested, Explore First 3.5 Experimental, Galeno 2.0. Abstracts. Kv3 terminal tradeoff PMID 34539351, tonic risk PMID 19966779, no exposure claim. Revisit as a separate question, avoid double counting SynII."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -130,6 +135,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
         }
       ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "How well are the types supported?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "Is Syn2 loss necessary?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "Does maturity explain the profile?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "How does the aggregate differ from the strata?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -158,6 +193,14 @@
     "decision": "A mixed disturbance can be hidden by averaging.",
     "gap": "No proof of shared lesion or conservation.",
     "next": "Test identity, Syn2, maturity and averaging.",
+    "release": "Local only"
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T23:12:40+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md",
+    "decision": "Type-specific physiology remains unidentified. Test the complexin lead.",
+    "gap": "One pool per group, anchors collapse.",
+    "next": "Test selection, independent libraries, denominators and mechanism.",
     "release": "Local only"
   }
 }
