@@ -22,6 +22,7 @@ U={r['source']:[[int(v) for v in r[q].split(',')] for q in ['include','skip']] f
 weights=writer('geometry','screen library left right both union center center_only wide_only skip central_skip extra_skip')
 summary=writer('geometry_summary','screen include skip wt ko pp omit_min omit_max')
 tiling=writer('tiling','screen left_or_right include_index skip_index wt ko pp min_coverage')
+aligned=writer('aligned','screen edge upstream_bases inclusion skip wt ko pp omit_min omit_max min_coverage')
 for mode,tag in enumerate(['all','Q20']):
     M=[]
     for j,k in enumerate(ids):
@@ -36,6 +37,7 @@ for mode,tag in enumerate(['all','Q20']):
         weights([tag,k,a,b,ab,c,e,n(center,left|right),n(left|right,center),f,g,f-g])
         z={'left':a,'right':b,'either':c,'both':ab,'center':e,'any':h,'wide_skip':f,'central_skip':g}
         z.update({i:n(1<<i) for i in range(36)})
+        z.update({'L_skip':n(((1<<9)-1)<<24),'R_skip':n(((1<<9)-1)<<27)})
         M.append(z)
     def score(i,s):
         u=np.array([v[i] for v in M],float)
@@ -50,3 +52,9 @@ for mode,tag in enumerate(['all','Q20']):
         for i,s in itertools.product(range(offset,offset+9),range(24,36)):
             f=score(i,s)
             tiling([tag,label,i,s,*f[:3],f[-1]])
+
+    for label,up,offset in [('left',21,21),('right',18,30)]:
+        for k in range(up,up-9,-1):
+            aligned([tag,label,k,offset-k,45-k,*score(offset-k,45-k)])
+        q='L_skip' if label=='left' else 'R_skip'
+        aligned([tag,label,'union',label,q,*score(label,q)])

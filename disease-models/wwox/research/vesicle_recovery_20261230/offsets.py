@@ -24,5 +24,10 @@ def scan(d):
                     prev=match[0]
         assert center['out'] in added and center['in'] not in added
         print(36,center['in'],sep='\t',file=stream)
+    tags={int(p):v for p,v in [u.split() for u in (d/'offsets.tsv').read_text().splitlines()]}
+    for k in range(10,22):
+        skip=tags[45-k]
+        if k>=13:assert tags[21-k][:k]==skip[:k]
+        if k<=18:assert tags[30-k][k:]==skip[k:]
     run(d,('offsets',),'profile')
 if __name__=='__main__':scan(Path(sys.argv[1]).resolve())

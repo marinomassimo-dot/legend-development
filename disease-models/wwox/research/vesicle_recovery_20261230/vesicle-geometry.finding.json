@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-geometry",
+  "source": "v13.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP6V0A1",
+    "alternative splicing"
+  ],
+  "related": [
+    "finding:vesicle-source",
+    "finding:vesicle-cassette"
+  ],
+  "context": "Same two control and four WWOX-null organoid libraries. Post-selection sensitivity of a short coding cassette.",
+  "endpoint": "Matched single-word geometry across the two exon boundaries",
+  "finding": "Lower estimates in 17 of 18 position-matched Q20 contrasts coexist with a centered comparison of +0.84 percentage points. Retain the boundary observation, withhold direction for overall isoform use.",
+  "limits": "Contrasts reuse reads and one cell background. No independent biological replication, absolute isoform abundance or terminal function.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "5c376f0a6992d880c0cec77acb11d9ce2a0e81fa",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

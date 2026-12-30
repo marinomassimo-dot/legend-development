@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Neither the centered nor wide human fraction should be privileged without positional support. Resolve shared reads and ask which selective functional controls survive.",
+  "CURRENT_STATE": "A L-glutamine response can arise in several cell classes. No pharmacological restoration verified. Prioritize a primary contrast between phasic response, substrate availability and recovery.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -424,18 +424,48 @@
       "steps": [
         {
           "step": "Do the wider paths count the same reads?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
         },
         {
           "step": "Is the apparent shift driven by particular positions or quality?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
         },
         {
           "step": "Can reducing release masquerade as better replenishment?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
         },
         {
           "step": "Which result would promote a transport route rather than a substrate supply control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Is inhibitory substrate dependence selective for prior activity?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which excitatory counterexample applies when inhibition is intact?",
+          "status": "TODO"
+        },
+        {
+          "step": "Do current absolute endpoints identify the latent cost of recovery?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which compound or discriminating condition survives these objections in WWOX?",
           "status": "TODO"
         },
         {
@@ -552,6 +582,14 @@
     "decision": "Simple glial dilution fits poorly. Preserve excitatory maturation and a pump effect on retrieval as rivals.",
     "gap": "Shared-read geometry and source-specific expression are unresolved.",
     "next": "Reconcile overlap and reassess what a selective loading comparator would need to show.",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-30T13:43:29+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md",
+    "decision": "Keep the boundary observation, withhold whole isoform and terminal inferences. Use the absolute train denominator.",
+    "gap": "One cell background. Fusion vs filling unresolved at equal work.",
+    "next": "Probe whether a genuine restoration can be distinguished from increased excitation or lower output.",
     "release": "Local only"
   }
 }
