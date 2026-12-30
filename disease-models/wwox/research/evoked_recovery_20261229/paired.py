@@ -2,7 +2,7 @@
 from mosaic_contrast import data,download,np,sys,Path,tab,bands
 from orthogonal import targets
 import csv
-def source_means(args,sel,n=5):
+def source_means(args,sel,n=5,names=('Slc4a10','Slc4a8','Wwox'),counts=False):
     group,lookup,cat,lit,u,tx,regs=args
     use=sel&np.isin(group,[lookup.index("Wwox"),2,3])
     a=group[use].copy()
@@ -14,7 +14,11 @@ def source_means(args,sel,n=5):
     w=sizes.min(1)[code]/sizes[code,a]
     res={}
     src=cat[use,0]
-    values=tx[use][:,[targets.index(i) for i in ['Slc4a10','Slc4a8','Wwox']]]*1e6/u[use,None]
+    values=tx[use][:,[targets.index(i) for i in names]]*1e6/u[use,None]
+    if counts:
+        measured=tx[use][:,[targets.index(i) for i in names]]
+        C=np.stack([((w>0)&(a==h)).astype(int) for h in range(3)])
+        return (C@measured).astype(int),C@(measured>0)
     for j in np.unique(src[w>0]):
         ids=src==j
         z=np.stack([w*ids*(a==h) for h in range(3)])

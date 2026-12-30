@@ -1,0 +1,28 @@
+{
+  "id": "evoked-competition",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k7.md",
+  "source_blob": "4150fa5aebd4cb33cf7a249bd42391c10904d1fa",
+  "line": 5,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A8",
+    "SLC4A10"
+  ],
+  "related": [
+    "finding:evoked-long-end",
+    "finding:evoked-scale"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Six libraries, transcript competition and single omissions",
+  "finding": "Long-compatible SLC4A8 RNA is 1.633-fold in the WWOX KO organoid series when the short transcript is included explicitly.",
+  "limits": "One study and two retained controls. Partial assignment does not establish a functional isoform or compensation.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

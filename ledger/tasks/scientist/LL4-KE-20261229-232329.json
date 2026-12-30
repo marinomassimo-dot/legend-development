@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active K7. Original clock retained.",
+  "CURRENT_STATE": "Active K8. Original clock retained.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -128,6 +128,39 @@
       "evidence": "PMID 37748571 Fig 1d–f. Independent quantitative reader sees opposite rankings of absolute and fractional rebound. Discloses prior receipt counts. Time-shifted comparison warrants follow-up.",
       "impact": "Rate unresolved. Check individual matched paths and preserve absolute and conditional outcomes. Count as attributed sensitivity only.",
       "at_received": "2026-12-30T03:19:57Z"
+    },
+    "K7-F": {
+      "method": "Independent strategic reader, fresh context, packet only",
+      "revision": "db72647b4",
+      "request": "Choose next investment from four strands with opposing transporter shifts, model sensitivity and stimulation timing.",
+      "status": "received",
+      "reader": "k7_fresh",
+      "at_dispatched": "2026-12-30T04:46:31Z",
+      "evidence": "Independent packet reader prioritizes pH-sensitive inhibition in repeated activity. Class contrast common despite uncommon joint shift.",
+      "impact": "Check uptake and synaptic charge independently. Route arrival failure to interval channels, energetic impairment to single fuels. Identify missing joint endpoints.",
+      "at_received": "2026-12-30T04:46:59Z"
+    },
+    "K7-G": {
+      "method": "Independent Galeno v2 method and optional Explore First. Codex default model, high review effort requested.",
+      "revision": "db72647b4",
+      "request": "Which intervention or discriminator, if any, follows from transporter divergence and changes with exposure, loading, substrate, developmental stage or compartment?",
+      "status": "received",
+      "reader": "k7_access",
+      "at_dispatched": "2026-12-30T05:33:49Z",
+      "evidence": "K7, Galeno 2.0 and Explore First 3.5. PMC2910168 Figs 2,3,6 and PMC5094305 Fig 2. Developmental dependence and limited interstitial delivery.",
+      "impact": "Contrast recovery-only and continuous local access while testing acute loss. Reject transfer from peripheral exposure.",
+      "at_received": "2026-12-30T05:43:44Z"
+    },
+    "K7-L": {
+      "method": "Independent Lavoisier-style statistical critique. Codex default, high review effort requested.",
+      "revision": "db72647b4",
+      "request": "Does a Slc38a2 decrease in putative inhibitory cells warrant transport or maturity interpretation? Identify any major calculation or ascertainment risk in the matched analysis.",
+      "status": "received",
+      "reader": "k7_identity",
+      "at_dispatched": "2026-12-30T05:50:12Z",
+      "evidence": "K7-L, packet-only Lavoisier method reader. Camk2a and Dlx must co-occur in at least 19 dual-Gad-only nuclei.",
+      "impact": "Measure actual overlap and minimum common support, no localization by the broad gate or the small contrary exclusion.",
+      "at_received": "2026-12-30T05:51:12Z"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -317,18 +350,48 @@
       "steps": [
         {
           "step": "Does increased long-end SLC4A8 RNA survive explicit competition with the short transcript and intronic RNA?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
         },
         {
           "step": "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
         },
         {
           "step": "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
         },
         {
           "step": "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "How much does allowing a genomic competitor change the estimated terminal RNA where measured, and what is unresolved?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?",
           "status": "TODO"
         },
         {
@@ -450,6 +513,25 @@
       "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
       "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
       "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?"
+    ]
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T06:10:47Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k7.md",
+    "findings": [
+      "Explicit short transcript leaves long RNA at 1.633. Genomic competition pending K8",
+      "Transporter directions depend on scale and cellular identity. No clear excess co-occurrence",
+      "Nine markers need a baseline below the initial five percent floor",
+      "Acute substrate effects and later transmitter supply can diverge"
+    ],
+    "change": "Check excitatory cost and delivery timing.",
+    "limits": "Weak overlap on cellular identity. Further reference sensitivity pending.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "How much does allowing a genomic competitor change the estimated terminal RNA where measured, and what is unresolved?",
+      "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
+      "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
+      "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?"
     ]
   }
 }

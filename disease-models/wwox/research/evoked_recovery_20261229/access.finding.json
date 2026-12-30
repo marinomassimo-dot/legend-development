@@ -1,0 +1,33 @@
+{
+  "id": "evoked-access",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "k7.md",
+  "source_blob": "4150fa5aebd4cb33cf7a249bd42391c10904d1fa",
+  "line": 64,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC38A1",
+    "SLC38A2",
+    "glutamine",
+    "GABA"
+  ],
+  "related": [
+    "finding:evoked-supply",
+    "finding:evoked-refill",
+    "finding:evoked-identity"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Local substrate access and subsequent effective inhibition",
+  "finding": "A substrate could help during recovery yet reduce the acute inhibitory response. Compare local availability during recovery with continuous exposure and prior matched work.",
+  "limits": "Mouse plasma and dialysate can diverge. Other-model transfer and uncertain cell identity. No WWOX rescue shown.",
+  "attribution": "LEGEND Kepler with independent Galeno-method reader K7-G",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-20492358",
+    "pmid-26661195",
+    "pmid-16914680"
+  ],
+  "show_limits": true
+}

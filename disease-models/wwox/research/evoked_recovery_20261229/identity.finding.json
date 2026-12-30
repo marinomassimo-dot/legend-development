@@ -1,0 +1,32 @@
+{
+  "id": "evoked-identity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "k7.md",
+  "source_blob": "4150fa5aebd4cb33cf7a249bd42391c10904d1fa",
+  "line": 40,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC38A2",
+    "GAD1",
+    "GAD2"
+  ],
+  "related": [
+    "finding:evoked-supply",
+    "finding:evoked-regional"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Pooled hippocampal nuclei matched on depth and state",
+  "finding": "In P17 inhibitory-enriched nuclei, matching the exact marker pattern changes Slc38a2 KO/control from 0.504 to 0.677. Dropping the dual-Gad-only pattern yields 1.162 with 14 and 10 UMIs.",
+  "limits": "No biological replication, no proof of cell identity or selective terminal restriction.",
+  "attribution": "LEGEND Kepler with independent Lavoisier-method reader K7-L",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse74985-hipposeq",
+    "pmid-23565079",
+    "pmid-22915124"
+  ],
+  "show_limits": true
+}
