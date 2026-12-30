@@ -1,0 +1,29 @@
+{
+  "id": "par-small326",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shunt326.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "CLCN2",
+    "Interneurons",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:par-tissue326",
+    "finding:par-mix323"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "Sparse contrast",
+  "finding": "Matched Clcn2 ratios differ between excitatory and inhibitory enriched nuclei. Only five loss-arm counts support the latter primary comparison.",
+  "limits": "One pool per group, composition and sparse detection. Not PV-specific.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082"
+}

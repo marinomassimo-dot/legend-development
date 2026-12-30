@@ -1,0 +1,28 @@
+{
+  "id": "par-early324",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "cerebellum324.md",
+  "line": 9,
+  "topics": [
+    "Purkinje cells",
+    "KCNC2",
+    "Kv3"
+  ],
+  "related": [
+    "finding:par-source324"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Early comparator",
+  "finding": "Early mouse Purkinje single-cell RT-PCR detected three Kv3 subunits with no signal for Kv3.2.",
+  "limits": "Ten cells per subunit. Adult expression remains unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "pmid-16949837"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082",
+  "pmid": "16949837"
+}

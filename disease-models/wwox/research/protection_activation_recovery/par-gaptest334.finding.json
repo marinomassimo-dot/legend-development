@@ -1,0 +1,31 @@
+{
+  "id": "par-gaptest334",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clocks334.md",
+  "line": 9,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Release"
+  ],
+  "related": [
+    "finding:par-mask334",
+    "finding:par-filter333"
+  ],
+  "context": "WWOX · cycle 334 · public research",
+  "endpoint": "Choice",
+  "finding": "Require a native chloride impairment distinct from the shape of the fixed-GABA response before adding an ion partner.",
+  "limits": "No observation of the combined mechanism in Wwox.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.57",
+  "evidence_sets": [
+    "pmid-24554721",
+    "pmid-28099850",
+    "pmid-11050111"
+  ],
+  "show_limits": true,
+  "source_blob": "1a84e11292f039ad37eac17ef07ab306a0fcbe31",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}

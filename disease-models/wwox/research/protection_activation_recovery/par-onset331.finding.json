@@ -1,0 +1,28 @@
+{
+  "id": "par-onset331",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "drive331.md",
+  "line": 5,
+  "topics": [
+    "Inhibition",
+    "Timing",
+    "Excitation"
+  ],
+  "related": [
+    "finding:par-loop331"
+  ],
+  "context": "WWOX · cycle 331 · public research",
+  "endpoint": "Reanalysis",
+  "finding": "All four mice show an early rise and late fall in mean inhibitory firing. Only 21 of 56 inhibitory units show both signs.",
+  "limits": "Binned V1 activity. A positive signed mean is distinct from a significant peak.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.54",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "347ca2902a4fee90801d6c5b24343dc6186603c4",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-fraction335",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "repeat335.md",
+  "line": 9,
+  "topics": [
+    "Vesicle",
+    "Glutamine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-third335",
+    "finding:par-gaptest334"
+  ],
+  "context": "WWOX · cycle 335 · public research",
+  "endpoint": "Unknown discharge",
+  "finding": "Even with matched output, the unknown fraction released prevents assigning smaller cargo from discharge alone.",
+  "limits": "No observation of precursor benefit or combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.58",
+  "evidence_sets": [
+    "pmid-28099850"
+  ],
+  "show_limits": true,
+  "source_blob": "8010e4c992364ae6fd322ab2ed977c1c0a6f921e",
+  "portfolio": "RP-082",
+  "pmid": "28099850"
+}

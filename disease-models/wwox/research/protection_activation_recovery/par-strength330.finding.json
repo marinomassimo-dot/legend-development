@@ -1,0 +1,28 @@
+{
+  "id": "par-strength330",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "balance330.md",
+  "line": 14,
+  "topics": [
+    "WWOX",
+    "PV",
+    "SST"
+  ],
+  "related": [
+    "finding:par-weights330",
+    "finding:par-targetrna329"
+  ],
+  "context": "WWOX · cycle 330 · public research",
+  "endpoint": "Guide support",
+  "finding": "With exact guide counts even the relative Wwox RNA contrast changes direction. Eight mice remain.",
+  "limits": "Guide UMI counts do not establish perturbation efficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.53",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "806f41a5e95d852190a4af7803434edff198fc01",
+  "portfolio": "RP-082"
+}

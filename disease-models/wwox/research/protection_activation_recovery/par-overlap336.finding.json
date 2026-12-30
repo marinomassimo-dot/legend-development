@@ -1,0 +1,28 @@
+{
+  "id": "par-overlap336",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ident336.md",
+  "line": 3,
+  "topics": [
+    "Recovery",
+    "Depletion",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-third335"
+  ],
+  "context": "WWOX · cycle 336 · public research",
+  "endpoint": "Crossover",
+  "finding": "The two processes can give an identical second response at 28 of 42 starting settings.",
+  "limits": "Feasibility grid with fixed depletion, not a population rate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.59",
+  "evidence_sets": [
+    "pmid-28099850"
+  ],
+  "show_limits": true,
+  "source_blob": "83b309f5fe8bf24cdd8dd5401513f40ddc2ce812",
+  "portfolio": "RP-082",
+  "pmid": "28099850"
+}

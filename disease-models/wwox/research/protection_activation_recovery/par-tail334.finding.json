@@ -1,0 +1,28 @@
+{
+  "id": "par-tail334",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clocks334.md",
+  "line": 3,
+  "topics": [
+    "Neuroplastin",
+    "GABA-A",
+    "Kinetics"
+  ],
+  "related": [
+    "finding:par-criteria329"
+  ],
+  "context": "WWOX · cycle 334 · public research",
+  "endpoint": "Window",
+  "finding": "Approximate early charge rises to 1.183 while remaining area after 40 milliseconds falls to 0.639.",
+  "limits": "Single-exponential illustration from global neuroplastin loss. Distinct from selective Np65 loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.57",
+  "evidence_sets": [
+    "pmid-24554721"
+  ],
+  "show_limits": true,
+  "source_blob": "1a84e11292f039ad37eac17ef07ab306a0fcbe31",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-basket326",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "shunt326.md",
+  "line": 3,
+  "topics": [
+    "CLCN2",
+    "PV basket cells",
+    "CCK",
+    "Chloride"
+  ],
+  "related": [
+    "finding:par-transfer325"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "Paired inputs",
+  "finding": "After a strong voltage step, paired rat CA1 PV inputs showed a faster decline in inward test current than CCK inputs. Clcn2 loss slowed the decline in a separate mouse comparison.",
+  "limits": "Different target cells and imposed voltages. Time course of repeated tests differs from individual current decay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "pmid-20676104"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082",
+  "pmid": "20676104"
+}

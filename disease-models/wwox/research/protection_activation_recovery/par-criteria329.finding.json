@@ -1,0 +1,31 @@
+{
+  "id": "par-criteria329",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "conditional329.md",
+  "line": 11,
+  "topics": [
+    "Inhibition",
+    "GABA-A",
+    "KCC2",
+    "OV350"
+  ],
+  "related": [
+    "finding:par-optcl329",
+    "finding:par-targetrna329",
+    "finding:par-draws329"
+  ],
+  "context": "WWOX · cycle 329 · public research",
+  "endpoint": "Decision",
+  "finding": "Isolate ion return from receptor responsiveness and verify actual principal-cell spike prevention at matched input.",
+  "limits": "No predictive activation effect from antagonist data and no combination evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.52",
+  "evidence_sets": [
+    "pmid-38604778"
+  ],
+  "show_limits": true,
+  "source_blob": "034ec915f00b0d384ba68e6a88d5fba59b42cdf3",
+  "portfolio": "RP-082",
+  "pmid": "38604778"
+}

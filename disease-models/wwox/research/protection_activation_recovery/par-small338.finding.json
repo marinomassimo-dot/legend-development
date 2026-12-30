@@ -1,0 +1,26 @@
+{
+  "id": "par-small338",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "anchors338.md",
+  "line": 5,
+  "topics": [
+    "PV",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-weight338"
+  ],
+  "context": "WWOX · cycle 338 · public research",
+  "endpoint": "Support",
+  "finding": "Kcnc1 is below one for both estimators in all two-marker partitions but reverses at the smallest three-marker support.",
+  "limits": "Overlap weight eight in the latter comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.61",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "bdc26a1cb00f5558839cf38a65a6ef90b33d2dd5",
+  "portfolio": "RP-082"
+}

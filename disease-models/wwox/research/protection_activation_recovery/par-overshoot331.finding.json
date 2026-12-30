@@ -1,0 +1,31 @@
+{
+  "id": "par-overshoot331",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "drive331.md",
+  "line": 16,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Synaptotagmin"
+  ],
+  "related": [
+    "finding:par-coverage331",
+    "finding:par-fr207",
+    "finding:par-route330"
+  ],
+  "context": "WWOX · cycle 331 · public research",
+  "endpoint": "Decision",
+  "finding": "Preserve weak input and separate loss of recurrent drive from terminal recovery after a normal first response.",
+  "limits": "Different models and stimuli. No drug pair data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.54",
+  "evidence_sets": [
+    "pmid-32598278",
+    "pmid-28099850"
+  ],
+  "show_limits": true,
+  "source_blob": "347ca2902a4fee90801d6c5b24343dc6186603c4",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

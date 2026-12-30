@@ -1950,3 +1950,129 @@ Reject the direction of rebound alone as a criterion for channel modulation. Sep
 [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](../protection_activation_recovery/lags319.md) · [Paired review](2026-12-30.42.json)
 
 Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.
+
+### Cycle 320 · 2026-12-30 13:00:43 UTC
+
+[Cycle 320 · Can small currents mimic a presynaptic failure?](../protection_activation_recovery/detection320.md) · [Paired review](2026-12-30.43.json)
+
+Reject a presynaptic assignment from the spontaneous frequency alone. Unequal attenuation can reproduce the summaries at fixed event generation.
+
+### Cycle 321 · 2026-12-30 13:13:59 UTC
+
+[Cycle 321 · Which inhibitory signal survives an independent population definition?](../protection_activation_recovery/lineage321.md) · [Paired review](2026-12-30.44.json)
+
+Prioritize the subtype check of Kcnc1. Drop the interpretation of a stable transporter deficit from selected nuclei.
+
+### Cycle 322 · 2026-12-30 13:20:22 UTC
+
+[Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](../protection_activation_recovery/within322.md) · [Paired review](2026-12-30.45.json)
+
+The mixed hippocampal RNA ratio persists with measured state adjustment. A general PV-intrinsic explanation loses support in the cortical mosaic.
+
+### Cycle 323 · 2026-12-30 13:33:46 UTC
+
+[Cycle 323 · The sign reverses between tissue and nuclei](../protection_activation_recovery/compartment323.md) · [Paired review](2026-12-30.46.json)
+
+Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei.
+
+### Cycle 324 · 2026-12-30 13:46:59 UTC
+
+[Cycle 324 · A rare denominator in the cerebellum](../protection_activation_recovery/cerebellum324.md) · [Paired review](2026-12-30.47.json)
+
+Identify the source of the adult denominator and the short coding path before pursuing an additional channel target.
+
+### Cycle 325 · 2026-12-30 13:51:39 UTC
+
+[Cycle 325 · Resolve channel identity before interpreting a change in its share](../protection_activation_recovery/entity325.md) · [Paired review](2026-12-30.48.json)
+
+Separate weak recruitment, terminal arrival and target inhibition before pairing. Retain the regional motor check.
+
+### Cycle 326 · 2026-12-30 14:05:10 UTC
+
+[Cycle 326 · Chloride recovery can change the interpretation of a smaller current](../protection_activation_recovery/shunt326.md) · [Paired review](2026-12-30.49.json)
+
+Use paired inputs and native voltage to distinguish chloride clearance, changes in resistance and transmitter recovery. Keep AK-42 as a diagnostic control only.
+
+### Cycle 327 · 2026-12-30 14:10:06 UTC
+
+[Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](../protection_activation_recovery/source327.md) · [Paired review](2026-12-30.50.json)
+
+Withdraw a general Clcn2 deficit as an explanation. Challenge the new transporter comparison against other perturbations.
+
+### Cycle 328 · 2026-12-30 14:12:27 UTC
+
+[Cycle 328 · An uncommon transporter contrast and a separate receptor clock](../protection_activation_recovery/rivals328.md) · [Paired review](2026-12-30.51.json)
+
+The transporter pattern merits a within-stratum check. Weaken the prolonged-uptake rationale for repeated inhibition.
+
+### Cycle 329 · 2026-12-30 14:14:42 UTC
+
+[Cycle 329 · A transcript contrast and an independent chloride challenge](../protection_activation_recovery/conditional329.md) · [Paired review](2026-12-30.52.json)
+
+Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy.
+
+### Cycle 330 · 2026-12-30 14:22:43 UTC
+
+[Cycle 330 · Separate changing the animals from changing the weights](../protection_activation_recovery/balance330.md) · [Paired review](2026-12-30.53.json)
+
+Withdraw the inference of consistently stronger guide engagement in PV. Add an inhibitory relay to the recruitment comparison.
+
+### Cycle 331 · 2026-12-30 14:24:34 UTC
+
+[Cycle 331 · What if recruited interneurons lose their excitatory drive?](../protection_activation_recovery/drive331.md) · [Paired review](2026-12-30.54.json)
+
+Test a recurrent feedback explanation before interpreting a late firing loss as energetic exhaustion.
+
+### Cycle 332 · 2026-12-30 14:25:23 UTC
+
+[Cycle 332 · The minimum is part of the scale](../protection_activation_recovery/scale332.md) · [Paired review](2026-12-30.55.json)
+
+Do not count return from a fitted minimum as independent support for rescue. Check absolute output.
+
+### Cycle 333 · 2026-12-30 14:27:13 UTC
+
+[Cycle 333 · What did AUT00206 change beyond an imaging response?](../protection_activation_recovery/hearing333.md) · [Paired review](2026-12-30.56.json)
+
+Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison.
+
+### Cycle 334 · 2026-12-30 14:28:15 UTC
+
+[Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](../protection_activation_recovery/clocks334.md) · [Paired review](2026-12-30.57.json)
+
+A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism.
+
+### Cycle 335 · 2026-12-30 14:31:04 UTC
+
+[Cycle 335 · What a third response can resolve](../protection_activation_recovery/repeat335.md) · [Paired review](2026-12-30.58.json)
+
+Preserve the third response and vary the gap. A sequence alone does not localize a resource.
+
+### Cycle 336 · 2026-12-30 14:31:39 UTC
+
+[Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](../protection_activation_recovery/ident336.md) · [Paired review](2026-12-30.59.json)
+
+Distinguish ATP cost per release from cost per preserved inhibition. Require usable response.
+
+### Cycle 337 · 2026-12-30 14:33:25 UTC
+
+[Cycle 337 · At what resolution is the apparent agreement preserved?](../protection_activation_recovery/matched337.md) · [Paired review](2026-12-30.60.json)
+
+Joint class changes do not identify a connected circuit with two functional deficits.
+
+### Cycle 338 · 2026-12-30 14:34:28 UTC
+
+[Cycle 338 · Is there a consistent molecular argument for a dual intervention?](../protection_activation_recovery/anchors338.md) · [Paired review](2026-12-30.61.json)
+
+Withdraw the joint RNA argument. Preserve a new subunit-specific comparison.
+
+### Cycle 339 · 2026-12-30 14:36:39 UTC
+
+[Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](../protection_activation_recovery/subunit339.md) · [Paired review](2026-12-30.62.json)
+
+Weaken receptor selection based on RNA. Preserve the surface and kinetics comparison.
+
+### Cycle 340 · 2026-12-30 14:40:30 UTC
+
+[Cycle 340 · Similar late currents can hide different receptor problems](../protection_activation_recovery/tail340.md) · [Paired review](2026-12-30.63.json)
+
+First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist.

@@ -1,0 +1,29 @@
+{
+  "id": "par-layer322",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "within322.md",
+  "line": 18,
+  "topics": [
+    "PVALB",
+    "SST",
+    "KCNC2"
+  ],
+  "related": [
+    "finding:par-within322",
+    "finding:par-cortex322"
+  ],
+  "context": "WWOX · cycle 322 · public research",
+  "endpoint": "Location",
+  "finding": "Cortical Kv3.2 protein is prominent in deep PV cells and is also present in part of the somatostatin population.",
+  "limits": "Protein location in mouse somatosensory cortex cannot be assigned from the P17 mixed nuclear pool.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.45",
+  "evidence_sets": [
+    "pmid-10531438"
+  ],
+  "show_limits": true,
+  "source_blob": "c923bc133b643300bcb7e10b84e3d937ad3aa6c8",
+  "portfolio": "RP-082",
+  "pmid": "10531438"
+}

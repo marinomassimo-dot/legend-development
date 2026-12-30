@@ -1,0 +1,28 @@
+{
+  "id": "par-depth335",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "repeat335.md",
+  "line": 3,
+  "topics": [
+    "Depletion",
+    "Recovery",
+    "Release"
+  ],
+  "related": [
+    "finding:par-gaps334"
+  ],
+  "context": "WWOX · cycle 335 · public research",
+  "endpoint": "Depletion",
+  "finding": "An ostensibly faster recovery gives lower second availability in 15 of 81 illustrative pairs of starting loss.",
+  "limits": "Assumed depletion fractions. The grid is not a probability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.58",
+  "evidence_sets": [
+    "pmid-28099850"
+  ],
+  "show_limits": true,
+  "source_blob": "8010e4c992364ae6fd322ab2ed977c1c0a6f921e",
+  "portfolio": "RP-082",
+  "pmid": "28099850"
+}

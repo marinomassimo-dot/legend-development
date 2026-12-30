@@ -1,0 +1,9 @@
+gene	arm	libraries	estimated_total	positive	maximum
+GABRA1	cwt	2	2	1	2
+GABRA1	cko	4	9	4	3
+GABRA2	cwt	2	0	0	0
+GABRA2	cko	4	9.137	2	7.139
+GABRG2	cwt	2	1016.509	2	601.702
+GABRG2	cko	4	1925.592	4	553.692
+SLC12A5	cwt	2	1213	2	744
+SLC12A5	cko	4	4516.999	4	1579

@@ -1,0 +1,30 @@
+{
+  "id": "par-mini320",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 15,
+  "topics": [
+    "Np65",
+    "NPTN",
+    "GABA-A",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-heterogeneous320",
+    "finding:par-choice319"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Receptor alternative",
+  "finding": "Isoform-specific Np65 loss lowered evoked inhibition, miniature peak and detected frequency in CA1.",
+  "limits": "Three mice. Paired-pulse and synapse apposition evidence concerns total deletion. No Wwox receptor attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "43099216"
+}

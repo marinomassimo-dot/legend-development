@@ -1,0 +1,31 @@
+{
+  "id": "par-choice321",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "lineage321.md",
+  "line": 17,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "GABA",
+    "KCC2"
+  ],
+  "related": [
+    "finding:par-sites321",
+    "finding:par-current321",
+    "finding:par-afferent321",
+    "finding:par-choice320"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Decision",
+  "finding": "Measure Kv3-sensitive current and late inhibition within the appropriate subtype before giving more weight to the pair.",
+  "limits": "Available target and chloride recovery are both unresolved in the same WWOX circuit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082"
+}

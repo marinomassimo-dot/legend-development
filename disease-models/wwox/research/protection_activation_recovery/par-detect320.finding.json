@@ -1,0 +1,28 @@
+{
+  "id": "par-detect320",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "Detection",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-sampling320"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Detection control",
+  "finding": "Holding the same mouse CA1 cells at a different potential produced a 50 percent change in detected miniature event frequency.",
+  "limits": "Six cells. Excitatory minis are a control on measurement, not an estimate of bias for Wwox inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-41015537"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "41015537"
+}

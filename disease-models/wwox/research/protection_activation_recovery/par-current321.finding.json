@@ -1,0 +1,29 @@
+{
+  "id": "par-current321",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "lineage321.md",
+  "line": 9,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-overlap321",
+    "finding:par-attrition321"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Channel lead",
+  "finding": "Kcnc1 remains lower across original and alternate two-marker selections. Compare subtype composition with reduced current in remaining interneurons.",
+  "limits": "Kcnc2 is less shifted. Sparse Pvalb and Syt2 are insufficient to define fast-spiking identity. No drug-response estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082"
+}

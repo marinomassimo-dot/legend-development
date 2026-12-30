@@ -1,0 +1,30 @@
+{
+  "id": "par-gaps334",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clocks334.md",
+  "line": 5,
+  "topics": [
+    "Synaptotagmin",
+    "Receptors",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-fr207",
+    "finding:par-decay328"
+  ],
+  "context": "WWOX · cycle 334 · public research",
+  "endpoint": "Timing ambiguity",
+  "finding": "Largest separation at 3.17 and 3.35 seconds in separate equal-deficit illustrations.",
+  "limits": "Unrelated preparations. A similar interval does not establish a common mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.57",
+  "evidence_sets": [
+    "pmid-28099850",
+    "pmid-11050111"
+  ],
+  "show_limits": true,
+  "source_blob": "1a84e11292f039ad37eac17ef07ab306a0fcbe31",
+  "portfolio": "RP-082",
+  "pmid": "28099850"
+}

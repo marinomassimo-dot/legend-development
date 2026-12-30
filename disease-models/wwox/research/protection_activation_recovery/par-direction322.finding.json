@@ -1,0 +1,30 @@
+{
+  "id": "par-direction322",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "within322.md",
+  "line": 20,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "PVALB",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-layer322",
+    "finding:par-cortex322"
+  ],
+  "context": "WWOX · cycle 322 · public research",
+  "endpoint": "Directional limit",
+  "finding": "Loss of Kv3.2 lowered steady firing and broadened spikes in deep-layer fast-spiking cells.",
+  "limits": "The opposite intervention on residual Kv3.2 when Kv3.1 is low was not tested. No formal layer interaction claimed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.45",
+  "evidence_sets": [
+    "pmid-11124984"
+  ],
+  "show_limits": true,
+  "source_blob": "c923bc133b643300bcb7e10b84e3d937ad3aa6c8",
+  "portfolio": "RP-082",
+  "pmid": "11124984"
+}

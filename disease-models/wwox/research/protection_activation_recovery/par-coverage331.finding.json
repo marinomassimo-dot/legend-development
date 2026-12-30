@@ -1,0 +1,27 @@
+{
+  "id": "par-coverage331",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "drive331.md",
+  "line": 14,
+  "topics": [
+    "PV",
+    "Inhibitory drive"
+  ],
+  "related": [
+    "finding:par-bins331"
+  ],
+  "context": "WWOX · cycle 331 · public research",
+  "endpoint": "Coverage",
+  "finding": "Negative inhibitory slopes in 22 of 42 viral units and 24 of 27 transgenic units reproduce the source.",
+  "limits": "Opsin and expression heterogeneity differ. No inference about genetic correction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.54",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "347ca2902a4fee90801d6c5b24343dc6186603c4",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

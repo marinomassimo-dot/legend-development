@@ -1,0 +1,30 @@
+{
+  "id": "par-cohort327",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source327.md",
+  "line": 7,
+  "topics": [
+    "SLC12A2",
+    "SLC12A5",
+    "Chloride",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-class327",
+    "finding:par-sign326"
+  ],
+  "context": "WWOX · cycle 327 · public research",
+  "endpoint": "Within animal",
+  "finding": "In 20 common mice Slc12a2 PV-to-SST quotients were 0.550 and 0.617 while Slc12a5 quotients were 1.181 and 1.131.",
+  "limits": "No specificity or functional inference from a post hoc comparison in related profiles.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.50",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "e22cdb58092d681bef125e88eb7ed3870fbf4355",
+  "portfolio": "RP-082"
+}

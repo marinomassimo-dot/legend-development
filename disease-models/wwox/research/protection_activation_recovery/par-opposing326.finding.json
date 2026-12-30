@@ -1,0 +1,30 @@
+{
+  "id": "par-opposing326",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "shunt326.md",
+  "line": 5,
+  "topics": [
+    "CLCN2",
+    "Interneurons",
+    "Resistance",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-basket326",
+    "finding:par-motor324"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "Counterexample",
+  "finding": "Constitutive loss slowed recovery after chloride load but increased CA1 resistance and inhibition. The field response per fiber volley declined.",
+  "limits": "Effects depended on frequency. Only a subset of interneurons had detectable channel currents.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "pmid-20357128"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082",
+  "pmid": "20357128"
+}

@@ -7850,3 +7850,234 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Mechanistic contrast](vesicle_recovery_20261230/v3.md)
 - [Pump and membrane counterexample](vesicle_recovery_20261230/v12.md)
 - **Not medical advice.**
+
+### DL-MECH-408 — Could heterogeneous attenuation account for smaller and apparently less frequent spontaneous inhibitory currents at unchanged generation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 320 · RP-082.
+- **Causal statement:** Subthreshold events may make a response defect look like a fall in the number generated.
+- **Falsifying experiment / counter:** Fewer arrivals with an unchanged focal response, preserved detection and a calibrated fall in transmitter transients would argue against a purely postsynaptic explanation.
+- **Transfer limit to WWOX:** The empirical unit behind the reported SDs and the rate summary is uncertain. Calculations are conditional counterexamples.
+- [Cycle 320 · Can small currents mimic a presynaptic failure?](protection_activation_recovery/detection320.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-409 — Can a channel-associated signal persist when inhibitory selection no longer depends on the GABA machinery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 321 · RP-082.
+- **Causal statement:** Selection could obscure the distinction between availability of inhibitory axons and loss of Kv3-sensitive current.
+- **Falsifying experiment / counter:** If the channel difference disappears within comparable cell types, test recruitment and cell abundance before attempting channel modulation.
+- **Transfer limit to WWOX:** Pooled P17 nuclei. Alternate marker selection changes composition. Currents, vesicles and drug effects remain unmeasured.
+- [Cycle 321 · Which inhibitory signal survives an independent population definition?](protection_activation_recovery/lineage321.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-410 — Does the lower channel ratio identify a general deficit in surviving PV cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 322 · RP-082.
+- **Causal statement:** Kcnc2 signal may partly reflect expression in another class rather than a reserve within the affected axon.
+- **Falsifying experiment / counter:** A reproducible within-class decrement in both channel current and late inhibition at matched maturity would strengthen the intrinsic explanation.
+- **Transfer limit to WWOX:** Region and timing differ. Loss and pharmacological gain are asymmetric.
+- [Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](protection_activation_recovery/within322.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-411 — Does measured nuclear composition explain the opposite sign of the channel ratio in bulk?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 323 · RP-082.
+- **Causal statement:** An apparent cellular deficit may be an artifact of pooling compartments.
+- **Falsifying experiment / counter:** Persistence after common-mixture standardization argues against a sufficient effect of the measured shares. Matched compartments from the same material are still needed.
+- **Transfer limit to WWOX:** Healthy reference recordings. Mixed developmental and anatomic contexts in disease comparisons.
+- [Cycle 323 · The sign reverses between tissue and nuclei](protection_activation_recovery/compartment323.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-412 — Is the regional channel ratio evidence of reduced Kv3.1 in the relevant neurons?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 324 · RP-082.
+- **Causal statement:** The denominator or loss of one cell population could dominate the bulk contrast.
+- **Falsifying experiment / counter:** Resolve both subunits across adult cell populations. A stable signal on complete paths and preserved relay output would change the comparison.
+- **Transfer limit to WWOX:** Small adult cohort and developmental mismatch. Early non-detection does not establish absence.
+- [Cycle 324 · A rare denominator in the cerebellum](protection_activation_recovery/cerebellum324.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-413 — Does the transcript shift identify more usable channels at the terminal?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 325 · RP-082.
+- **Causal statement:** A gain in a read-supported path could mark a functional channel subtype.
+- **Falsifying experiment / counter:** The missing annotated start defeats that specific inference. Verify intact protein, localization and repeated paired function.
+- **Transfer limit to WWOX:** Sequence and healthy cluster summaries cannot measure a terminal response.
+- [Cycle 325 · Resolve channel identity before interpreting a change in its share](protection_activation_recovery/entity325.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-414 — Can a smaller inhibitory test current mask better chloride handling?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 326 · RP-082.
+- **Causal statement:** Inward currents can decay as chloride clears after a strong load.
+- **Falsifying experiment / counter:** Test across voltages and require improved late target inhibition under native conditions. A field signal or a single voltage cannot assign mechanism.
+- **Transfer limit to WWOX:** Sparse pooled nuclei and tissue ratios do not establish channel activity. No disease-specific paired experiment.
+- [Cycle 326 · Chloride recovery can change the interpretation of a smaller current](protection_activation_recovery/shunt326.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-415 — Does the lower inhibitory Clcn2 estimate survive changing cell selection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 327 · RP-082.
+- **Causal statement:** A cell-wide loss should appear under independent selection and agree across relevant models.
+- **Falsifying experiment / counter:** The reversal and near-neutral PV guide estimates argue against assigning such a general loss.
+- **Transfer limit to WWOX:** Distinct regions, ages and loss models. Only a few RNA counts in the hippocampal comparison.
+- [Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](protection_activation_recovery/source327.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-416 — Would making more GABA available necessarily improve the next phasic response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 328 · RP-082.
+- **Causal statement:** Prolonging local GABA may ease recruitment when transmitter availability is limiting.
+- **Falsifying experiment / counter:** The receptor population may recover more slowly than the current waveform. Require a larger next effective response without tonic loss of usable activity.
+- **Transfer limit to WWOX:** A mixed mouse mosaic and independent culture study cannot establish a WWOX drug interaction.
+- [Cycle 328 · An uncommon transporter contrast and a separate receptor clock](protection_activation_recovery/rivals328.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-417 — Would the transporter pattern establish an intrinsic PV chloride deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 329 · RP-082.
+- **Causal statement:** A cell-intrinsic change should survive matched sampling and have a corresponding functional recovery phenotype.
+- **Falsifying experiment / counter:** Selection and perturbation strength differ across cell classes. Recovery after a matched load would discriminate.
+- **Transfer limit to WWOX:** The functional comparison has pyramidal neurons in place of SST and no loss model.
+- [Cycle 329 · A transcript contrast and an independent chloride challenge](protection_activation_recovery/conditional329.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-418 — Is a different response to matched stimulation enough to assign a target-intrinsic deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 330 · RP-082.
+- **Causal statement:** Intrinsic failure should persist under direct drive bypassing incoming activity.
+- **Falsifying experiment / counter:** A disappearing deficit under direct drive would support altered recruitment or an inhibitory relay.
+- **Transfer limit to WWOX:** Use the same cell and train and monitor downstream firing. No WWOX-specific relay is established.
+- [Cycle 330 · Separate changing the animals from changing the weights](protection_activation_recovery/balance330.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-419 — Does reduced sustained firing identify exhaustion in a stimulated interneuron?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 331 · RP-082.
+- **Causal statement:** A cell-intrinsic deficit should persist when afferent withdrawal is bypassed.
+- **Falsifying experiment / counter:** A common late decline despite an early inhibitory rise is compatible with a circuit effect.
+- **Transfer limit to WWOX:** One separate cortical study, no second train or direct energetic readout.
+- [Cycle 331 · What if recruited interneurons lose their excitatory drive?](protection_activation_recovery/drive331.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-420 — Does an improving inhibitory rate mean useful output has recovered?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 332 · RP-082.
+- **Causal statement:** A functional intervention should preserve a detectable second weak response.
+- **Falsifying experiment / counter:** In the plotting arrays the excitatory average continues to fall even when the inhibitory average rises.
+- **Transfer limit to WWOX:** No stimulus discrimination endpoint in the extracted arrays.
+- [Cycle 332 · The minimum is part of the scale](protection_activation_recovery/scale332.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-421 — Could a functional human signal independently justify advancing the pair?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 333 · RP-082.
+- **Causal statement:** A prospectively defined interpretable functional effect could support a measurement strategy.
+- **Falsifying experiment / counter:** The external exploratory endpoint is sensitive to selection and does not establish compound complementarity.
+- **Transfer limit to WWOX:** No WWOX study in these sources. No estimate of efficacy.
+- [Cycle 333 · What did AUT00206 change beyond an imaging response?](protection_activation_recovery/hearing333.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-422 — Would the time of maximal separation identify the component needing support?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 334 · RP-082.
+- **Causal statement:** Distinct rate constants might lead to diagnostic timing differences.
+- **Falsifying experiment / counter:** Simple recovery curves from unrelated processes yield similar times of maximal separation.
+- **Transfer limit to WWOX:** These are calculated illustrations only, not inferred rates in the disease.
+- [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](protection_activation_recovery/clocks334.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-423 — Can a third challenge localize the mechanism behind a smaller second response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 335 · RP-082.
+- **Causal statement:** A third challenge can separate two specified trajectories.
+- **Falsifying experiment / counter:** Swapping multiplicative factors leaves every response unchanged. Require release and postsynaptic controls.
+- **Transfer limit to WWOX:** The model is deliberately underidentified and does not estimate drug effects.
+- [Cycle 335 · What a third response can resolve](protection_activation_recovery/repeat335.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-424 — Can a more economical release mechanism be less efficient functionally?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 336 · RP-082.
+- **Causal statement:** Improved cost per delivered molecule can support function if response per molecule is preserved.
+- **Falsifying experiment / counter:** A small loss of response efficacy can reverse that advantage. Check the target.
+- **Transfer limit to WWOX:** Rate and cost calculations are illustrative. No direct energy measurement in WWOX terminals.
+- [Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](protection_activation_recovery/ident336.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-425 — Does concordance across bulk groups persist at the resolution needed for a combination?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 337 · RP-082.
+- **Causal statement:** A paired mechanism requires corresponding deficits in the same relevant pathway.
+- **Falsifying experiment / counter:** Joint signs are less common at finer support and do not establish cellular connectivity.
+- **Transfer limit to WWOX:** The V1 data are from a different study and held apart from the Wwox RNA.
+- [Cycle 337 · At what resolution is the apparent agreement preserved?](protection_activation_recovery/matched337.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-426 — Is the case for testing a pair supported by two consistently lower markers?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 338 · RP-082.
+- **Causal statement:** Both might fall in different cells on common support.
+- **Falsifying experiment / counter:** Changing only the placement of normalization removes concurrence while the two alpha subunit directions persist.
+- **Transfer limit to WWOX:** One pool per genotype. Functional impairment might occur with stable RNA.
+- [Cycle 338 · Is there a consistent molecular argument for a dual intervention?](protection_activation_recovery/anchors338.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-427 — Does the selected neuronal contrast support choosing a drug for a specific receptor population?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 339 · RP-082.
+- **Causal statement:** An aligned shift could motivate checking the corresponding receptor competence.
+- **Falsifying experiment / counter:** Bulk tissue reverses the contrast, the proxy is unstable and organoid counts cannot settle it.
+- **Transfer limit to WWOX:** No direct surface, efficacy or co-exposure evidence.
+- [Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](protection_activation_recovery/subunit339.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-428 — Does an apparent recovery of late charge establish restoration of a useful response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 340 · RP-082.
+- **Causal statement:** A delayed loss of inhibition might reflect altered receptor kinetics.
+- **Falsifying experiment / counter:** A timing change can also hide reduced receptor availability. Verify weak-input responsiveness and absolute output independently.
+- **Transfer limit to WWOX:** No observed joint compound effect, WWOX target engagement or clinical inference.
+- [Cycle 340 · Similar late currents can hide different receptor problems](protection_activation_recovery/tail340.md) · RP-082
+- **Not medical advice.**

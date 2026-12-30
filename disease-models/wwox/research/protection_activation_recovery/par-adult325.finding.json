@@ -1,0 +1,29 @@
+{
+  "id": "par-adult325",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "entity325.md",
+  "line": 7,
+  "topics": [
+    "KCNC2",
+    "KCNC3",
+    "Cerebellum",
+    "Purkinje cells"
+  ],
+  "related": [
+    "finding:par-source324",
+    "finding:par-balance324"
+  ],
+  "context": "WWOX · cycle 325 · public research",
+  "endpoint": "Adult reference",
+  "finding": "Four adult Purkinje clusters have a low median relative to all cluster means for Kcnc2 and high median for Kcnc3.",
+  "limits": "Healthy reference with one record per cluster. No assignment of the adult mutant signal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.48",
+  "evidence_sets": [
+    "abc-wmb-10x-cluster-means-230821"
+  ],
+  "show_limits": true,
+  "source_blob": "31854aa0ecbf49cce1b27b9f3d5a7d33d6a02f79",
+  "portfolio": "RP-082"
+}

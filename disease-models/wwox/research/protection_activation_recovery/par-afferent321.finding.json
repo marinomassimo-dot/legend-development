@@ -1,0 +1,30 @@
+{
+  "id": "par-afferent321",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "lineage321.md",
+  "line": 15,
+  "topics": [
+    "SCN1A",
+    "Interneuron",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-sites321",
+    "finding:par-choice320"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Recruitment control",
+  "finding": "Afferent-driven interneuron firing could be preserved in Dravet despite intrinsic abnormalities. A NaV1.1 probe also increased wild-type pyramidal firing.",
+  "limits": "Abstract evidence in another disease. No WWOX target or exposure inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "pmid-35370551",
+    "pmid-30076230"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082",
+  "pmid": "35370551"
+}

@@ -4,6 +4,132 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 340 · 2026-12-30 14:40:30 UTC
+
+[Paired delivery review](2026-12-30.63.json) · [Evidence and decision](../../protection_activation_recovery/tail340.md)
+
+No new co-exposure or delivery evidence.
+
+### Cycle 339 · 2026-12-30 14:36:39 UTC
+
+[Paired delivery review](2026-12-30.62.json) · [Evidence and decision](../../protection_activation_recovery/subunit339.md)
+
+The receptor pairing remains on hold.
+
+### Cycle 338 · 2026-12-30 14:34:28 UTC
+
+[Paired delivery review](2026-12-30.61.json) · [Evidence and decision](../../protection_activation_recovery/anchors338.md)
+
+No exposure update. Require functional availability.
+
+### Cycle 337 · 2026-12-30 14:33:25 UTC
+
+[Paired delivery review](2026-12-30.60.json) · [Evidence and decision](../../protection_activation_recovery/matched337.md)
+
+No anatomical or delivery inference from sharing a recording site.
+
+### Cycle 336 · 2026-12-30 14:31:39 UTC
+
+[Paired delivery review](2026-12-30.59.json) · [Evidence and decision](../../protection_activation_recovery/ident336.md)
+
+No promotion from an arithmetic change in cost.
+
+### Cycle 335 · 2026-12-30 14:31:04 UTC
+
+[Paired delivery review](2026-12-30.58.json) · [Evidence and decision](../../protection_activation_recovery/repeat335.md)
+
+No delivery inference from a recovery signature.
+
+### Cycle 334 · 2026-12-30 14:28:15 UTC
+
+[Paired delivery review](2026-12-30.57.json) · [Evidence and decision](../../protection_activation_recovery/clocks334.md)
+
+No model-based delivery inference or promotion.
+
+### Cycle 333 · 2026-12-30 14:27:13 UTC
+
+[Paired delivery review](2026-12-30.56.json) · [Evidence and decision](../../protection_activation_recovery/hearing333.md)
+
+No evidence of co-exposure. One adult trial contributes several endpoints.
+
+### Cycle 332 · 2026-12-30 14:25:23 UTC
+
+[Paired delivery review](2026-12-30.55.json) · [Evidence and decision](../../protection_activation_recovery/scale332.md)
+
+No change to the hold or exposure assessment.
+
+### Cycle 331 · 2026-12-30 14:24:34 UTC
+
+[Paired delivery review](2026-12-30.54.json) · [Evidence and decision](../../protection_activation_recovery/drive331.md)
+
+Require input-specific preservation and downstream inhibition. No pair promoted.
+
+### Cycle 330 · 2026-12-30 14:22:43 UTC
+
+[Paired delivery review](2026-12-30.53.json) · [Evidence and decision](../../protection_activation_recovery/balance330.md)
+
+Neither site-specific exposure nor functional delivery has been established.
+
+### Cycle 329 · 2026-12-30 14:14:42 UTC
+
+[Paired delivery review](2026-12-30.52.json) · [Evidence and decision](../../protection_activation_recovery/conditional329.md)
+
+Hold both chloride pairs pending same-site engagement and effective inhibition.
+
+### Cycle 328 · 2026-12-30 14:12:27 UTC
+
+[Paired delivery review](2026-12-30.51.json) · [Evidence and decision](../../protection_activation_recovery/rivals328.md)
+
+No delivery promotion. Receptor recovery and ion recovery need separate verification.
+
+### Cycle 327 · 2026-12-30 14:10:06 UTC
+
+[Paired delivery review](2026-12-30.50.json) · [Evidence and decision](../../protection_activation_recovery/source327.md)
+
+The functional requirement expands to the target of an inhibitory projection. No delivery promotion.
+
+### Cycle 326 · 2026-12-30 14:05:10 UTC
+
+[Paired delivery review](2026-12-30.49.json) · [Evidence and decision](../../protection_activation_recovery/shunt326.md)
+
+No new ranked combination or additional evidence of access. Acute channel block is a control.
+
+### Cycle 325 · 2026-12-30 13:51:39 UTC
+
+[Paired delivery review](2026-12-30.48.json) · [Evidence and decision](../../protection_activation_recovery/entity325.md)
+
+No delivery promotion. Channel sequence does not establish pharmacological access.
+
+### Cycle 324 · 2026-12-30 13:46:59 UTC
+
+[Paired delivery review](2026-12-30.47.json) · [Evidence and decision](../../protection_activation_recovery/cerebellum324.md)
+
+No change to the delivery hold. Test endpoints remain tissue-specific.
+
+### Cycle 323 · 2026-12-30 13:33:46 UTC
+
+[Paired delivery review](2026-12-30.46.json) · [Evidence and decision](../../protection_activation_recovery/compartment323.md)
+
+Delivery assessment unchanged. Less support for assigning a shared tissue signature to the responsive compartment.
+
+### Cycle 322 · 2026-12-30 13:20:22 UTC
+
+[Paired delivery review](2026-12-30.45.json) · [Evidence and decision](../../protection_activation_recovery/within322.md)
+
+The dual-probe hold remains. Neither residual current nor exposure in matched cells has been shown.
+
+### Cycle 321 · 2026-12-30 13:13:59 UTC
+
+[Paired delivery review](2026-12-30.44.json) · [Evidence and decision](../../protection_activation_recovery/lineage321.md)
+
+Both pairs remain conditional on confirming the limiting process. No new central exposure evidence.
+
+### Cycle 320 · 2026-12-30 13:00:43 UTC
+
+[Paired delivery review](2026-12-30.43.json) · [Evidence and decision](../../protection_activation_recovery/detection320.md)
+
+Both evaluations remain conditional. No exposure or co-engagement evidence added.
+
 ### Cycle 319 · 2026-12-30 12:43:38 UTC
 
 [Paired delivery review](2026-12-30.42.json) · [Evidence and decision](../../protection_activation_recovery/lags319.md)
