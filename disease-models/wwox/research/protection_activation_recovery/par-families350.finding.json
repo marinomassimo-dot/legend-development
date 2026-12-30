@@ -1,0 +1,29 @@
+{
+  "id": "par-families350",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "selection350.md",
+  "line": 9,
+  "topics": [
+    "ACAN",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-donor347",
+    "finding:par-count350"
+  ],
+  "context": "WWOX · cycle 350 · public research",
+  "endpoint": "Cell families",
+  "finding": "Pair gains differ across families. Acan is detected far less often in Sst or IT cells.",
+  "limits": "A selectivity claim needs comparable detection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.73",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "89d8431f58d3775bcb6002665f951386f359ea5b",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

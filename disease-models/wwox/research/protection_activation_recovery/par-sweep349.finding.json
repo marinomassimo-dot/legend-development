@@ -1,0 +1,28 @@
+{
+  "id": "par-sweep349",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "challenge349.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-pair349",
+    "finding:par-extension349"
+  ],
+  "context": "WWOX · cycle 349 · public research",
+  "endpoint": "Outcome definition",
+  "finding": "The variability feature uses a high-output sweep selected after quality checks. It is not a matched-input readout.",
+  "limits": "Conditioning on another outcome can introduce bias.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.72",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99fbb4645bf519b6c30dec2c8964e568361a68ec",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

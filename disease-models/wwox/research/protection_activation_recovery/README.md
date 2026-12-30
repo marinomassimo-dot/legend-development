@@ -565,3 +565,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 347 · The bulk auxiliary subunit shift does not identify a Pvalb shortage](modifier347.md) · Lower confidence in a uniform PV subunit shortage. Separate glutathione pool, utilization and firing timing.
 
 [Cycle 348 · The redox panel fails to add reliable timing information](function348.md) · Reject the basal RNA shortcut. Challenge separate signals for firing regularity.
+
+[Cycle 349 · Regularity tracks two markers better than the redox extension](challenge349.md) · Continue the two-marker sensitivity check. No functional credit from the redox interaction.
+
+[Cycle 350 · Selection can manufacture a better pair](selection350.md) · Require training-only selection before assigning value to a firing marker pair.
+
+[Cycle 351 · Choosing a pair without seeing the test animals](nested351.md) · Retain the fixed markers for external checking. The training-only choice is unstable.

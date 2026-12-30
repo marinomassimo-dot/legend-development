@@ -1,0 +1,28 @@
+{
+  "id": "par-batch351",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "nested351.md",
+  "line": 9,
+  "topics": [
+    "ACAN",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-nested351",
+    "finding:par-recur351"
+  ],
+  "context": "WWOX · cycle 351 · public research",
+  "endpoint": "Batch",
+  "finding": "Fixed pair gains 4.79 percent while adaptive selection loses 5.74 percent.",
+  "limits": "The fixed pair was selected on this cohort.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.74",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "779f4e822bf25241fe2c1526314ad786a00f3f97",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -2124,3 +2124,21 @@ Lower confidence in a uniform PV subunit shortage. Separate glutathione pool, ut
 [Cycle 348 · The redox panel fails to add reliable timing information](../protection_activation_recovery/function348.md) · [Paired review](2026-12-30.71.json)
 
 Reject the basal RNA shortcut. Challenge separate signals for firing regularity.
+
+### Cycle 349 · 2026-12-30 22:36:36 UTC
+
+[Cycle 349 · Regularity tracks two markers better than the redox extension](../protection_activation_recovery/challenge349.md) · [Paired review](2026-12-30.72.json)
+
+Continue the two-marker sensitivity check. No functional credit from the redox interaction.
+
+### Cycle 350 · 2026-12-30 22:39:02 UTC
+
+[Cycle 350 · Selection can manufacture a better pair](../protection_activation_recovery/selection350.md) · [Paired review](2026-12-30.73.json)
+
+Require training-only selection before assigning value to a firing marker pair.
+
+### Cycle 351 · 2026-12-30 22:42:26 UTC
+
+[Cycle 351 · Choosing a pair without seeing the test animals](../protection_activation_recovery/nested351.md) · [Paired review](2026-12-30.74.json)
+
+Retain the fixed markers for external checking. The training-only choice is unstable.

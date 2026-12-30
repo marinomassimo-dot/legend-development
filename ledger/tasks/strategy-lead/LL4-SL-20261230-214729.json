@@ -309,18 +309,117 @@
       "steps": [
         {
           "step": "Does the Kcnb1 regularity result survive deletion of influential animals and a similar-expression control set?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/challenge349.md"
         },
         {
           "step": "Does a redox interaction improve prediction beyond both Kcnb1 and Acan main effects?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/challenge349.md"
         },
         {
           "step": "Is the apparent Acan contribution additive to Kcnb1 or explained by firing capacity?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/challenge349.md"
         },
         {
           "step": "Is the result stable to the scale of the outcome and the small warm cohort?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/challenge349.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.72.json"
+        }
+      ],
+      "finished": "2026-12-30T22:36:36Z"
+    },
+    "OBJ_350": {
+      "order": 350,
+      "started": "2026-12-30T22:36:37Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/challenge349.md",
+      "steps": [
+        {
+          "step": "How often do matched pairs of unrelated transcripts improve predictions as much as the two single-marker leads together?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection350.md"
+        },
+        {
+          "step": "Do signs and gains persist after restricting to recordings with no change in count at the artifact check?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection350.md"
+        },
+        {
+          "step": "Is the predictive contribution of a matrix transcript specific to Pvalb cells or shared by other cell families?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection350.md"
+        },
+        {
+          "step": "Could selection among many pairs explain the gain even when the cells used for scoring come from different mice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection350.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.73.json"
+        }
+      ],
+      "finished": "2026-12-30T22:39:02Z"
+    },
+    "OBJ_351": {
+      "order": 351,
+      "started": "2026-12-30T22:39:04Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/selection350.md",
+      "steps": [
+        {
+          "step": "If marker selection only uses training animals, does predictive gain survive on unseen mice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/nested351.md"
+        },
+        {
+          "step": "Which markers recur across the training folds when redox, channel and recipient candidates compete?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/nested351.md"
+        },
+        {
+          "step": "Does a pre-specified pair transport to intact held-out batches as well as held-out mice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/nested351.md"
+        },
+        {
+          "step": "How would a weak or negative result change the compound comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/nested351.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.74.json"
+        }
+      ],
+      "finished": "2026-12-30T22:42:26Z"
+    },
+    "OBJ_352": {
+      "order": 352,
+      "started": "2026-12-30T22:42:26Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/nested351.md",
+      "steps": [
+        {
+          "step": "Does a few-mouse tail drive the fixed pair gain under batch holdout?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does Kcnb1 add information to Acan and vice versa for a typical animal?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does a redox panel improve prediction beyond both markers?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which functional comparison should survive a negative result?",
           "status": "TODO"
         },
         {
@@ -332,12 +431,12 @@
   },
   "HANDOFFS": [],
   "RELEASE_STATUS": "Local only.",
-  "NEXT_ACTION": "Does the Kcnb1 regularity result survive deletion of influential animals and a similar-expression control set? ",
+  "NEXT_ACTION": "Does a few-mouse tail drive the fixed pair gain under batch holdout? ",
   "METHOD": "Independent initial decision followed by Explore First 3.5 Experimental in each cycle. Solo work has no independent reader.",
   "SINAPSI": "30 December 11:04 CET R1, section 5 previously reviewed. Preserve useful target response independently of GABA release. No ATP cost per unit effect inferable from RNA.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T22:31:17Z",
-  "LAST_VERIFIED_BASE": "25ac2fc17e8350941a62405de19473bbf57287aa",
+  "UPDATED_UTC": "2026-12-30T22:42:26Z",
+  "LAST_VERIFIED_BASE": "fe40a32a11a5e3ed586154996d66c14276af58bb",
   "WAVE_341_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/joint341.md#next-four",
@@ -357,7 +456,7 @@
       "par-increment341"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/function348.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/nested351.md#next-four",
   "WAVE_342_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/conditional342.md#next-four",
@@ -481,6 +580,57 @@
       "par-joint348",
       "par-recipient348",
       "par-transport348"
+    ]
+  },
+  "WAVE_349_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/challenge349.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/challenge349.md#next-four",
+    "review": "2026-12-30.72",
+    "decision": "Continue the two-marker sensitivity check. No functional credit from the redox interaction. No delivery update.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:36:36Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-peers349",
+      "par-extension349",
+      "par-pair349",
+      "par-sweep349"
+    ]
+  },
+  "WAVE_350_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/selection350.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/selection350.md#next-four",
+    "review": "2026-12-30.73",
+    "decision": "Require training-only selection before assigning value to a firing marker pair. No pharmacological change.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:39:02Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-comparators350",
+      "par-count350",
+      "par-families350",
+      "par-selection350"
+    ]
+  },
+  "WAVE_351_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/nested351.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/nested351.md#next-four",
+    "review": "2026-12-30.74",
+    "decision": "Retain the fixed markers for external checking. The training-only choice is unstable. No delivery inference.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:42:26Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-nested351",
+      "par-recur351",
+      "par-batch351",
+      "par-search351"
     ]
   }
 }

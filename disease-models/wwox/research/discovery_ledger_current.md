@@ -8196,3 +8196,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Same healthy motor cortex study throughout.
 - [Cycle 348 · The redox panel fails to add reliable timing information](protection_activation_recovery/function348.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-439 — Does the channel and matrix result exceed a selection-matched reference?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 349 · RP-082.
+- **Causal statement:** A small set of complementary markers might identify regularity beyond a single transcript.
+- **Falsifying experiment / counter:** Compare pairs including selection of the best observed markers and check other cell classes.
+- **Transfer limit to WWOX:** No WWOX-deficient mouse electrophysiology in this series.
+- [Cycle 349 · Regularity tracks two markers better than the redox extension](protection_activation_recovery/challenge349.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-440 — Does selecting markers before the final test change the gain?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 350 · RP-082.
+- **Causal statement:** A small apparent gain may depend on searching many features.
+- **Falsifying experiment / counter:** Repeat selection on training animals only and change the split to batches.
+- **Transfer limit to WWOX:** One dataset, no WWOX intervention.
+- [Cycle 350 · Selection can manufacture a better pair](protection_activation_recovery/selection350.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-441 — Does an apparent signal survive training-only selection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 351 · RP-082.
+- **Causal statement:** A frequent marker pair could carry a stable signal.
+- **Falsifying experiment / counter:** Remove the full sequencing batch and every mouse it contains.
+- **Transfer limit to WWOX:** Healthy recordings. No intervention.
+- [Cycle 351 · Choosing a pair without seeing the test animals](protection_activation_recovery/nested351.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,29 @@
+{
+  "id": "par-extension349",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "challenge349.md",
+  "line": 7,
+  "topics": [
+    "Oxidation",
+    "GPX1",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-joint348",
+    "finding:par-peers349"
+  ],
+  "context": "WWOX · cycle 349 · public research",
+  "endpoint": "Redox extension",
+  "finding": "Two marker-by-panel products reduce predictive performance relative to main effects in both preparations.",
+  "limits": "Baseline RNA cannot reject oxidative coupling under stress.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.72",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99fbb4645bf519b6c30dec2c8964e568361a68ec",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}
