@@ -1,0 +1,28 @@
+{
+  "id": "par-resolution311",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "precision311.md",
+  "line": 11,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-stamp311",
+    "finding:par-fast310"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Constant support",
+  "finding": "Sixteen of 19 connections are faster across three clocks. Only seven per clock exceed an illustrative 0.05 ms threshold.",
+  "limits": "Correlated clocks in the same data. The tolerance is not a calibrated sampling interval. No axonal arrival.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082"
+}

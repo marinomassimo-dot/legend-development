@@ -7726,3 +7726,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different models and readouts. Presynaptic timing in the reference data cannot be interpreted as a drug response.
 - [Cycle 310 · More interneuron spikes can buy little additional control](protection_activation_recovery/recruit310.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-397 — Can calcium clearance be preserved without effective receptor retention?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 311 · RP-082.
+- **Causal statement:** An alternate partner could support PMCA despite loss of Np65-dependent inhibitory transmission.
+- **Falsifying experiment / counter:** Reject if pump function and directly evoked inhibitory conductance remain jointly intact or co-vary only with transmitter supply.
+- **Transfer limit to WWOX:** Gene-level ratios, heterogeneous models and incomplete functional coverage. No identified causal effect in WWOX.
+- [Cycle 311 · Check the spike clock before choosing a recruitment intervention](protection_activation_recovery/precision311.md) · RP-082
+- **Not medical advice.**

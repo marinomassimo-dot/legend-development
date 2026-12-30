@@ -1,0 +1,29 @@
+{
+  "id": "par-signal311",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "precision311.md",
+  "line": 34,
+  "topics": [
+    "Tonic inhibition",
+    "Cerebellum",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-risk310",
+    "finding:par-regular310"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Information loss",
+  "finding": "Increasing tonic inhibition raised sensory response failures from 3.8 to 24.9 percent despite lower spontaneous firing.",
+  "limits": "Rat cerebellar granule cells. Transfer to cortical WWOX interneurons is unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "pmid-22875944"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082",
+  "pmid": "22875944"
+}

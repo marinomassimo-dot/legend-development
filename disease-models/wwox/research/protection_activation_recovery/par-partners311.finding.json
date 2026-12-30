@@ -1,0 +1,33 @@
+{
+  "id": "par-partners311",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "precision311.md",
+  "line": 17,
+  "topics": [
+    "NPTN",
+    "Np65",
+    "PMCA",
+    "BSG",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-np305",
+    "finding:par-pmbsg"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Different partners",
+  "finding": "Both Np forms can support PMCA protein in transfected cells while only Np65 prevented loss of inhibitory currents in a distinct neuronal model.",
+  "limits": "No matched demonstration of a receptor deficit with preserved PMCA function in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "pmid-28779130",
+    "pmid-43099216",
+    "pmid-29056295"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082",
+  "pmid": "28779130"
+}

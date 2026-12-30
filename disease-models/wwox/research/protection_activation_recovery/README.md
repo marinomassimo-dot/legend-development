@@ -485,3 +485,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 309 · Which cell pays for stronger inhibition?](target309.md) · Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled.
 
 [Cycle 310 · More interneuron spikes can buy little additional control](recruit310.md) · Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position.
+
+[Cycle 311 · Check the spike clock before choosing a recruitment intervention](precision311.md) · Retain the release alternative and test the pump and receptor functions independently. No exposure or position change.

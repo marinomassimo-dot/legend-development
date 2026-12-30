@@ -1896,3 +1896,9 @@ Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons 
 [Cycle 310 · More interneuron spikes can buy little additional control](../protection_activation_recovery/recruit310.md) · [Paired review](2026-12-30.33.json)
 
 Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position.
+
+### Cycle 311 · 2026-12-30 11:35:55 UTC
+
+[Cycle 311 · Check the spike clock before choosing a recruitment intervention](../protection_activation_recovery/precision311.md) · [Paired review](2026-12-30.34.json)
+
+Retain the release alternative and test the pump and receptor functions independently. No exposure or position change.

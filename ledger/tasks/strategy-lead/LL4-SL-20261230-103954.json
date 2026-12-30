@@ -209,18 +209,51 @@
       "steps": [
         {
           "step": "Can the apparent timing advantage be separated from timestamp resolution, informative missingness and recording order on the very same connections?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/precision311.md"
         },
         {
           "step": "In the Wwox guide screen, does the relative Nptn signal reflect isoform identity, general membrane machinery or a change in the reference subunit?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/precision311.md"
         },
         {
           "step": "When tonic current has opposite effects on different neurons, does repeated inhibitory output depend on the input fluctuation time scale or on a change in intrinsic excitability?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/precision311.md"
         },
         {
           "step": "Which functional or exposure comparison best distinguishes direct interneuron support from ambient GABA elevation, including evidence against a GAD65-specific explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/precision311.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.34.json"
+        }
+      ],
+      "finished": "2026-12-30T11:35:55Z"
+    },
+    "OBJ_312": {
+      "order": 312,
+      "started": "2026-12-30T11:35:58Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/precision311.md",
+      "steps": [
+        {
+          "step": "Does lower Nptn/Bsg survive direct within-animal comparisons, other perturbation labels and mouse model transfer, and where does the pattern fail?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can basigin or Np55 maintain PMCA or monocarboxylate transport while leaving Np65-dependent inhibitory transmission vulnerable?",
+          "status": "TODO"
+        },
+        {
+          "step": "What separates reduced release per fusion from a receptor deficit when native chloride, imposed chloride and a direct target response disagree?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which energetic or inhibitory pair should be retained, weakened or ruled out if calcium clearance and GABA-A availability recover independently?",
           "status": "TODO"
         },
         {
@@ -280,10 +313,20 @@
       "utc": "2026-12-30T10:56:11Z",
       "evidence": "Independent reader verified Galeno 2.0 and Explore First 3.5. Candidate AZD7325 in addition to ganaxolone, with an OV350 arm conditional on activity-dependent chloride accumulation. Some prior KCC2 context, no strict blind claim.",
       "last_update": "2026-12-30T10:59:37Z"
+    },
+    {
+      "id": "SL311-FR2",
+      "reader": "Independent strategy reader",
+      "brief": "Where would the next two hours go given observations across recruitment, isoforms and sustained response?",
+      "method": "Empty context, public packet only, no lead choices.",
+      "state": "returned",
+      "utc": "2026-12-30T11:32:37Z",
+      "evidence": "No outside lookup, prior general familiarity. Check imposed chloride before native recruitment and determine actual target restraint. The 305 result makes synaptic retention or vesicle delivery relevant. Carry the independent release control into 312.",
+      "last_update": "2026-12-30T11:33:12Z"
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Can the apparent timing advantage be separated from timestamp resolution, informative missingness and recording order on the very same connections? ",
+  "NEXT_ACTION": "Does lower Nptn/Bsg survive direct within-animal comparisons, other perturbation labels and mouse model transfer, and where does the pattern fail? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -294,8 +337,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T11:26:28Z",
-  "LAST_VERIFIED_BASE": "467564b7923a1a1e871b6abe981ed38e4f840d58",
+  "UPDATED_UTC": "2026-12-30T11:35:58Z",
+  "LAST_VERIFIED_BASE": "26af327fb285d1cd0ac5269f1684c87f72261121",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -320,7 +363,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/recruit310.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/precision311.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -424,6 +467,30 @@
       "par-fast310",
       "par-risk310",
       "par-compare310"
+    ]
+  },
+  "WAVE_311_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/precision311.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/precision311.md#next-four",
+    "review": "2026-12-30.34",
+    "decision": "Retain the release alternative and test the pump and receptor functions independently. No exposure or position change. No validation of the joint exposure window. All four combinations remain on hold.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T11:35:55Z",
+    "reviewed_pairs": [
+      "ganaxolone-tiagabine",
+      "ganaxolone-ov350",
+      "azd7325-ov350",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-stamp311",
+      "par-resolution311",
+      "par-partners311",
+      "par-bsg311",
+      "par-signal311",
+      "par-input311",
+      "par-precursor311",
+      "par-gate311"
     ]
   }
 }
