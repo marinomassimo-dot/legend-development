@@ -1,0 +1,28 @@
+{
+  "id": "par-pair349",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "challenge349.md",
+  "line": 9,
+  "topics": [
+    "KCNB1",
+    "ACAN"
+  ],
+  "related": [
+    "finding:par-peers349",
+    "finding:par-transport348"
+  ],
+  "context": "WWOX · cycle 349 · public research",
+  "endpoint": "Joint markers",
+  "finding": "Room-temperature gain over passive controls is 6.07 percent. Incremental Acan contribution is fragile in the small warm follow-up.",
+  "limits": "Transcript pair only. No causal or compound claim.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.72",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99fbb4645bf519b6c30dec2c8964e568361a68ec",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

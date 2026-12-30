@@ -1,0 +1,29 @@
+{
+  "id": "par-selection350",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "selection350.md",
+  "line": 11,
+  "topics": [
+    "KCNB1",
+    "ACAN",
+    "Selection"
+  ],
+  "related": [
+    "finding:par-comparators350",
+    "finding:par-families350"
+  ],
+  "context": "WWOX · cycle 350 · public research",
+  "endpoint": "Selection",
+  "finding": "Selecting the best single predictor from each matched pool on the same scores yields a larger 7.94 percent gain.",
+  "limits": "Deliberately biased control. Redo selection within the training data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.73",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "89d8431f58d3775bcb6002665f951386f359ea5b",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

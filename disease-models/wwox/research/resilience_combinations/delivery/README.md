@@ -4,6 +4,102 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 356 · 2026-12-30 22:47:09 UTC
+
+[Paired delivery review](2026-12-30.79.json) · [Evidence and decision](../../protection_activation_recovery/branch356.md)
+
+Paired exposure and recipient delivery unresolved.
+
+### Cycle 355 · 2026-12-30 22:46:36 UTC
+
+[Paired delivery review](2026-12-30.78.json) · [Evidence and decision](../../protection_activation_recovery/sulfur355.md)
+
+No evidence of co-exposure.
+
+### Cycle 354 · 2026-12-30 22:45:45 UTC
+
+[Paired delivery review](2026-12-30.77.json) · [Evidence and decision](../../protection_activation_recovery/donor354.md)
+
+No exposure upgrade from culture.
+
+### Cycle 353 · 2026-12-30 22:45:03 UTC
+
+[Paired delivery review](2026-12-30.76.json) · [Evidence and decision](../../protection_activation_recovery/protection353.md)
+
+No joint exposure margin established.
+
+### Cycle 352 · 2026-12-30 22:44:04 UTC
+
+[Paired delivery review](2026-12-30.75.json) · [Evidence and decision](../../protection_activation_recovery/influence352.md)
+
+No change to the delivery comparison.
+
+### Cycle 351 · 2026-12-30 22:42:26 UTC
+
+[Paired delivery review](2026-12-30.74.json) · [Evidence and decision](../../protection_activation_recovery/nested351.md)
+
+No delivery inference.
+
+### Cycle 350 · 2026-12-30 22:39:02 UTC
+
+[Paired delivery review](2026-12-30.73.json) · [Evidence and decision](../../protection_activation_recovery/selection350.md)
+
+No pharmacological change.
+
+### Cycle 349 · 2026-12-30 22:36:36 UTC
+
+[Paired delivery review](2026-12-30.72.json) · [Evidence and decision](../../protection_activation_recovery/challenge349.md)
+
+No delivery update.
+
+### Cycle 348 · 2026-12-30 22:31:16 UTC
+
+[Paired delivery review](2026-12-30.71.json) · [Evidence and decision](../../protection_activation_recovery/function348.md)
+
+No exposure update from baseline electrophysiology.
+
+### Cycle 347 · 2026-12-30 22:28:20 UTC
+
+[Paired delivery review](2026-12-30.70.json) · [Evidence and decision](../../protection_activation_recovery/modifier347.md)
+
+Unchanged. No measure of free exposure.
+
+### Cycle 346 · 2026-12-30 22:25:12 UTC
+
+[Paired delivery review](2026-12-30.69.json) · [Evidence and decision](../../protection_activation_recovery/transfer346.md)
+
+No exposure revision follows from untreated material.
+
+### Cycle 345 · 2026-12-30 22:20:18 UTC
+
+[Paired delivery review](2026-12-30.68.json) · [Evidence and decision](../../protection_activation_recovery/background345.md)
+
+No new joint-exposure evidence.
+
+### Cycle 344 · 2026-12-30 22:17:37 UTC
+
+[Paired delivery review](2026-12-30.67.json) · [Evidence and decision](../../protection_activation_recovery/cortical344.md)
+
+No delivery inference from one cortical exposure.
+
+### Cycle 343 · 2026-12-30 22:14:50 UTC
+
+[Paired delivery review](2026-12-30.66.json) · [Evidence and decision](../../protection_activation_recovery/reference343.md)
+
+Require chemical identity before comparing exposure.
+
+### Cycle 342 · 2026-12-30 22:06:44 UTC
+
+[Paired delivery review](2026-12-30.65.json) · [Evidence and decision](../../protection_activation_recovery/conditional342.md)
+
+Keep the exposure gap explicit. No rank or route change.
+
+### Cycle 341 · 2026-12-30 21:56:02 UTC
+
+[Paired delivery review](2026-12-30.64.json) · [Evidence and decision](../../protection_activation_recovery/joint341.md)
+
+Keep both delivery positions. No evidence of additional target exposure.
+
 ### Cycle 340 · 2026-12-30 14:40:30 UTC
 
 [Paired delivery review](2026-12-30.63.json) · [Evidence and decision](../../protection_activation_recovery/tail340.md)

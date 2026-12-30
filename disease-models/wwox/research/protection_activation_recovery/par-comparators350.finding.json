@@ -1,0 +1,29 @@
+{
+  "id": "par-comparators350",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "selection350.md",
+  "line": 5,
+  "topics": [
+    "KCNB1",
+    "ACAN",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-pair349",
+    "finding:par-peers349"
+  ],
+  "context": "WWOX · cycle 350 · public research",
+  "endpoint": "Matched pairs",
+  "finding": "None of 500 unselected matched draws reaches the 6.07 percent paired gain.",
+  "limits": "498 unique pairs using overlapping reference pools. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.73",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "89d8431f58d3775bcb6002665f951386f359ea5b",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-movable341",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "joint341.md",
+  "line": 7,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-overlap341"
+  ],
+  "context": "WWOX · cycle 341 · public research",
+  "endpoint": "Conditioning",
+  "finding": "After fixing mouse, batch and depth margins, only nine targeted profiles can change the observed overlap.",
+  "limits": "A small apparent discrepancy is weak evidence either way.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.64",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "a1168bc92e119cdbd2fc7698a72c6ae1ffa1da62",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

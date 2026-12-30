@@ -1,0 +1,29 @@
+{
+  "id": "par-field355",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sulfur355.md",
+  "line": 9,
+  "topics": [
+    "Sulforaphane",
+    "LTP"
+  ],
+  "related": [
+    "finding:par-donor354",
+    "finding:par-vessel355"
+  ],
+  "context": "WWOX · cycle 355 · public research",
+  "endpoint": "Time",
+  "finding": "Acute hippocampal field effects and prolonged astrocyte protection merit separate time windows.",
+  "limits": "No matched exposure or identified cell class.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.78",
+  "evidence_sets": [
+    "pmid-34033847",
+    "pmid-20888844"
+  ],
+  "show_limits": true,
+  "source_blob": "11f522da9f921dafcdac3ef0eaa8adb811f4bc59",
+  "portfolio": "RP-082",
+  "pmid": "34033847"
+}

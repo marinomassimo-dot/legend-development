@@ -1,0 +1,28 @@
+{
+  "id": "par-substrate341",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "joint341.md",
+  "line": 11,
+  "topics": [
+    "HAS3",
+    "Hyaluronan",
+    "Extracellular matrix"
+  ],
+  "related": [
+    "finding:par-trade341"
+  ],
+  "context": "WWOX · cycle 341 · public research",
+  "endpoint": "Substrate counterexample",
+  "finding": "Raising substrate availability did not increase HAS3-driven output in a heterologous comparison.",
+  "limits": "Dependence under deprivation does not establish a baseline limit in developing brain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.64",
+  "evidence_sets": [
+    "pmid-23303191"
+  ],
+  "show_limits": true,
+  "source_blob": "a1168bc92e119cdbd2fc7698a72c6ae1ffa1da62",
+  "portfolio": "RP-082",
+  "pmid": "23303191"
+}

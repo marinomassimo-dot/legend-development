@@ -1,0 +1,30 @@
+{
+  "id": "par-assembly342",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "conditional342.md",
+  "line": 3,
+  "topics": [
+    "Kv7",
+    "KCNQ3",
+    "KCNQ5",
+    "Peroxide"
+  ],
+  "related": [
+    "finding:par-cu248",
+    "finding:par-trade341"
+  ],
+  "context": "WWOX · cycle 342 · public research",
+  "endpoint": "Assembly",
+  "finding": "The response to oxidation at saturating voltage differed between Kv7.3 alone and Kv7.2/7.3. Threshold under subsequent blockade went below the control mean in sympathetic neurons.",
+  "limits": "No cortical Wwox assay. Threshold means do not test overshoot against control.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.65",
+  "evidence_sets": [
+    "pmid-17024175"
+  ],
+  "show_limits": true,
+  "source_blob": "e088d7ad85adc5d10c5ae01fd269fb6ef72f7f13",
+  "portfolio": "RP-082",
+  "pmid": "17024175"
+}

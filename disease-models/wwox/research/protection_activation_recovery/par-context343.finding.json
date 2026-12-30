@@ -1,0 +1,28 @@
+{
+  "id": "par-context343",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "reference343.md",
+  "line": 9,
+  "topics": [
+    "Glucosamine",
+    "OGA",
+    "HAS3"
+  ],
+  "related": [
+    "finding:par-glyco342",
+    "finding:par-substrate341"
+  ],
+  "context": "WWOX · cycle 343 · public research",
+  "endpoint": "Matrix context",
+  "finding": "The six glucosamine contexts cannot separate matrix deposition from intracellular modification. HAS3 is absent in this release.",
+  "limits": "No flux or function measured by the metadata.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.66",
+  "evidence_sets": [
+    "gse92742"
+  ],
+  "show_limits": true,
+  "source_blob": "4b797392a14ceeb8784688e70562f9b23955ee05",
+  "portfolio": "RP-082"
+}

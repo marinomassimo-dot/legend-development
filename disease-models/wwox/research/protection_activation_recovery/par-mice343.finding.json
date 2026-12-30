@@ -1,0 +1,30 @@
+{
+  "id": "par-mice343",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "reference343.md",
+  "line": 5,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "GSR",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-gap342",
+    "finding:par-movable341"
+  ],
+  "context": "WWOX · cycle 343 · public research",
+  "endpoint": "Within animal",
+  "finding": "18 of 45 mice support both detection states. The GPX1 contrast changes median sign between references.",
+  "limits": "60 tagged profiles, seven litters, selected support and detection dropout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.66",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4b797392a14ceeb8784688e70562f9b23955ee05",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "par-subunit346",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer346.md",
+  "line": 7,
+  "topics": [
+    "KCNC4",
+    "KCNC1",
+    "Oxidation",
+    "Kv3"
+  ],
+  "related": [
+    "finding:par-family346",
+    "finding:par-trade341"
+  ],
+  "context": "WWOX · cycle 346 · public research",
+  "endpoint": "Subunits",
+  "finding": "A mitochondrial effect in stressed cells and fast firing via different Kv3 subunits cannot be treated as interchangeable.",
+  "limits": "No attribution to the WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.69",
+  "evidence_sets": [
+    "pmid-28522852",
+    "pmid-26085652",
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6247e7f344644ad741ad04cca842ff968ac5d9c5",
+  "portfolio": "RP-082",
+  "pmid": "28522852"
+}

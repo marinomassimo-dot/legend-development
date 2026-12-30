@@ -1,0 +1,9 @@
+panel	n	genes_below	genes_above	lower_total	equal_total	higher_total	n_drugs
+Kv	34	3	0	69	22	127	218
+redox	13	0	0	0	56	162	218
+inhibition	9	0	0	0	93	125	218
+matrix	11	2	0	92	46	80	218
+activity	6	1	0	123	23	72	218
+markers	10	2	0	133	23	62	218
+recipient	4	0	0	0	126	92	218
+all_original	83	8	0	85	11	122	218

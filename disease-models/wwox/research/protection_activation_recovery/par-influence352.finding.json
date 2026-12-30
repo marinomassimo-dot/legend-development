@@ -1,0 +1,29 @@
+{
+  "id": "par-influence352",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "influence352.md",
+  "line": 5,
+  "topics": [
+    "KCNB1",
+    "ACAN",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-batch351",
+    "finding:par-recur351"
+  ],
+  "context": "WWOX · cycle 352 · public research",
+  "endpoint": "Influence",
+  "finding": "A 4.79 percent gain falls to 0.64 percent if the five strongest gains are removed.",
+  "limits": "One-sided deletion is intentionally adverse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.75",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99846d9ded372ec9e467596e6ac712404bee71c6",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

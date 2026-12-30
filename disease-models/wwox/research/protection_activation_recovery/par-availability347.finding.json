@@ -1,0 +1,27 @@
+{
+  "id": "par-availability347",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "modifier347.md",
+  "line": 5,
+  "topics": [
+    "KCNS3",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-modifier346"
+  ],
+  "context": "WWOX · cycle 347 · public research",
+  "endpoint": "Modifier",
+  "finding": "Kcns3 RNA near both references in 98 tagged Pvalb profiles. 243 UMIs.",
+  "limits": "Guide-assigned mosaic cells. Limited developmental transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4148f753d82779be3882255b7668590bd1560360",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-panel352",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "influence352.md",
+  "line": 9,
+  "topics": [
+    "GPX1",
+    "GSH",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-influence352",
+    "finding:par-search351"
+  ],
+  "context": "WWOX · cycle 352 · public research",
+  "endpoint": "Redox",
+  "finding": "A five-feature average loses 1 percent when added to the fixed pair. Gpx1 alone gains 1.46 percent.",
+  "limits": "The single gene gain is sensitive to the best five contributions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.75",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99846d9ded372ec9e467596e6ac712404bee71c6",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-identity343",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reference343.md",
+  "line": 7,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "LINCS"
+  ],
+  "related": [
+    "finding:par-exposure342"
+  ],
+  "context": "WWOX · cycle 343 · public research",
+  "endpoint": "Identity",
+  "finding": "The two releases associate the same acetylcysteine name with opposite stereochemical keys. Sulforaphane has one unspecified key.",
+  "limits": "Metadata, no chemical verification or neuronal combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.66",
+  "evidence_sets": [
+    "pmid-7722634",
+    "gse92742",
+    "gse70138"
+  ],
+  "show_limits": true,
+  "source_blob": "4b797392a14ceeb8784688e70562f9b23955ee05",
+  "portfolio": "RP-082",
+  "pmid": "7722634"
+}

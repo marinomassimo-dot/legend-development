@@ -1,0 +1,29 @@
+{
+  "id": "par-range344",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortical344.md",
+  "line": 5,
+  "topics": [
+    "KCNQ2",
+    "KCNQ3",
+    "KCNQ5",
+    "NAC"
+  ],
+  "related": [
+    "finding:par-coverage343",
+    "finding:par-assembly342"
+  ],
+  "context": "WWOX · cycle 344 · public research",
+  "endpoint": "Channels",
+  "finding": "Three Kcnq transcript readouts after acetylcysteine fall inside the nine-vehicle range.",
+  "limits": "Single cortical culture sample. No current measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.67",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "2f3e3917bf74c6c868f86fe20b936283e1392c7d",
+  "portfolio": "RP-082"
+}

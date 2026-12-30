@@ -1,0 +1,30 @@
+{
+  "id": "par-separate354",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "donor354.md",
+  "line": 11,
+  "topics": [
+    "GSH",
+    "PVALB",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:par-donor354",
+    "finding:par-timing354"
+  ],
+  "context": "WWOX · cycle 354 · public research",
+  "endpoint": "Test of unity",
+  "finding": "Protection may be glial while timing remains limited in neurons.",
+  "limits": "No linked response in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.77",
+  "evidence_sets": [
+    "pmid-20888844",
+    "pmid-25649132"
+  ],
+  "show_limits": true,
+  "source_blob": "edd1670a68442468e3e3cae078ce720a639037e1",
+  "portfolio": "RP-082",
+  "pmid": "20888844"
+}

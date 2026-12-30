@@ -1,0 +1,30 @@
+{
+  "id": "par-trade341",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "joint341.md",
+  "line": 9,
+  "topics": [
+    "Kv7",
+    "Redox",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-overlap341",
+    "finding:par-decision340"
+  ],
+  "context": "WWOX · cycle 341 · public research",
+  "endpoint": "Opposing outcomes",
+  "finding": "Stronger inhibition can coexist with weaker fast rhythmic activity. Test weak input and timing independently.",
+  "limits": "Channel perturbations differ. No pair effect demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.64",
+  "evidence_sets": [
+    "pmid-17024175",
+    "pmid-25649132"
+  ],
+  "show_limits": true,
+  "source_blob": "a1168bc92e119cdbd2fc7698a72c6ae1ffa1da62",
+  "portfolio": "RP-082",
+  "pmid": "17024175"
+}

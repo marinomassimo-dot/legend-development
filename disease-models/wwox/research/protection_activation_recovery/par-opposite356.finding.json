@@ -1,0 +1,29 @@
+{
+  "id": "par-opposite356",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "branch356.md",
+  "line": 7,
+  "topics": [
+    "NAC",
+    "Astrocyte",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-route356",
+    "finding:par-donor354"
+  ],
+  "context": "WWOX · cycle 356 · public research",
+  "endpoint": "Opposite changes",
+  "finding": "GSH elevation need not imply sulfane sulfur elevation in astrocytes.",
+  "limits": "Pool size cannot identify flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.79",
+  "evidence_sets": [
+    "pmid-17450321"
+  ],
+  "show_limits": true,
+  "source_blob": "a10a499d35e7557e23c4873642a95f990f645804",
+  "portfolio": "RP-082",
+  "pmid": "17450321"
+}

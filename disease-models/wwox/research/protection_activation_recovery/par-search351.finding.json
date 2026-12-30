@@ -1,0 +1,28 @@
+{
+  "id": "par-search351",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "nested351.md",
+  "line": 11,
+  "topics": [
+    "GSH",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-batch351",
+    "finding:par-joint348"
+  ],
+  "context": "WWOX · cycle 351 · public research",
+  "endpoint": "Implication",
+  "finding": "A prediction search cannot establish a treatment response.",
+  "limits": "Measure effective inhibition and recovery separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.74",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "779f4e822bf25241fe2c1526314ad786a00f3f97",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

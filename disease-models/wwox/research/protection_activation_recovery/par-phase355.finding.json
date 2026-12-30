@@ -1,0 +1,28 @@
+{
+  "id": "par-phase355",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sulfur355.md",
+  "line": 11,
+  "topics": [
+    "H2S",
+    "Cysteine"
+  ],
+  "related": [
+    "finding:par-current355",
+    "finding:par-field355"
+  ],
+  "context": "WWOX · cycle 355 · public research",
+  "endpoint": "Biphasic response",
+  "finding": "A sulfide donor and cysteine can increase then suppress neonatal hippocampal activity.",
+  "limits": "Neither exposure identifies the action of a combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.78",
+  "evidence_sets": [
+    "pmid-27984177"
+  ],
+  "show_limits": true,
+  "source_blob": "11f522da9f921dafcdac3ef0eaa8adb811f4bc59",
+  "portfolio": "RP-082",
+  "pmid": "27984177"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-vehicle344",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortical344.md",
+  "line": 11,
+  "topics": [
+    "NPTX2",
+    "NAC",
+    "Activity"
+  ],
+  "related": [
+    "finding:par-screen344",
+    "finding:par-range344"
+  ],
+  "context": "WWOX · cycle 344 · public research",
+  "endpoint": "Reference",
+  "finding": "The Nptx2 ratio changes from 0.22 to 0.90 with a same-prefix comparator. Arc and Egr1 reverse direction.",
+  "limits": "Prefix is exploratory. Same experiment as the prior screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.67",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "2f3e3917bf74c6c868f86fe20b936283e1392c7d",
+  "portfolio": "RP-082"
+}

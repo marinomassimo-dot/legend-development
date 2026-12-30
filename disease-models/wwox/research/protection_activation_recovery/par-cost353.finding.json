@@ -1,0 +1,30 @@
+{
+  "id": "par-cost353",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "protection353.md",
+  "line": 9,
+  "topics": [
+    "NAC",
+    "SLC7A11",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:par-single353",
+    "finding:par-trade341"
+  ],
+  "context": "WWOX · cycle 353 · public research",
+  "endpoint": "Circuit cost",
+  "finding": "Test glutamate and excessive firing separately from injury endpoints.",
+  "limits": "Separate models and toxic exposures cannot set a joint margin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.76",
+  "evidence_sets": [
+    "pmid-21490221",
+    "pmid-28412310"
+  ],
+  "show_limits": true,
+  "source_blob": "c23c88d3ac72861cc82d7bf44fa64e9c6a2c0c2c",
+  "portfolio": "RP-082",
+  "pmid": "21490221"
+}

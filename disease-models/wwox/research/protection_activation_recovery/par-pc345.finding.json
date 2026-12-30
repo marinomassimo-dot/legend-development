@@ -1,0 +1,29 @@
+{
+  "id": "par-pc345",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "background345.md",
+  "line": 11,
+  "topics": [
+    "NPTX2",
+    "NAC",
+    "KCNQ3"
+  ],
+  "related": [
+    "finding:par-background345",
+    "finding:par-counts345",
+    "finding:par-location345"
+  ],
+  "context": "WWOX · cycle 345 · public research",
+  "endpoint": "Sensitivity",
+  "finding": "Nptx2 changes from −2.126 to −0.070 log2(CPM+1) units after four background components.",
+  "limits": "Sensitivity analysis can remove signal. No functional effect estimated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.68",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "d8c181a17742064950a769242acb46cf4214d620",
+  "portfolio": "RP-082"
+}

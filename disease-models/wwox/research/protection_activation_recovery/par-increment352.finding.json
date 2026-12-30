@@ -1,0 +1,28 @@
+{
+  "id": "par-increment352",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "influence352.md",
+  "line": 7,
+  "topics": [
+    "ACAN",
+    "KCNB1"
+  ],
+  "related": [
+    "finding:par-influence352",
+    "finding:par-pair349"
+  ],
+  "context": "WWOX · cycle 352 · public research",
+  "endpoint": "Increment",
+  "finding": "Kcnb1 adds information in 60 of 96 mice and Acan in 49 of 96 mice.",
+  "limits": "Overlapping groups, selected markers.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.75",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99846d9ded372ec9e467596e6ac712404bee71c6",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

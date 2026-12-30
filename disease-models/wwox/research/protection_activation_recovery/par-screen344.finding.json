@@ -1,0 +1,28 @@
+{
+  "id": "par-screen344",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortical344.md",
+  "line": 7,
+  "topics": [
+    "NAC",
+    "NPTX2",
+    "GPX1"
+  ],
+  "related": [
+    "finding:par-mice343",
+    "finding:par-nbred"
+  ],
+  "context": "WWOX · cycle 344 · public research",
+  "endpoint": "Defense and activity",
+  "finding": "Of Arc, Egr1 and Nptx2, only Nptx2 is below all nine vehicles. No readable defense gene lies outside its vehicle range.",
+  "limits": "One exposure in a different model. No measure of recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.67",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "2f3e3917bf74c6c868f86fe20b936283e1392c7d",
+  "portfolio": "RP-082"
+}

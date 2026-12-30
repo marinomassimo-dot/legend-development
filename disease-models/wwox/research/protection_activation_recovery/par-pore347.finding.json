@@ -1,0 +1,31 @@
+{
+  "id": "par-pore347",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "modifier347.md",
+  "line": 7,
+  "topics": [
+    "KCNB1",
+    "KCNB2",
+    "GPX1",
+    "GSR"
+  ],
+  "related": [
+    "finding:par-availability347",
+    "finding:par-mice343"
+  ],
+  "context": "WWOX · cycle 347 · public research",
+  "endpoint": "Pore partners",
+  "finding": "An oxidation-sensitive channel could change function without a shortage of subunit RNA. Resolve peroxide use separately from glutathione supply.",
+  "limits": "Only 28 and 31 pore UMIs. No oxidative modification measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.70",
+  "evidence_sets": [
+    "pmid-22442077",
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4148f753d82779be3882255b7668590bd1560360",
+  "portfolio": "RP-082",
+  "pmid": "22442077"
+}

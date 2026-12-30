@@ -8135,3 +8135,179 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Return and threshold](terminal_timing_20261230/n12.md)
 - [Functional distinction](terminal_timing_20261230/n14.md)
 - **Not medical advice.**
+
+### DL-MECH-433 — Does the joint transcript signal localize a redox-sensitive recruitment defect?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 341 · RP-082.
+- **Causal statement:** Lower peroxide handling might alter the recruitment of cells carrying a redox-sensitive current.
+- **Falsifying experiment / counter:** Detection counts remain compatible with the marginal rates. Test native current and recruitment at measured redox state.
+- **Transfer limit to WWOX:** Guide-assigned profiles have sparse counts and no functional readout.
+- [Cycle 341 · A redox change and a channel change can occur in different cells](protection_activation_recovery/joint341.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-434 — Would a threshold change following a redox gain preserve useful output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 342 · RP-082.
+- **Causal statement:** The relevant current may respond to oxidation only in particular channel assemblies.
+- **Falsifying experiment / counter:** At known composition and voltage, test whether redox recovery moves the threshold without more spontaneous events. A current change alone cannot establish utility.
+- **Transfer limit to WWOX:** Heterologous, peripheral and hippocampal preparations are separate sources.
+- [Cycle 342 · Separating recovery of threshold from release of a protective brake](protection_activation_recovery/conditional342.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-435 — Does the channel effect survive animal-level overlap?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 343 · RP-082.
+- **Causal statement:** A cell-intrinsic link should show a consistent within-animal direction across controls.
+- **Falsifying experiment / counter:** Opposite median signs after the change of control weaken the simple link. Test functional outputs independently of detection.
+- **Transfer limit to WWOX:** Small selected overlap. No stereochemical attribution outside the named records.
+- [Cycle 343 · Define the compound and test the channel link within mice](protection_activation_recovery/reference343.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-436 — Can a redox change occur without loss of afferent recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 344 · RP-082.
+- **Causal statement:** Apparent suppression may track the background state of the preparation.
+- **Falsifying experiment / counter:** Compare library similarity outside the candidate programs and across the series before interpreting reduced Nptx2.
+- **Transfer limit to WWOX:** One treated sample. No evidence of an effect in WWOX.
+- [Cycle 344 · A low activity signature after acetylcysteine depends on the control](protection_activation_recovery/cortical344.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-437 — Could positioning of an extracellular organizer alter recruitment with comparable RNA?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 345 · RP-082.
+- **Causal statement:** Distinct local availability could alter recruitment independently of the size of the bulk transcript pool.
+- **Falsifying experiment / counter:** If recruitment and synaptic organizer levels are intact, prioritize a firing or recipient defect.
+- **Transfer limit to WWOX:** The binding study and cortical screen answer different questions.
+- [Cycle 345 · Shared background explains much of the apparent difference](protection_activation_recovery/background345.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-438 — Does an auxiliary channel rather than an oxidant-sensitive pore limit firing regularity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 346 · RP-082.
+- **Causal statement:** Kcns3 availability could influence recruitment in a subset of cells.
+- **Falsifying experiment / counter:** Test whether shifts track the contributing cell population and pore partners. A stable within-cell profile would weaken a shortage model.
+- **Transfer limit to WWOX:** No functional treatment comparison in these datasets.
+- [Cycle 346 · Cross-model differences within the potassium channel family](protection_activation_recovery/transfer346.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-439 — Can oxidative state change the usefulness of a preserved channel complement?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 347 · RP-082.
+- **Causal statement:** A functional deficit may remain even with a preserved channel transcript panel.
+- **Falsifying experiment / counter:** If neither timing nor activity tracks the proposed RNA interaction in unseen mice, reject its use as a functional proxy.
+- **Transfer limit to WWOX:** A healthy motor cortex comparison cannot identify a WWOX intervention response.
+- [Cycle 347 · The bulk auxiliary subunit shift does not identify a Pvalb shortage](protection_activation_recovery/modifier347.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-440 — Which transcript predicts regularity beyond passive traits?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 348 · RP-082.
+- **Causal statement:** Acan or Kcnb1 may mark variation in regularity beyond the timing of the first response.
+- **Falsifying experiment / counter:** Test matched genes, conditional prediction and mouse influence. A gain lost under these controls weakens the proposed proxy.
+- **Transfer limit to WWOX:** Same healthy motor cortex study throughout.
+- [Cycle 348 · The redox panel fails to add reliable timing information](protection_activation_recovery/function348.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-441 — Does the channel and matrix result exceed a selection-matched reference?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 349 · RP-082.
+- **Causal statement:** A small set of complementary markers might identify regularity beyond a single transcript.
+- **Falsifying experiment / counter:** Compare pairs including selection of the best observed markers and check other cell classes.
+- **Transfer limit to WWOX:** No WWOX-deficient mouse electrophysiology in this series.
+- [Cycle 349 · Regularity tracks two markers better than the redox extension](protection_activation_recovery/challenge349.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-442 — Does selecting markers before the final test change the gain?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 350 · RP-082.
+- **Causal statement:** A small apparent gain may depend on searching many features.
+- **Falsifying experiment / counter:** Repeat selection on training animals only and change the split to batches.
+- **Transfer limit to WWOX:** One dataset, no WWOX intervention.
+- [Cycle 350 · Selection can manufacture a better pair](protection_activation_recovery/selection350.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-443 — Does an apparent signal survive training-only selection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 351 · RP-082.
+- **Causal statement:** A frequent marker pair could carry a stable signal.
+- **Falsifying experiment / counter:** Remove the full sequencing batch and every mouse it contains.
+- **Transfer limit to WWOX:** Healthy recordings. No intervention.
+- [Cycle 351 · Choosing a pair without seeing the test animals](protection_activation_recovery/nested351.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-444 — Do a few animals dominate the increment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 352 · RP-082.
+- **Causal statement:** A gain can be real on average while offering little in a typical animal.
+- **Falsifying experiment / counter:** Assess each marker beyond the other, inspect contributions and trim extremes.
+- **Transfer limit to WWOX:** One selected healthy cohort.
+- [Cycle 352 · What remains in a typical animal?](protection_activation_recovery/influence352.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-445 — Does the partner add function beyond protection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 353 · RP-082.
+- **Causal statement:** A gain in neuronal survival could leave recruitment limited.
+- **Falsifying experiment / counter:** Compare the combination to each component on weak-input responses and unsolicited spikes.
+- **Transfer limit to WWOX:** Acquired models and different exposure windows.
+- [Cycle 353 · Which benefit actually needs two compounds?](protection_activation_recovery/protection353.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-446 — Can a glial benefit leave spike timing unchanged?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 354 · RP-082.
+- **Causal statement:** Protection could persist independently of an intrinsic current response.
+- **Falsifying experiment / counter:** Look for dissociation between donor protection, current and timing in the recipient.
+- **Transfer limit to WWOX:** Non-WWOX studies and grouped prediction only.
+- [Cycle 354 · Does the protected cell determine the timing outcome?](protection_activation_recovery/donor354.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-447 — Could early and late responses have opposite signs?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 355 · RP-082.
+- **Causal statement:** Early activation might be followed by suppression.
+- **Falsifying experiment / counter:** Separate intrinsic and field responses across time, with a specific sulfur readout.
+- **Transfer limit to WWOX:** Different agents, tissues and species.
+- [Cycle 355 · A rapid signal in the wrong compartment](protection_activation_recovery/sulfur355.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-448 — Must both compounds increase one protective sulfur pool?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 356 · RP-082.
+- **Causal statement:** The routes could diverge despite increased glutathione.
+- **Falsifying experiment / counter:** Check whether recipient protection persists without a shared sulfur contribution at comparable uptake and GSH.
+- **Transfer limit to WWOX:** No verified paired WWOX exposure or functional comparison.
+- [Cycle 356 · One precursor, separable sulfur pools](protection_activation_recovery/branch356.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,27 @@
+{
+  "id": "par-counts345",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "background345.md",
+  "line": 5,
+  "topics": [
+    "NAC",
+    "Kv7",
+    "LINCS"
+  ],
+  "related": [
+    "finding:par-range344"
+  ],
+  "context": "WWOX · cycle 345 · public research",
+  "endpoint": "Series",
+  "finding": "Eight of 83 readable genes are outside the vehicle range. 122 of 218 perturbations have more.",
+  "limits": "Other active exposures are not a null distribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.68",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "d8c181a17742064950a769242acb46cf4214d620",
+  "portfolio": "RP-082"
+}

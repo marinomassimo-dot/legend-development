@@ -1,0 +1,30 @@
+{
+  "id": "par-donor347",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "modifier347.md",
+  "line": 9,
+  "topics": [
+    "NPTX2",
+    "NPTXR",
+    "GRIA4",
+    "ACAN"
+  ],
+  "related": [
+    "finding:par-scaffold346",
+    "finding:par-location345"
+  ],
+  "context": "WWOX · cycle 347 · public research",
+  "endpoint": "Contributors",
+  "finding": "Gria4 and Acan transcript ratios near controls in PV-labelled cells. Nptx2 detected mainly in excitatory profiles among the compared neuronal populations.",
+  "limits": "Neither paired contacts nor secretion measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4148f753d82779be3882255b7668590bd1560360",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

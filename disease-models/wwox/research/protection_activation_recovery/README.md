@@ -551,3 +551,35 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](subunit339.md) · Weaken receptor selection based on RNA. Preserve the surface and kinetics comparison.
 
 [Cycle 340 · Similar late currents can hide different receptor problems](tail340.md) · First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist.
+
+[Cycle 341 · A redox change and a channel change can occur in different cells](joint341.md) · Drop the argument for unusual same-cell coupling. Retain the conditional redox comparison.
+
+[Cycle 342 · Separating recovery of threshold from release of a protective brake](conditional342.md) · A redox effect could shift recruitment or remove restraint. Preserve both limits in the comparison.
+
+[Cycle 343 · Define the compound and test the channel link within mice](reference343.md) · Weaken the cell-selection rationale. Keep the biochemical comparison conditional.
+
+[Cycle 344 · A low activity signature after acetylcysteine depends on the control](cortical344.md) · Keep the Nptx2 question. Withhold a functional penalty from this unreplicated screen.
+
+[Cycle 345 · Shared background explains much of the apparent difference](background345.md) · Reduce weight on the cortical activity penalty. Retain the independent question of synaptic retention.
+
+[Cycle 346 · Cross-model differences within the potassium channel family](transfer346.md) · Reopen the auxiliary subunit question. Separate oxidative injury from fast firing and extracellular recruitment.
+
+[Cycle 347 · The bulk auxiliary subunit shift does not identify a Pvalb shortage](modifier347.md) · Lower confidence in a uniform PV subunit shortage. Separate glutathione pool, utilization and firing timing.
+
+[Cycle 348 · The redox panel fails to add reliable timing information](function348.md) · Reject the basal RNA shortcut. Challenge separate signals for firing regularity.
+
+[Cycle 349 · Regularity tracks two markers better than the redox extension](challenge349.md) · Continue the two-marker sensitivity check. No functional credit from the redox interaction.
+
+[Cycle 350 · Selection can manufacture a better pair](selection350.md) · Require training-only selection before assigning value to a firing marker pair.
+
+[Cycle 351 · Choosing a pair without seeing the test animals](nested351.md) · Retain the fixed markers for external checking. The training-only choice is unstable.
+
+[Cycle 352 · What remains in a typical animal?](influence352.md) · A small group of mice influences the apparent matrix increment. Retain a separate stress comparison.
+
+[Cycle 353 · Which benefit actually needs two compounds?](protection353.md) · Keep sulforaphane alone as an alternative. Require useful recovery beyond both components.
+
+[Cycle 354 · Does the protected cell determine the timing outcome?](donor354.md) · Separate the protective donor from the recipient whose timing must recover.
+
+[Cycle 355 · A rapid signal in the wrong compartment](sulfur355.md) · Separate vascular responses and neuronal effects before assigning a channel.
+
+[Cycle 356 · One precursor, separable sulfur pools](branch356.md) · Separate reactive sulfur turnover from glutathione synthesis and functional recruitment.
