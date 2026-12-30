@@ -1,0 +1,29 @@
+{
+  "id": "inhibition-return-ov350",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "IR5.md",
+  "source_blob": "d21b0a6972b16a36b57fc79685afbf9ac890491a",
+  "line": 33,
+  "topics": [
+    "OV350",
+    "SLC12A5",
+    "Chloride",
+    "Creatine"
+  ],
+  "related": [
+    "finding:inhibition-return-potassium",
+    "finding:inhibition-return-silence",
+    "finding:inhibition-return-timing"
+  ],
+  "context": "OV350 in mouse hippocampal culture and a separate induced slice challenge.",
+  "endpoint": "Which change would reopen a KCC2 comparison?",
+  "finding": "The first-to-second event interval increased from 2.6 to 4.2 minutes. Onset of the first event was unresolved. Use restoration of physiological control during the gap as a separate outcome.",
+  "limits": "Seven mice for the slice comparison. No Wwox activity test, preserved useful response or added benefit with creatine.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-36889319"
+  ],
+  "show_limits": true
+}
