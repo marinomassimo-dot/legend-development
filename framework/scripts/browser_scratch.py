@@ -33,6 +33,7 @@ def run_browser(cmd: list[str], timeout: float) -> subprocess.CompletedProcess:
                 process.wait(timeout=5)
             except subprocess.TimeoutExpired:
                 pass
+            _wait_group(process.pid)
         out.seek(0)
         err.seek(0)
         return subprocess.CompletedProcess(cmd, process.returncode, out.read(), err.read())
@@ -43,6 +44,17 @@ def _kill_group(pid: int) -> None:
         os.killpg(pid, signal.SIGKILL)
     except (ProcessLookupError, PermissionError):
         pass
+
+
+def _wait_group(pid: int, timeout: float = 1.0) -> None:
+    """SIGKILL is asynchronous. Waiting for the parent alone can leave a writer exiting."""
+    deadline = time.monotonic() + timeout
+    while time.monotonic() < deadline:
+        try:
+            os.killpg(pid, 0)  # Probe only. Never signal a potentially reused group again.
+        except (ProcessLookupError, PermissionError):
+            return
+        time.sleep(0.01)
 
 
 def _holders(path: str) -> list[int]:

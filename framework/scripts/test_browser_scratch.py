@@ -6,6 +6,7 @@ import tempfile
 import time
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -46,6 +47,11 @@ class BrowserScratch(unittest.TestCase):
 
     def children(self):
         return bs._holders(str(self.profile))
+
+    def test_group_exit_is_polled_without_resending_kill(self):
+        with patch.object(bs.os, "killpg", side_effect=[None, ProcessLookupError]) as probe:
+            bs._wait_group(123)
+        self.assertEqual([call.args for call in probe.call_args_list], [(123, 0), (123, 0)])
 
     def test_failing_run_leaves_no_folder_and_no_child(self):
         done = bs.run_browser(self.cmd("fail"), timeout=20)
