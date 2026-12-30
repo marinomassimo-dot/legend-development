@@ -1,4 +1,4 @@
-"""One ENA project. R1 only. Write verified aggregate public mouse observations only into scratch.
+"""One ENA project. R1 default. Use separate folder for R2. Write verified aggregate public mouse observations only into scratch.
 python3 -Bu acquire.py DIR primary|repeat [fetch|scan] [SRR...]
 """
 from pathlib import Path
@@ -18,15 +18,16 @@ def chosen(mode):
  b=[t for t in s if 'P47T/P47T' in t['sample_title']]
  assert len(a)==len(b)==5
  return [v for i in zip(a,b) for v in i]
-def fetch(t,d,action):
+def fetch(t,d,action,mate=1):
+ assert mate in (1,2)
  acc=t['run_accession']
  n=int(t['read_count'])
  assert t['library_layout']=='PAIRED' and int(t['base_count'])==202*n
- path=d/(acc+'.counts')
- dest=d/(acc+'_1.fastq.gz')
- u='https://'+t['fastq_ftp'].split(';')[0]
+ path=d/(acc+(''if mate==1 else '.r2')+'.counts')
+ dest=d/(acc+f'_{mate}.fastq.gz')
+ u='https://'+t['fastq_ftp'].split(';')[mate-1]
  assert u.startswith('https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/') and u.endswith('/'+acc+'/'+dest.name)
- expected=int(t['fastq_bytes'].split(';')[0]); token=t['fastq_md5'].split(';')[0]
+ expected=int(t['fastq_bytes'].split(';')[mate-1]); token=t['fastq_md5'].split(';')[mate-1]
  sig=['TOTAL',str(n),str(n*101)]
  if path.exists():
     assert path.read_text().splitlines()[0].split()[:3]==sig
@@ -38,7 +39,7 @@ def fetch(t,d,action):
     if shutil.disk_usage(d).free<5*2**30+expected:raise OSError('low space')
     for retry in range(10):
         last=start.stat().st_size if start.exists() else 0
-        print(now(),acc,'read 1',last,expected,flush=True)
+        print(now(),acc,'read',mate,last,expected,flush=True)
         if last==expected:break
         assert last<expected
         r=subprocess.run(['curl','-fsSL','--connect-timeout','45','--speed-time','120','--speed-limit','4096','--max-time','1300','-C','-','-o',str(start),u])

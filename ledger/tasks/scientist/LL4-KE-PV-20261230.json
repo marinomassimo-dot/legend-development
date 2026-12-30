@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Orientation, second mates, competing markers, visibility.",
+  "CURRENT_STATE": "R2 extremes ongoing. Before further ranking compare the five measured entrances under repeated within-sex label reassignment, as in selection_plan.md. Keep the comparison exploratory.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -529,6 +529,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "steps": [
+        {
+          "step": "Does removing minor orientation change the technical split?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Compare R2 in the two selected extreme labels.",
+          "status": "TODO"
+        },
+        {
+          "step": "How do the other boundaries behave under the same selection?",
+          "status": "TODO"
+        },
+        {
+          "step": "Validate the visible decision including limitations and handoff.",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
