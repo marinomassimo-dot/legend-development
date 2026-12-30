@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Separate molecular identity and functional efficacy.",
+  "CURRENT_STATE": "Test the organoid alternative exit.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -251,6 +251,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
         }
       ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Trace competitive hits.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Audit new paths at fixed read length.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Test a separate ending-specific comparator.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Start same-library repeat checks and withhold inference until balanced.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -310,6 +340,14 @@
     "decision": "Do not assign a unique pump tail from the 172-base entry.",
     "gap": "Normal reference and local corrected alignments, protein unmeasured.",
     "next": "Separate molecular identity and functional efficacy.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T19:11:07+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md",
+    "decision": "Reject the colliding QC tag and keep the unmodified pump comparisons.",
+    "gap": "Secondary detector needs support in real reads.",
+    "next": "Test the organoid alternative exit.",
     "release": "Local only"
   }
 }
