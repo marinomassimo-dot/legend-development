@@ -9,6 +9,8 @@ cache.mkdir(exist_ok=True,parents=True)
 genes="""Wwox Syt2 Syt1 Kcnc1 Kcnc2 Cplx1 Unc13a Cacna1a Rims1 Rims2 Bsn Pclo Syp Sv2a Vamp2 Syn1 Scn1a Scn8a Scn1b Ank3
 Slc12a5 Slc4a10 Slc4a8 Slc12a2 Gabra1 Gabrb2 Gabrg2 Gphn Kcnj3 Kcnj6 Adora1 Gad1 Gad2 Slc32a1 Pvalb Tac1
 Cntn1 Cntnap1 Nfasc Sptbn4 Atp1a3 Atp1b1 Ckb Ckmt1 Slc6a8 Slc16a7 Mpc1 Mpc2 Map2 Rbfox3 Tubb3""".split()
+if '--synaptic' in sys.argv:
+    genes+=['Lhfpl4','Nlgn2','Gabra2','Arhgef9']
 prior={}
 for l in (P.parents[1]/'protection_activation_recovery/opposed.sha256').read_text().splitlines():
     digest,name=l.split()

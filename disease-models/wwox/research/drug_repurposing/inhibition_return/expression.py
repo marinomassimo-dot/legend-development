@@ -20,7 +20,7 @@ def panels(z):
     for k,v in modules.items():
         if all(g in z for g in v.split()):
             z[k]=sum(z[g] for g in v.split())
-def bulk():
+def bulk(refs=('unit','neuron','presyn','synth','active')):
     ann={}
     with op(F/'coordination/GC_220_ISOFORMS_20261217/source/r92.gtf.gz') as f:
         for r in f:
@@ -56,7 +56,7 @@ def bulk():
             assert min(len(ref),len(loss))>=2
             for key in focus+list(modules):
                 if key not in z:continue
-                for denom in ['unit','neuron','presyn','synth','active']:
+                for denom in refs:
                     if key==denom or denom not in z or min(z[denom][ref+loss])<=0:continue
                     a,b=[z[key][ii]/z[denom][ii] for ii in [ref,loss]]
                     if min(a.mean(),b.mean())<=0:continue
@@ -65,7 +65,7 @@ def bulk():
                     out.append([name,key,denom,len(a),len(b),float(a.mean()),float(b.mean()),float(b.mean()/a.mean()),float(min(loo)),float(max(loo)),len(loo)])
     write('bulk','region numerator ref control_n loss_n control_mean loss_mean fold omit_low omit_high n_omit',out)
 
-def nuclei():
+def nuclei(refs=('depth','presyn','active'),joint=None):
     sys.path.insert(0,str(P.parent/'gsh_entry'))
     import entry as e
     e.genes=sorted(targets|set('Lhx6 Erbb4 Sox6 Ttr Sst Vip Reln Dcx Sox11 Prox1 Wfs1 Grik4 Calb1'.split()))
@@ -108,9 +108,10 @@ def nuclei():
                     for s in shared:w[b[s]]=sizes[s]/len(b[s])
                     m['depth']=d-m['Ttr']
                     rows.append((w,m))
+                if joint:joint(cell,strict,match,rows)
                 for g in focus+list(modules):
                     if g in ('Rbfox3','Pvalb','synth'):continue
-                    for den in ('depth','presyn','active'):
+                    for den in refs:
                         if den==g:continue
                         data=[]
                         for w,m in rows:

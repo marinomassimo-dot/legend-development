@@ -8,8 +8,10 @@ P=Path(__file__).parent.resolve()
 sys.path.insert(0,str(P.parents[1]/'axonal_reserve_20261225'))
 from mosaic import animals
 NAMES=['Wwox','Non_target','Safe_target']
-def load(cache,allguides=False):
-    for line in (P/'mosaic.sha256').read_text().splitlines():
+def load(cache,allguides=False,extra=None):
+    lines=(P/'mosaic.sha256').read_text().splitlines()
+    if extra:lines+=(P/extra).read_text().splitlines()
+    for line in lines:
         h,name=line.split()
         assert hashlib.sha256((cache/name).read_bytes()).hexdigest()==h
     info=json.loads((cache/'dataset.json').read_text())
@@ -30,7 +32,7 @@ def load(cache,allguides=False):
     tag=tag[keep]
     dep=meta('numRNAUMIs')[keep].astype(float)
     cols={}
-    for line in (P/'mosaic.sha256').read_text().splitlines():
+    for line in lines:
         name=line.split()[1]
         if not name.endswith('.bin'):continue
         g=name[:-4]
@@ -56,8 +58,8 @@ def load(cache,allguides=False):
               ctxEx=cx[keep]&exc,hipEx=hip[keep]&exc,hipPV=hip[keep]&inh&pv)
     return targets,ids,tag,cat,litter,age,dep,cols,sels
 
-def compare(cache):
-    targets,ids,tag,cat,litter,age,dep,cols,sels=load(cache)
+def compare(cache,extra=None,refs=None,joint=None):
+    targets,ids,tag,cat,litter,age,dep,cols,sels=load(cache,extra=extra)
     rows=[]
     for site,mask in sels.items():
         ii=np.flatnonzero(mask)
@@ -76,11 +78,12 @@ def compare(cache):
             groups=[np.flatnonzero((w>0)&(tag==i)) for i in ids]
             subset=groups[0]
             levels=np.unique(litter[subset])
+            if joint:joint(site,bins,groups,w,cols)
             def cluster(g):
                 return np.stack([np.bincount(litter[j],weights=w[j]*cols[g][j]*1e6/dep[j],minlength=int(litter.max()+1))[levels] for j in groups])
             stats={k:cluster(k) for k in cols}
             for gene in list(cols):
-                for den in (['unit','presyn','active3'] if gene in ('Syt2','release','kv','sodium','axon3','target','Adora1','Slc12a5') else ['unit']):
+                for den in refs or (['unit','presyn','active3'] if gene in ('Syt2','release','kv','sodium','axon3','target','Adora1','Slc12a5') else ['unit']):
                     x=stats[gene]
                     def est(idx):
                         a=x[:,idx].sum(axis=1)
