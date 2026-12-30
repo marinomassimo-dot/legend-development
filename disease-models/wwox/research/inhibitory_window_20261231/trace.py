@@ -46,6 +46,7 @@ def calc(f,ctrl,post,out):
     st=f['stimulus/presentation']
     count=Counter()
     records=[]
+    history=[]
     vs={}
     ss={}
     for k,g in ac.items():
@@ -111,13 +112,17 @@ def calc(f,ctrl,post,out):
             tail[:len(v1)]=v1
             prev=max([int(z[z<lo][-1]) for z in stim.values() if (z<lo).any()]+[-10*int(r)])
             drive=int(np.max(post_v[lo:hi])>=-10.)
+            prior=lambda q:max([int(v[v<lo][-1]) for k,v in stim.items() if q(k) and (v<lo).any()]+[-10*int(r)])
+            stim_self=prior(lambda k:k==post)
+            stim_other=prior(lambda k:k!=post and k!=d)
+            history.append([(p[0]-stim_self)*1e3/r,(p[0]-stim_other)*1e3/r,p[0]/r])
             records.append(([i,d,c,r,gap,(p[0]-prev)*1e3/r,drive],times[:9],cs,tail,v2))
             count['retained']+=1
     if not records:
         np.savez_compressed(out,meta=np.empty((0,7)))
     else:
         meta,times,cs,a,b=map(list,zip(*records))
-        np.savez_compressed(out,meta=np.array(meta),p=np.array(times),ns=np.array(list(map(len,cs))),cs=np.concatenate(cs),a=np.array(a,dtype='f'),b=np.array(b,dtype='f'))
+        np.savez_compressed(out,history=np.array(history),meta=np.array(meta),p=np.array(times),ns=np.array(list(map(len,cs))),cs=np.concatenate(cs),a=np.array(a,dtype='f'),b=np.array(b,dtype='f'))
     return dict(count)
 
 def extract(folder,row,path):
