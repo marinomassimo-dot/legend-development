@@ -1,0 +1,13 @@
+filter	gap_ms	pair_of_pairs	four_trials	prefixes
+stable	125	10	3	3
+stable	250	10	6	6
+stable	500	10	6	4
+stable	1000	10	5	5
+stable	2000	2	2	2
+stable	4000	10	5	5
+complete	125	10	3	3
+complete	250	10	6	6
+complete	500	10	7	5
+complete	1000	11	6	6
+complete	2000	2	2	2
+complete	4000	12	6	6
