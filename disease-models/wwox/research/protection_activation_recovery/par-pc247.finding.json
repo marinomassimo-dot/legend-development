@@ -1,0 +1,30 @@
+{
+  "id": "par-pc247",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 19,
+  "topics": [
+    "ATP",
+    "pH",
+    "SLC4A4",
+    "Sodium"
+  ],
+  "related": [
+    "finding:par-sp247",
+    "finding:par-mr246"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Protection cost",
+  "finding": "NBCe1 loss worsened acidification but reduced sodium entry during chemical ischemia.",
+  "limits": "ATP reporter evidence came from a separate pharmacological comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-38067105"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

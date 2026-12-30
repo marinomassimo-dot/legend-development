@@ -1,0 +1,26 @@
+{
+  "id": "par-spec284",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "signal284.md",
+  "line": 7,
+  "topics": [
+    "KLF5",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-cond284"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "Specificity",
+  "finding": "89 or 125 of 1007 comparable guide groups have as large a Klf5 decline.",
+  "limits": "Screen comparators are not a statistical null.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082"
+}

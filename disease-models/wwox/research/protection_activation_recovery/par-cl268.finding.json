@@ -1,0 +1,28 @@
+{
+  "id": "par-cl268",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "return268.md",
+  "line": 13,
+  "topics": [
+    "Astrocytes",
+    "pH",
+    "Neurons"
+  ],
+  "related": [
+    "finding:par-op268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Separate clocks",
+  "finding": "Reported return timing in rat slices was 1.388 versus 3.690 and 1.361 versus 3.115 event lengths for glia and neurons.",
+  "limits": "Sparse simultaneous examples with pooled summaries.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-27358457"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

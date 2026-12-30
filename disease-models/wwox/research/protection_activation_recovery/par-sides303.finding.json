@@ -1,0 +1,28 @@
+{
+  "id": "par-sides303",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "robust303.md",
+  "line": 9,
+  "topics": [
+    "Neuroplastin",
+    "Splicing",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-sets303",
+    "finding:par-paths302"
+  ],
+  "context": "WWOX · cycle 303 · public research",
+  "endpoint": "Two checks",
+  "finding": "Nptn stays lower in all 18 compatible subsets for each technical run and each summed boundary.",
+  "limits": "No proof of protein loss. Gabrg2 changes sign at one boundary.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.26",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "355c8825afdda558adf8d3b0dbb90a313a38ded4",
+  "portfolio": "RP-082"
+}

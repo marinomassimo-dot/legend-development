@@ -1,0 +1,30 @@
+{
+  "id": "par-ca257",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tails257.md",
+  "line": 11,
+  "topics": [
+    "SLC4A4",
+    "MAP2",
+    "SLC1A3"
+  ],
+  "related": [
+    "finding:par-bc257"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Composition alternative",
+  "finding": "Extreme neuron versus glia marker model leaves cortical B/C above unity in all 88 related choices.",
+  "limits": "Not cell counts or independent tests. Maturation remains open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "pmid-18582537",
+    "pmid-17433553",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082",
+  "pmid": "18582537"
+}

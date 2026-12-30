@@ -1,0 +1,27 @@
+{
+  "id": "par-pa270",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "access270.md",
+  "line": 11,
+  "topics": [
+    "HCAR1",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-re270"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Passive alternative",
+  "finding": "Passive estimates differ sharply under fixed excursion versus fixed threshold voltage.",
+  "limits": "Mean products only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-30926749"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "30926749"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-vw257",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tails257.md",
+  "line": 15,
+  "topics": [
+    "SLC4A4",
+    "pH",
+    "Sodium"
+  ],
+  "related": [
+    "finding:par-bc257",
+    "finding:par-fc256"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Voltage window",
+  "finding": "Repolarization before local sodium recovery can reverse a modeled bicarbonate margin.",
+  "limits": "Cross-preparation example only. No flux or WWOX sign.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "pmid-21562261",
+    "pmid-36222651",
+    "pmid-11404406"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082",
+  "pmid": "21562261"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-kv248",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox248.md",
+  "line": 15,
+  "topics": [
+    "KCNQ5",
+    "KCNQ2",
+    "KCNQ3",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-ct248"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Subtype signal",
+  "finding": "Kcnq5 1.36 and 1.38 against two controls in cortical Pvalb, with pooled Kcnq2 and Kcnq3 near unity.",
+  "limits": "Exploratory and 87 targeted UMIs, no evidence of channel function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

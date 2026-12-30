@@ -1,0 +1,5 @@
+# Cycle 274 · Can two ionic signals predict different vulnerable cells?
+
+Start from [273](lag273.md). Look for simultaneous, cell-resolved observations of pH and chloride with activity. A response recovering at high residual acidity would challenge a unitary pH brake. Distinguish inhibitory-cell recruitment, release and the postsynaptic chloride gradient. Ask whether pH or bicarbonate manipulations distinguish Kv7 and HCN over time. Check whether a plausible effect of creatine with pyruvate would have to survive controls for intact recruitment and release. Keep missing Wwox measurements explicit. Count a second analysis of the same observations once.
+
+For the next public molecular comparison, before inspecting any group contrast, compare Slc4a8 and Slc4a10 against neuronal markers and each other in cortex and hippocampus, then the P47T model and human organoids. Treat inconsistent direction as a reason to challenge a common transcript-level mechanism. A preserved abundance cannot rule out a functional deficit.

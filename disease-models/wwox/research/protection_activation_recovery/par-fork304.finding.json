@@ -1,0 +1,32 @@
+{
+  "id": "par-fork304",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "last304.md",
+  "line": 11,
+  "topics": [
+    "Np65",
+    "PMCA",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-reference304",
+    "finding:par-pmshort",
+    "finding:par-pmlag"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "What to measure",
+  "finding": "Separate postsynaptic receptor availability, excitatory plasticity and calcium extrusion when comparing neuroplastin forms.",
+  "limits": "Different models and functional outputs. Reused evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "pmid-43099216",
+    "pmid-42387534",
+    "pmid-33627404"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082",
+  "pmid": "43099216"
+}

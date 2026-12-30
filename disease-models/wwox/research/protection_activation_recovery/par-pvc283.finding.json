@@ -1,0 +1,26 @@
+{
+  "id": "par-pvc283",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clearance283.md",
+  "line": 7,
+  "topics": [
+    "KLF5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-all283"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "An exception worth testing",
+  "finding": "Klf5 Pvalb guide contrasts 0.803 and 0.821 against two controls.",
+  "limits": "Post hoc subgroup and 78 guide UMIs. No established interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082"
+}

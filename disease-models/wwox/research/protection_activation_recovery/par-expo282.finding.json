@@ -1,0 +1,31 @@
+{
+  "id": "par-expo282",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "combined282.md",
+  "line": 31,
+  "topics": [
+    "Exposure",
+    "ALCAR",
+    "Lipoate"
+  ],
+  "related": [
+    "finding:par-mrs282",
+    "finding:par-solo282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Delivery decision",
+  "finding": "Research priority 6, delivery position 9, tier C. Both relevant neuronal species remain unverified.",
+  "limits": "Neither brain MRS nor single-agent exposure qualifies joint neuronal target engagement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-23948785",
+    "pmid-1541322",
+    "pmid-19046949"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "23948785"
+}

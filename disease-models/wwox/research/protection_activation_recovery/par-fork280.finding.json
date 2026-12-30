@@ -1,0 +1,32 @@
+{
+  "id": "par-fork280",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "pulse280.md",
+  "line": 33,
+  "topics": [
+    "Creatine",
+    "Glutamine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-mus280",
+    "finding:par-deplete280",
+    "finding:par-miss280",
+    "finding:par-size280"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Decision",
+  "finding": "Use absolute inhibitory output, delivered spikes, first release and vesicle recovery to separate precursor and energy support.",
+  "limits": "No WWOX response or exposure measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "pmid-28093477",
+    "pmid-25632072"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082",
+  "pmid": "28093477"
+}

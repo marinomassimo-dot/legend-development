@@ -1,0 +1,28 @@
+{
+  "id": "par-counts304",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "last304.md",
+  "line": 7,
+  "topics": [
+    "Nptn",
+    "P47T",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-sides303",
+    "finding:par-sense303"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "Concordance",
+  "finding": "Both cortical Nptn inclusion edges have lower means within each sex in each technical block. Skipping differs by sex.",
+  "limits": "Repeated reads in ten mouse experiments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082"
+}

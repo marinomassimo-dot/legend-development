@@ -1,0 +1,28 @@
+{
+  "id": "par-site301",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "refine301.md",
+  "line": 5,
+  "topics": [
+    "Syt7",
+    "Facilitation",
+    "Asynchronous"
+  ],
+  "related": [
+    "finding:par-loop300"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "A functional separation",
+  "finding": "Targeting Syt7 to different membranes separates facilitation from recovery of delayed release in a rescue experiment.",
+  "limits": "Engineered localization outside WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "pmid-34543184"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082",
+  "pmid": "34543184"
+}

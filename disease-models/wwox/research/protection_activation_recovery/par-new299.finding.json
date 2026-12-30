@@ -1,0 +1,28 @@
+{
+  "id": "par-new299",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor299.md",
+  "line": 19,
+  "topics": [
+    "Syt7",
+    "P47T",
+    "Syt1"
+  ],
+  "related": [
+    "finding:par-rel299",
+    "finding:par-slow299"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "New comparison",
+  "finding": "Four P47T regions have lower median-centered Syt7 estimates. Cerebellar transfer fails under a vesicle reference.",
+  "limits": "Repeated tissue labels and secondary sensor search.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082"
+}

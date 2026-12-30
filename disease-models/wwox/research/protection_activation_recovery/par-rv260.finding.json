@@ -1,0 +1,28 @@
+{
+  "id": "par-rv260",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 9,
+  "topics": [
+    "SLC38A3",
+    "pH",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-re260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Reversal",
+  "finding": "The published equation gives an internal zero of 3.899 mM. A tightly coupled ideal cycle gives 6.379 mM at the same stated concentrations.",
+  "limits": "No local activity coefficients, simultaneous measurements or fitted flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-28272791"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "28272791"
+}

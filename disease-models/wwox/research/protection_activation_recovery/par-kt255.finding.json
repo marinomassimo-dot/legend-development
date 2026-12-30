@@ -1,0 +1,29 @@
+{
+  "id": "par-kt255",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "duration255.md",
+  "line": 17,
+  "topics": [
+    "Potassium",
+    "Norepinephrine",
+    "Extracellular space"
+  ],
+  "related": [
+    "finding:par-io254",
+    "finding:par-vo254"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Clearance challenge",
+  "finding": "Within Table S3 the small amplitude differences cannot by themselves explain the high-load change in clearance rate.",
+  "limits": "Inconsistent middle label. NA and TTX together do not isolate NE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "pmid-33802343",
+    "pmid-32067254"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "par-cu273",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 21,
+  "topics": [
+    "HCN2",
+    "Kv7",
+    "KCNJ11",
+    "pH"
+  ],
+  "related": [
+    "finding:par-bc273",
+    "finding:par-ir273",
+    "finding:par-de271"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "Competing currents",
+  "finding": "Current-specific timing can distinguish bicarbonate-sensitive recruitment from Ih modulation and KATP.",
+  "limits": "No common assay. Thalamic evidence from abstract only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-24647960",
+    "pmid-10457065",
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "24647960"
+}

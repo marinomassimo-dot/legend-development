@@ -1,0 +1,28 @@
+{
+  "id": "par-up295",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history295.md",
+  "line": 13,
+  "topics": [
+    "Slc6a1",
+    "GABA",
+    "Tonic"
+  ],
+  "related": [
+    "finding:par-site295"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Preserved uptake protein",
+  "finding": "Cerebellar uptake and tonic current changed despite unresolved protein differences.",
+  "limits": "Different genetic defect. The printed percent conflicts with the two reported uptake means.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-16957088"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "16957088"
+}

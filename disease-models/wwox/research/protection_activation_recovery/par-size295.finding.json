@@ -1,0 +1,27 @@
+{
+  "id": "par-size295",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history295.md",
+  "line": 17,
+  "topics": [
+    "P47T",
+    "Length",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-p47292"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Length sensitivity",
+  "finding": "P47T long versus short message ratios at similar expression are lowest in cerebellum.",
+  "limits": "Technical integrity, shared biology and cellular composition remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082"
+}

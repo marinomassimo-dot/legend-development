@@ -1,0 +1,32 @@
+{
+  "id": "par-pair277",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "burden277.md",
+  "line": 37,
+  "topics": [
+    "Creatine",
+    "Kv3",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-support277",
+    "finding:par-release277",
+    "finding:par-gof277",
+    "finding:par-pair276"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Decision",
+  "finding": "First separate input failure from an intrinsic failure at matched load. Treat the GluN2C/D modulator as a circuit probe.",
+  "limits": "No WWOX combination evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-40560934",
+    "pmid-43044834"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "40560934"
+}

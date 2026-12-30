@@ -1,0 +1,28 @@
+{
+  "id": "par-fg298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 7,
+  "topics": [
+    "Fgf14",
+    "Cortex",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-prim298",
+    "finding:par-unstable295"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Accessory sampling",
+  "finding": "One mutant cortical library has no first junction coverage. Only one internal comparison covers all ten libraries.",
+  "limits": "The region-matched subset changes interpretation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

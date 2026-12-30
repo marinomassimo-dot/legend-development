@@ -1,0 +1,29 @@
+{
+  "id": "par-four294",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cost294.md",
+  "line": 21,
+  "topics": [
+    "Splicing",
+    "Scn8a",
+    "Scn2a"
+  ],
+  "related": [
+    "finding:par-cb294",
+    "finding:par-age294",
+    "finding:par-path293"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Sparse N observations",
+  "finding": "The apparent D difference relies on four N words from a single boundary.",
+  "limits": "No confirmation on the opposite flank. Sex directions disagree.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082"
+}

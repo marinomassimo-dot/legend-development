@@ -1,0 +1,29 @@
+{
+  "id": "par-caution300",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "circuit300.md",
+  "line": 11,
+  "topics": [
+    "Hippocampus",
+    "Bursts",
+    "Syt7"
+  ],
+  "related": [
+    "finding:par-loop300",
+    "finding:par-gain300"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Counterexample",
+  "finding": "More hippocampal bursting after disinhibition coexists with an unresolved difference in delayed events per nA on a proxy pathway.",
+  "limits": "Neither pathway nor denominator is shared with the burst readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "pmid-43102881"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082",
+  "pmid": "43102881"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-prim298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 3,
+  "topics": [
+    "Cortex",
+    "P47T",
+    "Coverage"
+  ],
+  "related": [
+    "finding:par-repeat295"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Inputs",
+  "finding": "Ten cortical prefixes reproduce the earlier hashes and all six earlier counts per run.",
+  "limits": "Reanalysis of the same data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

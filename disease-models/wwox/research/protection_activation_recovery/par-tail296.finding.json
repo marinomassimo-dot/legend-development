@@ -1,0 +1,28 @@
+{
+  "id": "par-tail296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 41,
+  "topics": [
+    "Pvalb",
+    "Synapse",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-match296",
+    "finding:par-gaps296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Beyond pulse nine",
+  "finding": "Long versus short pauses favor the first return in 21 of 25 connections and the following average in 19.",
+  "limits": "Somatic driver spikes and reconvolved potential fits. No direct distal spikes or charge.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

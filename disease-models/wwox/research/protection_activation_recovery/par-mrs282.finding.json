@@ -1,0 +1,28 @@
+{
+  "id": "par-mrs282",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "combined282.md",
+  "line": 29,
+  "topics": [
+    "ALCAR",
+    "Phosphocreatine",
+    "Lipoate"
+  ],
+  "related": [
+    "finding:par-resp282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Joint counterexample",
+  "finding": "Joint treatment did not produce a consistent increase in adult brain PCr.",
+  "limits": "Twelve complete imaging series in a different disease.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-23948785"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "23948785"
+}

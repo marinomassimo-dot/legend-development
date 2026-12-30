@@ -1,0 +1,27 @@
+{
+  "id": "par-wa265",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recruitment265.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-dg265"
+  ],
+  "context": "WWOX · cycle 265 · public research",
+  "endpoint": "Waveform audit",
+  "finding": "A raw first-positive step brackets 245 of 246 published room-temperature fitted rheobases.",
+  "limits": "Spike crossing differs from spike onset.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.87",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "6dec40d6105c7817de49fc5c071128639b621a9d",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

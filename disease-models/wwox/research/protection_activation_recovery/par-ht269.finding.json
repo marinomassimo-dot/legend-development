@@ -1,0 +1,27 @@
+{
+  "id": "par-ht269",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "exchange269.md",
+  "line": 9,
+  "topics": [
+    "SLC9A1",
+    "SLC4A4"
+  ],
+  "related": [
+    "finding:par-kn269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Hippocampal transfer",
+  "finding": "Postnatal hippocampal excitatory aggregate fails the predicted transfer against both controls.",
+  "limits": "Restricted dentate coverage is sparse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

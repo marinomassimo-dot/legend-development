@@ -1,0 +1,38 @@
+# Cycle 291 · Which failures belong in the denominator?
+
+## Does a drug binding the vesicle protein support inhibition?
+
+**Cell-type test.** [PMID 39753304, Figs. 5 and 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC11841765/) reports early seizures and shortened survival in mice with conditional Sv2a loss in Pvalb interneurons. Seizures were also found in two of three monitored adult Sst conditional mutants. Clinical observation and electrophysiological sampling differ by subgroup. The severe effect of deleting a protein does not imply a benefit from binding it.
+
+**Maintenance test.** [PMID 42875809, Figs. 4, 6 and Results referring to S10–S11](https://pmc.ncbi.nlm.nih.gov/articles/PMC13662985/) reports an increase in spontaneous inhibitory frequency without the corresponding amplitude change with levetiracetam in a three-month mouse excitatory Vps35 deletion model. Both miniature measures improved. Paired pulse ratios were comparable. Differential effects across spontaneous, miniature and tonic signals allow a change in contact maintenance. They do not prove an increase in presynaptic replenishment, or establish that a normal ratio excludes changed release probability.
+
+**Train counterexample.** In [PMID 22292611, Key findings, abstract](https://pubmed.ncbi.nlm.nih.gov/22292611/), levetiracetam depressed inhibitory currents in rat CA1 particularly late during fast trains. The reported effective concentration for this effect was lower than for excitatory trains in those conditions. This gives a reason to compare a sustained molecular or synaptic change with a possible immediate loss of late inhibitory current. A rodent slice does not establish a clinical adverse effect. The studies do not establish which response would dominate in a WWOX-deficient circuit.
+
+**Activity during washout.** Independent reader ph05, using Galeno 2.0 and Explore First 3.5 with thematic exposure disclosed, highlighted an additional control in PMID 22292611. Reducing activity after exposure can leave suppression detectable through a nominal washout. Verify the functional drug effect has cleared under equivalent activity before attributing a persistent change to the preservation of existing contacts. Distinguish individually tracked connections from newly gained ones. Keep levetiracetam as contrary evidence for a presynaptic class inference. There is no basis here to add it to a ranked combination.
+
+## Testing the output definition
+
+**Command sensitivity.** [Allen Institute paired mouse recordings](https://registry.opendata.aws/allen-synphys/), same source as [281](later281.md), [plan](spec291.md). For QC-positive connections in VisP, 32 °C and 1.3 mM Ca, among 618 Pvalb-to-excitatory sweeps at 50 Hz with the 250 ms gap, 396 have all nine responses fitted and exactly one presynaptic spike each. A sensitivity assigning zero contribution to verified zero-count commands adds 40 sweeps, including 29 with no detected spike over all nine opportunities. Across 299 zero-count events none passed the driver QC field. The recorded zero count could reflect a technical problem. There is no basis to call it an intrinsic cellular failure.
+
+**Matched pair comparison.** Keeping the same 68 Pvalb-output connections with at least three eligible complete sweeps leaves six affected by adding those commands (five drivers). The mean response at positions seven and eight minus the first, summarized by median across the six pairs, moves from −0.187 to −0.127 mV. No sign flips in this selected set, yet two individual changes exceed 50 microvolts. Excluding wholly silent trials leaves only four affected pairs. Requiring QC on zero-count commands leaves none. The 68-pair medians are −0.160 and −0.155. A smaller decline can be driven by a weaker first response. These signed fits retain opposite-polarity values and are not counts of vesicle release or readouts of firing under physiological drive.
+
+## Timing control
+
+**Coincidence challenge.** Same [Allen visual recordings](https://registry.opendata.aws/allen-brain-observatory/) as [290](failure290.md). Across five Pvalb sessions contributing within-probe pairs of screened units, four show excess coincidences around the nominal end of a 2.5 ms pulse (0.5 ms window). The fifth has zero observed and expected in only 300 opportunities. Median excess is 359 per million pair-by-pulse observations. Outside the main screen the median excess across eight sessions is 0.1 per million. At the ends of the longer 5 and 10 ms single pulses, corresponding paired medians are negative (−141 and −121). There is no consistent universal offset signature. A true synchronized response, light artifact, spike sorting and jitter remain alternatives. Trial comparisons rotate over all four nonidentical pairings in blocks of five consecutive trials at each level, preserving pulse order. They do not test independence of two units driven by the same input. The rate is descriptive and includes repeated units.
+
+## Is a sodium-channel contrast unusual?
+
+**Weak specificity.** Same [public mouse mosaic](https://cells.ucsc.edu/?ds=whole-brain-perturb). Using common depth boundaries across all labels rather than just the three comparison groups yields 97 Pvalb and 33 Sst weighted Wwox profiles. The ratio of Scn8a to Hcn1+2 changes by 1.120/0.871 in Pvalb/Sst against non-target controls. Their quotient 1.287 stays above one omitting any litter with weights fixed. Among 493 other labels with support within 0.8–1.25 of each class, 20 equal or exceed it (43 with safe-target controls). With guide burden matching, 55/425 equal or exceed it against non-target controls. These are comparison labels sharing references, not a random null population. Against Scn1a+2 the class quotient is 1.169/1.086 across control choices. Weak Wwox RNA reduction in Sst remains a serious attribution limit.
+
+**Alternative denominator.** Relative to Fgf14, the Scn8a quotient becomes 0.929 or 0.820. Fgf14 alone is higher in Pvalb (1.114/1.109) and lower in Sst (0.908/0.845). This is a post hoc contrast involving only 136 and 63 targeted UMIs. It raises a question about accessory proteins without assigning direction to a sodium current.
+
+**No vesicle diagnosis.** Pvalb Sv2a expression is 1.052/1.062 against reference controls and Vps35 is 1.024/1.020. Neither result suggests loss of the corresponding transcripts in this class. Protein trafficking could still differ, and a result in excitatory Vps35 deletion cannot stand in for measurement in Wwox.
+
+**Reproduction.** Run command291.py on the events280 cache plus the small database to obtain command291.tsv and zeros291.tsv. Run coincide291.py with both visual288 caches to obtain coincide291.tsv. The independent-shift expectation excludes same-trial coincidences. Run sodium291.py with the public UCSC cache (sodium291.sha256) for sodium291.tsv and background291.tsv. As before the scripts take a cache directory and output directory, export aggregate values only and make no patient-level inference.
+
+## Next four
+
+1. Which isoforms of FGF14 could change the relation between sodium-channel abundance and sustained firing? Is an isoform difference identifiable in WWOX datasets?
+2. Can direct measurements in inhibitory interneurons distinguish an effect on channel availability from one on transmitter release, and do they support a pharmacological comparison?
+3. Is the divergent signal confined to Pvalb and Sst or also present in matched excitatory cells and unperturbed controls? Can the Wwox knockdown itself be confirmed within each group?
+4. Which functional finding would lead us to prefer selectively protecting an existing contact over raising its probability of release?

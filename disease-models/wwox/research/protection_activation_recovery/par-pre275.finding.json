@@ -1,0 +1,29 @@
+{
+  "id": "par-pre275",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split275.md",
+  "line": 27,
+  "topics": [
+    "SLC4A8",
+    "Glutamate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-org275",
+    "finding:par-rev274"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Release kinetics",
+  "finding": "After Slc4a8 disruption miniature excitation fell and release slowed despite no resolved change in evoked NMDA input-output.",
+  "limits": "Murine glutamatergic input to CA1 principal neurons. Input to PV cells untested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "pmid-21593314"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082",
+  "pmid": "21593314"
+}

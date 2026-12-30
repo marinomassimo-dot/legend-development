@@ -1,0 +1,29 @@
+{
+  "id": "par-sh264",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "window264.md",
+  "line": 26,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "Sodium"
+  ],
+  "related": [
+    "finding:par-as264",
+    "finding:par-wi264"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Sharing",
+  "finding": "Equalizing a sodium burden lowers a simple two-site mean but worsens the receiving site.",
+  "limits": "Charge-balanced illustration at fixed voltage excludes active tissue compensation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-22025386"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "22025386"
+}

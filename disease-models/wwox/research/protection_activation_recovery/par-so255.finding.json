@@ -1,0 +1,26 @@
+{
+  "id": "par-so255",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "duration255.md",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-ph254"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Source support",
+  "finding": "Four GEO records per condition do not yield four traceable biological replicates from these filtered matrices.",
+  "limits": "There is one barcode suffix per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-node290",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "failure290.md",
+  "line": 27,
+  "topics": [
+    "Cntnap1",
+    "Hcn1",
+    "Hcn2",
+    "Kcnc1",
+    "Scn8a",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-vel290",
+    "finding:par-lat290"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Failed prediction",
+  "finding": "Cortical Pvalb Cntnap1 relative to Hcn1 and Hcn2 is near or above one, opposite the reduced transcript premise.",
+  "limits": "Guide labels in one mosaic collection. Wwox RNA close to one in Sst.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082"
+}

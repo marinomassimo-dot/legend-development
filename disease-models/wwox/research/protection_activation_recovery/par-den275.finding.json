@@ -1,0 +1,27 @@
+{
+  "id": "par-den275",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "split275.md",
+  "line": 17,
+  "topics": [
+    "SLC4A10",
+    "SLC4A8",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-syn275"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Denominator",
+  "finding": "Cortical coding fold 0.902 for Slc4a8 versus 1.748 for Slc4a10 with a median reference.",
+  "limits": "Transport function, location and compensation unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082"
+}

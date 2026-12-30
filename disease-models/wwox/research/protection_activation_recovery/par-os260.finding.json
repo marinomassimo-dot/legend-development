@@ -1,0 +1,29 @@
+{
+  "id": "par-os260",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 37,
+  "topics": [
+    "Glutamine",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:par-al260",
+    "finding:par-ls260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Opposite functional sign",
+  "finding": "System A interference can lower seizure frequency and increase extracellular substrate in different settings.",
+  "limits": "Inverse intervention and distinct studies, no direction for supplementation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-24070846",
+    "pmid-15198679"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "24070846"
+}

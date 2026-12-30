@@ -1,0 +1,29 @@
+{
+  "id": "par-ax297",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "same297.md",
+  "line": 9,
+  "topics": [
+    "Pvalb",
+    "Axon",
+    "ActionPotential"
+  ],
+  "related": [
+    "finding:par-comp297",
+    "finding:par-fail293"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Axon counterweight",
+  "finding": "Young adult Scn1a heterozygous mouse PV cells showed smaller and broader proximal axonal action potentials.",
+  "limits": "Hippocampal comparison, not distal arrival.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "pmid-42495533"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082",
+  "pmid": "42495533"
+}

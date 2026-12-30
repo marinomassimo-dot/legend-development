@@ -1,0 +1,29 @@
+{
+  "id": "par-cp261",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "voltage261.md",
+  "line": 19,
+  "topics": [
+    "KCNK9",
+    "HCN2",
+    "pH"
+  ],
+  "related": [
+    "finding:par-ac261",
+    "finding:par-ni261"
+  ],
+  "context": "WWOX · cycle 261 · public research",
+  "endpoint": "Compensating current",
+  "finding": "In thalamic relay cells HCN loss or blockade unmasked an acid-linked firing switch.",
+  "limits": "Transfer to cortical Wwox neurons unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.83",
+  "evidence_sets": [
+    "pmid-16760342"
+  ],
+  "show_limits": true,
+  "source_blob": "4b79cd260af3f5d434ddae11011307fbe956d825",
+  "portfolio": "RP-082",
+  "pmid": "16760342"
+}

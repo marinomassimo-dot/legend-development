@@ -1,0 +1,30 @@
+{
+  "id": "par-pc250",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "search250.md",
+  "line": 33,
+  "topics": [
+    "Pyruvate",
+    "Glutathione",
+    "HCN1",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-pu250",
+    "finding:par-se250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Pair control",
+  "finding": "Pair comparisons need distal fidelity, late inhibition and spontaneous activity alongside recovery.",
+  "limits": "No proof of a combined response or WWOX exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-21653873",
+    "pmid-39378096"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

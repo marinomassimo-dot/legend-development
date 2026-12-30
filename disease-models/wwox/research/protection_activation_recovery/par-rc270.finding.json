@@ -1,0 +1,28 @@
+{
+  "id": "par-rc270",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "access270.md",
+  "line": 7,
+  "topics": [
+    "HCAR1",
+    "Lactate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-mt270"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Receptor dependence",
+  "finding": "A decrease in spontaneous calcium spiking in WT cultures is lost in Hcar1-null cultures.",
+  "limits": "Injected current series used agonist.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-30926749"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "30926749"
+}

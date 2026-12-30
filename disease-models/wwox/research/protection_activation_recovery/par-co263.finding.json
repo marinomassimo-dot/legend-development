@@ -1,0 +1,27 @@
+{
+  "id": "par-co263",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "trade263.md",
+  "line": 7,
+  "topics": [
+    "HCN1",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-cs262"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Common neurons",
+  "finding": "On the same 27 IT cells the absolute trough and excursion matches leave sag gaps differing by 0.380 mV.",
+  "limits": "Only three animals contribute both groups.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

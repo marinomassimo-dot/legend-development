@@ -1,0 +1,28 @@
+{
+  "id": "par-dj258",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 11,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-lr258",
+    "finding:par-jo258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Direct paths",
+  "finding": "Corrected local skip fraction exceeds excitatory estimates in all four early cortical astrocyte groups among informative molecules.",
+  "limits": "Corrected mouse paths, incomplete coverage of the diagnostic event. Same study as matrix.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "38594596"
+}

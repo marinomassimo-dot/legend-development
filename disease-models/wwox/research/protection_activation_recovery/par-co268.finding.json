@@ -1,0 +1,29 @@
+{
+  "id": "par-co268",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "return268.md",
+  "line": 30,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "SLC4A4",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-fr268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Glial coupling",
+  "finding": "Alkalinization accompanies less astrocyte transfer and slower post-event potassium recovery in different comparisons.",
+  "limits": "Cannot identify connexin or prove preserved activation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-33478985"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "33478985"
+}

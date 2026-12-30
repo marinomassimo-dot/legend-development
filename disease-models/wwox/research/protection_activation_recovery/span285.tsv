@@ -1,0 +1,11 @@
+track	lo	hi	n	count_ge_Wwox	frac_ge_Wwox	distance_le_Wwox	within_3k
+PGC1	0.5	2	177	67	95	67	100
+PGC1	0.25	4	526	151	328	241	324
+PGC2	0.5	2	177	60	92	79	110
+PGC2	0.25	4	526	153	329	266	341
+ERRg	0.5	2	177	13	19	46	76
+ERRg	0.25	4	526	32	128	164	265
+PGC_shared	0.5	2	177	91	106	59	94
+PGC_shared	0.25	4	526	230	361	213	305
+common	0.5	2	177	52	76	38	57
+common	0.25	4	526	142	266	131	201

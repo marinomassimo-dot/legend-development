@@ -1,0 +1,28 @@
+{
+  "id": "par-ae258",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resolution258.md",
+  "line": 37,
+  "topics": [
+    "ASIC1",
+    "pH"
+  ],
+  "related": [
+    "finding:par-fa258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Averaging example",
+  "finding": "A conditional short acid transient can coexist with an alkaline frame average after indicator nonlinearity.",
+  "limits": "Cross-species model, geometry and signal kinetics unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-34774503",
+    "pmid-31964719"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "34774503"
+}

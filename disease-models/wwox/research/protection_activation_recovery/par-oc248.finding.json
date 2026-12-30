@@ -1,0 +1,29 @@
+{
+  "id": "par-oc248",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "redox248.md",
+  "line": 9,
+  "topics": [
+    "Glutamate",
+    "pH",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-rv248",
+    "finding:par-pc247"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Metabolic consequence",
+  "finding": "Glutamate-associated oxygen decline was absent with acidification compensated in a separate culture assay.",
+  "limits": "Weak base and artificial metabolic context.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-21389211"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "21389211"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-ps258",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resolution258.md",
+  "line": 31,
+  "topics": [
+    "CA14",
+    "NMDAR",
+    "pH"
+  ],
+  "related": [
+    "finding:par-bu258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Post-train excess",
+  "finding": "More post-train spikes in mouse CA1 after Car14 loss despite no detected group difference in separate field pH measurements.",
+  "limits": "An excess is not evidence of useful repeated response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-23175829"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "23175829"
+}

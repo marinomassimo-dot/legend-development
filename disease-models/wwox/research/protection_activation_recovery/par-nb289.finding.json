@@ -1,0 +1,31 @@
+{
+  "id": "par-nb289",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast289.md",
+  "line": 51,
+  "topics": [
+    "HCN",
+    "Pyruvate",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-fit289",
+    "finding:par-pyr289",
+    "finding:par-delay289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Narrow addition",
+  "finding": "Test whether a verified delay and a substrate limitation can both be addressed without increasing principal cell recruitment.",
+  "limits": "Research probe only. No demonstrated pediatric delivery or combination effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-43105255",
+    "pmid-41326336"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "43105255"
+}

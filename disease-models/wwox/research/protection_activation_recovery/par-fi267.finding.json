@@ -1,0 +1,29 @@
+{
+  "id": "par-fi267",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "current267.md",
+  "line": 15,
+  "topics": [
+    "KCNQ2",
+    "KCNQ3",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-ph267"
+  ],
+  "context": "WWOX · cycle 267 · public research",
+  "endpoint": "Fixed voltage",
+  "finding": "Reducing external K by 0.068 or 0.077 mM offsets the pH comparison at fixed voltage in the scenario.",
+  "limits": "Assumes separable gating and driving force.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.89",
+  "evidence_sets": [
+    "pmid-14638935",
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "721d1594fdde1157237eb036e9dc1546f1a6010d",
+  "portfolio": "RP-082",
+  "pmid": "14638935"
+}

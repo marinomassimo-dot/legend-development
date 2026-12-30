@@ -1,0 +1,28 @@
+{
+  "id": "par-start286",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling286.md",
+  "line": 7,
+  "topics": [
+    "Wwox",
+    "PVALB",
+    "MEF2C"
+  ],
+  "related": [
+    "finding:par-prom285"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Cell-type test",
+  "finding": "All four sham cortical PV-positive and negative samples have an accessible start. MEF2C is inconsistent.",
+  "limits": "No inference of coactivator occupancy from ATAC.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "gse157359",
+    "gse165018"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082"
+}

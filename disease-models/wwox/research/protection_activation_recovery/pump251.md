@@ -1,0 +1,44 @@
+# Cycle 251 · An effective recovery process can temporarily make firing harder
+
+**Decision.** Separate failure to restore gradients from the current generated while the pump restores them. Either can reduce output, with opposite implications for an energy comparison. The extracellular pH peak, the potassium transient and the intracellular channel environment cannot substitute for one another. Prioritize a time-resolved test over another broad channel-modulating pair.
+
+## 1. Prospective directions tested on existing public cohorts
+
+**Transfer.** [Frozen questions](plan251.md) follow a retrospective signature in [the postnatal mosaic](search250.md). A common increase of Kcnq5 with lower Gpx1 and Gss fails in [other models](tissue251.tsv). In neuronal knockout mouse [P17 cortex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158682), protein-coding Kcnq5 folds are 0.86 raw, 1.04 after median centering and 0.84 relative to a neuronal marker panel, while centered Gpx1 and Gss are 1.27 and 1.31. In [P17 hippocampus](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158681) the Nestin comparison (two libraries per arm) approaches the predicted directions at 1.78, 0.94 and 1.00, but Gss spans 0.87–1.14 after omissions. Synapsin and constitutive contrasts differ. P47T [prefrontal cortex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215425), five libraries per group, gives 0.87, 1.00 and 1.02. In [human organoids](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243), one line and four KO vs two controls, the corresponding values are 0.43, 0.65 and 1.09. Relative to neuronal markers, the first two change to 0.64 and 0.96. Such ratios probe composition sensitivity, without correcting for it.
+
+**Sparse transfer.** In [P17 hippocampal nuclei](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158684), after requiring two of three inhibitory markers and excluding competing identities, matched Kcnq5 is 1.22 (73 control and 58 mutant, overlap weight 57), Hcn1 is 0.78, Hcn2 1.16 and Atp1a3 0.99. Requiring all three leaves weight ten and Hcn2 flips to 0.54. Gpx1 has one control UMI and none in the mutant. The looser assignment has only four vs two Pvalb-detected nuclei before depth matching and zero on five-bin shared support. [Nuclear results](nuclei251.tsv) cannot decide the Pvalb question. Same study family as the P17 tissues and one pool per genotype. See also the [previous HCN ratio audit](arousal.md), not an independent replication.
+
+## 2. Current generated during recovery
+
+**Electrical cost.** [Gulledge et al., Figs. 10–13](https://pmc.ncbi.nlm.nih.gov/articles/PMC3735883/), replay of 15 spikes in 345 ms in mouse pyramidal neurons. During weak periodic test pulses, first spikes returned after 6.5 s in layer 5 and 7.1 s in CA1 (10 cells each). This is stimulus-dependent and discretely sampled. Stronger test pulses disclosed latency. Pump blockade greatly decreased afterhyperpolarization area (5.0 to 0.8 and 7.8 to 1.5 mV s, nine and seven cells), sparing the initial peak statistically. ATP recovery was not measured concurrently. [In neonatal spinal networks, Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5296784/), a shorter or slower second episode was no longer detected at a 15 s interval under pump blockade (five preparations). Different circuit and endpoint. [Atp1a3 mutant mouse, Figs. 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC2729024/) shows why easier activation can be adverse. Seizure threshold and post-tetanic excitation-spike coupling moved toward hyperexcitability. Pump inhibition is a mechanistic probe only.
+
+**Kv7 challenge.** [Rat CA1, §3.2 and Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5947627/) tested 150 suprathreshold stimuli at a maintained starting voltage. XE991 elicited bursting with no detected change in the slow afterhyperpolarization integral (−93.7 to −85.9 mV s, five cells, four rats, p = 0.71). This small negative result does not exclude other trains or subtypes. It separates early waveform and late suppression. Neither the rat alpha-1 interpretation nor the alpha-3 disease model assigns the relevant PV axonal isoform.
+
+## 3. Astrocytes, extracellular space and intracellular gating
+
+**Three clocks.** Recalculate published group summaries from [rat hippocampus, Figs. 1, 3, 4 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6332761/). During 3 s of stimulation, extracellular alkalinization is similar in size at P3–4 and P21+ (0.058 vs 0.057 pH units). The early group reaches alkaline peak at 3.0 s, potassium peak at 9.1 s and maximal shrinkage at 11.8 s after onset. At P21+ the times are 3.4, 3.0 and 3.5 s, respectively. The order can change with age. [Table](time251.tsv) converts the published mean return-rate constants to a characteristic half-decay from the K peak of 11.55 and 1.69 s. These are transformed mean rates, neither measured individual half-times nor times to normal. Distinct slices and animals contributed to each assay. Multiple slices can share an animal. No scale transfer to a child or inference about recovery from one peak. The P3–4 potassium amplitude contrast at stimulus end vs delayed peak was itself statistically unresolved.
+
+**Volume alternative.** In [Larsen and MacAulay, abstract](https://pubmed.ncbi.nlm.nih.gov/28744903/), interfering with bicarbonate transport or monocarboxylate transport diminished extracellular shrinkage without a matching loss of the potassium transient. Thus a change in pH transport may alter local dilution or diffusion even with a similar K concentration trace. This does not assign a specific WWOX flux, nor does a concentration trace alone measure net uptake. Measure extracellular volume and potassium together.
+
+**Compartment boundary.** [Rat thalamic relay cells, abstract points 2–5](https://pubmed.ncbi.nlm.nih.gov/10457065/) show a negative shift of Ih activation at acidic pipette pH, the opposite with alkalinization, and no significant dependence on bath pH under two buffer conditions. Repetitive depolarization lowered intracellular pH and altered Ih. [HCN2, abstract](https://pubmed.ncbi.nlm.nih.gov/11096117/) attributes intracellular proton sensitivity to a histidine while cAMP modulation remained in the tested substitutions. [HCN1 and HCN4 in taste preparations, abstract](https://pubmed.ncbi.nlm.nih.gov/11675786/) show an extracellular proton effect in another preparation. Transfer to the axon of a cortical PV cell remains untested. A direct astrocyte-pH to neuronal HCN2 arrow would skip extracellular buffering, neuronal pH regulation, subunit identity and compartment.
+
+## 4. A falsifiable pair decision
+
+**Timed response.** Measure early threshold, voltage trajectory, recovery of sodium, potassium, ATP and neuronal intracellular pH, distal spike arrival and late phase-locked inhibitory output at comparable first work. If ATP and ion gradients recover but latency remains increased, test whether an intrinsic current is still active, and whether compensating axonal Ih is delayed. If only weak recruitment fails but stronger stimuli recover with preserved late timing, favor a threshold effect over conduction failure. If correcting pH while holding voltage and ionic load equivalent does not affect Ih, retire that branch. Retain creatine plus pyruvate as a reserve comparison and NAC plus pyruvate only if thiol synthesis remains independently limited. Retigabine plus beta-hydroxybutyrate remains on hold. None of these observations establishes combined brain exposure, efficacy or safety in WOREE.
+
+## Replay and limits
+
+These are targeted primary excerpts, marked abstracts and a reuse of public files. See [public pins](../drug_repurposing/redox_lipid_recovery_20261225/inputs.tsv) and the existing [P47T loader](variant178.py). The archived references address the smaller public GSE studies. Use the repository root with files at the pinned paths. Medians use jointly positive features and fixed library offsets during omissions. Raw count ratios are shown for scale sensitivity. Marker denominators are geometric means. The transformed half-decay bounds use the mean rate plus or minus one reported SEM solely as a sensitivity range. Both commands produced byte-identical aggregate tables on repeat.
+
+```sh
+D=disease-models/wwox/research/protection_activation_recovery
+OPENBLAS_NUM_THREADS=1 python3 "$D/transfer251.py" "$OUT"
+python3 "$D/time251.py" "$OUT"
+```
+
+## Next four
+
+1. Could more efficient glial potassium buffering expose a pump-driven hyperpolarization that residual extracellular potassium otherwise masks?
+2. Does activity-induced acidification occur specifically in axons, with a sign and duration sufficient to matter to local Ih?
+3. Which measurements distinguish altered extracellular volume from potassium uptake, including the Cx30/Cx43 network?
+4. Evaluate energy and redox pairs under the two opposing cases of premature suppression and persistent pathological excitation.

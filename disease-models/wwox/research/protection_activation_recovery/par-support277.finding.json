@@ -1,0 +1,28 @@
+{
+  "id": "par-support277",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "burden277.md",
+  "line": 21,
+  "topics": [
+    "PVALB",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-load277",
+    "finding:par-drift277"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Overlap failure",
+  "finding": "Only one Pvalb–IT pair satisfies strict calipers at +20 pA.",
+  "limits": "No defensible family difference at matched work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

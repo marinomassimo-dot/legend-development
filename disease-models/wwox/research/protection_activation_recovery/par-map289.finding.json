@@ -1,0 +1,27 @@
+{
+  "id": "par-map289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 7,
+  "topics": [
+    "Myo6",
+    "Snph",
+    "Annotation"
+  ],
+  "related": [
+    "finding:par-trans289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "What remains identifiable",
+  "finding": "Coding share declines substantially less after approximate fragment weighting. Extensive reference overlap limits isoform interpretation.",
+  "limits": "No read-level inference or complete transcriptome uniqueness check.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

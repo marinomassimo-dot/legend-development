@@ -1,0 +1,29 @@
+{
+  "id": "par-op258",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 17,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-lr258",
+    "finding:par-dj258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Independent platform",
+  "finding": "Older independent P7 pools also favor the C-like share in astrocytes over neurons among three historical RefSeq assignments.",
+  "limits": "FPKM floor, library, age and annotation differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-25186741",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "25186741"
+}

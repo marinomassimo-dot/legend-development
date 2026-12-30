@@ -1,0 +1,28 @@
+{
+  "id": "par-clocks284",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "signal284.md",
+  "line": 21,
+  "topics": [
+    "Recovery",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-glut284",
+    "finding:par-pafter"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "Independent clocks",
+  "finding": "Early stimulation can evoke a response without a new sustained state in an anesthetized mouse preparation.",
+  "limits": "No clinical interpretation. Text and figure legend differ in assignment of comparison labels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "pmid-22509158"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082",
+  "pmid": "22509158"
+}

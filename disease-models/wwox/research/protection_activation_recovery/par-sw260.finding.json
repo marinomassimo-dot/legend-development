@@ -1,0 +1,27 @@
+{
+  "id": "par-sw260",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 11,
+  "topics": [
+    "SLC38A3",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-rv260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Decision switch",
+  "finding": "A specified joint Na and pH shift can give inward and outward predictions under competing transport descriptions. New synthesis can change that verdict.",
+  "limits": "Hypothetical acid and substrate states. Blind audit confirms the conditional calculation, not tissue flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-28272791"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "28272791"
+}

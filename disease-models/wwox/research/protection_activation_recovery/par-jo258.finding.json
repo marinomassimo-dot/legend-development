@@ -1,0 +1,27 @@
+{
+  "id": "par-jo258",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 7,
+  "topics": [
+    "SLC4A4",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-bc257"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Path correction",
+  "finding": "B and C share the last exon junction. Only skipping the upstream 97-nt segment identifies C in these annotated paths.",
+  "limits": "Inclusion also occurs in other coding forms.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "gencode-m21",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082"
+}

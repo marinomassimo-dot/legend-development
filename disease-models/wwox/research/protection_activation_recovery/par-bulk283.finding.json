@@ -1,0 +1,29 @@
+{
+  "id": "par-bulk283",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clearance283.md",
+  "line": 9,
+  "topics": [
+    "Microglia",
+    "KLF5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-all283",
+    "finding:par-rna282"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "Compartment limits",
+  "finding": "Three inflammatory markers peak in microglia in the cortical reference. Microglial mosaic matching has no five-band support.",
+  "limits": "Dominant isolate is insufficient to identify tissue origin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082"
+}

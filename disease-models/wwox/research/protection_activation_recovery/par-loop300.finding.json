@@ -1,0 +1,28 @@
+{
+  "id": "par-loop300",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "circuit300.md",
+  "line": 7,
+  "topics": [
+    "Syt7",
+    "SST",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-help299"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Source of restraint",
+  "finding": "Delayed glutamate release at one type of pyramidal synapse helps recruit prolonged recurrent inhibition.",
+  "limits": "Rodent layer 5. SST does not identify a specific connection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "pmid-31806492"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082",
+  "pmid": "31806492"
+}

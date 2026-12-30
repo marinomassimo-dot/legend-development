@@ -1,0 +1,28 @@
+{
+  "id": "par-ct248",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox248.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-mc246"
+  ],
+  "context": "WWOX · cycle 248 · public research",
+  "endpoint": "Cellular context",
+  "finding": "Cortical Pvalb overlap includes 98 Wwox guide profiles across eight litters. Only six matched cortical astrocyte targets.",
+  "limits": "A mosaic intervention does not establish complete protein loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "2229bb8711907e18b15c3f949421aa2b0ceda8b5",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

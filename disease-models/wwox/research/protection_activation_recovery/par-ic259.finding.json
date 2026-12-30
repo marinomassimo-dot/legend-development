@@ -1,0 +1,30 @@
+{
+  "id": "par-ic259",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "origin259.md",
+  "line": 36,
+  "topics": [
+    "SCN2A",
+    "pH",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:par-sn259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Input distinction",
+  "finding": "External acidity changes pyramidal spike sums. Interneuron outcomes differ across timing and preparations.",
+  "limits": "No direct estimate of the weak-input success rate in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "pmid-36732074",
+    "pmid-18536711",
+    "pmid-26474076"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082",
+  "pmid": "36732074"
+}

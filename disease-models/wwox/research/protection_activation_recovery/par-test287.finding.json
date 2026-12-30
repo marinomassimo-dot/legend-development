@@ -1,0 +1,31 @@
+{
+  "id": "par-test287",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "mobility287.md",
+  "line": 29,
+  "topics": [
+    "Mitochondria",
+    "Calcium",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-lag287",
+    "finding:par-fac287",
+    "finding:par-renew287"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Decision test",
+  "finding": "Compare time alignment at fixed conductance with local energy, calcium and renewal.",
+  "limits": "No general indication for anchoring.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "pmid-18191227",
+    "pmid-28472658"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082",
+  "pmid": "18191227"
+}

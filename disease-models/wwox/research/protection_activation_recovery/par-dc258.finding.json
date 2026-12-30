@@ -1,0 +1,31 @@
+{
+  "id": "par-dc258",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resolution258.md",
+  "line": 43,
+  "topics": [
+    "Glutathione",
+    "Creatine",
+    "pH"
+  ],
+  "related": [
+    "finding:par-ps258",
+    "finding:par-fa258",
+    "finding:par-ta258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Decision control",
+  "finding": "Require more correct weak responses without more extra spikes. Test third component only after identifying a distinct residual limitation.",
+  "limits": "No effective pair or triple identified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-23175829"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "31145451"
+}

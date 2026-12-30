@@ -1,0 +1,28 @@
+{
+  "id": "par-time299",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sensor299.md",
+  "line": 7,
+  "topics": [
+    "Syt2",
+    "Release",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-terminal298"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "Timing can move",
+  "finding": "Loss of synchronous release can coexist with more spontaneous release and apparent delayed release in an excitatory PV pathway.",
+  "limits": "Normalized train and no cortical inhibitory readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "pmid-32634124"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082",
+  "pmid": "32634124"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-v2277",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "burden277.md",
+  "line": 25,
+  "topics": [
+    "SLC17A6",
+    "SLC17A7",
+    "SCAR12"
+  ],
+  "related": [
+    "finding:par-hull276"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Regional marker",
+  "finding": "Slc17a6/Slc17a7 is 0.554 across ten forebrain tags. Denominator and region matter.",
+  "limits": "Post hoc public P47T repeated-tag sensitivity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-mu250",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "search250.md",
+  "line": 21,
+  "topics": [
+    "CHRM1",
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-se250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Muscarinic alternative",
+  "finding": "M1-dependent PV recruitment and redox-sensitive Kv7 currents could oppose each other.",
+  "limits": "No isolated WWOX M1 to Kv7.5 current.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-24879872",
+    "pmid-17024175"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

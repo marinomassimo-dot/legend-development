@@ -1,0 +1,10 @@
+# Cycle 254 · Potassium as cause and consequence of state
+
+Before opening values for the new contrasts. Results paragraphs of PMID 37774097 and the previous dual-probe analyses are known. Retrospective, exploratory, one publication family. Preserve exclusion markings and report sensitivity. Use public group measures or aggregated animal data only.
+
+1. Can the two changes relative to the unchanged perfusion arm be distinguished from the contrast between the two extremes? Test the change from phase-specific baseline for striatal K, NE, dopamine and 5-HT by condition. Use the late two hours if time and the independent units can be verified. No phase specificity without aligned starting concentrations. Respect non-detects. Compare glutamate as a specificity check, with uncertainty.
+2. Quantify duration, intensity at comparable opportunity and performance at fixed challenge separately where supported. Separate running, forced rotarod performance, baseline training, and vigilance. Avoid inferring motivated precision from total movement or failure to run. Check whether a stronger response from low to typical levels transfers above typical.
+3. Is reciprocal noradrenergic control of astrocytic potassium, pH or volume sufficient to interpret the direction? Require matched species, anatomical region, compartment and timing. Distinguish neuronal and glial receptors, uptake and release, and true flux from simple dilution.
+4. Would better substrate use restore low-input response or suppress state transitions through excessive recovery of gradients? Keep pairs on hold unless an incremental physiological benefit beyond each component is measured. Recovery must not depend on raising the initial demand, changing background state or increasing pathological discharges.
+
+Independent question. Seek an opposing direction or missing variable in direct central adrenergic experiments. The independent reading can disqualify one direction even if the primary publication is internally reproducible.

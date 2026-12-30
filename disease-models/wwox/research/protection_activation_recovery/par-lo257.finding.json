@@ -1,0 +1,27 @@
+{
+  "id": "par-lo257",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails257.md",
+  "line": 7,
+  "topics": [
+    "SLC4A4",
+    "PROX1"
+  ],
+  "related": [
+    "finding:par-dg256"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Independent location",
+  "finding": "Lowest ventral granule cell Slc4a4 CPM exceeds the highest other hippocampal class library by 4.18-fold.",
+  "limits": "Supports location in healthy cells, no disease contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "gse74985",
+    "pmid-27113915"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082"
+}

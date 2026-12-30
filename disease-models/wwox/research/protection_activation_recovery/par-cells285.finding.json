@@ -1,0 +1,27 @@
+{
+  "id": "par-cells285",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "promoter285.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "Wwox",
+    "SST"
+  ],
+  "related": [
+    "finding:par-rar285"
+  ],
+  "context": "WWOX · cycle 285 · public research",
+  "endpoint": "Changing the comparison",
+  "finding": "Loss of the Pvalb fraction alone does not explain the shift.",
+  "limits": "Guide-assigned nuclei and conditional selection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.08",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "c23f28a7a941ea0b4aef099b16ce510cd746654a",
+  "portfolio": "RP-082"
+}

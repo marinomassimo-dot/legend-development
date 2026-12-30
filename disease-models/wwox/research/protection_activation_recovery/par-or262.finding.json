@@ -1,0 +1,30 @@
+{
+  "id": "par-or262",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion262.md",
+  "line": 23,
+  "topics": [
+    "Glutamate",
+    "SLC1A2",
+    "GRM2"
+  ],
+  "related": [
+    "finding:par-gv262"
+  ],
+  "context": "WWOX · cycle 262 · public research",
+  "endpoint": "Opposite readouts",
+  "finding": "Broad uptake inhibition can increase spontaneous activity while weakening sensory transmission. Group II and III feedback is plausible.",
+  "limits": "Separate studies, receptor subtypes and blocker selectivity unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.84",
+  "evidence_sets": [
+    "pmid-26719090",
+    "pmid-31967862",
+    "pmid-28677303"
+  ],
+  "show_limits": true,
+  "source_blob": "a7540fa716d9ff037cfac80c8a45dddb8778c9d7",
+  "portfolio": "RP-082",
+  "pmid": "26719090"
+}

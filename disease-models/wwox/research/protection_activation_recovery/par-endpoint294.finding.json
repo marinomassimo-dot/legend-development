@@ -1,0 +1,31 @@
+{
+  "id": "par-endpoint294",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 15,
+  "topics": [
+    "Relutrigine",
+    "Creatine",
+    "Energy"
+  ],
+  "related": [
+    "finding:par-window294",
+    "finding:par-pause294",
+    "finding:par-bouton294"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Exposure decision",
+  "finding": "Separate sodium burden from the capacity to regenerate a local reserve.",
+  "limits": "Joint engagement and inhibitory output unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-35037706",
+    "nda221226"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "35037706"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-cb294",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cost294.md",
+  "line": 19,
+  "topics": [
+    "P47T",
+    "Fgf14",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-seq293"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "First cerebellar block",
+  "finding": "Zero 247 tags at the specified junction among 47 Fgf14 junction hits. Some internal words detected.",
+  "limits": "Sparse coverage and shared read segments. No absence claim.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082"
+}

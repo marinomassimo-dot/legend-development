@@ -1,0 +1,28 @@
+{
+  "id": "par-agreement304",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "last304.md",
+  "line": 17,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-joint297",
+    "finding:par-cost297"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "Joint sensitivity",
+  "finding": "Nine of 25 reference connections have joint improvements across unadjusted, baseline and pre-gap comparisons.",
+  "limits": "Descriptive overlap of selected fit-based outcomes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082"
+}

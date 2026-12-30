@@ -1,0 +1,28 @@
+{
+  "id": "par-ec263",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "trade263.md",
+  "line": 17,
+  "topics": [
+    "SLC1A2",
+    "Glutamate",
+    "pH"
+  ],
+  "related": [
+    "finding:par-gv262"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Electrochemical limit",
+  "finding": "Na gradient enters the GLT-1 equilibrium expression cubically, while charge movement makes it voltage-sensitive.",
+  "limits": "Equilibrium differs from uptake kinetics.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-9822723"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "9822723"
+}

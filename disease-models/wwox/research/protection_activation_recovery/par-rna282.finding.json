@@ -1,0 +1,30 @@
+{
+  "id": "par-rna282",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "combined282.md",
+  "line": 21,
+  "topics": [
+    "TNFRSF12A",
+    "KLF5",
+    "THBS1"
+  ],
+  "related": [
+    "finding:par-pair282",
+    "finding:par-ko282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Paired reconstruction",
+  "finding": "The related stress comparison raises five prespecified markers while GAD1, GAD2 and SLC32A1 ratios remain near one.",
+  "limits": "Cross-series contrast. No effect of treatment measured here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "gse118313",
+    "gse132689",
+    "gse152438"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082"
+}

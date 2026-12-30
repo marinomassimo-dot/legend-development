@@ -1,0 +1,29 @@
+{
+  "id": "par-ctrl286",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling286.md",
+  "line": 11,
+  "topics": [
+    "PPARGC1A",
+    "ESRRG",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-start286",
+    "finding:par-bg285"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Promoter specificity",
+  "finding": "15 of 49 and 13 of 47 comparable genes also overlap the joint intervals.",
+  "limits": "Adult matching and P12 binding.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "gse256442",
+    "gse157359"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082"
+}

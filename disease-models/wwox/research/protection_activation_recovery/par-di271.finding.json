@@ -1,0 +1,27 @@
+{
+  "id": "par-di271",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "firing271.md",
+  "line": 15,
+  "topics": [
+    "KCNJ11",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-ph271"
+  ],
+  "context": "WWOX · cycle 271 · public research",
+  "endpoint": "Direct genotype contrast",
+  "finding": "Normalized difference 0.348 remains positive after any single omission.",
+  "limits": "Absolute baselines unavailable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.93",
+  "evidence_sets": [
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "05a0118a72c17db87d4e1b5f90bedd691db242e5",
+  "portfolio": "RP-082",
+  "pmid": "34766906"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-labels302",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 15,
+  "topics": [
+    "Nptn",
+    "Gabrg2",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-paths302"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Anatomical boundary",
+  "finding": "Using shared labels attenuates cortical Nptn and reverses the cortical Gabrg2 contrast.",
+  "limits": "Seven shared labels and repeated tissues.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,5 @@
+criterion	connections	matches	one_small_side	partitions	observed	expected	possible	all_splits
+baseline_fit	25	95	21	153	6	5.1238095	9	1
+four	25	95	21	153	0	0.3428571	1	0
+phases	25	95	21	153	4	2.297619	7	0
+pre_gap	25	95	21	153	1	1.652381	5	0

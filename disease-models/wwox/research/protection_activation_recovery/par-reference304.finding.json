@@ -1,0 +1,28 @@
+{
+  "id": "par-reference304",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "last304.md",
+  "line": 9,
+  "topics": [
+    "Nptn",
+    "Gabrg2",
+    "Vesicles"
+  ],
+  "related": [
+    "finding:par-counts304",
+    "finding:par-capture302"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "Denominator sensitivity",
+  "finding": "Lower pooled cortical Nptn inclusion persists against two vesicle references. Gabrg2 inclusion does not share the pattern.",
+  "limits": "No synapse count or protein measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082"
+}

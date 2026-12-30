@@ -1,0 +1,29 @@
+{
+  "id": "par-wash274",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ion274.md",
+  "line": 34,
+  "topics": [
+    "SLC4A10",
+    "pH",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-med274",
+    "finding:par-ih274"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Adverse comparison",
+  "finding": "Loss slows recovery at similar acid excursion. More interictal activity returns in WT during washout.",
+  "limits": "Separate acid concentrations and constitutive knockout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-18165320"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "18165320"
+}

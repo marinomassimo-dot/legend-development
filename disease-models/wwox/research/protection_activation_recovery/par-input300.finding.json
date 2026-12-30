@@ -1,0 +1,28 @@
+{
+  "id": "par-input300",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "circuit300.md",
+  "line": 15,
+  "topics": [
+    "Syt7",
+    "Recruitment",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-cell299",
+    "finding:par-loop300"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Upstream check",
+  "finding": "No large pooled Syt7 decrease under six cortical glutamatergic subclass labels in the Wwox guide mosaic.",
+  "limits": "No identified connection, late perturbation or verified protein loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082"
+}

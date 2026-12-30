@@ -1,0 +1,29 @@
+{
+  "id": "par-region289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 9,
+  "topics": [
+    "Myo6",
+    "Snph",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:par-guide288",
+    "finding:par-trans289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Model boundary",
+  "finding": "Coding Snph/Myo6 is near unity in the neuronal hippocampal comparison while above unity in cortex.",
+  "limits": "Opposite tissue and guide-cell contrasts do not identify their underlying mechanisms.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

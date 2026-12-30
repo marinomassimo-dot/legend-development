@@ -1,0 +1,29 @@
+{
+  "id": "par-rp242",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "state242.md",
+  "line": 31,
+  "topics": [
+    "Glutamate",
+    "pH",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ep242",
+    "finding:par-tp241"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "Reporter check",
+  "finding": "In a fluorescence illustration a 0.02 pH fall from 7.4 lowers free-probe emission by 1.32%.",
+  "limits": "Purified first-generation sensor constants. No tissue trace corrected.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "pmid-23314171"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082",
+  "pmid": "23314171"
+}

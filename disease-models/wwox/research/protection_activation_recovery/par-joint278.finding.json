@@ -1,0 +1,30 @@
+{
+  "id": "par-joint278",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "fork278.md",
+  "line": 23,
+  "topics": [
+    "GRIN2D",
+    "SLC6A8",
+    "CKMT1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-pa184",
+    "finding:par-gate277"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Four detections",
+  "finding": "77 of 98 cortical PV nuclei with a Wwox guide contain Grin1, Grin2d, Slc6a8 and Ckmt1 reads.",
+  "limits": "Eight litters. Assigned guides do not certify null cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

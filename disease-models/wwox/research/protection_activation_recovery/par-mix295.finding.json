@@ -1,0 +1,29 @@
+{
+  "id": "par-mix295",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history295.md",
+  "line": 7,
+  "topics": [
+    "Scn8a",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-wt295",
+    "finding:par-window294"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "State sensitivity",
+  "finding": "Multiplication of measured activation and availability curves predicts opposite mixture effects at the same test voltage after different histories.",
+  "limits": "A separability sensitivity. No direct mixed-channel recording.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-38771640"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "38771640"
+}

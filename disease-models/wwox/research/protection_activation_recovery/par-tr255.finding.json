@@ -1,0 +1,28 @@
+{
+  "id": "par-tr255",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "duration255.md",
+  "line": 13,
+  "topics": [
+    "Wakefulness",
+    "Recruitment",
+    "Persistence"
+  ],
+  "related": [
+    "finding:par-ps255"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Transition sensitivity",
+  "finding": "Exit estimates remained apart while entry estimates overlapped when denominators were stressed.",
+  "limits": "Assumption bounds only. No raw transitions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "pmid-37774097"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082",
+  "pmid": "37774097"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-mo254",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "state254.md",
+  "line": 15,
+  "topics": [
+    "Potassium",
+    "Motor performance",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-mn254"
+  ],
+  "context": "WWOX · cycle 254 · public research",
+  "endpoint": "Performance",
+  "finding": "Falls at fixed speed averaged 20.92, 10.75 and 5.33 across assigned K conditions.",
+  "limits": "Trained mice, modified endpoint and a minor discrepancy across tables.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.76",
+  "evidence_sets": [
+    "pmid-37774097"
+  ],
+  "show_limits": true,
+  "source_blob": "0012c4eb23f90cf382f58fd0fe8157fc06329b46",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-tc268",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "return268.md",
+  "line": 32,
+  "topics": [
+    "SLC4A4",
+    "SLC16A7",
+    "SLC16A1"
+  ],
+  "related": [
+    "finding:par-co268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Transport confound",
+  "finding": "S0859 can also inhibit monocarboxylate transport in the concentration range used.",
+  "limits": "Oocytes and cultured astrocytes differ from slices.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-26027796"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "26027796"
+}

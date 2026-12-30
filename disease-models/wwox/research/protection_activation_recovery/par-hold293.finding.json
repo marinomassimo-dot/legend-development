@@ -1,0 +1,34 @@
+{
+  "id": "par-hold293",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "channel293.md",
+  "line": 21,
+  "topics": [
+    "Inhibition",
+    "Creatine",
+    "PW1028",
+    "PW0204"
+  ],
+  "related": [
+    "finding:par-fail293",
+    "finding:par-initial293",
+    "finding:par-delivery293",
+    "finding:par-path293"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Residual limitation",
+  "finding": "Verify a residual energy limitation after establishing late inhibitory transmission under the probe alone.",
+  "limits": "No demonstrated pair or WOREE effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "pmid-39435659",
+    "pmid-39747162",
+    "pmid-32722255"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082",
+  "pmid": "39435659"
+}

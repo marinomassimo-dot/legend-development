@@ -1,0 +1,28 @@
+{
+  "id": "par-ctx276",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "target276.md",
+  "line": 9,
+  "topics": [
+    "SLC4A8",
+    "SLC4A10",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-hip276",
+    "finding:par-den275"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Cortical persistence",
+  "finding": "The coding ratio is 0.516 in cortex. All five estimable coding omissions retain the direction.",
+  "limits": "Removing the dominant Slc4a8 transcript leaves a zero.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082"
+}

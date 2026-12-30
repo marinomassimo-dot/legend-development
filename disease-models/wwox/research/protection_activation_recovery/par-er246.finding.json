@@ -1,0 +1,28 @@
+{
+  "id": "par-er246",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split246.md",
+  "line": 21,
+  "topics": [
+    "Lactate",
+    "pH",
+    "CA3"
+  ],
+  "related": [
+    "finding:par-ps246"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "Early restraint",
+  "finding": "Early lactate suppression in neonatal CA3 was reproduced by poorly metabolized substrate and acidification.",
+  "limits": "Spontaneous developmental bursts, no direct evoked response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "pmid-21084619"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082",
+  "pmid": "21084619"
+}

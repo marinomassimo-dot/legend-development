@@ -1,0 +1,30 @@
+{
+  "id": "par-cp255",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "duration255.md",
+  "line": 25,
+  "topics": [
+    "SLC9A1",
+    "SLC4A4",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-so255",
+    "finding:par-kt255"
+  ],
+  "context": "WWOX · cycle 255 · public research",
+  "endpoint": "Compartment split",
+  "finding": "Lower Slc4a4 accompanies higher Slc9a1 in excitatory-enriched nuclear profiles across matching choices.",
+  "limits": "No transporter localization or intracellular pH.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.77",
+  "evidence_sets": [
+    "gse158684",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "21dcdf8f72ce0cbceac72cea2646157db1a7bdcd",
+  "portfolio": "RP-082"
+}

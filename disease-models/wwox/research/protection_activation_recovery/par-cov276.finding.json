@@ -1,0 +1,29 @@
+{
+  "id": "par-cov276",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target276.md",
+  "line": 27,
+  "topics": [
+    "Adenosine",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ei276",
+    "finding:par-gain275"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Absolute bound",
+  "finding": "Under aligned denominators the sample mean second E to I response could reach at most 72.6% of baseline.",
+  "limits": "Conservative arithmetic bound from Table 2, conditional on definitions. No inference interval.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "pmid-27522071"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082",
+  "pmid": "27522071"
+}

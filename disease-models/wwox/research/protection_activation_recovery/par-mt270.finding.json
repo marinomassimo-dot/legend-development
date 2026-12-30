@@ -1,0 +1,28 @@
+{
+  "id": "par-mt270",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "access270.md",
+  "line": 5,
+  "topics": [
+    "SLC16A7",
+    "ASIC1",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-fd269"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Transport signal",
+  "finding": "Lactate calcium signaling is MCT2 sensitive. Near-membrane pH was examined in a separate expression system.",
+  "limits": "No direct bouton pH or functional rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-35247821"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "35247821"
+}

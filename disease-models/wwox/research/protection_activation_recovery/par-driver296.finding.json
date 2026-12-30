@@ -1,0 +1,27 @@
+{
+  "id": "par-driver296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 15,
+  "topics": [
+    "Pvalb",
+    "Coverage",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-long281"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Measured support",
+  "finding": "The two PV output groups retain 388 of 618 and 347 of 533 recorded opportunities after timing and fit requirements.",
+  "limits": "Sources may contribute multiple targets. Missingness is unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

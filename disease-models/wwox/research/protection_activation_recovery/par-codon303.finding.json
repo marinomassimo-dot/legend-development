@@ -1,0 +1,27 @@
+{
+  "id": "par-codon303",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "robust303.md",
+  "line": 11,
+  "topics": [
+    "Sequence",
+    "Wwox",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-capture302"
+  ],
+  "context": "WWOX · cycle 303 · public research",
+  "endpoint": "Physical check",
+  "finding": "The sampled Wwox tag does not span codon 47 on the reference path.",
+  "limits": "Other causes of uneven capture remain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.26",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "355c8825afdda558adf8d3b0dbb90a313a38ded4",
+  "portfolio": "RP-082"
+}

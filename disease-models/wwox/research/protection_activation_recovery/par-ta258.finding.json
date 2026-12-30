@@ -1,0 +1,30 @@
+{
+  "id": "par-ta258",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resolution258.md",
+  "line": 41,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-jc257",
+    "finding:par-dd257"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Timing audit",
+  "finding": "Redox and mitochondrial potential comparisons do not establish incremental seizure or late response benefit. End-of-course sampling may differ.",
+  "limits": "Unmatched duration is a concern. Supplementary collection times unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-31145450"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "31145451"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-pa254",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "state254.md",
+  "line": 31,
+  "topics": [
+    "Pyruvate",
+    "Creatine",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-ar254",
+    "finding:par-ph254",
+    "finding:par-vo254",
+    "finding:par-pc253"
+  ],
+  "context": "WWOX · cycle 254 · public research",
+  "endpoint": "Pair control",
+  "finding": "Match state and first output before claiming that energy restores inhibitory arrival.",
+  "limits": "No WWOX evidence for effective joint delivery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.76",
+  "evidence_sets": [
+    "pmid-37774097",
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "0012c4eb23f90cf382f58fd0fe8157fc06329b46",
+  "portfolio": "RP-082"
+}

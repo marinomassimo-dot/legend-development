@@ -1,0 +1,28 @@
+{
+  "id": "par-reverse301",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "refine301.md",
+  "line": 21,
+  "topics": [
+    "GluN2D",
+    "Interneurons",
+    "Transfer"
+  ],
+  "related": [
+    "finding:par-input300"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Reverse pharmacology",
+  "finding": "Fmr1 deletion can reverse the class preference of functional GluN2D receptors in mouse cortex.",
+  "limits": "Other disease and compound comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "pmid-42767294"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082",
+  "pmid": "42767294"
+}

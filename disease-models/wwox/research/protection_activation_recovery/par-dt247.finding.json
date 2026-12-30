@@ -1,0 +1,29 @@
+{
+  "id": "par-dt247",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 15,
+  "topics": [
+    "SLC4A4",
+    "pH",
+    "Sodium"
+  ],
+  "related": [
+    "finding:par-vc247",
+    "finding:par-sc247"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Directional test",
+  "finding": "At fixed reference ions the NBCe1 equilibrium voltage is -70.77 mV for one sodium per two bicarbonates.",
+  "limits": "Assumes equal CO2 and ideal activities. No WWOX baseline established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-38067105"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "par-demand301",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "refine301.md",
+  "line": 23,
+  "topics": [
+    "Recovery",
+    "Timing",
+    "Vesicle"
+  ],
+  "related": [
+    "finding:par-fixed301",
+    "finding:par-dock301",
+    "finding:par-rarity301",
+    "finding:par-reverse301",
+    "finding:par-decision300"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Decision",
+  "finding": "Separate first delayed events from next-pulse failure and recovery after many pulses.",
+  "limits": "These measurements have not been compared under WWOX rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "pmid-34543184",
+    "pmid-38536730"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082",
+  "pmid": "34543184"
+}

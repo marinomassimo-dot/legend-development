@@ -1,0 +1,28 @@
+{
+  "id": "par-tr264",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 30,
+  "topics": [
+    "SLC1A2",
+    "Redox"
+  ],
+  "related": [
+    "finding:par-ox263"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Transporter state",
+  "finding": "Resistance to nitrosylation in a double mutant spared uptake despite loss of surface abundance.",
+  "limits": "Transfected HEK cells do not establish native clearance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-26152695",
+    "pmid-11730698"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "26152695"
+}

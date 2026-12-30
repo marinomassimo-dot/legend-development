@@ -1,0 +1,29 @@
+{
+  "id": "par-cell299",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor299.md",
+  "line": 23,
+  "topics": [
+    "Pvalb",
+    "Sst",
+    "Syt7"
+  ],
+  "related": [
+    "finding:par-p17299",
+    "finding:par-new299",
+    "finding:par-same297"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "Cell challenge",
+  "finding": "PV guide-labeled nuclei look close to controls on Syt7. A smaller SST subset shows a candidate decrease.",
+  "limits": "Nuclei, guide assignment and matched support. No complete loss assumption.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082"
+}

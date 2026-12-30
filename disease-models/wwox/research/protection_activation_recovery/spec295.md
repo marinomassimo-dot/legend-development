@@ -1,0 +1,5 @@
+# Cycle 295 · Recheck before any second-block summaries
+
+Use block294.py on the complete second technical block of the same P47T cerebellar experiments. Compare the direction and fraction with the first block, keeping inclusion and skipping counts visible. A new technical prefix can challenge sensitivity to sampling. It cannot provide a new group of animals. No disease inference from a null technical result. Check total Gabrg2 and candidate partners against neuronal and abundance controls. For a post hoc RNA quality diagnostic, compare cDNA length groups paired by abundance within tissue. Keep a possible shared biological length response open. Do not select or drop samples by their effect.
+
+Use deposited human WT NaV1.6A vs N source curves and published summaries to ask whether a mixture of two channel forms could imply a voltage-independent gain. Use two conditional states and a five percentage point shift as a sensitivity scale only. No human or P47T firing prediction. For the receptor partner, seek evidence against a need for the long gamma subunit. Distinguish total abundance, assembly, neurosteroid sensitivity and weak-input function.

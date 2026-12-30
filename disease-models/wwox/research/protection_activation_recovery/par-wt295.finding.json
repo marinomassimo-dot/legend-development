@@ -1,0 +1,28 @@
+{
+  "id": "par-wt295",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history295.md",
+  "line": 5,
+  "topics": [
+    "NaV1.6",
+    "Scn8a",
+    "Voltage"
+  ],
+  "related": [
+    "finding:par-age294"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Which voltage",
+  "finding": "Mean-cell and source curve fits show shifts in activation and inactivation in the same direction.",
+  "limits": "Expressed human channels in a cell line. The summaries share data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-38771640"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "38771640"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-al269",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange269.md",
+  "line": 23,
+  "topics": [
+    "SLC9A5",
+    "AMPK",
+    "pH"
+  ],
+  "related": [
+    "finding:par-kn269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Alternative route",
+  "finding": "AMPK activation is associated with altered NHE5 localization and intracellular pH in cultured neurons.",
+  "limits": "Does not establish terminal localization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-24936055"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "24936055"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-ei276",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target276.md",
+  "line": 25,
+  "topics": [
+    "Adenosine",
+    "Interneurons",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-input",
+    "finding:par-pre275"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Connection-specific evidence",
+  "finding": "Excitatory input to inhibitory cells fell from 2.67 to 0.96 mV while paired-pulse ratio rose from 0.94 to 1.13.",
+  "limits": "Rat barrel cortex. Nineteen pairs. No Wwox functional result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "pmid-27522071"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082",
+  "pmid": "27522071"
+}

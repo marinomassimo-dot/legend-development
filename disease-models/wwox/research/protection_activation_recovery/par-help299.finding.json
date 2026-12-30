@@ -1,0 +1,28 @@
+{
+  "id": "par-help299",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "sensor299.md",
+  "line": 11,
+  "topics": [
+    "Syt7",
+    "Precision",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-slow299"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "Counterexample to removing delayed release",
+  "finding": "An asynchronous current can help sustain temporally precise output during a train.",
+  "limits": "Abstract, a different excitatory synapse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "pmid-28521135"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082",
+  "pmid": "28521135"
+}

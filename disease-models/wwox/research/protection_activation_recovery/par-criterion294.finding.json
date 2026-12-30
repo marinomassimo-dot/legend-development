@@ -1,0 +1,29 @@
+{
+  "id": "par-criterion294",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 7,
+  "topics": [
+    "Pvalb",
+    "Chloride",
+    "Energy"
+  ],
+  "related": [
+    "finding:par-bound294",
+    "finding:par-hold293"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "What failed",
+  "finding": "The reported current criterion can count small or delayed currents as failures. PPR is conditional on both first responses.",
+  "limits": "The recording solution supplies phosphocreatine.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-39435659"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "39435659"
+}

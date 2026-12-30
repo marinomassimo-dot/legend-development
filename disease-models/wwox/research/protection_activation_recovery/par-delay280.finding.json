@@ -1,0 +1,26 @@
+{
+  "id": "par-delay280",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 23,
+  "topics": [
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ord280"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Delay check",
+  "finding": "44,076 of 44,095 series near 250 ms by metadata meet the command interval tolerance.",
+  "limits": "Actual spike gap requires separate confirmation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082"
+}

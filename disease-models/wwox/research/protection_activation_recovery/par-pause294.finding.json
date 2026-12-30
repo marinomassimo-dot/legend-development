@@ -1,0 +1,29 @@
+{
+  "id": "par-pause294",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 9,
+  "topics": [
+    "Pvalb",
+    "Depolarization",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ref294",
+    "finding:par-criterion294"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Interrupting drive",
+  "finding": "Pulsed Arch increased late firing in a small set of PV pairs. The discharge probability fell 0.94 to 0.68 across 11 slices.",
+  "limits": "Nested observations. Spike comparison conditioned on remaining events.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-34611025"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "34611025"
+}

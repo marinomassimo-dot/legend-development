@@ -1,0 +1,30 @@
+{
+  "id": "par-delivery293",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "channel293.md",
+  "line": 15,
+  "topics": [
+    "Exposure",
+    "PW1028",
+    "PW0204"
+  ],
+  "related": [
+    "finding:par-initial293",
+    "finding:par-shift293"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Delivery",
+  "finding": "Total rat brain/plasma ratios of 0.20 and 0.23 for PW1028.",
+  "limits": "No established unbound or developmental access.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "pmid-39747162",
+    "pmid-32722255"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082",
+  "pmid": "39747162"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-hull276",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "target276.md",
+  "line": 19,
+  "topics": [
+    "SCAR12",
+    "SLC17A6",
+    "SLC4A8"
+  ],
+  "related": [
+    "finding:par-tag275",
+    "finding:par-spec275"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Composition challenge",
+  "finding": "The adjusted P47T ratio approaches one only in a marker comparison without overlapping group support in ten regional tags.",
+  "limits": "Extrapolation risk. Removing Slc17a6 alone restores overlap and yields 0.739.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082"
+}

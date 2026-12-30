@@ -1,0 +1,30 @@
+{
+  "id": "par-ca247",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 7,
+  "topics": [
+    "Calcium",
+    "GJA1",
+    "Astrocytes",
+    "pH"
+  ],
+  "related": [
+    "finding:par-tp246",
+    "finding:par-mc246"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Calcium challenge",
+  "finding": "Brief matched acidification did not reproduce severe electrical uncoupling. Calcium entry and longer insult merit separate consideration.",
+  "limits": "Severe experimental energy stress and indirect coupling readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-37886111"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "37886111"
+}

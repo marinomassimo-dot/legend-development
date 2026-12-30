@@ -1,0 +1,28 @@
+{
+  "id": "par-fail293",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "channel293.md",
+  "line": 19,
+  "topics": [
+    "Pvalb",
+    "Scn8a",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-flip293"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Transmission",
+  "finding": "The inhibitory failure contrast persists even at 5 Hz in the restricted mutation.",
+  "limits": "Pairs nested in animals. Mechanism unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "pmid-39435659"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082",
+  "pmid": "39435659"
+}

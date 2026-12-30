@@ -1,0 +1,30 @@
+{
+  "id": "par-li267",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "current267.md",
+  "line": 21,
+  "topics": [
+    "PIP2",
+    "ATP",
+    "KCNQ2"
+  ],
+  "related": [
+    "finding:par-vo267"
+  ],
+  "context": "WWOX · cycle 267 · public research",
+  "endpoint": "Lipid clock",
+  "finding": "Recovery ordering between native and transfected cells reverses with the lipid depletion route.",
+  "limits": "No simultaneous ATP time course.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.89",
+  "evidence_sets": [
+    "pmid-26818524",
+    "pmid-20100891",
+    "pmid-12165472"
+  ],
+  "show_limits": true,
+  "source_blob": "721d1594fdde1157237eb036e9dc1546f1a6010d",
+  "portfolio": "RP-082",
+  "pmid": "26818524"
+}

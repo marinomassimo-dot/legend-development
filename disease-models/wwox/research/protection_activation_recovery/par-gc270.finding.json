@@ -1,0 +1,28 @@
+{
+  "id": "par-gc270",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "access270.md",
+  "line": 15,
+  "topics": [
+    "SLC16A7",
+    "Lactate",
+    "Glucose"
+  ],
+  "related": [
+    "finding:par-mt270"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Glucose context",
+  "finding": "MCT blockade suppressed gamma under low glucose plus lactate but not at higher glucose.",
+  "limits": "Necessity and addition are distinct.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-41048117"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "41048117"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "par-rg249",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "subunit249.md",
+  "line": 9,
+  "topics": [
+    "KCNQ5",
+    "Inhibition",
+    "Gamma"
+  ],
+  "related": [
+    "finding:par-sc249"
+  ],
+  "context": "WWOX · cycle 249 · public research",
+  "endpoint": "Regional reversal",
+  "finding": "Kv7.5 loss increased CA3 interneuron rates yet pyramidal burst fractions changed oppositely across hippocampal regions.",
+  "limits": "No bidirectional extrapolation to deficient cortical PV cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.71",
+  "evidence_sets": [
+    "pmid-25649132"
+  ],
+  "show_limits": true,
+  "source_blob": "277085b0a3294a7d6e4e2338212fbf71923f1ae5",
+  "portfolio": "RP-082"
+}

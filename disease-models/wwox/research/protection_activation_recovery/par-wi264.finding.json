@@ -1,0 +1,30 @@
+{
+  "id": "par-wi264",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window264.md",
+  "line": 7,
+  "topics": [
+    "SLC4A4",
+    "SLC1A2",
+    "pH"
+  ],
+  "related": [
+    "finding:par-pr263",
+    "finding:par-ec263"
+  ],
+  "context": "WWOX · cycle 264 · public research",
+  "endpoint": "Window",
+  "finding": "Two inward driving forces can increase at the same voltage only if the joint product of normalized gradients falls below unity.",
+  "limits": "Inward operation can persist without increased drive.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.86",
+  "evidence_sets": [
+    "pmid-38067105",
+    "pmid-9822723"
+  ],
+  "show_limits": true,
+  "source_blob": "f5488347cb919c6a419124ff9955284382d0f362",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-nerve288",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 17,
+  "topics": [
+    "Mitofusin",
+    "Motor",
+    "Transport"
+  ],
+  "related": [
+    "finding:par-risk288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Functional comparator",
+  "finding": "Both mitofusin interventions improved motor and peripheral nerve readouts in the MFN2 model.",
+  "limits": "No superiority established. Neither WWOX nor central inhibition tested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-36507849",
+    "pmid-33074106"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "36507849"
+}

@@ -1,0 +1,6 @@
+# Cycle 264 · The shared voltage window
+
+1. Prior to waveform extraction, derive a voltage interval in which inward bicarbonate transport and inward glutamate transport can both gain driving force relative to baseline. A voltage change on its own should oppose the two. Distinguish favorable direction from increased drive. Audit the external-ion functions and any public time course in PMID 38067105. Compare against paired endpoints if present, otherwise label synthetic cross-panel projections and seek conditions that destroy the conclusion.
+2. Model the counterfactual effect of sharing a sodium burden via coupled cells. Compare donor and receiving locations and conserve the amount of sodium for the first bound. Ask when equalization improves a tissue objective while making a specific supported input worse. Require independent information about K, intercellular conductance and bicarbonate.
+3. Look for redox protection acting on the transporter rather than only on extracellular peroxide. Challenge it with direct voltage clamping, an alternative energy explanation and functional evidence.
+4. Would better redox protection compensate for the cost of pH buffering? Ask if a less complex comparison would explain the observations. No transfer from transfected systems or severe ischemia into an inferred WWOX intervention.

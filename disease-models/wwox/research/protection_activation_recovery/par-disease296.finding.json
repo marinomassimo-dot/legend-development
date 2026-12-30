@@ -1,0 +1,28 @@
+{
+  "id": "par-disease296",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "interval296.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "Baylor",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-trap296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Disease boundary",
+  "finding": "The retrieved Wwox measurements do not identify conditional signal transfer along a whole train.",
+  "limits": "Abstract, pooled interneurons, spontaneous currents and a limited archive query.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-cl244",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "program244.md",
+  "line": 13,
+  "topics": [
+    "Potassium",
+    "Glutamate",
+    "SLC4A4"
+  ],
+  "related": [
+    "finding:par-ss243",
+    "finding:par-bg244"
+  ],
+  "context": "WWOX · cycle 244 · public research",
+  "endpoint": "Two clocks",
+  "finding": "K and glutamate can enhance astrocyte glucose consumption on different timescales.",
+  "limits": "No same-tissue attribution in WWOX. Concentration is distinct from flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.66",
+  "evidence_sets": [
+    "pmid-21430169",
+    "pmid-29083247"
+  ],
+  "show_limits": true,
+  "source_blob": "4023f2e5196100e74eed2425eed00b4234c9ba00",
+  "portfolio": "RP-082",
+  "pmid": "21430169"
+}
