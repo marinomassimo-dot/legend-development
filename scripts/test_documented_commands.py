@@ -255,6 +255,26 @@ def stale_cli_contracts(jobs: int = HELP_JOBS, limit: float = HELP_TIMEOUT_S) ->
 
 
 class DocumentedCommandIntegrityTests(unittest.TestCase):
+    def test_help_exits_before_importing_downloaders_or_generators(self) -> None:
+        base = ROOT / "disease-models/wwox/research/drug_repurposing"
+        cases = [
+            ("inhibition_return/get_mosaic.py", "--synaptic", ["cache"]),
+            ("generation_it40_20261109/conditional_proposals.py", "--no-link", []),
+        ]
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            # Only the entry point is present, without the data or helper modules.
+            entry = root / "entry.py"
+            for path, flag, positional in cases:
+                entry.write_bytes((base / path).read_bytes())
+                for args in (["--help"], [*positional, flag, "--help"], [*positional, "-h"]):
+                    with self.subTest(path=path, args=args):
+                        result = subprocess.run([sys.executable, "-IB", str(entry), *args], cwd=root,
+                                                text=True, capture_output=True, timeout=15)
+                        self.assertEqual(result.returncode, 0, result.stderr)
+                        self.assertIn(flag, result.stdout)
+                        self.assertEqual(list(root.iterdir()), [entry])
+
     def test_markdown_scan_prunes_peer_worktrees_but_keeps_local_documents(self) -> None:
         # The population is index-derived, so the fixture must be a real repository: a bare
         # temporary directory has no index and `tracked_documents` fails closed on it by design.

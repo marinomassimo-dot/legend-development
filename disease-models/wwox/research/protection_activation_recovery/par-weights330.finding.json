@@ -1,0 +1,29 @@
+{
+  "id": "par-weights330",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "balance330.md",
+  "line": 3,
+  "topics": [
+    "PV",
+    "SST",
+    "KCC2",
+    "NKCC1"
+  ],
+  "related": [
+    "finding:par-support329",
+    "finding:par-draws329"
+  ],
+  "context": "WWOX · cycle 330 · public research",
+  "endpoint": "Decomposition",
+  "finding": "Transporter ratio against non-targeting controls changes from 0.466 to 0.904 on common mice, to 1.042 on retained profiles and to 1.059 with finer weights.",
+  "limits": "Sequential sensitivity analysis of one dataset.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.53",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "806f41a5e95d852190a4af7803434edff198fc01",
+  "portfolio": "RP-082"
+}

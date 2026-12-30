@@ -1,0 +1,30 @@
+{
+  "id": "par-relay330",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "balance330.md",
+  "line": 16,
+  "topics": [
+    "VIP",
+    "Inhibition",
+    "SST",
+    "PV",
+    "Disinhibition"
+  ],
+  "related": [
+    "finding:par-optcl329"
+  ],
+  "context": "WWOX · cycle 330 · public research",
+  "endpoint": "Relay",
+  "finding": "VIP inputs depress more on PV than on somatostatin cells. Separate auditory response groups show opposite firing changes.",
+  "limits": "In vivo response groups do not identify their precise pathway. No Wwox perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.53",
+  "evidence_sets": [
+    "pmid-24097352"
+  ],
+  "show_limits": true,
+  "source_blob": "806f41a5e95d852190a4af7803434edff198fc01",
+  "portfolio": "RP-082",
+  "pmid": "24097352"
+}

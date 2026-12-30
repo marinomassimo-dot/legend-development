@@ -1,0 +1,29 @@
+{
+  "id": "par-flux326",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "shunt326.md",
+  "line": 7,
+  "topics": [
+    "ClC-2",
+    "KCC2",
+    "Voltage",
+    "Shunting"
+  ],
+  "related": [
+    "finding:par-opposing326"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "Driving force",
+  "finding": "A conductance can damp spikes even while simulated chloride enters the cell. Measure local voltage and chloride together.",
+  "limits": "Dynamic clamp implements a current but cannot directly reproduce ionic flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "pmid-22049427"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082",
+  "pmid": "22049427"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-attrition321",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "lineage321.md",
+  "line": 7,
+  "topics": [
+    "SLC32A1",
+    "GAD1",
+    "GAD2",
+    "Selection"
+  ],
+  "related": [
+    "finding:par-overlap321",
+    "finding:par-choice320"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Selection effect",
+  "finding": "The original Slc32a1 to Gad1 contrast flips from 2.648 to 0.882 when support is restricted, before adjustment. An alternative selector gives 1.523 after adjustment.",
+  "limits": "The alternative has 11 vs 12 transporter UMIs. Neither estimate identifies vesicle loading.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082"
+}

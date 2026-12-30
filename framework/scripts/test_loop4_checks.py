@@ -44,6 +44,21 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.selection(range(40), range(33), wrong, **values)
 
+    def test_group_restriction_can_mask_opposite_profile_selection(self):
+        pool = [("a", 1), ("a", 2), ("b", 1), ("c", 1)]
+        kept = [("a", 1), ("b", 1)]
+        values = dict(before=2, group_only=-1, restricted=1, after=1.5, neutral=0)
+        d = checks.selection(pool, kept, reversed(kept), **values)
+        self.assertEqual((d["groups"], d["retained_groups"], d["profiles_in_retained_groups"]),
+                         (3, 2, 3))
+        self.assertEqual((d["group_shift"], d["profile_shift"], d["adjustment"]), (-3, 2, .5))
+        self.assertEqual(d["group_shift"] + d["profile_shift"], d["attrition"])
+        self.assertEqual(d["reversals"], ["groups", "profiles"])
+        with self.assertRaises(ValueError):
+            checks.selection("abc", "ab", "ab", **values)
+        with self.assertRaises(ValueError):
+            checks.selection(pool, kept, kept, **(values | {"group_only": float("nan")}))
+
     def test_reversal_stage_depends_on_scale_and_ties(self):
         def stages(before, restricted, after, neutral):
             return checks.selection("abc", "ab", "ba", before=before, restricted=restricted,

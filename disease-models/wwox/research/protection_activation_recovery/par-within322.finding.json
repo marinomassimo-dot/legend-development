@@ -1,0 +1,28 @@
+{
+  "id": "par-within322",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "within322.md",
+  "line": 3,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "SST",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-current321"
+  ],
+  "context": "WWOX · cycle 322 · public research",
+  "endpoint": "Hippocampal contrast",
+  "finding": "Adjusting a mixed hippocampal lineage panel for Sst detection and early markers shifts Kcnc1 relative to Kcnc2 from 0.585 to 0.702 of control.",
+  "limits": "Selection and weighting change. One pooled hippocampal sample per group, no fixed lineage label.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.45",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "c923bc133b643300bcb7e10b84e3d937ad3aa6c8",
+  "portfolio": "RP-082"
+}

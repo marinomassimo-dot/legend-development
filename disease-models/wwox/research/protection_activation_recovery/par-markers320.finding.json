@@ -1,0 +1,30 @@
+{
+  "id": "par-markers320",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GAD65",
+    "GAD67"
+  ],
+  "related": [
+    "finding:par-sampling320",
+    "finding:par-heterogeneous320"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Anatomical check",
+  "finding": "In systemic Wwox knockout hippocampus, fewer PV-labelled cells and lower pooled GAD65/67 signal permit a cell-composition explanation.",
+  "limits": "Marker expression and cell numbers are unresolved. Region and genotype differ from the spontaneous current study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-30290271"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "30290271"
+}

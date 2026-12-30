@@ -1,0 +1,27 @@
+{
+  "id": "par-overlap321",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "lineage321.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "Interneuron",
+    "Selection"
+  ],
+  "related": [
+    "finding:par-markers320"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Population",
+  "finding": "An inhibitory lineage panel independent of Gad1, Gad2 and Slc32a1 selects 59 control and 37 deletion profiles. Only 42 and 29 also pass the original selector.",
+  "limits": "One hippocampal pool per genotype. Changing developmental marker selection can change subtype composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082"
+}

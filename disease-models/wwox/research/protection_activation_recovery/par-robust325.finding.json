@@ -1,0 +1,30 @@
+{
+  "id": "par-robust325",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "entity325.md",
+  "line": 5,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-structure325",
+    "finding:par-compartment323"
+  ],
+  "context": "WWOX · cycle 325 · public research",
+  "endpoint": "Regional sensitivity",
+  "finding": "The regional contrast survives coding structure restrictions. Pvalb and a neuronal denominator give opposite directions for Kcnc2 in both regions.",
+  "limits": "Mixed bulk. Related specimens, no within-cell inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.48",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "31854aa0ecbf49cce1b27b9f3d5a7d33d6a02f79",
+  "portfolio": "RP-082"
+}

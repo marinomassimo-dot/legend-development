@@ -1,0 +1,29 @@
+{
+  "id": "par-source324",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cerebellum324.md",
+  "line": 7,
+  "topics": [
+    "KCNC2",
+    "KCNC3",
+    "Cerebellum",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-anatomy324",
+    "finding:par-vascular315"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Source check",
+  "finding": "No Kcnc2 count among 5996 retained neuronal profiles in the early cerebellar reference. Kcnc3 was detected in groups positive for Pcp2 and Grid2.",
+  "limits": "One donor per age. Outlier inclusion adds one neuronal count. No transfer to adult missense tissue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "ucsc-mouse-nervous-system-cerebellum"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-traffic325",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "entity325.md",
+  "line": 9,
+  "topics": [
+    "KCNC2",
+    "Localization",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-structure325"
+  ],
+  "context": "WWOX · cycle 325 · public research",
+  "endpoint": "Targeting alternative",
+  "finding": "Kv3.2 variants localized differently in polarized epithelial cells.",
+  "limits": "Mapping to individual brain splice paths and subcellular phenotypes remains open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.48",
+  "evidence_sets": [
+    "pmid-9307441"
+  ],
+  "show_limits": true,
+  "source_blob": "31854aa0ecbf49cce1b27b9f3d5a7d33d6a02f79",
+  "portfolio": "RP-082",
+  "pmid": "9307441"
+}

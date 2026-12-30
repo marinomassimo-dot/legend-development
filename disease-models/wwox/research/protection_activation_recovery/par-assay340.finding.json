@@ -1,0 +1,29 @@
+{
+  "id": "par-assay340",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tail340.md",
+  "line": 5,
+  "topics": [
+    "Np65",
+    "Np55",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-mix340",
+    "finding:par-np305"
+  ],
+  "context": "WWOX · cycle 340 · public research",
+  "endpoint": "Orthogonal test",
+  "finding": "The recombinant alpha1 deactivation comparison does not separate the two isoforms. Native evoked amplitude still falls with total Nptn loss.",
+  "limits": "Different assays and different subunits. Absence of significance is not equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.63",
+  "evidence_sets": [
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "d81868440a43f04e7bf20bd7bcae92a961461aef",
+  "portfolio": "RP-082",
+  "pmid": "43099216"
+}

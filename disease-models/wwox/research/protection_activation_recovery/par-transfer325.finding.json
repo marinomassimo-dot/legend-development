@@ -1,0 +1,33 @@
+{
+  "id": "par-transfer325",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "entity325.md",
+  "line": 11,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "GABA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-adult325",
+    "finding:par-robust325",
+    "finding:par-traffic325",
+    "finding:par-motor324"
+  ],
+  "context": "WWOX · cycle 325 · public research",
+  "endpoint": "Transfer decision",
+  "finding": "Assess target efficacy after verified terminal spikes before choosing a Kv3 intervention.",
+  "limits": "RNA cannot establish the remaining functional failure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.48",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "abc-wmb-10x-cluster-means-230821"
+  ],
+  "show_limits": true,
+  "source_blob": "31854aa0ecbf49cce1b27b9f3d5a7d33d6a02f79",
+  "portfolio": "RP-082"
+}

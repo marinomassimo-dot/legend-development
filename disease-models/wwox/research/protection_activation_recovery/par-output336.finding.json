@@ -1,0 +1,28 @@
+{
+  "id": "par-output336",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ident336.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "Fusion",
+    "Release"
+  ],
+  "related": [
+    "finding:par-fraction335"
+  ],
+  "context": "WWOX · cycle 336 · public research",
+  "endpoint": "Discharge",
+  "finding": "GABA per arrival need not establish even the sign of a change per fusion when fusion counts are uncertain.",
+  "limits": "Arithmetic bounds only, without direct GABA calibration in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.59",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "83b309f5fe8bf24cdd8dd5401513f40ddc2ce812",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-statev332",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "scale332.md",
+  "line": 15,
+  "topics": [
+    "State",
+    "V1",
+    "Anesthesia"
+  ],
+  "related": [
+    "finding:par-rates332"
+  ],
+  "context": "WWOX · cycle 332 · public research",
+  "endpoint": "State discrepancy",
+  "finding": "Before and during anesthesia, zero-input V1 means agree in direction with reported spontaneous changes but do not reproduce the levels.",
+  "limits": "No stable animal or unit identifiers for pairing across state files.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.55",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "4ff92590e3058fafc82aedcb01c50c3aba7c682d",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

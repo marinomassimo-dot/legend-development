@@ -1,0 +1,31 @@
+{
+  "id": "par-sites321",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lineage321.md",
+  "line": 13,
+  "topics": [
+    "GAD65",
+    "GAD67",
+    "VGAT",
+    "Gephyrin"
+  ],
+  "related": [
+    "finding:par-attrition321",
+    "finding:par-prevent321"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Anatomical counterexample",
+  "finding": "Contact markers can persist with blocked transmitter output. Conversely new GABA transmission can appear without higher synapsin punctum count.",
+  "limits": "Distinct developing mouse and engineered human models. No WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "pmid-22219294",
+    "pmid-35650274"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082",
+  "pmid": "22219294"
+}

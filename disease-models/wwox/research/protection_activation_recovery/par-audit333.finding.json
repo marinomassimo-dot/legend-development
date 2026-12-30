@@ -1,0 +1,28 @@
+{
+  "id": "par-audit333",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "hearing333.md",
+  "line": 7,
+  "topics": [
+    "Trial endpoints",
+    "Exposure",
+    "Gamma"
+  ],
+  "related": [
+    "finding:par-win333"
+  ],
+  "context": "WWOX · cycle 333 · public research",
+  "endpoint": "Registry",
+  "finding": "The listed primary outcomes concern adverse events and plasma exposure. Resting gamma is a different endpoint.",
+  "limits": "No claim that an auditory assessment was absent from the trial protocol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.56",
+  "evidence_sets": [
+    "nct03164876",
+    "pmid-36591873"
+  ],
+  "show_limits": true,
+  "source_blob": "36ce0b4e033ca58ba8eead2f67ccd525d05ff69b",
+  "portfolio": "RP-082"
+}

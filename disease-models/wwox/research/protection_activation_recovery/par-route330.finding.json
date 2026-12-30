@@ -1,0 +1,31 @@
+{
+  "id": "par-route330",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "balance330.md",
+  "line": 18,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "AZD7325",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-relay330",
+    "finding:par-strength330",
+    "finding:par-criteria329"
+  ],
+  "context": "WWOX · cycle 330 · public research",
+  "endpoint": "Choice",
+  "finding": "Separate incoming drive and inhibitory relays from axonal recruitment and receptor efficacy before a chloride pair.",
+  "limits": "No combination tested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.53",
+  "evidence_sets": [
+    "pmid-24097352"
+  ],
+  "show_limits": true,
+  "source_blob": "806f41a5e95d852190a4af7803434edff198fc01",
+  "portfolio": "RP-082",
+  "pmid": "24097352"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-duration327",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "source327.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "Interneurons",
+    "Inhibitory output",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-basket326",
+    "finding:par-transfer325"
+  ],
+  "context": "WWOX · cycle 327 · public research",
+  "endpoint": "Functional comparator",
+  "finding": "Early relative depression differed for two PV input sources, with little separation later in the train.",
+  "limits": "Input origin and target class varied simultaneously. Recovery mechanism was modeled.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.50",
+  "evidence_sets": [
+    "pmid-33483520"
+  ],
+  "show_limits": true,
+  "source_blob": "e22cdb58092d681bef125e88eb7ed3870fbf4355",
+  "portfolio": "RP-082",
+  "pmid": "33483520"
+}

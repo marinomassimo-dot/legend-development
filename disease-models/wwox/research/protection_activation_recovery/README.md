@@ -505,3 +505,45 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 318 · What if increasing and decreasing a current give the same sign?](history318.md) · Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals.
 
 [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](lags319.md) · Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.
+
+[Cycle 320 · Can small currents mimic a presynaptic failure?](detection320.md) · Reject a presynaptic assignment from the spontaneous frequency alone. Unequal attenuation can reproduce the summaries at fixed event generation.
+
+[Cycle 321 · Which inhibitory signal survives an independent population definition?](lineage321.md) · Prioritize the subtype check of Kcnc1. Drop the interpretation of a stable transporter deficit from selected nuclei.
+
+[Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](within322.md) · The mixed hippocampal RNA ratio persists with measured state adjustment. A general PV-intrinsic explanation loses support in the cortical mosaic.
+
+[Cycle 323 · The sign reverses between tissue and nuclei](compartment323.md) · Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei.
+
+[Cycle 324 · A rare denominator in the cerebellum](cerebellum324.md) · Identify the source of the adult denominator and the short coding path before pursuing an additional channel target.
+
+[Cycle 325 · Resolve channel identity before interpreting a change in its share](entity325.md) · Separate weak recruitment, terminal arrival and target inhibition before pairing. Retain the regional motor check.
+
+[Cycle 326 · Chloride recovery can change the interpretation of a smaller current](shunt326.md) · Use paired inputs and native voltage to distinguish chloride clearance, changes in resistance and transmitter recovery. Keep AK-42 as a diagnostic control only.
+
+[Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](source327.md) · Withdraw a general Clcn2 deficit as an explanation. Challenge the new transporter comparison against other perturbations.
+
+[Cycle 328 · An uncommon transporter contrast and a separate receptor clock](rivals328.md) · The transporter pattern merits a within-stratum check. Weaken the prolonged-uptake rationale for repeated inhibition.
+
+[Cycle 329 · A transcript contrast and an independent chloride challenge](conditional329.md) · Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy.
+
+[Cycle 330 · Separate changing the animals from changing the weights](balance330.md) · Withdraw the inference of consistently stronger guide engagement in PV. Add an inhibitory relay to the recruitment comparison.
+
+[Cycle 331 · What if recruited interneurons lose their excitatory drive?](drive331.md) · Test a recurrent feedback explanation before interpreting a late firing loss as energetic exhaustion.
+
+[Cycle 332 · The minimum is part of the scale](scale332.md) · Do not count return from a fitted minimum as independent support for rescue. Check absolute output.
+
+[Cycle 333 · What did AUT00206 change beyond an imaging response?](hearing333.md) · Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison.
+
+[Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](clocks334.md) · A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism.
+
+[Cycle 335 · What a third response can resolve](repeat335.md) · Preserve the third response and vary the gap. A sequence alone does not localize a resource.
+
+[Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](ident336.md) · Distinguish ATP cost per release from cost per preserved inhibition. Require usable response.
+
+[Cycle 337 · At what resolution is the apparent agreement preserved?](matched337.md) · Joint class changes do not identify a connected circuit with two functional deficits.
+
+[Cycle 338 · Is there a consistent molecular argument for a dual intervention?](anchors338.md) · Withdraw the joint RNA argument. Preserve a new subunit-specific comparison.
+
+[Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](subunit339.md) · Weaken receptor selection based on RNA. Preserve the surface and kinetics comparison.
+
+[Cycle 340 · Similar late currents can hide different receptor problems](tail340.md) · First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist.

@@ -1,0 +1,28 @@
+{
+  "id": "par-wash328",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "rivals328.md",
+  "line": 9,
+  "topics": [
+    "Inhibition",
+    "GABA-A",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-decay328"
+  ],
+  "context": "WWOX · cycle 328 · public research",
+  "endpoint": "Experimental consequence",
+  "finding": "At three seconds exponential fits leave about 80 percent of the peak disturbance and 10 percent of the decay disturbance.",
+  "limits": "Illustration from the same series. Requires a direct recovery measurement at native voltage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.51",
+  "evidence_sets": [
+    "pmid-11050111"
+  ],
+  "show_limits": true,
+  "source_blob": "f1348bd14ebd9b0b8a55bfe62034b5677a780ff7",
+  "portfolio": "RP-082",
+  "pmid": "11050111"
+}

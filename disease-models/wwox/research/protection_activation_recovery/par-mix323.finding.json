@@ -1,0 +1,29 @@
+{
+  "id": "par-mix323",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "compartment323.md",
+  "line": 5,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-compartment323",
+    "finding:par-attrition321"
+  ],
+  "context": "WWOX · cycle 323 · public research",
+  "endpoint": "Mixture accounting",
+  "finding": "Standardizing six coarse nuclear strata to common shares retains the lower aggregate channel ratio.",
+  "limits": "Unobserved within-stratum states and compartment biases remain. Marker assignment does not recover true tissue fractions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.46",
+  "evidence_sets": [
+    "gse158681",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "2a9d8be899a3f162385c32abcc5447d5a1eae5b2",
+  "portfolio": "RP-082"
+}

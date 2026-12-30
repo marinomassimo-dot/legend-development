@@ -1,0 +1,30 @@
+{
+  "id": "par-factor335",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "repeat335.md",
+  "line": 5,
+  "topics": [
+    "GABA-A",
+    "Chloride",
+    "Release"
+  ],
+  "related": [
+    "finding:par-depth335",
+    "finding:par-optcl329"
+  ],
+  "context": "WWOX · cycle 335 · public research",
+  "endpoint": "Localize",
+  "finding": "In a product model swapping the factors leaves the full sequence unchanged.",
+  "limits": "Network and conductance effects need independent validation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.58",
+  "evidence_sets": [
+    "pmid-28099850",
+    "pmid-11050111"
+  ],
+  "show_limits": true,
+  "source_blob": "8010e4c992364ae6fd322ab2ed977c1c0a6f921e",
+  "portfolio": "RP-082",
+  "pmid": "28099850"
+}

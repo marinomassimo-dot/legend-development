@@ -1,0 +1,28 @@
+{
+  "id": "par-scale328",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "rivals328.md",
+  "line": 5,
+  "topics": [
+    "CLCN2",
+    "Markers",
+    "Guide assignment"
+  ],
+  "related": [
+    "finding:par-peers328",
+    "finding:par-filter327"
+  ],
+  "context": "WWOX · cycle 328 · public research",
+  "endpoint": "Sensitivity",
+  "finding": "Support and calibration change the counts. A shared denominator cancels in a within-class ratio.",
+  "limits": "Other perturbations may affect cell states or the proposed denominator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.51",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "f1348bd14ebd9b0b8a55bfe62034b5677a780ff7",
+  "portfolio": "RP-082"
+}

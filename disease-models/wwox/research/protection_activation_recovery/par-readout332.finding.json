@@ -1,0 +1,29 @@
+{
+  "id": "par-readout332",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "scale332.md",
+  "line": 17,
+  "topics": [
+    "Circuit gain",
+    "AUT00206",
+    "OV350"
+  ],
+  "related": [
+    "finding:par-statev332",
+    "finding:par-overshoot331"
+  ],
+  "context": "WWOX · cycle 332 · public research",
+  "endpoint": "Functional requirement",
+  "finding": "Retain the weak-input response as a separate outcome alongside restraint of excessive activity.",
+  "limits": "A higher inhibitory rate can coexist with a weaker useful response. No compound in these data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.55",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "4ff92590e3058fafc82aedcb01c50c3aba7c682d",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

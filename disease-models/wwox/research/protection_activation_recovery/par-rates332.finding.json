@@ -1,0 +1,29 @@
+{
+  "id": "par-rates332",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "scale332.md",
+  "line": 5,
+  "topics": [
+    "V1",
+    "PV",
+    "Inhibitory drive"
+  ],
+  "related": [
+    "finding:par-calib332",
+    "finding:par-onset331"
+  ],
+  "context": "WWOX · cycle 332 · public research",
+  "endpoint": "Population responses",
+  "finding": "Viral mean inhibitory firing increases from 9.32 to 10.93 despite declines in 24 of 42 units. In both PV series excitatory firing falls.",
+  "limits": "Population rates are not measurements of weak-input discrimination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.55",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "4ff92590e3058fafc82aedcb01c50c3aba7c682d",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

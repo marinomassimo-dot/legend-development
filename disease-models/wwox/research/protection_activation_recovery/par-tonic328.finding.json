@@ -1,0 +1,31 @@
+{
+  "id": "par-tonic328",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "rivals328.md",
+  "line": 11,
+  "topics": [
+    "Tiagabine",
+    "Ganaxolone",
+    "OV350",
+    "AZD7325"
+  ],
+  "related": [
+    "finding:par-wash328",
+    "finding:par-scale328",
+    "finding:par-reassign327"
+  ],
+  "context": "WWOX · cycle 328 · public research",
+  "endpoint": "Pair decision",
+  "finding": "Maintain the hold on the uptake combination. Check receptor competence separately from chloride kinetics.",
+  "limits": "No combination tested and no exposure transfer established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.51",
+  "evidence_sets": [
+    "pmid-11050111"
+  ],
+  "show_limits": true,
+  "source_blob": "f1348bd14ebd9b0b8a55bfe62034b5677a780ff7",
+  "portfolio": "RP-082",
+  "pmid": "11050111"
+}

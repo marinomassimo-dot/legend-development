@@ -1,0 +1,27 @@
+{
+  "id": "par-win333",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "hearing333.md",
+  "line": 3,
+  "topics": [
+    "Kv3",
+    "AUT00206",
+    "Hearing"
+  ],
+  "related": [
+    "finding:par-pk305"
+  ],
+  "context": "WWOX · cycle 333 · public research",
+  "endpoint": "Functional observation",
+  "finding": "Day 21 threshold change was reported as minus 1.4 versus plus 0.8 dB. Responder counts cover 14 of 24 enrolled adults.",
+  "limits": "Conference report. Different indication, no WWOX or compound combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.56",
+  "evidence_sets": [
+    "nct03164876"
+  ],
+  "show_limits": true,
+  "source_blob": "36ce0b4e033ca58ba8eead2f67ccd525d05ff69b",
+  "portfolio": "RP-082"
+}
