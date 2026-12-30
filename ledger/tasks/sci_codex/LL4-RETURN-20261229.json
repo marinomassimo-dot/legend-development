@@ -165,21 +165,57 @@
       "steps": [
         {
           "step": "Bound shift from measured short-event chloride and pH changes",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 1"
         },
         {
           "step": "Quantify hidden chloride at apparent recovery",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 2"
         },
         {
           "step": "Compare thermodynamic polarity against primary KCC2 perturbations",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 3"
+        },
+        {
+          "step": "Prioritize a probe under activity and challenge suppression",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "title": "IR6 Matched-response causal comparison",
+      "steps": [
+        {
+          "step": "Fit three mechanisms to the same voltage change",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Prioritize a probe under activity and challenge suppression",
+          "step": "Compare restoring reversal, conductance or both",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Test timing, strength and residual voltage",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Find the smallest second readout and its failure mode",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -192,10 +228,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings.",
-    "first_incomplete_work": "Bound shift from measured short-event chloride and pH changes",
+    "last_verified_result": "IR5. Short event shift insufficient from a negative starting point in the grid. Suppressed activity can recover baseline chloride without restoring kinetics. OV350 is a conditional probe, no Wwox benefit established. Both orders held.",
+    "first_incomplete_work": "Fit three mechanisms to the same voltage change",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T02:46:49Z"
+    "last_close": "2026-12-30T02:50:41Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -222,11 +258,17 @@
       "role": "fresh perspective",
       "question": "What to prioritize after a gap-dependent waveform distinction and divergent support at two synaptic time windows?",
       "state": "Received. Reader disclosed prior context. Conditional transmitter check after documented conductance deficit and stable native reversal. Consider background conductance, prefer measuring useful control. No independence claim."
+    },
+    "IR-F4": {
+      "role": "fresh perspective",
+      "question": "Is a timing or anion shift worth the next test after grounding in short events? Independent route and rival.",
+      "state": "Proposal received. Context visible. Distinguish reversal vs strength conditional on the same voltage reduction and stronger cue. Implement in IR6. No blind claim."
     }
   },
   "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
   "WAVE_1_RESULT": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
   "WAVE_2_RESULT": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held.",
   "WAVE_3_RESULT": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
-  "WAVE_4_RESULT": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings."
+  "WAVE_4_RESULT": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings.",
+  "WAVE_5_RESULT": "IR5. Short event shift insufficient from a negative starting point in the grid. Suppressed activity can recover baseline chloride without restoring kinetics. OV350 is a conditional probe, no Wwox benefit established. Both orders held."
 }
