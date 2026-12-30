@@ -1,0 +1,28 @@
+{
+  "id": "par-control303",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "robust303.md",
+  "line": 19,
+  "topics": [
+    "Grin2d",
+    "Pvalb",
+    "Control"
+  ],
+  "related": [
+    "finding:par-tail303",
+    "finding:par-fixed301"
+  ],
+  "context": "WWOX · cycle 303 · public research",
+  "endpoint": "Stricter controls",
+  "finding": "On fixed target support the glutamatergic mean is close to the non-targeting reference.",
+  "limits": "Same-animal contrast remains control-sensitive.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.26",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "355c8825afdda558adf8d3b0dbb90a313a38ded4",
+  "portfolio": "RP-082"
+}

@@ -993,6 +993,39 @@
         }
       ],
       "finished": "2026-12-30T06:44:21Z"
+    },
+    "OBJ_303": {
+      "order": 303,
+      "started": "2026-12-30T06:48:22Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/repeat302.md",
+      "steps": [
+        {
+          "step": "How exceptional is the shared seven-label cortical estimate against all sex- and genotype-compatible seven-label subsets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/robust303.md"
+        },
+        {
+          "step": "Can a single low-coverage Wwox tag calibrate other paths, and does it overlap the coding change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/robust303.md"
+        },
+        {
+          "step": "Is the apparent glutamatergic Grin2d shift concentrated in a small set of detections, and what remains after a stricter control comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/robust303.md"
+        },
+        {
+          "step": "Which proposed combination or no-drug comparison should be tested first under the resulting uncertainty about PV recruitment, energy and release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/robust303.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.26.json"
+        }
+      ],
+      "finished": "2026-12-30T06:51:54Z"
     }
   },
   "HANDOFFS": [
@@ -1318,10 +1351,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "How exceptional is the shared seven-label cortical estimate against all sex- and genotype-compatible seven-label subsets? ",
+  "NEXT_ACTION": "Does cortex show concordant Nptn changes at both inclusion boundaries within each sex and technical block, independently of skipping? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:44:21Z",
-  "LAST_VERIFIED_BASE": "c24cfcb158411b79d103f557e96367932bb13ab5",
+  "UPDATED_UTC": "2026-12-30T06:51:54Z",
+  "LAST_VERIFIED_BASE": "73b13c3aebd0902e4d4b9fc9c4f702f36bd2a984",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1347,7 +1380,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/repeat302.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/robust303.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -2033,6 +2066,28 @@
       "par-scale302",
       "par-transfer302",
       "par-decision302"
+    ]
+  },
+  "WAVE_303_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/robust303.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/robust303.md#next-four",
+    "review": "2026-12-30.26",
+    "decision": "Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts. No rank changes.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:51:54Z",
+    "reviewed_pairs": [
+      "ganaxolone-tiagabine",
+      "eu1180453-creatine",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-sets303",
+      "par-sides303",
+      "par-codon303",
+      "par-sense303",
+      "par-tail303",
+      "par-control303",
+      "par-decision303"
     ]
   }
 }

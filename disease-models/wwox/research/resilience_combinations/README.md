@@ -1846,3 +1846,9 @@ Downgrade the exceptional SST contrast against safe guides. Retain the target-fi
 [Cycle 302 · Technical return, anatomical transfer and a receptor control](../protection_activation_recovery/repeat302.md) · [Paired review](2026-12-30.25.json)
 
 Do not infer a cortical receptor switch or a channel rescue target from fractions.
+
+### Cycle 303 · 2026-12-30 06:51:54 UTC
+
+[Cycle 303 · The animal labels that change the conclusion](../protection_activation_recovery/robust303.md) · [Paired review](2026-12-30.26.json)
+
+Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts.

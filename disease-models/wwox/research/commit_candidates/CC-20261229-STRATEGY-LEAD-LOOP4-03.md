@@ -117,3 +117,7 @@ Downgrade the exceptional SST contrast against safe guides. Retain the target-fi
 ### [Cycle 302 · Technical return, anatomical transfer and a receptor control](../protection_activation_recovery/repeat302.md)
 
 Do not infer a cortical receptor switch or a channel rescue target from fractions. Sparse tags are not gene counts, and guide assignment is not intervention efficacy.
+
+### [Cycle 303 · The animal labels that change the conclusion](../protection_activation_recovery/robust303.md)
+
+Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts. Multiple views of ten labels. No estimate of therapeutic response.

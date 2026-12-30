@@ -1,0 +1,29 @@
+{
+  "id": "par-sense303",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "robust303.md",
+  "line": 13,
+  "topics": [
+    "Nptn",
+    "Gabrg2",
+    "Inclusion"
+  ],
+  "related": [
+    "finding:par-sets303",
+    "finding:par-sides303",
+    "finding:par-codon303"
+  ],
+  "context": "WWOX · cycle 303 · public research",
+  "endpoint": "Trade-off",
+  "finding": "All compatible subsets show lower mean Nptn inclusion tags and higher skipping. Gabrg2 inclusion usually rises.",
+  "limits": "Tissue composition and sparse sampling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.26",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "355c8825afdda558adf8d3b0dbb90a313a38ded4",
+  "portfolio": "RP-082"
+}

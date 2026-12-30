@@ -7602,3 +7602,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Sparse tags are not gene counts, and guide assignment is not intervention efficacy.
 - [Cycle 302 · Technical return, anatomical transfer and a receptor control](protection_activation_recovery/repeat302.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-387 — Does the apparent cortical sign depend on which animals remain?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 303 · RP-082.
+- **Causal statement:** Matching the two regions may select a cortical subset with a systematically different effect.
+- **Falsifying experiment / counter:** Enumerate all eligible subsets and separately challenge the rare receptor observation on common cell support.
+- **Transfer limit to WWOX:** Multiple views of ten labels. No estimate of therapeutic response.
+- [Cycle 303 · The animal labels that change the conclusion](protection_activation_recovery/robust303.md) · RP-082
+- **Not medical advice.**

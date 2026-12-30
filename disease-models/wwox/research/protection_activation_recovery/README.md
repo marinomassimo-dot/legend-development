@@ -463,3 +463,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](refine301.md) · Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment.
 
 [Cycle 302 · Technical return, anatomical transfer and a receptor control](repeat302.md) · Do not infer a cortical receptor switch or a channel rescue target from fractions.
+
+[Cycle 303 · The animal labels that change the conclusion](robust303.md) · Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts.
