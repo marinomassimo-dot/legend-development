@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Profiles pair directly. The first-mate discrepancy survives preferential raw-count omission but not every Q20 sign check. Keep timing ahead of drug pairing. Verify delivery, map and task status at close.",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -51,7 +51,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_1": {
       "order": 1,
       "steps": [
@@ -587,7 +587,8 @@
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
         }
       ]
     }
@@ -737,5 +738,18 @@
     "readout": "78 recalculated tables plus 5 cached inputs. All 22 briefs and 42 question links verified. Final local integration pending.",
     "method": "Explore First 3.5 Experimental used across the run. Galeno v2.0 method perspective T10-G. No blinded adjudication claimed.",
     "contrary": "One selected label has the most global drift. The two pump signals lack a stable common direction. Return timing remains unmeasured in WWOX."
+  },
+  "WAVE_18_RESULT": {
+    "utc": "2026-12-30T22:32:15+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md",
+    "decision": "Ten repeat profiles matched. Removing both extreme labels still leaves an acquisition discrepancy. Keep timing as a discriminant.",
+    "gap": "No directly linked release, energy, receptor and response data in neuronal Wwox loss.",
+    "next": "Four unassigned questions in n17 and n18. No new run authorized.",
+    "release": "Local only"
+  },
+  "CLOSE": {
+    "at": "2026-12-30T22:32:15+00:00",
+    "scope": "Original four-hour window complete. Local integration only. 18 cycles, 22 briefs, 42 links and two provisional hypotheses. Replay of 78 tables and 5 cached inputs verified. No public release or ranking decision.",
+    "handoff": "disease-models/wwox/research/terminal_timing_20261230/README.md"
   }
 }
