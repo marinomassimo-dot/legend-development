@@ -1,0 +1,31 @@
+{
+  "id": "vesicle-history",
+  "source": "v7.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "ATP",
+    "AICAR"
+  ],
+  "related": [
+    "finding:vesicle-transmitter"
+  ],
+  "context": "Cortical paired excitatory recordings and separate optical measurements, contrasted with a hypothetical WWOX-terminal compensation.",
+  "endpoint": "First and subsequent responses across three trains",
+  "finding": "4/15 control pairs close to initial onset at the second train fell below 90% at third onset. Improved mitochondrial association under AICAR coexisted with deeper normalized depression across separate assays. Check residual reserve at preserved demand.",
+  "limits": "Exploratory thresholds. Different stimulation rates and units preclude linking ATP to output. Excitatory tissue transfer, no WWOX efficacy.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-33020662",
+    "pmid-26126824",
+    "pmid-31050701",
+    "pmid-24529383"
+  ],
+  "source_blob": "0dc0ba4fc1a0a3c1af4b3c65e9b29d78974423a5",
+  "line": 3,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

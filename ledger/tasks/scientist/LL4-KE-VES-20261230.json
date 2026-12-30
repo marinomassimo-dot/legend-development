@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Working prediction: an apparent energetic deficit may reflect extra cycling at matched GABA. Explore First 3.5 reverse route checks suppressed work and ATP-independent refractory states.",
+  "CURRENT_STATE": "Favor an energetic gate for retrieval only if intervention restores repeated release without decreasing recruitment. Consider a transmitter supply alternative.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -239,18 +239,48 @@
       "steps": [
         {
           "step": "Which energy expenditures can be bounded per fusion?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
         },
         {
           "step": "How can equally strong second responses conceal unequal reserve?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
         },
         {
           "step": "Which measurements jointly capture ATP and release?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
         },
         {
           "step": "Can a compound improve recovery at preserved demand?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Is inhibitory output disproportionately sensitive to metabolic load?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which fuel improves continued work?",
+          "status": "TODO"
+        },
+        {
+          "step": "What active counterexample excludes simple energy shortage?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which control discriminates endocytosis from loading and receiver response?",
           "status": "TODO"
         },
         {
@@ -319,6 +349,14 @@
     "decision": "P47T opposes a broad V0B reduction. Human silencing and cellular estimates depend on normalization. Glutamine has limited attribution.",
     "gap": "Six-run counts not all received. Distinguish exposure and physiology.",
     "next": "Energy cost per effective output, history and joint measurements.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T11:08:23+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md",
+    "decision": "Assess third-train onset and continued work separately. AICAR lacks equal-work recovery.",
+    "gap": "No paired ATP and inhibitory release at matched demand.",
+    "next": "Identify independent inhibitory function contrasts, recovery and delivery controls.",
     "release": "Local only"
   }
 }
