@@ -762,6 +762,39 @@
         }
       ],
       "finished": "2026-12-30T04:57:25Z"
+    },
+    "OBJ_296": {
+      "order": 296,
+      "started": "2026-12-30T04:59:47Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/history295.md",
+      "steps": [
+        {
+          "step": "Can we verify interval-dependent return within a PV connection after matching earlier responses, stimulus history and recording order?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interval296.md"
+        },
+        {
+          "step": "Does a longer pause restore the rest of the train or primarily the first returning response, and do incoming and outgoing pathways behave alike?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interval296.md"
+        },
+        {
+          "step": "Which public WWOX recording can distinguish these effects from failed recruitment or an altered receiver? Specify missing data if none qualify.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interval296.md"
+        },
+        {
+          "step": "Would better recovery with a longer gap prioritize voltage reset, energy supply or GABA availability? Which pair is worth retaining under those alternatives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interval296.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.19.json"
+        }
+      ],
+      "finished": "2026-12-30T05:44:52Z"
     }
   },
   "HANDOFFS": [
@@ -1044,13 +1077,23 @@
       "utc": "2026-12-30T04:29:35Z",
       "evidence": "Context-isolated reader disclosed familiarity with earlier WWOX discussions. No blind claim. Prioritize a verified interval contrast before a new partner. Differentiate paired inhibition from unpaired recruitment.",
       "last_update": "2026-12-30T04:30:36Z"
+    },
+    {
+      "id": "LL4-F05",
+      "reader": "Fresh reader 05",
+      "brief": "Independent remaining investment and overlooked experiments after interval and regional evidence.",
+      "method": "Packet only with initial priorities, protocol and hypotheses withheld.",
+      "state": "answered",
+      "utc": "2026-12-30T05:43:27Z",
+      "evidence": "Reported thematic familiarity. Test individual overlap of early and late gains before attributing sustained recovery to a connection. Ordinary depression is sufficient as an alternative. No blind adjudication.",
+      "last_update": "2026-12-30T05:44:13Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can we verify interval-dependent return within a PV connection after matching earlier responses, stimulus history and recording order? ",
+  "NEXT_ACTION": "How many of the same Pvalb output connections improve on the ninth and later impulses? Does this survive subtraction of the corresponding baseline fit? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T04:57:25Z",
-  "LAST_VERIFIED_BASE": "696b866ca942c2caec34c22d7dfcfcec9fb5e8ff",
+  "UPDATED_UTC": "2026-12-30T05:44:52Z",
+  "LAST_VERIFIED_BASE": "0c4cbf122efa0e9ed3971e1f99e3d8cb4c556589",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1076,7 +1119,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/history295.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/interval296.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1596,6 +1639,31 @@
       "par-repeat295",
       "par-unstable295",
       "par-decision295"
+    ]
+  },
+  "WAVE_296_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/interval296.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/interval296.md#next-four",
+    "review": "2026-12-30.19",
+    "decision": "Time has value as a comparator. Preserve the two branch-specific laboratory contrasts without inferring an energetic defect. No new exposure evidence or movement.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T05:44:52Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-use296",
+      "par-trap296",
+      "par-disease296",
+      "par-driver296",
+      "par-gaps296",
+      "par-pregap296",
+      "par-order296",
+      "par-match296",
+      "par-tail296",
+      "par-reverse296",
+      "par-test296"
     ]
   }
 }

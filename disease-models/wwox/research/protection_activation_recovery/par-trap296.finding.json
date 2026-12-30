@@ -1,0 +1,28 @@
+{
+  "id": "par-trap296",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "interval296.md",
+  "line": 9,
+  "topics": [
+    "Release",
+    "Inhibition",
+    "Reserve"
+  ],
+  "related": [
+    "finding:par-use296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "A misleading ratio",
+  "finding": "After cortical injury the ratio increased despite an 86 percent loss of absolute strength.",
+  "limits": "Rat injury under artificial chloride. Absolute strength and failure-adjusted potency both fell.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "pmid-22484482"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082",
+  "pmid": "22484482"
+}

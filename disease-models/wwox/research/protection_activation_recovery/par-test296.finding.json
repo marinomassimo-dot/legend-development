@@ -1,0 +1,29 @@
+{
+  "id": "par-test296",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 45,
+  "topics": [
+    "Pvalb",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-reverse296",
+    "finding:par-use296",
+    "finding:par-disease296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Decision",
+  "finding": "Physiological depression could account for pause sensitivity without a fuel deficit.",
+  "limits": "Absolute matched Wwox output and demand remain missing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

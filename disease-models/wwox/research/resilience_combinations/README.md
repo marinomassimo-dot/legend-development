@@ -1804,3 +1804,9 @@ Add relutrigine plus creatine on hold. Separate the pre-existing synaptic loss f
 [Cycle 295 · Can channel history or receptor composition change the sign?](../protection_activation_recovery/history295.md) · [Paired review](2026-12-30.18.json)
 
 Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lower fraction coexists with increased inclusion tags. Keep the pair held.
+
+### Cycle 296 · 2026-12-30 05:44:52 UTC
+
+[Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](../protection_activation_recovery/interval296.md) · [Paired review](2026-12-30.19.json)
+
+Time has value as a comparator. Preserve the two branch-specific laboratory contrasts without inferring an energetic defect.

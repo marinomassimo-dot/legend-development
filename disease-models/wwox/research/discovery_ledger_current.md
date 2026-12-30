@@ -7525,3 +7525,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Technical blocks share animals. Voltage and receptor data come from other models.
 - [Cycle 295 · Can channel history or receptor composition change the sign?](protection_activation_recovery/history295.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-380 — Does an interval effect identify the limiting stage of transmission?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 296 · RP-082.
+- **Causal statement:** Ordinary release depression can create a pause benefit even with intact energy.
+- **Falsifying experiment / counter:** Check clock order and preceding output. Require later fits and examine the reverse projection.
+- **Transfer limit to WWOX:** Reference circuit only. Fitted voltage components are not native inhibition or charge.
+- [Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](protection_activation_recovery/interval296.md) · RP-082
+- **Not medical advice.**
