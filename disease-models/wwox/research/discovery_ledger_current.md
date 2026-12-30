@@ -7826,3 +7826,27 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No matched axonal, calcium, transmitter and target responses in WWOX. Distinct perturbations and preparations.
 - [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](protection_activation_recovery/lags319.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-406 — A compensated second response could consume more fusions and reduce the next inhibitory reserve
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-VES-20261230. Conditional model from PMID 31050701 Fig. 3, 33020662 Fig. 7 and 36073542 Table 3. Distinct preparations. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/vesicle-cost.json`.
+- **Causal statement:** If less GABA is released per fusion, additional fusions could preserve the second output yet increase energy expenditure per delivered molecule, leaving less reserve for the next input. A receiver change can instead raise cost per effect with normal cost per molecule.
+- **Falsifying experiment / counter:** Drop the fusion-cost explanation if fusion demand and expenditure per delivered GABA remain comparable across histories with matched prior output, or if inhibitory failure precedes any loss of reserve. Reassess receiver and spike arrival.
+- **Transfer limit to WWOX:** The studies do not pair transmitter release, fusion, energetic expenditure and the next response. Ratios constructed across experiments cannot establish cost. No direct WWOX result.
+- [Conditional cost calculation](vesicle_recovery_20261230/v14.md)
+- [Repeated responses](vesicle_recovery_20261230/v7.md)
+- **Not medical advice.**
+
+### DL-MECH-407 — Delayed coat removal could limit vesicle acidification after membrane entry in WWOX loss
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-VES-20261230. Transfer from PMID 29652249 Fig. 4 and 29953872 Fig. 6. Wwox RNA comparisons in vesicle_recovery_20261230/v3.md. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/vesicle-uncoating.json`.
+- **Causal statement:** A membrane can return to the inhibitory terminal while its coat still restricts proton pump function. This could couple delayed reuse to low GABA per fusion. DL-MECH-196 asks the opposite question of impaired filling reducing the cycling pool.
+- **Falsifying experiment / counter:** Deprioritize if coat clearance follows normal timing after matching membrane entry and prior work, or if uncoated vesicles still show the same gradient defect at equal energy availability.
+- **Transfer limit to WWOX:** No direct paired measurement in WWOX-null terminals. No consistent combined loss of endophilins in the selected RNA panels. The relative contribution of coated intermediates can vary.
+- [Mechanistic contrast](vesicle_recovery_20261230/v3.md)
+- [Pump and membrane counterexample](vesicle_recovery_20261230/v12.md)
+- **Not medical advice.**
