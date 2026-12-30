@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Audit shared labels and cell denominators.",
+  "CURRENT_STATE": "Check rebound, direct timing, omission bounds and recovery.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -351,6 +351,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
         }
       ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Check F4-labelled other regions using verified archives.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Test molecular versus distinct cell counts.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Reconcile read identifiers and spanning controls.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Check co-coverage of Gabrg2 and Snap25 or alternative estimators.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -434,6 +464,14 @@
     "decision": "Retire the common adult pump decrease. Two technical acquisitions reverse both signs.",
     "gap": "One mixed RNA label. The strongest non-pump markers were exploratory.",
     "next": "Audit shared labels and cell denominators.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-30T21:36:09+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md",
+    "decision": "F4 RNA tags mixed across all four regions. One normal barcode dominates.",
+    "gap": "Last cortical run pending. No DNA assignment or unique mixture solution.",
+    "next": "Check rebound, direct timing, omission bounds and recovery.",
     "release": "Local only"
   }
 }
