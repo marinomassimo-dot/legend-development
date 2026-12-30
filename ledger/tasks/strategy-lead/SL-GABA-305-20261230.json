@@ -1,0 +1,143 @@
+{
+  "TASK_ID": "SL-GABA-305-20261230",
+  "OWNER": "strategy-lead",
+  "SCOPE": "One public disease-level comparison of Np65, GABA-A, KCC2 and inhibitory recruitment. No clinical advice or individual information.",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "PRIORITY": "Operator",
+  "OBJECTIVE": "Connect Np65, GABA-A, chloride transport and the WWOX inhibitory circuit result. Decide what would justify AUT00206 and OV350 together.",
+  "START_UTC": "2026-12-30T09:42:50Z",
+  "BASE": "c18b632fb",
+  "LAST_VERIFIED_BASE": "a91774258ea1983e6a15e6da9e3a3a68a8092fa5",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/protection_activation_recovery/last304.md"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery/convergence305.md",
+  "INTERNAL_EDGES": [
+    "Condition claims on measured engagement in the correct cell. Keep repeated use of one cohort visible."
+  ],
+  "ACCEPTANCE_CRITERIA": "Four linked decisions, reproducible public data tables, graph and registers, paired timestamped assessments, handoff and validation.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent public counterchecks from the three requested specialists.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Examine primary results",
+    "Challenge transfer across models",
+    "Update evidence and paired decisions",
+    "Validate derived outputs and report"
+  ],
+  "CURRENT_STATE": "COMPLETED",
+  "NEXT_ACTION": "Does Np65 restoration alone restore KCC2 surface retention after drive, independent of calcium clearance and receptor number? ",
+  "UPDATED_UTC": "2026-12-30T10:05:03Z",
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "CLOSED",
+    "OBJ_305": {
+      "order": 305,
+      "started": "2026-12-30T09:42:50Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/design305.md",
+      "steps": [
+        {
+          "step": "Check candidate isoform and receptor evidence against WWOX chloride conditions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/convergence305.md"
+        },
+        {
+          "step": "Distinguish afferent drive from the intrinsic and terminal endpoints of Kv3 potentiation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/convergence305.md"
+        },
+        {
+          "step": "Challenge long transporter RNA with matched nuclear and cross-model evidence.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/convergence305.md"
+        },
+        {
+          "step": "Compare timing and chloride transfer, functional gain and simultaneous exposure.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/convergence305.md"
+        },
+        {
+          "step": "Reconcile registries, graph, ranking and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.28.json"
+        }
+      ],
+      "finished": "2026-12-30T10:05:03Z"
+    }
+  },
+  "HANDOFFS": [
+    {
+      "id": "SL305-KE-3012",
+      "reader": "Kepler",
+      "brief": "Challenge receptor and chloride dependence.",
+      "method": "Persistent specialist, independent public check. No blinding claim.",
+      "state": "returned",
+      "evidence": "Increased drive may expose a previously hidden chloride burden. Lead checked the inhibitor label and separated potassium."
+    },
+    {
+      "id": "SL305-LA-3012",
+      "reader": "Lavoisier",
+      "brief": "Challenge direct transfer of firing and conductance.",
+      "method": "Persistent specialist, independent public check. No blinding claim.",
+      "state": "returned",
+      "evidence": "Separate afferent and direct recruitment. Kv3-dependent firing and synaptic rescue require separate evidence."
+    },
+    {
+      "id": "SL305-GA-3012",
+      "reader": "Galeno",
+      "brief": "Check identity, route and pediatric delivery independently.",
+      "method": "Persistent specialist, independent public check. No blinding claim.",
+      "state": "returned",
+      "evidence": "No joint exposure evidence. Retain the distinct oral molecule separately without transferring efficacy."
+    }
+  ],
+  "WAVE_305_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/convergence305.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/convergence305.md#next-four",
+    "review": "2026-12-30.28",
+    "decision": "Prioritize the conditional AUT00206 by OV350 experiment. Hold the pair and the separate OV4071 alternative. Five adjacent comparisons stay on hold. Two distinct pairs added on hold. No active rank shift or established pediatric joint exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T10:05:03Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "aut00206-ov4071",
+      "aut00206-pyruvate",
+      "aut00206-creatine",
+      "aut00206-pyruvate-creatine",
+      "ov350-creatine",
+      "ganaxolone-tiagabine"
+    ],
+    "graph": [
+      "par-bay305",
+      "par-receiver305",
+      "par-marker305",
+      "par-np305",
+      "par-feedback305",
+      "par-clock305",
+      "par-site305",
+      "par-bulk305",
+      "par-path305",
+      "par-exc305",
+      "par-joint305",
+      "par-cross305",
+      "par-drive305",
+      "par-ov305",
+      "par-timing305",
+      "par-reserve305",
+      "par-fact305",
+      "par-rule305",
+      "par-pk305"
+    ]
+  },
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/convergence305.md#next-four",
+  "RELEASE_STATUS": "Scientific outputs completed locally. Exact landed ref and verification recorded separately at delivery.",
+  "SELF_EVALUATION": "Explore First 3.5 preserved a simpler recruitment rival and suggested an acute loading versus delayed retention comparison. Galeno 2.0 separated delivery. Shared literature and one pooled mouse preparation limit independent corroboration. No timed Loop 4 or HFL20 window."
+}

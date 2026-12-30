@@ -7660,3 +7660,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - - [Evidence, decision and reproducible contrasts](drug_repurposing/inhibition_return/README.md)
 - - Related portfolio entries RP-077 and RP-082.
 - **Not medical advice.**
+
+### DL-MECH-391 — Does restoring interneuron firing reveal a hidden chloride limit or remove it?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 305 · RP-082.
+- **Causal statement:** Reduced GABA-A use could hide a chloride load and secondarily destabilize surface KCC2. More firing might expose the former promptly and alter the latter later.
+- **Falsifying experiment / counter:** Match chloride displacement independently of receptor use. If receptor restoration alone normalizes clearance and inhibition, deprioritize the additional activator.
+- **Transfer limit to WWOX:** Transfer across separate mouse models. No evidence that Baylor used AUT00206 or that either combination benefits WOREE.
+- [Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](protection_activation_recovery/convergence305.md) · RP-082
+- **Not medical advice.**

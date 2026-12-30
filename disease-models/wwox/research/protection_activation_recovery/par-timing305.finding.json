@@ -1,0 +1,30 @@
+{
+  "id": "par-timing305",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 58,
+  "topics": [
+    "KCC2",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-drive305",
+    "finding:par-ov305",
+    "finding:par-site305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Interaction precedent",
+  "finding": "Principal-cell KCC2 overexpression prevented worsening from delayed PV activation. Duration was 99.4% of paired control.",
+  "limits": "Acute seizure model. Preventing harm does not establish additional seizure shortening or drug synergy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-30874549"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "30874549"
+}

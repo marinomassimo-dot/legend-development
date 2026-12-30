@@ -1,0 +1,33 @@
+{
+  "id": "par-pk305",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 79,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "OV4071",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-rule305",
+    "finding:par-ov305",
+    "finding:par-drive305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Exposure",
+  "finding": "Keep the oral KCC2 comparator distinct from IV OV350. Neither paired exposure nor transfer of efficacy is established.",
+  "limits": "Separate adult PK and sponsor reports. No pediatric joint exposure or safety evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-36094619",
+    "ovid-ov350-20251218",
+    "ovid-q3-2026"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "36094619"
+}

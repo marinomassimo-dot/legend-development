@@ -1860,3 +1860,9 @@ Prefer the direction of Nptn for validation, not a directional receptor interven
 Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.
 
 [Kepler parallel review, 2026-12-30T06:59:56Z](../evoked_recovery_20261229/README.md#closing-comparison) · [Both research orders](../evoked_recovery_20261229/parallel_orders.tsv) · 84 comparisons on working revision `82f2459e0`. No additional movement. This preserves the numbered cycle sequence.
+
+### Cycle 305 · 2026-12-30 10:05:03 UTC
+
+[Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](../protection_activation_recovery/convergence305.md) · [Paired review](2026-12-30.28.json)
+
+Prioritize the conditional AUT00206 by OV350 experiment. Hold the pair and the separate OV4071 alternative. Five adjacent comparisons stay on hold.
