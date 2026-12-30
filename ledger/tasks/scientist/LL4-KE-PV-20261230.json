@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Check rebound, direct timing, omission bounds and recovery.",
+  "CURRENT_STATE": "F4 verification, receptor and transmitter functional counterchecks, choice",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -381,6 +381,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
         }
       ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Test the scale of the published rebound in Wwox deletion.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "Do controlled timing data predict a discharge or loss of the next response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "Re-express the event bound as a minimum fraction of changed detections.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "What measurement separates delayed inhibition from synchronized offset?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -472,6 +502,14 @@
     "decision": "F4 RNA tags mixed across all four regions. One normal barcode dominates.",
     "gap": "Last cortical run pending. No DNA assignment or unique mixture solution.",
     "next": "Check rebound, direct timing, omission bounds and recovery.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-30T21:38:07+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md",
+    "decision": "Separate unwanted offset discharge from a missed required response",
+    "gap": "Unknown event weighting, native chloride and control of work",
+    "next": "F4 verification, receptor and transmitter functional counterchecks, choice",
     "release": "Local only"
   }
 }
