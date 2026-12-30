@@ -1,0 +1,29 @@
+{
+  "id": "par-enzyme358",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "turnover358.md",
+  "line": 13,
+  "topics": [
+    "MPST",
+    "NAC",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-routing357",
+    "finding:par-disposal358"
+  ],
+  "context": "WWOX · cycle 358 · public research",
+  "endpoint": "Interference",
+  "finding": "Pyruvate inhibition of MPST in a biochemical assay gives a rival explanation for a sulfur reporter change.",
+  "limits": "Effective neuronal concentrations and combination benefit unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.81",
+  "evidence_sets": [
+    "pmid-8806051"
+  ],
+  "show_limits": true,
+  "source_blob": "25a51af20ecbdae9b8bc0d6401996381d5e56738",
+  "portfolio": "RP-082",
+  "pmid": "8806051"
+}

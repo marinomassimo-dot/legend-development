@@ -8311,3 +8311,69 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No verified paired WWOX exposure or functional comparison.
 - [Cycle 356 · One precursor, separable sulfur pools](protection_activation_recovery/branch356.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-449 — Can a transient sulfide signal change firing independently of resting voltage?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 357 · RP-082.
+- **Causal statement:** A delayed rectifier could change sustained output with limited impact at rest.
+- **Falsifying experiment / counter:** Check matched starting voltage, pulse strength and native channel dependence separately.
+- **Transfer limit to WWOX:** Different species, cell classes and exposures.
+- [Cycle 357 · The direction changes with the current being measured](protection_activation_recovery/switch357.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-450 — Could lower disposal mask reduced synthesis of sulfide?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 358 · RP-082.
+- **Causal statement:** Lower production and disposal may leave a resting pool unchanged while slowing its turnover.
+- **Falsifying experiment / counter:** Compare clearance after matched input and test residual effects under the same oxygen conditions.
+- **Transfer limit to WWOX:** Transcript levels set neither flux nor function.
+- [Cycle 358 · Supply and disposal can move together](protection_activation_recovery/turnover358.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-451 — Could high membrane antioxidant availability coexist with slow mitochondrial electron acceptance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 359 · RP-082.
+- **Causal statement:** Protection and sulfide disposal could dissociate under load.
+- **Falsifying experiment / counter:** Test oxidized acceptor regeneration and sulfide disappearance separately from membrane injury and late function.
+- **Transfer limit to WWOX:** No demonstrated deficiency or paired efficacy in WWOX.
+- [Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](protection_activation_recovery/acceptor359.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-452 — Does the same interneuron couple sulfur handling to Kv7.5?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 360 · RP-082.
+- **Causal statement:** Local sulfur disposal and excitability could change together within one class.
+- **Falsifying experiment / counter:** Require cell-level information after depth and source matching and a response under comparable activation.
+- **Transfer limit to WWOX:** Very few variable matched blocks. No neuronal pharmacological rescue measured.
+- [Cycle 360 · Two marginal changes do not identify a shared response](protection_activation_recovery/parallel360.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-453 — Could improving one phase of the response obscure impairment in another?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 361 · RP-082.
+- **Causal statement:** Early and late response can separate at equal current.
+- **Falsifying experiment / counter:** Assess both unconditionally and test the increment after observing the initial response.
+- **Transfer limit to WWOX:** No rescue or sustained recovery identified.
+- [Cycle 361 · Compare neurons at the same input](protection_activation_recovery/common361.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-454 — Does an initial electrical state hide a channel contribution to later inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 362 · RP-082.
+- **Causal statement:** A small apparent marker increment may disappear after adjusting for a downstream mediator.
+- **Falsifying experiment / counter:** Compare nested predictions before and after passive and early response adjustment. Preserve failures.
+- **Transfer limit to WWOX:** No treatment in the prediction cohort. No rat cluster identifiers in the supporting workbook.
+- [Cycle 362 · How much do markers add at the same input?](protection_activation_recovery/select362.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,29 @@
+{
+  "id": "par-increment362",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select362.md",
+  "line": 7,
+  "topics": [
+    "MPST",
+    "GSH",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-family362",
+    "finding:par-disposal358"
+  ],
+  "context": "WWOX · cycle 362 · public research",
+  "endpoint": "Redox increment",
+  "finding": "Sulfur and GSH panels do not reliably improve prediction beyond a comparator chosen inside training.",
+  "limits": "Healthy preparation without oxidative challenge.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.85",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "e60d059a0327cecd2d331e4d0d82a85be7091bbd",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

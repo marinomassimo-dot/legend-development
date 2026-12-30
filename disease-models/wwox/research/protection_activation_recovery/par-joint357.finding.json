@@ -1,0 +1,30 @@
+{
+  "id": "par-joint357",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "switch357.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "GRM2",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-partner353",
+    "finding:par-late357"
+  ],
+  "context": "WWOX · cycle 357 · public research",
+  "endpoint": "Joint evidence",
+  "finding": "In absence-prone rats improved behaviour can coexist with higher spike-wave burden. No matched partner exposure.",
+  "limits": "Rat single agent. Seizure types and mechanisms differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.80",
+  "evidence_sets": [
+    "pmid-35167014",
+    "pmid-31145451"
+  ],
+  "show_limits": true,
+  "source_blob": "adb85df1f161abeb45c564c4361b155f37b5632e",
+  "portfolio": "RP-082",
+  "pmid": "35167014"
+}

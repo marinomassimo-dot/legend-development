@@ -2172,3 +2172,39 @@ Separate vascular responses and neuronal effects before assigning a channel.
 [Cycle 356 · One precursor, separable sulfur pools](../protection_activation_recovery/branch356.md) · [Paired review](2026-12-30.79.json)
 
 Separate reactive sulfur turnover from glutathione synthesis and functional recruitment.
+
+### Cycle 357 · 2026-12-30 23:03:10 UTC
+
+[Cycle 357 · The direction changes with the current being measured](../protection_activation_recovery/switch357.md) · [Paired review](2026-12-30.80.json)
+
+Separate strong-input Kv2.1 recruitment from resting KATP and M-current effects.
+
+### Cycle 358 · 2026-12-30 23:12:21 UTC
+
+[Cycle 358 · Supply and disposal can move together](../protection_activation_recovery/turnover358.md) · [Paired review](2026-12-30.81.json)
+
+Resolve sulfide turnover before inferring the sign of a precursor effect.
+
+### Cycle 359 · 2026-12-30 23:15:27 UTC
+
+[Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](../protection_activation_recovery/acceptor359.md) · [Paired review](2026-12-30.82.json)
+
+Preserve oxidized acceptor turnover as a rival explanation for a CoQ effect.
+
+### Cycle 360 · 2026-12-30 23:19:12 UTC
+
+[Cycle 360 · Two marginal changes do not identify a shared response](../protection_activation_recovery/parallel360.md) · [Paired review](2026-12-30.83.json)
+
+Do not count matching class means as cellular coupling. Check tissue-to-culture transfer of quinones.
+
+### Cycle 361 · 2026-12-30 23:21:26 UTC
+
+[Cycle 361 · Compare neurons at the same input](../protection_activation_recovery/common361.md) · [Paired review](2026-12-30.84.json)
+
+Count both missed early responses and failures to sustain firing at a fixed input.
+
+### Cycle 362 · 2026-12-30 23:43:56 UTC
+
+[Cycle 362 · How much do markers add at the same input?](../protection_activation_recovery/select362.md) · [Paired review](2026-12-30.85.json)
+
+Predict recruitment and output separately and preserve input-specific explanations for an NAC effect.

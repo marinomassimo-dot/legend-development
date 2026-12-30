@@ -1,0 +1,28 @@
+{
+  "id": "par-search360",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "parallel360.md",
+  "line": 5,
+  "topics": [
+    "MPST",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:par-zero359",
+    "finding:par-specific359"
+  ],
+  "context": "WWOX · cycle 360 · public research",
+  "endpoint": "Search check",
+  "finding": "A cortical excitatory Mpst increase withstands single litter omissions but looks less specific against the measured panel.",
+  "limits": "Conditional labels are a sensitivity model. Eight litters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.83",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "2763bebd202ab91b90afe16cd91343d5762b9baa",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

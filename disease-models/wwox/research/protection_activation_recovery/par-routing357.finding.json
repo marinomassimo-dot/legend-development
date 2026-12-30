@@ -1,0 +1,31 @@
+{
+  "id": "par-routing357",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "switch357.md",
+  "line": 5,
+  "topics": [
+    "NAC",
+    "MPST",
+    "SQOR",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-route356",
+    "finding:par-opposite356"
+  ],
+  "context": "WWOX · cycle 357 · public research",
+  "endpoint": "Sulfur routing",
+  "finding": "Pyruvate and MPST loss attenuated a mitochondrial reporter response to NAC. MPST loss did not abolish sulfide generation.",
+  "limits": "Non-neural system. Distinct from GSH and function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.80",
+  "evidence_sets": [
+    "pmid-29429900",
+    "pmid-28830914"
+  ],
+  "show_limits": true,
+  "source_blob": "adb85df1f161abeb45c564c4361b155f37b5632e",
+  "portfolio": "RP-082",
+  "pmid": "29429900"
+}

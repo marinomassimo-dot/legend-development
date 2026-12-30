@@ -1,0 +1,29 @@
+{
+  "id": "par-specific359",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "acceptor359.md",
+  "line": 7,
+  "topics": [
+    "SQOR",
+    "MPST",
+    "TST"
+  ],
+  "related": [
+    "finding:par-profile359"
+  ],
+  "context": "WWOX · cycle 359 · public research",
+  "endpoint": "Specificity",
+  "finding": "MPST relative to SQOR is higher in pooled Syn1 cortex but lower in human organoids.",
+  "limits": "The cortical sign changes between marker subsets.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.82",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "4a7dab05949abc19fa372779bda3dc5c4debcaa5",
+  "portfolio": "RP-082"
+}

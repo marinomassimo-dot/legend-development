@@ -583,3 +583,15 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 355 · A rapid signal in the wrong compartment](sulfur355.md) · Separate vascular responses and neuronal effects before assigning a channel.
 
 [Cycle 356 · One precursor, separable sulfur pools](branch356.md) · Separate reactive sulfur turnover from glutathione synthesis and functional recruitment.
+
+[Cycle 357 · The direction changes with the current being measured](switch357.md) · Separate strong-input Kv2.1 recruitment from resting KATP and M-current effects.
+
+[Cycle 358 · Supply and disposal can move together](turnover358.md) · Resolve sulfide turnover before inferring the sign of a precursor effect.
+
+[Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](acceptor359.md) · Preserve oxidized acceptor turnover as a rival explanation for a CoQ effect.
+
+[Cycle 360 · Two marginal changes do not identify a shared response](parallel360.md) · Do not count matching class means as cellular coupling. Check tissue-to-culture transfer of quinones.
+
+[Cycle 361 · Compare neurons at the same input](common361.md) · Count both missed early responses and failures to sustain firing at a fixed input.
+
+[Cycle 362 · How much do markers add at the same input?](select362.md) · Predict recruitment and output separately and preserve input-specific explanations for an NAC effect.

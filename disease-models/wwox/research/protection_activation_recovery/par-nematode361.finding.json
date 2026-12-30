@@ -1,0 +1,28 @@
+{
+  "id": "par-nematode361",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "common361.md",
+  "line": 9,
+  "topics": [
+    "SQOR",
+    "CoQ",
+    "Rhodoquinone"
+  ],
+  "related": [
+    "finding:par-carriers360"
+  ],
+  "context": "WWOX · cycle 361 · public research",
+  "endpoint": "Carrier challenge",
+  "finding": "Worm survival under sulfide exposure depends on a carrier also detected in mammalian brain.",
+  "limits": "No transfer to a specific neuronal pathway or drug.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.84",
+  "evidence_sets": [
+    "pmid-39178951"
+  ],
+  "show_limits": true,
+  "source_blob": "8f6043eb93584bb29a838b51d426bc9212d8e809",
+  "portfolio": "RP-082",
+  "pmid": "39178951"
+}

@@ -1,0 +1,27 @@
+# CC-20261230-STRATEGY-LEAD-LOOP4-03 · Sulfur handling, recruitment and functional recovery
+
+**Actor** Strategy Lead · **target_wm_version** next after WM_v8.4 subject to batch inventory · **Change class** MINOR, evidence boundaries only. Pending independent review. Public RP-082 follow-up. Research only.
+
+### [Cycle 357 · The direction changes with the current being measured](../protection_activation_recovery/switch357.md)
+
+Separate strong-input Kv2.1 recruitment from resting KATP and M-current effects. Different species, cell classes and exposures.
+
+### [Cycle 358 · Supply and disposal can move together](../protection_activation_recovery/turnover358.md)
+
+Resolve sulfide turnover before inferring the sign of a precursor effect. Transcript levels set neither flux nor function.
+
+### [Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](../protection_activation_recovery/acceptor359.md)
+
+Preserve oxidized acceptor turnover as a rival explanation for a CoQ effect. No demonstrated deficiency or paired efficacy in WWOX.
+
+### [Cycle 360 · Two marginal changes do not identify a shared response](../protection_activation_recovery/parallel360.md)
+
+Do not count matching class means as cellular coupling. Check tissue-to-culture transfer of quinones. Very few variable matched blocks. No neuronal pharmacological rescue measured.
+
+### [Cycle 361 · Compare neurons at the same input](../protection_activation_recovery/common361.md)
+
+Count both missed early responses and failures to sustain firing at a fixed input. No rescue or sustained recovery identified.
+
+### [Cycle 362 · How much do markers add at the same input?](../protection_activation_recovery/select362.md)
+
+Predict recruitment and output separately and preserve input-specific explanations for an NAC effect. No treatment in the prediction cohort. No rat cluster identifiers in the supporting workbook.

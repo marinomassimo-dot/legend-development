@@ -1,0 +1,5 @@
+# Cycle 360 · Matched cell-class challenge
+
+Initial interpretation of [359](acceptor359.md). Anatomical mix and counts per nucleus are plausible explanations for the apparent difference between bulk MPST and the excitatory mosaic. If source, depth and subclass sufficiently account for it, permuting labels within these blocks should often yield a contrast as large. Ask about Mpst relative to mitochondrial abundance markers as well as total counts. Check the original two reference arms separately, with the same tagged cells. Use eight-litter sensitivity where supported. Match the entire measured panel as a search check.
+
+Second reading. A coordinated increase of Ethe1 and Kcnq5 could reflect compensation within a cell, or distinct cells preserving the class average. Look for actual detection overlap, including the number of blocks with any possible exchange. An uninformative conditional test does not imply decoupling. Check neuronal evidence for acceptor recycling when oxygen is available, then specify the functional outcome that could invalidate a putative partner. No channel mechanism inferred from RNA alone.

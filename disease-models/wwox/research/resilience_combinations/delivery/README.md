@@ -4,6 +4,42 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 362 · 2026-12-30 23:43:56 UTC
+
+[Paired delivery review](2026-12-30.85.json) · [Evidence and decision](../../protection_activation_recovery/select362.md)
+
+An evoked human signal cannot resolve effective exposure to both components.
+
+### Cycle 361 · 2026-12-30 23:21:26 UTC
+
+[Paired delivery review](2026-12-30.84.json) · [Evidence and decision](../../protection_activation_recovery/common361.md)
+
+No route from isolated channel sensitivity to a feasible paired exposure.
+
+### Cycle 360 · 2026-12-30 23:19:12 UTC
+
+[Paired delivery review](2026-12-30.83.json) · [Evidence and decision](../../protection_activation_recovery/parallel360.md)
+
+Brain quinone measurements do not resolve oral delivery.
+
+### Cycle 359 · 2026-12-30 23:15:27 UTC
+
+[Paired delivery review](2026-12-30.82.json) · [Evidence and decision](../../protection_activation_recovery/acceptor359.md)
+
+Maintain the delivery assessment. The formulation, neuronal pool and redox turnover remain unresolved.
+
+### Cycle 358 · 2026-12-30 23:12:21 UTC
+
+[Paired delivery review](2026-12-30.81.json) · [Evidence and decision](../../protection_activation_recovery/turnover358.md)
+
+An enzyme assay does not establish a neuronal exposure margin.
+
+### Cycle 357 · 2026-12-30 23:03:10 UTC
+
+[Paired delivery review](2026-12-30.80.json) · [Evidence and decision](../../protection_activation_recovery/switch357.md)
+
+No transfer from a sulfide salt to precursor availability.
+
 ### Cycle 356 · 2026-12-30 22:47:09 UTC
 
 [Paired delivery review](2026-12-30.79.json) · [Evidence and decision](../../protection_activation_recovery/branch356.md)

@@ -1,0 +1,32 @@
+{
+  "id": "par-joint360",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "parallel360.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "CoQ",
+    "KATP",
+    "Kv7"
+  ],
+  "related": [
+    "finding:par-carriers360",
+    "finding:par-overlap360",
+    "finding:par-balance357"
+  ],
+  "context": "WWOX · cycle 360 · public research",
+  "endpoint": "Decision test",
+  "finding": "Compare sulfide clearance and membrane injury separately at equal neuronal output.",
+  "limits": "A reduction in activity can mimic metabolic protection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.83",
+  "evidence_sets": [
+    "pmid-34855504",
+    "pmid-39909039"
+  ],
+  "show_limits": true,
+  "source_blob": "2763bebd202ab91b90afe16cd91343d5762b9baa",
+  "portfolio": "RP-082",
+  "pmid": "34855504"
+}
