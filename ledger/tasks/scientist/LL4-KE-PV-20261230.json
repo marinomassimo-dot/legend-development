@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Test paired global concordance, change across other genes, local component rates, and decision after independent replay.",
+  "CURRENT_STATE": "Could the extreme within-label observations reflect wholesale label mismatch or broad acquisition changes? Compare without the processed reference and then behind the splice share, before consolidation.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -559,6 +559,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "steps": [
+        {
+          "step": "Does each R1 profile identify the other acquisition of its label without the author matrix?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do the largest Atp2b2 deviations coincide with unusually broad changes across genes?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does less informative depth alone explain the Atp2b2 discrepancy or do competing joins move differently?",
+          "status": "TODO"
+        },
+        {
+          "step": "Do independent recalculation, Atlas and the handoff preserve the revised interpretation?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
