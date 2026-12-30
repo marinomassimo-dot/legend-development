@@ -2,6 +2,7 @@
 """Exercise task closure on real Git repositories, including interrupted and unsafe cases."""
 from __future__ import annotations
 
+import json
 import subprocess
 import tempfile
 import unittest
@@ -56,6 +57,29 @@ class TaskClosure(unittest.TestCase):
         result = run_cli(self.wt, "--dry-run")
         self.assertIn("Review DL-MECH-32", result.stderr)
         self.assertIn("Alpha", (self.repo / path).read_text())
+
+    def test_completed_task_with_open_queue_warns_once_without_blocking_or_editing(self):
+        path = "ledger/tasks/demo/run.json"
+        (self.wt / path).parent.mkdir(parents=True)
+        task = dict(CURRENT_STATE="COMPLETE", MANDATE_STATE="COMPLETE",
+                    AUTHORISED_QUEUE={}, AUTHORISED_QUEUE_B={"MANDATE_STATE": "PAUSED"})
+        commit(self.wt, path, json.dumps(task))
+        for args in (["--dry-run"], []):
+            result = run_cli(self.wt, *args)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(result.stderr.count("COMPLETE with an open queue"), 1)
+            self.assertIn("mandate_continuity.py status --record " + path, result.stderr)
+        self.assertEqual(json.loads((self.repo / path).read_text()), task)
+
+    def test_released_queues_and_ongoing_tasks_are_quiet(self):
+        (self.wt / "ledger/tasks/demo").mkdir(parents=True)
+        for state in ("COMPLETE", "PAUSED", "CANCELLED", "OPEN"):
+            task = dict(CURRENT_STATE="ACTIVE" if state == "OPEN" else "COMPLETE",
+                        AUTHORISED_QUEUE={"MANDATE_STATE": state})
+            commit(self.wt, f"ledger/tasks/demo/{state}.json", json.dumps(task))
+        result = run_cli(self.wt, "--dry-run")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("mandate_continuity.py", result.stderr)
 
     def test_optional_removal(self):
         tc.close_task(self.wt, remove_worktree=True)
