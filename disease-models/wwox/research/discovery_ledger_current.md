@@ -8081,3 +8081,29 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No observed joint compound effect, WWOX target engagement or clinical inference.
 - [Cycle 340 · Similar late currents can hide different receptor problems](protection_activation_recovery/tail340.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-429 — A chloride intervention could offset a cost of increased inhibitory recruitment without restoring net function
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-NPTN-20261230. Reanalysis of PMID 30874549 Figs. 4–5 and S7, transfer assumptions challenged with PMID 28450542 and PMID 32769979. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/receiver-gain.json`.
+- **Causal statement:** Increasing spike arrivals could improve early inhibition while imposing a later ionic burden. KCC2 potentiation could merely cancel this added burden. Improved native inhibition over both components and the unperturbed comparator requires effective release and sufficient transport reserve at the actual potassium gradient.
+- **Falsifying experiment / counter:** Reject a cost-only explanation if the joint condition improves both exclusion of unwanted spikes and correct next responses above both singles and the unperturbed state at matched workload. Drop the transporter explanation if an ionic deficit is absent or persists despite a functional gain.
+- **Transfer limit to WWOX:** Mouse seizure-conditioned stimulation and transporter expression are distinct from AUT00206 and OV350. Neither the WWOX ionic premise nor the pair has been verified.
+- [Estimator and timing](inhibitory_charge_20261230/n6.md)
+- [Timing constraint](inhibitory_charge_20261230/n7.md)
+- [All margins](inhibitory_charge_20261230/n14.md)
+- **Not medical advice.**
+
+### DL-MECH-430 — A terminal calcium buffer and a pump could redistribute the same inhibitory input differently
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-NPTN-20261230. Mouse GSE158681/2, PMID 19025983 Figs. 5–8, functional counterexample PMID 15634771 Fig. 6, opposing evidence PMID 17170045. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/receiver-tail-check.json`.
+- **Causal statement:** In a subset of Wwox-deficient terminals, a joint shift in parvalbumin buffering and a PMCA2a-compatible carrier could favor facilitation within a burst but change delayed inhibition independently of the early calcium half-time. A developmental change in cell state could mimic the RNA pattern.
+- **Falsifying experiment / counter:** Drop terminal redistribution if terminal calcium and early and delayed delivery per verified arriving spike remain intact at comparable workload and the response defect persists during matched direct input to the recipient. Discard PMCA2a attribution if the local form and pump function are preserved.
+- **Transfer limit to WWOX:** Bulk RNA includes a decay-annotated model. The inhibitory marker-relative decrease does not extend to global loss. Adult rat staining and mouse cerebellar buffer perturbation cannot establish terminal protein or function in WWOX.
+- [Transcript identification](inhibitory_charge_20261230/n9.md)
+- [Reference check](inhibitory_charge_20261230/n10.md)
+- [Buffer alternative](inhibitory_charge_20261230/n11.md)
+- **Not medical advice.**
