@@ -1,0 +1,27 @@
+{
+  "id": "par-library295",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history295.md",
+  "line": 21,
+  "topics": [
+    "P47T",
+    "Cerebellum",
+    "Sampling"
+  ],
+  "related": [
+    "finding:par-markers295"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Sample design",
+  "finding": "Marker counts support using the sample title sex strata despite a different general protocol description.",
+  "limits": "One mutant male in cerebellum. Four correlated marker checks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082"
+}

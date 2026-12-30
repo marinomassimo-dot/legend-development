@@ -1,0 +1,29 @@
+{
+  "id": "par-repeat295",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history295.md",
+  "line": 25,
+  "topics": [
+    "Gabrg2",
+    "P47T",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-overlap295",
+    "finding:par-markers295",
+    "finding:par-gaba294"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "What repeats",
+  "finding": "Cerebellar Gabrg2 inclusion fraction falls in both technical blocks but both inclusion and skipping tags increase.",
+  "limits": "Same seven biological samples. Three of 18 labelings match or exceed the magnitude.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082"
+}

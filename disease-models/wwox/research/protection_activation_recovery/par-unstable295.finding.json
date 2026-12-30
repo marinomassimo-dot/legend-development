@@ -1,0 +1,29 @@
+{
+  "id": "par-unstable295",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history295.md",
+  "line": 27,
+  "topics": [
+    "Fgf14",
+    "Scn8a",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-overlap295",
+    "finding:par-mix295",
+    "finding:par-four294"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "What fails",
+  "finding": "Scn8a direction changes between runs and relative to separate flanks. One of 98 Fgf14 hits supports the shorter protein path.",
+  "limits": "Sparse observations. No functional direction inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082"
+}

@@ -729,6 +729,39 @@
         }
       ],
       "finished": "2026-12-30T04:24:24Z"
+    },
+    "OBJ_295": {
+      "order": 295,
+      "started": "2026-12-30T04:25:17Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/cost294.md",
+      "steps": [
+        {
+          "step": "Does the Gabrg2 difference hold on new technical reads when skip tags distinguish a separate component? Contrast both sodium and Fgf14 checks again.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history295.md"
+        },
+        {
+          "step": "How different are contributions of splice choice to channel activation and available current in verified WT context?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history295.md"
+        },
+        {
+          "step": "Which GABA receptor mechanism could convert an RNA difference into a lost response at weak drive? Test against preserved function after loss of the long form.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history295.md"
+        },
+        {
+          "step": "Would a receptor-directed partner improve weak responses without impairing a following train, or should the buffer and receptor questions stay separate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history295.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.18.json"
+        }
+      ],
+      "finished": "2026-12-30T04:57:25Z"
     }
   },
   "HANDOFFS": [
@@ -1001,13 +1034,23 @@
       "utc": "2026-12-30T04:15:26Z",
       "evidence": "Galeno recommends H until the persistent current and residual energy deficit are demonstrated. Use-dependent peak inhibition narrows the margin. PMID 35037706.",
       "last_update": "2026-12-30T04:18:28Z"
+    },
+    {
+      "id": "LL4-F04",
+      "reader": "Fresh strategic reader 04",
+      "brief": "If entrusted with the original goal today, where invest the next two hours and what could reverse that choice?",
+      "method": "Independent packet only. No path, preferences, rankings or private information. No external actions.",
+      "state": "answered",
+      "utc": "2026-12-30T04:29:35Z",
+      "evidence": "Context-isolated reader disclosed familiarity with earlier WWOX discussions. No blind claim. Prioritize a verified interval contrast before a new partner. Differentiate paired inhibition from unpaired recruitment.",
+      "last_update": "2026-12-30T04:30:36Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the Gabrg2 difference hold on new technical reads when skip tags distinguish a separate component? Contrast both sodium and Fgf14 checks again. ",
+  "NEXT_ACTION": "Can we verify interval-dependent return within a PV connection after matching earlier responses, stimulus history and recording order? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T04:24:24Z",
-  "LAST_VERIFIED_BASE": "cbf795061a41cbcc7bf138efeb45e2cf395fa6b1",
+  "UPDATED_UTC": "2026-12-30T04:57:25Z",
+  "LAST_VERIFIED_BASE": "696b866ca942c2caec34c22d7dfcfcec9fb5e8ff",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1033,7 +1076,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/cost294.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/history295.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1526,6 +1569,33 @@
       "par-cb294",
       "par-four294",
       "par-gaba294"
+    ]
+  },
+  "WAVE_295_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/history295.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/history295.md#next-four",
+    "review": "2026-12-30.18",
+    "decision": "Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lower fraction coexists with increased inclusion tags. Keep the pair held. Retain the hold. A motor constraint and uncertain target function do not change delivery evidence.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T04:57:25Z",
+    "reviewed_pairs": [
+      "ganaxolone-tiagabine",
+      "pw1028-creatine"
+    ],
+    "graph": [
+      "par-wt295",
+      "par-mix295",
+      "par-sleep295",
+      "par-site295",
+      "par-up295",
+      "par-motor295",
+      "par-size295",
+      "par-markers295",
+      "par-library295",
+      "par-overlap295",
+      "par-repeat295",
+      "par-unstable295",
+      "par-decision295"
     ]
   }
 }

@@ -85,3 +85,7 @@ Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tis
 ### [Cycle 294 · When failure begins before high demand](../protection_activation_recovery/cost294.md)
 
 Add relutrigine plus creatine on hold. Separate the pre-existing synaptic loss from a further deficit under high drive. Check Gabrg2 inclusion before proposing a receptor partner. The seven P47T animals are a separate model from the sodium-channel counterexample. No measured coexposure.
+
+### [Cycle 295 · Can channel history or receptor composition change the sign?](../protection_activation_recovery/history295.md)
+
+Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lower fraction coexists with increased inclusion tags. Keep the pair held. Technical blocks share animals. Voltage and receptor data come from other models.

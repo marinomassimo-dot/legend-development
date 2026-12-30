@@ -7514,3 +7514,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The seven P47T animals are a separate model from the sodium-channel counterexample. No measured coexposure.
 - [Cycle 294 · When failure begins before high demand](protection_activation_recovery/cost294.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-379 — Does the lower Gabrg2 fraction represent a lack of receptors worth compensating?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 295 · RP-082.
+- **Causal statement:** A larger short form component could alter sensitivity without reducing the amount of the long form.
+- **Falsifying experiment / counter:** Check individual splice tags and activation history. Challenge steroid regulation and control for message length.
+- **Transfer limit to WWOX:** Technical blocks share animals. Voltage and receptor data come from other models.
+- [Cycle 295 · Can channel history or receptor composition change the sign?](protection_activation_recovery/history295.md) · RP-082
+- **Not medical advice.**

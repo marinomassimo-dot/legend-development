@@ -447,3 +447,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](channel293.md) · Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tissue comparator. No active position moves.
 
 [Cycle 294 · When failure begins before high demand](cost294.md) · Add relutrigine plus creatine on hold. Separate the pre-existing synaptic loss from a further deficit under high drive. Check Gabrg2 inclusion before proposing a receptor partner.
+
+[Cycle 295 · Can channel history or receptor composition change the sign?](history295.md) · Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lower fraction coexists with increased inclusion tags. Keep the pair held.
