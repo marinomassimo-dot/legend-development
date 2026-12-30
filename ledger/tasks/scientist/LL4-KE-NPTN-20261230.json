@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Single-compartment recovery at the published time constants seems slow for the short train. Check measured times, matched load, sensitivity and alternatives.",
+  "CURRENT_STATE": "Initial judgment. Conditioning on chloride entry should separate some charge loss from availability. Explore First 3.5 Experimental alternative. Altered presynaptic recruitment or desensitization may mimic dependence on voltage.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -237,18 +237,48 @@
       "steps": [
         {
           "step": "How large is the difference on a ten-pulse train?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
         },
         {
           "step": "What does the recovery trajectory itself support?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
         },
         {
           "step": "Can equal peak establish equal effective challenge?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
         },
         {
           "step": "Can a single slow time constant account for the fast contrast?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Which cell class differences depend on test potential?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do conductance gains improve integrated charge?",
+          "status": "TODO"
+        },
+        {
+          "step": "Test unit sensitivity and mapping.",
+          "status": "TODO"
+        },
+        {
+          "step": "How far does the conclusion travel?",
           "status": "TODO"
         },
         {
@@ -307,6 +337,14 @@
     "decision": "A matched estimator supports prevention of late harm. Do not equate this with net benefit. Require same-command joint response.",
     "gap": "Acute seizure conditional on persistence, non-drug interventions and distinct animals by delay.",
     "next": "Compare within-train depression and longer recovery constants from the same source, separate preparations.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T16:49:12+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n7.md",
+    "decision": "Reject a simple quantitative transfer from recovery after bulk loading to the first second.",
+    "gap": "Separate assays, no local ionic dynamics.",
+    "next": "Test under different driving forces.",
     "release": "Local only"
   }
 }
