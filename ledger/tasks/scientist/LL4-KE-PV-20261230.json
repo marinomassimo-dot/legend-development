@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "F4 verification, receptor and transmitter functional counterchecks, choice",
+  "CURRENT_STATE": "Challenge recovery and splice stability, separate families and validate.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -411,6 +411,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
         }
       ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Resolve the remaining F4 archive without inferring animal identity.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Which functional receptor result argues against a simple interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Does downstream Snap25 usage determine inhibitory recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Which direction survives these tests for the next functional comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -510,6 +540,14 @@
     "decision": "Separate unwanted offset discharge from a missed required response",
     "gap": "Unknown event weighting, native chloride and control of work",
     "next": "F4 verification, receptor and transmitter functional counterchecks, choice",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-30T21:42:48+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md",
+    "decision": "Check all four regions and correct the Snap25 exit denominator",
+    "gap": "Bulk splice change lacks evidence for a large linear effect in inhibitory terminals.",
+    "next": "Challenge recovery and splice stability, separate families and validate.",
     "release": "Local only"
   }
 }

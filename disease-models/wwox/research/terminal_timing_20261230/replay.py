@@ -15,6 +15,7 @@ def replay(d,out):
  job('links',a,out)
  job('resolution',a,out)
  job('detector',a,b,out)
+ job('identity',a,out)
  job('postnatal',d/'geo',a,out)
  job('age',d/'jog',out)
  job('shift',out)
@@ -27,6 +28,8 @@ def replay(d,out):
  job('harvest',a,b,out)
  for k in ('adult','guard','mixture','odds','rates'):job(k,out,out)
  matrix=d/'GSE215425_processed_data.csv.gz'
+ job('boundary',out,out)
+ job('scale',out,out)
  job('matching',matrix,out,out)
  job('prior',matrix,out)
  if (src/'outside_result.tsv').exists():job('outside',d/'extra','collect',out)

@@ -56,7 +56,11 @@ def comp(d,o):
             def add(name,v):cols[name].append(v)
             add('enter',prop(A,B))
             add('skip_only',prop(E,S))
-            add('leave',prop(L,val.get('alt_leave',0)+S))
+            # Snap25 'skip' is entry to exon 5a. It never counts as an exit.
+            # Atp2b2 here compares the 127-base exit with skipping only.
+            competing={'Snap25':['alt_leave'],'Atp6v0a1':['alt_leave','skip'],
+                       'Gabrg2':['skip'],'Nptn':['skip'],'Atp2b2':['skip']}
+            add('leave',prop(L,sum(val[v]for v in competing[g])))
             if g=='Atp2b2':
                 I,T,U=[val[x]for x in ('inner','short_exit','short_entry')]
                 add('inner_skip',prop(I,S));add('direct_skip',prop(T,S))

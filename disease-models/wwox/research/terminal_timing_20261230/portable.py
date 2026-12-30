@@ -9,14 +9,14 @@ def run():
     with (root/(t+'.tsv')).open()as f:return list(csv.DictReader(f,delimiter='\t'))
   with tempfile.TemporaryDirectory() as temp:
     d=Path(temp)
-    inp='chain observed shared qc postnatal normal normal_by_label mapping'.split()
+    inp='chain observed shared qc postnatal normal normal_by_label mapping panel'.split()
     for t in inp:shutil.copyfile(root/(t+'.tsv'),d/(t+'.tsv'))
     checks=[]
     def execute(s,*args):
         p=subprocess.run([sys.executable,'-B',root/(s+'.py'),*args],check=True,cwd=d,env={**os.environ,'PYTHONHASHSEED':'0'})
     execute('phase_sensitivity',d)
     execute('shift',d)
-    for s in ('adult','guard','mixture','odds','rates'):execute(s,d,d)
+    for s in ('adult','guard','mixture','odds','rates','boundary','scale'):execute(s,d,d)
     execute('org',root.parent/'inhibitory_charge_20261230',d)
     for t in sorted(d.glob('*.tsv')):
         if t.stem in inp:continue
