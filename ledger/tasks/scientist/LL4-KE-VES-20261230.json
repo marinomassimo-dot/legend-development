@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "V1. Energy-dependent retrieval and transmitter filling remain distinct, both can masquerade as failure of recruitment.",
+  "CURRENT_STATE": "First judgment: reporter and first-response assumptions could overturn retrieval priority. Explore First 3.5 considers load, selection and acidification as rivals.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -40,6 +40,11 @@
       "status": "returned",
       "utc": "2026-12-30T10:09:07+00:00",
       "detail": "Explore First 3.5. Independent packet reader, no prior ranking, proposes substrate versus filling, including vigabatrin only if phasic work improves. Neutral direction, not evidence review. System-selected runtime, no identity inheritance."
+    },
+    "V1-G": {
+      "utc": "2026-12-30T10:21:10+00:00",
+      "status": "returned",
+      "detail": "Independent pharmacology reader. Same workbook limitation, CNS free exposure unresolved, candidate remains a probe. See v1.md."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -49,26 +54,64 @@
       "steps": [
         {
           "step": "Which Wwox measurements address readiness, GABA per fusion or neither?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
         },
         {
           "step": "Does the closest filling intervention separate vesicle availability from content?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
         },
         {
           "step": "Which competing mechanism reproduces the same fatigue and recovery?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
         },
         {
           "step": "Which chemical discriminator changes the branch choice at comparable activity?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
         },
         {
           "step": "Record limits, provenance, choices and next comparisons.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Do RNA findings survive alternative support?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Is Sh3gl2 selective?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can reduced load explain reporter recovery?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is independent retrieval measured under a compound?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
           "status": "TODO"
         }
       ]
     }
   },
-  "METHOD": "Explore First 3.5 Experimental available. Free assessment followed by bidirectional search. Preserve blind and fixed readings. Galeno 2.0 for feasibility."
+  "METHOD": "Explore First 3.5 Experimental available. Free assessment followed by bidirectional search. Preserve blind and fixed readings. Galeno 2.0 for feasibility.",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T10:21:11+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md",
+    "decision": "Reporter and relative EPSC improvement survive specific checks in Dnm1. Keep BMS-204352 as a probe.",
+    "gap": "Absolute late inhibition, initial work, null status.",
+    "next": "Stress-test RNA and optical comparability, cross-check independent uptake.",
+    "release": "Local only"
+  }
 }
