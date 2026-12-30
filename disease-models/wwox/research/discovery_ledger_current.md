@@ -7715,3 +7715,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different animal models and simulated ionic effects. No action on pediatric exposure inferred.
 - [Cycle 309 · Which cell pays for stronger inhibition?](protection_activation_recovery/target309.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-396 — Does an increment of inhibitory firing improve useful late control?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 310 · RP-082.
+- **Causal statement:** Ambient GABA might first facilitate recruitment yet add little to the useful target response.
+- **Falsifying experiment / counter:** Abandon the proposed gap if controlled recruitment and timely target restraint rise together across input histories without losing weak responses.
+- **Transfer limit to WWOX:** Different models and readouts. Presynaptic timing in the reference data cannot be interpreted as a drug response.
+- [Cycle 310 · More interneuron spikes can buy little additional control](protection_activation_recovery/recruit310.md) · RP-082
+- **Not medical advice.**

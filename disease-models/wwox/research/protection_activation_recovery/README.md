@@ -483,3 +483,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 308 · The same transporter can give opposite early and late readouts](exchange308.md) · Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion.
 
 [Cycle 309 · Which cell pays for stronger inhibition?](target309.md) · Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled.
+
+[Cycle 310 · More interneuron spikes can buy little additional control](recruit310.md) · Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position.

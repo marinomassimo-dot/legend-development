@@ -17,3 +17,7 @@ Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine
 ### [Cycle 309 · Which cell pays for stronger inhibition?](../protection_activation_recovery/target309.md)
 
 Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled. Different animal models and simulated ionic effects. No action on pediatric exposure inferred.
+
+### [Cycle 310 · More interneuron spikes can buy little additional control](../protection_activation_recovery/recruit310.md)
+
+Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position. Different models and readouts. Presynaptic timing in the reference data cannot be interpreted as a drug response.

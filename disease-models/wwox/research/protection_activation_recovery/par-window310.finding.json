@@ -1,0 +1,29 @@
+{
+  "id": "par-window310",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "recruit310.md",
+  "line": 15,
+  "topics": [
+    "GAD65",
+    "GABA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-output309",
+    "finding:par-recipient309"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Recruitment window",
+  "finding": "Two ambient GABA conditions in GAD65-null tissue gave different interneuron firing increments with similar downstream spontaneous IPSC frequency increments.",
+  "limits": "Unpaired cells across readouts. No per-spike causal effect estimated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "pmid-21730957"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082",
+  "pmid": "21730957"
+}

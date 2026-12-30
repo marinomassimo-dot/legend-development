@@ -1,0 +1,29 @@
+{
+  "id": "par-regular310",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "recruit310.md",
+  "line": 17,
+  "topics": [
+    "GABA",
+    "Timing",
+    "Synchronization"
+  ],
+  "related": [
+    "finding:par-window310",
+    "finding:par-cell309"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Timing challenge",
+  "finding": "Weak tonic input increased post-inhibitory firing probability in dynamic clamp. The higher-conductance result did not demonstrate a below-control effect.",
+  "limits": "An apparent penalty in the model does not resolve the 14-cell comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "pmid-24344272"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082",
+  "pmid": "24344272"
+}

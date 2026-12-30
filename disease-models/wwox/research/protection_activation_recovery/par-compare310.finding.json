@@ -1,0 +1,34 @@
+{
+  "id": "par-compare310",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "recruit310.md",
+  "line": 33,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Ganaxolone",
+    "AZD7325",
+    "GAD65"
+  ],
+  "related": [
+    "finding:par-fast310",
+    "finding:par-risk310",
+    "finding:par-slope310",
+    "finding:par-partners307"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Partner decision",
+  "finding": "Perisomatic duration and presynaptic recruitment may dissociate from useful late inhibition under different background conductances.",
+  "limits": "Preserve weak-input output and require measured downstream engagement at comparable arrival.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "pmid-21730957",
+    "pmid-24344272"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082",
+  "pmid": "21730957"
+}
