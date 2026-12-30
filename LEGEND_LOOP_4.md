@@ -7,8 +7,9 @@ The operator chooses **X** and may specify questions, collaborators or a narrowe
 ## Start or resume
 
 1. **New run.** Confirm the active instruction and any suspension. If the duration or end time is missing, ask for it. Record the start and deadline once in UTC using the operator's time window. Preserve solo, read-only and confidentiality limits. A run grants no standing authority, scheduler or publication rights.
-2. **Find the questions.** Use the operator's current selection or follow the latest completed cycle in the relevant research index. For WWOX use the [cycle index and paired reviews](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md). Verify the revision and the four open questions against their source. If they conflict, reconcile the source records before choosing a direction.
-3. **Resume.** Read the [existing task contract](governance/annex_a_task_contract.md) under `ledger/tasks/<actor>/<TASK_ID>.json`. Include `LEGEND Loop 4` in the objective so a successor can find the run by scope and date. Reconcile the queue and evidence at each boundary. An open task alone never authorizes a restart. If the record is ambiguous or the original deadline cannot be recovered, clarify before dispatching.
+2. **Read [SINAPSI](#sinapsi) before starting research.** Each participating WWOX researcher checks the Orchestrator’s daily report before choosing a direction. On an authorized resume check for a newer edition. Preserve blind and source-first work as described below.
+3. **Find the questions.** Use the operator's current selection or follow the latest completed cycle in the relevant research index. For WWOX use the [cycle index and paired reviews](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md). Verify the revision and the four open questions against their source. If they conflict, reconcile the source records before choosing a direction.
+4. **Resume.** Read the [existing task contract](governance/annex_a_task_contract.md) under `ledger/tasks/<actor>/<TASK_ID>.json`. Include `LEGEND Loop 4` in the objective so a successor can find the run by scope and date. Reconcile the queue and evidence at each boundary. An open task alone never authorizes a restart. If the record is ambiguous or the original deadline cannot be recovered, clarify before dispatching.
 
 ```bash
 python3 framework/scripts/mandate_continuity.py status --task "${task_id:?}"
@@ -26,6 +27,18 @@ In a writable run, keep the following in that same contract. Save it before disp
 Include the task ID and last verified revision in the report. Keep operational addresses and private material out of Git. For read-only work, give the operator a handoff within the permitted channel. A successor needs that handoff to recover unrecorded progress.
 
 **Recovery example.** Three questions have evidence. The fourth has a queued request. Verify the three pointers, look for a reply with the recorded request ID, then finish the fourth question and close the cycle. If the deadline has passed, leave the next four questions in the report. If the run is paused or cancelled, leave it untouched.
+
+### SINAPSI
+
+The Orchestrator supplies one internal scientific brief across linked worktrees. Read the full edition, especially sections 3 and 4, from the shared checkout.
+
+```bash
+cat "$(git rev-parse --path-format=absolute --git-common-dir)/../files/handoffs/SINAPSI/latest.md"
+```
+
+In the existing task record (or read-only handoff), note the cutoff, one implication or reason to keep your course, and any overlap to avoid. Check the original evidence before adopting a suggestion. Preserve the lead’s own questions, scope and independent judgment. The report neither assigns work nor changes rankings. Blind, source-first and fresh independent readers defer exposure until their independent answer is recorded and disclosure is allowed.
+
+If absent, incomplete or older than 24 hours, record the gap and use the latest available evidence without waiting. At the next natural break check for a newer edition. Record only what actually changed. Keep reports and private paths out of Git.
 
 ## Fresh perspectives during the run
 
