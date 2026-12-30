@@ -7349,3 +7349,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No paired functional WWOX intervention in these references.
 - [Cycle 279 · Is an inhibitory signature a recovery signal?](protection_activation_recovery/history279.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-364 — Which changes survive scrutiny of stimulus delivery, fit selection and cell composition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 280 · RP-082.
+- **Causal statement:** Changed population mix or early release may generate a misleading appearance of recovery.
+- **Falsifying experiment / counter:** Require chronological command and spike alignment, absolute late responses and independent energetic engagement.
+- **Transfer limit to WWOX:** Healthy mouse reference, human cross-platform stress test and non-WWOX qualitative controls.
+- [Cycle 280 · What is actually preserved from command to response?](protection_activation_recovery/pulse280.md) · RP-082
+- **Not medical advice.**

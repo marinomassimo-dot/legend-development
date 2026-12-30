@@ -417,3 +417,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 278 · Does greater inhibitory drive leave a useful second response?](fork278.md) · New held comparison of (+)-EU1180-453 (experimental research compound) with creatine. Paired GABA measurements excluded failed trials. Joint RNA detection has almost no discriminatory power.
 
 [Cycle 279 · Is an inhibitory signature a recovery signal?](history279.md) · A simple cortical shift predicts the GABA markers but conflicts on NPY and POU3F4. The IT KATP gain depends on large errors. Exclude one repeated-amplitude field pending event analysis.
+
+[Cycle 280 · What is actually preserved from command to response?](pulse280.md) · Flexible mixtures can satisfy the signs with very small shifts. Event fits reproduce every populated scalar tested. Only 40.2% of Pvalb output series have one timed spike and a usable response at every position.

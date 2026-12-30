@@ -1708,3 +1708,9 @@ New held comparison of (+)-EU1180-453 (experimental research compound) with crea
 [Cycle 279 · Is an inhibitory signature a recovery signal?](../protection_activation_recovery/history279.md) · [Paired review](2026-12-30.02.json)
 
 A simple cortical shift predicts the GABA markers but conflicts on NPY and POU3F4. The IT KATP gain depends on large errors. Exclude one repeated-amplitude field pending event analysis.
+
+### Cycle 280 · 2026-12-30 00:32:27 UTC
+
+[Cycle 280 · What is actually preserved from command to response?](../protection_activation_recovery/pulse280.md) · [Paired review](2026-12-30.03.json)
+
+Flexible mixtures can satisfy the signs with very small shifts. Event fits reproduce every populated scalar tested. Only 40.2% of Pvalb output series have one timed spike and a usable response at every position.

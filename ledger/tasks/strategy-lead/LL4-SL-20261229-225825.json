@@ -234,6 +234,39 @@
         }
       ],
       "finished": "2026-12-30T00:21:41Z"
+    },
+    "OBJ_280": {
+      "order": 280,
+      "started": "2026-12-30T00:22:33Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/history279.md",
+      "steps": [
+        {
+          "step": "Can a background mixture of several reference cell types reproduce the remaining marker signs with profiles fixed, including after excluding a line?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pulse280.md"
+        },
+        {
+          "step": "Do event-level mouse fits recover distinct first and second responses and agree with independent database columns despite the repeated amplitude vector?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pulse280.md"
+        },
+        {
+          "step": "Where is information lost between command, presynaptic spike, measurable response and a complete train, particularly for Pvalb versus Sst outputs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pulse280.md"
+        },
+        {
+          "step": "Which finding would separate an energy deficit from release depletion or an upstream failure and justify changing the glutamine, creatine or pyruvate comparisons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pulse280.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.03.json"
+        }
+      ],
+      "finished": "2026-12-30T00:32:27Z"
     }
   },
   "HANDOFFS": [
@@ -319,10 +352,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can a background mixture of several reference cell types reproduce the remaining marker signs with profiles fixed, including after excluding a line? ",
+  "NEXT_ACTION": "At a measured 50 ms interval, how often does apparent facilitation survive a change from trial ratios to paired absolute amplitudes in individual connections? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T00:21:41Z",
-  "LAST_VERIFIED_BASE": "591bf34777e7f8ef5a4199ba67dea48b37817619",
+  "UPDATED_UTC": "2026-12-30T00:32:27Z",
+  "LAST_VERIFIED_BASE": "400d5143b55c8a6ceaca7060cf3f8619e8e5c318",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -348,7 +381,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/history279.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/pulse280.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -465,6 +498,30 @@
       "par-flat279",
       "par-field279",
       "par-ga279"
+    ]
+  },
+  "WAVE_280_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/pulse280.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/pulse280.md#next-four",
+    "review": "2026-12-30.03",
+    "decision": "Flexible mixtures can satisfy the signs with very small shifts. Event fits reproduce every populated scalar tested. Only 40.2% of Pvalb output series have one timed spike and a usable response at every position. Research and delivery positions held. A recovered ratio cannot qualify a compound or a delivery route.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T00:32:27Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-lp280",
+      "par-size280",
+      "par-coverage280",
+      "par-ord280",
+      "par-verify280",
+      "par-miss280",
+      "par-delay280",
+      "par-mus280",
+      "par-deplete280",
+      "par-fork280"
     ]
   }
 }

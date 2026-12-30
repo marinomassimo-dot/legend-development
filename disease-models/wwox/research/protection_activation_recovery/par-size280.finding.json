@@ -1,0 +1,28 @@
+{
+  "id": "par-size280",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 9,
+  "topics": [
+    "Composition",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-lp280"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "How far the analogy stretches",
+  "finding": "The largest common reference log fraction with all markers is about 0.011 inside the observed hull.",
+  "limits": "Cross-platform scale stress test, no attributable disease fraction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "pmid-31619793",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082",
+  "pmid": "31619793"
+}

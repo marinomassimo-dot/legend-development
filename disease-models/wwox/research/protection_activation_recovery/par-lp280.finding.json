@@ -1,0 +1,30 @@
+{
+  "id": "par-lp280",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 7,
+  "topics": [
+    "Composition",
+    "GAD1",
+    "NPY"
+  ],
+  "related": [
+    "finding:par-two279",
+    "finding:par-altmix279"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Mixture counterexample",
+  "finding": "Mixed reference compositions satisfy 48 bulk directions in three of four fixed-profile specifications and 22 of 28 omissions.",
+  "limits": "Signs only. Reference mixtures need not apply to WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "pmid-31619793",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082",
+  "pmid": "31619793"
+}

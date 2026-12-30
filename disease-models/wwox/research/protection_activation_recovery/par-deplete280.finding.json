@@ -1,0 +1,28 @@
+{
+  "id": "par-deplete280",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "pulse280.md",
+  "line": 31,
+  "topics": [
+    "ATP",
+    "Recovery",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-mus280"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Energy alternative",
+  "finding": "Oxidative blockade impaired recovery after depletion in rat hippocampal cultures despite low-demand redundancy.",
+  "limits": "No transfer to a specific supplement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "pmid-28093477"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082",
+  "pmid": "28093477"
+}
