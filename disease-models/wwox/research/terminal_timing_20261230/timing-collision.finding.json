@@ -1,0 +1,26 @@
+{
+  "id": "timing-collision",
+  "source": "n8.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "P47T"
+  ],
+  "related": [
+    "finding:timing-bridge"
+  ],
+  "context": "Exact reference test of an RNA quality marker at Wwox residue 47.",
+  "endpoint": "Competing assignments",
+  "finding": "The primary detector rejected all 71 valid overlapping placements for each codon in an idealized test. Corrected grouping retains all 71.",
+  "limits": "Retire primary Wwox counts and codon QC. A separate exact string check and the revised panel replace these. No DNA assignment.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "1fa610ca6baadb01e898f7ff3839b08dce4e3ee7",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

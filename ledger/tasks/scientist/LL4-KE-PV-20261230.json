@@ -1,0 +1,755 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "TASK_ID": "LL4-KE-PV-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. Follow unresolved WWOX inhibitory transmission questions and new public findings. Test timing, conditional delivery, maturation and retained function.",
+  "SCOPE": "Kepler, four hours. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T18:32:14Z",
+  "DEADLINE_UTC": "2026-12-30T22:32:14Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "DEPENDENCIES": [
+    "fedcf2e69",
+    "Previous inhibition note n15 and adjacent reacidification assessment RA31",
+    "Public primary and aggregate observations"
+  ],
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "HANDOFFS": {
+    "T1-F": {
+      "utc": "2026-12-30T18:34:48+00:00",
+      "status": "received",
+      "detail": "Independent perspective pvfirst, prior exposure to chloride question. Check proximal versus distal contact mix, event rise, charge and detection separately. No traces used by reader. No blind adjudication."
+    },
+    "T10-G": {
+      "utc": "2026-12-30T19:51:01+00:00",
+      "status": "received",
+      "detail": "gtime10, requested host model and medium effort, Galeno v2.0 and Explore First 3.5 Experimental, revision acc646982. Prior Feng exposure, independent proposal only. Require PV spike deficit first, check GABA per success and preservation of next weak recruitment, avoid ratio rescue. No blind adjudication."
+    },
+    "T10-F": {
+      "utc": "2026-12-30T20:26:20+00:00",
+      "status": "received",
+      "detail": "midpointpv, requested host model and medium effort, Explore First 3.5 Experimental. Abstract review only. New independent direction: post-inhibitory rebound synchrony at offset even if spikes suppressed during input. Compare state dependence and next recruitment. If absent revisit filling. No blind adjudication."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Is delivery per arrival known, including timing and refilling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
+        },
+        {
+          "step": "Can receptor organization alone mimic a presynaptic train change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
+        },
+        {
+          "step": "Is PMCA separable from buffer and influx?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
+        },
+        {
+          "step": "What would establish a residual chloride defect beyond all single conditions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Bound missing large events.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Does the recording support the event unit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Identify location and non-location controls.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Distinguish time window and functional outcome.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Verify all P17 public SRA links.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Check adult labels and repeated runs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Identify sequence-compatible alternatives.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Audit junction coverage before counting.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Separate total from allocation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Compare within and between group associations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Add a separate event family.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Check whether loss of mature identity suffices.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Map all plausible local joins.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Estimate read geometry.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Ask which proteins share the read evidence.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Define a cross-study comparator with independent support.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Check matching to direct events.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Compare normal developmental series by lineage.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Estimate the offsets required by two markers.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Find the incompatibility that would alter the next test.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Verify coordinate access and read support by library.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Measure chains with both anchors.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Expose alternative paths and dependence on truncation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Compare with assigned RNA and state what remains unidentified.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Trace competitive hits.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Audit new paths at fixed read length.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Test a separate ending-specific comparator.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Start same-library repeat checks and withhold inference until balanced.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Verify secondary-exon boundaries.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Assess direct exit and skip.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Separate allele, library and quality.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Test the paired receptor alternative at identical anchoring rules.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Verify complete adult acquisitions and group denominators.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Test the original directional comparison for both genes.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Test omission, absolute scale and sex balance.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Check whether a repeat or second join reverses the call.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Check F4-labelled other regions using verified archives.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Test molecular versus distinct cell counts.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Reconcile read identifiers and spanning controls.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Check co-coverage of Gabrg2 and Snap25 or alternative estimators.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Test the scale of the published rebound in Wwox deletion.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "Do controlled timing data predict a discharge or loss of the next response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "Re-express the event bound as a minimum fraction of changed detections.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "What measurement separates delayed inhibition from synchronized offset?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Resolve the remaining F4 archive without inferring animal identity.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Which functional receptor result argues against a simple interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Does downstream Snap25 usage determine inhibitory recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Which direction survives these tests for the next functional comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Challenge the return response with a direct inhibitory substitution result.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "Can random allocation of available reads plausibly produce the pump discrepancy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "Does the apparent reversal follow a local coverage distortion or a small number of labels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "What can be carried into the graph without counting new replicates?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Check published animal mapping and retrieved pump coverage.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Are both pump totals low within Wwox-labelled cortical PV cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Is paired lower-tail support greater than marginal shifts predict?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Challenge a PV-specific interpretation with SST cells, pump relatives and comparable perturbations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "steps": [
+        {
+          "step": "What remains after separating evidence by origin?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md"
+        },
+        {
+          "step": "Does the provisional explanation have an explicit alternative and a functional falsifier?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md"
+        },
+        {
+          "step": "Do source and table checks reproduce the corrected observations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md"
+        },
+        {
+          "step": "Are limits, links, classifications and decision visible to readers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "steps": [
+        {
+          "step": "Does removing minor orientation change the technical split?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md"
+        },
+        {
+          "step": "Compare R2 in the two selected extreme labels.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md"
+        },
+        {
+          "step": "How do the other boundaries behave under the same selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md"
+        },
+        {
+          "step": "Validate the visible decision including limitations and handoff.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "steps": [
+        {
+          "step": "Does each R1 profile identify the other acquisition of its label without the author matrix?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
+        },
+        {
+          "step": "Do the largest Atp2b2 deviations coincide with unusually broad changes across genes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
+        },
+        {
+          "step": "Does less informative depth alone explain the Atp2b2 discrepancy or do competing joins move differently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
+        },
+        {
+          "step": "Do independent recalculation, Atlas and the handoff preserve the revised interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
+        }
+      ]
+    }
+  },
+  "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
+  "SINAPSI": "30 December 11:04 CET. Full edition and R1 already read and answered LL4-KE-VES-20261230. Rechecked sections 3 to 5. Separate delivery, cost and effect. Link early versus late inhibition to useful recovery without duplicating a second test of ATP cost.",
+  "METHOD": "Free first assessment then Explore First 3.5 Experimental. Preserve within-sample and across-assay denominators. Only public aggregate inputs.",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T18:45:08+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md",
+    "decision": "Separate early delivery from a delayed cost of inhibition.",
+    "gap": "No linked native recovery or measured cost per useful response in WWOX.",
+    "next": "Bound preferential loss and check the weighting assumption.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T18:47:58+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md",
+    "decision": "Simple loss of large events requires much more attrition under common weighting.",
+    "gap": "Recorded event rates and animal weighting are not reconstructible.",
+    "next": "Examine reference sensitivity and adult model provenance.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T18:50:56+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md",
+    "decision": "Keep postnatal estimates separate from the adult read test.",
+    "gap": "No verified postnatal source reads, adult sex labels conflict with protocol.",
+    "next": "Test a coordinated change at P17 without treating regions as replication.",
+    "release": "Local only"
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T18:53:27+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md",
+    "decision": "The Nestin comparison separates the two pump allocations. Inspect the receptor-associated alternative.",
+    "gap": "Different models share a project. No compartment or protein identity.",
+    "next": "Test transcript assignment and developmental alternatives.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T18:59:40+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md",
+    "decision": "Separate the two joins and avoid counting the same reads twice.",
+    "gap": "Local evidence lacks phase and translation.",
+    "next": "Compare normal development by two estimators.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T19:02:28+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md",
+    "decision": "Separate normal developmental direction from fitted age.",
+    "gap": "Estimator choice changes scale and inhibitory cells lack coverage.",
+    "next": "Check actual phase on the corrected alignments.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T19:08:48+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md",
+    "decision": "Do not assign a unique pump tail from the 172-base entry.",
+    "gap": "Normal reference and local corrected alignments, protein unmeasured.",
+    "next": "Separate molecular identity and functional efficacy.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T19:11:07+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md",
+    "decision": "Reject the colliding QC tag and keep the unmodified pump comparisons.",
+    "gap": "Secondary detector needs support in real reads.",
+    "next": "Test the organoid alternative exit.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T19:12:25+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md",
+    "decision": "Human direct exits are observable but too sparse to transfer protein direction.",
+    "gap": "One cell line and one to three reads in individual libraries.",
+    "next": "Test the adult hypothesis on completed samples.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-30T20:53:34+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n10.md",
+    "decision": "Retire the common adult pump decrease. Two technical acquisitions reverse both signs.",
+    "gap": "One mixed RNA label. The strongest non-pump markers were exploratory.",
+    "next": "Audit shared labels and cell denominators.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-30T21:36:09+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n11.md",
+    "decision": "F4 RNA tags mixed across all four regions. One normal barcode dominates.",
+    "gap": "Last cortical run pending. No DNA assignment or unique mixture solution.",
+    "next": "Check rebound, direct timing, omission bounds and recovery.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-30T21:38:07+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n12.md",
+    "decision": "Separate unwanted offset discharge from a missed required response",
+    "gap": "Unknown event weighting, native chloride and control of work",
+    "next": "F4 verification, receptor and transmitter functional counterchecks, choice",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-30T21:42:48+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n13.md",
+    "decision": "Check all four regions and correct the Snap25 exit denominator",
+    "gap": "Bulk splice change lacks evidence for a large linear effect in inhibitory terminals.",
+    "next": "Challenge recovery and splice stability, separate families and validate.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-30T21:45:33+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n14.md",
+    "decision": "Separate depression depth from return kinetics and flag disproportionate acquisition shifts",
+    "gap": "Technical model is conditional, sensor physiology from other preparations",
+    "next": "Provenance, replay, graph and reader verification",
+    "release": "Local only"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-30T21:49:27+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n15.md",
+    "decision": "Joint low pump signal depends on the selected reference in a cortical mosaic",
+    "gap": "Total genes rather than isoforms in a later mosaic screen",
+    "next": "Verify atlas, provisional mechanisms, replay and report",
+    "release": "Local only"
+  },
+  "WAVE_16_RESULT": {
+    "utc": "2026-12-30T21:54:17+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n16.md",
+    "decision": "Validate evidence denominators and separate hypothesis records",
+    "gap": "Same fragments and stable assignment have not yet been checked from the other mate.",
+    "next": "Orientation, second mates, competing markers, visibility.",
+    "release": "Local only"
+  },
+  "WAVE_17_RESULT": {
+    "utc": "2026-12-30T22:18:27+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n17.md",
+    "decision": "The two extremes retain direction even allowing unknown mate overlap. Pair selection depends on the WT controls.",
+    "gap": "Origin of disagreement remains open.",
+    "next": "Test paired global concordance, change across other genes, local component rates, and decision after independent replay.",
+    "release": "Local only"
+  },
+  "CHECKPOINT_18": {
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md",
+    "checked": "7e06748e9",
+    "readout": "78 recalculated tables plus 5 cached inputs. All 22 briefs and 42 question links verified. Final local integration pending.",
+    "method": "Explore First 3.5 Experimental used across the run. Galeno v2.0 method perspective T10-G. No blinded adjudication claimed.",
+    "contrary": "One selected label has the most global drift. The two pump signals lack a stable common direction. Return timing remains unmeasured in WWOX."
+  },
+  "WAVE_18_RESULT": {
+    "utc": "2026-12-30T22:32:15+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md",
+    "decision": "Ten repeat profiles matched. Removing both extreme labels still leaves an acquisition discrepancy. Keep timing as a discriminant.",
+    "gap": "No directly linked release, energy, receptor and response data in neuronal Wwox loss.",
+    "next": "Four unassigned questions in n17 and n18. No new run authorized.",
+    "release": "Local only"
+  },
+  "CLOSE": {
+    "at": "2026-12-30T22:32:15+00:00",
+    "scope": "Original four-hour window complete. Local integration only. 18 cycles, 22 briefs, 42 links and two provisional hypotheses. Replay of 78 tables and 5 cached inputs verified. No public release or ranking decision.",
+    "handoff": "disease-models/wwox/research/terminal_timing_20261230/README.md"
+  }
+}

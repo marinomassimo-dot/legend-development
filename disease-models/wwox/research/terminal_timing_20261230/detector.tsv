@@ -1,0 +1,13 @@
+panel	model	marker_starts	conflicted	assigned	inner	exit	joint
+primary	WT	71	71	0	0	0	0
+primary	P47T	71	71	0	0	0	0
+primary	tail0	0	0	0	0	82	0
+primary	tail55	0	0	0	82	0	0
+primary	tail58	0	0	0	82	0	0
+primary	tail127	0	0	0	82	82	0
+repeat	WT	71	0	71	0	0	0
+repeat	P47T	71	0	71	0	0	0
+repeat	tail0	0	0	0	0	82	0
+repeat	tail55	0	0	0	82	82	27
+repeat	tail58	0	0	0	82	82	24
+repeat	tail127	0	0	0	82	82	0

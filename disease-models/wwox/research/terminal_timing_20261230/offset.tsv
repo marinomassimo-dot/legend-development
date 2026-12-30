@@ -1,0 +1,4 @@
+arm	cells	animals	rest	threshold	input_resistance	sag	rebound	rest_plus_rebound	resting_gap	offset_gap	closure_fraction
+WT	13	5	-79.25	-43.77	102.88	1.18	0.96	-78.29	35.48	34.52	0.027057497
+HT	15	6	-75.51	-40.3	143.26	2.04	1.24	-74.27	35.21	33.97	0.035217268
+KO	40	15	-73.62	-41.32	143.03	2.57	1.86	-71.76	32.3	30.44	0.057585139

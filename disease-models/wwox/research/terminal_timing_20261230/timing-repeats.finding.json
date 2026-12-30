@@ -1,0 +1,28 @@
+{
+  "id": "timing-repeats",
+  "source": "n18.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "P47T",
+    "ATP2B2"
+  ],
+  "related": [
+    "finding:timing-fragments",
+    "finding:timing-selection"
+  ],
+  "context": "Paired acquisitions from ten GSE215425 hippocampal labels, first mates.",
+  "endpoint": "Profile identity and joint omission sensitivity",
+  "finding": "All ten repeat profiles match each other without processed counts. The Atp2b2 contrast reverses after 25/25 single omissions per arm on raw reads and 23/25 under Q20.",
+  "limits": "Matching does not establish animal identity. All subsets share data. One selected library has high global drift. SRR order is a convention, not time.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "4c7e2e21648e692126b0b7a7728609e54c96d9ec",
+  "line": 19,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}
