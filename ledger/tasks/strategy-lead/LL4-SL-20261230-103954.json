@@ -341,18 +341,51 @@
       "steps": [
         {
           "step": "Can composition still fit cerebellum under explicit bounds on mixture shifts, and which marker family actually sets the bound?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/delayed315.md"
         },
         {
           "step": "Can a more relevant cerebellar cell reference separate endothelial basigin from granule-cell neuroplastin and the two partners from pump abundance?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/delayed315.md"
         },
         {
           "step": "Could local glutamate uptake support inhibitory terminals specifically during activity, with opposite implications for increasing clearance in nearby glia?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/delayed315.md"
         },
         {
           "step": "Which comparison separates a presynaptic supply benefit from extra excitation, especially if perisomatic and dendritic terminals behave differently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/delayed315.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.38.json"
+        }
+      ],
+      "finished": "2026-12-30T12:09:17Z"
+    },
+    "OBJ_316": {
+      "order": 316,
+      "started": "2026-12-30T12:09:24Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/delayed315.md",
+      "steps": [
+        {
+          "step": "Does delayed inhibitory strengthening appear in mammalian cortex or hippocampus with intact astrocyte uptake and physiological recruitment?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can one separate an increase in vesicular GABA from a delayed receptor or chloride effect without treating an unchanged paired-pulse ratio as proof?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which inhibitory populations have evidence for uptake capacity at the relevant terminals, and is there support in public WWOX mouse data?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which discriminator separates this delayed mechanism from an adenosine brake and would change the priority of a pair?",
           "status": "TODO"
         },
         {
@@ -432,10 +465,20 @@
       "utc": "2026-12-30T11:46:01Z",
       "evidence": "Public Galeno 2.0 and Explore First 3.5 reading, prior topic exposure acknowledged. Separate cytosolic GABA recovery and direct uptake before proposing partners. PMID 29562170, 12612025, 19175401 and 36334048 checked independently. No blind claim.",
       "last_update": "2026-12-30T11:49:54Z"
+    },
+    {
+      "id": "SL315-FR3",
+      "reader": "Fresh strategy reader",
+      "brief": "Take over a public WWOX question using two hours of research. Seek a direction changing an empirical choice.",
+      "method": "Independent empty context. Withheld lead path and choices. Optional Explore First 3.5.",
+      "state": "returned",
+      "utc": "2026-12-30T12:06:27Z",
+      "evidence": "Fresh strategic view, acknowledged prior topic exposure and Explore First 3.5. Distinguish propagation from rebound before choosing a partner. Check resistance scaling against WWOX and published single-axon data independently. Retain the alternative for 316–317.",
+      "last_update": "2026-12-30T12:09:55Z"
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Can composition still fit cerebellum under explicit bounds on mixture shifts, and which marker family actually sets the bound? ",
+  "NEXT_ACTION": "Does delayed inhibitory strengthening appear in mammalian cortex or hippocampus with intact astrocyte uptake and physiological recruitment? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -446,8 +489,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T12:01:20Z",
-  "LAST_VERIFIED_BASE": "bdb640af1487e008e0adb76f73c1d13595319dfa",
+  "UPDATED_UTC": "2026-12-30T12:09:55Z",
+  "LAST_VERIFIED_BASE": "deacd4657642404a45984acaad376ba0fea04ac3",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -472,7 +515,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/delayed315.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -672,6 +715,30 @@
       "par-turnover314",
       "par-rest314",
       "par-joint314"
+    ]
+  },
+  "WAVE_315_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/delayed315.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/delayed315.md#next-four",
+    "review": "2026-12-30.38",
+    "decision": "Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response. No coexposure revision. Neither inhibitory gain nor vascular basigin is a delivery result.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T12:09:17Z",
+    "reviewed_pairs": [
+      "nac-ceftriaxone",
+      "aut00206-ov350",
+      "gln-pyruvate",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-weights315",
+      "par-vascular315",
+      "par-reference315",
+      "par-separation315",
+      "par-local315",
+      "par-after315",
+      "par-net315",
+      "par-choice315"
     ]
   }
 }

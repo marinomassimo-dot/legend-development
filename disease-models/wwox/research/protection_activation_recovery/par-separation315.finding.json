@@ -1,0 +1,29 @@
+{
+  "id": "par-separation315",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "delayed315.md",
+  "line": 28,
+  "topics": [
+    "NPTN",
+    "BSG",
+    "ATP2B2",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-reference315",
+    "finding:par-partners311"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Compartment separation",
+  "finding": "Endothelial Bsg exceeds the granule estimate by over 20-fold. Inhibitory Nptn and Atp2b2 exceed granule estimates in both donors.",
+  "limits": "Enriched groups. Expression cannot resolve pump function, Np65 or terminal uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "ucsc-mouse-nervous-system-cerebellum"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082"
+}

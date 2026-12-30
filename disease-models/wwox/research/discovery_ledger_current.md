@@ -7770,3 +7770,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No direct WWOX intervention. Short-read bounds, reference mismatch and selected results in other models.
 - [Cycle 314 · What can survive uncertainty in the reference?](protection_activation_recovery/ambiguity314.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-401 — Could neuronal uptake strengthen local inhibition long enough to restrict activation after demand has changed?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 315 · RP-082.
+- **Causal statement:** A delayed rise in GABA per event could persist after the glutamate transient and suppress subsequent recruitment.
+- **Falsifying experiment / counter:** Sufficient transmission without a delayed gain, or a matched depression independent of uptake and GABA, would redirect the comparison.
+- **Transfer limit to WWOX:** Young donor reference, small rodent samples, spatially distinct circuits, no WWOX functional rescue.
+- [Cycle 315 · A delayed inhibitory effect after excitation](protection_activation_recovery/delayed315.md) · RP-082
+- **Not medical advice.**

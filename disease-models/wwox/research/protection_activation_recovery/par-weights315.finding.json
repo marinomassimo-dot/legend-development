@@ -1,0 +1,29 @@
+{
+  "id": "par-weights315",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "delayed315.md",
+  "line": 7,
+  "topics": [
+    "P47T",
+    "Cerebellum",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-mixture314",
+    "finding:par-limit314"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Bounded mixture",
+  "finding": "At a twofold bound on changes in RNA shares the minimum discrepancy factor rose from 1.202 to 1.210 with both targets.",
+  "limits": "Fit uses a younger cross-study reference and exploratory bounds. No measured cell proportions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "gse215425",
+    "ucsc-mouse-nervous-system-cerebellum"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082"
+}

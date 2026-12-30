@@ -1920,3 +1920,9 @@ Prioritize the cortical transcript contrast for validation. Separate replenishme
 [Cycle 314 · What can survive uncertainty in the reference?](../protection_activation_recovery/ambiguity314.md) · [Paired review](2026-12-30.37.json)
 
 Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place.
+
+### Cycle 315 · 2026-12-30 12:09:17 UTC
+
+[Cycle 315 · A delayed inhibitory effect after excitation](../protection_activation_recovery/delayed315.md) · [Paired review](2026-12-30.38.json)
+
+Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response.
