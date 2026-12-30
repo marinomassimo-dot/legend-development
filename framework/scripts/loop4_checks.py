@@ -1,8 +1,10 @@
 """Small opt-in checks for Loop 4. See framework/protocols/loop4_feedback.md."""
 import argparse
+from collections import Counter
 import json
 import math
 from pathlib import Path
+import re
 import subprocess
 
 
@@ -26,15 +28,41 @@ def unique(keys):
     return set(items)
 
 
-def selection(original, kept, adjusted, *, before, restricted, after):
-    """Estimate differences on the supplied scale. Keep unit IDs explicit."""
+def endpoint_audit(times, trajectories, endpoint, *, label):
+    """Compare exact multisets per time. Each row is one unit's entire ordered trajectory."""
+    times, target = tuple(times), tuple(endpoint)
+    if not times or len(set(times)) != len(times) or not target:
+        raise ValueError("expected unique times and an endpoint sample")
+    rows = [tuple(row) for row in trajectories]
+    groups = {}
+    for index, vector in enumerate(rows):
+        if len(vector) != len(times) or not all(map(math.isfinite, vector)):
+            raise ValueError("incomplete trajectory")
+        groups.setdefault(vector, []).append(index)
+    if not groups or not all(map(math.isfinite, target)):
+        raise ValueError("missing trajectory or endpoint value")
+    expected = Counter(target)
+    matches = [time for time, column in zip(times, zip(*rows)) if Counter(column) == expected]
+    return dict(matches=matches, unique_label_match=matches == [label],
+                repeated_rows=[indices for indices in groups.values() if len(indices) > 1])
+
+
+def selection(original, kept, adjusted, *, before, restricted, after, neutral=None):
+    """Supply the neutral contrast to locate strict reversals. Ties are not reversals."""
     pool, common = unique(original), unique(kept)
     if not common or not common <= pool or unique(adjusted) != common:
         raise ValueError("adjustment requires the same retained units")
     if not all(math.isfinite(x) for x in (before, restricted, after)):
         raise ValueError("missing estimate")
-    return dict(total=len(pool), retained=len(common), attrition=restricted - before,
-                adjustment=after - restricted)
+    result = dict(total=len(pool), retained=len(common), attrition=restricted - before,
+                  adjustment=after - restricted)
+    if neutral is not None:
+        if not math.isfinite(neutral):
+            raise ValueError("invalid neutral contrast")
+        stages = (("selection", before, restricted), ("adjustment", restricted, after))
+        result.update(before=before, restricted=restricted, after=after, neutral=neutral,
+                      reversals=[name for name, x, y in stages if min(x, y) < neutral < max(x, y)])
+    return result
 
 
 def coverage(table, expected, replayed, *, required, available):
@@ -45,6 +73,20 @@ def coverage(table, expected, replayed, *, required, available):
         raise ValueError(f"{table}: empty baseline or unexpected keys")
     return dict(table=table, checked=len(checked), total=len(full), missing=missing,
                 status="complete" if checked == full and not missing else "partial")
+
+
+def replay_blocks(expected, regenerated):
+    """Compare setting ID → SHA-256 maps. Include only newly generated blocks in the second."""
+    if not expected or not regenerated.keys() <= expected.keys():
+        raise ValueError("empty baseline or unexpected block")
+    for blocks in (expected, regenerated):
+        if any(not isinstance(h, str) or not re.fullmatch("[0-9a-f]{64}", h)
+               for h in blocks.values()):
+            raise ValueError("expected lowercase SHA-256 hex digests")
+    missing = [key for key in expected if key not in regenerated]
+    changed = [key for key in regenerated if regenerated[key] != expected[key]]
+    status = "mismatch" if changed else "partial" if missing else "complete"
+    return dict(status=status, missing=missing, changed=changed)
 
 
 def check_findings(paths):

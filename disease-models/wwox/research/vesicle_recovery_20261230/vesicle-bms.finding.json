@@ -1,0 +1,24 @@
+{
+  "id": "vesicle-bms",
+  "source": "v1.md",
+  "classification": "DATA",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "BMS-204352"
+  ],
+  "context": "External Dnm1 mutant check of a retrieval comparator for WWOX. Source workbook for Figures 7 and 8.",
+  "endpoint": "Normalized residual reporter and excitatory train output",
+  "finding": "All 65 Figure 7e values match the 168 s row, despite a 200 s caption. Mutant normalized residual over 52 to 188 s falls from 0.468 to 0.266. Absolute late current in the separate train experiment is unresolved.",
+  "limits": "Reporter decay includes acidification. Mutant peak point estimate also falls. Figure 8f is normalized to first pulse, excitatory and outside WWOX.",
+  "attribution": "LEGEND Kepler with independent V1-G pharmacology reader",
+  "evidence_sets": [
+    "pmid-37648685"
+  ],
+  "source_blob": "bd38633f5c7a888cf31775b37c6a62f27ccfc5cf",
+  "line": 23,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-joint",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VL20.md",
+  "source_blob": "2ae361c0cb54584f40537f644380ff463aab08a9",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "V-ATPase",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-loading-sector",
+    "finding:vesicle-loading-support"
+  ],
+  "context": "Two P17 gates and older cortical PV guide groups.",
+  "endpoint": "Does sector imbalance survive omitting one member from each sector?",
+  "finding": "Across 32 overlapping omissions the P17 ratios ranged from 0.356 to 0.605 and 0.420 to 0.521. Later PV estimates straddle one.",
+  "limits": "The shifts extend to non-inhibitory gates. No assembled pump or synaptic activity measured.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

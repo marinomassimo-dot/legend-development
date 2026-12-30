@@ -1,4 +1,5 @@
 """Small synthetic replays. No scientific data or remote services."""
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -19,6 +20,21 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.baseline("second", **(ref | change))
 
+    def test_endpoint_preserves_multiplicity_and_flags_only_full_row_repeats(self):
+        # Both columns have the same set of values but different counts.
+        rows = [(1, 2), (1, 2), (2, 1)]
+        result = checks.endpoint_audit([10, 20], rows, [1, 2, 1], label=20)
+        self.assertEqual(result, dict(matches=[10], unique_label_match=False,
+                                      repeated_rows=[[0, 1]]))
+        tied = checks.endpoint_audit([10, 20], [(1, 2), (2, 1)], [2, 1], label=20)
+        self.assertEqual(tied, dict(matches=[10, 20], unique_label_match=False, repeated_rows=[]))
+        exact = checks.endpoint_audit([10, 20], rows, [2, 1, 2], label=20)
+        self.assertTrue(exact["unique_label_match"])
+        self.assertEqual(checks.endpoint_audit([10, 20], rows, [1, 2], label=20)["matches"], [])
+        for bad in ([(1,)], [(1, float("nan"))], []):
+            with self.assertRaises(ValueError):
+                checks.endpoint_audit([10, 20], bad, [1], label=20)
+
     def test_selection_before_adjustment(self):
         values = dict(before=1.094, restricted=1.003, after=1.)
         d = checks.selection(range(40), range(33), reversed(range(33)), **values)
@@ -27,6 +43,31 @@ class Checks(unittest.TestCase):
         for wrong in (range(1, 34), [0]*33):
             with self.assertRaises(ValueError):
                 checks.selection(range(40), range(33), wrong, **values)
+
+    def test_reversal_stage_depends_on_scale_and_ties(self):
+        def stages(before, restricted, after, neutral):
+            return checks.selection("abc", "ab", "ba", before=before, restricted=restricted,
+                                    after=after, neutral=neutral)["reversals"]
+        self.assertEqual(stages(1, -2, -1, 0), ["selection"])
+        self.assertEqual(stages(.8, .9, 1.1, 1), ["adjustment"])
+        self.assertEqual(stages(1, -1, 1, 0), ["selection", "adjustment"])
+        self.assertEqual(stages(.8, 1., 1.1, 1), [])
+        with self.assertRaises(ValueError):
+            stages(1, -2, -1, float("nan"))
+
+    def test_full_table_can_hide_missing_or_changed_blocks(self):
+        table = checks.coverage("summary", [1], [1], required=[], available=[])
+        self.assertEqual(table["status"], "complete")
+        a, b = (hashlib.sha256(data).hexdigest() for data in (b"first", b"second"))
+        expected = {"a": a, "b": b}
+        self.assertEqual(checks.replay_blocks(expected, {"a": a}),
+                         dict(status="partial", missing=["b"], changed=[]))
+        self.assertEqual(checks.replay_blocks(expected, {"a": b}),
+                         dict(status="mismatch", missing=["b"], changed=["a"]))
+        self.assertEqual(checks.replay_blocks(expected, expected.copy())["status"], "complete")
+        for invalid in ({"c": a}, {"a": "truncated"}):
+            with self.assertRaises(ValueError):
+                checks.replay_blocks(expected, invalid)
 
     def test_coverage_per_table(self):
         def replay(keys, columns):

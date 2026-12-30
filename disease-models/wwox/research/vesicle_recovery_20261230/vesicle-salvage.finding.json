@@ -1,0 +1,34 @@
+{
+  "id": "vesicle-salvage",
+  "source": "v15.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "SLC6A1",
+    "SLC32A1"
+  ],
+  "related": [
+    "finding:vesicle-anatomy",
+    "finding:vesicle-geometry"
+  ],
+  "context": "Post hoc P17 mouse inhibitory selection, challenged in the V1 mosaic, different targeting and regions.",
+  "endpoint": "Slc6a1 relative to Slc32a1 in inhibitory profiles",
+  "finding": "A ratio of 0.647 in the pooled P17 hippocampal comparison coexists with relatively stable Slc6a1. The independent cortical PV estimate is 1.062. A general loss of GABA salvage is unsupported.",
+  "limits": "Hippocampal mosaic support is seven with opposite control estimates. No measured uptake or vesicle filling rate.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684",
+    "geo-gse158681",
+    "geo-gse158682",
+    "geo-gse156243",
+    "pmid-42039528",
+    "pmid-18714334"
+  ],
+  "source_blob": "d066977b1471ab1193532dea58f61e15b0bc8271",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

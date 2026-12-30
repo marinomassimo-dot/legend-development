@@ -1,0 +1,666 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "TASK_ID": "LL4-KE-VES-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. In WWOX-null neurons, is synaptic vesicle recycling or filling through VGAT and V-ATPase limiting? Which compounds might compensate?",
+  "SCOPE": "Kepler, operator selected question. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T10:06:58Z",
+  "DEADLINE_UTC": "2026-12-30T14:06:58Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "DEPENDENCIES": [
+    "Public sources",
+    "a91774258",
+    "G65KE30, prior exploratory contrast (retest necessary)"
+  ],
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "HANDOFFS": {
+    "V1-F": {
+      "request": "Independent first direction from neutral physiology packet",
+      "method": "fresh background reader, empty context. Requested medium effort. One active at a time.",
+      "status": "returned",
+      "utc": "2026-12-30T10:09:07+00:00",
+      "detail": "Explore First 3.5. Independent packet reader, no prior ranking, proposes substrate versus filling, including vigabatrin only if phasic work improves. Neutral direction, not evidence review. System-selected runtime, no identity inheritance."
+    },
+    "V1-G": {
+      "utc": "2026-12-30T10:21:10+00:00",
+      "status": "returned",
+      "detail": "Independent pharmacology reader. Same workbook limitation, CNS free exposure unresolved, candidate remains a probe. See v1.md."
+    },
+    "V5-I": {
+      "utc": "2026-12-30T10:51:29+00:00",
+      "status": "returned",
+      "detail": "Independent reader Explore First 3.5 and Galeno v2.0. Same BMS, glutamine comparisons and caution, no independent replication. Identified identical WT traces, separately verify and bound. SINAPSI matched cutoff."
+    },
+    "V10-G": {
+      "utc": "2026-12-30T11:53:58+00:00",
+      "status": "returned",
+      "detail": "V10-G fresh method reader, medium requested. Explore First 3.5 and Galeno v2.0. Reports prior context visible so no certified blinding. Same Liang, Ortinski, Tani, Egashira families, not replications. Prioritize substrate control and separate post-train benefit from maintenance, consistent with V3/V5. No combination or WWOX exposure evidence."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Which Wwox measurements address readiness, GABA per fusion or neither?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
+        },
+        {
+          "step": "Does the closest filling intervention separate vesicle availability from content?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
+        },
+        {
+          "step": "Which competing mechanism reproduces the same fatigue and recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
+        },
+        {
+          "step": "Which chemical discriminator changes the branch choice at comparable activity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
+        },
+        {
+          "step": "Record limits, provenance, choices and next comparisons.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Do RNA findings survive alternative support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        },
+        {
+          "step": "Is Sh3gl2 selective?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        },
+        {
+          "step": "Can reduced load explain reporter recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        },
+        {
+          "step": "Is independent retrieval measured under a compound?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Which optical measurements distinguish retrieval from acidification?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        },
+        {
+          "step": "What does VGAT actually require?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        },
+        {
+          "step": "Does enhanced lysosomal acidification transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        },
+        {
+          "step": "Does greater cytosolic GABA restore phasic release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does Dnm2 survive selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        },
+        {
+          "step": "Assess V0:V1 in WWOX models.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        },
+        {
+          "step": "Challenge with healthy age and composition patterns.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        },
+        {
+          "step": "Does assembly distinguish release from filling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Is there a joint regulator of filling and cycling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        },
+        {
+          "step": "When can substrate rescue backfire?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        },
+        {
+          "step": "Can reduced bulk uptake preserve release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        },
+        {
+          "step": "What positive comparator preserves useful inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "P47T and acquired injury comparison.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        },
+        {
+          "step": "Check H9 and splice measurement feasibility without interpreting incomplete data.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        },
+        {
+          "step": "Can uptake machinery support a substrate comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        },
+        {
+          "step": "Check exposures and alternatives for useful inhibitory work.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Which energy expenditures can be bounded per fusion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        },
+        {
+          "step": "How can equally strong second responses conceal unequal reserve?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        },
+        {
+          "step": "Which measurements jointly capture ATP and release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        },
+        {
+          "step": "Can a compound improve recovery at preserved demand?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Is inhibitory output disproportionately sensitive to metabolic load?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v8.md"
+        },
+        {
+          "step": "Which fuel improves continued work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v8.md"
+        },
+        {
+          "step": "What active counterexample excludes simple energy shortage?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v8.md"
+        },
+        {
+          "step": "Which control discriminates endocytosis from loading and receiver response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Are six libraries, references and accepted junctions verifiable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        },
+        {
+          "step": "What is the effect of read quality and specificity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        },
+        {
+          "step": "Does human V0B cohere with the pump or retrieval apparatus?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        },
+        {
+          "step": "Are transmitter vesicle markers stable across reference choices?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Which splice event maps to axonal sorting?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        },
+        {
+          "step": "Do both junction boundaries agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        },
+        {
+          "step": "Can the effect be distinguished from context and coverage?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        },
+        {
+          "step": "Can an independent mouse series challenge the model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Can reads cover both ends at once?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        },
+        {
+          "step": "How many short alternative events are internally comparable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        },
+        {
+          "step": "Is the direction typical of neuronal events?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        },
+        {
+          "step": "Does an independent tissue comparator falsify selectivity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "How much source redistribution is necessary?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        },
+        {
+          "step": "Can independently chosen neuronal and non-neuronal panels account for it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        },
+        {
+          "step": "Which event counts differ between estimators?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        },
+        {
+          "step": "How should this change target or molecule choice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Do the wider paths count the same reads?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        },
+        {
+          "step": "Is the apparent shift driven by particular positions or quality?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        },
+        {
+          "step": "Can reducing release masquerade as better replenishment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        },
+        {
+          "step": "Which result would promote a transport route rather than a substrate supply control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Is inhibitory substrate dependence selective for prior activity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        },
+        {
+          "step": "Which excitatory counterexample applies when inhibition is intact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        },
+        {
+          "step": "Do current absolute endpoints identify the latent cost of recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        },
+        {
+          "step": "Which compound or discriminating condition survives these objections in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Can a competing uptake route explain the perisomatic evidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
+        },
+        {
+          "step": "Which support for retrieval survives absolute-output normalization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
+        },
+        {
+          "step": "Which measurements distinguish surface pumping from loading and expenditure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
+        },
+        {
+          "step": "Does any candidate meet the WWOX target, compartment, work and risk criteria?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md"
+        }
+      ]
+    }
+  },
+  "METHOD": "Explore First 3.5 Experimental available. Free assessment followed by bidirectional search. Preserve blind and fixed readings. Galeno 2.0 for feasibility.",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T10:21:11+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v1.md",
+    "decision": "Reporter and relative EPSC improvement survive specific checks in Dnm1. Keep BMS-204352 as a probe.",
+    "gap": "Absolute late inhibition, initial work, null status.",
+    "next": "Stress-test RNA and optical comparability, cross-check independent uptake.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T10:24:46+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md",
+    "decision": "Retain the simpler workload rival. Bulk uptake under NS11021 concerns another uptake mode. Sh3gl2 discovery sensitive to selection.",
+    "gap": "No verified absolute inhibitory recovery.",
+    "next": "Acidification, VGAT requirements and substrate versus phasic function.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T10:37:24+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md",
+    "decision": "Uncoating is a bridge candidate. Acidification can improve during VGAT failure. EN6 lacks vesicle evidence. Glutamine distinguishes supply from entry.",
+    "gap": "No verified direct transporter agonist, decisive terminal measurement missing.",
+    "next": "Test Dnm2 and V0 versus V1 in context and by differentiation.",
+    "release": "Local only"
+  },
+  "SINAPSI": {
+    "edition": "2026-12-30 11:04 Europe/Rome",
+    "revision": "a1cfeb7e8, guidance introduced after task start, reviewed in V4",
+    "impact": "Preserve activation, release and postsynaptic inhibition as separate endpoints. Workload may rise after improved recruitment. Hold initial work and evaluate both early and late return. Prior mouse spontaneous responses, nutrient and recovery contrasts are context only. Avoid recounting the 25-connection recovery result, energetic work and selection of release machinery as independent confirmatory evidence.",
+    "approved": {
+      "report": "SINAPSI-3012-KE, 30 December 2026 11:04 CET, four reviews, dated edition read in V6 after earlier latest report",
+      "before": "Separate arrival, recovery and cargo, compare response 2 and WWOX splice results. Avoid reuse of the 25-connection screen as replication.",
+      "after": "Sections 3.2 and 3.5. Test residual cost per fusion versus cost per released GABA with recruitment fixed, before comparing third-response reserve with and without a first workload. Preserve early, late and failed events. Prioritize energy denominator over another VGAT screen.",
+      "opposition": "Density is not flux. Lower content can suppress cycling. Third-response changes can reflect slow vesicle availability or postsynaptic shifts.",
+      "discriminator": "Equal cumulative successful fusion, cargo, firing and calcium in the matched second train. Consider a primary recovery limit only if energy divergence precedes independent third release loss. Restrict conclusions if no direct joint data."
+    },
+    "update": {
+      "request": "SINAPSI-20261230-R1-KE",
+      "response": "V9, V14. Count total expenditure and released GABA on the same window and use a separate denominator for the native inhibitory effect. No joint measurements located."
+    }
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T10:44:56+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md",
+    "decision": "Atp6v0b deserves an exact splice check. Broad cell-autonomous pump loss fails the direction test. Dnm2 selection sensitive.",
+    "gap": "No vesicular protein, active pump, functional release or flux.",
+    "next": "Probe compartment, substrate counterexample and compounds at preserved demand.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T10:53:45+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md",
+    "decision": "Filling could restrict recycling secondarily. Glutamine affects return, not sustained response in gliosis. Nonselective substrate may also restore recurrent excitation.",
+    "gap": "No active comparator with established preserved work and target exposure.",
+    "next": "Evaluate independent contexts, human splice pipeline, substrate transport and practical bridges.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T10:59:05+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md",
+    "decision": "P47T opposes a broad V0B reduction. Human silencing and cellular estimates depend on normalization. Glutamine has limited attribution.",
+    "gap": "Six-run counts not all received. Distinguish exposure and physiology.",
+    "next": "Energy cost per effective output, history and joint measurements.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T11:08:23+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v7.md",
+    "decision": "Assess third-train onset and continued work separately. AICAR lacks equal-work recovery.",
+    "gap": "No paired ATP and inhibitory release at matched demand.",
+    "next": "Identify independent inhibitory function contrasts, recovery and delivery controls.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T11:12:13+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v8.md",
+    "decision": "Keep glucose support fixed. Compare first-pulse exposure against sustained and post-train release. Receiver changes can alter event counts.",
+    "gap": "Separate conditions with distinct metabolic demands, no WWOX transfer established.",
+    "next": "Audit completeness of six libraries and coding splice panels.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T11:50:08+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md",
+    "decision": "V0B RNA holds per input across seven sites, changes sign vs synaptic markers. No GAD2/VGAT geometric result.",
+    "gap": "One cell background. Selected targets. No native pump activity or turnover. A/G and A/I unidentified.",
+    "next": "Inspect V0A1 sorting versus neuronal identity and mature retrieval variants.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-30T12:02:07+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md",
+    "decision": "The stronger signal maps to C, neuronal association. No direct evidence for N-dependent sorting disruption. Preserve glutamine control recommended by V10-G.",
+    "gap": "Cell mixture and assignment, P17 global and cortex contrast weak.",
+    "next": "Orthogonal read estimate and developmental splice background.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-30T12:46:10+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md",
+    "decision": "Human C decrease fails alternative estimator. Keep mouse tissue signal conditional.",
+    "gap": "Sparse matched backgrounds and changing support.",
+    "next": "Audit the human positional discrepancy, conditional composition and dependence on markers.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-30T13:14:42+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md",
+    "decision": "Simple glial dilution fits poorly. Preserve excitatory maturation and a pump effect on retrieval as rivals.",
+    "gap": "Shared-read geometry and source-specific expression are unresolved.",
+    "next": "Reconcile overlap and reassess what a selective loading comparator would need to show.",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-30T13:43:29+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v13.md",
+    "decision": "Keep the boundary observation, withhold whole isoform and terminal inferences. Use the absolute train denominator.",
+    "gap": "One cell background. Fusion vs filling unresolved at equal work.",
+    "next": "Probe whether a genuine restoration can be distinguished from increased excitation or lower output.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-30T13:48:49+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md",
+    "decision": "Preserve an anatomical restriction and a risk of altered circuit propagation when testing the substrate explanation.",
+    "gap": "No calorimetric or phasic WWOX rescue. Exposure, terminal transport and actual work remain open.",
+    "next": "Check the compartment and drug decision against remaining limitations, reconcile route, coverage and publication.",
+    "release": "Local only"
+  },
+  "VERIFICATION": {
+    "revision": "b604d67bf",
+    "source_cards": 15,
+    "map_cards_found": 15,
+    "replay_extended": 48,
+    "replay_portable": 23,
+    "primary_inputs": "targeted only",
+    "independent_review": "Four background perspectives. No certified blind adjudication. No decisive compound or funding decision to advance.",
+    "warnings": "16 nonblocking cross-reference or conflict warnings. See local scientific lint.",
+    "report": "disease-models/wwox/research/vesicle_recovery_20261230/README.md"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-30T14:07:08+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v15.md",
+    "decision": "Retain the linked uncoating and matched cost hypotheses. Salvage effect and drug transfer not established. No candidate promotion.",
+    "gap": "No matched fusions and phasic delivery in WWOX. Regional and model limits persist.",
+    "next": "Window closed. Reassess upon independent direct evidence only under a new mandate.",
+    "release": "Local only"
+  },
+  "CLOSE": {
+    "at": "2026-12-30T14:07:09+00:00",
+    "scope": "15 local cycles, 15 classified findings, two open hypotheses, 48 reproduced tables including 23 portable. No public release, no clinical or funding recommendation. No standing activity.",
+    "handoff": "disease-models/wwox/research/vesicle_recovery_20261230/README.md"
+  }
+}

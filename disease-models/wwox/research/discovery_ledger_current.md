@@ -7657,6 +7657,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Causal statement:** In Wwox loss, a small first response after intense firing may reflect altered terminal output or local receptor recruitment despite preserved somatic access. Later responses may instead depend on reversal and ion recovery. A longer inhibitory response could improve rejection of a weak input yet compromise a useful response. A percentage of the first pulse can misrepresent actual sustained output.
 - **Falsifying experiment / counter:** At matched input and prior work, one common change in recruited impulses explains early and late veto across gaps, with preserved local invasion per somatic spike, release per arrival, receptor response, reversal and strong-input responses. No residual timing or ion dependence remains.
 - **Transfer limit to WWOX:** The Wwox comparison measures spontaneous events with imposed internal chloride. Trains are from separate mice without the disease contrast. Models are conditional, with no compound efficacy or exposure estimate.
+- **30 December · LL4-VGAT-20261230.** [Vesicle loading and release](drug_repurposing/vesicle_loading/README.md). A small spontaneous response can reflect fewer coordinated fusions, less released per fusion or altered receptor gain. Compare stored amount in the available pool with discharge and effective inhibition. The P17 pump-sector RNA shift recurs outside inhibitory profiles. The relative substrate carrier advantage changes sign with selection. No compound promotion.
 - - [Evidence, decision and reproducible contrasts](drug_repurposing/inhibition_return/README.md)
 - - Related portfolio entries RP-077 and RP-082.
 - **Not medical advice.**
@@ -7826,7 +7827,31 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](protection_activation_recovery/lags319.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-406 — Could heterogeneous attenuation account for smaller and apparently less frequent spontaneous inhibitory currents at unchanged generation?
+### DL-MECH-406 — A compensated second response could consume more fusions and reduce the next inhibitory reserve
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-VES-20261230. Conditional model from PMID 31050701 Fig. 3, 33020662 Fig. 7 and 36073542 Table 3. Distinct preparations. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/vesicle-cost.json`.
+- **Causal statement:** If less GABA is released per fusion, additional fusions could preserve the second output yet increase energy expenditure per delivered molecule, leaving less reserve for the next input. A receiver change can instead raise cost per effect with normal cost per molecule.
+- **Falsifying experiment / counter:** Drop the fusion-cost explanation if fusion demand and expenditure per delivered GABA remain comparable across histories with matched prior output, or if inhibitory failure precedes any loss of reserve. Reassess receiver and spike arrival.
+- **Transfer limit to WWOX:** The studies do not pair transmitter release, fusion, energetic expenditure and the next response. Ratios constructed across experiments cannot establish cost. No direct WWOX result.
+- [Conditional cost calculation](vesicle_recovery_20261230/v14.md)
+- [Repeated responses](vesicle_recovery_20261230/v7.md)
+- **Not medical advice.**
+
+### DL-MECH-407 — Delayed coat removal could limit vesicle acidification after membrane entry in WWOX loss
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-VES-20261230. Transfer from PMID 29652249 Fig. 4 and 29953872 Fig. 6. Wwox RNA comparisons in vesicle_recovery_20261230/v3.md. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/vesicle-uncoating.json`.
+- **Causal statement:** A membrane can return to the inhibitory terminal while its coat still restricts proton pump function. This could couple delayed reuse to low GABA per fusion. DL-MECH-196 asks the opposite question of impaired filling reducing the cycling pool.
+- **Falsifying experiment / counter:** Deprioritize if coat clearance follows normal timing after matching membrane entry and prior work, or if uncoated vesicles still show the same gradient defect at equal energy availability.
+- **Transfer limit to WWOX:** No direct paired measurement in WWOX-null terminals. No consistent combined loss of endophilins in the selected RNA panels. The relative contribution of coated intermediates can vary.
+- [Mechanistic contrast](vesicle_recovery_20261230/v3.md)
+- [Pump and membrane counterexample](vesicle_recovery_20261230/v12.md)
+- **Not medical advice.**
+
+### DL-MECH-408 — Could heterogeneous attenuation account for smaller and apparently less frequent spontaneous inhibitory currents at unchanged generation?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7837,7 +7862,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 320 · Can small currents mimic a presynaptic failure?](protection_activation_recovery/detection320.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-407 — Can a channel-associated signal persist when inhibitory selection no longer depends on the GABA machinery?
+### DL-MECH-409 — Can a channel-associated signal persist when inhibitory selection no longer depends on the GABA machinery?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7848,7 +7873,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 321 · Which inhibitory signal survives an independent population definition?](protection_activation_recovery/lineage321.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-408 — Does the lower channel ratio identify a general deficit in surviving PV cells?
+### DL-MECH-410 — Does the lower channel ratio identify a general deficit in surviving PV cells?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7859,7 +7884,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](protection_activation_recovery/within322.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-409 — Does measured nuclear composition explain the opposite sign of the channel ratio in bulk?
+### DL-MECH-411 — Does measured nuclear composition explain the opposite sign of the channel ratio in bulk?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7870,7 +7895,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 323 · The sign reverses between tissue and nuclei](protection_activation_recovery/compartment323.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-410 — Is the regional channel ratio evidence of reduced Kv3.1 in the relevant neurons?
+### DL-MECH-412 — Is the regional channel ratio evidence of reduced Kv3.1 in the relevant neurons?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7881,7 +7906,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 324 · A rare denominator in the cerebellum](protection_activation_recovery/cerebellum324.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-411 — Does the transcript shift identify more usable channels at the terminal?
+### DL-MECH-413 — Does the transcript shift identify more usable channels at the terminal?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7892,7 +7917,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 325 · Resolve channel identity before interpreting a change in its share](protection_activation_recovery/entity325.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-412 — Can a smaller inhibitory test current mask better chloride handling?
+### DL-MECH-414 — Can a smaller inhibitory test current mask better chloride handling?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7903,7 +7928,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 326 · Chloride recovery can change the interpretation of a smaller current](protection_activation_recovery/shunt326.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-413 — Does the lower inhibitory Clcn2 estimate survive changing cell selection?
+### DL-MECH-415 — Does the lower inhibitory Clcn2 estimate survive changing cell selection?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7914,7 +7939,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](protection_activation_recovery/source327.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-414 — Would making more GABA available necessarily improve the next phasic response?
+### DL-MECH-416 — Would making more GABA available necessarily improve the next phasic response?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7925,7 +7950,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 328 · An uncommon transporter contrast and a separate receptor clock](protection_activation_recovery/rivals328.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-415 — Would the transporter pattern establish an intrinsic PV chloride deficit?
+### DL-MECH-417 — Would the transporter pattern establish an intrinsic PV chloride deficit?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7936,7 +7961,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 329 · A transcript contrast and an independent chloride challenge](protection_activation_recovery/conditional329.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-416 — Is a different response to matched stimulation enough to assign a target-intrinsic deficit?
+### DL-MECH-418 — Is a different response to matched stimulation enough to assign a target-intrinsic deficit?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7947,7 +7972,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 330 · Separate changing the animals from changing the weights](protection_activation_recovery/balance330.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-417 — Does reduced sustained firing identify exhaustion in a stimulated interneuron?
+### DL-MECH-419 — Does reduced sustained firing identify exhaustion in a stimulated interneuron?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7958,7 +7983,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 331 · What if recruited interneurons lose their excitatory drive?](protection_activation_recovery/drive331.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-418 — Does an improving inhibitory rate mean useful output has recovered?
+### DL-MECH-420 — Does an improving inhibitory rate mean useful output has recovered?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7969,7 +7994,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 332 · The minimum is part of the scale](protection_activation_recovery/scale332.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-419 — Could a functional human signal independently justify advancing the pair?
+### DL-MECH-421 — Could a functional human signal independently justify advancing the pair?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7980,7 +8005,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 333 · What did AUT00206 change beyond an imaging response?](protection_activation_recovery/hearing333.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-420 — Would the time of maximal separation identify the component needing support?
+### DL-MECH-422 — Would the time of maximal separation identify the component needing support?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -7991,7 +8016,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](protection_activation_recovery/clocks334.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-421 — Can a third challenge localize the mechanism behind a smaller second response?
+### DL-MECH-423 — Can a third challenge localize the mechanism behind a smaller second response?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8002,7 +8027,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 335 · What a third response can resolve](protection_activation_recovery/repeat335.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-422 — Can a more economical release mechanism be less efficient functionally?
+### DL-MECH-424 — Can a more economical release mechanism be less efficient functionally?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8013,7 +8038,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](protection_activation_recovery/ident336.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-423 — Does concordance across bulk groups persist at the resolution needed for a combination?
+### DL-MECH-425 — Does concordance across bulk groups persist at the resolution needed for a combination?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8024,7 +8049,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 337 · At what resolution is the apparent agreement preserved?](protection_activation_recovery/matched337.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-424 — Is the case for testing a pair supported by two consistently lower markers?
+### DL-MECH-426 — Is the case for testing a pair supported by two consistently lower markers?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8035,7 +8060,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 338 · Is there a consistent molecular argument for a dual intervention?](protection_activation_recovery/anchors338.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-425 — Does the selected neuronal contrast support choosing a drug for a specific receptor population?
+### DL-MECH-427 — Does the selected neuronal contrast support choosing a drug for a specific receptor population?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8046,7 +8071,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](protection_activation_recovery/subunit339.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-426 — Does an apparent recovery of late charge establish restoration of a useful response?
+### DL-MECH-428 — Does an apparent recovery of late charge establish restoration of a useful response?
 
 - **Tag:** IPOTESI
 - **Status:** open

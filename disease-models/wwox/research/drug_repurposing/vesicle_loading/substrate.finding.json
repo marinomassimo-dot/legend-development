@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-substrate",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "substrate.md",
+  "source_blob": "45e91df35cae454421ff80bdbe4978394bde00f5",
+  "line": 16,
+  "topics": [
+    "GABA",
+    "Glutamine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:vesicle-loading-assembly",
+    "finding:inhibition-return-glutamine"
+  ],
+  "context": "P17 hippocampus, two overlapping inhibitory definitions.",
+  "endpoint": "Which substrate entry route is less challenged at RNA level?",
+  "finding": "Slc38a1 estimates were 1.227 and 1.666 and Slc16a7 estimates 0.659 and 0.869.",
+  "limits": "One pool per arm. No evidence that glutamine reaches the terminal, is converted or improves inhibition. Other models disagree.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "MECH",
+ "title": "A compensated second response could consume more fusions and reduce the next inhibitory reserve",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-VES-20261230. Conditional model from PMID 31050701 Fig. 3, 33020662 Fig. 7 and 36073542 Table 3. Distinct preparations.",
+ "causal_statement": "If less GABA is released per fusion, additional fusions could preserve the second output yet increase energy expenditure per delivered molecule, leaving less reserve for the next input. A receiver change can instead raise cost per effect with normal cost per molecule.",
+ "falsifier": "Drop the fusion-cost explanation if fusion demand and expenditure per delivered GABA remain comparable across histories with matched prior output, or if inhibitory failure precedes any loss of reserve. Reassess receiver and spike arrival.",
+ "transfer_limit": "The studies do not pair transmitter release, fusion, energetic expenditure and the next response. Ratios constructed across experiments cannot establish cost. No direct WWOX result.",
+ "links": [
+  "[Conditional cost calculation](vesicle_recovery_20261230/v14.md)",
+  "[Repeated responses](vesicle_recovery_20261230/v7.md)"
+ ]
+}

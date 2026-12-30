@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-loading-pv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VL2.md",
+  "source_blob": "35d5280396c89c1ee04f53bee0a45782c81c42b7",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "VGAT",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:vesicle-loading-specificity",
+    "finding:inhibition-return-mosaic"
+  ],
+  "context": "P37 and P42 mouse cortical parvalbumin profiles assigned to Wwox or Slc32a1 guides.",
+  "endpoint": "Is loss of Slc32a1 RNA common to both perturbations?",
+  "finding": "Slc32a1 relative to matched controls was 0.993 with Wwox assignment and 0.551 with direct Slc32a1 assignment.",
+  "limits": "Wwox RNA was 0.761 of control. Mosaic assignment does not establish a null terminal. Age differs from juvenile recordings.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

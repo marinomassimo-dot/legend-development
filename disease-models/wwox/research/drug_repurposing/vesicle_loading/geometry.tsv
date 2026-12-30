@@ -1,0 +1,7 @@
+quantity	low	center	high
+perimeter	0.934426	0.945355	0.956284
+particles_per_vesicle	0.829545	0.840909	0.852273
+per_projected_area	0.907123	0.940934	0.976087
+per_sphere_volume	0.948592	0.995323	1.044584
+per_reported_volume	0.90168	0.914032	0.926383
+fusion_multiplier_if_released	1.173333	1.189189	1.205479

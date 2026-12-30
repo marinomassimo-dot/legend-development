@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-mimic",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VL5.md",
+  "source_blob": "73e58456d9c0fc8ceadd4a3e9915049eb97a9717",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "Measurement uncertainty",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-loading-amplitude",
+    "finding:inhibition-return-inverse"
+  ],
+  "context": "Synthetic matched baseline 1227 with an illustrative adaptive threshold.",
+  "endpoint": "Can fewer synchronous contributions mimic lower delivery per fusion?",
+  "finding": "Relative detected amplitudes were 0.476 under contribution loss and 0.481 under cargo scaling.",
+  "limits": "Selected counterexample. No parameters estimated from animals. Linear target gain can reproduce cargo scaling exactly.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-34634460",
+    "vgat-display-20261230"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-context",
+  "source": "v6.md",
+  "classification": "DATA",
+  "topics": [
+    "WWOX",
+    "ATP6V0B",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-v0b"
+  ],
+  "context": "External adult Wwox P47T and human silencing challenges to the selected RNA finding.",
+  "endpoint": "Atp6v0b estimated abundance and balance to Atp6v1a",
+  "finding": "By deposited adult P47T labels Atp6v0b is 1.151 to 1.319 of control across four regions. In H9 neurons it falls to 0.502 by CAGE TPM and becomes 1.297 relative to three vesicle markers.",
+  "limits": "Different allele and stage. Regions share animal labels. H9 has one library per condition. No presynaptic protein or pump activity.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425",
+    "geo-gse126075"
+  ],
+  "source_blob": "fbd7690c510a9f1ae9e04906d9117524f0e37cb7",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

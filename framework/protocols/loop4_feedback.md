@@ -8,20 +8,25 @@ Import [loop4_checks.py](../scripts/loop4_checks.py) from the framework scripts 
 
 - **Extending an analysis.** Call `baseline` per endpoint with the reproduced and independent reference value, ordered pairs of axis name and size, settings and a justified tolerance. Check the original result before the extension. Matching configurations alone cannot establish calibration. Keep a failed endpoint unresolved.
 - **Changing the comparison.** Pair by stable unit and condition, including compound and arm when relevant. Compare values and counts, preserve unmatched cases, show missing levels and reused units. Compare the chosen example with all eligible alternatives. Keep outcomes out of matching variables. Where relevant, contrast common input with common state.
-- **Selection.** Use `selection` with original, retained and adjusted unit IDs and the three estimates on the same scale. Report loss of support separately from adjustment. To isolate control choice, freeze target IDs and weights, vary controls alone and report that difference separately. Treat missing overlap as unresolved.
+- **Endpoint labels.** Before normalization, use `endpoint_audit(times, trajectories, endpoint, label=...)` per condition on a common time grid and precision. It compares exact values with multiplicity at every time and flags identical full rows by zero-based index. Check their provenance before excluding anything. Keep ambiguous or conflicting labels unresolved.
+- **Position and reuse.** When observations can contribute in multiple positions, retain aggregate counts by position, condition and joint membership on the first pass, including denominators, source version and settings. Compare strata before pooling. Marginal counts alone cannot recover overlap.
+- **Normalized comparisons.** Put the absolute initial and series means beside each ratio. Show which units overlap and whether the paired covariance is available. If absent, keep paired uncertainty unresolved. For example, 2/4 and 20/40 both give 0.5 while the outputs differ tenfold.
+- **Selection.** Before scaling up, call `selection` with original, retained and adjusted unit IDs. Compare unrestricted, retained unweighted and weighted contrasts on the same scale. Supply `neutral=0` for differences or `neutral=1` for ratios to locate strict reversals. To isolate control choice, freeze target IDs and weights, vary controls alone and report that difference separately. Treat missing overlap as unresolved.
 - **Replay.** Save required inputs, relative times and settings at first pass. Use atomic resumable blocks for costly work and validate them before reuse. Call `coverage` per table with expected keys, keys of rows actually compared, required and available inputs. Report mismatches separately even at full coverage. A subset stays partial.
+- **Regeneration.** For deterministic traces, report `replay_blocks(expected, regenerated)` separately from table coverage. Map each unique setting to its block's lowercase SHA-256 digest. Freeze the expected map first. Count only blocks produced in this run, excluding cache hits. Keep both missing and changed settings visible.
 
 ```python
 from loop4_checks import baseline, coverage, selection
 axes = (("unit", 2), ("time", 2))
 baseline("reference", 1.0, 1.0, axes=axes, reference_axes=(("unit", 2), ("time", 2)),
          settings={"sd": 50}, reference_settings={"sd": 50}, atol=.001)
-selection(range(40), range(33), range(33), before=1.094, restricted=1.003, after=1.)
+selection(range(40), range(33), range(33), before=1.094, restricted=1.003, after=1., neutral=1.)
 coverage("order", range(196), range(136), required=["start", "gap"], available=[])
 ```
 
 ## Concurrent work
 
+- A [task close](../scripts/task_close.py) dry run warns if a changed task marked complete still has an open queue. Follow the printed `mandate_continuity.py status --record` command and check each queue against its evidence. Only the owner reconciles its state within mandate.
 - Before committing findings, run `python3 framework/scripts/loop4_checks.py` with the changed `*.finding.json` paths. It checks active IDs in the batch, evidence keys with the graph's own validator, source hashes and locators. Check edges in the usual exported graph.
 - Use [discovery_lead.py](../scripts/discovery_lead.py) to stage specs by actor. Once integrated, assign numbers on current main with `append --staged` and review before authorized `--apply`. A task close dry run warns on conflicting new headings. Reconcile cross-references without changing finding IDs.
 - The [receipt](fulltext_read_receipt.md) rechain command flags parallel null parents before computing the chain. Run its dry preview first. Preserve both originals, verify chronology and real ancestry, and keep unresolved conflicts explicit.

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-loading-alignment",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VL15.md",
+  "source_blob": "a424ad269a322b11608015f9ef44a54da18e72a0",
+  "line": 9,
+  "topics": [
+    "GABA",
+    "Synaptic recovery",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-loading-mimic",
+    "finding:vesicle-loading-amplitude"
+  ],
+  "context": "Synthetic matched settings with post-detection alignment.",
+  "endpoint": "Can dispersion alone account for the small detected responses?",
+  "finding": "Some settings reproduce waveform shape. None with dispersion alone also match counts and amplitudes within the selected linear criteria.",
+  "limits": "Selected transfer functions, noise and windows. This does not exclude other latency distributions or identify refilling.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-34634460",
+    "vgat-display-20261230"
+  ],
+  "show_limits": true
+}

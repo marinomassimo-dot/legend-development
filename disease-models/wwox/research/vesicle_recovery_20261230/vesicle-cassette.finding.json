@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-cassette",
+  "source": "v11.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP6V0A1",
+    "alternative splicing"
+  ],
+  "related": [
+    "finding:vesicle-a1"
+  ],
+  "context": "Reanalysis of the same six human organoid libraries with centered paths and cross-species short-event controls.",
+  "endpoint": "ATP6V0A1 C-associated junction use",
+  "finding": "The apparent human decrease changes from about eight percentage points to +0.84 points with a centered quality-filtered signature. Independent support for a human switch fails. The P17 hippocampal question remains conditional.",
+  "limits": "Positions affect support. Only three closely matched control genes at the main human floor. Mouse RNA estimates do not establish terminal localization or mechanism.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243",
+    "geo-gse158681",
+    "geo-gse158682",
+    "pmid-25838543"
+  ],
+  "source_blob": "bbfc5df1aae3543dbdcefe5f5863bb4cb4407add",
+  "line": 3,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}
