@@ -4,6 +4,24 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 323 · 2026-12-30 13:33:46 UTC
+
+[Paired delivery review](2026-12-30.46.json) · [Evidence and decision](../../protection_activation_recovery/compartment323.md)
+
+Delivery assessment unchanged. Less support for assigning a shared tissue signature to the responsive compartment.
+
+### Cycle 322 · 2026-12-30 13:20:22 UTC
+
+[Paired delivery review](2026-12-30.45.json) · [Evidence and decision](../../protection_activation_recovery/within322.md)
+
+The dual-probe hold remains. Neither residual current nor exposure in matched cells has been shown.
+
+### Cycle 321 · 2026-12-30 13:13:59 UTC
+
+[Paired delivery review](2026-12-30.44.json) · [Evidence and decision](../../protection_activation_recovery/lineage321.md)
+
+Both pairs remain conditional on confirming the limiting process. No new central exposure evidence.
+
 ### Cycle 320 · 2026-12-30 13:00:43 UTC
 
 [Paired delivery review](2026-12-30.43.json) · [Evidence and decision](../../protection_activation_recovery/detection320.md)

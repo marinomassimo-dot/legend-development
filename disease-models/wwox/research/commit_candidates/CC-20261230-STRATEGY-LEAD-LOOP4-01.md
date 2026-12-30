@@ -61,3 +61,15 @@ Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual s
 ### [Cycle 320 · Can small currents mimic a presynaptic failure?](../protection_activation_recovery/detection320.md)
 
 Reject a presynaptic assignment from the spontaneous frequency alone. Unequal attenuation can reproduce the summaries at fixed event generation. The empirical unit behind the reported SDs and the rate summary is uncertain. Calculations are conditional counterexamples.
+
+### [Cycle 321 · Which inhibitory signal survives an independent population definition?](../protection_activation_recovery/lineage321.md)
+
+Prioritize the subtype check of Kcnc1. Drop the interpretation of a stable transporter deficit from selected nuclei. Pooled P17 nuclei. Alternate marker selection changes composition. Currents, vesicles and drug effects remain unmeasured.
+
+### [Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](../protection_activation_recovery/within322.md)
+
+The mixed hippocampal RNA ratio persists with measured state adjustment. A general PV-intrinsic explanation loses support in the cortical mosaic. Region and timing differ. Loss and pharmacological gain are asymmetric.
+
+### [Cycle 323 · The sign reverses between tissue and nuclei](../protection_activation_recovery/compartment323.md)
+
+Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei. Healthy reference recordings. Mixed developmental and anatomic contexts in disease comparisons.

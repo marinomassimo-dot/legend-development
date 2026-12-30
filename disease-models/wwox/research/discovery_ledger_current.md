@@ -7836,3 +7836,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The empirical unit behind the reported SDs and the rate summary is uncertain. Calculations are conditional counterexamples.
 - [Cycle 320 · Can small currents mimic a presynaptic failure?](protection_activation_recovery/detection320.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-407 — Can a channel-associated signal persist when inhibitory selection no longer depends on the GABA machinery?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 321 · RP-082.
+- **Causal statement:** Selection could obscure the distinction between availability of inhibitory axons and loss of Kv3-sensitive current.
+- **Falsifying experiment / counter:** If the channel difference disappears within comparable cell types, test recruitment and cell abundance before attempting channel modulation.
+- **Transfer limit to WWOX:** Pooled P17 nuclei. Alternate marker selection changes composition. Currents, vesicles and drug effects remain unmeasured.
+- [Cycle 321 · Which inhibitory signal survives an independent population definition?](protection_activation_recovery/lineage321.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-408 — Does the lower channel ratio identify a general deficit in surviving PV cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 322 · RP-082.
+- **Causal statement:** Kcnc2 signal may partly reflect expression in another class rather than a reserve within the affected axon.
+- **Falsifying experiment / counter:** A reproducible within-class decrement in both channel current and late inhibition at matched maturity would strengthen the intrinsic explanation.
+- **Transfer limit to WWOX:** Region and timing differ. Loss and pharmacological gain are asymmetric.
+- [Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](protection_activation_recovery/within322.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-409 — Does measured nuclear composition explain the opposite sign of the channel ratio in bulk?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 323 · RP-082.
+- **Causal statement:** An apparent cellular deficit may be an artifact of pooling compartments.
+- **Falsifying experiment / counter:** Persistence after common-mixture standardization argues against a sufficient effect of the measured shares. Matched compartments from the same material are still needed.
+- **Transfer limit to WWOX:** Healthy reference recordings. Mixed developmental and anatomic contexts in disease comparisons.
+- [Cycle 323 · The sign reverses between tissue and nuclei](protection_activation_recovery/compartment323.md) · RP-082
+- **Not medical advice.**

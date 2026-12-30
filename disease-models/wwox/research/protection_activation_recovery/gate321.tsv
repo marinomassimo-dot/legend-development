@@ -1,0 +1,5 @@
+arm	threshold	original	lineage	overlap	original_only	lineage_only
+control	2	74	59	42	32	17
+control	3	18	25	5	13	20
+loss	2	58	37	29	29	8
+loss	3	12	8	2	10	6

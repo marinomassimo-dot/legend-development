@@ -1,0 +1,32 @@
+{
+  "id": "par-choice323",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "compartment323.md",
+  "line": 13,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "KCNC1",
+    "KCNC2"
+  ],
+  "related": [
+    "finding:par-slope323",
+    "finding:par-region323",
+    "finding:par-priority322"
+  ],
+  "context": "WWOX · cycle 323 · public research",
+  "endpoint": "Decision",
+  "finding": "Use weak-input and late inhibitory efficacy as independent checks. Do not select by the tissue ratio.",
+  "limits": "The contrast between nuclear and bulk RNA is not a channel activity measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.46",
+  "evidence_sets": [
+    "gse158681",
+    "gse158684",
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "2a9d8be899a3f162385c32abcc5447d5a1eae5b2",
+  "portfolio": "RP-082"
+}

@@ -539,18 +539,117 @@
       "steps": [
         {
           "step": "Does rescue of receptor localization in the Np65 literature also restore evoked inhibition, and can calcium handling mimic it?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lineage321.md"
         },
         {
           "step": "Which presynaptic and receptor signals survive a cell-composition challenge in the Wwox material?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lineage321.md"
         },
         {
           "step": "Can an independent measure of contact availability discriminate weak responses from missing connections?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lineage321.md"
         },
         {
           "step": "Which finding would redirect the first comparison from Kv3-sensitive recruitment to the target cell?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lineage321.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.44.json"
+        }
+      ],
+      "finished": "2026-12-30T13:13:59Z"
+    },
+    "OBJ_322": {
+      "order": 322,
+      "started": "2026-12-30T13:14:28Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/lineage321.md",
+      "steps": [
+        {
+          "step": "Does the disparity in Kcnc1 versus Kcnc2 survive direct composition adjustment for inhibitory subtypes and maturity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/within322.md"
+        },
+        {
+          "step": "In the separate postnatal mosaic model, is a similar disparity visible within identified Pvalb and Sst populations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/within322.md"
+        },
+        {
+          "step": "Can loss of Kv3.1 be pharmacologically compensated by residual Kv3.2, or would reduced target abundance defeat that strategy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/within322.md"
+        },
+        {
+          "step": "Which functional comparison could distinguish a surviving but unresponsive terminal from an input that never reaches it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/within322.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.45.json"
+        }
+      ],
+      "finished": "2026-12-30T13:20:22Z"
+    },
+    "OBJ_323": {
+      "order": 323,
+      "started": "2026-12-30T13:21:13Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/within322.md",
+      "steps": [
+        {
+          "step": "Does stronger Kv3 current carry a penalty for the first weak stimulus, axonal calcium or inhibition per successful spike?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/compartment323.md"
+        },
+        {
+          "step": "Can the two roles be separated on publicly available healthy inhibitory pairs at near-threshold recruitment and across repeated inputs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/compartment323.md"
+        },
+        {
+          "step": "Is the apparent Kcnc1 versus Kcnc2 disparity seen in the other Wwox brain regions and in the milder missense model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/compartment323.md"
+        },
+        {
+          "step": "Which pharmacological comparison distinguishes a useful modulator from increased firing without improved control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/compartment323.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.46.json"
+        }
+      ],
+      "finished": "2026-12-30T13:33:46Z"
+    },
+    "OBJ_324": {
+      "order": 324,
+      "started": "2026-12-30T13:34:27Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/compartment323.md",
+      "steps": [
+        {
+          "step": "What explains the cerebellar contrast in the P47T model once sex, developmental compartment and library scale are separated?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which cerebellar populations are likely to contribute the two channel signals and which functional costs could escape a cortical assay?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the channel imbalance associated with altered splicing or relative transcript representation in the P17 models?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which comparison can identify an effect on weak recruitment that differs from one on maintenance without using subtype abundance as a surrogate?",
           "status": "TODO"
         },
         {
@@ -676,12 +775,14 @@
       "reader": "Independent pharmacological reader 4",
       "brief": "If Kcnc1 falls relative to Kcnc2 across a mixed inhibitory population, what pharmacological opportunity or simpler comparator would make a causal difference?",
       "method": "Fresh Galeno 2.0 plus Explore First 3.5. Public abstracts only, read-only neutral packet, no rankings. Codex default model, separate context.",
-      "state": "planned",
-      "utc": "2026-12-30T13:06:31Z"
+      "state": "returned",
+      "utc": "2026-12-30T13:06:31Z",
+      "evidence": "Reader ph321 verified Galeno 2.0 and Explore First 3.5. Disclosed prior method context on AUT00206 and limited assessment to public abstracts without rankings. Afferent recruitment may be preserved despite intrinsic deficits. Checked Dravet comparisons directly and retained the functional control without elevating the NaV1.1 peptide.",
+      "last_update": "2026-12-30T13:13:13Z"
     }
   ],
-  "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Does rescue of receptor localization in the Np65 literature also restore evoked inhibition, and can calcium handling mimic it? ",
+  "RELEASE_STATUS": "Cycles through 319 integrated on local main at 2350aa3df. Changed-file precheck 753 files, zero blocks. Manual comparison of flagged generated HTML against 0febab085 found only receipt counters changed. Clean-clone battery 20261230-125820-9cacedfb, full release and online verification tracked separately.",
+  "NEXT_ACTION": "What explains the cerebellar contrast in the P47T model once sex, developmental compartment and library scale are separated? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -692,8 +793,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T13:06:31Z",
-  "LAST_VERIFIED_BASE": "2350aa3dfc62aff4374b16b07bdba41b7e1b4e27",
+  "UPDATED_UTC": "2026-12-30T13:34:27Z",
+  "LAST_VERIFIED_BASE": "06c2518122f5631b53771f3dd4ef7754076480d4",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -718,7 +819,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/detection320.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/compartment323.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -1058,6 +1159,65 @@
       "par-markers320",
       "par-mini320",
       "par-choice320"
+    ]
+  },
+  "WAVE_321_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/lineage321.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/lineage321.md#next-four",
+    "review": "2026-12-30.44",
+    "decision": "Prioritize the subtype check of Kcnc1. Drop the interpretation of a stable transporter deficit from selected nuclei. Both pairs remain conditional on confirming the limiting process. No new central exposure evidence.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T13:13:59Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-overlap321",
+      "par-attrition321",
+      "par-current321",
+      "par-prevent321",
+      "par-sites321",
+      "par-afferent321",
+      "par-choice321"
+    ]
+  },
+  "WAVE_322_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/within322.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/within322.md#next-four",
+    "review": "2026-12-30.45",
+    "decision": "The mixed hippocampal RNA ratio persists with measured state adjustment. A general PV-intrinsic explanation loses support in the cortical mosaic. The dual-probe hold remains. Neither residual current nor exposure in matched cells has been shown.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T13:20:22Z",
+    "reviewed_pairs": [
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-within322",
+      "par-sensitivity322",
+      "par-cortex322",
+      "par-layer322",
+      "par-direction322",
+      "par-priority322"
+    ]
+  },
+  "WAVE_323_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/compartment323.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/compartment323.md#next-four",
+    "review": "2026-12-30.46",
+    "decision": "Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei. Delivery assessment unchanged. Less support for assigning a shared tissue signature to the responsive compartment.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T13:33:46Z",
+    "reviewed_pairs": [
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-compartment323",
+      "par-mix323",
+      "par-region323",
+      "par-cost323",
+      "par-slope323",
+      "par-choice323"
     ]
   }
 }

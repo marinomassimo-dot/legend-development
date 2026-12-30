@@ -1,0 +1,5 @@
+match	unit	eligible_pairs	slices	n	median_upstroke_change	median_late_mV	up	up_late	up_first	up_first_late	up_earlier	up_earlier_late	rho_late	min_drop_slice	max_drop_slice
+base	connection	19	16	19	1.5156022	0.0096719	12	6	8	4	11	5	-0.0631579	-0.250774	0.0637255
+base	slice	19	16	16	1.6475607	0.0312473	11	6	7	4	10	5	-0.0264706	-0.2464286	0.0892857
+amp	connection	21	18	21	1.2630129	0.0748853	14	9	12	8	12	7	-0.3194805	-0.4180451	-0.2150376
+amp	slice	21	18	18	1.1523449	0.0726078	12	8	10	7	11	7	-0.1909185	-0.2867647	-0.0416667

@@ -1,0 +1,28 @@
+{
+  "id": "par-sensitivity322",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "within322.md",
+  "line": 5,
+  "topics": [
+    "SST",
+    "PVALB",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-within322",
+    "finding:par-overlap321"
+  ],
+  "context": "WWOX · cycle 322 · public research",
+  "endpoint": "Stress test",
+  "finding": "After splitting by Sst detection, single-profile omission can allow reversal in either subset in some specifications.",
+  "limits": "Sparse signals. Omission keeps the other profile weights proportional, without rematching.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.45",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "c923bc133b643300bcb7e10b84e3d937ad3aa6c8",
+  "portfolio": "RP-082"
+}

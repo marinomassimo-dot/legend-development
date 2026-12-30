@@ -505,3 +505,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](lags319.md) · Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.
 
 [Cycle 320 · Can small currents mimic a presynaptic failure?](detection320.md) · Reject a presynaptic assignment from the spontaneous frequency alone. Unequal attenuation can reproduce the summaries at fixed event generation.
+
+[Cycle 321 · Which inhibitory signal survives an independent population definition?](lineage321.md) · Prioritize the subtype check of Kcnc1. Drop the interpretation of a stable transporter deficit from selected nuclei.
+
+[Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](within322.md) · The mixed hippocampal RNA ratio persists with measured state adjustment. A general PV-intrinsic explanation loses support in the cortical mosaic.
+
+[Cycle 323 · The sign reverses between tissue and nuclei](compartment323.md) · Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei.

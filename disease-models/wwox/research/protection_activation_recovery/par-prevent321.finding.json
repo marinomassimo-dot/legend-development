@@ -1,0 +1,29 @@
+{
+  "id": "par-prevent321",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lineage321.md",
+  "line": 11,
+  "topics": [
+    "Np65",
+    "NPTN",
+    "GABA-A",
+    "PMCA"
+  ],
+  "related": [
+    "finding:par-mini320"
+  ],
+  "context": "WWOX · cycle 321 · public research",
+  "endpoint": "Isoform cross-check",
+  "finding": "Co-delivery at deletion separates Np55 and Np65 on receptor surface ratios. Current rescue contrasts were each tested against their own control.",
+  "limits": "Reanalysis of the same experiment. Does not establish delayed rescue or a direct isoform interaction for evoked current.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.44",
+  "evidence_sets": [
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "1783466d5dc826eff3d141b5966382896c6fbe4c",
+  "portfolio": "RP-082",
+  "pmid": "43099216"
+}
