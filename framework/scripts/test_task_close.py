@@ -48,6 +48,15 @@ class TaskClosure(unittest.TestCase):
         run(["merge-base", "--is-ancestor", self.tip, "main"], self.repo)
         self.assertEqual("", run(["status", "--porcelain"], self.repo))
 
+    def test_warn_about_parallel_numbering_on_dry_run(self):
+        path = "disease-models/demo/research/discovery_ledger_current.md"
+        for root, title in ((self.repo, "Alpha"), (self.wt, "Beta")):
+            (root / path).parent.mkdir(parents=True)
+            commit(root, path, "### DL-MECH-32 " + title)
+        result = run_cli(self.wt, "--dry-run")
+        self.assertIn("Review DL-MECH-32", result.stderr)
+        self.assertIn("Alpha", (self.repo / path).read_text())
+
     def test_optional_removal(self):
         tc.close_task(self.wt, remove_worktree=True)
         self.assertFalse(self.wt.exists())

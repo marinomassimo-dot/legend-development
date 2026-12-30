@@ -452,6 +452,15 @@ def portfolio_notes(g, files):
     return notes
 
 
+def evidence_sets(row, path):
+    sets = row.get("evidence_sets", [])
+    if (not isinstance(sets, list) or len(sets) > 32
+            or not all(isinstance(k, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,95}", k) for k in sets)
+            or len(sets) != len(set(sets))):
+        raise ValueError(f"{path}: invalid evidence_sets")
+    return sets
+
+
 def classified_findings(g, records, files, root):
     """Only explicit, version-bound statements may create scientific navigation edges."""
     notes = portfolio_notes(g, files)
@@ -518,11 +527,7 @@ def classified_findings(g, records, files, root):
             raise ValueError(f"{path}: show_limits must be boolean")
         if row.get("show_limits"):
             details["show_limits"] = True
-        sets = row.get("evidence_sets", [])
-        if (not isinstance(sets, list) or len(sets) > 32
-                or not all(isinstance(k, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,95}", k) for k in sets)
-                or len(sets) != len(set(sets))):
-            raise ValueError(f"{path}: invalid evidence_sets")
+        sets = evidence_sets(row, path)
         if sets:
             details["evidence_sets"] = sorted(sets)
         nid = g.node("finding:" + ident, "classified finding", field("finding"),

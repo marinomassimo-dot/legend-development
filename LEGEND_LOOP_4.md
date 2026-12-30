@@ -55,34 +55,32 @@ Use Galeno to check target exposure and feasibility after ideas emerge. For a pr
 
 **Preserve intuition, expand imagination and keep the way back to the simplest explanation open.**
 
+**Foundation funding.** Resolve uncertainty in silico where possible and leave remaining doubts explicit. Consider funded experiments only downstream of robust in silico analysis and compelling evidence for a highly promising drug candidate suitable for pediatric use with a very favorable cost–benefit balance. A request to clear a doubt alone is ineligible. Funding remains an operator decision.
+
 ## One complete cycle
 
-- Begin with an unrestricted assessment. Revisit it with Explore First when available. From a possible later state, reason backwards to alternative explanations, then forwards to a different prediction. Ask which observation could change the decision. Retain the simpler explanation when it fits.
-- Develop **all four** directions, giving extra attention to the intersection most likely to change the next comparison. Record a new measurement, primary-source check or explicit negative result per direction. Identify shared samples, opposing evidence and transfer limits. Mark unresolved comparisons explicitly.
+- Begin with an unrestricted assessment. The lead uses [Explore First](#galeno-v20) in every cycle, including on resume. Load once per context after the initial judgment and reapply without repeating the brief. From a possible later state, reason backwards to alternative explanations, then forwards to a different prediction. Ask which observation could change the decision. Retain the simpler explanation when it fits.
+- Develop **all four** directions, giving extra attention to the intersection most likely to change the next comparison. Record a new measurement, primary-source check or explicit negative result per direction. Identify shared samples, opposing evidence and transfer limits. When relevant, [check](framework/protocols/loop4_feedback.md) baseline and calibration per endpoint, selection before adjustment and replay coverage per table. Mark unresolved comparisons explicitly.
 - Near cycle close, consider a blind pass on one consequential judgment, including apparent consensus. Record the lead’s provisional view privately before dispatch, then reconcile once or mark pending without delaying closure.
 - When choosing the next four questions, use any [fresh perspective](#fresh-perspectives-during-the-run) available. Update the relevant records and verify their derived views. Report one row per completed cycle with all four findings, changes in priority, outstanding gaps and publication status. A partial cycle stays visible as partial.
 - Start the next cycle only while authorized and before the original deadline. At expiry finish only the cycle already underway, then report. A pause or stop takes precedence. For a 09:00–11:00 UTC run resumed at 10:40, only 20 minutes remain for starting work. A new chat never resets the clock.
-- At the **end of the whole timed run**, after the usual Atlas, graph, registry and operator updates, apply the [Harness Feedback Loop](#harness-feedback-loop) if open. Never delay the report for delivery.
+- At the **end of the whole timed run**, after the usual Atlas, graph, registry and operator updates, apply the [Harness Feedback Loop](#harness-feedback-loop). Never delay the report for delivery.
 
 ## Harness Feedback Loop
 
-For the next **20 completed timed runs combined**, only the lead (Strategy Lead, Lavoisier, Kepler or Galeno) reports. Use the same task ID through handoffs and a distinct ID per new window. Exclude individual four-question cycles, consultations, pauses, cancellations and incomplete runs. Check `python3 framework/scripts/harness_feedback.py` at close. Skip the pilot once CLOSED. All original time, privacy, read-only and contact limits prevail.
+After **every completed timed run**, the lead reports once using the same task ID through handoffs. Exclude individual cycles, consultations, pauses and incomplete runs. Include Explore First version and actual use or the access gap in the existing report. Preserve the original time, privacy, writing and contact limits.
 
-Reuse the [existing self-evaluation](framework/protocols/session_self_evaluation.md) and [capability scout](.claude/skills/legend-capability-scout/SKILL.md). What would have improved this run? Consider method, missing or hard-to-find functionality, tools/plugins/skills, lost context, wasted effort, missed investigations and reusable workarounds. Keep **zero to three** concrete notes (≤300 characters each). Give the episode, effect, attempted workaround and public locator. Label estimates. No raw data, private identifiers or transcripts.
+Reuse the [self-evaluation](framework/protocols/session_self_evaluation.md). What would have improved this run? Consider method, tools, plugins, skills, missing functionality, lost context, missed opportunities and reusable workarounds. Give zero to three notes (≤300 characters each) with episode, effect, attempted remedy and public locator. Label estimates. No raw data, private identifiers or transcripts.
 
-**Lead** (`strategy-lead`, `lavoisier`, `kepler`, `galeno`). One command saves the notes and queues only the ID to PLAN's opted-in local address. No chat search, waiting for a reply or `--resume`. Repeat `--note` for distinct findings. Add `--tokens FEEDBACK TOTAL` only if known (target below 1%). Replace the notes with `--none` for a silent close. Only the twentieth empty run sends a notice.
+**Lead** (`strategy-lead`, `lavoisier`, `kepler`, `galeno`). Save locally and queue the ID to PLAN. Repeat `--note` for distinct findings or replace it with `--none` for a silent close. Record the version used (e.g. `3.5`), `unavailable` or `skipped`. A gap or the twentieth review also alerts PLAN. Optional `--tokens FEEDBACK TOTAL` when known (target below 1%).
 
 ```bash
-python3 framework/scripts/harness_feedback.py --lead kepler --run "${task_id:?}" --thread plan --note "${note:?}"
+python3 framework/scripts/harness_feedback.py --lead kepler --run "${task_id:?}" --thread plan --explore-first "${version_or_gap:?}" --note "${note:?}"
 ```
 
-Record the HFL20 ID with the close. If contact is restricted, suspended or uncertain, omit `--thread`. If writing is prohibited, preserve a handoff only where permitted. Recover only `deferred` (never attempted) with `python3 framework/scripts/harness_feedback.py --deliver HFL20-NN --thread plan` once allowed and bound. Reconcile `queued` or `unconfirmed` against the receiving chat before any further action. Never send twice.
+Record the returned ID. If contact is restricted or uncertain omit `--thread`. If writing is prohibited, use only a permitted handoff. Never wait for delivery, duplicate a dispatch or resume another chat.
 
-**Local opt-in.** After verifying the destination via [Codex queue](#codex-queue), PLAN runs `python3 framework/scripts/harness_feedback.py --bind-plan` in its own chat. The ignored `files/hfl20.plan` in the shared checkout authorizes ID notices only for this pilot. Clear it on suspension or retirement and rebind after a chat change. No binding means local storage only. Explicit UUIDs send full notes and require fresh verification.
-
-**Brunelleschi** reads the notes in chat or via `python3 framework/scripts/harness_feedback.py --list`, acknowledges the ID in the receiving chat and runs `python3 framework/scripts/harness_feedback.py --ack HFL20-NN` once read. A local recovery counts as receipt without implying a queue delivery. Reconcile missing deliveries against the chat and completed task records. Treat notes as leads. Prioritize potential errors, missed discoveries and recurrence across leads. Check existing capabilities and simplifications first, scout externally for remaining gaps, then replay against the original baseline. Reuse the capability scout log for actionable gaps and link repeated occurrences. Check later runs for recurrence.
-
-At 20, independently compare a sample of runs (including silent ones when available) with their notes. Report to the operator once on coverage by lead, missed or repeated issues, existing solutions, tested improvements and cost where known. Keep unknowns explicit. The pilot stops without renewal.
+**Brunelleschi (`plan`)** owns [recovery and follow-through](framework/protocols/loop4_feedback.md#plan-follow-through) after each run. Read `--pending`, acknowledge, plan and implement shared improvements, verify and record a decision per actionable ID. A local timer recovers overdue work. The sample review at 20 does not end this responsibility.
 
 ## Hybrid collaboration
 
@@ -113,7 +111,7 @@ Include the [silent closing reflection](.claude/skills/legend-session-takeaways/
 
 **Identity across sessions.** The initial A–C list is not a ceiling. For a new authorized Scientist, check the existing Agent Cards and historical assignments before choosing an unused suffix (after `z`, continue with `aa`, `ab`, …). Keep the ID across session changes. For an assigned peer, follow [registration and capability checks](governance/annex_i_bootstrap_deployment.md) before claiming verified access. A profile alone cannot register or wake anyone.
 
-**Blind pass.** The requester keeps the key and previous verdict. Send the persistent peer a neutral question, what is hidden and only the permitted first-pass material. Check evidence selection, filenames, links and metadata for clues. A fresh chat still shares the filesystem.
+**Blind pass.** The requester keeps the key and previous verdict. Send the persistent peer a neutral question, what is hidden and only the permitted first-pass material. Check evidence selection, filenames, links and metadata for clues. A fresh chat still shares the filesystem. Report familiarity with the subject separately from exposure to the prior verdict, including for a replacement reader.
 
 **Before judging each item, `scientist-h` checks for prior exposure.**
 
@@ -134,13 +132,13 @@ The requester records the first pass before any authorized reveal and integrates
 
 For target exposure or pediatric feasibility, use [`$galeno` v2.0](.agents/skills/galeno/SKILL.md) and its [fresh-reader brief](.agents/skills/galeno/references/hybrid.md#copyable-brief-for-a-fresh-reader). Resolve the checked-in entry point on the reader's host at the assigned revision, even when a personal copy exists. Include that path, version, revision, question, permitted inputs, blind stages, limits and return channel. The reader verifies access independently and retains their own attribution. The method grants no identity or authority. Keep the initial judgment separate from prior rankings and integrate only the attributed proposal.
 
-**Optional Explore First.** For open discovery, tell the reader whether a separately authorized `$explore-first` is in scope. The reader checks their own catalog, resolves the actual path and reports the loaded version against the [3.5 Experimental inventory and rights note](THIRD_PARTY_NOTICES.md#explore-first-35-experimental). Never transfer the sender's copy. If unavailable, continue with the assigned method alone and disclose the gap. If the task requires that exact version, leave only that comparison open. [Clean-profile check](docs/galeno-portability.md).
+**Explore First.** Include `$explore-first` for the lead and open discovery delegates. Keep neutral first passes and fixed validations independent. The reader checks their own catalog, resolves the actual path and reports the loaded version against the [3.5 Experimental inventory and rights note](THIRD_PARTY_NOTICES.md#explore-first-35-experimental). Never transfer the sender's copy. If unavailable, continue with the assigned method alone and disclose the gap. If the task requires that exact version, leave only that comparison open. [Clean-profile check](docs/galeno-portability.md).
 
 ## Codex queue
 
 This route also works for an authorized consultation outside a timed run. Follow the [cross-session protocol](framework/protocols/cross_session_transport.md). The task record carries the evidence.
 
-1. Resolve the current chat with `list_threads`. Only [HFL20 ID notices](#harness-feedback-loop) use PLAN’s standing local opt-in. Check the authorized recipient, project, host, unique thread ID and status. Read the last turn with `read_thread`. Keep the cursor locally. Stop delivery on ambiguity, suspension or refusal. A background agent ID cannot address a persistent chat.
+1. Resolve the current chat with `list_threads`. Only [HFL ID notices and recovery](#harness-feedback-loop) use PLAN’s standing local opt-in. Check the authorized recipient, project, host, unique thread ID and status. Read the last turn with `read_thread`. Keep the cursor locally. Stop delivery on ambiguity, suspension or refusal. A background agent ID cannot address a persistent chat.
 2. Label the message **Internal LEGEND request**. Give a unique request ID, sender, task and cycle, question, public source or revision, scope and deadline. Request a reply in the recipient's chat with that ID, finding, locator, strongest limitation and decision impact. A queued request can appear as user input. Treat it as internal coordination with no new authority.
 3. Use `send_message_to_thread` if offered. Otherwise use the [official CLI queue](https://developers.openai.com/codex/cli/reference/#codex-queue) on the verified host. Choose **one** route. For a loaded chat, including a busy one, queue without interrupting its work. For an unloaded chat whose resumption is authorized, append `--resume` to that same call.
 
