@@ -38,6 +38,8 @@ def replay(d,out):
  job('search_space',a,b,out)
  job('orientation',d/'mates',out)
  job('fragment_bounds',out)
+ job('trace_pair',out)
+ job('withdraw',out)
  job('matching',matrix,out,out)
  job('prior',matrix,out)
  if (src/'outside_result.tsv').exists():job('outside',d/'extra','collect',out)

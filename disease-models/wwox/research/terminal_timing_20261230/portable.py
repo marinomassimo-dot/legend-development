@@ -26,6 +26,8 @@ def run():
     import orientation
     orientation.estimate(d)
     execute('fragment_bounds',d)
+    execute('trace_pair',d)
+    execute('withdraw',d)
     execute('org',root.parent/'inhibitory_charge_20261230',d)
     for t in sorted(d.glob('*.tsv')):
         if t.stem in inp:continue
