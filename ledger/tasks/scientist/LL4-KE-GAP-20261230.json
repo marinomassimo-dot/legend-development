@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Test transcript identity, scaling, discriminating sequence and development.",
+  "CURRENT_STATE": "First view. A retained-intron model could capture coding reads. Distinct splice junctions and a gene-level summary would separate processing from reduced transcription.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -193,6 +193,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Which Syn2 transcripts are affected?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can effective length and annotation reconcile the discrepancy?",
+          "status": "TODO"
+        },
+        {
+          "step": "What sequence would separate the models?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does the sign repeat across regions and deletion contexts?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
