@@ -497,3 +497,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 315 · A delayed inhibitory effect after excitation](delayed315.md) · Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response.
 
 [Cycle 316 · What does stronger inhibition do to the next spike?](order316.md) · Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain.
+
+[Cycle 317 · The same current can conceal a different voltage challenge](excursion317.md) · Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes.

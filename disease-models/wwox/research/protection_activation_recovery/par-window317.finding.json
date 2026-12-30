@@ -1,0 +1,29 @@
+{
+  "id": "par-window317",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion317.md",
+  "line": 11,
+  "topics": [
+    "GABA",
+    "Chloride",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-transfer317",
+    "finding:par-order316"
+  ],
+  "context": "WWOX · cycle 317 · public research",
+  "endpoint": "Synaptic challenge",
+  "finding": "In a linear check, threshold crossings after a six-pulse train occurred only from the near-threshold start, in both knockout and heterozygote examples.",
+  "limits": "A parameter grid is not a probability distribution. Thresholds are held constant and no spikes are simulated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.40",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "b29de844d26f36a575d4debd54916e260804f2e9",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

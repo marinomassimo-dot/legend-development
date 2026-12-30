@@ -407,18 +407,51 @@
       "steps": [
         {
           "step": "Does a passive change in voltage response explain the rebound attributed to altered channels in Wwox neurons?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion317.md"
         },
         {
           "step": "Can a synaptic inhibitory input reach that regime at a physiological reversal and starting potential?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion317.md"
         },
         {
           "step": "Which measurements distinguish mistimed extra spikes on release from failed axonal arrival during the train?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion317.md"
         },
         {
           "step": "Are the opposing carrier estimates specific enough to change which inhibitory population to test?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion317.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.40.json"
+        }
+      ],
+      "finished": "2026-12-30T12:26:54Z"
+    },
+    "OBJ_318": {
+      "order": 318,
+      "started": "2026-12-30T12:27:00Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/excursion317.md",
+      "steps": [
+        {
+          "step": "How strongly do membrane state and pulse history constrain selective modulation of axonal timing without delayed principal-cell spikes?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which HCN probe has evidence for the desired effect in intact circuitry and a credible route to the relevant compartment?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the Slc38a2 and Slc6a1 opposition reproducible within shared mice, independent of interneuron subtype mixture?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which carrier could actually limit sustained release, and which pharmacological comparison remains informative if neither is limiting?",
           "status": "TODO"
         },
         {
@@ -508,10 +541,20 @@
       "utc": "2026-12-30T12:06:27Z",
       "evidence": "Fresh strategic view, acknowledged prior topic exposure and Explore First 3.5. Distinguish propagation from rebound before choosing a partner. Check resistance scaling against WWOX and published single-axon data independently. Retain the alternative for 316–317.",
       "last_update": "2026-12-30T12:09:55Z"
+    },
+    {
+      "id": "SL317-PH",
+      "reader": "Independent pharmacological reader 3",
+      "brief": "Is there a better pharmacological discriminator for changing axonal timing while sparing pyramidal recovery after inhibition in WWOX?",
+      "method": "Fresh context. Explore First 3.5 and Galeno 2.0. No previous rankings, public only. Compare NB6 with practical alternatives.",
+      "state": "returned",
+      "utc": "2026-12-30T12:24:08Z",
+      "evidence": "Independent reader ph317 verified Galeno 2.0 at 472307261 and Explore First 3.5. Familiar with inhibitory physiology. NB6 as tissue probe, compare ZD7288 separately. Both routes reduced pyramidal rebound after imposed current in a different circuit. Demand gating in axon and conductance replay on recipient. No new exposure evidence or ranking access.",
+      "last_update": "2026-12-30T12:27:11Z"
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Does a passive change in voltage response explain the rebound attributed to altered channels in Wwox neurons? ",
+  "NEXT_ACTION": "How strongly do membrane state and pulse history constrain selective modulation of axonal timing without delayed principal-cell spikes? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -522,8 +565,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T12:21:01Z",
-  "LAST_VERIFIED_BASE": "3560cc54293ce167dc9aae7328af088997b7715c",
+  "UPDATED_UTC": "2026-12-30T12:27:11Z",
+  "LAST_VERIFIED_BASE": "472307261d9fd1448b5871432afd1d06f87fad24",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -548,7 +591,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/order316.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/excursion317.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -795,6 +838,30 @@
       "par-opposed316",
       "par-aone316",
       "par-decision316"
+    ]
+  },
+  "WAVE_317_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion317.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/excursion317.md#next-four",
+    "review": "2026-12-30.40",
+    "decision": "Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes. NB6 plus pyruvate retains its exposure barrier. No new coexposure or selective delivery evidence.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T12:26:54Z",
+    "reviewed_pairs": [
+      "nb6-pyruvate",
+      "aut00206-ov350",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-pulse317",
+      "par-square317",
+      "par-dynamic317",
+      "par-transfer317",
+      "par-window317",
+      "par-spikes317",
+      "par-versus317",
+      "par-panel317",
+      "par-decision317"
     ]
   }
 }

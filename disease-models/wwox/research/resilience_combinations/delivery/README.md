@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 317 · 2026-12-30 12:26:54 UTC
+
+[Paired delivery review](2026-12-30.40.json) · [Evidence and decision](../../protection_activation_recovery/excursion317.md)
+
+NB6 plus pyruvate retains its exposure barrier. No new coexposure or selective delivery evidence.
+
 ### Cycle 316 · 2026-12-30 12:20:54 UTC
 
 [Paired delivery review](2026-12-30.39.json) · [Evidence and decision](../../protection_activation_recovery/order316.md)

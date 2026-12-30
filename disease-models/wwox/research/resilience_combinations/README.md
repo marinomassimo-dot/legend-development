@@ -1932,3 +1932,9 @@ Keep delayed uptake-dependent inhibition as a competing explanation after excita
 [Cycle 316 · What does stronger inhibition do to the next spike?](../protection_activation_recovery/order316.md) · [Paired review](2026-12-30.39.json)
 
 Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain.
+
+### Cycle 317 · 2026-12-30 12:26:54 UTC
+
+[Cycle 317 · The same current can conceal a different voltage challenge](../protection_activation_recovery/excursion317.md) · [Paired review](2026-12-30.40.json)
+
+Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes.

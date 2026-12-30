@@ -1,0 +1,29 @@
+{
+  "id": "par-square317",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion317.md",
+  "line": 5,
+  "topics": [
+    "Resistance",
+    "Rebound",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:par-pulse317",
+    "finding:par-ar253"
+  ],
+  "context": "WWOX · cycle 317 · public research",
+  "endpoint": "Simple counterexample",
+  "finding": "A fixed delayed current slope with weak feedback nearly reproduces the mean pyramidal knockout rebound by resistance scaling. Heterozygote and interneuron means diverge from this estimate.",
+  "limits": "Small samples, heterogeneous cells, ratio of means. A resistor alone cannot produce rebound.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.40",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "b29de844d26f36a575d4debd54916e260804f2e9",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

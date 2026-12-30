@@ -7792,3 +7792,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Distinct circuits, relative expression and chemical potentiation do not establish WWOX causality.
 - [Cycle 316 · What does stronger inhibition do to the next spike?](protection_activation_recovery/order316.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-403 — Can a return voltage after inhibition look abnormal under unchanged feedback conductance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 317 · RP-082.
+- **Causal statement:** Altered input resistance can mimic a larger delayed depolarization. Late spikes may depend mainly on the operating voltage.
+- **Falsifying experiment / counter:** A changed current under an identical complete voltage history combined with new firing over a broad range of starting states would challenge this simple model.
+- **Transfer limit to WWOX:** Group summaries, unmeasured voltage history and uncertain subtype transfer. Computed crossings are not measurements of firing.
+- [Cycle 317 · The same current can conceal a different voltage challenge](protection_activation_recovery/excursion317.md) · RP-082
+- **Not medical advice.**
