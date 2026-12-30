@@ -1,0 +1,15 @@
+{
+ "kind": "MECH",
+ "title": "A terminal calcium buffer and a pump could redistribute the same inhibitory input differently",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-NPTN-20261230. Mouse GSE158681/2, PMID 19025983 Figs. 5–8, functional counterexample PMID 15634771 Fig. 6, opposing evidence PMID 17170045.",
+ "causal_statement": "In a subset of Wwox-deficient terminals, a joint shift in parvalbumin buffering and a PMCA2a-compatible carrier could favor facilitation within a burst but change delayed inhibition independently of the early calcium half-time. A developmental change in cell state could mimic the RNA pattern.",
+ "falsifier": "Drop terminal redistribution if terminal calcium and early and delayed delivery per verified arriving spike remain intact at comparable workload and the response defect persists during matched direct input to the recipient. Discard PMCA2a attribution if the local form and pump function are preserved.",
+ "transfer_limit": "Bulk RNA includes a decay-annotated model. The inhibitory marker-relative decrease does not extend to global loss. Adult rat staining and mouse cerebellar buffer perturbation cannot establish terminal protein or function in WWOX.",
+ "links": [
+  "[Transcript identification](inhibitory_charge_20261230/n9.md)",
+  "[Reference check](inhibitory_charge_20261230/n10.md)",
+  "[Buffer alternative](inhibitory_charge_20261230/n11.md)"
+ ]
+}
