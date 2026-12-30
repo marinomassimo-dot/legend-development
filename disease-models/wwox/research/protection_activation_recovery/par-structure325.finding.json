@@ -1,0 +1,28 @@
+{
+  "id": "par-structure325",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "entity325.md",
+  "line": 3,
+  "topics": [
+    "KCNC2",
+    "Splicing",
+    "Sequence"
+  ],
+  "related": [
+    "finding:par-paths324"
+  ],
+  "context": "WWOX · cycle 325 · public research",
+  "endpoint": "Incomplete path",
+  "finding": "The minor Kcnc2 path with increased fractional representation has an annotated coding segment without an annotated start codon.",
+  "limits": "Unique forward sequence within a gene cannot prove translation or resolve measured reads.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.48",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "31854aa0ecbf49cce1b27b9f3d5a7d33d6a02f79",
+  "portfolio": "RP-082"
+}

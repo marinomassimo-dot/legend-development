@@ -1,0 +1,34 @@
+{
+  "id": "par-sign326",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "shunt326.md",
+  "line": 15,
+  "topics": [
+    "OV350",
+    "AUT00206",
+    "CLCN2",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-small326",
+    "finding:par-probe326",
+    "finding:par-basket326"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "Decision",
+  "finding": "Test the voltage dependence of clearance and the input cost of shunting before attributing late changes to KCC2.",
+  "limits": "No dual exposure, functional impairment or compound benefit demonstrated in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082"
+}

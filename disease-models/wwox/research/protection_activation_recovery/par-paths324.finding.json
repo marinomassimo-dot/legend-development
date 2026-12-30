@@ -1,0 +1,29 @@
+{
+  "id": "par-paths324",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cerebellum324.md",
+  "line": 11,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-compartment323",
+    "finding:par-balance324"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Identification",
+  "finding": "A minor Kcnc2 transcript gains estimated coding share in both P17 regions while its absolute TPM contrasts have opposite signs.",
+  "limits": "A coding label is insufficient evidence of an intact channel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082"
+}

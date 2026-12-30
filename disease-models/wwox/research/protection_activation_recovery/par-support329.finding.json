@@ -1,0 +1,28 @@
+{
+  "id": "par-support329",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "conditional329.md",
+  "line": 3,
+  "topics": [
+    "KCC2",
+    "NKCC1",
+    "PV",
+    "SST"
+  ],
+  "related": [
+    "finding:par-peers328"
+  ],
+  "context": "WWOX · cycle 329 · public research",
+  "endpoint": "Matched support",
+  "finding": "Relative transporter ratios 0.466 and 0.546 move to 1.059 and 0.652 with additional matching.",
+  "limits": "Post-treatment covariates, changed support and different cell selection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.52",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "034ec915f00b0d384ba68e6a88d5fba59b42cdf3",
+  "portfolio": "RP-082"
+}

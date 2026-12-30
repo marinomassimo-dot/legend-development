@@ -1,0 +1,29 @@
+{
+  "id": "par-optcl329",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "conditional329.md",
+  "line": 9,
+  "topics": [
+    "Chloride",
+    "KCC2",
+    "PV"
+  ],
+  "related": [
+    "finding:par-basket326",
+    "finding:par-decay328"
+  ],
+  "context": "WWOX · cycle 329 · public research",
+  "endpoint": "Independent load",
+  "finding": "Under imposed loading PV and pyramidal recovery times were 11.38 and 7.29 seconds, reaching 15.57 and 15.79 during KCC2 blockade.",
+  "limits": "No SST or Wwox comparison. Summary contributions do not equal simple differences.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.52",
+  "evidence_sets": [
+    "pmid-38604778"
+  ],
+  "show_limits": true,
+  "source_blob": "034ec915f00b0d384ba68e6a88d5fba59b42cdf3",
+  "portfolio": "RP-082",
+  "pmid": "38604778"
+}

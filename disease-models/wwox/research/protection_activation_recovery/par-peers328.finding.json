@@ -1,0 +1,29 @@
+{
+  "id": "par-peers328",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "rivals328.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "PV",
+    "SST",
+    "KCC2",
+    "NKCC1"
+  ],
+  "related": [
+    "finding:par-cohort327"
+  ],
+  "context": "WWOX · cycle 328 · public research",
+  "endpoint": "Peer calibration",
+  "finding": "One of 108 other sufficiently represented targets met both transporter comparisons against both controls. Three matched the ratio.",
+  "limits": "Post hoc and dependent contrasts. Target counts are not inferential probabilities.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.51",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "f1348bd14ebd9b0b8a55bfe62034b5677a780ff7",
+  "portfolio": "RP-082"
+}

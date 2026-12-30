@@ -1,0 +1,30 @@
+{
+  "id": "par-relay324",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cerebellum324.md",
+  "line": 13,
+  "topics": [
+    "KCNC1",
+    "KCNC3",
+    "Purkinje cells",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-anatomy324",
+    "finding:par-early324"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Circuit control",
+  "finding": "With both channels deleted, restoring Kv3.3 in Purkinje cells left major motor deficits. Firing in deep nuclear neurons was impaired at high drive in the double knockout.",
+  "limits": "Distinct age groups and whole-animal deletions. The remaining limitation cannot be localized from the motor result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "pmid-20016089"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082",
+  "pmid": "20016089"
+}

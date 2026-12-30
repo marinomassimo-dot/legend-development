@@ -1974,3 +1974,39 @@ The mixed hippocampal RNA ratio persists with measured state adjustment. A gener
 [Cycle 323 · The sign reverses between tissue and nuclei](../protection_activation_recovery/compartment323.md) · [Paired review](2026-12-30.46.json)
 
 Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei.
+
+### Cycle 324 · 2026-12-30 13:46:59 UTC
+
+[Cycle 324 · A rare denominator in the cerebellum](../protection_activation_recovery/cerebellum324.md) · [Paired review](2026-12-30.47.json)
+
+Identify the source of the adult denominator and the short coding path before pursuing an additional channel target.
+
+### Cycle 325 · 2026-12-30 13:51:39 UTC
+
+[Cycle 325 · Resolve channel identity before interpreting a change in its share](../protection_activation_recovery/entity325.md) · [Paired review](2026-12-30.48.json)
+
+Separate weak recruitment, terminal arrival and target inhibition before pairing. Retain the regional motor check.
+
+### Cycle 326 · 2026-12-30 14:05:10 UTC
+
+[Cycle 326 · Chloride recovery can change the interpretation of a smaller current](../protection_activation_recovery/shunt326.md) · [Paired review](2026-12-30.49.json)
+
+Use paired inputs and native voltage to distinguish chloride clearance, changes in resistance and transmitter recovery. Keep AK-42 as a diagnostic control only.
+
+### Cycle 327 · 2026-12-30 14:10:06 UTC
+
+[Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](../protection_activation_recovery/source327.md) · [Paired review](2026-12-30.50.json)
+
+Withdraw a general Clcn2 deficit as an explanation. Challenge the new transporter comparison against other perturbations.
+
+### Cycle 328 · 2026-12-30 14:12:27 UTC
+
+[Cycle 328 · An uncommon transporter contrast and a separate receptor clock](../protection_activation_recovery/rivals328.md) · [Paired review](2026-12-30.51.json)
+
+The transporter pattern merits a within-stratum check. Weaken the prolonged-uptake rationale for repeated inhibition.
+
+### Cycle 329 · 2026-12-30 14:14:42 UTC
+
+[Cycle 329 · A transcript contrast and an independent chloride challenge](../protection_activation_recovery/conditional329.md) · [Paired review](2026-12-30.52.json)
+
+Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy.

@@ -7869,3 +7869,69 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Healthy reference recordings. Mixed developmental and anatomic contexts in disease comparisons.
 - [Cycle 323 · The sign reverses between tissue and nuclei](protection_activation_recovery/compartment323.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-410 — Is the regional channel ratio evidence of reduced Kv3.1 in the relevant neurons?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 324 · RP-082.
+- **Causal statement:** The denominator or loss of one cell population could dominate the bulk contrast.
+- **Falsifying experiment / counter:** Resolve both subunits across adult cell populations. A stable signal on complete paths and preserved relay output would change the comparison.
+- **Transfer limit to WWOX:** Small adult cohort and developmental mismatch. Early non-detection does not establish absence.
+- [Cycle 324 · A rare denominator in the cerebellum](protection_activation_recovery/cerebellum324.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-411 — Does the transcript shift identify more usable channels at the terminal?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 325 · RP-082.
+- **Causal statement:** A gain in a read-supported path could mark a functional channel subtype.
+- **Falsifying experiment / counter:** The missing annotated start defeats that specific inference. Verify intact protein, localization and repeated paired function.
+- **Transfer limit to WWOX:** Sequence and healthy cluster summaries cannot measure a terminal response.
+- [Cycle 325 · Resolve channel identity before interpreting a change in its share](protection_activation_recovery/entity325.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-412 — Can a smaller inhibitory test current mask better chloride handling?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 326 · RP-082.
+- **Causal statement:** Inward currents can decay as chloride clears after a strong load.
+- **Falsifying experiment / counter:** Test across voltages and require improved late target inhibition under native conditions. A field signal or a single voltage cannot assign mechanism.
+- **Transfer limit to WWOX:** Sparse pooled nuclei and tissue ratios do not establish channel activity. No disease-specific paired experiment.
+- [Cycle 326 · Chloride recovery can change the interpretation of a smaller current](protection_activation_recovery/shunt326.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-413 — Does the lower inhibitory Clcn2 estimate survive changing cell selection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 327 · RP-082.
+- **Causal statement:** A cell-wide loss should appear under independent selection and agree across relevant models.
+- **Falsifying experiment / counter:** The reversal and near-neutral PV guide estimates argue against assigning such a general loss.
+- **Transfer limit to WWOX:** Distinct regions, ages and loss models. Only a few RNA counts in the hippocampal comparison.
+- [Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](protection_activation_recovery/source327.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-414 — Would making more GABA available necessarily improve the next phasic response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 328 · RP-082.
+- **Causal statement:** Prolonging local GABA may ease recruitment when transmitter availability is limiting.
+- **Falsifying experiment / counter:** The receptor population may recover more slowly than the current waveform. Require a larger next effective response without tonic loss of usable activity.
+- **Transfer limit to WWOX:** A mixed mouse mosaic and independent culture study cannot establish a WWOX drug interaction.
+- [Cycle 328 · An uncommon transporter contrast and a separate receptor clock](protection_activation_recovery/rivals328.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-415 — Would the transporter pattern establish an intrinsic PV chloride deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 329 · RP-082.
+- **Causal statement:** A cell-intrinsic change should survive matched sampling and have a corresponding functional recovery phenotype.
+- **Falsifying experiment / counter:** Selection and perturbation strength differ across cell classes. Recovery after a matched load would discriminate.
+- **Transfer limit to WWOX:** The functional comparison has pyramidal neurons in place of SST and no loss model.
+- [Cycle 329 · A transcript contrast and an independent chloride challenge](protection_activation_recovery/conditional329.md) · RP-082
+- **Not medical advice.**

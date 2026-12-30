@@ -1,0 +1,31 @@
+{
+  "id": "par-tissue326",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shunt326.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "CLCN2",
+    "KCC2",
+    "Organoids"
+  ],
+  "related": [
+    "finding:par-robust325"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "WWOX cross-check",
+  "finding": "Lower hippocampal Clcn2 relative to Slc12a5 in the neuronal deletion contrasts with near parity in cortex. The human organoid signal depends on reference.",
+  "limits": "Shared mouse family and a single human line. No transporter function measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082"
+}

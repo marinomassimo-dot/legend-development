@@ -4,6 +4,42 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 329 · 2026-12-30 14:14:42 UTC
+
+[Paired delivery review](2026-12-30.52.json) · [Evidence and decision](../../protection_activation_recovery/conditional329.md)
+
+Hold both chloride pairs pending same-site engagement and effective inhibition.
+
+### Cycle 328 · 2026-12-30 14:12:27 UTC
+
+[Paired delivery review](2026-12-30.51.json) · [Evidence and decision](../../protection_activation_recovery/rivals328.md)
+
+No delivery promotion. Receptor recovery and ion recovery need separate verification.
+
+### Cycle 327 · 2026-12-30 14:10:06 UTC
+
+[Paired delivery review](2026-12-30.50.json) · [Evidence and decision](../../protection_activation_recovery/source327.md)
+
+The functional requirement expands to the target of an inhibitory projection. No delivery promotion.
+
+### Cycle 326 · 2026-12-30 14:05:10 UTC
+
+[Paired delivery review](2026-12-30.49.json) · [Evidence and decision](../../protection_activation_recovery/shunt326.md)
+
+No new ranked combination or additional evidence of access. Acute channel block is a control.
+
+### Cycle 325 · 2026-12-30 13:51:39 UTC
+
+[Paired delivery review](2026-12-30.48.json) · [Evidence and decision](../../protection_activation_recovery/entity325.md)
+
+No delivery promotion. Channel sequence does not establish pharmacological access.
+
+### Cycle 324 · 2026-12-30 13:46:59 UTC
+
+[Paired delivery review](2026-12-30.47.json) · [Evidence and decision](../../protection_activation_recovery/cerebellum324.md)
+
+No change to the delivery hold. Test endpoints remain tissue-specific.
+
 ### Cycle 323 · 2026-12-30 13:33:46 UTC
 
 [Paired delivery review](2026-12-30.46.json) · [Evidence and decision](../../protection_activation_recovery/compartment323.md)

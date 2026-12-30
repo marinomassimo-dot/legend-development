@@ -1,0 +1,29 @@
+{
+  "id": "par-class327",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source327.md",
+  "line": 5,
+  "topics": [
+    "PVALB",
+    "SST",
+    "CLCN2",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:par-filter327",
+    "finding:par-within322"
+  ],
+  "context": "WWOX · cycle 327 · public research",
+  "endpoint": "Independent model",
+  "finding": "Equal-mouse PV Clcn2 estimates were 0.918 and 0.995 across controls. SST estimates were higher and more sensitive to weighting.",
+  "limits": "Postnatal cortical guide assignment and class prediction differ from a constitutive loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.50",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "e22cdb58092d681bef125e88eb7ed3870fbf4355",
+  "portfolio": "RP-082"
+}

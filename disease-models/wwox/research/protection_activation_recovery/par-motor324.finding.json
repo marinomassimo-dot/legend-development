@@ -1,0 +1,31 @@
+{
+  "id": "par-motor324",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "cerebellum324.md",
+  "line": 15,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Cerebellum",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-paths324",
+    "finding:par-relay324",
+    "finding:par-choice323"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Decision",
+  "finding": "Require a relay readout in the motor branch and keep low-input recruitment distinct from late output.",
+  "limits": "No disease-specific pharmacological transfer or added exposure evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "gse215425",
+    "ucsc-mouse-nervous-system-cerebellum"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082"
+}

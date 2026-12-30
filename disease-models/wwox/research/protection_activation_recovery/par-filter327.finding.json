@@ -1,0 +1,29 @@
+{
+  "id": "par-filter327",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source327.md",
+  "line": 3,
+  "topics": [
+    "Clcn2",
+    "Selection",
+    "Interneurons",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-small326",
+    "finding:par-mix323"
+  ],
+  "context": "WWOX · cycle 327 · public research",
+  "endpoint": "Selection",
+  "finding": "Changing the inhibitory selection moves the Clcn2 fold from 0.426 to 1.373. A single omitted profile can reverse the second estimate.",
+  "limits": "Only five mutant counts in either comparison. Selection and weighting change together.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.50",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "e22cdb58092d681bef125e88eb7ed3870fbf4355",
+  "portfolio": "RP-082"
+}

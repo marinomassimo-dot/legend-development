@@ -1,0 +1,27 @@
+{
+  "id": "par-targetrna329",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "conditional329.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "PV",
+    "SST"
+  ],
+  "related": [
+    "finding:par-support329"
+  ],
+  "context": "WWOX · cycle 329 · public research",
+  "endpoint": "Engagement",
+  "finding": "Matched Wwox RNA is lower in PV than SST relative to the respective controls.",
+  "limits": "The same assay cannot separate unequal perturbation from capture or state.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.52",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "034ec915f00b0d384ba68e6a88d5fba59b42cdf3",
+  "portfolio": "RP-082"
+}

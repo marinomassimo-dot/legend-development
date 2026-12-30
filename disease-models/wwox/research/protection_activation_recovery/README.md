@@ -511,3 +511,15 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 322 · Is residual Kv3.2 available to the cells that need Kv3.1?](within322.md) · The mixed hippocampal RNA ratio persists with measured state adjustment. A general PV-intrinsic explanation loses support in the cortical mosaic.
 
 [Cycle 323 · The sign reverses between tissue and nuclei](compartment323.md) · Resolve the direction of the missense cerebellar signal. Avoid selecting an inhibitory modulator from a ratio with opposite signs in tissue and nuclei.
+
+[Cycle 324 · A rare denominator in the cerebellum](cerebellum324.md) · Identify the source of the adult denominator and the short coding path before pursuing an additional channel target.
+
+[Cycle 325 · Resolve channel identity before interpreting a change in its share](entity325.md) · Separate weak recruitment, terminal arrival and target inhibition before pairing. Retain the regional motor check.
+
+[Cycle 326 · Chloride recovery can change the interpretation of a smaller current](shunt326.md) · Use paired inputs and native voltage to distinguish chloride clearance, changes in resistance and transmitter recovery. Keep AK-42 as a diagnostic control only.
+
+[Cycle 327 · The apparent inhibitory Clcn2 deficit fails an alternative selection](source327.md) · Withdraw a general Clcn2 deficit as an explanation. Challenge the new transporter comparison against other perturbations.
+
+[Cycle 328 · An uncommon transporter contrast and a separate receptor clock](rivals328.md) · The transporter pattern merits a within-stratum check. Weaken the prolonged-uptake rationale for repeated inhibition.
+
+[Cycle 329 · A transcript contrast and an independent chloride challenge](conditional329.md) · Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy.

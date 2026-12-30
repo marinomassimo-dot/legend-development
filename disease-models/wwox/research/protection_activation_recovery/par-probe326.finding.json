@@ -1,0 +1,29 @@
+{
+  "id": "par-probe326",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "shunt326.md",
+  "line": 9,
+  "topics": [
+    "AK-42",
+    "CLCN2",
+    "CA1"
+  ],
+  "related": [
+    "finding:par-flux326",
+    "finding:par-opposing326"
+  ],
+  "context": "WWOX · cycle 326 · public research",
+  "endpoint": "Acute control",
+  "finding": "The research blocker inhibited wild-type but not Clcn2-null CA1 currents under hyperpolarization.",
+  "limits": "Few animals. Single-cell excitability changes were not detected in a separate acute comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.49",
+  "evidence_sets": [
+    "pmid-33277431"
+  ],
+  "show_limits": true,
+  "source_blob": "09d50368c5392cce3eadd39e6d23818df0d3b0a5",
+  "portfolio": "RP-082",
+  "pmid": "33277431"
+}

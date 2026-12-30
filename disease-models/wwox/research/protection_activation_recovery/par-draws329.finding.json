@@ -1,0 +1,28 @@
+{
+  "id": "par-draws329",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "conditional329.md",
+  "line": 5,
+  "topics": [
+    "PV",
+    "SST",
+    "Sampling"
+  ],
+  "related": [
+    "finding:par-support329",
+    "finding:par-scale328"
+  ],
+  "context": "WWOX · cycle 329 · public research",
+  "endpoint": "Reassignment",
+  "finding": "745 of 10000 conditional draws meet both absolute relative contrasts. Only 23 Slc12a2 counts in assigned PV profiles.",
+  "limits": "Conditional sensitivity analysis only. Neither randomization nor an independent family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.52",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "034ec915f00b0d384ba68e6a88d5fba59b42cdf3",
+  "portfolio": "RP-082"
+}

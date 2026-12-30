@@ -1,0 +1,30 @@
+{
+  "id": "par-anatomy324",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cerebellum324.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "P47T",
+    "Purkinje cells",
+    "Motor function"
+  ],
+  "related": [
+    "finding:par-balance324",
+    "finding:par-choice323"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Disease context",
+  "finding": "Purkinje loss, abnormal dendrites and unchanged local basket cell counts coexist with poorer rotarod performance in the missense model.",
+  "limits": "Collection and profiled counts differ. The measurements do not identify a causal channel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "pmid-36828035"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082",
+  "pmid": "36828035"
+}

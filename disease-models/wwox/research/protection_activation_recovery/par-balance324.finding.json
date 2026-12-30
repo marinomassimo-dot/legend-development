@@ -1,0 +1,29 @@
+{
+  "id": "par-balance324",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cerebellum324.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "P47T",
+    "Cerebellum",
+    "KCNC2",
+    "KCNC3"
+  ],
+  "related": [
+    "finding:par-region323"
+  ],
+  "context": "WWOX · cycle 324 · public research",
+  "endpoint": "Channel balance",
+  "finding": "Kcnc2 is 1.751 relative to a positive-gene centre in adult P47T cerebellum, with Kcnc1 0.859 and Kcnc3 0.717.",
+  "limits": "One mutant male. The Kcnc1 over Kcnc2 contrast was chosen after inspection. Relative tissue abundance cannot locate a functional channel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.47",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "d99dfaac336818c828a1599762942c9e1cb699b2",
+  "portfolio": "RP-082"
+}
