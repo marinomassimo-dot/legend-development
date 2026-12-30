@@ -1,0 +1,27 @@
+{
+  "id": "par-cmd291",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "driver291.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "Inhibition",
+    "Quality"
+  ],
+  "related": [
+    "finding:par-miss290"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Command sensitivity",
+  "finding": "No driver QC pass at 299 zero-spike commands in the 50 Hz Pvalb-output subset.",
+  "limits": "Recorded zero may be technical.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082"
+}

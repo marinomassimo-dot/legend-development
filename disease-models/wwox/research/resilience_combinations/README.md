@@ -1774,3 +1774,9 @@ Weaken the bulk RNA rationale for the two mitofusin combinations. Add NB6 plus p
 [Cycle 290 · What survives when transmission starts to fail?](../protection_activation_recovery/failure290.md) · [Paired review](2026-12-30.13.json)
 
 Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the two-component comparison for within-train output. Separate missing events from successful timing.
+
+### Cycle 291 · 2026-12-30 03:52:19 UTC
+
+[Cycle 291 · Which failures belong in the denominator?](../protection_activation_recovery/driver291.md) · [Paired review](2026-12-30.14.json)
+
+Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk transmitter signals are inadequate. No added component for an inferred SV2A deficit.

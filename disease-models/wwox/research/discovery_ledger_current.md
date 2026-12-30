@@ -7470,3 +7470,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No disease-specific rescue can be inferred from these models or control measures.
 - [Cycle 290 · What survives when transmission starts to fail?](protection_activation_recovery/failure290.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-375 — Could the state of a channel or synapse dominate over its abundance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 291 · RP-082.
+- **Causal statement:** A cell could retain a channel but lose access to repeated firing. Preserved synaptic contacts could still yield less inhibition during activity.
+- **Falsifying experiment / counter:** Look at isoforms, non-target controls and direct inhibitory physiology, including the opposite effect on transmission.
+- **Transfer limit to WWOX:** Small selected populations and guide-only attribution.
+- [Cycle 291 · Which failures belong in the denominator?](protection_activation_recovery/driver291.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,28 @@
+{
+  "id": "par-cmp291",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "driver291.md",
+  "line": 17,
+  "topics": [
+    "PVALB",
+    "Inhibition",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-cmd291",
+    "finding:par-ap290"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Matched pair comparison",
+  "finding": "Two of six affected Pvalb output pairs shift by more than 50 microvolts without a sign flip.",
+  "limits": "No proof of release failure or disease effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082"
+}

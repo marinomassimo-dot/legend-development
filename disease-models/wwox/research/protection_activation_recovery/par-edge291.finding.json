@@ -1,0 +1,27 @@
+{
+  "id": "par-edge291",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "driver291.md",
+  "line": 21,
+  "topics": [
+    "PVALB",
+    "Optotagging",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-bin290"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Coincidence challenge",
+  "finding": "In four of five Pvalb sessions there is excess synchrony at the 2.5 ms edge without a consistent longer-pulse counterpart.",
+  "limits": "Shared drive and artifact remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082"
+}

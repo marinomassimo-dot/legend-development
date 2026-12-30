@@ -1,0 +1,28 @@
+{
+  "id": "par-nav291",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "driver291.md",
+  "line": 25,
+  "topics": [
+    "Scn8a",
+    "Hcn1",
+    "Hcn2",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-node290"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Weak specificity",
+  "finding": "The Pvalb-to-Sst differential Scn8a/HCN contrast is exceeded or matched by 20 or 43 of 493 other guide labels.",
+  "limits": "Sensitivity to guide burden, cell coverage and comparator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082"
+}

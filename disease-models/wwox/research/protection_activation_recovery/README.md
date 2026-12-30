@@ -439,3 +439,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 289 · Which contrast actually survives the change of measurement?](contrast289.md) · Weaken the bulk RNA rationale for the two mitofusin combinations. Add NB6 plus pyruvate as a tissue-only timing comparison at equal research position 24.
 
 [Cycle 290 · What survives when transmission starts to fail?](failure290.md) · Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the two-component comparison for within-train output. Separate missing events from successful timing.
+
+[Cycle 291 · Which failures belong in the denominator?](driver291.md) · Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk transmitter signals are inadequate. No added component for an inferred SV2A deficit.
