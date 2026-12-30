@@ -1,0 +1,27 @@
+{
+  "id": "par-marker301",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "refine301.md",
+  "line": 13,
+  "topics": [
+    "SST",
+    "Syt7",
+    "Calb2"
+  ],
+  "related": [
+    "finding:par-coverage301"
+  ],
+  "context": "WWOX · cycle 301 · public research",
+  "endpoint": "Within SST",
+  "finding": "The SST response changes across marker and depth restrictions.",
+  "limits": "Limited nuclei. No morphological identity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.24",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "7a6df8b287bd244fc726229cf60be52eb8a79060",
+  "portfolio": "RP-082"
+}

@@ -7580,3 +7580,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Guide identity is not protein loss. Multiple tissue contrasts reuse the same mice.
 - [Cycle 300 · When late excitation recruits inhibition](protection_activation_recovery/circuit300.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-385 — How much of the apparent late-input defect could be driven by comparator identity?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 301 · RP-082.
+- **Causal statement:** A small genuine class difference can coexist with a much larger control-driven signal.
+- **Falsifying experiment / counter:** Keep contributing targets fixed and vary reference matching only. Compare against perturbations of other vesicle genes and primary localization experiments.
+- **Transfer limit to WWOX:** Marker restriction is not a subtype experiment. No proof of WWOX docking deficiency.
+- [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](protection_activation_recovery/refine301.md) · RP-082
+- **Not medical advice.**

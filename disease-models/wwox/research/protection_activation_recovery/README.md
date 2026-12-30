@@ -459,3 +459,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 299 · Two release sensors and a reversal of priority](sensor299.md) · Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold.
 
 [Cycle 300 · When late excitation recruits inhibition](circuit300.md) · Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure.
+
+[Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](refine301.md) · Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment.

@@ -109,3 +109,7 @@ Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a con
 ### [Cycle 300 · When late excitation recruits inhibition](../protection_activation_recovery/circuit300.md)
 
 Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure. Guide identity is not protein loss. Multiple tissue contrasts reuse the same mice.
+
+### [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](../protection_activation_recovery/refine301.md)
+
+Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment. Marker restriction is not a subtype experiment. No proof of WWOX docking deficiency.

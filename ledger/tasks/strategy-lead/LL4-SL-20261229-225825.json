@@ -927,6 +927,39 @@
         }
       ],
       "finished": "2026-12-30T06:27:55Z"
+    },
+    "OBJ_301": {
+      "order": 301,
+      "started": "2026-12-30T06:31:18Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/circuit300.md",
+      "steps": [
+        {
+          "step": "Can differences in guide capture or composition explain the apparent PV to SST contrast in Syt7?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/refine301.md"
+        },
+        {
+          "step": "Do perturbations of other components involved in vesicle release preferentially reproduce that contrast?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/refine301.md"
+        },
+        {
+          "step": "Is the postnatal SST signal more stable within finer subtypes, and do the controls themselves differ?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/refine301.md"
+        },
+        {
+          "step": "Which functional intervention can separate delayed release from replenishment or facilitation without assuming that more release helps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/refine301.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.24.json"
+        }
+      ],
+      "finished": "2026-12-30T06:37:14Z"
     }
   },
   "HANDOFFS": [
@@ -1239,13 +1272,23 @@
       "utc": "2026-12-30T06:12:48Z",
       "evidence": "Galeno concurs on H as an ex vivo control only. Insist on absolute inhibition, avoid credit for relative gain from loss of excitation. Shared PMID 34622493 counted once.",
       "last_update": "2026-12-30T06:20:28Z"
+    },
+    {
+      "id": "LL4-PH07",
+      "reader": "Independent pharmacological reader F07",
+      "brief": "What pharmacological opportunity, or simpler alternative, follows the divergent recruitment and release timing evidence?",
+      "method": "Fresh pharmacological perspective. Empty context with public results, limited remaining time, free judgment and Explore First plus Galeno 2.0. No lead choices.",
+      "state": "answered",
+      "utc": "2026-12-30T06:34:10Z",
+      "evidence": "Fresh method reader used EF 3.5 and Galeno 2.0 and reported earlier WWOX exposure. Favored testing afferent drive and single probe before a pair. PMID 42767294 verified as counterexample. No blind claim.",
+      "last_update": "2026-12-30T06:37:13Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can differences in guide capture or composition explain the apparent PV to SST contrast in Syt7? ",
+  "NEXT_ACTION": "Does a complete second set of P47T cortical prefixes reproduce the first evidence on the two Fgf14 starts and on Scn8a or Scn2a? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:27:55Z",
-  "LAST_VERIFIED_BASE": "bc5f4c8603cd07ecfc2f30e264857441c08ce8bf",
+  "UPDATED_UTC": "2026-12-30T06:37:14Z",
+  "LAST_VERIFIED_BASE": "bf3c2226a896c8d779fa0535a2051c781c58c7f2",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1271,7 +1314,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/circuit300.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/refine301.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1909,6 +1952,30 @@
       "par-size300",
       "par-human300",
       "par-decision300"
+    ]
+  },
+  "WAVE_301_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/refine301.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/refine301.md#next-four",
+    "review": "2026-12-30.24",
+    "decision": "Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment. Both mechanistic perturbations remain on hold.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:37:14Z",
+    "reviewed_pairs": [
+      "roscovitine-egta-am",
+      "eu1180453-creatine",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-site301",
+      "par-dock301",
+      "par-coverage301",
+      "par-marker301",
+      "par-panel301",
+      "par-rarity301",
+      "par-fixed301",
+      "par-reverse301",
+      "par-demand301"
     ]
   }
 }

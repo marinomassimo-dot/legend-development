@@ -1834,3 +1834,9 @@ Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a con
 [Cycle 300 · When late excitation recruits inhibition](../protection_activation_recovery/circuit300.md) · [Paired review](2026-12-30.23.json)
 
 Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure.
+
+### Cycle 301 · 2026-12-30 06:37:14 UTC
+
+[Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](../protection_activation_recovery/refine301.md) · [Paired review](2026-12-30.24.json)
+
+Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment.
