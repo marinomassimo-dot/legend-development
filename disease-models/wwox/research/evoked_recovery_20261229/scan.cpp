@@ -107,8 +107,9 @@ void count_reads(const char* path){
 }
 #ifndef PANEL_LIBRARY
 int main(int argc,char **argv){
-    if(argc==6 && string(argv[1])=="filter"){
-        load(argv[2]);subtract(argv[3],false);subtract(argv[4],false);subtract(argv[5],true);
+    if((argc==6 && string(argv[1])=="filter") || (argc==4 && string(argv[1])=="transcripts")){
+        load(argv[2]);subtract(argv[3],false);
+        if(argc==6){subtract(argv[4],false);subtract(argv[5],true);}
         ifstream in(argv[2]);string name,s;
         while(in>>name>>s)scan(s,[&](K k,K,size_t){
             auto a=db.at(k); if(a.id>=0 && a.seen)cout<<name<<"\t"<<s<<"\n";

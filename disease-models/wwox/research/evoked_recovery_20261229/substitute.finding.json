@@ -1,0 +1,33 @@
+{
+  "id": "evoked-substitute",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "k4.md",
+  "source_blob": "e48e836e7de4332f3eb47182d32a556fb7bc8ef0",
+  "line": 15,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A10",
+    "SLC4A8",
+    "SYN1",
+    "SNAP25",
+    "SYT1"
+  ],
+  "related": [
+    "finding:evoked-junction",
+    "finding:evoked-common"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Reference feasibility, not actual cell composition",
+  "finding": "Two varying class weights could fit both transporter omission ranges in 19 of 26 external strata. Requiring all three synaptic markers reduced that to zero.",
+  "limits": "A 1.5-fold relaxation recovers all 26. Region and transmitter class co-vary. Additional states or different normalization may suffice.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243",
+    "hnoca-2024",
+    "kanton-2019"
+  ],
+  "show_limits": true
+}

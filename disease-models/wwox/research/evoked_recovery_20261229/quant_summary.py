@@ -12,11 +12,11 @@ def annotation(root):
                 assert key not in tx
                 tx[key]=(g,meta['transcript_biotype']=='protein_coding')
     return tx
-def main(root,out):
+def main(root,out,configs=('raw','crop','short','long','both')):
     tx=annotation(root)
     names=sorted({g for g,_ in tx.values()})
     contrasts=[];abundance=[];qc=[]
-    for config in ('raw','crop','short','long','both'):
+    for config in configs:
         v={g:np.zeros((2,2,6)) for g in names}
         for i in range(6):
             run='SRR1245354'+str(i)

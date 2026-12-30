@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active K4. Original clock retained.",
+  "CURRENT_STATE": "Active K5. Original clock retained.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -62,6 +62,39 @@
       "evidence": "Independent reasoning only, public K1-K3 aggregate packet. No new observations.",
       "impact": "Audit availability of direct paired WWOX recruitment and inhibition, then split late failures from charge on successful events. If no paired recordings retain the gap. If transfer is preserved redirect to spike recruitment.",
       "at_received": "2026-12-30T00:54:30Z"
+    },
+    "K4-L": {
+      "method": "Independent Lavoisier method reader. Fresh context, medium. Public material only.",
+      "revision": "61e6a109e",
+      "request": "Compare excitatory and inhibitory localization and functional sign for SLC4A8 versus SLC4A10. Seek a dissociation that changes which cell class to test.",
+      "status": "received",
+      "reader": "k4_lavoisier",
+      "at_dispatched": "2026-12-30T02:25:31Z",
+      "evidence": "PMID 21593314 Figs 2 4 5 6 and 37459438 Figs 4C and 5, K4-L independent focused checks.",
+      "impact": "Contrast excitatory and inhibitory terminals. Separate a failing early response from late endurance. Check comparable stimulus before interpreting ratios to volley.",
+      "at_received": "2026-12-30T02:28:10Z"
+    },
+    "K4-G": {
+      "method": "Independent Galeno v2.0 background, medium, explicit fresh-context method brief.",
+      "revision": "61e6a109e",
+      "request": "Can a pharmacological comparison discriminate excitatory SLC4A8 from inhibitory SLC4A10 effects without confounding useful function?",
+      "status": "received",
+      "reader": "k4_galeno",
+      "at_dispatched": "2026-12-30T02:28:21Z",
+      "evidence": "Galeno 2.0. PMID 42967927 Figure 5 and 21593314 Fig 5F targeted, 11133997 and 26027796 abstracts.",
+      "impact": "DIDS engages SLC4A10 but SLC4A8 is sensitive. S0859 interferes with fuel carriers. Require matched human probe controls before assigning a terminal mechanism.",
+      "at_received": "2026-12-30T02:31:11Z"
+    },
+    "K4-Q": {
+      "status": "received",
+      "method": "Independent mathematical check, own attribution, no peer identity. Empty context high effort. Prior estimate archived privately.",
+      "request": "Bound possible retention under a common amplitude multiplier with arbitrary censoring. Separate event summaries and recording-level reporting.",
+      "reader": "k4_check",
+      "revision": "61e6a109e",
+      "at_dispatched": "2026-12-30T02:34:50Z",
+      "evidence": "Independent algebra only. The reader derived a maximum retention near 0.681 and minimum required SD near 34.94 pA, without receiving a prior answer.",
+      "impact": "Agreement conditional on units. Retain the bound as a model check only. Do not assign a change in production.",
+      "at_received": "2026-12-30T02:35:38Z"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -161,18 +194,48 @@
       "steps": [
         {
           "step": "Does a different transcript assignment algorithm and read length preserve the transporter and channel contrasts?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
         },
         {
           "step": "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
         },
         {
           "step": "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
         },
         {
           "step": "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Does the disagreement at ADORA1 reflect position in the transcript or mainly sparse junction coverage, and does it affect SLC16A7?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?",
           "status": "TODO"
         },
         {
@@ -237,6 +300,25 @@
       "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
       "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
       "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?"
+    ]
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T02:41:47Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k4.md",
+    "findings": [
+      "Cropping barely alters 0.431",
+      "19/26 feasible to 0/26 on adding synaptic constraints, sensitive to tolerance",
+      "Conditional 0.681 bound does not identify event production",
+      "S0859 can suppress fuel transport, DIDS hits both candidates"
+    ],
+    "change": "Test a richer mixture and measure terminal transfer.",
+    "limits": "Reference uncertainty and current denominators remain open.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Does the disagreement at ADORA1 reflect position in the transcript or mainly sparse junction coverage, and does it affect SLC16A7?",
+      "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
+      "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
+      "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?"
     ]
   }
 }
