@@ -36,7 +36,7 @@
     "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
   ],
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_306": {
       "order": 306,
       "started": "2026-12-30T10:40:14Z",
@@ -1001,25 +1001,196 @@
       "steps": [
         {
           "step": "Can plausible variation in starting depletion reverse which process appears to recover first?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat335.md"
         },
         {
           "step": "Which minimum set of independent readouts separates attenuated discharge from receptor recovery and loss of effective driving force?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat335.md"
         },
         {
           "step": "Does a third challenge separate mechanisms that give identical first and second peaks?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat335.md"
         },
         {
           "step": "Which functional decision would survive if an unmeasured release fraction remained unknown?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat335.md"
         },
         {
           "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.58.json"
         }
-      ]
+      ],
+      "finished": "2026-12-30T14:31:04Z"
+    },
+    "OBJ_336": {
+      "order": 336,
+      "started": "2026-12-30T14:31:22Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/repeat335.md",
+      "steps": [
+        {
+          "step": "How much does the predicted crossover vary when the first gap and starting deficit change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ident336.md"
+        },
+        {
+          "step": "Which release comparisons remain informative without independent fusion counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ident336.md"
+        },
+        {
+          "step": "Can lowering the energetic cost per GABA still increase cost per useful response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ident336.md"
+        },
+        {
+          "step": "Which compound decision would change if energy improved only at lower work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ident336.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.59.json"
+        }
+      ],
+      "finished": "2026-12-30T14:31:39Z"
+    },
+    "OBJ_337": {
+      "order": 337,
+      "started": "2026-12-30T14:31:53Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/ident336.md",
+      "steps": [
+        {
+          "step": "Which spatially matched comparison best distinguishes presynaptic rescue from postsynaptic conversion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/matched337.md"
+        },
+        {
+          "step": "Can target restraint and the weak-input response move oppositely in the same assayed projection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/matched337.md"
+        },
+        {
+          "step": "Is either compound pair supported by evidence for both component deficits in the same WWOX preparation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/matched337.md"
+        },
+        {
+          "step": "Which observation changes the first experiment for the Foundation if both the synaptic and energetic explanations are wrong?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/matched337.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.60.json"
+        }
+      ],
+      "finished": "2026-12-30T14:33:25Z"
+    },
+    "OBJ_338": {
+      "order": 338,
+      "started": "2026-12-30T14:33:36Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/matched337.md",
+      "steps": [
+        {
+          "step": "Does changing the RNA estimator on the same nuclei preserve the apparent two-gene alignment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/anchors338.md"
+        },
+        {
+          "step": "Which differences remain after explicitly separating the small inhibitory support from the primary comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/anchors338.md"
+        },
+        {
+          "step": "Is any combination supported by a same-setting receptor anchor in addition to the transporter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/anchors338.md"
+        },
+        {
+          "step": "Which functional rescue would overrule the weak transcript support, and which observation would stop the pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/anchors338.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.61.json"
+        }
+      ],
+      "finished": "2026-12-30T14:34:28Z"
+    },
+    "OBJ_339": {
+      "order": 339,
+      "started": "2026-12-30T14:34:41Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/anchors338.md",
+      "steps": [
+        {
+          "step": "Does the α1 to α2 contrast survive outside matched hippocampal nuclei?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit339.md"
+        },
+        {
+          "step": "Which contrasts survive omission of individual libraries and alternative expression denominators?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit339.md"
+        },
+        {
+          "step": "Is the direction in human models measurable, missing from the prior extraction or genuinely absent?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit339.md"
+        },
+        {
+          "step": "Which functional comparison can distinguish subunit composition from receptor availability before proposing a modulator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit339.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.62.json"
+        }
+      ],
+      "finished": "2026-12-30T14:36:39Z"
+    },
+    "OBJ_340": {
+      "order": 340,
+      "started": "2026-12-30T14:36:52Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/subunit339.md",
+      "steps": [
+        {
+          "step": "Can an observed current shape change be explained by changing the mix of receptor populations alone?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tail340.md"
+        },
+        {
+          "step": "Which measurement discriminates that explanation from a smaller surface population or altered chloride drive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tail340.md"
+        },
+        {
+          "step": "Can a drug that selectively prolongs currents recover the tail without excessive carryover to the next weak response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tail340.md"
+        },
+        {
+          "step": "Which direct result would move the receptor pairing above a recruitment comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tail340.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.63.json"
+        }
+      ],
+      "finished": "2026-12-30T14:40:30Z"
     }
   },
   "HANDOFFS": [
@@ -1164,8 +1335,8 @@
       "last_update": "2026-12-30T14:01:51Z"
     }
   ],
-  "RELEASE_STATUS": "Cycles through 319 integrated on local main at 2350aa3df. Changed-file precheck 753 files, zero blocks. Manual comparison of flagged generated HTML against 0febab085 found only receipt counters changed. Clean-clone battery 20261230-125820-9cacedfb, full release and online verification tracked separately.",
-  "NEXT_ACTION": "Can plausible variation in starting depletion reverse which process appears to recover first? ",
+  "RELEASE_STATUS": "Through cycle 319 integrated in local main. Through 340 reviewed in the task worktree. No remote publication assumed. The interim clean-clone suite reported one checkout preparation failure whose isolated rerun passed. Qualify the final reference separately.",
+  "NEXT_ACTION": "Timed research window closed. Four future questions held in tail340.md. No restart.",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -1175,9 +1346,9 @@
     }
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
-  "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T14:28:26Z",
-  "LAST_VERIFIED_BASE": "4964c82a6cd0a7e138e4a014e71b0fcb48fdeda4",
+  "CURRENT_STATE": "COMPLETE",
+  "UPDATED_UTC": "2026-12-30T14:41:07Z",
+  "LAST_VERIFIED_BASE": "c8cc17abff74d4091bc105e5be6b11f199ecd7c5",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -1202,7 +1373,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/clocks334.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/tail340.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -1804,5 +1975,125 @@
       "par-mask334",
       "par-gaptest334"
     ]
+  },
+  "WAVE_335_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat335.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/repeat335.md#next-four",
+    "review": "2026-12-30.58",
+    "decision": "Preserve the third response and vary the gap. A sequence alone does not localize a resource. No delivery inference from a recovery signature.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:31:04Z",
+    "reviewed_pairs": [
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-depth335",
+      "par-factor335",
+      "par-third335",
+      "par-fraction335"
+    ]
+  },
+  "WAVE_336_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/ident336.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/ident336.md#next-four",
+    "review": "2026-12-30.59",
+    "decision": "Distinguish ATP cost per release from cost per preserved inhibition. Require usable response. No promotion from an arithmetic change in cost.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:31:39Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-overlap336",
+      "par-output336",
+      "par-efficient336",
+      "par-work336"
+    ]
+  },
+  "WAVE_337_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/matched337.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/matched337.md#next-four",
+    "review": "2026-12-30.60",
+    "decision": "Joint class changes do not identify a connected circuit with two functional deficits. No anatomical or delivery inference from sharing a recording site.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:33:25Z",
+    "reviewed_pairs": [
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-overlap337",
+      "par-nested337",
+      "par-joint337",
+      "par-test337"
+    ]
+  },
+  "WAVE_338_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/anchors338.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/anchors338.md#next-four",
+    "review": "2026-12-30.61",
+    "decision": "Withdraw the joint RNA argument. Preserve a new subunit-specific comparison. No exposure update. Require functional availability.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:34:28Z",
+    "reviewed_pairs": [
+      "azd7325-ov350",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-weight338",
+      "par-small338",
+      "par-subunit338",
+      "par-dualgate338"
+    ]
+  },
+  "WAVE_339_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit339.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/subunit339.md#next-four",
+    "review": "2026-12-30.62",
+    "decision": "Weaken receptor selection based on RNA. Preserve the surface and kinetics comparison. The receptor pairing remains on hold.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:36:39Z",
+    "reviewed_pairs": [
+      "azd7325-ov350"
+    ],
+    "graph": [
+      "par-flip339",
+      "par-proxy339",
+      "par-limited339",
+      "par-surface339"
+    ]
+  },
+  "WAVE_340_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/tail340.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/tail340.md#next-four",
+    "review": "2026-12-30.63",
+    "decision": "First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist. No new co-exposure or delivery evidence.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:40:30Z",
+    "reviewed_pairs": [
+      "azd7325-ov350",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-mix340",
+      "par-assay340",
+      "par-carry340",
+      "par-decision340"
+    ]
+  },
+  "FINISHED_UTC": "2026-12-30T14:41:07Z",
+  "SELF_EVALUATION": {
+    "method": "Explore First 3.5 Experimental with independent fresh strategy and pharmacology readers. Galeno 2.0. The receptive-cell alternative changed the comparison. A blind independent calculation rejected a simple censoring account. Preserve the possibility of a simpler sampling explanation.",
+    "correction": "Changed support, normalization and identity gates can reverse an apparent signal. Keep the two recovery clocks and cost per delivered GABA distinct from cost per effective restraint.",
+    "limitation": "The shared perturbation and P17 mouse data are not replications. No paired WWOX intervention. A number of scenarios yield counterexamples rather than additional biological evidence.",
+    "next": "Use a common linked input, output and native ion readout before expanding pharmacology. Separate selection of animals from changing the weights of retained profiles."
+  },
+  "CLOSURE": {
+    "cycles": 35,
+    "findings": 227,
+    "related_links": 455,
+    "consultations": 14,
+    "editions": 35,
+    "active_research": false
   }
 }

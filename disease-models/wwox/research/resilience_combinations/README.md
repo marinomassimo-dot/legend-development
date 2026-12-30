@@ -2040,3 +2040,39 @@ Weaken the human function argument for the pair. Keep the mechanistic single-pro
 [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](../protection_activation_recovery/clocks334.md) · [Paired review](2026-12-30.57.json)
 
 A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism.
+
+### Cycle 335 · 2026-12-30 14:31:04 UTC
+
+[Cycle 335 · What a third response can resolve](../protection_activation_recovery/repeat335.md) · [Paired review](2026-12-30.58.json)
+
+Preserve the third response and vary the gap. A sequence alone does not localize a resource.
+
+### Cycle 336 · 2026-12-30 14:31:39 UTC
+
+[Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](../protection_activation_recovery/ident336.md) · [Paired review](2026-12-30.59.json)
+
+Distinguish ATP cost per release from cost per preserved inhibition. Require usable response.
+
+### Cycle 337 · 2026-12-30 14:33:25 UTC
+
+[Cycle 337 · At what resolution is the apparent agreement preserved?](../protection_activation_recovery/matched337.md) · [Paired review](2026-12-30.60.json)
+
+Joint class changes do not identify a connected circuit with two functional deficits.
+
+### Cycle 338 · 2026-12-30 14:34:28 UTC
+
+[Cycle 338 · Is there a consistent molecular argument for a dual intervention?](../protection_activation_recovery/anchors338.md) · [Paired review](2026-12-30.61.json)
+
+Withdraw the joint RNA argument. Preserve a new subunit-specific comparison.
+
+### Cycle 339 · 2026-12-30 14:36:39 UTC
+
+[Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](../protection_activation_recovery/subunit339.md) · [Paired review](2026-12-30.62.json)
+
+Weaken receptor selection based on RNA. Preserve the surface and kinetics comparison.
+
+### Cycle 340 · 2026-12-30 14:40:30 UTC
+
+[Cycle 340 · Similar late currents can hide different receptor problems](../protection_activation_recovery/tail340.md) · [Paired review](2026-12-30.63.json)
+
+First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist.

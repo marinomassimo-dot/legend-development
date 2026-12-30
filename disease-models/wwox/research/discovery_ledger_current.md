@@ -7990,3 +7990,69 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** These are calculated illustrations only, not inferred rates in the disease.
 - [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](protection_activation_recovery/clocks334.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-421 — Can a third challenge localize the mechanism behind a smaller second response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 335 · RP-082.
+- **Causal statement:** A third challenge can separate two specified trajectories.
+- **Falsifying experiment / counter:** Swapping multiplicative factors leaves every response unchanged. Require release and postsynaptic controls.
+- **Transfer limit to WWOX:** The model is deliberately underidentified and does not estimate drug effects.
+- [Cycle 335 · What a third response can resolve](protection_activation_recovery/repeat335.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-422 — Can a more economical release mechanism be less efficient functionally?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 336 · RP-082.
+- **Causal statement:** Improved cost per delivered molecule can support function if response per molecule is preserved.
+- **Falsifying experiment / counter:** A small loss of response efficacy can reverse that advantage. Check the target.
+- **Transfer limit to WWOX:** Rate and cost calculations are illustrative. No direct energy measurement in WWOX terminals.
+- [Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](protection_activation_recovery/ident336.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-423 — Does concordance across bulk groups persist at the resolution needed for a combination?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 337 · RP-082.
+- **Causal statement:** A paired mechanism requires corresponding deficits in the same relevant pathway.
+- **Falsifying experiment / counter:** Joint signs are less common at finer support and do not establish cellular connectivity.
+- **Transfer limit to WWOX:** The V1 data are from a different study and held apart from the Wwox RNA.
+- [Cycle 337 · At what resolution is the apparent agreement preserved?](protection_activation_recovery/matched337.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-424 — Is the case for testing a pair supported by two consistently lower markers?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 338 · RP-082.
+- **Causal statement:** Both might fall in different cells on common support.
+- **Falsifying experiment / counter:** Changing only the placement of normalization removes concurrence while the two alpha subunit directions persist.
+- **Transfer limit to WWOX:** One pool per genotype. Functional impairment might occur with stable RNA.
+- [Cycle 338 · Is there a consistent molecular argument for a dual intervention?](protection_activation_recovery/anchors338.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-425 — Does the selected neuronal contrast support choosing a drug for a specific receptor population?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 339 · RP-082.
+- **Causal statement:** An aligned shift could motivate checking the corresponding receptor competence.
+- **Falsifying experiment / counter:** Bulk tissue reverses the contrast, the proxy is unstable and organoid counts cannot settle it.
+- **Transfer limit to WWOX:** No direct surface, efficacy or co-exposure evidence.
+- [Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](protection_activation_recovery/subunit339.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-426 — Does an apparent recovery of late charge establish restoration of a useful response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 340 · RP-082.
+- **Causal statement:** A delayed loss of inhibition might reflect altered receptor kinetics.
+- **Falsifying experiment / counter:** A timing change can also hide reduced receptor availability. Verify weak-input responsiveness and absolute output independently.
+- **Transfer limit to WWOX:** No observed joint compound effect, WWOX target engagement or clinical inference.
+- [Cycle 340 · Similar late currents can hide different receptor problems](protection_activation_recovery/tail340.md) · RP-082
+- **Not medical advice.**

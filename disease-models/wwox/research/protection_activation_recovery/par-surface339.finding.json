@@ -1,0 +1,31 @@
+{
+  "id": "par-surface339",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "subunit339.md",
+  "line": 9,
+  "topics": [
+    "AZD7325",
+    "GABA-A",
+    "KCC2"
+  ],
+  "related": [
+    "finding:par-limited339",
+    "finding:par-proxy339",
+    "finding:par-dualgate338"
+  ],
+  "context": "WWOX · cycle 339 · public research",
+  "endpoint": "Choice",
+  "finding": "Require receptor surface availability, waveform and native driving force before selecting an alpha-subunit modulator.",
+  "limits": "No drug effect or exposure is inferable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.62",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "5735031189f202dbe9360aa999687167c8e4aed8",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-efficient336",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ident336.md",
+  "line": 7,
+  "topics": [
+    "ATP",
+    "GABA",
+    "Restraint"
+  ],
+  "related": [
+    "finding:par-output336"
+  ],
+  "context": "WWOX · cycle 336 · public research",
+  "endpoint": "Efficiency",
+  "finding": "With release up a quarter, unchanged ATP expenditure and a quarter loss of effect per molecule, cost per release falls while cost per restraint rises.",
+  "limits": "Illustrative positive ratios only. Effective restraint and ATP expenditure were not measured in the cited WWOX model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.59",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "83b309f5fe8bf24cdd8dd5401513f40ddc2ce812",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-carry340",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tail340.md",
+  "line": 7,
+  "topics": [
+    "AZD7325",
+    "GABA-A",
+    "Weak input"
+  ],
+  "related": [
+    "finding:par-assay340",
+    "finding:par-readout332"
+  ],
+  "context": "WWOX · cycle 340 · public research",
+  "endpoint": "Carryover",
+  "finding": "Two modeled responses with peaks 1.24 and 0.75 produce almost identical stretched tails with residual current above the reference.",
+  "limits": "Linear illustration. No WWOX drug effect or loss of discrimination observed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.63",
+  "evidence_sets": [
+    "pmid-31045243",
+    "pmid-24554721"
+  ],
+  "show_limits": true,
+  "source_blob": "d81868440a43f04e7bf20bd7bcae92a961461aef",
+  "portfolio": "RP-082",
+  "pmid": "31045243"
+}

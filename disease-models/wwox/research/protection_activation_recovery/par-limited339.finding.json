@@ -1,0 +1,27 @@
+{
+  "id": "par-limited339",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunit339.md",
+  "line": 7,
+  "topics": [
+    "GABRA1",
+    "GABRA2",
+    "Organoids"
+  ],
+  "related": [
+    "finding:par-flip339"
+  ],
+  "context": "WWOX · cycle 339 · public research",
+  "endpoint": "Human support",
+  "finding": "WiBR3 controls have two estimated GABRA1 counts in total and zero for GABRA2.",
+  "limits": "These six libraries cannot estimate a stable relative shift.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.62",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "5735031189f202dbe9360aa999687167c8e4aed8",
+  "portfolio": "RP-082"
+}

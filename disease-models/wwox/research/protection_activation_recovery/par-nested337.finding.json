@@ -1,0 +1,28 @@
+{
+  "id": "par-nested337",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "matched337.md",
+  "line": 5,
+  "topics": [
+    "Circuit",
+    "Timing",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-overlap337"
+  ],
+  "context": "WWOX · cycle 337 · public research",
+  "endpoint": "Co-occurrence",
+  "finding": "The two late changes agree in all nine recording days and in ten of 15 shared channels.",
+  "limits": "Different nested units, sampling and support. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.60",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "da3abad7413bd0817cddc9171feb5ba97a73d362",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "par-decision340",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tail340.md",
+  "line": 9,
+  "topics": [
+    "Baylor",
+    "AUT00206",
+    "OV350",
+    "AZD7325"
+  ],
+  "related": [
+    "finding:par-carry340",
+    "finding:par-dualgate338",
+    "finding:par-gaptest334",
+    "finding:par-bay305"
+  ],
+  "context": "WWOX · cycle 340 · public research",
+  "endpoint": "Foundation comparison",
+  "finding": "Recruitment and chloride recovery must separately constrain the same inhibitory pathway to justify the combination comparison.",
+  "limits": "Neither requirement demonstrated jointly. Hold both pairs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.63",
+  "evidence_sets": [
+    "pmid-43099216",
+    "pmid-31045243"
+  ],
+  "show_limits": true,
+  "source_blob": "d81868440a43f04e7bf20bd7bcae92a961461aef",
+  "portfolio": "RP-082",
+  "pmid": "43099216"
+}

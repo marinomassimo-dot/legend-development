@@ -1,0 +1,16 @@
+# Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition
+
+**Crossover.** In [the two-state comparison](repeat335.md) using the time scales of [PMID 28099850](https://pmc.ncbi.nlm.nih.gov/articles/PMC5276807/), Figure 6H, a faster recovery can match the slower second response only when the required depletion stays at or below one. This is feasible in 28 of 42 specified settings. At a first interval of 3.170 s the initial slow loss cannot exceed about 0.444. Across the five feasible losses tested there, the third-response order changes at a second interval between 2.193 and 2.327 s. Intervals on opposite sides discriminate the example better than repeatedly measuring its crossover. The assumed fixed losses and exponential kinetics are not fitted to WWOX. [Grid](ident336.tsv) and [code](ident336.py).
+
+**Discharge.** Delivered GABA G per verified axonal arrival remains useful when counting membrane fusions is impossible, provided comparable extracellular dilution and clearance and a calibrated, unsaturated readout. It cannot identify fewer fusions versus less released per fusion. If a credible fusion-count ratio is bounded by [l,h] with l positive, the ratio of apparent output per fusion lies between the G ratio divided by h and the G ratio divided by l. For G at 0.80 and fusion counts between 0.70 and 1.10 the interval is 0.727–1.143. The sign is unresolved even before accounting for partial discharge or uptake. Preserve this distinction in interpreting [the earlier direct comparison](detection320.md), PMID 34634460.
+
+**Efficiency.** Let A be presynaptic ATP expenditure and I the reduction in excess target spikes attributable to inhibition at matched input as in [cycle 309](target309.md). For positive values, the change in A per useful effect equals the change in A per G divided by the change in I per G. In a simple illustration with expenditure unchanged and release up one quarter, a fall in effectiveness per G to 0.75 of control gives cost per G 0.80 and cost per I 1.067. Four of 36 [illustrative settings](cost336.tsv) show this sign reversal. These are identities and examples, not rates estimated from inhibitory currents. At zero, negative or poorly resolved effects report absolute changes and uncertainty instead.
+
+**Decision.** A higher ATP concentration after less work does not establish better ATP regeneration. Before crediting creatine plus pyruvate, verify equivalent initial release demand and useful output, faster recovery at matched depletion and a preserved next response above both single agents. Keep glutamine plus pyruvate conditional on a separate supply deficit. If the sole difference is lower input or less discharge, neither pairing gains support. If the primary loss is target effectiveness, preserve the native chloride and receptor comparison.
+
+## Next four
+
+1. Which spatially matched comparison best distinguishes presynaptic rescue from postsynaptic conversion?
+2. Can target restraint and the weak-input response move oppositely in the same assayed projection?
+3. Is either compound pair supported by evidence for both component deficits in the same WWOX preparation?
+4. Which observation changes the first experiment for the Foundation if both the synaptic and energetic explanations are wrong?

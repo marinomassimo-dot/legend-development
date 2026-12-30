@@ -1,0 +1,28 @@
+{
+  "id": "par-joint337",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "matched337.md",
+  "line": 7,
+  "topics": [
+    "KCC2",
+    "Kv3",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-exc305",
+    "finding:par-criteria329"
+  ],
+  "context": "WWOX · cycle 337 · public research",
+  "endpoint": "WWOX intersection",
+  "finding": "Three of six shared settings give both inhibitory Kcnc1 and excitatory Slc12a5 below control. The smallest Slc12a5 ratio is 0.984.",
+  "limits": "Pooled single-nucleus RNA. Cell classes are not a connected pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.60",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "da3abad7413bd0817cddc9171feb5ba97a73d362",
+  "portfolio": "RP-082"
+}

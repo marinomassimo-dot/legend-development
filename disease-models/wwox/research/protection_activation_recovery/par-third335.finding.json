@@ -1,0 +1,29 @@
+{
+  "id": "par-third335",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "repeat335.md",
+  "line": 7,
+  "topics": [
+    "Recovery",
+    "Interneuron",
+    "History"
+  ],
+  "related": [
+    "finding:par-factor335",
+    "finding:par-mask334"
+  ],
+  "context": "WWOX · cycle 335 · public research",
+  "endpoint": "Matched second",
+  "finding": "After the same second value the faster process can yield a smaller response at one second and a larger one at five seconds.",
+  "limits": "Illustrative trajectories only. No compartment assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.58",
+  "evidence_sets": [
+    "pmid-28099850"
+  ],
+  "show_limits": true,
+  "source_blob": "8010e4c992364ae6fd322ab2ed977c1c0a6f921e",
+  "portfolio": "RP-082",
+  "pmid": "28099850"
+}

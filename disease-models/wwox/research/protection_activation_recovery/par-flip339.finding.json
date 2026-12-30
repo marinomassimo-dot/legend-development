@@ -1,0 +1,28 @@
+{
+  "id": "par-flip339",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "subunit339.md",
+  "line": 3,
+  "topics": [
+    "GABRA1",
+    "GABRA2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-subunit338"
+  ],
+  "context": "WWOX · cycle 339 · public research",
+  "endpoint": "Contrast",
+  "finding": "Gabra2 over Gabra1 falls to 0.607–0.655 in matched excitatory nuclei but increases to 1.466 in corresponding regional tissue.",
+  "limits": "Nuclei select different cells and compartments. One related family of studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.62",
+  "evidence_sets": [
+    "gse158684",
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "5735031189f202dbe9360aa999687167c8e4aed8",
+  "portfolio": "RP-082"
+}

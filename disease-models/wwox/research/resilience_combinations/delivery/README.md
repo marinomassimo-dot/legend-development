@@ -4,6 +4,42 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 340 · 2026-12-30 14:40:30 UTC
+
+[Paired delivery review](2026-12-30.63.json) · [Evidence and decision](../../protection_activation_recovery/tail340.md)
+
+No new co-exposure or delivery evidence.
+
+### Cycle 339 · 2026-12-30 14:36:39 UTC
+
+[Paired delivery review](2026-12-30.62.json) · [Evidence and decision](../../protection_activation_recovery/subunit339.md)
+
+The receptor pairing remains on hold.
+
+### Cycle 338 · 2026-12-30 14:34:28 UTC
+
+[Paired delivery review](2026-12-30.61.json) · [Evidence and decision](../../protection_activation_recovery/anchors338.md)
+
+No exposure update. Require functional availability.
+
+### Cycle 337 · 2026-12-30 14:33:25 UTC
+
+[Paired delivery review](2026-12-30.60.json) · [Evidence and decision](../../protection_activation_recovery/matched337.md)
+
+No anatomical or delivery inference from sharing a recording site.
+
+### Cycle 336 · 2026-12-30 14:31:39 UTC
+
+[Paired delivery review](2026-12-30.59.json) · [Evidence and decision](../../protection_activation_recovery/ident336.md)
+
+No promotion from an arithmetic change in cost.
+
+### Cycle 335 · 2026-12-30 14:31:04 UTC
+
+[Paired delivery review](2026-12-30.58.json) · [Evidence and decision](../../protection_activation_recovery/repeat335.md)
+
+No delivery inference from a recovery signature.
+
 ### Cycle 334 · 2026-12-30 14:28:15 UTC
 
 [Paired delivery review](2026-12-30.57.json) · [Evidence and decision](../../protection_activation_recovery/clocks334.md)

@@ -533,3 +533,15 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 333 · What did AUT00206 change beyond an imaging response?](hearing333.md) · Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison.
 
 [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](clocks334.md) · A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism.
+
+[Cycle 335 · What a third response can resolve](repeat335.md) · Preserve the third response and vary the gap. A sequence alone does not localize a resource.
+
+[Cycle 336 · A lower cost of release can hide a higher cost of effective inhibition](ident336.md) · Distinguish ATP cost per release from cost per preserved inhibition. Require usable response.
+
+[Cycle 337 · At what resolution is the apparent agreement preserved?](matched337.md) · Joint class changes do not identify a connected circuit with two functional deficits.
+
+[Cycle 338 · Is there a consistent molecular argument for a dual intervention?](anchors338.md) · Withdraw the joint RNA argument. Preserve a new subunit-specific comparison.
+
+[Cycle 339 · A receptor ratio changes sign between tissue and selected nuclei](subunit339.md) · Weaken receptor selection based on RNA. Preserve the surface and kinetics comparison.
+
+[Cycle 340 · Similar late currents can hide different receptor problems](tail340.md) · First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist.

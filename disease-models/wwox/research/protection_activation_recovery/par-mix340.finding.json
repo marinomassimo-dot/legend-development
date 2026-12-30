@@ -1,0 +1,29 @@
+{
+  "id": "par-mix340",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tail340.md",
+  "line": 3,
+  "topics": [
+    "Neuroplastin",
+    "GABA-A",
+    "Kinetics"
+  ],
+  "related": [
+    "finding:par-tail334",
+    "finding:par-surface339"
+  ],
+  "context": "WWOX · cycle 340 · public research",
+  "endpoint": "Mixture",
+  "finding": "Two illustrative decay components can reproduce the area-to-peak changes by altering their weights.",
+  "limits": "A peak change also requires a scale change. Components are not identified receptor subunits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.63",
+  "evidence_sets": [
+    "pmid-24554721"
+  ],
+  "show_limits": true,
+  "source_blob": "d81868440a43f04e7bf20bd7bcae92a961461aef",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}
