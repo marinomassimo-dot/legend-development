@@ -1,0 +1,70 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "TASK_ID": "LL4-KE-GAP-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. Test GABA amount versus temporal mistargeting after repeated input in neuronal Wwox loss. Follow emerging alternatives and compound consequences.",
+  "SCOPE": "Kepler. Nine hours. Public aggregate and preclinical only. Hybrid independent and method readers. No recurring activity, private inputs, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T22:55:38Z",
+  "DEADLINE_UTC": "2026-12-31T07:55:38Z",
+  "DEPENDENCIES": [
+    "a79618837",
+    "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
+  "CURRENT_STATE": "No obligatory sign for total release. Distinguish displaced transmission from diminished output and a recipient-only failure before looking at compounds.",
+  "HANDOFFS": {
+    "G1-F": {
+      "utc": "2026-12-30T22:56:40+00:00",
+      "status": "dispatching",
+      "detail": "Fresh independent method reader at host model, medium requested. Open decision, no prior ranking provided."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "What direct Wwox evidence resolves the time of inhibitory transmission?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can loss of synchronization conserve output but fail a timed response?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can late action persist after normal release?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which data permit separating these effects per intended input, arrival and functional response?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
+        }
+      ]
+    }
+  }
+}
