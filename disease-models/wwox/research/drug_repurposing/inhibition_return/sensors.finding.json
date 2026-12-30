@@ -1,0 +1,30 @@
+{
+  "id": "inhibition-return-sensors",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "IR12.md",
+  "source_blob": "d06b17d3321943ac501afd444b6c6fe1f0f979c0",
+  "line": 21,
+  "topics": [
+    "SYT2",
+    "SYT1",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:inhibition-return-fraction",
+    "finding:inhibition-return-release",
+    "finding:inhibition-return-soma"
+  ],
+  "context": "External mouse cerebellar synapses. Sensor substitution and deletion studies.",
+  "endpoint": "Does rescuing peak current predict sustained release?",
+  "finding": "Two sensors restored initial peak by the authors’ criterion but recovery constants differed, 2.17 versus 4.89 s. A separate mixed input study found no significant fast release deficit with either single deletion.",
+  "limits": "Different stimuli, connections and developmental contexts. The relevance to cortical Wwox loss is unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-28099850",
+    "pmid-28363983"
+  ],
+  "show_limits": true
+}

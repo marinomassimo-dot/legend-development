@@ -417,21 +417,57 @@
       "steps": [
         {
           "step": "Check the same pairs at slower input and fixed nominal gap",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 1"
         },
         {
           "step": "Challenge a large-connection and scale artifact",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 2"
         },
         {
           "step": "Check transfer across recording protocol and fit",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 3"
+        },
+        {
+          "step": "Find a direct functional counterexample to equating late output with recovered first output",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "title": "IR13 Syt1 and Syt2 in Wwox models",
+      "steps": [
+        {
+          "step": "Check for joint opposite sensor directions in an inhibitory class",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Find a direct functional counterexample to equating late output with recovered first output",
+          "step": "Stress cell detection and maturity biases",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Look for independent agreement across cohorts and regions",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Specify the functional decision distinguishing supply from synchronization",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -444,10 +480,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views.",
-    "first_incomplete_work": "Check the same pairs at slower input and fixed nominal gap",
+    "last_verified_result": "IR12. A late ratio increased despite 48% lower absolute late current in an external perturbation. Kinetic sensor substitution offers an alternative to an input-supply explanation. Rate comparison failed scale sensitivity. No score change.",
+    "first_incomplete_work": "Check for joint opposite sensor directions in an inhibitory class",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T06:09:08Z"
+    "last_close": "2026-12-30T06:14:15Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -605,5 +641,6 @@
   "WAVE_8_RESULT": "IR8. Among 138 synthetic profiles, prolongation met the deficit-and-recovery test once on first return and 61 times on fourth at unchanged reversal, falling to 0 and 1 under illustrative load. Single comparator before combination, sensitivities underway. Orders held.",
   "WAVE_9_RESULT": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores.",
   "WAVE_10_RESULT": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct.",
-  "WAVE_11_RESULT": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views."
+  "WAVE_11_RESULT": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views.",
+  "WAVE_12_RESULT": "IR12. A late ratio increased despite 48% lower absolute late current in an external perturbation. Kinetic sensor substitution offers an alternative to an input-supply explanation. Rate comparison failed scale sensitivity. No score change."
 }

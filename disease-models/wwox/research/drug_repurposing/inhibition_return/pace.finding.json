@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-pace",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR12.md",
+  "source_blob": "d06b17d3321943ac501afd444b6c6fe1f0f979c0",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "Parvalbumin",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:inhibition-return-history",
+    "finding:inhibition-return-fraction",
+    "finding:inhibition-return-forecast"
+  ],
+  "context": "External mouse visual cortex. A fixed number of events at different rates.",
+  "endpoint": "Can a slower drive isolate a timing effect?",
+  "finding": "The pre-gap cross-product contrast at 10 versus 50 Hz changes sign across waveform fits and with normalization by connection strength.",
+  "limits": "Eleven specimen groups. The same count spans different durations, with no causal manipulation of release.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse"
+  ],
+  "show_limits": true
+}
