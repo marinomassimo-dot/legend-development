@@ -13,8 +13,8 @@
   "base": "a91774258ea1983e6a15e6da9e3a3a68a8092fa5",
   "source": "Operator-selected VGAT extension of IR17 question 2. Local VL numbering. Compare with parallel programme through cycle 304 at start.",
   "scope": "Only this hybrid run. Public preclinical data, temporary readers per Loop 4, no other activation, external publication or clinical advice.",
-  "CURRENT_STATE": "ACTIVE",
-  "MANDATE_STATE": "ACTIVE",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
   "AUTHORISED_QUEUE": {
     "OBJ_1": {
       "order": 1,
@@ -814,35 +814,40 @@
       "steps": [
         {
           "step": "Challenge fractional discharge against cargo.",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_loading/VL23.md Question 1 and discharge.tsv"
         },
         {
           "step": "Separate optical calibration and work cost.",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_loading/VL23.md Question 2, cost and effect"
         },
         {
           "step": "Define provisional candidate-specific decisions and reversal criteria.",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_loading/VL23.md Question 3, decision and reversal"
         },
         {
           "step": "Reconcile records, technical coverage, ranking and next work.",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_loading/VL23.md Question 4, review_pairs.tsv and reproduction.md"
         },
         {
           "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_loading/VL23.md Next four and README.md"
         }
       ]
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "Separate recruitment and phosphagen reserve. Gate-dependent entry and unmeasured recovery prevent a claim of creatine rescue.",
-    "first_incomplete_work": "VL23 technical reconciliation, graph verification and bounded simulation replay."
+    "last_verified_result": "Storage and fractional discharge are not identified by current. Conditional comparisons only. Reconciled 232 single and 88 pair records and 24 graph findings. Replayed 110 tables. A separate VL15 trace replay verified 47 of 52 blocks before the deadline.",
+    "first_incomplete_work": "None in this run. Future directions inactive."
   },
   "handoffs": {
     "VL1-F": {
@@ -1089,5 +1094,22 @@
       "application": "vesicle_loading/VL6.md questions 1–4, VL10 detection and intensity, VL15.md question 2, VL23.md questions 1–2. No residual cost assigned from ATP concentration."
     }
   ],
-  "integration_base": "2350aa3df"
+  "integration_base": "2350aa3df",
+  "WAVE_23_RESULT": {
+    "outcome": "Storage and fractional discharge are not identified by current. Conditional comparisons only. Reconciled 232 single and 88 pair records and 24 graph findings. Replayed 110 tables. A separate VL15 trace replay verified 47 of 52 blocks before the deadline.",
+    "artifacts": [
+      "vesicle_loading/VL23.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Independent regeneration of all waveforms is slower than aggregation",
+        "default_taken": "Track exact regeneration separately from table replay",
+        "why_safe": "Identify incomplete blocks as such",
+        "what_would_have_differed": "A summary check could appear to certify fresh simulations."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "closed_utc": "2026-12-30T14:06:20+00:00",
+  "review": "Explore First 3.5 Experimental used across 23 cycles. Eligibility changed the direction of the carrier comparison before weighting. No compound qualified. Targeted reading only. No blind adjudication claimed. All 110 tables agree, including three reaggregated outputs. Separate fresh VL15 replay 47/52 at the deadline. Remaining settings documented, no pending process."
 }
