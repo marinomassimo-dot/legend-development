@@ -7759,3 +7759,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Short-read ambiguity, composition, different regions, species and readouts. No neuronal coexposure data.
 - [Cycle 313 · Identifying the denominator before choosing a supply intervention](protection_activation_recovery/filling313.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-400 — Can a defect of activity itself make a joint energy deficit appear more likely?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 314 · RP-082.
+- **Causal statement:** An activity-specific failure could reduce metabolic demand while spontaneous miniature release persists.
+- **Falsifying experiment / counter:** Reverse this inference if energy falls before efficacy at equal delivered work and two interventions are incrementally effective.
+- **Transfer limit to WWOX:** No direct WWOX intervention. Short-read bounds, reference mismatch and selected results in other models.
+- [Cycle 314 · What can survive uncertainty in the reference?](protection_activation_recovery/ambiguity314.md) · RP-082
+- **Not medical advice.**

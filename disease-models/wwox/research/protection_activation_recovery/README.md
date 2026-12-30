@@ -491,3 +491,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 312 · Shared pump support and selective synaptic loss](parallel312.md) · Keep terminal supply in contention. Separate release potency and target competence from frequency.
 
 [Cycle 313 · Identifying the denominator before choosing a supply intervention](filling313.md) · Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain.
+
+[Cycle 314 · What can survive uncertainty in the reference?](ambiguity314.md) · Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place.

@@ -308,18 +308,51 @@
       "steps": [
         {
           "step": "Does the cortical relative Np65 signal survive estimates from uniquely assignable sequence and plausible cross-assignment among the basigin transcripts?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md"
         },
         {
           "step": "Can wild-type cell reference data bound whether a shift among neurons, glia and vascular cells explains the P47T pattern?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md"
         },
         {
           "step": "Is there direct evidence that a GAD65 deficit reduces release probability while vesicle filling is maintained, and can it coexist with an energy deficit?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md"
         },
         {
           "step": "Which intervention could improve transmitter supply without increasing tonic inhibition if glutamine entry is intact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.37.json"
+        }
+      ],
+      "finished": "2026-12-30T12:00:57Z"
+    },
+    "OBJ_315": {
+      "order": 315,
+      "started": "2026-12-30T12:01:20Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md",
+      "steps": [
+        {
+          "step": "Can composition still fit cerebellum under explicit bounds on mixture shifts, and which marker family actually sets the bound?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can a more relevant cerebellar cell reference separate endothelial basigin from granule-cell neuroplastin and the two partners from pump abundance?",
+          "status": "TODO"
+        },
+        {
+          "step": "Could local glutamate uptake support inhibitory terminals specifically during activity, with opposite implications for increasing clearance in nearby glia?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which comparison separates a presynaptic supply benefit from extra excitation, especially if perisomatic and dendritic terminals behave differently?",
           "status": "TODO"
         },
         {
@@ -402,7 +435,7 @@
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Does the cortical relative Np65 signal survive estimates from uniquely assignable sequence and plausible cross-assignment among the basigin transcripts? ",
+  "NEXT_ACTION": "Can composition still fit cerebellum under explicit bounds on mixture shifts, and which marker family actually sets the bound? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -413,8 +446,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T11:51:57Z",
-  "LAST_VERIFIED_BASE": "826bd0e6cc47f6ab321c785b61d48d2796e62539",
+  "UPDATED_UTC": "2026-12-30T12:01:20Z",
+  "LAST_VERIFIED_BASE": "bdb640af1487e008e0adb76f73c1d13595319dfa",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -439,7 +472,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/filling313.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -614,6 +647,31 @@
       "par-bypass313",
       "par-entry313",
       "par-control313"
+    ]
+  },
+  "WAVE_314_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/ambiguity314.md#next-four",
+    "review": "2026-12-30.37",
+    "decision": "Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place. The uncertainty concerns mechanism. No transfer or joint exposure change.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T12:00:57Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "gln-creatine",
+      "aut00206-ov350",
+      "aut00206-pyruvate"
+    ],
+    "graph": [
+      "par-support314",
+      "par-window314",
+      "par-mixture314",
+      "par-limit314",
+      "par-matched314",
+      "par-modes314",
+      "par-turnover314",
+      "par-rest314",
+      "par-joint314"
     ]
   }
 }

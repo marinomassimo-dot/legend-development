@@ -1914,3 +1914,9 @@ Keep terminal supply in contention. Separate release potency and target competen
 [Cycle 313 · Identifying the denominator before choosing a supply intervention](../protection_activation_recovery/filling313.md) · [Paired review](2026-12-30.36.json)
 
 Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain.
+
+### Cycle 314 · 2026-12-30 12:00:57 UTC
+
+[Cycle 314 · What can survive uncertainty in the reference?](../protection_activation_recovery/ambiguity314.md) · [Paired review](2026-12-30.37.json)
+
+Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place.
