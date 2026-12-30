@@ -434,7 +434,16 @@
       "Which part of the transporter ratio drives it, and how common is the pattern across unrelated guide assignments?",
       "Can one acidic compartment improve release while worsening the postsynaptic response?",
       "Is levetiracetam an informative bicarbonate probe in the relevant compartment?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No WWOX comparison isolating a single current",
+        "default_taken": "Preserve both Kv7 and HCN explanations",
+        "why_safe": "No causal assignment to either channel",
+        "what_would_have_differed": "Choosing one would have excluded a recruitment defect"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_2_RESULT": {
     "utc": "2026-12-29T23:44:19Z",
@@ -453,7 +462,16 @@
       "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
       "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
       "Which delivery or timing constraint separates a useful energy probe from generic suppression?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Recording conditions differ from native chloride",
+        "default_taken": "Keep event counts and effective inhibition separate",
+        "why_safe": "Avoids transfer of a recording artefact",
+        "what_would_have_differed": "Counting events alone could have implied recovery"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_3_RESULT": {
     "utc": "2026-12-30T02:25:03Z",
@@ -472,7 +490,16 @@
       "Which cell-state or transcript feature might explain selective SLC4A8 enrichment and the ADORA1 disagreement?",
       "Can the available WWOX recordings restrict per-spike inhibitory transfer beyond what separate marginal summaries imply?",
       "Which functional intervention can discriminate a change in spike arrival from a change in terminal output at matched demand?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Differences in mouse support across assignments",
+        "default_taken": "Repeat comparisons on common animals",
+        "why_safe": "Tests sensitivity to inclusion",
+        "what_would_have_differed": "Unpaired background could exaggerate specificity"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_4_RESULT": {
     "utc": "2026-12-30T02:41:47Z",
@@ -491,7 +518,16 @@
       "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
       "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
       "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Sparsity in cell-type references",
+        "default_taken": "Report support and relaxations separately",
+        "why_safe": "Does not impute missing populations",
+        "what_would_have_differed": "An unrestricted fit could conceal weak overlap"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_5_RESULT": {
     "utc": "2026-12-30T02:52:27Z",
@@ -510,7 +546,16 @@
       "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
       "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
       "Which functional effect would redirect the comparison of buffers, currents and fuel support?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The control mixture itself can fail",
+        "default_taken": "Test control-only feasibility",
+        "why_safe": "Prevents attribution of baseline failure to loss",
+        "what_would_have_differed": "A KO-only interpretation could have survived"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_6_RESULT": {
     "utc": "2026-12-30T04:14:07Z",
@@ -529,7 +574,16 @@
       "Do alternate glutamine routes give the same answer across neuronal and inhibitory denominators and in defined neuronal classes?",
       "Can the RNA reference ambiguity be reduced by measuring support for the required baseline marker level instead of choosing a floor?",
       "Which functional comparison can distinguish vesicular transmitter supply from altered axonal recruitment and postsynaptic acid sensitivity?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Acid and optical signals can covary",
+        "default_taken": "Require pH-corrected energy estimates",
+        "why_safe": "Retains an independent check on reporter effects",
+        "what_would_have_differed": "Uncorrected light could imply ATP loss"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_7_RESULT": {
     "utc": "2026-12-30T06:10:47Z",
@@ -548,7 +602,16 @@
       "Does lower Slc38a2 survive region, identity and count challenges in excitatory-enriched P17 nuclei?",
       "Does a perturbation of a specific transporter support selective rescue of repeated inhibition or expose an excitatory cost?",
       "Which operational result changes the choice between recovery-only substrate access, a fuel comparison and channel-directed investigation?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Transcript endpoints and cell identity uncertain",
+        "default_taken": "Keep all six original libraries and vary the reference and identity markers",
+        "why_safe": "Reads from a library remain one source",
+        "what_would_have_differed": "Treating methods as independent would overstate support"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_8_RESULT": {
     "utc": "2026-12-30T06:59:56Z",
@@ -567,7 +630,16 @@
       "Do local glutamine uptake and extracellular D-serine change in opposite ways during the same recovery interval?",
       "Does terminal GABA per successful arrival recover before, with or after the recovery of native inhibition and weak-input discrimination?",
       "Is a deficit still present at matched prior work and pH that creatine plus pyruvate resolves beyond each constituent, without stronger recurrent excitation?"
-    ]
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Only one full genomic-competitor library, failed calibration of the restricted panel",
+        "default_taken": "Withhold the full-panel estimate and rerun the restricted check at a matched fragment SD",
+        "why_safe": "All six libraries remain in the primary short-reference comparison",
+        "what_would_have_differed": "Using the failed proxy would have changed the carrier ratio"
+      }
+    ],
+    "STOP_LOG": []
   },
   "CLOSE": {
     "scientific_review_utc": "2026-12-30T07:15:14Z",
@@ -576,6 +648,8 @@
     "index": "disease-models/wwox/research/evoked_recovery_20261229/README.md",
     "next_four": "disease-models/wwox/research/evoked_recovery_20261229/k8.md#next-four",
     "ranking": "disease-models/wwox/research/evoked_recovery_20261229/parallel_orders.tsv",
-    "release": "Local. Two proposals referred for review. No clinical or publication authority. Operator report and feedback recorded separately at end of window."
+    "release": "Local. Two proposals referred for review. No clinical or publication authority. Operator report and feedback recorded separately at end of window.",
+    "record_reconciliation": "Operational decisions reconstructed at final review from the eight per-cycle notes. No operator stops. Public research only.",
+    "record_reconciled_utc": "2026-12-30T07:22:54Z"
   }
 }
