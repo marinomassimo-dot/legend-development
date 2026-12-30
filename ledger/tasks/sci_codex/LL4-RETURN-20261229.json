@@ -381,21 +381,57 @@
       "steps": [
         {
           "step": "Measure a matched residual of later versus first responses at two gaps",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 1"
         },
         {
           "step": "Remove the bias of pooling by using cross-sweep products at each connection",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 2"
         },
         {
           "step": "Test transfer to a second pathway with the same postsynaptic class",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 3"
+        },
+        {
+          "step": "Stress the temporal interpretation against event history and select a discriminator",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "title": "IR12 Rate dependence and a mechanistic counterexample",
+      "steps": [
+        {
+          "step": "Check the same pairs at slower input and fixed nominal gap",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Stress the temporal interpretation against event history and select a discriminator",
+          "step": "Challenge a large-connection and scale artifact",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Check transfer across recording protocol and fit",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Find a direct functional counterexample to equating late output with recovered first output",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -408,10 +444,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct.",
-    "first_incomplete_work": "Measure a matched residual of later versus first responses at two gaps",
+    "last_verified_result": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views.",
+    "first_incomplete_work": "Check the same pairs at slower input and fixed nominal gap",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T06:07:11Z"
+    "last_close": "2026-12-30T06:09:08Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -568,5 +604,6 @@
   },
   "WAVE_8_RESULT": "IR8. Among 138 synthetic profiles, prolongation met the deficit-and-recovery test once on first return and 61 times on fourth at unchanged reversal, falling to 0 and 1 under illustrative load. Single comparator before combination, sensitivities underway. Orders held.",
   "WAVE_9_RESULT": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores.",
-  "WAVE_10_RESULT": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct."
+  "WAVE_10_RESULT": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct.",
+  "WAVE_11_RESULT": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views."
 }
