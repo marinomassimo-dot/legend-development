@@ -687,6 +687,17 @@ class FulltextReceiptTests(unittest.TestCase):
         receipts.append_receipt(self.ledger, sibling)
         self.assertEqual(len(receipts.load_ledger(self.ledger)), 3)
 
+    def test_advisory_for_parallel_first_reads(self):
+        left = example("FTR-20260725-42193054-01")
+        right = example("FTR-20260725-42193054-02")
+        for item in (left, right):
+            item["prior_receipt"] = None
+        self.assertEqual(list(receipts.parallel_roots([left], [right])),
+                         [(left["event_id"], right["event_id"])])
+        self.assertEqual(list(receipts.parallel_roots([left], [left])), [])
+        right["prior_receipt"] = left["event_id"]
+        self.assertEqual(list(receipts.parallel_roots([left], [right])), [])
+
     def test_a_repeated_reading_may_still_not_declare_no_parent_at_all(self) -> None:
         """Membership replaced recency; it did not replace the duty to say what came before.
 

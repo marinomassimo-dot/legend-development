@@ -68,7 +68,7 @@ def startup(root: Path, actor: str, today: dt.date | None = None) -> dict:
             import harness_feedback as hfl
             result["feedback"] = hfl.summary(hfl.rows(hfl.inbox(root)))
         except Exception as exc:  # As with radar, an unavailable inbox never gates startup.
-            result["feedback"] = f"HFL20 unavailable ({type(exc).__name__})"
+            result["feedback"] = f"HFL unavailable ({type(exc).__name__})"
         try:
             report = build_report(root, None, 1, None, None, count_dirty=False)  # only totals and names are read
             result["branch_hygiene"] = report["totals"]

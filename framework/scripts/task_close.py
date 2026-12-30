@@ -87,6 +87,25 @@ def clean(path: Path, include_ignored: bool = False) -> None:
             raise GitError(f"unfinished Git operation ({marker}): {path}")
 
 
+def warn_parallel_leads(destination, base, tip, path):
+    """Only for changed discovery ledgers. Surface colliding new IDs even on dry run."""
+    from discovery_lead import HEADING
+
+    def additions(ref):
+        patch = git(["diff", "--no-ext-diff", "-U0", base, ref, "--", path], destination)
+        added = {HEADING.match(line[1:]).groups(): line[1:] for line in patch.splitlines()
+                 if line.startswith("+") and HEADING.match(line[1:])}
+        removed = {m.groups() for line in patch.splitlines() if line.startswith("-")
+                   and (m := HEADING.match(line[1:]))}
+        return {key: value for key, value in added.items() if key not in removed}
+
+    here, other = additions("HEAD"), additions(tip)
+    for key in sorted(here.keys() & other.keys()):
+        if here[key] != other[key]:
+            print(f"Review DL-{key[0]}-{key[1]} in {path} before landing. "
+                  "Stage specs, assign on main and reconcile links.", file=sys.stderr)
+
+
 def protect_ignored(destination: Path, tip: str) -> None:
     """Check ignored files and directory/file collisions before Git touches main.
 
@@ -97,6 +116,9 @@ def protect_ignored(destination: Path, tip: str) -> None:
                    "--directory", "-z"], destination).split("\0")
     base = git(["merge-base", "HEAD", tip], destination).strip()
     changed = git(["diff", "--name-only", "--no-renames", "-z", base, tip], destination).split("\0")
+    for path in changed:
+        if path.endswith("/research/discovery_ledger_current.md") and base != tip:
+            warn_parallel_leads(destination, base, tip, path)
     for local in filter(None, ignored):
         local = local.rstrip("/")
         for target in filter(None, changed):

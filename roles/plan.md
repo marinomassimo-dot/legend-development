@@ -88,6 +88,14 @@ evidence, scope and date. Untested, failed or inconclusive capabilities stay `UN
 Registration alone grants no task, access or restart. The operator assigns identities and
 the Orchestrator retains task assignment. The initial Bootstrap Controller procedure still applies.
 
+## Loop 4 improvement
+
+By standing operator assignment on 2026-12-30, Brunelleschi (`plan`) owns the
+[Harness Feedback Loop](../LEGEND_LOOP_4.md#harness-feedback-loop) after every completed
+run. Act without a reminder. Prioritize consequential errors and inexpensive recurring
+improvements, share reversible fixes across leads and verify them proportionately.
+Respect licenses, token cost and existing authority. No scientific restart is implied.
+
 ## Weekly cadence
 
 | When | What | Output |

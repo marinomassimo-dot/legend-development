@@ -1,6 +1,7 @@
-"""Synthetic windows and mocked delivery only. Never touch the live pilot."""
+"""Synthetic windows and mocked delivery only. Never touch the live inbox."""
 import io
 import os
+import sqlite3
 import subprocess
 import tempfile
 import unittest
@@ -17,13 +18,22 @@ class Pilot(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        self.path = Path(tmp.name) / "pilot.sqlite3"
+        self.path = Path(tmp.name) / "inbox.sqlite3"
         self.thread = str(uuid4())
         self.queue = self.enterContext(patch.object(subprocess, "run"))
         self.enterContext(patch.object(hfl, "inbox", return_value=self.path))
 
     def close(self, run, *args):
         return hfl.main(["--lead", "kepler", "--run", run, *args])
+
+    def test_exploration_gaps_surface_even_without_other_notes(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()):
+            hfl.main(["--bind-plan"])
+            for state in ("3.5", "unavailable", "skipped"):
+                self.close(state, "--none", "--thread", "plan", "--explore-first", state)
+        self.assertEqual(self.queue.call_count, 2)
+        self.assertEqual([r["explore_first"] for r in hfl.rows(self.path) if hfl.pending(r)],
+                         ["unavailable", "skipped"])
 
     def test_duplicates_and_empty_runs(self):
         with redirect_stdout(io.StringIO()):
@@ -114,17 +124,129 @@ class Pilot(unittest.TestCase):
         self.queue.assert_called_once()
         self.assertEqual(hfl.rows(self.path)[0]["delivery"], "unconfirmed")
 
-    def test_parallel_limit_and_single_final_notice(self):
+    def test_parallel_admission_continues_after_single_review_notice(self):
         def finish(i):
             return hfl.main(["--lead", hfl.LEADS[i % 4], "--run", f"T{i}",
                              "--none", "--thread", self.thread])
         with redirect_stdout(io.StringIO()), ThreadPoolExecutor(4) as pool:
             self.assertEqual(list(pool.map(finish, list(range(24)) * 2)), [0] * 48)
         records = hfl.rows(self.path)
-        self.assertEqual(len({r["run"] for r in records}), 20)
-        self.assertIn("20/20 CLOSED", hfl.summary(records))
+        self.assertEqual(len({r["run"] for r in records}), 24)
+        self.assertIn("24 completed", hfl.summary(records))
+        self.assertEqual(records[20]["id"], "HFL-21")
         self.queue.assert_called_once()
         self.assertIn("HFL20-20", self.queue.call_args.args[0][-1])
+
+    def test_review_ack_and_resolution_are_distinct(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            hfl.main(["--bind-plan"])
+            self.close("T", "--thread", "plan", "--note", "local")
+            finish = ["--resolve", "HFL20-01", "--outcome", "applied", "--evidence", "commit and check"]
+            with self.assertRaises(SystemExit):
+                hfl.main(finish)
+            self.assertEqual(hfl.main(["--ack", "HFL20-01"]), 0)
+            self.assertTrue(hfl.pending(hfl.rows(self.path)[0]))
+            with patch.dict(os.environ, CODEX_THREAD_ID=str(uuid4())), self.assertRaises(SystemExit):
+                hfl.main(finish)
+            self.assertEqual(hfl.main(finish), 0)
+            with self.assertRaises(SystemExit):
+                hfl.main(finish)
+            self.assertFalse(hfl.pending(hfl.rows(self.path)[0]))
+            self.assertEqual(hfl.rows(self.path)[0]["outcome"], "applied")
+            self.assertEqual(hfl.main(["--sweep", self.expire()]), 0)
+            self.queue.assert_called_once()
+
+    def expire(self):
+        with sqlite3.connect(self.path) as db:
+            db.execute("UPDATE followup SET next_check=0")
+        return hfl.route_key(self.path)[1]
+
+    def test_recovery_coalesces_and_respects_binding_and_no_contact(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()):
+            hfl.main(["--bind-plan"])
+            self.close("A", "--note", "restricted")
+            self.close("B", "--none", "--thread", "plan")
+            self.close("C", "--note", "private", "--thread", "plan")
+            hfl.main(["--ack", "HFL20-03"])
+            self.queue.side_effect = subprocess.TimeoutExpired("codex", 15)
+            self.close("D", "--note", "uncertain", "--thread", "plan")
+            self.queue.side_effect = None
+            self.queue.reset_mock()
+            self.assertEqual(hfl.main(["--sweep", hfl.route_key(self.path)[1]]), 0)
+            self.queue.assert_not_called()
+            args = ["--sweep", self.expire()]
+            self.assertEqual(hfl.main(["--sweep", "wrong"]), 1)
+            self.queue.assert_not_called()
+            with ThreadPoolExecutor(4) as pool:
+                self.assertEqual(list(pool.map(hfl.main, [args]*4)), [0]*4)
+            self.queue.assert_called_once()
+            cmd = self.queue.call_args.args[0]
+            self.assertIn("--resume", cmd)
+            self.assertIn("--pending", cmd[-2])
+            self.assertNotIn("private", cmd[-2])
+            self.assertNotIn("restricted", cmd[-2])
+            self.assertEqual([x["delivery"] for x in hfl.rows(self.path)],
+                             ["deferred", "silent", "acknowledged", "unconfirmed"])
+            with sqlite3.connect(self.path) as db:
+                self.assertEqual(db.execute("SELECT slot FROM followup ORDER BY slot").fetchall(),
+                                 [(3,), (4,)])
+
+    def test_restored_binding_outage_retry_and_silence_after_resolution(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()):
+            self.close("lost", "--note", "local", "--thread", "plan")
+            self.queue.assert_not_called()
+            hfl.main(["--bind-plan"])
+            args = ["--sweep", hfl.route_key(self.path)[1]]
+            with sqlite3.connect(self.path) as db:
+                db.execute("UPDATE followup SET next_check=0")
+            self.queue.side_effect = subprocess.TimeoutExpired("codex", 15)
+            self.assertEqual(hfl.main(args), 1)
+            with sqlite3.connect(self.path) as db:
+                delay = db.execute("SELECT next_check-unixepoch() FROM followup").fetchone()[0]
+                self.assertTrue(0 < delay <= 1800)
+                db.execute("UPDATE followup SET next_check=0")
+            self.queue.side_effect = None
+            self.assertEqual(hfl.main(args), 0)
+            hfl.main(["--ack", "HFL20-01"])
+            with sqlite3.connect(self.path) as db:
+                db.execute("UPDATE followup SET next_check=0")
+            hfl.main(["--ack", "HFL20-01"])
+            self.assertEqual(hfl.main(args), 0)
+            self.assertEqual(self.queue.call_count, 3)
+            hfl.main(["--resolve", "HFL20-01", "--outcome", "covered", "--evidence", "tests"])
+            with sqlite3.connect(self.path) as db:
+                db.execute("UPDATE followup SET next_check=0")
+            self.assertEqual(hfl.main(args), 0)
+            self.assertEqual(self.queue.call_count, 3)
+
+    def test_migration_preserves_pilot_without_claiming_exploration(self):
+        with sqlite3.connect(self.path) as db:
+            db.execute("""CREATE TABLE runs (slot INTEGER PRIMARY KEY, run TEXT UNIQUE,
+                lead TEXT, notes TEXT, feedback_tokens INTEGER, run_tokens INTEGER,
+                delivery TEXT, registered_utc TEXT DEFAULT CURRENT_TIMESTAMP)""")
+            db.execute("""INSERT INTO runs (slot,run,lead,notes,delivery)
+                VALUES (1,'old','kepler','original','acknowledged')""")
+        self.assertTrue(hfl.pending(hfl.rows(self.path)[0]))
+        with redirect_stdout(io.StringIO()):
+            self.close("next", "--none", "--explore-first", "3.5")
+        first, second = hfl.rows(self.path)
+        self.assertIsNone(first["explore_first"])
+        self.assertEqual((first["notes"], first["delivery"]), ("original", "acknowledged"))
+        self.assertEqual(second["explore_first"], "3.5")
+
+    def test_legacy_record_and_new_identifier(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()):
+            hfl.main(["--bind-plan"])
+            self.close("old", "--note", "legacy")
+            self.assertTrue(hfl.pending(hfl.rows(self.path)[0]))
+            for i in range(19):
+                self.close(str(i), "--none")
+            self.close("new", "--thread", "plan", "--note", "new issue")
+            self.assertEqual(hfl.main(["--ack", "HFL-21"]), 0)
+            self.assertEqual(hfl.main(["--resolve", "HFL-21", "--outcome", "covered",
+                                      "--evidence", "test passed"]), 0)
+            self.assertEqual(hfl.rows(self.path)[-1]["outcome"], "covered")
+            self.assertEqual([r["slot"] for r in hfl.rows(self.path) if hfl.pending(r)], [1, 20])
 
     def test_invalid_inputs_never_consume_a_slot(self):
         with redirect_stderr(io.StringIO()):

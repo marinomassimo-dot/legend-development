@@ -1283,6 +1283,19 @@ def already_merged(base: list[dict[str, Any]], incoming: list[dict[str, Any]],
     ]
 
 
+def parallel_roots(base, incoming):
+    """Advisory only. The sequence validator decides chronology and legacy exceptions."""
+    shared = common_prefix_length(base, incoming)
+    roots = _StudyIndex([r for r in base[shared:] if r["prior_receipt"] is None])
+    for row in incoming[shared:]:
+        if row["prior_receipt"] is not None:
+            continue
+        study = row["study_id"]
+        for prior in roots.sharing(str(study.get("pmid") or ""), normalise_doi(study.get("doi"))):
+            if event_body(prior) != event_body(row):
+                yield prior["event_id"], row["event_id"]
+
+
 def rechain(
     base: list[dict[str, Any]], incoming: list[dict[str, Any]],
     renames: dict[str, str] | None = None,
@@ -1983,6 +1996,9 @@ def main() -> int:
                     "reference held outside it in silence. Re-run with --repoint-manifests to "
                     "move both in one operation, so the ledger and the manifests land in the "
                     "same commit.")
+            for first, second in parallel_roots(base, incoming):
+                print(f"Review parallel null parents {first} and {second}. "
+                      "Check chronology and preserve both bodies. Never infer a parent.", file=sys.stderr)
             merged, moved, shared = rechain(base, incoming, renames)
             print(f"BASE:     {len(base)} event(s) from {base_path}")
             print(f"INCOMING: {len(incoming)} event(s) from {ledger}")
