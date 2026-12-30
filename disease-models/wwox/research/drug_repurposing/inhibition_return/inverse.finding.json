@@ -23,7 +23,7 @@
   "version": "2026-12-30.1",
   "evidence_sets": [
     "return-model-20261230",
-    "allen-synphys-2.1"
+    "allen-synphys-21-mouse-v1-coarse"
   ],
   "show_limits": true
 }
