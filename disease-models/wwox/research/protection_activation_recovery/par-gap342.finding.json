@@ -1,0 +1,29 @@
+{
+  "id": "par-gap342",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "conditional342.md",
+  "line": 5,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-overlap341",
+    "finding:par-movable341"
+  ],
+  "context": "WWOX · cycle 342 · public research",
+  "endpoint": "Joint comparison",
+  "finding": "The Gpx1 detection gap by Kcnq5 detection differs from non-targeting by −13.9 points or −28.8 with equal mouse weights.",
+  "limits": "Both conditional denominators need common animals. Same eight litters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.65",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "e088d7ad85adc5d10c5ae01fd269fb6ef72f7f13",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

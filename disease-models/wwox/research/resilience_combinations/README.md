@@ -2076,3 +2076,51 @@ Weaken receptor selection based on RNA. Preserve the surface and kinetics compar
 [Cycle 340 · Similar late currents can hide different receptor problems](../protection_activation_recovery/tail340.md) · [Paired review](2026-12-30.63.json)
 
 First localize recruitment, discharge and target response. Keep both pairs on hold unless separate bottlenecks coexist.
+
+### Cycle 341 · 2026-12-30 21:56:02 UTC
+
+[Cycle 341 · A redox change and a channel change can occur in different cells](../protection_activation_recovery/joint341.md) · [Paired review](2026-12-30.64.json)
+
+Drop the argument for unusual same-cell coupling. Retain the conditional redox comparison.
+
+### Cycle 342 · 2026-12-30 22:06:44 UTC
+
+[Cycle 342 · Separating recovery of threshold from release of a protective brake](../protection_activation_recovery/conditional342.md) · [Paired review](2026-12-30.65.json)
+
+A redox effect could shift recruitment or remove restraint. Preserve both limits in the comparison.
+
+### Cycle 343 · 2026-12-30 22:14:50 UTC
+
+[Cycle 343 · Define the compound and test the channel link within mice](../protection_activation_recovery/reference343.md) · [Paired review](2026-12-30.66.json)
+
+Weaken the cell-selection rationale. Keep the biochemical comparison conditional.
+
+### Cycle 344 · 2026-12-30 22:17:37 UTC
+
+[Cycle 344 · A low activity signature after acetylcysteine depends on the control](../protection_activation_recovery/cortical344.md) · [Paired review](2026-12-30.67.json)
+
+Keep the Nptx2 question. Withhold a functional penalty from this unreplicated screen.
+
+### Cycle 345 · 2026-12-30 22:20:18 UTC
+
+[Cycle 345 · Shared background explains much of the apparent difference](../protection_activation_recovery/background345.md) · [Paired review](2026-12-30.68.json)
+
+Reduce weight on the cortical activity penalty. Retain the independent question of synaptic retention.
+
+### Cycle 346 · 2026-12-30 22:25:12 UTC
+
+[Cycle 346 · Cross-model differences within the potassium channel family](../protection_activation_recovery/transfer346.md) · [Paired review](2026-12-30.69.json)
+
+Reopen the auxiliary subunit question. Separate oxidative injury from fast firing and extracellular recruitment.
+
+### Cycle 347 · 2026-12-30 22:28:20 UTC
+
+[Cycle 347 · The bulk auxiliary subunit shift does not identify a Pvalb shortage](../protection_activation_recovery/modifier347.md) · [Paired review](2026-12-30.70.json)
+
+Lower confidence in a uniform PV subunit shortage. Separate glutathione pool, utilization and firing timing.
+
+### Cycle 348 · 2026-12-30 22:31:16 UTC
+
+[Cycle 348 · The redox panel fails to add reliable timing information](../protection_activation_recovery/function348.md) · [Paired review](2026-12-30.71.json)
+
+Reject the basal RNA shortcut. Challenge separate signals for firing regularity.

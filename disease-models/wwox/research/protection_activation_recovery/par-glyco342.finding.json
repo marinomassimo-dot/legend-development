@@ -1,0 +1,30 @@
+{
+  "id": "par-glyco342",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "conditional342.md",
+  "line": 9,
+  "topics": [
+    "GABA-A",
+    "Glucosamine",
+    "O-GlcNAc"
+  ],
+  "related": [
+    "finding:par-substrate341",
+    "finding:par-decision340"
+  ],
+  "context": "WWOX · cycle 342 · public research",
+  "endpoint": "Intracellular alternative",
+  "finding": "The rat glucosamine washout panel shows reduced inhibitory current. A separate mixed intervention reduced driven firing.",
+  "limits": "Figure 3B numerical caption conflicts with trace and text. Five cells in two rats. No WWOX inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.65",
+  "evidence_sets": [
+    "pmid-32366857",
+    "pmid-34166966"
+  ],
+  "show_limits": true,
+  "source_blob": "e088d7ad85adc5d10c5ae01fd269fb6ef72f7f13",
+  "portfolio": "RP-082",
+  "pmid": "32366857"
+}

@@ -1,0 +1,486 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "strategy-lead",
+  "PRIORITY": "Operator",
+  "ACCEPTANCE_CRITERIA": "Four linked decisions and next questions per cycle, local registries, graph, paired timestamped rankings, report, self-evaluation.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent reader when consequential. No clinical claims.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Plan before each new analysis",
+    "Link four answers and remaining uncertainty",
+    "Validate derived views and paired decisions",
+    "Close window and report"
+  ],
+  "TASK_ID": "LL4-SL-20261230-214729",
+  "OBJECTIVE": "LEGEND Loop 4. One-hour reappraisal of activity and antioxidant defenses, matrix alternatives and evidence dependence. Public results only.",
+  "SCOPE": "Public disease-level inputs and sources only. Solo analysis. Local results only. No publication or communication.",
+  "START_UTC": "2026-12-30T21:47:29Z",
+  "DEADLINE_UTC": "2026-12-30T22:47:29Z",
+  "BASE": "25ac2fc17e8350941a62405de19473bbf57287aa",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/protection_activation_recovery/redox248.md",
+    "disease-models/wwox/research/protection_activation_recovery/tail340.md",
+    "disease-models/wwox/research/protection_activation_recovery/plan341.md"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery on task/sl-loop4-341",
+  "INTERNAL_EDGES": [
+    "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_341": {
+      "order": 341,
+      "started": "2026-12-30T21:51:46Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/plan341.md",
+      "steps": [
+        {
+          "step": "Do potassium channel and redox observations actually coincide within a matched inhibitory population?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md"
+        },
+        {
+          "step": "Can an antioxidant response justify predicting the direction of native M current or the value of a thiol plus an inducer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md"
+        },
+        {
+          "step": "Is a change in extracellular matrix substrate availability sufficient to predict neuronal protection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md"
+        },
+        {
+          "step": "Which apparent replications or denominator choices alter interpretation of these measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.64.json"
+        }
+      ],
+      "finished": "2026-12-30T21:56:02Z"
+    },
+    "OBJ_342": {
+      "order": 342,
+      "started": "2026-12-30T21:56:02Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/joint341.md",
+      "steps": [
+        {
+          "step": "Can oxidation of different Kv7 assemblies explain opposite predictions from a family-level expression change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md"
+        },
+        {
+          "step": "Does the corrected rat comparison distinguish an incremental functional effect from greater glutathione and an exposure interaction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md"
+        },
+        {
+          "step": "Is there a neural mechanism of hexosamine action that bypasses extracellular matrix synthesis?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md"
+        },
+        {
+          "step": "Is an apparent channel–peroxidase association driven by selection, sparse detection or a real difference between arms?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.65.json"
+        }
+      ],
+      "finished": "2026-12-30T22:06:44Z"
+    },
+    "OBJ_343": {
+      "order": 343,
+      "started": "2026-12-30T22:06:44Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/conditional342.md",
+      "steps": [
+        {
+          "step": "Does the conditional association survive a within-animal comparison on actual overlap?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/reference343.md"
+        },
+        {
+          "step": "Which public perturbation profiles for a precursor and an inducer have compatible identities and contexts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/reference343.md"
+        },
+        {
+          "step": "Can the available neuronal profiles distinguish an intracellular response from matrix repair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/reference343.md"
+        },
+        {
+          "step": "Which ion channel or antioxidant genes were directly measured, reliably inferred, weakly inferred or missing from the public perturbation panel?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/reference343.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.66.json"
+        }
+      ],
+      "finished": "2026-12-30T22:14:50Z"
+    },
+    "OBJ_344": {
+      "order": 344,
+      "started": "2026-12-30T22:14:51Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/reference343.md",
+      "steps": [
+        {
+          "step": "What happens to measured cortical potassium channel RNA in an independent acetylcysteine screen?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortical344.md"
+        },
+        {
+          "step": "Do antioxidant and activity-linked markers agree in that screen or is a simpler culture-state shift possible?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortical344.md"
+        },
+        {
+          "step": "Can the same readout support a matrix mechanism at the sampled time?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortical344.md"
+        },
+        {
+          "step": "Which findings survive alternative control libraries and library-size corrections?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/cortical344.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.67.json"
+        }
+      ],
+      "finished": "2026-12-30T22:17:37Z"
+    },
+    "OBJ_345": {
+      "order": 345,
+      "started": "2026-12-30T22:17:38Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/cortical344.md",
+      "steps": [
+        {
+          "step": "Does a value outside the vehicle range occur more than expected across the matched cortical profiles?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/background345.md"
+        },
+        {
+          "step": "Which activity and defense differences survive a comparator chosen without those genes or the channel panel?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/background345.md"
+        },
+        {
+          "step": "Is there direct evidence linking an extracellular matrix to the location of NPTX2 and thus a candidate route to PV recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/background345.md"
+        },
+        {
+          "step": "Is the direction coherent outside one reference, including related perturbations or other controls from the same series?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/background345.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.68.json"
+        }
+      ],
+      "finished": "2026-12-30T22:20:18Z"
+    },
+    "OBJ_346": {
+      "order": 346,
+      "started": "2026-12-30T22:20:19Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/background345.md",
+      "steps": [
+        {
+          "step": "Does a human or mouse WWOX comparison support a conserved direction for particular Kv subfamilies or altered cell representation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/transfer346.md"
+        },
+        {
+          "step": "Can an oxidation-sensitive Kv subunit stand in for the fast-spiking Kv3.1/3.2 mechanism?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/transfer346.md"
+        },
+        {
+          "step": "Does relative source-to-recipient RNA favor a missing matrix, a missing organizer or neither?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/transfer346.md"
+        },
+        {
+          "step": "Which signs survive single-library omissions and changes of biological denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/transfer346.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.69.json"
+        }
+      ],
+      "finished": "2026-12-30T22:25:12Z"
+    },
+    "OBJ_347": {
+      "order": 347,
+      "started": "2026-12-30T22:25:13Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/transfer346.md",
+      "steps": [
+        {
+          "step": "Does a Kcns3 difference remain within Pvalb-labelled cells under matched support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/modifier347.md"
+        },
+        {
+          "step": "Does the availability of its pore partners alter the redox interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/modifier347.md"
+        },
+        {
+          "step": "Can the mosaic assign matrix, organizer and receptor to the same or different populations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/modifier347.md"
+        },
+        {
+          "step": "Which effects depend on cell selection, depth matching or very few molecules?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/modifier347.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.70.json"
+        }
+      ],
+      "finished": "2026-12-30T22:28:20Z"
+    },
+    "OBJ_348": {
+      "order": 348,
+      "started": "2026-12-30T22:28:20Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/modifier347.md",
+      "steps": [
+        {
+          "step": "Does Kcns3 improve prediction of interspike interval variability in Pvalb motor cortex cells from unseen mice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/function348.md"
+        },
+        {
+          "step": "Does combining Kcnq5 and glutathione-pathway RNA improve prediction of first-spike latency over either separately?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/function348.md"
+        },
+        {
+          "step": "Does adding extracellular or recipient markers help, and do they predict the same endpoint?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/function348.md"
+        },
+        {
+          "step": "Is any incremental gain maintained in the warm follow-up and with exons plus introns?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/function348.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.71.json"
+        }
+      ],
+      "finished": "2026-12-30T22:31:16Z"
+    },
+    "OBJ_349": {
+      "order": 349,
+      "started": "2026-12-30T22:31:17Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/function348.md",
+      "steps": [
+        {
+          "step": "Does the Kcnb1 regularity result survive deletion of influential animals and a similar-expression control set?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does a redox interaction improve prediction beyond both Kcnb1 and Acan main effects?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the apparent Acan contribution additive to Kcnb1 or explained by firing capacity?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the result stable to the scale of the outcome and the small warm cohort?",
+          "status": "TODO"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "TODO"
+        }
+      ]
+    }
+  },
+  "HANDOFFS": [],
+  "RELEASE_STATUS": "Local only.",
+  "NEXT_ACTION": "Does the Kcnb1 regularity result survive deletion of influential animals and a similar-expression control set? ",
+  "METHOD": "Independent initial decision followed by Explore First 3.5 Experimental in each cycle. Solo work has no independent reader.",
+  "SINAPSI": "30 December 11:04 CET R1, section 5 previously reviewed. Preserve useful target response independently of GABA release. No ATP cost per unit effect inferable from RNA.",
+  "CURRENT_STATE": "IN_PROGRESS",
+  "UPDATED_UTC": "2026-12-30T22:31:17Z",
+  "LAST_VERIFIED_BASE": "25ac2fc17e8350941a62405de19473bbf57287aa",
+  "WAVE_341_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/joint341.md#next-four",
+    "review": "2026-12-30.64",
+    "decision": "Drop the argument for unusual same-cell coupling. Retain the conditional redox comparison. Keep both delivery positions. No evidence of additional target exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T21:56:02Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-overlap341",
+      "par-movable341",
+      "par-trade341",
+      "par-substrate341",
+      "par-increment341"
+    ]
+  },
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/function348.md#next-four",
+  "WAVE_342_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/conditional342.md#next-four",
+    "review": "2026-12-30.65",
+    "decision": "A redox effect could shift recruitment or remove restraint. Preserve both limits in the comparison. Keep the exposure gap explicit. No rank or route change.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:06:44Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-assembly342",
+      "par-gap342",
+      "par-exposure342",
+      "par-glyco342"
+    ]
+  },
+  "WAVE_343_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/reference343.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/reference343.md#next-four",
+    "review": "2026-12-30.66",
+    "decision": "Weaken the cell-selection rationale. Keep the biochemical comparison conditional. Require chemical identity before comparing exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:14:50Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-mice343",
+      "par-identity343",
+      "par-context343",
+      "par-coverage343"
+    ]
+  },
+  "WAVE_344_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/cortical344.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/cortical344.md#next-four",
+    "review": "2026-12-30.67",
+    "decision": "Keep the Nptx2 question. Withhold a functional penalty from this unreplicated screen. No delivery inference from one cortical exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:17:37Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-range344",
+      "par-screen344",
+      "par-matrix344",
+      "par-vehicle344"
+    ]
+  },
+  "WAVE_345_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/background345.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/background345.md#next-four",
+    "review": "2026-12-30.68",
+    "decision": "Reduce weight on the cortical activity penalty. Retain the independent question of synaptic retention. No new joint-exposure evidence.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:20:18Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-counts345",
+      "par-background345",
+      "par-location345",
+      "par-pc345"
+    ]
+  },
+  "WAVE_346_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/transfer346.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/transfer346.md#next-four",
+    "review": "2026-12-30.69",
+    "decision": "Reopen the auxiliary subunit question. Separate oxidative injury from fast firing and extracellular recruitment. No exposure revision follows from untreated material.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:25:12Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "retigabine-bhb",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-family346",
+      "par-subunit346",
+      "par-scaffold346",
+      "par-modifier346"
+    ]
+  },
+  "WAVE_347_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/modifier347.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/modifier347.md#next-four",
+    "review": "2026-12-30.70",
+    "decision": "Lower confidence in a uniform PV subunit shortage. Separate glutathione pool, utilization and firing timing. Unchanged. No measure of free exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:28:20Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-availability347",
+      "par-pore347",
+      "par-donor347",
+      "par-scarcity347"
+    ]
+  },
+  "WAVE_348_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/function348.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/function348.md#next-four",
+    "review": "2026-12-30.71",
+    "decision": "Reject the basal RNA shortcut. Challenge separate signals for firing regularity. No exposure update from baseline electrophysiology.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:31:16Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-regularity348",
+      "par-joint348",
+      "par-recipient348",
+      "par-transport348"
+    ]
+  }
+}

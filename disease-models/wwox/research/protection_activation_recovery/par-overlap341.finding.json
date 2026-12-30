@@ -1,0 +1,29 @@
+{
+  "id": "par-overlap341",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "joint341.md",
+  "line": 5,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-kv248",
+    "finding:par-ds250"
+  ],
+  "context": "WWOX · cycle 341 · public research",
+  "endpoint": "Joint detection",
+  "finding": "Six of 98 matched Wwox-guide Pvalb profiles detect both Kcnq5 and Gpx1. Random overlap within depth fifths predicts 8.13.",
+  "limits": "Detection can miss transcripts. This is the same mosaic as in cycle 248.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.64",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "a1168bc92e119cdbd2fc7698a72c6ae1ffa1da62",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

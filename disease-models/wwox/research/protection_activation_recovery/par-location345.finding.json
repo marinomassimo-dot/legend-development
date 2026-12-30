@@ -1,0 +1,32 @@
+{
+  "id": "par-location345",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "background345.md",
+  "line": 9,
+  "topics": [
+    "NPTX2",
+    "GRIA4",
+    "Hyaluronan",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-nbred",
+    "finding:par-context343",
+    "finding:par-matrix344"
+  ],
+  "context": "WWOX · cycle 345 · public research",
+  "endpoint": "Localization",
+  "finding": "Binding to matrix and enhancement of net formation support a localization question apart from availability of precursor.",
+  "limits": "No restoration of WWOX recruitment established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.68",
+  "evidence_sets": [
+    "pmid-31772567",
+    "pmid-25754824"
+  ],
+  "show_limits": true,
+  "source_blob": "d8c181a17742064950a769242acb46cf4214d620",
+  "portfolio": "RP-082",
+  "pmid": "31772567"
+}

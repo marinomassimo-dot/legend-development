@@ -1,0 +1,31 @@
+{
+  "id": "par-coverage343",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reference343.md",
+  "line": 11,
+  "topics": [
+    "Kv7",
+    "KCNQ5",
+    "NFE2L2",
+    "LINCS"
+  ],
+  "related": [
+    "finding:par-assembly342",
+    "finding:par-identity343",
+    "finding:par-context343"
+  ],
+  "context": "WWOX · cycle 343 · public research",
+  "endpoint": "Coverage",
+  "finding": "No landmarks among forty voltage-gated potassium channels. Four of fourteen redox panel genes are directly represented.",
+  "limits": "Same gene annotation in both releases. Coverage only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.66",
+  "evidence_sets": [
+    "gse92742",
+    "gse70138"
+  ],
+  "show_limits": true,
+  "source_blob": "4b797392a14ceeb8784688e70562f9b23955ee05",
+  "portfolio": "RP-082"
+}

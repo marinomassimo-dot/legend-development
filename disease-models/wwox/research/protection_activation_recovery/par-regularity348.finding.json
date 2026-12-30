@@ -1,0 +1,29 @@
+{
+  "id": "par-regularity348",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "function348.md",
+  "line": 5,
+  "topics": [
+    "KCNS3",
+    "KCNB1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-pore347",
+    "finding:par-availability347"
+  ],
+  "context": "WWOX · cycle 348 · public research",
+  "endpoint": "Regularity",
+  "finding": "Kcns3 does not improve the held-mouse interval variation prediction. Kcnb1 gives a 2.81 percent gain in room recordings.",
+  "limits": "Exploratory screen. Health and preparation limit transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.71",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "64e1ffc53368027814bd0185f78898b399696b1e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

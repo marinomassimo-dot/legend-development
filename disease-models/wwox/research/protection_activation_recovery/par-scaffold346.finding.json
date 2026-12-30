@@ -1,0 +1,32 @@
+{
+  "id": "par-scaffold346",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transfer346.md",
+  "line": 9,
+  "topics": [
+    "NPTX2",
+    "ARC",
+    "HAS3",
+    "ACAN"
+  ],
+  "related": [
+    "finding:par-location345",
+    "finding:par-nbred"
+  ],
+  "context": "WWOX · cycle 346 · public research",
+  "endpoint": "Scaffold",
+  "finding": "NPTX2 is higher and ARC lower across the two P17 neuronal deletion regions and organoids. Acan and Has3 oppose one another in the P17 regions.",
+  "limits": "The same signs do not transfer across every genotype. No localization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.69",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6247e7f344644ad741ad04cca842ff968ac5d9c5",
+  "portfolio": "RP-082"
+}

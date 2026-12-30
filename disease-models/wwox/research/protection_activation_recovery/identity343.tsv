@@ -1,0 +1,4 @@
+rule	names
+connectivity_only	103
+full_key_shared	908
+no_connectivity_in_common	20

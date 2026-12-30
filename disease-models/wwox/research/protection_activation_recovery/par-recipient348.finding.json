@@ -1,0 +1,29 @@
+{
+  "id": "par-recipient348",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "function348.md",
+  "line": 9,
+  "topics": [
+    "ACAN",
+    "NPTXR",
+    "GRIA4"
+  ],
+  "related": [
+    "finding:par-donor347",
+    "finding:par-location345"
+  ],
+  "context": "WWOX · cycle 348 · public research",
+  "endpoint": "Recipient markers",
+  "finding": "Acan improves predicted interspike variability on average. Only two of five warm mice improve.",
+  "limits": "Current injection does not measure net deposition or afferent input.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.71",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "64e1ffc53368027814bd0185f78898b399696b1e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

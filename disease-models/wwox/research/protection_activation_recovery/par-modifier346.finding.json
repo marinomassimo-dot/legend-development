@@ -1,0 +1,33 @@
+{
+  "id": "par-modifier346",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "transfer346.md",
+  "line": 11,
+  "topics": [
+    "KCNS3",
+    "KCNB1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-family346",
+    "finding:par-subunit346"
+  ],
+  "context": "WWOX · cycle 346 · public research",
+  "endpoint": "Denominators",
+  "finding": "Kcns3 changes direction between P17 neuronal deletion and P47T. Separate PV contribution from an auxiliary subunit effect.",
+  "limits": "Hypothesis from a screen. Pvalb can change per cell.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.69",
+  "evidence_sets": [
+    "pmid-33940180",
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "6247e7f344644ad741ad04cca842ff968ac5d9c5",
+  "portfolio": "RP-082",
+  "pmid": "33940180"
+}

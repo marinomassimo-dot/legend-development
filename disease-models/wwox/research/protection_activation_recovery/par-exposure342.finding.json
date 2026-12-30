@@ -1,0 +1,31 @@
+{
+  "id": "par-exposure342",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "conditional342.md",
+  "line": 7,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-increment341",
+    "finding:par-ta258",
+    "finding:par-assembly342"
+  ],
+  "context": "WWOX · cycle 342 · public research",
+  "endpoint": "Combination",
+  "finding": "An incremental rat redox readout and a non-neural uptake interaction can coexist. Prioritize a comparison to the inducer at matched exposure.",
+  "limits": "No proof of preserved weak responses or selective recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.65",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "source_blob": "e088d7ad85adc5d10c5ae01fd269fb6ef72f7f13",
+  "portfolio": "RP-082",
+  "pmid": "31145451"
+}

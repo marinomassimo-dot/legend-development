@@ -1,0 +1,28 @@
+{
+  "id": "par-background345",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "background345.md",
+  "line": 7,
+  "topics": [
+    "NAC",
+    "GPX1",
+    "NPTX2"
+  ],
+  "related": [
+    "finding:par-vehicle344",
+    "finding:par-screen344"
+  ],
+  "context": "WWOX · cycle 345 · public research",
+  "endpoint": "Independent features",
+  "finding": "Vehicle 4 is closest on 12,869 genes outside the panels by three distances. The Nptx2 CPM ratio shifts from 0.220 to 0.897.",
+  "limits": "Overmatching after exposure is possible. One culture screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.68",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "d8c181a17742064950a769242acb46cf4214d620",
+  "portfolio": "RP-082"
+}

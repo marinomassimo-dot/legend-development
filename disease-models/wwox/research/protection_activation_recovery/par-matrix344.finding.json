@@ -1,0 +1,29 @@
+{
+  "id": "par-matrix344",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortical344.md",
+  "line": 9,
+  "topics": [
+    "HAS2",
+    "HAS3",
+    "ACAN",
+    "NAC"
+  ],
+  "related": [
+    "finding:par-context343",
+    "finding:par-screen344"
+  ],
+  "context": "WWOX · cycle 344 · public research",
+  "endpoint": "Extracellular support",
+  "finding": "Has2 and Tnr are below the vehicle range. Acan and Has3 are inside.",
+  "limits": "Transcript levels give no net architecture. Low treated Has2.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.67",
+  "evidence_sets": [
+    "gse110256"
+  ],
+  "show_limits": true,
+  "source_blob": "2f3e3917bf74c6c868f86fe20b936283e1392c7d",
+  "portfolio": "RP-082"
+}

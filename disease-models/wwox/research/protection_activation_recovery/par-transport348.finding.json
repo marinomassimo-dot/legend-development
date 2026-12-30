@@ -1,0 +1,29 @@
+{
+  "id": "par-transport348",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "function348.md",
+  "line": 11,
+  "topics": [
+    "KCNB1",
+    "ACAN",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-regularity348",
+    "finding:par-recipient348"
+  ],
+  "context": "WWOX · cycle 348 · public research",
+  "endpoint": "Transport",
+  "finding": "Aggregate gains for Kcnb1 and Acan persist with exons plus introns and stronger penalty.",
+  "limits": "Previously used study, selected endpoints and multiple comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.71",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "64e1ffc53368027814bd0185f78898b399696b1e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

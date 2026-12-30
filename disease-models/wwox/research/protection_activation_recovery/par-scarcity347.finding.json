@@ -1,0 +1,29 @@
+{
+  "id": "par-scarcity347",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "modifier347.md",
+  "line": 11,
+  "topics": [
+    "KCNC3",
+    "KCNC4",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-subunit346",
+    "finding:par-availability347"
+  ],
+  "context": "WWOX · cycle 347 · public research",
+  "endpoint": "Support",
+  "finding": "97 of 98 tagged Pvalb profiles detect Kcnc3 versus eight for Kcnc4. Kcnc3 abundance near the non-targeting comparison.",
+  "limits": "Different measurement units and detection power. No channel function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.70",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4148f753d82779be3882255b7668590bd1560360",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}
