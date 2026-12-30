@@ -6,9 +6,16 @@
 #include <fstream>
 #include <sstream>
 #include <string>
+#ifdef IR_FINE
+constexpr int NF=2,NS=25;
+const double fraction[]={0,.61,1};
+const double onset[]={-3,-2.95,-2.5,-2,0,.05,.5,1,3,3.05,3.5,4};
+#else
+constexpr int NF=6;
 constexpr int NS=19; // one null, three timings by six strengths
 const double fraction[]={0,.25,.47,.5,.61,.75,1};
 const double onset[]={-3,0,3};
+#endif
 struct Coeff {double a[NS],b[NS],inh[NS],ex;};
 int main(int argc,char**argv){
  if(argc!=6)return 1;
@@ -30,7 +37,7 @@ int main(int argc,char**argv){
   for(double t=-8+dt*.5;t<32;t+=dt){
     Coeff z;z.ex=wave(t,.55,et);
     for(int s=0;s<NS;s++){
-      z.inh[s]=s?gp*fraction[1+(s-1)%6]*wave(t-onset[(s-1)/6],.45,tau):0;
+      z.inh[s]=s?gp*fraction[1+(s-1)%NF]*wave(t-onset[(s-1)/NF],.45,tau):0;
       z.a[s]=exp(-dt*(g+z.inh[s])/C);
       z.b[s]=(1-z.a[s])/(g+z.inh[s]);
     }
@@ -60,7 +67,11 @@ int main(int argc,char**argv){
     for(int s=0;s<NS;s++)for(int e=0;e<NE;e++)for(int j=0;j<2;j++)count[s][e][j]+=peak[s][e][j]>=dist;
   }
   for(int s=0;s<NS;s++)for(int e=0;e<NE;e++)
-   printf("%d\t%d\t%.1f\t%.2f\t%.0f\t%.8f\t%.8f\t%d\n",it,which,s?onset[(s-1)/6]:0,s?fraction[1+(s-1)%6]:0,rev[e],1.*count[s][e][0]/n,1.*count[s][e][1]/n,n);
+#ifdef IR_FINE
+   printf("%d\t%d\t%.2f\t%.2f\t%.0f\t%.8f\t%.8f\t%d\n",it,which,s?onset[(s-1)/NF]:0,s?fraction[1+(s-1)%NF]:0,rev[e],1.*count[s][e][0]/n,1.*count[s][e][1]/n,n);
+#else
+   printf("%d\t%d\t%.1f\t%.2f\t%.0f\t%.8f\t%.8f\t%d\n",it,which,s?onset[(s-1)/NF]:0,s?fraction[1+(s-1)%NF]:0,rev[e],1.*count[s][e][0]/n,1.*count[s][e][1]/n,n);
+#endif
   fflush(stdout);
  }
  return 0;

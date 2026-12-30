@@ -525,21 +525,93 @@
       "steps": [
         {
           "step": "Quantify unique recovery against both single changes",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 1"
         },
         {
           "step": "Bound residual ion burden including the sign of a conductance change",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 2"
         },
         {
           "step": "Check primary evidence for passive clearance and adaptive KCC2",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 3"
+        },
+        {
+          "step": "Assess comparator evidence and a practical decision rule",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "title": "IR16 Which readout is robust to timing, compartment and missingness?",
+      "steps": [
+        {
+          "step": "Constrain the somatic timing alternative with public traces",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 1"
+        },
+        {
+          "step": "Test selecting the best delay against a separate noise sample",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 2"
+        },
+        {
+          "step": "Convert candidate ionic load to a charge and volume requirement",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 3"
+        },
+        {
+          "step": "Check all four routes, comparator prerequisites and decision",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "title": "IR17 Is a variable response evidence of failed release?",
+      "steps": [
+        {
+          "step": "Cross-sweep dispersion at the first return",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Assess comparator evidence and a practical decision rule",
+          "step": "Background, selection and leverage challenge",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Contrast later positions and the different prefix set",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Test the alternative of a variable postsynaptic effect and consolidate registers",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -552,10 +624,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR14. Reweighting the younger contrast by litter changed the number of comparable targets as low from 15 to 259 of 946. Same voltage calibration changes kinetic leverage. Keep rankings and probe partial restoration.",
-    "first_incomplete_work": "Quantify unique recovery against both single changes",
+    "last_verified_result": "IR16. Short-gap deficit survives the somatic timing and missingness stress. Small onset shifts usually do little but a half millisecond can affect a useful response first. Separate weak and strong transfer. No ranking changes.",
+    "first_incomplete_work": "Cross-sweep dispersion at the first return",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T06:34:36Z"
+    "last_close": "2026-12-30T06:51:17Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -602,6 +674,11 @@
       "role": "fresh perspective",
       "question": "Alternative mapping from voltage responses and economical decision check",
       "state": "Returned. Context exposure declared. A transient loss of driving force can coexist with shunt, but renewed activity may oppose recovery. Test slopes and intercepts corrected for residual current at each position. No formal blind claim."
+    },
+    "IR-F8": {
+      "role": "fresh perspective",
+      "question": "Most economical test of physiological control after matched input",
+      "state": "Returned with prior exposure. A shift in the timing window can mimic weaker output. Compare the same input with and without a verified impulse and distinguish naturally recruited from imposed spikes."
     }
   },
   "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
@@ -800,5 +877,49 @@
     ],
     "STOP_LOG": []
   },
-  "WAVE_14_RESULT": "IR14. Reweighting the younger contrast by litter changed the number of comparable targets as low from 15 to 259 of 946. Same voltage calibration changes kinetic leverage. Keep rankings and probe partial restoration."
+  "WAVE_14_RESULT": {
+    "outcome": "IR14. Reweighting the younger contrast by litter changed the number of comparable targets as low from 15 to 259 of 946. Same voltage calibration changes kinetic leverage. Keep rankings and probe partial restoration.",
+    "artifacts": [
+      "inhibition_return/IR14.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Unequal contributions and voltage used twice.",
+        "default_taken": "Equalize litter and calibrate conductance to each voltage before changing the ionic state.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "The apparent sensor shift and the estimate of benefit would be stronger under the earlier calculation."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_15_RESULT": {
+    "outcome": "IR15. Partial correction plus kinetics gives strictly incremental recovery in three of eleven conditional deficits at zero load, none with half load. Alternate fit removes dual deficit denominator. Negative voltage can reverse the loading argument. Hold ranks.",
+    "artifacts": [
+      "inhibition_return/IR15.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Extra anion flux can change sign.",
+        "default_taken": "Vary residual load independently of the extent of reversal correction.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Assuming invariant extra load would eliminate a conditional gain by construction."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_16_RESULT": {
+    "outcome": "IR16. Short-gap deficit survives the somatic timing and missingness stress. Small onset shifts usually do little but a half millisecond can affect a useful response first. Separate weak and strong transfer. No ranking changes.",
+    "artifacts": [
+      "inhibition_return/IR16.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A stable peak does not fix somatic timing.",
+        "default_taken": "Repeat within 0.05 and 0.10 ms then test the selection of timing against a second sample.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "The preferred lag from the same draws would overstate performance."
+      }
+    ],
+    "STOP_LOG": []
+  }
 }

@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-delay",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR16.md",
+  "source_blob": "327940f467c3bf3d2ac9fdb8557c02210798b054",
+  "line": 9,
+  "topics": [
+    "Parvalbumin",
+    "Synaptic recovery",
+    "GABA"
+  ],
+  "related": [
+    "finding:inhibition-return-window",
+    "finding:inhibition-return-soma",
+    "finding:inhibition-return-timing"
+  ],
+  "context": "Mouse visual cortex at 50 Hz. 19 connections in 13 specimen prefixes, 102 short-gap sweeps.",
+  "endpoint": "Signed first return at 250 ms with somatic latency changes within 0.05 ms.",
+  "finding": "Group means fall from 0.372 to 0.208 mV, comparable to the decline in these connections before the restriction.",
+  "limits": "Selected successful somatic spikes. Terminal arrival, release, target response and Wwox status remain unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse"
+  ],
+  "show_limits": true
+}
