@@ -47,8 +47,9 @@ def endpoint_audit(times, trajectories, endpoint, *, label):
                 repeated_rows=[indices for indices in groups.values() if len(indices) > 1])
 
 
-def selection(original, kept, adjusted, *, before, restricted, after, neutral=None):
-    """Supply the neutral contrast to locate strict reversals. Ties are not reversals."""
+def selection(original, kept, adjusted, *, before, restricted, after, neutral=None,
+              group_only=None):
+    """Optional group_only is the contrast on all profiles of the retained groups."""
     pool, common = unique(original), unique(kept)
     if not common or not common <= pool or unique(adjusted) != common:
         raise ValueError("adjustment requires the same retained units")
@@ -56,10 +57,21 @@ def selection(original, kept, adjusted, *, before, restricted, after, neutral=No
         raise ValueError("missing estimate")
     result = dict(total=len(pool), retained=len(common), attrition=restricted - before,
                   adjustment=after - restricted)
+    stages = [("selection", before, restricted)]
+    if group_only is not None:
+        if not math.isfinite(group_only) or any(
+                not isinstance(key, tuple) or len(key) != 2 for key in pool):
+            raise ValueError("group_only requires a finite contrast and (group, profile) IDs")
+        groups = {g for g, _ in common}
+        result.update(groups=len({g for g, _ in pool}), retained_groups=len(groups),
+                      profiles_in_retained_groups=sum(g in groups for g, _ in pool),
+                      group_only=group_only, group_shift=group_only - before,
+                      profile_shift=restricted - group_only)
+        stages = [("groups", before, group_only), ("profiles", group_only, restricted)]
     if neutral is not None:
         if not math.isfinite(neutral):
             raise ValueError("invalid neutral contrast")
-        stages = (("selection", before, restricted), ("adjustment", restricted, after))
+        stages.append(("adjustment", restricted, after))
         result.update(before=before, restricted=restricted, after=after, neutral=neutral,
                       reversals=[name for name, x, y in stages if min(x, y) < neutral < max(x, y)])
     return result
