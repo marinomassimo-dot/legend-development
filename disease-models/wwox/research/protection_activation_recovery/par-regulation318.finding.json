@@ -1,0 +1,30 @@
+{
+  "id": "par-regulation318",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history318.md",
+  "line": 15,
+  "topics": [
+    "SLC38A2",
+    "GAT1",
+    "GABA",
+    "Taurine"
+  ],
+  "related": [
+    "finding:par-states318",
+    "finding:par-opposed316"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Reverse regulation",
+  "finding": "GABA and other solutes suppressed SNAT2 induction under amino acid deprivation. The authors report no reversal of the GABA effect with GAT1 blockade.",
+  "limits": "Transporter blocker observations are not plotted. The hours-long response cannot explain rapid recovery by itself.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "pmid-19240036"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082",
+  "pmid": "19240036"
+}

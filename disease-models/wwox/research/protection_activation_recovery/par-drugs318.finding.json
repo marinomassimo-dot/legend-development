@@ -1,0 +1,29 @@
+{
+  "id": "par-drugs318",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history318.md",
+  "line": 7,
+  "topics": [
+    "HCN",
+    "Resistance",
+    "Rebound"
+  ],
+  "related": [
+    "finding:par-sign318",
+    "finding:par-square317"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Mechanism control",
+  "finding": "Two blockers increased resistance by similar factors while post-pulse rebound changed by minus 0.1 and plus 1.7 mV.",
+  "limits": "Separate controls, long imposed steps, no axonal readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "pmid-43105255"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082",
+  "pmid": "43105255"
+}

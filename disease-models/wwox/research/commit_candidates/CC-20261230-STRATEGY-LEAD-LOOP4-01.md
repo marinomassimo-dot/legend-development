@@ -49,3 +49,7 @@ Separate timing, postsynaptic retention and precursor transfer. Examine delayed 
 ### [Cycle 317 · The same current can conceal a different voltage challenge](../protection_activation_recovery/excursion317.md)
 
 Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes. Group summaries, unmeasured voltage history and uncertain subtype transfer. Computed crossings are not measurements of firing.
+
+### [Cycle 318 · What if increasing and decreasing a current give the same sign?](../protection_activation_recovery/history318.md)
+
+Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals. Prolonged culture conditions, exploratory subgroup selection and uncertain terminal availability.

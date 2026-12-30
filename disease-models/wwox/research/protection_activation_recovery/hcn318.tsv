@@ -1,0 +1,5 @@
+table	agent	seconds	R_ratio	rest_delta	rebound_delta	gap_step_control	gap_rest_control	gap_step_agent	gap_rest_agent	step_delta	restgap_delta
+1	ZD7288	1.0	1.6892713	-4.4	-3.8	20.3	20.9	23.6	24.8	3.3	3.9
+5	Org-2D	1.5	1.617561	-4.5	-0.1	17.9	18.1	17.8	22.4	-0.1	4.3
+6	J&J12e	1.5	1.6768018	-5.2	1.7	20.1	19.6	17.9	24.3	-2.2	4.7
+9	NB6	1.0	1.044898	2.6	-0.7	15.0	16.8	16.8	15.3	1.8	-1.5

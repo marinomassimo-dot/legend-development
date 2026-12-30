@@ -440,18 +440,51 @@
       "steps": [
         {
           "step": "How strongly do membrane state and pulse history constrain selective modulation of axonal timing without delayed principal-cell spikes?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history318.md"
         },
         {
           "step": "Which HCN probe has evidence for the desired effect in intact circuitry and a credible route to the relevant compartment?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history318.md"
         },
         {
           "step": "Is the Slc38a2 and Slc6a1 opposition reproducible within shared mice, independent of interneuron subtype mixture?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history318.md"
         },
         {
           "step": "Which carrier could actually limit sustained release, and which pharmacological comparison remains informative if neither is limiting?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history318.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.41.json"
+        }
+      ],
+      "finished": "2026-12-30T12:35:05Z"
+    },
+    "OBJ_319": {
+      "order": 319,
+      "started": "2026-12-30T12:35:12Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/history318.md",
+      "steps": [
+        {
+          "step": "Can direct HCN engagement improve the timing of arriving spikes without reducing fidelity at the receiving neuron?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which functional experiment separates GAT1 effects on GABA lifetime from replenishment under a heavy workload?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does terminal glutamine supply depend on neuronal SNAT1 in the relevant population when glutamine is abundant?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which part of the dual deficit would remain after resolving recruitment and which combination would then add value?",
           "status": "TODO"
         },
         {
@@ -554,7 +587,7 @@
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "How strongly do membrane state and pulse history constrain selective modulation of axonal timing without delayed principal-cell spikes? ",
+  "NEXT_ACTION": "Can direct HCN engagement improve the timing of arriving spikes without reducing fidelity at the receiving neuron? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -565,8 +598,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T12:27:11Z",
-  "LAST_VERIFIED_BASE": "472307261d9fd1448b5871432afd1d06f87fad24",
+  "UPDATED_UTC": "2026-12-30T12:35:12Z",
+  "LAST_VERIFIED_BASE": "77697fbc468e8cd58d32026fee37cf4b94c6989b",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -591,7 +624,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/excursion317.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/history318.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -862,6 +895,30 @@
       "par-versus317",
       "par-panel317",
       "par-decision317"
+    ]
+  },
+  "WAVE_318_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/history318.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/history318.md#next-four",
+    "review": "2026-12-30.41",
+    "decision": "Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals. Prior barriers remain. The tissue probe and its rival do not demonstrate selective access to the intended axon.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T12:35:05Z",
+    "reviewed_pairs": [
+      "nb6-pyruvate",
+      "ganaxolone-tiagabine",
+      "gln-pyruvate",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-sign318",
+      "par-gaps318",
+      "par-drugs318",
+      "par-rival318",
+      "par-coincidence318",
+      "par-states318",
+      "par-regulation318",
+      "par-decision318"
     ]
   }
 }

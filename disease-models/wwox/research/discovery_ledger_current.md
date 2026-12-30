@@ -7803,3 +7803,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Group summaries, unmeasured voltage history and uncertain subtype transfer. Computed crossings are not measurements of firing.
 - [Cycle 317 · The same current can conceal a different voltage challenge](protection_activation_recovery/excursion317.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-404 — Does an apparent loss of transport reflect a response to inhibitory amino acids rather than lack of substrate?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 318 · RP-082.
+- **Causal statement:** Other solutes could suppress induction of SNAT2 while GABA handling changes independently of a shortage of glutamine.
+- **Falsifying experiment / counter:** Concordant loss of terminal transport and new GABA synthesis reversible by restoring specific transport at fixed competing solutes would favor a transport deficit.
+- **Transfer limit to WWOX:** Prolonged culture conditions, exploratory subgroup selection and uncertain terminal availability.
+- [Cycle 318 · What if increasing and decreasing a current give the same sign?](protection_activation_recovery/history318.md) · RP-082
+- **Not medical advice.**
