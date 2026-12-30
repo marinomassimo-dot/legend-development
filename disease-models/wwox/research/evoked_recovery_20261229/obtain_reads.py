@@ -16,7 +16,7 @@ def download(d):
         out=d/(r['run_accession']+'.fastq.gz')
         assert url.endswith('/'+out.name)
         if not out.exists() or out.stat().st_size<int(r['fastq_bytes']):
-            if shutil.disk_usage(d).free < 12*2**30+int(r['fastq_bytes']):raise OSError('low space')
+            if shutil.disk_usage(d).free < 8*2**30+int(r['fastq_bytes'])-(out.stat().st_size if out.exists() else 0):raise OSError('low space')
             subprocess.run(['curl','-fsS','--connect-timeout','30','--speed-time','180','--speed-limit','4096','--retry','3','-C','-','-o',str(out),'https://'+url],check=True)
         assert out.stat().st_size==int(r['fastq_bytes']) and md5(out)==r['fastq_md5']
         print(datetime.datetime.now(datetime.timezone.utc),out.name,'verified',flush=True)

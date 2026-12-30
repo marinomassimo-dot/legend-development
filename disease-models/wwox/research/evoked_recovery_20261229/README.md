@@ -1,0 +1,14 @@
+# Evoked recovery in WWOX loss
+
+**Question.** Does a larger response after activity represent restored neuronal work? A smaller first response, reduced drive, incomplete inhibition or a different mix of cells can give a misleading answer.
+
+Parallel Kepler series for RP-082, LL4-KE-20261229-232329. Starting questions from the [main series](../protection_activation_recovery/README.md) at cycle 273, local revision 93f5de138. Public model data. These are experimental priorities. No treatment inference.
+
+| Cycle | Four observations | Decision and gap | Release |
+|---|---|---|---|
+| [K1](k1.md) | Similar acid shifts gave different effects. Successful recruitment needs an axonal check. Facilitation can increase after a weak first spike. The salt did not demonstrate paired exposure. | Compare weak inputs and verified inhibitory recruitment before choosing a current. No WWOX head-to-head rescue. | Local |
+| [K2](k2.md) | A cortical cell-class contrast survives single omissions. Its denominator shifts. Event frequency and charge separate. A probe also acts through vesicle supply. | Test functional inhibition at native chloride. No selective terminal probe established. | Local |
+
+[Analysis commitments](plan.md) · [Paired reassessments](paired_orders.tsv). Each reassessment covers the same 73 combinations in the shared base edition. I verified that both orders match the starting revision at cycle 273. Another ongoing series subsequently recorded a new held pair in e24573505, without moving any of the original 73. These parallel checks carry no weight as independent studies.
+
+Attribution. Kepler carried out the analyses. K1-L and K1-G were independent background readers using the Lavoisier and Galeno methods. Their contributions and source limits are reported with the relevant comparisons.

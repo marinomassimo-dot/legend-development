@@ -341,3 +341,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 ## Linked analysis · presynaptic NAD supply and consumption
 
 [WWOX-null terminal recovery and SARM1](../presynaptic_nad_20261229/README.md) · Following cycle 241, separate new NAD production from slower consumption and reduced work. Test local loss before adding a SARM1 probe. Preserve absolute repeated release per starting population. The linked report includes the conflicting compound 55 source tables and the adverse distal NR response.
+
+## Linked analysis · evoked recruitment and recovery
+
+[Kepler parallel series from cycle 273](../evoked_recovery_20261229/README.md) · Distinguish restored event supply from effective inhibition. The separate K numbers preserve the ordered series above.

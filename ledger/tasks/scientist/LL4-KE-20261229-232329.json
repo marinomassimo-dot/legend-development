@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active K3. Original clock retained.",
+  "CURRENT_STATE": "K3. Await authenticated read coverage on six public organoid libraries. Cross-check two algorithms, strand and read length. Same six samples as GSE156243. No efficacy attribution.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -120,19 +120,22 @@
       "steps": [
         {
           "step": "Does the cortical separation survive a background comparison using identical animal support for each assignment?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
         },
         {
           "step": "Does the result require one litter or an unusually large contribution from one of the two transcripts?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
         },
         {
           "step": "Is the direction in human cerebral organoids supported by coding splice junctions and independent sites?",
-          "status": "TODO"
+          "status": "IN_PROGRESS"
         },
         {
           "step": "Which delivery or timing constraint separates a useful energy probe from generic suppression?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k3.md"
         },
         {
           "step": "Verify records and next four",

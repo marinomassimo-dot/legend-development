@@ -105,6 +105,7 @@ void count_reads(const char* path){
     for(auto g:perGene)cout<<g.first<<"\t"<<g.second.first<<"\t"<<g.second.second<<"\tNA\n";
     for(auto &a:sites)cout<<a.name<<"\t"<<a.total<<"\t"<<a.high<<"\t"<<a.plus<<"\n";
 }
+#ifndef PANEL_LIBRARY
 int main(int argc,char **argv){
     if(argc==6 && string(argv[1])=="filter"){
         load(argv[2]);subtract(argv[3],false);subtract(argv[4],false);subtract(argv[5],true);
@@ -116,3 +117,4 @@ int main(int argc,char **argv){
         load(argv[2]);count_reads(argv[3]);
     }else return 2;
 }
+#endif
