@@ -300,6 +300,39 @@
         }
       ],
       "finished": "2026-12-30T00:39:04Z"
+    },
+    "OBJ_282": {
+      "order": 282,
+      "started": "2026-12-30T00:39:57Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/later281.md",
+      "steps": [
+        {
+          "step": "Does the ALCAR and alpha-lipoic acid co-treatment in developmental interneurons actually improve the relevant GABA comparison and when?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/combined282.md"
+        },
+        {
+          "step": "Which ingredient contributes beyond the other and is the signal one of metabolism, synapse number or sustained transmission?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/combined282.md"
+        },
+        {
+          "step": "Is there a credible WWOX-specific connection to the state modeled by activated microglia, including a direct counterexample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/combined282.md"
+        },
+        {
+          "step": "Can both compounds reach the relevant compartment together, and what would justify a new active or held comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/combined282.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.05.json"
+        }
+      ],
+      "finished": "2026-12-30T00:50:35Z"
     }
   },
   "HANDOFFS": [
@@ -388,15 +421,57 @@
       "reader": "Galeno",
       "brief": "Could ALCAR and alpha-lipoic acid reach the relevant CNS compartment together in the reported chemical forms, with what counterevidence?",
       "method": "Named peer, public, v2.0 exposure and specific delivery uncertainty, before a possible new entry.",
-      "state": "planned",
-      "utc": "2026-12-30T00:36:53Z"
+      "state": "answered",
+      "utc": "2026-12-30T00:36:53Z",
+      "evidence": "Galeno v2.0. Joint culture association, occupancy unknown. Human MRS counterexample and CrAT singly in rat. Evaluate for the research list with central delivery penalty.",
+      "last_update": "2026-12-30T00:42:56Z"
+    },
+    {
+      "id": "LL4-F02",
+      "reader": "Independent strategic reader",
+      "brief": "Where would a new lead invest the next two hours given physiology, GABA co-treatment and bulk composition uncertainty?",
+      "method": "No inherited conversation. Neutral public group results, no file access, answers or rankings. One strategic judgment.",
+      "state": "answered",
+      "utc": "2026-12-30T00:41:19Z",
+      "evidence": "Check whether buffer loading compromises GABA supply even with energy recovery. Require evidence per spike and preserved principal output before considering a larger mixture. Compare reduced clearance or release against replenishment.",
+      "last_update": "2026-12-30T00:41:48Z"
+    },
+    {
+      "id": "LL4-PH02",
+      "reader": "Independent pharmacological reader",
+      "brief": "What would recover repeated inhibition if TTX-sensitive GABA increased in a different model? Which simpler rival, partner, indirect alternative or compartmental constraint matters?",
+      "method": "Empty inherited context. Public aggregate packet only. No decisions or other peer views. Check Explore First 3.5 and Galeno v2.0 from assigned paths.",
+      "state": "answered",
+      "utc": "2026-12-30T00:43:06Z",
+      "evidence": "Galeno 2.0 and Explore First 3.5 independent packet assessment. Historical context may compromise strict blindness. Increased early firing and discharge could mask late deterioration. Check each single before a third component and require intact exposure.",
+      "last_update": "2026-12-30T00:44:14Z"
+    },
+    {
+      "id": "LL4-282-BR",
+      "reader": "Blind Reviewer",
+      "brief": "Which if any of two evidence packages warrants a confirmatory comparison of functional inhibition, under equivalent resources?",
+      "method": "First view neutral packet only. No initial ranking or author identity. Provisional decision held locally.",
+      "state": "unresolved",
+      "utc": "2026-12-30T00:46:14Z",
+      "evidence": "Persistent recipient latest turn could not be verified using read_thread. No dispatch. Use a distinct packet reader with separate attribution.",
+      "last_update": "2026-12-30T00:47:14Z"
+    },
+    {
+      "id": "LL4-282-FB",
+      "reader": "Fresh methodological reviewer",
+      "brief": "If one confirmatory WWOX comparison is available which package, if either, most warrants pursuing late inhibitory function?",
+      "method": "Packet only. First-pass conclusion, prior votes, study identities, compound names, current rankings withheld. No assigned Scientist identity.",
+      "state": "answered",
+      "utc": "2026-12-30T00:47:14Z",
+      "evidence": "Prior constituent familiarity, no disclosed knowledge of hidden judgment. Neither package for confirmation. B warrants exploratory study first. Require an increase in late inhibitory charge per spike beyond the constituents without excitatory cost. Independent packet reader only.",
+      "last_update": "2026-12-30T00:47:53Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the ALCAR and alpha-lipoic acid co-treatment in developmental interneurons actually improve the relevant GABA comparison and when? ",
+  "NEXT_ACTION": "Does the apparent KLF5 disagreement between inhibitory nuclei and tissue persist in independent mosaic perturbation data and after conditioning on subtype composition? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T00:39:04Z",
-  "LAST_VERIFIED_BASE": "e245735058eb4864a65fa3f918f622bccd392236",
+  "UPDATED_UTC": "2026-12-30T00:50:35Z",
+  "LAST_VERIFIED_BASE": "19de7f73b2f8a16d197c5ef8e9d432ce89828864",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -422,7 +497,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/later281.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/combined282.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -586,6 +661,30 @@
       "par-gad281",
       "par-calyx281",
       "par-test281"
+    ]
+  },
+  "WAVE_282_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/combined282.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/combined282.md#next-four",
+    "review": "2026-12-30.05",
+    "decision": "Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open. New tier C, equal delivery position 9. Joint adult use does not measure central coexposure. Other numerical shifts reflect the size of ties only.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T00:50:35Z",
+    "reviewed_pairs": [
+      "alcar-ala"
+    ],
+    "graph": [
+      "par-pair282",
+      "par-tox282",
+      "par-resp282",
+      "par-solo282",
+      "par-ko282",
+      "par-rna282",
+      "par-xfer282",
+      "par-klf282",
+      "par-mrs282",
+      "par-expo282",
+      "par-test282"
     ]
   }
 }

@@ -7371,3 +7371,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Non-WWOX cortical reference. No direct comparison of a compound pair.
 - [Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](protection_activation_recovery/later281.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-366 — Could metabolic support preserve useful inhibitory function in a susceptible state?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 282 · RP-082.
+- **Causal statement:** Greater medium GABA could reflect preserved metabolism, more early release, or slower uptake.
+- **Falsifying experiment / counter:** Compare against both individual treatments and require matched-spike improvement late in the train with preserved physiological recruitment.
+- **Transfer limit to WWOX:** Two related human studies and disease-dependent RNA parallels. No WWOX efficacy or joint CNS exposure.
+- [Cycle 282 · A paired intervention in developing inhibitory neurons](protection_activation_recovery/combined282.md) · RP-082
+- **Not medical advice.**

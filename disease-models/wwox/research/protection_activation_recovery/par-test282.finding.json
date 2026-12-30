@@ -1,0 +1,30 @@
+{
+  "id": "par-test282",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "combined282.md",
+  "line": 33,
+  "topics": [
+    "Inhibition",
+    "Recovery",
+    "ALCAR"
+  ],
+  "related": [
+    "finding:par-tox282",
+    "finding:par-expo282",
+    "finding:par-klf282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Adjudication",
+  "finding": "Discriminate early release and clearance from useful transmission. Do not add a third component without a residual deficit.",
+  "limits": "No demonstrated WOREE rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-33097921"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "33097921"
+}

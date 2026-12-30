@@ -421,3 +421,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 280 · What is actually preserved from command to response?](pulse280.md) · Flexible mixtures can satisfy the signs with very small shifts. Event fits reproduce every populated scalar tested. Only 40.2% of Pvalb output series have one timed spike and a usable response at every position.
 
 [Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](later281.md) · At similar first amplitudes, later inhibition separates projections. At 20 Hz 48/169 connections change direction between ratio and difference, all with at least one wrong-sign denominator.
+
+[Cycle 282 · A paired intervention in developing inhibitory neurons](combined282.md) · Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open.

@@ -33,3 +33,7 @@ Flexible mixtures can satisfy the signs with very small shifts. Event fits repro
 ### [Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](../protection_activation_recovery/later281.md)
 
 At similar first amplitudes, later inhibition separates projections. At 20 Hz 48/169 connections change direction between ratio and difference, all with at least one wrong-sign denominator. Non-WWOX cortical reference. No direct comparison of a compound pair.
+
+### [Cycle 282 · A paired intervention in developing inhibitory neurons](../protection_activation_recovery/combined282.md)
+
+Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open. Two related human studies and disease-dependent RNA parallels. No WWOX efficacy or joint CNS exposure.
