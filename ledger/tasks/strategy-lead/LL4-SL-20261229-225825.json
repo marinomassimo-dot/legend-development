@@ -36,7 +36,7 @@
     "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
   ],
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_274": {
       "order": 274,
       "started": "2026-12-29T23:00:37Z",
@@ -1383,10 +1383,10 @@
       "last_update": "2026-12-30T06:37:13Z"
     }
   ],
-  "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does Np65 at identified pyramidal synapses predict inhibitory receptor surface availability better than total neuroplastin at comparable inhibitory input? ",
-  "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:56:47Z",
+  "RELEASE_STATUS": "Checked through 82f2459e0 on task/sl-loop4-274. The preceding 242–273 branch was integrated into this task for continuity. Per-cycle status fields describe their original local checkpoints. Main integration, exact release checks and publication are tracked separately.",
+  "NEXT_ACTION": "Stop at the budget. The four questions at the end of last304.md await a separate authorization.",
+  "CURRENT_STATE": "Research window complete. Cycles 274 through 304 inclusive, four questions per cycle. The final graph check ran across the deadline. No additional cycle started.",
+  "UPDATED_UTC": "2026-12-30T07:00:38Z",
   "LAST_VERIFIED_BASE": "d5b4c3e027816b5a8cd45d14d04981c88f98ac36",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
@@ -2146,5 +2146,23 @@
       "par-test304",
       "par-close304"
     ]
+  },
+  "CLOSE_CHECKS": {
+    "cycle_count": 31,
+    "paired_editions": 31,
+    "last_version": "2026-12-30.27",
+    "targeted_assessments": 69,
+    "distinct_reassessments": 19,
+    "new_combinations": 11,
+    "new_ranked": 4,
+    "new_held": 7,
+    "registered_or_carried": 84,
+    "ranked": 40,
+    "finding_records": 317,
+    "outgoing_links": 559,
+    "targeted_partial_receipts": 82,
+    "reader_notes": "Five strategic and seven pharmacological readings. Four independent masked reader returns. Three persistent specialists contributed. Prior thematic exposure was possible. Two follow-up requests had no verified response at closure, neither counted as support.",
+    "harness_feedback": "HFL20-04 queued once",
+    "record_scope": "Public experimental evidence. Findings and links are not independent studies."
   }
 }
