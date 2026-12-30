@@ -495,3 +495,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 314 · What can survive uncertainty in the reference?](ambiguity314.md) · Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place.
 
 [Cycle 315 · A delayed inhibitory effect after excitation](delayed315.md) · Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response.
+
+[Cycle 316 · What does stronger inhibition do to the next spike?](order316.md) · Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain.

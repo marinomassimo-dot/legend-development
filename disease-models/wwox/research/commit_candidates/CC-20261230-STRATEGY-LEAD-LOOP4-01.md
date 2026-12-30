@@ -41,3 +41,7 @@ Weaken the inference from lower turnover to a need for both glutamine and pyruva
 ### [Cycle 315 · A delayed inhibitory effect after excitation](../protection_activation_recovery/delayed315.md)
 
 Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response. Young donor reference, small rodent samples, spatially distinct circuits, no WWOX functional rescue.
+
+### [Cycle 316 · What does stronger inhibition do to the next spike?](../protection_activation_recovery/order316.md)
+
+Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain. Distinct circuits, relative expression and chemical potentiation do not establish WWOX causality.

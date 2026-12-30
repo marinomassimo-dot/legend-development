@@ -1,0 +1,29 @@
+{
+  "id": "par-frequency316",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "order316.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "Cerebellum",
+    "NMDAR"
+  ],
+  "related": [
+    "finding:par-order316",
+    "finding:par-local315"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Release",
+  "finding": "Parallel fibre stimulation increased miniature frequency by 110 percent in five stellate cells.",
+  "limits": "No corresponding amplitude gain. Miniature frequency cannot resolve GABA per evoked spike.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "pmid-16957089"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082",
+  "pmid": "16957089"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-opposed316",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "order316.md",
+  "line": 13,
+  "topics": [
+    "SLC38A2",
+    "SLC6A1",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-paired316",
+    "finding:par-retro316"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Exploratory divergence",
+  "finding": "PV relative to SST gave opposing Wwox guide contrasts for Slc38a2 and Slc6a1.",
+  "limits": "Sensitivity to restricting animals. RNA, exploratory targets, no confirmed terminal transport defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082"
+}

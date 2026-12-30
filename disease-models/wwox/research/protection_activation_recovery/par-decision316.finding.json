@@ -1,0 +1,32 @@
+{
+  "id": "par-decision316",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "order316.md",
+  "line": 17,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Ganaxolone",
+    "Tiagabine"
+  ],
+  "related": [
+    "finding:par-order316",
+    "finding:par-aone316",
+    "finding:par-choice315"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Decision",
+  "finding": "Measure both missed weak responses and extra spikes outside the expected window before attributing benefit to inhibitory gain.",
+  "limits": "No tested combination or exposure measurement in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "pmid-25843405",
+    "pmid-24894704"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082",
+  "pmid": "25843405"
+}

@@ -1926,3 +1926,9 @@ Weaken the inference from lower turnover to a need for both glutamine and pyruva
 [Cycle 315 · A delayed inhibitory effect after excitation](../protection_activation_recovery/delayed315.md) · [Paired review](2026-12-30.38.json)
 
 Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response.
+
+### Cycle 316 · 2026-12-30 12:20:54 UTC
+
+[Cycle 316 · What does stronger inhibition do to the next spike?](../protection_activation_recovery/order316.md) · [Paired review](2026-12-30.39.json)
+
+Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain.

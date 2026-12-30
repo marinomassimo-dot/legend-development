@@ -1,0 +1,29 @@
+{
+  "id": "par-retro316",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "order316.md",
+  "line": 9,
+  "topics": [
+    "Nitric oxide",
+    "GABA",
+    "Cerebellum"
+  ],
+  "related": [
+    "finding:par-frequency316",
+    "finding:par-retention316"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Sign change",
+  "finding": "Potentiation after patterned stimulation became depression with nitric oxide synthase inhibition.",
+  "limits": "Cerebellar Golgi to granule cell circuit. Results and legend differ slightly.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "pmid-27531957"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082",
+  "pmid": "27531957"
+}

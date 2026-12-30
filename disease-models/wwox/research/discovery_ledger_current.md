@@ -7781,3 +7781,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Young donor reference, small rodent samples, spatially distinct circuits, no WWOX functional rescue.
 - [Cycle 315 · A delayed inhibitory effect after excitation](protection_activation_recovery/delayed315.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-402 — Can changed excitation or receptor retention reverse the consequences of stronger inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 316 · RP-082.
+- **Causal statement:** A delayed response may reflect recipient plasticity or reduced excitation even if release remains adequate.
+- **Falsifying experiment / counter:** A gain confined to released GABA per spike with stable clearance, direct receptor response and excitation would redirect to the terminal.
+- **Transfer limit to WWOX:** Distinct circuits, relative expression and chemical potentiation do not establish WWOX causality.
+- [Cycle 316 · What does stronger inhibition do to the next spike?](protection_activation_recovery/order316.md) · RP-082
+- **Not medical advice.**

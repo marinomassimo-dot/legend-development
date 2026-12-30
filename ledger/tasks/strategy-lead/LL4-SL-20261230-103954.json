@@ -374,18 +374,51 @@
       "steps": [
         {
           "step": "Does delayed inhibitory strengthening appear in mammalian cortex or hippocampus with intact astrocyte uptake and physiological recruitment?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/order316.md"
         },
         {
           "step": "Can one separate an increase in vesicular GABA from a delayed receptor or chloride effect without treating an unchanged paired-pulse ratio as proof?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/order316.md"
         },
         {
           "step": "Which inhibitory populations have evidence for uptake capacity at the relevant terminals, and is there support in public WWOX mouse data?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/order316.md"
         },
         {
           "step": "Which discriminator separates this delayed mechanism from an adenosine brake and would change the priority of a pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/order316.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.39.json"
+        }
+      ],
+      "finished": "2026-12-30T12:20:54Z"
+    },
+    "OBJ_317": {
+      "order": 317,
+      "started": "2026-12-30T12:21:01Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/order316.md",
+      "steps": [
+        {
+          "step": "Does a passive change in voltage response explain the rebound attributed to altered channels in Wwox neurons?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can a synaptic inhibitory input reach that regime at a physiological reversal and starting potential?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which measurements distinguish mistimed extra spikes on release from failed axonal arrival during the train?",
+          "status": "TODO"
+        },
+        {
+          "step": "Are the opposing carrier estimates specific enough to change which inhibitory population to test?",
           "status": "TODO"
         },
         {
@@ -478,7 +511,7 @@
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Does delayed inhibitory strengthening appear in mammalian cortex or hippocampus with intact astrocyte uptake and physiological recruitment? ",
+  "NEXT_ACTION": "Does a passive change in voltage response explain the rebound attributed to altered channels in Wwox neurons? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -489,8 +522,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T12:09:55Z",
-  "LAST_VERIFIED_BASE": "deacd4657642404a45984acaad376ba0fea04ac3",
+  "UPDATED_UTC": "2026-12-30T12:21:01Z",
+  "LAST_VERIFIED_BASE": "3560cc54293ce167dc9aae7328af088997b7715c",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -515,7 +548,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/delayed315.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/order316.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -739,6 +772,29 @@
       "par-after315",
       "par-net315",
       "par-choice315"
+    ]
+  },
+  "WAVE_316_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/order316.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/order316.md#next-four",
+    "review": "2026-12-30.39",
+    "decision": "Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain. No new central exposure measurements. Keep the three combinations on hold.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T12:20:54Z",
+    "reviewed_pairs": [
+      "ganaxolone-tiagabine",
+      "aut00206-ov350",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-order316",
+      "par-frequency316",
+      "par-retention316",
+      "par-retro316",
+      "par-paired316",
+      "par-opposed316",
+      "par-aone316",
+      "par-decision316"
     ]
   }
 }
