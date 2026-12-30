@@ -1,0 +1,28 @@
+{
+  "id": "par-simultaneous307",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "window307.md",
+  "line": 23,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Release"
+  ],
+  "related": [
+    "finding:par-sharing306",
+    "finding:par-margin306"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Simultaneous outputs",
+  "finding": "At identical presynaptic opportunities, 2/10 target dyads disagreed on raw late return versus 7/10 under joint sign criteria.",
+  "limits": "Eight drivers in healthy reference slices. No equivalence of release at different terminals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082"
+}

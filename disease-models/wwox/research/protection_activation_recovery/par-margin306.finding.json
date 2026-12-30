@@ -1,0 +1,27 @@
+{
+  "id": "par-margin306",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sharing306.md",
+  "line": 29,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-sharing306"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Sign sensitivity",
+  "finding": "On the less restrictive 43-connection set, shifting the late margin from zero to 20 microvolts reversed which group had the higher discordance.",
+  "limits": "Dyads reuse connections. Very few shared cells and no native WWOX physiology.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082"
+}

@@ -473,3 +473,33 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 ## Linked analysis · when does an inhibitory response return?
 
 [First pulse, sustained inhibition and useful transmission](../drug_repurposing/inhibition_return/README.md) · Complement to cycles 274–304. The first loss survives close somatic latency matching in a separate mouse preparation. Dispersion and target covariance do not localize it. Compare natural recruitment, imposed spikes, successful terminal arrivals and local GABA responses at native ion gradients.
+
+[Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](convergence305.md) · Prioritize the conditional AUT00206 by OV350 experiment. Hold the pair and the separate OV4071 alternative. Five adjacent comparisons stay on hold.
+
+[Cycle 306 · A higher inhibitory peak can hide a shorter response](sharing306.md) · A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold.
+
+[Cycle 307 · Can inhibition recover its timing as well as its peak?](window307.md) · Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position.
+
+[Cycle 308 · The same transporter can give opposite early and late readouts](exchange308.md) · Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion.
+
+[Cycle 309 · Which cell pays for stronger inhibition?](target309.md) · Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled.
+
+[Cycle 310 · More interneuron spikes can buy little additional control](recruit310.md) · Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position.
+
+[Cycle 311 · Check the spike clock before choosing a recruitment intervention](precision311.md) · Retain the release alternative and test the pump and receptor functions independently. No exposure or position change.
+
+[Cycle 312 · Shared pump support and selective synaptic loss](parallel312.md) · Keep terminal supply in contention. Separate release potency and target competence from frequency.
+
+[Cycle 313 · Identifying the denominator before choosing a supply intervention](filling313.md) · Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain.
+
+[Cycle 314 · What can survive uncertainty in the reference?](ambiguity314.md) · Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place.
+
+[Cycle 315 · A delayed inhibitory effect after excitation](delayed315.md) · Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response.
+
+[Cycle 316 · What does stronger inhibition do to the next spike?](order316.md) · Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain.
+
+[Cycle 317 · The same current can conceal a different voltage challenge](excursion317.md) · Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes.
+
+[Cycle 318 · What if increasing and decreasing a current give the same sign?](history318.md) · Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals.
+
+[Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](lags319.md) · Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.

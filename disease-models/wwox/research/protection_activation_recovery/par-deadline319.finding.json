@@ -1,0 +1,30 @@
+{
+  "id": "par-deadline319",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 7,
+  "topics": [
+    "Inhibition",
+    "GABA",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-transfer319",
+    "finding:par-precision319",
+    "finding:par-order316"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Timing cost",
+  "finding": "One of six late onsets under blockade qualified at 1.6 ms, all six at 2.2 ms. First onsets qualified in both cases.",
+  "limits": "Illustrative cutoffs on latency summaries. No inference about unrecorded failures or physiological deadline.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "32382046"
+}

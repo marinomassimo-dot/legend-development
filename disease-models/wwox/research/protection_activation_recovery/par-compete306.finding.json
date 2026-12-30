@@ -1,0 +1,30 @@
+{
+  "id": "par-compete306",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "sharing306.md",
+  "line": 37,
+  "topics": [
+    "Lipoic acid",
+    "Glutamate",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-before306",
+    "finding:par-criterion290"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Competing glutamate effects",
+  "finding": "Greater evoked glutamate release in terminals and increased uptake in a glial cell line warrant separate extracellular peak and recovery checks.",
+  "limits": "Two unlike preparations cannot yield a net effect. Neither study establishes a WWOX combination response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-16949179",
+    "pmid-23286972"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "16949179"
+}

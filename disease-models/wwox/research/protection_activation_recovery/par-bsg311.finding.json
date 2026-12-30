@@ -1,0 +1,30 @@
+{
+  "id": "par-bsg311",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "precision311.md",
+  "line": 19,
+  "topics": [
+    "Pvalb",
+    "NPTN",
+    "BSG",
+    "PMCA"
+  ],
+  "related": [
+    "finding:par-partners311",
+    "finding:par-spread310",
+    "finding:par-sides303"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Partner contrast",
+  "finding": "Nptn relative to Bsg is 0.847 or 0.834 in the Pvalb guide comparison. The pooled excitatory contrast reverses in corticothalamic cells.",
+  "limits": "Exploratory gene-level result in one screen. No attribution to Np65 or to an individual cell protein complex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082"
+}

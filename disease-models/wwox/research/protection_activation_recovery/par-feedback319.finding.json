@@ -1,0 +1,30 @@
+{
+  "id": "par-feedback319",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 11,
+  "topics": [
+    "GAT1",
+    "GABA",
+    "GABA-B",
+    "Detection"
+  ],
+  "related": [
+    "finding:par-regulation318",
+    "finding:par-success319"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Uptake and release",
+  "finding": "Miniature current amplitude fell under GAT1 block in early mouse striatum. A decline remained under GABA-B blockade.",
+  "limits": "Age dependence and small-event detection limit inference from miniature frequency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-18832421"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "18832421"
+}

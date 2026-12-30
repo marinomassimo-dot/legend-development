@@ -1,0 +1,28 @@
+{
+  "id": "par-dynamic317",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion317.md",
+  "line": 7,
+  "topics": [
+    "Conductance",
+    "Rebound",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-square317"
+  ],
+  "context": "WWOX · cycle 317 · public research",
+  "endpoint": "Finite stimulus",
+  "finding": "A fixed delayed conductance could amplify return voltage without increased channel expression. Challenge under alternative interpretations of measured resistance.",
+  "limits": "Illustrative linear current, with no channel identity. Only wild-type sag calibrates feedback.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.40",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "b29de844d26f36a575d4debd54916e260804f2e9",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

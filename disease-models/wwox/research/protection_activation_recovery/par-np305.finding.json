@@ -1,0 +1,33 @@
+{
+  "id": "par-np305",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 17,
+  "topics": [
+    "Np65",
+    "NPTN",
+    "GABA-A",
+    "GABRA1",
+    "GABRA2",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-np65",
+    "finding:par-fork304",
+    "finding:par-receiver305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Isoform",
+  "finding": "Selective Np65 loss reduces CA1 evoked inhibitory currents despite higher Np55. Co-expression supports surface receptor availability.",
+  "limits": "Separate mouse model. Prevention during deletion differs from delayed functional rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082",
+  "pmid": "43099216"
+}

@@ -35,6 +35,61 @@ class Pilot(unittest.TestCase):
         self.assertEqual([r["explore_first"] for r in hfl.rows(self.path) if hfl.pending(r)],
                          ["unavailable", "skipped"])
 
+    def test_evolvi_no_close_still_wakes_plan_once_and_requires_evidence(self):
+        due = "2001-01-01T14:45Z"
+        schedule = ["--evolvi", due, "--leads", "strategy-lead", "lavoisier", "kepler"]
+        finish = ["--finish-evolvi", due, "--evidence", "verified delivery"]
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()) as out:
+            hfl.main(["--bind-plan"])
+            check = ["--sweep", hfl.route_key(self.path)[1]]
+            with patch.dict(os.environ, CODEX_THREAD_ID=str(uuid4())):
+                self.assertEqual(hfl.main(schedule), 1)
+            self.assertEqual(hfl.main(schedule), 0)
+            self.assertEqual(hfl.main(schedule), 0)
+            self.assertEqual(hfl.main(schedule[:-1]), 1)
+            self.assertEqual(hfl.main(["--pending"]), 0)
+            self.assertIn(due, out.getvalue())
+            self.assertEqual(hfl.rows(self.path), [])
+            with ThreadPoolExecutor(3) as pool:
+                self.assertEqual(list(pool.map(hfl.main, [check]*3)), [0]*3)
+            self.queue.assert_called_once()
+            self.assertIn("EVOLVI", self.queue.call_args.args[0][-2])
+            self.assertEqual(self.queue.call_args.args[0][-1], "--resume")
+            with patch.dict(os.environ, CODEX_THREAD_ID=str(uuid4())):
+                self.assertEqual(hfl.main(finish), 1)
+            self.assertEqual(hfl.main(finish), 0)
+            self.assertEqual(hfl.main(finish), 1)
+            with sqlite3.connect(self.path) as db:
+                self.assertEqual(hfl.reviews(db, True), [])
+                self.assertEqual(len(hfl.reviews(db, False)), 1)
+
+    def test_evolvi_future_review_is_quiet_and_cannot_close_early(self):
+        future = "2100-01-01T00:00Z"
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()):
+            hfl.main(["--bind-plan"])
+            hfl.main(["--evolvi", future, "--leads", "kepler"])
+            self.close("T", "--none", "--explore-first", "3.5", "--thread", "plan")
+            self.assertEqual(hfl.main(["--sweep", hfl.route_key(self.path)[1]]), 0)
+            self.assertEqual(hfl.main(["--finish-evolvi", future, "--evidence", "premature"]), 1)
+            self.queue.assert_not_called()
+
+    def test_evolvi_and_overdue_report_share_one_reminder_and_retry_after_outage(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID=self.thread), redirect_stdout(io.StringIO()):
+            hfl.main(["--bind-plan"])
+            self.close("T", "--note", "local detail", "--thread", "plan")
+            hfl.main(["--evolvi", "2001-01-01T14:45Z", "--leads", "galeno"])
+            with sqlite3.connect(self.path) as db:
+                db.execute("UPDATE followup SET next_check=0")
+            self.queue.reset_mock()
+            self.queue.side_effect = subprocess.TimeoutExpired("codex", 15)
+            self.assertEqual(hfl.main(["--sweep", hfl.route_key(self.path)[1]]), 1)
+            self.queue.assert_called_once()
+            self.assertNotIn("local detail", self.queue.call_args.args[0][-2])
+            with sqlite3.connect(self.path) as db:
+                for table in ("followup", "evolvi"):
+                    delay = db.execute(f"SELECT next_check-unixepoch() FROM {table}").fetchone()[0]
+                    self.assertTrue(0 < delay <= 1800)
+
     def test_duplicates_and_empty_runs(self):
         with redirect_stdout(io.StringIO()):
             hfl.main([])

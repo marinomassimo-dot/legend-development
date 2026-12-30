@@ -1,0 +1,32 @@
+{
+  "id": "par-reserve305",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 60,
+  "topics": [
+    "GAD65",
+    "NMNAT2",
+    "ATP",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-marker305",
+    "finding:par-drive305",
+    "finding:par-close304"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Reserve",
+  "finding": "Resolve vesicle release and transmitter supply per spike before assigning a local ATP deficit to inhibition.",
+  "limits": "GAD65-null hippocampal release and NAD-dependent glutamatergic axonal transport are different experiments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-10536022",
+    "pmid-38282024"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082",
+  "pmid": "10536022"
+}

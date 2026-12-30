@@ -1,0 +1,28 @@
+{
+  "id": "par-joint305",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "convergence305.md",
+  "line": 46,
+  "topics": [
+    "KCC2",
+    "NPTN",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-exc305",
+    "finding:par-np305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Joint detection",
+  "finding": "Joint nuclear detection of Slc12a5, Nptn and at least one of three receptor genes was 47.24% control and 47.41% loss after matching.",
+  "limits": "Pooled nuclei. Co-detection does not establish a synapse, protein complex or equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082"
+}

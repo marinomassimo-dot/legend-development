@@ -1,0 +1,27 @@
+{
+  "id": "par-selection307",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "window307.md",
+  "line": 27,
+  "topics": [
+    "Pvalb",
+    "Recovery",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-simultaneous307"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Selection",
+  "finding": "The shift in discordance from 7/10 to 1/3 occurred at restriction to retained dyads. Aggregate discordance did not shift further on adjustment.",
+  "limits": "The strict order-balanced version retains a single dyad. Cannot localize a lesion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082"
+}

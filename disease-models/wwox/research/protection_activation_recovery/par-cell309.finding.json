@@ -1,0 +1,29 @@
+{
+  "id": "par-cell309",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target309.md",
+  "line": 53,
+  "topics": [
+    "Pvalb",
+    "SST",
+    "Tonic inhibition"
+  ],
+  "related": [
+    "finding:par-circuit309",
+    "finding:par-screen309"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Cell state",
+  "finding": "Enhanced tonic current following NMDA rose in SST cells and fell in fast-spiking PV cells in separate mouse comparisons.",
+  "limits": "Pharmacologically enhanced currents. No formal cell-by-condition contrast inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "pmid-37448697"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082",
+  "pmid": "37448697"
+}

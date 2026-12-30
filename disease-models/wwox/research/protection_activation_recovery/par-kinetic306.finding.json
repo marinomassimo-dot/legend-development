@@ -1,0 +1,29 @@
+{
+  "id": "par-kinetic306",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sharing306.md",
+  "line": 21,
+  "topics": [
+    "GABA-A",
+    "Timing",
+    "Neuroplastin"
+  ],
+  "related": [
+    "finding:par-aligned306",
+    "finding:par-clock305"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Crossing",
+  "finding": "Using earlier total-loss culture peaks and decay means, a single exponential would predict a current crossing near 0.73 reference decay constants.",
+  "limits": "An illustrative prediction from the same study as cycle 97. Late charge and firing restraint remain unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-24554721"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}

@@ -4,6 +4,96 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 319 · 2026-12-30 12:43:38 UTC
+
+[Paired delivery review](2026-12-30.42.json) · [Evidence and decision](../../protection_activation_recovery/lags319.md)
+
+No demonstrated combination exposure. The uptake caveat in juvenile tissue adds uncertainty even if delivery is achieved.
+
+### Cycle 318 · 2026-12-30 12:35:05 UTC
+
+[Paired delivery review](2026-12-30.41.json) · [Evidence and decision](../../protection_activation_recovery/history318.md)
+
+Prior barriers remain. The tissue probe and its rival do not demonstrate selective access to the intended axon.
+
+### Cycle 317 · 2026-12-30 12:26:54 UTC
+
+[Paired delivery review](2026-12-30.40.json) · [Evidence and decision](../../protection_activation_recovery/excursion317.md)
+
+NB6 plus pyruvate retains its exposure barrier. No new coexposure or selective delivery evidence.
+
+### Cycle 316 · 2026-12-30 12:20:54 UTC
+
+[Paired delivery review](2026-12-30.39.json) · [Evidence and decision](../../protection_activation_recovery/order316.md)
+
+No new central exposure measurements. Keep the three combinations on hold.
+
+### Cycle 315 · 2026-12-30 12:09:17 UTC
+
+[Paired delivery review](2026-12-30.38.json) · [Evidence and decision](../../protection_activation_recovery/delayed315.md)
+
+No coexposure revision. Neither inhibitory gain nor vascular basigin is a delivery result.
+
+### Cycle 314 · 2026-12-30 12:00:57 UTC
+
+[Paired delivery review](2026-12-30.37.json) · [Evidence and decision](../../protection_activation_recovery/ambiguity314.md)
+
+The uncertainty concerns mechanism. No transfer or joint exposure change.
+
+### Cycle 313 · 2026-12-30 11:51:44 UTC
+
+[Paired delivery review](2026-12-30.36.json) · [Evidence and decision](../../protection_activation_recovery/filling313.md)
+
+No change to the four delivery positions. The exposure observations do not justify adding a partner.
+
+### Cycle 312 · 2026-12-30 11:45:00 UTC
+
+[Paired delivery review](2026-12-30.35.json) · [Evidence and decision](../../protection_activation_recovery/parallel312.md)
+
+No change to coexposure or position for the three comparisons.
+
+### Cycle 311 · 2026-12-30 11:35:55 UTC
+
+[Paired delivery review](2026-12-30.34.json) · [Evidence and decision](../../protection_activation_recovery/precision311.md)
+
+No validation of the joint exposure window. All four combinations remain on hold.
+
+### Cycle 310 · 2026-12-30 11:26:23 UTC
+
+[Paired delivery review](2026-12-30.33.json) · [Evidence and decision](../../protection_activation_recovery/recruit310.md)
+
+Global exposure cannot certify a beneficial regional response. Delivery order unchanged.
+
+### Cycle 309 · 2026-12-30 11:19:14 UTC
+
+[Paired delivery review](2026-12-30.32.json) · [Evidence and decision](../../protection_activation_recovery/target309.md)
+
+Delivery order unchanged. The new obstacle concerns cell identity and functional direction.
+
+### Cycle 308 · 2026-12-30 11:10:16 UTC
+
+[Paired delivery review](2026-12-30.31.json) · [Evidence and decision](../../protection_activation_recovery/exchange308.md)
+
+No rank change. Adult occupancy, delivery and receptor availability answer different questions. One rationale weakened without any inferred change in absorption.
+
+### Cycle 307 · 2026-12-30 11:02:15 UTC
+
+[Paired delivery review](2026-12-30.30.json) · [Evidence and decision](../../protection_activation_recovery/window307.md)
+
+Two new holds. The oral candidates have distinct human evidence, with no established joint cortical exposure or preservation of alert responses.
+
+### Cycle 306 · 2026-12-30 10:53:45 UTC
+
+[Paired delivery review](2026-12-30.29.json) · [Evidence and decision](../../protection_activation_recovery/sharing306.md)
+
+Three reviews unchanged. Distinct challenges and cell types do not prove simultaneous terminal exposure.
+
+### Cycle 305 · 2026-12-30 10:05:03 UTC
+
+[Paired delivery review](2026-12-30.28.json) · [Evidence and decision](../../protection_activation_recovery/convergence305.md)
+
+Two distinct pairs added on hold. No active rank shift or established pediatric joint exposure.
+
 ### Cycle 304 · 2026-12-30 06:56:47 UTC
 
 [Paired delivery review](2026-12-30.27.json) · [Evidence and decision](../../protection_activation_recovery/last304.md)

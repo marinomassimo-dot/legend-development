@@ -1,0 +1,28 @@
+{
+  "id": "par-coincidence318",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history318.md",
+  "line": 11,
+  "topics": [
+    "SLC6A1",
+    "SLC38A2",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:par-panel317",
+    "finding:par-opposed316"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Within-animal check",
+  "finding": "The two expected relative directions co-occurred in 6 of 19 and 5 of 18 evaluable mice against two controls.",
+  "limits": "Few nuclei per mouse. Relative subtype estimates cannot establish same-cell coupling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082"
+}

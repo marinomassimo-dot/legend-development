@@ -1,0 +1,30 @@
+{
+  "id": "par-turnover314",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ambiguity314.md",
+  "line": 39,
+  "topics": [
+    "GAD65",
+    "Glutamine",
+    "GABA",
+    "Energy"
+  ],
+  "related": [
+    "finding:par-modes314",
+    "finding:par-precursor311"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Energy ambiguity",
+  "finding": "Reduced absolute labelling can coexist with preserved fractional enrichment. A lower cortical TCA estimate may also reflect less activity.",
+  "limits": "Brain extracts in a GAD65-null model, no presynaptic ATP at matched work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "pmid-20664610"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082",
+  "pmid": "20664610"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "par-fact305",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 64,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "GABA-A",
+    "Np65",
+    "Baylor"
+  ],
+  "related": [
+    "finding:par-timing305",
+    "finding:par-clock305",
+    "finding:par-reserve305",
+    "finding:par-cross305",
+    "finding:par-feedback305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Factorial",
+  "finding": "Test the drugs in a four-arm comparison if restored firing unmasks late chloride failure with sufficient GABA and receptor conductance.",
+  "limits": "No direct WWOX pairing identified. Afferent recruitment or receptor limitation alone could explain failure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-36889319",
+    "pmid-30874549",
+    "pmid-43099216",
+    "baylor-aes-2026-1019"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082",
+  "pmid": "38266642"
+}

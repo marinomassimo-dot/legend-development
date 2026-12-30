@@ -7660,3 +7660,168 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - - [Evidence, decision and reproducible contrasts](drug_repurposing/inhibition_return/README.md)
 - - Related portfolio entries RP-077 and RP-082.
 - **Not medical advice.**
+
+### DL-MECH-391 — Does restoring interneuron firing reveal a hidden chloride limit or remove it?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 305 · RP-082.
+- **Causal statement:** Reduced GABA-A use could hide a chloride load and secondarily destabilize surface KCC2. More firing might expose the former promptly and alter the latter later.
+- **Falsifying experiment / counter:** Match chloride displacement independently of receptor use. If receptor restoration alone normalizes clearance and inhibition, deprioritize the additional activator.
+- **Transfer limit to WWOX:** Transfer across separate mouse models. No evidence that Baylor used AUT00206 or that either combination benefits WOREE.
+- [Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](protection_activation_recovery/convergence305.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-392 — Can a short-lived inhibitory response explain failure after the first peak?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 306 · RP-082.
+- **Causal statement:** A faster inhibitory current after a larger peak could diminish restraint at the next weak input.
+- **Falsifying experiment / counter:** Discard the kinetic explanation if matched driving force, verified spikes and intact release show preserved late current and restrained firing.
+- **Transfer limit to WWOX:** The model uses total neuroplastin loss. The reference physiology is from different healthy tissue.
+- [Cycle 306 · A higher inhibitory peak can hide a shorter response](protection_activation_recovery/sharing306.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-393 — Does effective late restraint depend on response duration after spike recruitment has recovered?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 307 · RP-082.
+- **Causal statement:** Increasing residual perisomatic receptor opening may restore a narrow window of inhibition but expose deficient chloride extrusion.
+- **Falsifying experiment / counter:** Remove the extra component if changing conductance alone restores restraint, if clearance is normal at matched load or if weak response detection falls.
+- **Transfer limit to WWOX:** The two modulators have evidence in separate circuits. An interaction with OV350 is unestablished.
+- [Cycle 307 · Can inhibition recover its timing as well as its peak?](protection_activation_recovery/window307.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-394 — Can a transient external potassium load change the sign of a chloride intervention?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 308 · RP-082.
+- **Causal statement:** An elevated extracellular potassium trajectory could transiently favor inward KCl transport and reverse an apparent intervention benefit at early times.
+- **Falsifying experiment / counter:** Weaken this mechanism if exchanging realistic potassium trajectories at matched chloride does not alter recovery. Test feedback and voltage independently.
+- **Transfer limit to WWOX:** An idealized transporter and separate rodent preparations provide no rate or benefit estimate for WOREE.
+- [Cycle 308 · The same transporter can give opposite early and late readouts](protection_activation_recovery/exchange308.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-395 — Which cell gains tonic inhibition and which loses recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 309 · RP-082.
+- **Causal statement:** Stronger inhibition could help control activity at the target while reducing recruitment of the inhibitory cell.
+- **Falsifying experiment / counter:** Drop the recruitment penalty if appropriate input still elicits timely inhibitory firing and late target restraint improves in the same preparation.
+- **Transfer limit to WWOX:** Different animal models and simulated ionic effects. No action on pediatric exposure inferred.
+- [Cycle 309 · Which cell pays for stronger inhibition?](protection_activation_recovery/target309.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-396 — Does an increment of inhibitory firing improve useful late control?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 310 · RP-082.
+- **Causal statement:** Ambient GABA might first facilitate recruitment yet add little to the useful target response.
+- **Falsifying experiment / counter:** Abandon the proposed gap if controlled recruitment and timely target restraint rise together across input histories without losing weak responses.
+- **Transfer limit to WWOX:** Different models and readouts. Presynaptic timing in the reference data cannot be interpreted as a drug response.
+- [Cycle 310 · More interneuron spikes can buy little additional control](protection_activation_recovery/recruit310.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-397 — Can calcium clearance be preserved without effective receptor retention?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 311 · RP-082.
+- **Causal statement:** An alternate partner could support PMCA despite loss of Np65-dependent inhibitory transmission.
+- **Falsifying experiment / counter:** Reject if pump function and directly evoked inhibitory conductance remain jointly intact or co-vary only with transmitter supply.
+- **Transfer limit to WWOX:** Gene-level ratios, heterogeneous models and incomplete functional coverage. No identified causal effect in WWOX.
+- [Cycle 311 · Check the spike clock before choosing a recruitment intervention](protection_activation_recovery/precision311.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-398 — Can a synapse lose transmitter potency despite apparent recruitment and maintained direct responsiveness?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 312 · RP-082.
+- **Causal statement:** Delivery per release may fall during activity despite greater event occurrence.
+- **Falsifying experiment / counter:** Adequate transmitter at verified arrivals with diminished direct target response would redirect the search to the target.
+- **Transfer limit to WWOX:** One screen, bulk RNA, distant organs and a transport blockade. No WWOX neuronal flux.
+- [Cycle 312 · Shared pump support and selective synaptic loss](protection_activation_recovery/parallel312.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-399 — Could one region retain a robust Np65-related signal while another reflects uncertain basigin assignment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 313 · RP-082.
+- **Causal statement:** A separate limit in filling could mask successful activation or changes in background GABA.
+- **Falsifying experiment / counter:** Measure uniquely assignable sequence. A target deficit with preserved transmitter and fusion would redirect the comparison.
+- **Transfer limit to WWOX:** Short-read ambiguity, composition, different regions, species and readouts. No neuronal coexposure data.
+- [Cycle 313 · Identifying the denominator before choosing a supply intervention](protection_activation_recovery/filling313.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-400 — Can a defect of activity itself make a joint energy deficit appear more likely?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 314 · RP-082.
+- **Causal statement:** An activity-specific failure could reduce metabolic demand while spontaneous miniature release persists.
+- **Falsifying experiment / counter:** Reverse this inference if energy falls before efficacy at equal delivered work and two interventions are incrementally effective.
+- **Transfer limit to WWOX:** No direct WWOX intervention. Short-read bounds, reference mismatch and selected results in other models.
+- [Cycle 314 · What can survive uncertainty in the reference?](protection_activation_recovery/ambiguity314.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-401 — Could neuronal uptake strengthen local inhibition long enough to restrict activation after demand has changed?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 315 · RP-082.
+- **Causal statement:** A delayed rise in GABA per event could persist after the glutamate transient and suppress subsequent recruitment.
+- **Falsifying experiment / counter:** Sufficient transmission without a delayed gain, or a matched depression independent of uptake and GABA, would redirect the comparison.
+- **Transfer limit to WWOX:** Young donor reference, small rodent samples, spatially distinct circuits, no WWOX functional rescue.
+- [Cycle 315 · A delayed inhibitory effect after excitation](protection_activation_recovery/delayed315.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-402 — Can changed excitation or receptor retention reverse the consequences of stronger inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 316 · RP-082.
+- **Causal statement:** A delayed response may reflect recipient plasticity or reduced excitation even if release remains adequate.
+- **Falsifying experiment / counter:** A gain confined to released GABA per spike with stable clearance, direct receptor response and excitation would redirect to the terminal.
+- **Transfer limit to WWOX:** Distinct circuits, relative expression and chemical potentiation do not establish WWOX causality.
+- [Cycle 316 · What does stronger inhibition do to the next spike?](protection_activation_recovery/order316.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-403 — Can a return voltage after inhibition look abnormal under unchanged feedback conductance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 317 · RP-082.
+- **Causal statement:** Altered input resistance can mimic a larger delayed depolarization. Late spikes may depend mainly on the operating voltage.
+- **Falsifying experiment / counter:** A changed current under an identical complete voltage history combined with new firing over a broad range of starting states would challenge this simple model.
+- **Transfer limit to WWOX:** Group summaries, unmeasured voltage history and uncertain subtype transfer. Computed crossings are not measurements of firing.
+- [Cycle 317 · The same current can conceal a different voltage challenge](protection_activation_recovery/excursion317.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-404 — Does an apparent loss of transport reflect a response to inhibitory amino acids rather than lack of substrate?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 318 · RP-082.
+- **Causal statement:** Other solutes could suppress induction of SNAT2 while GABA handling changes independently of a shortage of glutamine.
+- **Falsifying experiment / counter:** Concordant loss of terminal transport and new GABA synthesis reversible by restoring specific transport at fixed competing solutes would favor a transport deficit.
+- **Transfer limit to WWOX:** Prolonged culture conditions, exploratory subgroup selection and uncertain terminal availability.
+- [Cycle 318 · What if increasing and decreasing a current give the same sign?](protection_activation_recovery/history318.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-405 — Can a short response deadline mimic transmitter exhaustion without an actual decline in the number of arrivals?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 319 · RP-082.
+- **Causal statement:** Activity-dependent delay could move successful inhibition outside the useful interval.
+- **Falsifying experiment / counter:** Stable timing through the response window despite a loss of local release or receptor response would contradict a pure delay mechanism.
+- **Transfer limit to WWOX:** No matched axonal, calcium, transmitter and target responses in WWOX. Distinct perturbations and preparations.
+- [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](protection_activation_recovery/lags319.md) · RP-082
+- **Not medical advice.**

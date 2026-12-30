@@ -1860,3 +1860,93 @@ Prefer the direction of Nptn for validation, not a directional receptor interven
 Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.
 
 [Kepler parallel review, 2026-12-30T06:59:56Z](../evoked_recovery_20261229/README.md#closing-comparison) · [Both research orders](../evoked_recovery_20261229/parallel_orders.tsv) · 84 comparisons on working revision `82f2459e0`. No additional movement. This preserves the numbered cycle sequence.
+
+### Cycle 305 · 2026-12-30 10:05:03 UTC
+
+[Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](../protection_activation_recovery/convergence305.md) · [Paired review](2026-12-30.28.json)
+
+Prioritize the conditional AUT00206 by OV350 experiment. Hold the pair and the separate OV4071 alternative. Five adjacent comparisons stay on hold.
+
+### Cycle 306 · 2026-12-30 10:53:45 UTC
+
+[Cycle 306 · A higher inhibitory peak can hide a shorter response](../protection_activation_recovery/sharing306.md) · [Paired review](2026-12-30.29.json)
+
+A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold.
+
+### Cycle 307 · 2026-12-30 11:02:15 UTC
+
+[Cycle 307 · Can inhibition recover its timing as well as its peak?](../protection_activation_recovery/window307.md) · [Paired review](2026-12-30.30.json)
+
+Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position.
+
+### Cycle 308 · 2026-12-30 11:10:16 UTC
+
+[Cycle 308 · The same transporter can give opposite early and late readouts](../protection_activation_recovery/exchange308.md) · [Paired review](2026-12-30.31.json)
+
+Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion.
+
+### Cycle 309 · 2026-12-30 11:19:14 UTC
+
+[Cycle 309 · Which cell pays for stronger inhibition?](../protection_activation_recovery/target309.md) · [Paired review](2026-12-30.32.json)
+
+Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled.
+
+### Cycle 310 · 2026-12-30 11:26:23 UTC
+
+[Cycle 310 · More interneuron spikes can buy little additional control](../protection_activation_recovery/recruit310.md) · [Paired review](2026-12-30.33.json)
+
+Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position.
+
+### Cycle 311 · 2026-12-30 11:35:55 UTC
+
+[Cycle 311 · Check the spike clock before choosing a recruitment intervention](../protection_activation_recovery/precision311.md) · [Paired review](2026-12-30.34.json)
+
+Retain the release alternative and test the pump and receptor functions independently. No exposure or position change.
+
+### Cycle 312 · 2026-12-30 11:45:00 UTC
+
+[Cycle 312 · Shared pump support and selective synaptic loss](../protection_activation_recovery/parallel312.md) · [Paired review](2026-12-30.35.json)
+
+Keep terminal supply in contention. Separate release potency and target competence from frequency.
+
+### Cycle 313 · 2026-12-30 11:51:44 UTC
+
+[Cycle 313 · Identifying the denominator before choosing a supply intervention](../protection_activation_recovery/filling313.md) · [Paired review](2026-12-30.36.json)
+
+Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain.
+
+### Cycle 314 · 2026-12-30 12:00:57 UTC
+
+[Cycle 314 · What can survive uncertainty in the reference?](../protection_activation_recovery/ambiguity314.md) · [Paired review](2026-12-30.37.json)
+
+Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place.
+
+### Cycle 315 · 2026-12-30 12:09:17 UTC
+
+[Cycle 315 · A delayed inhibitory effect after excitation](../protection_activation_recovery/delayed315.md) · [Paired review](2026-12-30.38.json)
+
+Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response.
+
+### Cycle 316 · 2026-12-30 12:20:54 UTC
+
+[Cycle 316 · What does stronger inhibition do to the next spike?](../protection_activation_recovery/order316.md) · [Paired review](2026-12-30.39.json)
+
+Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain.
+
+### Cycle 317 · 2026-12-30 12:26:54 UTC
+
+[Cycle 317 · The same current can conceal a different voltage challenge](../protection_activation_recovery/excursion317.md) · [Paired review](2026-12-30.40.json)
+
+Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes.
+
+### Cycle 318 · 2026-12-30 12:35:05 UTC
+
+[Cycle 318 · What if increasing and decreasing a current give the same sign?](../protection_activation_recovery/history318.md) · [Paired review](2026-12-30.41.json)
+
+Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals.
+
+### Cycle 319 · 2026-12-30 12:43:38 UTC
+
+[Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](../protection_activation_recovery/lags319.md) · [Paired review](2026-12-30.42.json)
+
+Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.

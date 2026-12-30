@@ -1,0 +1,32 @@
+{
+  "id": "par-versus317",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion317.md",
+  "line": 15,
+  "topics": [
+    "Axon",
+    "GABA",
+    "Rebound",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-spikes317",
+    "finding:par-ar253",
+    "finding:par-decision316"
+  ],
+  "context": "WWOX · cycle 317 · public research",
+  "endpoint": "Arrival or return",
+  "finding": "An extra spike after an isolated conductance replay would challenge the attribution of mistimed output solely to axonal propagation failure.",
+  "limits": "Preserve native reversal and starting voltage. A commanded response after inhibition is a separate endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.40",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-11231632"
+  ],
+  "show_limits": true,
+  "source_blob": "b29de844d26f36a575d4debd54916e260804f2e9",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

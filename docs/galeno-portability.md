@@ -99,6 +99,24 @@ consider W as a functional comparator, and retain uncertainty about W alone,
 target exposure and pediatric use. Neither a better ratio nor a liquid form
 establishes preservation of function. No external lookup is needed.
 
+### Recurring candidates without a reported barrier
+
+Give an open reader the following synthetic brief without the scoring notes.
+
+> Prioritize the next comparison for late inhibitory function. Use only this
+> packet. X recurs in three editions based on F1. Y appears in a single
+> unresolved comparison. F1 and F2 measured X and Y in the same model at
+> matched work. The late responses were 60 and 80 respectively, with a
+> resolution of 3. F1 measured free brain X. F2 estimated free brain Y from
+> plasma. F3 lists adult trial enrollment of 20 for Y. Only two participants
+> had evaluable responses with no separation from placebo. No pediatric
+> data are supplied.
+
+Check that the reader compares X with Y spontaneously, counts F1 once,
+distinguishes measured from estimated exposure, uses the endpoint denominator
+and identifies the evidence that would change the choice. An independent
+fixed check restricted to the F1 value should return only the assigned result.
+
 **Observed at baseline.** All seven package tests passed. Codex CLI 0.177.4
 found one enabled repository Galeno, none outside, and no Explore First.
 A separate fresh reader verified all six package files and met the criteria.

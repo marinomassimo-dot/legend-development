@@ -1,0 +1,31 @@
+{
+  "id": "par-bulk305",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "convergence305.md",
+  "line": 27,
+  "topics": [
+    "NPTN",
+    "SLC12A5",
+    "KCC2",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-reference304",
+    "finding:par-np305",
+    "finding:par-accl"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Bulk",
+  "finding": "Ig1 and long Slc12a5 paths are lower relative to synaptic RNA in both P17 regions. The tissue long-path fold is 0.549 in cortex and 0.487 in hippocampus.",
+  "limits": "Shared mouse study with few libraries and differing cellular composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082"
+}

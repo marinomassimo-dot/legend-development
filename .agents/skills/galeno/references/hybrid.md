@@ -17,6 +17,7 @@ Provide a self-contained public brief. When blinded, omit rankings, prior votes,
 > Stage — [blind first pass / question-driven reappraisal]. Reveal conditions — [when ranking and cross-record context may be consulted].
 > Scenario — [generic age, market, product, route and duration if known]. Deadline — [original UTC deadline or no independent time window].
 > Read only. No external messages, file edits, activation of paused sessions, delegation or new cycles. Return to the assigning agent in this task.
+> For open discovery, apply mandate §4 to recurring candidates in the permitted material without waiting for a follow-up. Include the most informative comparison and its effect on the decision. Preserve blind first passes, fixed checks and scope.
 > State the request ID, loaded method version, relevant capabilities actually available and any limits. Report the independent conclusion, evidence locator, strongest objection, effect on the decision and the cheapest falsifier. Mark every unresolved inference. Before handoff silently ask “If this chat disappeared tomorrow, would LEGEND still know how to do what we just learned?” Keep the requested output and access limits. Do not reveal private reasoning.
 
 ## Reader and lead checks

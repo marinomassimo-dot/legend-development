@@ -84,6 +84,30 @@ class TheEntryPointIsDriven(unittest.TestCase):
         self.assertEqual(caught.exception.code, 2)
 
 
+class EvolviDuty(unittest.TestCase):
+    def test_only_plan_sees_earliest_open_review_without_any_close(self):
+        import os
+        from unittest.mock import patch
+        from uuid import uuid4
+        import harness_feedback as hfl
+
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, CODEX_THREAD_ID=str(uuid4())), \
+                patch.object(hfl, "inbox", return_value=Path(tmp, "inbox.sqlite3")):
+            def boot(actor="plan"):
+                return run_main("--actor", actor, "--root", tmp)[1]
+
+            self.assertNotIn("EVOLVI", boot())
+            with redirect_stdout(io.StringIO()):
+                hfl.main(["--bind-plan"])
+                for time in ("2100-01-01T14:45Z", "2001-01-01T14:45Z"):
+                    hfl.main(["--evolvi", time, "--leads", "kepler"])
+            self.assertIn("EVOLVI due 2001-01-01T14:45Z", boot())
+            self.assertNotIn("EVOLVI", boot("scientist-a"))
+            with redirect_stdout(io.StringIO()):
+                hfl.main(["--finish-evolvi", "2001-01-01T14:45Z", "--evidence", "tested"])
+            self.assertIn("EVOLVI scheduled 2100-01-01T14:45Z", boot())
+
+
 class TheRealCheckoutIsRead(unittest.TestCase):
     """The command Harness Engineering runs at session start, over this checkout."""
 

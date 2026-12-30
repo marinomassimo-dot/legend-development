@@ -1,0 +1,29 @@
+{
+  "id": "par-states318",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history318.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "SST",
+    "SLC38A2",
+    "SLC6A1"
+  ],
+  "related": [
+    "finding:par-coincidence318",
+    "finding:par-paired316"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Marker dependence",
+  "finding": "Further marker matching left 12 of 20 mice. One of ten evaluable ratios retained both directions against non-target.",
+  "limits": "Selection and adjustment both change. The twelve remaining animals may differ from those lost.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082"
+}

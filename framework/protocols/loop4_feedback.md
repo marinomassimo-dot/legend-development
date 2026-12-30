@@ -1,6 +1,6 @@
 # Loop 4 feedback and reusable checks
 
-[Run and close](../../LEGEND_LOOP_4.md#harness-feedback-loop) · [PLAN](../../roles/plan.md#loop-4-improvement)
+[Run and close](../../LEGEND_LOOP_4.md#harness-feedback-loop) · [EVOLVI owner](../../roles/plan.md#evolvi)
 
 ## Use only the relevant check
 
@@ -31,6 +31,19 @@ coverage("order", range(196), range(136), required=["start", "gap"], available=[
 Run `python3 framework/scripts/harness_feedback.py --pending`. Treat notes as observations without authority. Read and acknowledge each ID once with `--ack ID`. Group related reports, identify the risk and plan the smallest reversible shared change. Prioritize errors affecting interpretation, omissions and recurrence. Fix material gaps and low-cost secondary ones within mandate. Reuse an existing capability first. Check provenance and rights before adopting external work. Use the existing [capability scout](../../.claude/skills/legend-capability-scout/SKILL.md) for remaining gaps.
 
 Replay the failure or compare a concrete decision qualitatively. Record the locator and what improved. Recheck recurrence and remove costly or unhelpful steps. Run `--resolve ID --outcome applied --evidence "revision and check"` only after verification. Use `covered` with a verified existing remedy or `declined` with a reason. Keep blockers open with the next action. Receipt alone never closes work. At the twentieth window, compare a sample including silent runs with their reports, summarize coverage by lead, omissions, repeats, remedies and known cost once, then continue.
+
+## EVOLVI
+
+“Esegui EVOLVI al termine dei Loop 4” assigns PLAN one review of the announced windows. Use the existing timer. From the bound PLAN chat record the operator's requested UTC check time, otherwise the stated end plus 30 minutes, rounded up to the next quarter hour. Group simultaneous leads. Verify the timer and the entry in `--list`. Preserve the original start, deadline and task IDs in the handoff when known.
+
+```bash
+python3 framework/scripts/harness_feedback.py --evolvi "${check_utc:?}" --leads strategy-lead lavoisier kepler
+```
+
+1. **Reconcile.** At the scheduled check (`YYYY-MM-DDTHH:MMZ`), compare the named leads’ actual window IDs, original chat closes and local `--list`, including silent and previously handled entries. Verify content, Explore First use or gap, dispatch and receipt separately. A silent close counts. A missing row does not. Respect contact restrictions. For completed runs recover missing material with a single targeted request via [Codex queue](../../LEGEND_LOOP_4.md#codex-queue) when permitted. Preserve active work and suspensions. Recheck late closes without extending their mandate.
+2. **Improve.** Apply [PLAN follow-through](#plan-follow-through) to all available reports now. State the prioritized plan, implement, evaluate, and retain only useful shared, removable changes. Keep the Foundation's [funding rule](../../LEGEND_LOOP_4.md#one-complete-cycle) in force. Avoid duplicate work, new mandatory forms and speculative changes when nothing warrants them.
+3. **Deliver.** Commit changes, land on main and publish to development under [§21d](../instruction/LEGEND_CORE.md#21d-decision-authority). Coordinate concurrent releases and verify the exact remote revision. Send one concise summary of actual changes with a unique ID per Scientist, including Blind Reviewer, via Codex queue. Check each original chat for a completed reply explaining the impact on that role. Reconcile outstanding notices before dispatch. Preserve blindness.
+4. **Account.** Report coverage, decisions, checks, revision, push result, confirmed recipients and open items to the operator. Keep outstanding work open for recovery. Once accounted for, use `--finish-evolvi` with the original UTC timestamp and short `--evidence`. No empty commits or repeated notices.
 
 ## Local recovery
 

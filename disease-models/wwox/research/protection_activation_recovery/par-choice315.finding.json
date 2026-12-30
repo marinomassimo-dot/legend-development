@@ -1,0 +1,31 @@
+{
+  "id": "par-choice315",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "delayed315.md",
+  "line": 40,
+  "topics": [
+    "NAC",
+    "Ceftriaxone",
+    "AUT00206",
+    "OV350"
+  ],
+  "related": [
+    "finding:par-net315",
+    "finding:par-separation315"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Decision",
+  "finding": "Check delayed inhibition and early excitation independently before attributing benefit to clearance or added inhibitory drive.",
+  "limits": "The effect of blocking uptake cannot be inverted to predict the effect of increasing it.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "pmid-19338018",
+    "pmid-38154957"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082",
+  "pmid": "19338018"
+}

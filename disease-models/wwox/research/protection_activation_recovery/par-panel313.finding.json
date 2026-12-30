@@ -1,0 +1,29 @@
+{
+  "id": "par-panel313",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "filling313.md",
+  "line": 7,
+  "topics": [
+    "P47T",
+    "Cerebellum",
+    "BSG",
+    "NPTN"
+  ],
+  "related": [
+    "finding:par-transfer312",
+    "finding:par-paired312"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Cerebellar reference",
+  "finding": "Basigin is 1.226 relative to endothelial markers and 0.933 relative to oligodendrocyte markers in P47T cerebellum.",
+  "limits": "Only 18 assignments. Marker denominators cannot estimate fractions or neuronal compensation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082"
+}

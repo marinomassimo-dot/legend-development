@@ -1,0 +1,28 @@
+{
+  "id": "par-tonic307",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window307.md",
+  "line": 13,
+  "topics": [
+    "Ganaxolone",
+    "GABA-A",
+    "Arousal"
+  ],
+  "related": [
+    "finding:par-phasic307"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Off-target function",
+  "finding": "Ganaxolone prolonged miniature inhibition and increased tonic current in accumbal neurons.",
+  "limits": "Distinct region and prior exposure. Five exposed neurons. No inference about perception or arousal from this preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-38672476"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "38672476"
+}

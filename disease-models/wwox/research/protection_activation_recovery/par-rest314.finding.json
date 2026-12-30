@@ -1,0 +1,29 @@
+{
+  "id": "par-rest314",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ambiguity314.md",
+  "line": 43,
+  "topics": [
+    "Glutamine",
+    "GAD65",
+    "SNAT1"
+  ],
+  "related": [
+    "finding:par-turnover314",
+    "finding:par-control313"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Resting counterexample",
+  "finding": "At rest mature rat slices showed little miniature response to added glutamine, yet retained sensitivity to inhibiting GABA synthesis.",
+  "limits": "Same study as the prior uptake analysis. Does not test supplementation during matched trains.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "pmid-20492358"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082",
+  "pmid": "20492358"
+}

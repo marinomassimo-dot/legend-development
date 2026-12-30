@@ -1,0 +1,32 @@
+{
+  "id": "par-marker305",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "GAD65",
+    "GAD67",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-receiver305",
+    "finding:par-gaba294"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Marker challenge",
+  "finding": "Organoid GAD67 staining rises whereas P17 cortical Gad1 and Gad2 tissue RNA move in opposite directions.",
+  "limits": "Separate models. Neither GABA release nor protective compensation follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-34268881",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082",
+  "pmid": "34268881"
+}

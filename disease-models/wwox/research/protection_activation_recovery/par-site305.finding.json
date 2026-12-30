@@ -1,0 +1,32 @@
+{
+  "id": "par-site305",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 23,
+  "topics": [
+    "GABRA2",
+    "PVALB",
+    "KCC2",
+    "Axon initial segment"
+  ],
+  "related": [
+    "finding:par-receiver305",
+    "finding:par-clock305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Location",
+  "finding": "Separate receptor position, depolarization, shunting and effects on the interneuron itself.",
+  "limits": "Different mouse circuits and selective deletion. Systemic drug effects need direct testing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-27537197",
+    "pmid-37596053",
+    "pmid-35185464"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082",
+  "pmid": "27537197"
+}

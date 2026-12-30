@@ -1,0 +1,29 @@
+{
+  "id": "par-success319",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 9,
+  "topics": [
+    "HCN1",
+    "PVALB",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-deadline319",
+    "finding:par-versus317"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Terminal check",
+  "finding": "The fitted probability of detecting a calcium success fell under HCN blockade without a corresponding fall in the successful peak.",
+  "limits": "Single-pulse fit based on 15 boutons from three animals. No direct observation of every local action potential.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-39378096"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "39378096"
+}

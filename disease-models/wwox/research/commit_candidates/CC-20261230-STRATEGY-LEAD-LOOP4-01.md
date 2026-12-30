@@ -1,0 +1,59 @@
+# CC-20261230-STRATEGY-LEAD-LOOP4-01 · Cell-specific recovery and functional recruitment
+
+**Actor** Strategy Lead · **target_wm_version** next after WM_v8.4_2026-12-19 subject to batch inventory · **Change class** MINOR, evidence boundaries only. Pending independent review. Public RP-082 follow-up. Research only.
+
+### [Cycle 306 · A higher inhibitory peak can hide a shorter response](../protection_activation_recovery/sharing306.md)
+
+A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold. The model uses total neuroplastin loss. The reference physiology is from different healthy tissue.
+
+### [Cycle 307 · Can inhibition recover its timing as well as its peak?](../protection_activation_recovery/window307.md)
+
+Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position. The two modulators have evidence in separate circuits. An interaction with OV350 is unestablished.
+
+### [Cycle 308 · The same transporter can give opposite early and late readouts](../protection_activation_recovery/exchange308.md)
+
+Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion. An idealized transporter and separate rodent preparations provide no rate or benefit estimate for WOREE.
+
+### [Cycle 309 · Which cell pays for stronger inhibition?](../protection_activation_recovery/target309.md)
+
+Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled. Different animal models and simulated ionic effects. No action on pediatric exposure inferred.
+
+### [Cycle 310 · More interneuron spikes can buy little additional control](../protection_activation_recovery/recruit310.md)
+
+Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position. Different models and readouts. Presynaptic timing in the reference data cannot be interpreted as a drug response.
+
+### [Cycle 311 · Check the spike clock before choosing a recruitment intervention](../protection_activation_recovery/precision311.md)
+
+Retain the release alternative and test the pump and receptor functions independently. No exposure or position change. Gene-level ratios, heterogeneous models and incomplete functional coverage. No identified causal effect in WWOX.
+
+### [Cycle 312 · Shared pump support and selective synaptic loss](../protection_activation_recovery/parallel312.md)
+
+Keep terminal supply in contention. Separate release potency and target competence from frequency. One screen, bulk RNA, distant organs and a transport blockade. No WWOX neuronal flux.
+
+### [Cycle 313 · Identifying the denominator before choosing a supply intervention](../protection_activation_recovery/filling313.md)
+
+Prioritize the cortical transcript contrast for validation. Separate replenishment per event from release and tonic gain. Short-read ambiguity, composition, different regions, species and readouts. No neuronal coexposure data.
+
+### [Cycle 314 · What can survive uncertainty in the reference?](../protection_activation_recovery/ambiguity314.md)
+
+Weaken the inference from lower turnover to a need for both glutamine and pyruvate. Keep the existing conditional place. No direct WWOX intervention. Short-read bounds, reference mismatch and selected results in other models.
+
+### [Cycle 315 · A delayed inhibitory effect after excitation](../protection_activation_recovery/delayed315.md)
+
+Keep delayed uptake-dependent inhibition as a competing explanation after excitation. Require a second weak response. Young donor reference, small rodent samples, spatially distinct circuits, no WWOX functional rescue.
+
+### [Cycle 316 · What does stronger inhibition do to the next spike?](../protection_activation_recovery/order316.md)
+
+Separate timing, postsynaptic retention and precursor transfer. Examine delayed extra spikes before increasing inhibitory gain. Distinct circuits, relative expression and chemical potentiation do not establish WWOX causality.
+
+### [Cycle 317 · The same current can conceal a different voltage challenge](../protection_activation_recovery/excursion317.md)
+
+Reduce confidence in an HCN-specific inference from the somatic rebound. Keep the tissue test and separate presynaptic arrival from delayed postsynaptic spikes. Group summaries, unmeasured voltage history and uncertain subtype transfer. Computed crossings are not measurements of firing.
+
+### [Cycle 318 · What if increasing and decreasing a current give the same sign?](../protection_activation_recovery/history318.md)
+
+Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals. Prolonged culture conditions, exploratory subgroup selection and uncertain terminal availability.
+
+### [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](../protection_activation_recovery/lags319.md)
+
+Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately. No matched axonal, calcium, transmitter and target responses in WWOX. Distinct perturbations and preparations.

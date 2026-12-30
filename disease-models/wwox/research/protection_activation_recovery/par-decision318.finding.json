@@ -1,0 +1,34 @@
+{
+  "id": "par-decision318",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history318.md",
+  "line": 17,
+  "topics": [
+    "NB6",
+    "Pyruvate",
+    "Tiagabine",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-rival318",
+    "finding:par-gaps318",
+    "finding:par-regulation318",
+    "finding:par-decision317"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Decision",
+  "finding": "Keep NB6 tissue-restricted, reject return amplitude alone for choosing the direction of HCN modulation and require verified terminal effects before altering GABA reuptake.",
+  "limits": "No joint exposure evidence or juvenile WWOX functional rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "pmid-43105255",
+    "pmid-27455251",
+    "pmid-19240036"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082",
+  "pmid": "43105255"
+}

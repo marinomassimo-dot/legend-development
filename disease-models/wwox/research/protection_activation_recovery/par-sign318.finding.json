@@ -1,0 +1,30 @@
+{
+  "id": "par-sign318",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history318.md",
+  "line": 3,
+  "topics": [
+    "HCN",
+    "NB6",
+    "ZD7288",
+    "Rebound"
+  ],
+  "related": [
+    "finding:par-transfer317",
+    "finding:par-nb289"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Contrary signs",
+  "finding": "NB6 and ZD7288 both reduced the return from an approximately matched voltage excursion. Resting voltage moved in opposite directions.",
+  "limits": "Separate adult mouse CA1 comparisons. Unequal group sizes in the NB6 table.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "pmid-43105255"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082",
+  "pmid": "43105255"
+}

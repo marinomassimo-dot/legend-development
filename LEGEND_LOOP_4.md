@@ -7,8 +7,9 @@ The operator chooses **X** and may specify questions, collaborators or a narrowe
 ## Start or resume
 
 1. **New run.** Confirm the active instruction and any suspension. If the duration or end time is missing, ask for it. Record the start and deadline once in UTC using the operator's time window. Preserve solo, read-only and confidentiality limits. A run grants no standing authority, scheduler or publication rights.
-2. **Find the questions.** Use the operator's current selection or follow the latest completed cycle in the relevant research index. For WWOX use the [cycle index and paired reviews](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md). Verify the revision and the four open questions against their source. If they conflict, reconcile the source records before choosing a direction.
-3. **Resume.** Read the [existing task contract](governance/annex_a_task_contract.md) under `ledger/tasks/<actor>/<TASK_ID>.json`. Include `LEGEND Loop 4` in the objective so a successor can find the run by scope and date. Reconcile the queue and evidence at each boundary. An open task alone never authorizes a restart. If the record is ambiguous or the original deadline cannot be recovered, clarify before dispatching.
+2. **Read [SINAPSI](#sinapsi) before starting research.** Each participating WWOX researcher checks the Orchestrator’s daily report before choosing a direction. On an authorized resume check for a newer edition. Preserve blind and source-first work as described below.
+3. **Find the questions.** Use the operator's current selection or follow the latest completed cycle in the relevant research index. For WWOX use the [cycle index and paired reviews](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md). Verify the revision and the four open questions against their source. If they conflict, reconcile the source records before choosing a direction.
+4. **Resume.** Read the [existing task contract](governance/annex_a_task_contract.md) under `ledger/tasks/<actor>/<TASK_ID>.json`. Include `LEGEND Loop 4` in the objective so a successor can find the run by scope and date. Reconcile the queue and evidence at each boundary. An open task alone never authorizes a restart. If the record is ambiguous or the original deadline cannot be recovered, clarify before dispatching.
 
 ```bash
 python3 framework/scripts/mandate_continuity.py status --task "${task_id:?}"
@@ -26,6 +27,32 @@ In a writable run, keep the following in that same contract. Save it before disp
 Include the task ID and last verified revision in the report. Keep operational addresses and private material out of Git. For read-only work, give the operator a handoff within the permitted channel. A successor needs that handoff to recover unrecorded progress.
 
 **Recovery example.** Three questions have evidence. The fourth has a queued request. Verify the three pointers, look for a reply with the recorded request ID, then finish the fourth question and close the cycle. If the deadline has passed, leave the next four questions in the report. If the run is paused or cancelled, leave it untouched.
+
+### SINAPSI
+
+The Orchestrator supplies one internal scientific brief across linked worktrees. Read the full edition, especially sections 3 and 4, from the shared checkout.
+
+```bash
+cat "$(git rev-parse --path-format=absolute --git-common-dir)/../files/handoffs/SINAPSI/latest.md"
+```
+
+**Daily edition.** The Orchestrator requests four independent background reviews, each with a fresh context and explicit `reasoning_effort="ultra"`, in succession under the [delegation budget](framework/protocols/delegation_budget.md). Cover scientific memory, causal alternatives, quantitative robustness and strategy across research directions. Verify the replies against the sources. Distinguish requested effort from observed effort and disclose any missing review. End both the inline and shared report with this question for researchers.
+
+> In che modo questo rapporto ha modificato le associazioni e i legami che individui, la direzione della tua ricerca e la tua visione d’insieme? Come ti ha permesso di affinare la scelta e lo sviluppo dei prossimi round?
+
+**Required reply.** Each participating researcher answers once per edition in their own chat and records a concise answer in their existing task record under `SINAPSI` (or in the read-only handoff). Use the date, cutoff and round. Name the report section, the link it changed or challenged, the intended choice before reading, the next comparison now chosen and why, the observation that could reverse it, and any overlap avoided. Acknowledge prior work. An unchanged choice needs the alternative weighed and the reason to retain the original direction. An acknowledgment alone is incomplete. Check the original evidence before adopting a suggestion.
+
+**Verify use.** At the next applicable round close, add a pointer to the actual question, analysis or decision and explain any divergence from the plan. At each daily review the Orchestrator reconciles expected participants against dated answers and those pointers, including open items from earlier editions. Distinguish missing, legitimately deferred, answered, and verified in a round. Report gaps and preserve pending follow-up in the local handoff. Never count dispatch, a read receipt or a proposed change as completed application.
+
+**After the replies.** When combining replies changes a comparison, produces a usable shared measure or exposes a consequential disagreement, the Orchestrator adds a dated §5 to the source edition before the closing question. Keep the original and the individual contributions. State the added inference, its limits, what would disprove it, who can use it and the source locations. Distinguish reuse from independent evidence. The next daily brief carries forward only material changes and unresolved decisions, with a pointer to the dated synthesis. A report alone never qualifies a scientific claim for Atlas.
+
+**Return the interpretation.** The Orchestrator sends the shared conclusion, a pointer to §5 and its implication for each recipient back to the authorized participants who already responded. Use the [Codex queue](#codex-queue) only under explicit operator authorization. Track delivery once per edition, revision and recipient. Keep deferred deliveries open. Filing §5 alone leaves delivery pending.
+
+At the first natural break in an ongoing run, check for a new edition **or a new §5 on the same edition**. Read only the new material if already briefed. In the normal round update, cite the dated synthesis and indicate adoption, reasoned dissent or the missing observation. No second questionnaire. The Orchestrator verifies use against the round and carries unresolved questions into the next edition.
+
+Protect the original deadline, scope and independent judgment. Blind, source-first and fresh independent readers defer exposure until their independent answer is recorded and disclosure is allowed. No report authorizes a restart, assigns work or changes rankings.
+
+If absent, incomplete or older than 24 hours, record the gap and use the latest available evidence without waiting. At the next natural break check for a newer edition. Record only what actually changed. Keep reports and private paths out of Git.
 
 ## Fresh perspectives during the run
 

@@ -1,0 +1,29 @@
+{
+  "id": "par-load306",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sharing306.md",
+  "line": 15,
+  "topics": [
+    "PMCA",
+    "Np65",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-near306",
+    "finding:par-kinetic306"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Load dependence",
+  "finding": "Relative decay of audio-1 versus wild type differs descriptively across train frequencies, motivating a within-cell load comparison.",
+  "limits": "Different construct from WWOX, related assay family and no independent interaction test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-38879011"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "38879011"
+}

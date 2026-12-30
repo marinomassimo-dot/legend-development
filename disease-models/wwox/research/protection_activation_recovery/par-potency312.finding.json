@@ -1,0 +1,31 @@
+{
+  "id": "par-potency312",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "parallel312.md",
+  "line": 44,
+  "topics": [
+    "Release",
+    "Inhibition",
+    "GABA-A",
+    "Chloride"
+  ],
+  "related": [
+    "finding:par-probability312",
+    "finding:par-hearing312",
+    "finding:par-gate311"
+  ],
+  "context": "WWOX · cycle 312 · public research",
+  "endpoint": "Resolution",
+  "finding": "Count events and failures separately from direct target conductance and transmitter per verified event.",
+  "limits": "A small response is not enough to localize a transport, receptor or chloride defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.35",
+  "evidence_sets": [
+    "pmid-16914680"
+  ],
+  "show_limits": true,
+  "source_blob": "d680c7921093d78e00113cf6b037858de7fb2b09",
+  "portfolio": "RP-082",
+  "pmid": "16914680"
+}

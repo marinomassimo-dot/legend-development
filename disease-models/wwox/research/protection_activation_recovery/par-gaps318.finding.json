@@ -1,0 +1,29 @@
+{
+  "id": "par-gaps318",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history318.md",
+  "line": 5,
+  "topics": [
+    "HCN",
+    "Threshold",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-sign318",
+    "finding:par-window317"
+  ],
+  "context": "WWOX · cycle 318 · public research",
+  "endpoint": "Two baselines",
+  "finding": "The calculated gap between return peak and ramp threshold widened by 1.8 mV under NB6. The gap from free rest narrowed by 1.5 mV.",
+  "limits": "Differences of group summaries from distinct protocols, not an observed threshold after inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.41",
+  "evidence_sets": [
+    "pmid-43105255"
+  ],
+  "show_limits": true,
+  "source_blob": "92c9247a771adb1bf483b1104979f6e9e06e96e4",
+  "portfolio": "RP-082",
+  "pmid": "43105255"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-missing310",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recruit310.md",
+  "line": 25,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-repeat309",
+    "finding:par-disagree308"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Events and missing times",
+  "finding": "After the shorter gap, 24 of 27 incomplete ninth spikes had one recorded spike but lacked its timestamp. Only three had a zero count.",
+  "limits": "Distinct driver sweeps, not independent animals or native recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-circuit309",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target309.md",
+  "line": 51,
+  "topics": [
+    "GABRD",
+    "Interneurons",
+    "GAD65"
+  ],
+  "related": [
+    "finding:par-screen309",
+    "finding:par-delta308"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Circuit sign",
+  "finding": "Mouse interneuron Gabrd deletion reduced tonic inhibition of interneurons and increased spontaneous inhibition of principal cells.",
+  "limits": "Developmental GAD65-defined population. No implication of the reverse effect in acutely modulated Pvalb cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "pmid-24027099"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082",
+  "pmid": "24027099"
+}

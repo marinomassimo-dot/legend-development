@@ -1,0 +1,31 @@
+{
+  "id": "par-exchange308",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange308.md",
+  "line": 39,
+  "topics": [
+    "KCC2",
+    "Potassium",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-sign308",
+    "finding:par-delta308",
+    "finding:par-disp308",
+    "finding:par-disagree308"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Action",
+  "finding": "The time course of extracellular potassium could change whether increased receptor opening and chloride transport act together.",
+  "limits": "Test matched initial chloride under exchanged waveforms and freely evolving potassium before assigning a transporter defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "pmid-11050128"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082",
+  "pmid": "11050128"
+}

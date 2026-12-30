@@ -1,0 +1,34 @@
+{
+  "id": "par-cross305",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "convergence305.md",
+  "line": 48,
+  "topics": [
+    "P47T",
+    "SLC12A5",
+    "NPTN",
+    "Organoids"
+  ],
+  "related": [
+    "finding:par-joint305",
+    "finding:par-path305",
+    "finding:par-counts304"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Transfer",
+  "finding": "Human organoid totals and regional P47T estimates weaken a universal joint loss of Nptn and Slc12a5 transcription.",
+  "limits": "One organoid background and distinct mouse alleles. Regions reuse samples.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "gse156243",
+    "gse215425",
+    "gse158681",
+    "gse158682",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082"
+}

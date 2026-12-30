@@ -1,0 +1,30 @@
+{
+  "id": "par-ig313",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "filling313.md",
+  "line": 37,
+  "topics": [
+    "NPTN",
+    "Np65",
+    "BSG",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-flip313",
+    "finding:par-hearing312"
+  ],
+  "context": "WWOX · cycle 313 · public research",
+  "endpoint": "Domain comparison",
+  "finding": "Nptn-212 relative to Bsg-205 is 0.558 in cortex versus 1.058 in hippocampus.",
+  "limits": "Differences in RNA assignment or tissue could account for differences in transfer. Protein function unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.36",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "8ce012e4799fb7286b0d1957271072c815f72e40",
+  "portfolio": "RP-082"
+}

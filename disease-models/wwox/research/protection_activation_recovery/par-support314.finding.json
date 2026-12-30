@@ -1,0 +1,29 @@
+{
+  "id": "par-support314",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ambiguity314.md",
+  "line": 7,
+  "topics": [
+    "BSG",
+    "NPTN",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-flip313",
+    "finding:par-ig313"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Window support",
+  "finding": "Only nine of 1187 ideal windows on Bsg-205 distinguish it within Bsg, compared with 471 of 1316 on Nptn-212.",
+  "limits": "The complete within-gene maps have full column rank. These are annotated possibilities, not observed coverage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-net315",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "delayed315.md",
+  "line": 38,
+  "topics": [
+    "Delayed inhibition",
+    "Glutamate",
+    "Energy"
+  ],
+  "related": [
+    "finding:par-after315",
+    "finding:par-local315",
+    "finding:par-joint314"
+  ],
+  "context": "WWOX · cycle 315 · public research",
+  "endpoint": "Trade-off",
+  "finding": "Uptake-dependent local strengthening could outlast excitation and compete with useful weak-input responses after activity.",
+  "limits": "Weak responses must be measured after clearance at matched energy. Glial uptake may have circuit-specific effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.38",
+  "evidence_sets": [
+    "pmid-19338018",
+    "pmid-38154957"
+  ],
+  "show_limits": true,
+  "source_blob": "e4130f8a09dd909cece44e171fd2d0cb4a5621b8",
+  "portfolio": "RP-082",
+  "pmid": "19338018"
+}

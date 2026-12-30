@@ -1,0 +1,29 @@
+{
+  "id": "par-matched314",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ambiguity314.md",
+  "line": 35,
+  "topics": [
+    "GAD65",
+    "Inhibition",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-reserve305",
+    "finding:par-fusion313"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Matched first output",
+  "finding": "GAD65-null train charge was 358 versus 493 pC after matching the first response in visual cortex.",
+  "limits": "Fig. 2A and text conflict on stimulation frequency. A simple calculation cannot reproduce the printed P value.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "pmid-12097476"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082",
+  "pmid": "12097476"
+}

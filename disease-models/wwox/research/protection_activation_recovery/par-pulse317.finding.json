@@ -1,0 +1,29 @@
+{
+  "id": "par-pulse317",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "excursion317.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "Cortex",
+    "Rebound"
+  ],
+  "related": [
+    "finding:par-schcn",
+    "finding:par-decision316"
+  ],
+  "context": "WWOX · cycle 317 · public research",
+  "endpoint": "Measured baseline",
+  "finding": "Almost equal mean pyramidal input resistances in heterozygous and knockout groups accompany rebound amplitudes of 1.24 and 1.86 mV.",
+  "limits": "Group summaries after a fixed current. No synaptic firing measurement. Cells nested within animals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.40",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "b29de844d26f36a575d4debd54916e260804f2e9",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

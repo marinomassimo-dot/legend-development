@@ -1,0 +1,30 @@
+{
+  "id": "par-sign308",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange308.md",
+  "line": 13,
+  "topics": [
+    "ATP1A2",
+    "KCC2",
+    "Potassium",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-physical308",
+    "finding:par-partners307"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Change of sign",
+  "finding": "Imposing a transient potassium load allowed greater reversible transport to increase early chloride yet lower the residual later in a dimensionless model.",
+  "limits": "No feedback, physiological rates or pharmacodynamic calibration. The early increase vanishes with reverse flux clipped.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "pmid-11050128"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082",
+  "pmid": "11050128"
+}

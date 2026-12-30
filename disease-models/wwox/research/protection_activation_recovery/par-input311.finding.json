@@ -1,0 +1,30 @@
+{
+  "id": "par-input311",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "precision311.md",
+  "line": 36,
+  "topics": [
+    "Tonic inhibition",
+    "Shunting",
+    "Plasticity"
+  ],
+  "related": [
+    "finding:par-signal311",
+    "finding:par-slope310"
+  ],
+  "context": "WWOX · cycle 311 · public research",
+  "endpoint": "Input dependence",
+  "finding": "Input pattern and fluctuations can change the functional cost of inhibitory gain.",
+  "limits": "Different plasticity and input paradigms. Compare weak and jittered inputs directly.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.34",
+  "evidence_sets": [
+    "pmid-12741990",
+    "pmid-32327534"
+  ],
+  "show_limits": true,
+  "source_blob": "338093be11f8830183d19181896f6097d6bc9424",
+  "portfolio": "RP-082",
+  "pmid": "12741990"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-subunit308",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange308.md",
+  "line": 19,
+  "topics": [
+    "GABRA2",
+    "GABRA3",
+    "GABRD",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-soma307",
+    "finding:par-receiver305"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Subunit support",
+  "finding": "The prespecified P17 excitatory Gabra2/Gabrg2 contrast was 0.766. Post hoc Gabrd/Gabrg2 was 0.320.",
+  "limits": "One aggregate per arm. Nuclear subunit RNA cannot measure assembled or membrane receptors.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082"
+}

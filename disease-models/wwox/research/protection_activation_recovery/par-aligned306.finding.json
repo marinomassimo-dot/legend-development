@@ -1,0 +1,28 @@
+{
+  "id": "par-aligned306",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sharing306.md",
+  "line": 7,
+  "topics": [
+    "Np65",
+    "GABA-A",
+    "Gabra2"
+  ],
+  "related": [
+    "finding:par-np305"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Alignment",
+  "finding": "Np65-directed knockdown was associated with diffuse alpha2 and mismatches with VIAAT.",
+  "limits": "Endogenous depletion was described as presumptive. No WWOX measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "pmid-22389504"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082",
+  "pmid": "22389504"
+}

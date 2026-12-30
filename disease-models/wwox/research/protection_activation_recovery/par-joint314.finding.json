@@ -1,0 +1,34 @@
+{
+  "id": "par-joint314",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ambiguity314.md",
+  "line": 45,
+  "topics": [
+    "Glutamine",
+    "Pyruvate",
+    "AUT00206",
+    "OV350"
+  ],
+  "related": [
+    "finding:par-modes314",
+    "finding:par-turnover314",
+    "finding:par-rest314",
+    "finding:par-limit314"
+  ],
+  "context": "WWOX · cycle 314 · public research",
+  "endpoint": "Decision",
+  "finding": "A deficit specific to recruited activity could lower metabolic turnover secondarily.",
+  "limits": "Require a deficit in energy at matched delivered work before inferring an added fuel benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.37",
+  "evidence_sets": [
+    "pmid-20664610",
+    "pmid-12097476",
+    "pmid-20492358"
+  ],
+  "show_limits": true,
+  "source_blob": "9b3c2150f0ea297863917089e4383e9db9b1fa31",
+  "portfolio": "RP-082",
+  "pmid": "20664610"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "par-clock305",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 21,
+  "topics": [
+    "Np65",
+    "AUT00206",
+    "KCC2",
+    "GABA-A",
+    "WNK1"
+  ],
+  "related": [
+    "finding:par-feedback305",
+    "finding:par-bay305",
+    "finding:par-ptdir"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Two clocks",
+  "finding": "Low receptor use could mask poor chloride clearance. Renewed firing might expose loading acutely and restore transporter retention later.",
+  "limits": "Check equal displacement and repeat after restoring receptor use. Two persistent lesions remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-29176664",
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082",
+  "pmid": "29176664"
+}

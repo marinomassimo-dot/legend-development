@@ -1,0 +1,29 @@
+{
+  "id": "par-risk310",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "recruit310.md",
+  "line": 31,
+  "topics": [
+    "Thalamus",
+    "GABA-A",
+    "Tonic inhibition"
+  ],
+  "related": [
+    "finding:par-thal310",
+    "finding:par-opposed309"
+  ],
+  "context": "WWOX · cycle 310 · public research",
+  "endpoint": "Thalamic warning",
+  "finding": "Local thalamic receptor activation triggered spike-wave discharges in a rat experiment.",
+  "limits": "Different pharmacology. No causal inference from Wwox RNA or human efficacy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.33",
+  "evidence_sets": [
+    "pmid-19966779"
+  ],
+  "show_limits": true,
+  "source_blob": "b6296523c3c932d516e6079be4d08a526b5bc22b",
+  "portfolio": "RP-082",
+  "pmid": "19966779"
+}

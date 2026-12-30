@@ -1,0 +1,29 @@
+{
+  "id": "par-aone316",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "order316.md",
+  "line": 15,
+  "topics": [
+    "ADORA1",
+    "GABA",
+    "Excitation"
+  ],
+  "related": [
+    "finding:par-opposed316",
+    "finding:par-order316",
+    "finding:par-retention316"
+  ],
+  "context": "WWOX · cycle 316 · public research",
+  "endpoint": "Adenosine alternative",
+  "finding": "A loss of excitation mediated by adenosine could reduce responses despite adequate inhibitory reception. Compare A1 dependence with direct GABA responses.",
+  "limits": "Few Slc6a11 molecules in the targeted interneurons. No neuronal receptor activity inferred from RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.39",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "f17fdd5dd5a9a43c459debde3f1debc8eaada834",
+  "portfolio": "RP-082"
+}

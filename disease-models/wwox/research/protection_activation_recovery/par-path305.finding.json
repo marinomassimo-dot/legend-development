@@ -1,0 +1,29 @@
+{
+  "id": "par-path305",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "convergence305.md",
+  "line": 42,
+  "topics": [
+    "SLC12A5",
+    "KCC2",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-bulk305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Identification",
+  "finding": "The longest Slc12a5 path lacks a unique within-locus 75-base window. The 1115-residue path has none entirely inside the predicted coding sequence.",
+  "limits": "Reference check only. Functional identity and measured read support remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "ensembl-mouse-92",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "a7e39177f86c28c6efc9175483171f4a46ffb985",
+  "portfolio": "RP-082"
+}
