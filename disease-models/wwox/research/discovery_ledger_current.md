@@ -7814,3 +7814,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Prolonged culture conditions, exploratory subgroup selection and uncertain terminal availability.
 - [Cycle 318 · What if increasing and decreasing a current give the same sign?](protection_activation_recovery/history318.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-405 — Can a short response deadline mimic transmitter exhaustion without an actual decline in the number of arrivals?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 319 · RP-082.
+- **Causal statement:** Activity-dependent delay could move successful inhibition outside the useful interval.
+- **Falsifying experiment / counter:** Stable timing through the response window despite a loss of local release or receptor response would contradict a pure delay mechanism.
+- **Transfer limit to WWOX:** No matched axonal, calcium, transmitter and target responses in WWOX. Distinct perturbations and preparations.
+- [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](protection_activation_recovery/lags319.md) · RP-082
+- **Not medical advice.**

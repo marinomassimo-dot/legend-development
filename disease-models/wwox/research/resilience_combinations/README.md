@@ -1944,3 +1944,9 @@ Reduce confidence in an HCN-specific inference from the somatic rebound. Keep th
 [Cycle 318 · What if increasing and decreasing a current give the same sign?](../protection_activation_recovery/history318.md) · [Paired review](2026-12-30.41.json)
 
 Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals.
+
+### Cycle 319 · 2026-12-30 12:43:38 UTC
+
+[Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](../protection_activation_recovery/lags319.md) · [Paired review](2026-12-30.42.json)
+
+Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.

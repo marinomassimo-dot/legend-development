@@ -1,0 +1,37 @@
+{
+  "id": "par-choice319",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lags319.md",
+  "line": 17,
+  "topics": [
+    "NB6",
+    "Pyruvate",
+    "Glutamine",
+    "AUT00206",
+    "OV350"
+  ],
+  "related": [
+    "finding:par-deadline319",
+    "finding:par-success319",
+    "finding:par-supply319",
+    "finding:par-feedback319",
+    "finding:par-decision318"
+  ],
+  "context": "WWOX · cycle 319 · public research",
+  "endpoint": "Decision",
+  "finding": "Determine where a response disappears before combining timing support with metabolic or postsynaptic interventions.",
+  "limits": "No WWOX-specific pharmacological interaction or clinical transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.42",
+  "evidence_sets": [
+    "pmid-32382046",
+    "pmid-39378096",
+    "pmid-32668809",
+    "pmid-18832421"
+  ],
+  "show_limits": true,
+  "source_blob": "200f91d03a0bacdfadad3f13e756354e5cca62cd",
+  "portfolio": "RP-082",
+  "pmid": "32382046"
+}

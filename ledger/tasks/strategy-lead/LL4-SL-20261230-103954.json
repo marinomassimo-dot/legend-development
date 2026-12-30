@@ -473,18 +473,51 @@
       "steps": [
         {
           "step": "Can direct HCN engagement improve the timing of arriving spikes without reducing fidelity at the receiving neuron?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lags319.md"
         },
         {
           "step": "Which functional experiment separates GAT1 effects on GABA lifetime from replenishment under a heavy workload?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lags319.md"
         },
         {
           "step": "Does terminal glutamine supply depend on neuronal SNAT1 in the relevant population when glutamine is abundant?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lags319.md"
         },
         {
           "step": "Which part of the dual deficit would remain after resolving recruitment and which combination would then add value?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lags319.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.42.json"
+        }
+      ],
+      "finished": "2026-12-30T12:43:38Z"
+    },
+    "OBJ_320": {
+      "order": 320,
+      "started": "2026-12-30T12:43:47Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/lags319.md",
+      "steps": [
+        {
+          "step": "What fraction of falling miniature event frequency can be accounted for by lost detectability rather than a lower release rate?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which direct WWOX observations discriminate reduced release, fewer functional contacts and a smaller response per contact?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does presynaptic GAD65, the transporter or postsynaptic receptor availability provide a more reproducible lead in the relevant populations?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which comparison for the Foundation remains useful even if the HCN or precursor explanation is wrong?",
           "status": "TODO"
         },
         {
@@ -584,10 +617,20 @@
       "utc": "2026-12-30T12:24:08Z",
       "evidence": "Independent reader ph317 verified Galeno 2.0 at 472307261 and Explore First 3.5. Familiar with inhibitory physiology. NB6 as tissue probe, compare ZD7288 separately. Both routes reduced pyramidal rebound after imposed current in a different circuit. Demand gating in axon and conductance replay on recipient. No new exposure evidence or ranking access.",
       "last_update": "2026-12-30T12:27:11Z"
+    },
+    {
+      "id": "SL319-FR4",
+      "reader": "Independent strategy reader 4",
+      "brief": "Where should the remaining two hours be invested in WWOX functional recovery and utility of compound comparisons?",
+      "method": "Empty context, neutral packet limited to public observations. No files, previous conclusions, new analysis or rankings.",
+      "state": "returned",
+      "utc": "2026-12-30T12:39:59Z",
+      "evidence": "General familiarity. Favor AUT00206 as first mechanistic comparator only for verified Kv3-sensitive recruitment. Challenge with Np65 perturbations and direct GABA response. Change toward OV350 with maintained release and native chloride deterioration. Require residual defects before pairing.",
+      "last_update": "2026-12-30T12:41:07Z"
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Can direct HCN engagement improve the timing of arriving spikes without reducing fidelity at the receiving neuron? ",
+  "NEXT_ACTION": "What fraction of falling miniature event frequency can be accounted for by lost detectability rather than a lower release rate? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -598,8 +641,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T12:35:12Z",
-  "LAST_VERIFIED_BASE": "77697fbc468e8cd58d32026fee37cf4b94c6989b",
+  "UPDATED_UTC": "2026-12-30T12:43:47Z",
+  "LAST_VERIFIED_BASE": "4c92fa265117cd4b46102314e67dd375211a4e4b",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -624,7 +667,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/history318.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/lags319.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -919,6 +962,30 @@
       "par-states318",
       "par-regulation318",
       "par-decision318"
+    ]
+  },
+  "WAVE_319_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/lags319.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/lags319.md#next-four",
+    "review": "2026-12-30.42",
+    "decision": "Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately. No demonstrated combination exposure. The uptake caveat in juvenile tissue adds uncertainty even if delivery is achieved.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T12:43:38Z",
+    "reviewed_pairs": [
+      "nb6-pyruvate",
+      "ganaxolone-tiagabine",
+      "gln-pyruvate",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-transfer319",
+      "par-precision319",
+      "par-deadline319",
+      "par-success319",
+      "par-feedback319",
+      "par-boundary319",
+      "par-supply319",
+      "par-choice319"
     ]
   }
 }
