@@ -1,0 +1,30 @@
+{
+  "id": "evoked-mixture",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "k5.md",
+  "source_blob": "1fa557f7a65c6f34d46f7c89a30824b2dbba55c2",
+  "line": 25,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC4A10",
+    "SLC4A8",
+    "GAD1"
+  ],
+  "related": [
+    "finding:evoked-substitute",
+    "finding:evoked-exons"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Feasibility of reference mixtures across human organoid annotation classes",
+  "finding": "Two of 21 reference strata allow seven RNA changes with TV at most 0.30 and 1.25 widening. Dropping GAD1 or SLC4A8 each restores 14 of 21.",
+  "limits": "The 5% denominator floor and tolerance matter. Seven of 12 same-state WT control pairs fail without widening. Not a calibrated composition test.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243",
+    "hnoca-2024"
+  ],
+  "show_limits": true
+}

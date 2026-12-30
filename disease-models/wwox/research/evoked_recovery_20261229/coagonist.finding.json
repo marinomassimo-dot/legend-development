@@ -1,0 +1,32 @@
+{
+  "id": "evoked-coagonist",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "k8.md",
+  "source_blob": "15a07d02bdcdb89202b9ddec8dc0886fe80d29df",
+  "line": 31,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC38A2",
+    "glutamine",
+    "GABA"
+  ],
+  "related": [
+    "finding:evoked-vesicle",
+    "finding:evoked-access",
+    "finding:evoked-subfield"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Native inhibition and recruitment at matched input and terminal arrival",
+  "finding": "An apparently restored response during substrate exposure could reflect excitatory NMDA gain via D-serine before effective inhibition returns.",
+  "limits": "Separate preclinical models and compartments. No direct WWOX efficacy or presynaptic exposure.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-32661027",
+    "pmid-19240036",
+    "pmid-42756628"
+  ],
+  "show_limits": true
+}

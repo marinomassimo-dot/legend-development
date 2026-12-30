@@ -1,0 +1,29 @@
+{
+  "id": "evoked-supply",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k7.md",
+  "source_blob": "4150fa5aebd4cb33cf7a249bd42391c10904d1fa",
+  "line": 22,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC38A1",
+    "SLC38A2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:evoked-refill",
+    "finding:evoked-pair"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "13 mice with at least two profiles per matched arm and stratum in the pairing check",
+  "finding": "Opposing average Slc38a1 and Slc38a2 directions in mouse cortical PV profiles do not establish coordinated expression. Preserving marginal fractions and exchanging cellular pairs shifts the apparent excess.",
+  "limits": "Mosaic guide assignment, two controls, small overlap. No measurement of uptake or flux.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,9 @@
+class	region	scale	strata	eligible	studies	lines	median1	median2	medianK	up1	down2	downK	both	all
+NT-GABA	all	raw	11	11	6	9	0.903429	1.021185	1.241564	4	4	2	3	1
+NT-GABA	all	synaptic	11	10	5	8	0.769816	1.382002	1.38607	3	3	2	0	0
+NT-GABA	ventral	raw	11	11	6	9	0.903429	1.021185	1.241564	4	4	2	3	1
+NT-GABA	ventral	synaptic	11	10	5	8	0.769816	1.382002	1.38607	3	3	2	0	0
+NT-VGLUT	all	raw	59	58	11	21	1.010343	0.967928	0.91852	31	34	34	15	10
+NT-VGLUT	all	synaptic	59	57	11	20	0.801023	0.79857	0.692858	7	50	49	6	5
+NT-VGLUT	dorsal	raw	59	58	11	21	1.010343	0.967928	0.91852	31	34	34	15	10
+NT-VGLUT	dorsal	synaptic	59	57	11	20	0.801023	0.79857	0.692858	7	50	49	6	5

@@ -1,0 +1,5 @@
+utc	database	query	status	hits	scanned	keyword_title_identifiers
+2026-12-30T01:07:24+00:00	DANDI	https://api.dandiarchive.org/api/dandisets/?search=WWOX&page_size=100	200	0	0	none
+2026-12-30T01:07:25+00:00	Zenodo	https://zenodo.org/api/records?q=title%3AWWOX&size=25	200	5	5	6532331,13361480,13384401,19100730
+2026-12-30T01:07:26+00:00	DataCite	https://api.datacite.org/dois?query=titles.title%3AWWOX+AND+types.resourceTypeGeneral%3ADataset&page%5Bsize%5D=25&page%5Bnumber%5D=1&fields%5Bdois%5D=titles	503	NA	NA	NA
+2026-12-30T01:07:26+00:00	EuropePMC	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3AWWOX+AND+%28TITLE_ABS%3Ainterneuron%2A+OR+TITLE_ABS%3AGABA%2A+OR+TITLE_ABS%3Aelectrophysiolog%2A+OR+TITLE_ABS%3Apatch-clamp+OR+TITLE_ABS%3Asynaptic%29&format=json&pageSize=250	200	10	10	41442931,35984507,34634460,34359949,33255508,30290271

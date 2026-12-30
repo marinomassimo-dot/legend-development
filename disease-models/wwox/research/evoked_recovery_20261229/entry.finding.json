@@ -1,0 +1,29 @@
+{
+  "id": "evoked-entry",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "k1.md",
+  "source_blob": "03df9d2b9e4e8202a9fb869501e4b69420402841",
+  "line": 15,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "chloride"
+  ],
+  "related": [
+    "finding:evoked-current",
+    "finding:evoked-pair"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Cortical interneuron spike count and somatic peak",
+  "finding": "An unresolved change in spike count does not resolve terminal output. Check axonal arrival at comparable drive before assigning a GABA release deficit.",
+  "limits": "Different models and small nested samples. High pipette chloride precludes inference to native inhibition.",
+  "attribution": "LEGEND Kepler with independent method reader K1-L",
+  "version": "2026-12-29",
+  "evidence_sets": [
+    "pmid-34634460",
+    "aes-2026-1-019"
+  ],
+  "show_limits": true
+}

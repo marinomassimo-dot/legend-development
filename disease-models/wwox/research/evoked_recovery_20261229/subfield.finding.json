@@ -1,0 +1,30 @@
+{
+  "id": "evoked-subfield",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "k8.md",
+  "source_blob": "15a07d02bdcdb89202b9ddec8dc0886fe80d29df",
+  "line": 15,
+  "portfolio": "RP-082",
+  "topics": [
+    "WWOX",
+    "SLC38A2",
+    "CA1"
+  ],
+  "related": [
+    "finding:evoked-identity",
+    "finding:evoked-mosaic",
+    "finding:evoked-access"
+  ],
+  "context": "WWOX loss and recruitment of useful inhibition. Public preclinical research comparisons.",
+  "endpoint": "Hipposeq marker transfer and conditional depth checks in S-KO hippocampus",
+  "finding": "In one P17 pooled comparison, Slc38a2 falls within CA1-like excitatory profiles across 36 related sensitivity settings. Pooled CPM ratios span 0.476–0.705.",
+  "limits": "Exploratory regional enrichment. Single pool per genotype. No direct flux, protein or independent regional replication.",
+  "attribution": "LEGEND Kepler",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse74985-hipposeq"
+  ],
+  "show_limits": true
+}
