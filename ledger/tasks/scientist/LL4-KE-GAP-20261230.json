@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Check trace coverage, baselines, post-train window and added information.",
+  "CURRENT_STATE": "Timed release, adaptive function, uptake discriminator and expected molecular footprint.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -70,6 +70,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
         }
       ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Which mouse pair records are usable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "Is the inter-train baseline valid?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "How long is the gap after the last spike?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "What can the new waveform distinguish?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -82,6 +112,14 @@
     "decision": "Keep late action distinct from late release.",
     "gap": "No directly timed Wwox pair assay.",
     "next": "Check trace coverage, baselines, post-train window and added information.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T23:07:10+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md",
+    "decision": "Retain the original and the local reference.",
+    "gap": "One selected pilot, no transmitter measurement.",
+    "next": "Timed release, adaptive function, uptake discriminator and expected molecular footprint.",
     "release": "Local only"
   }
 }
