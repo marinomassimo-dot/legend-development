@@ -1,0 +1,32 @@
+{
+  "id": "par-donor354",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "donor354.md",
+  "line": 7,
+  "topics": [
+    "Sulforaphane",
+    "GSH",
+    "Astrocyte"
+  ],
+  "related": [
+    "finding:par-single353",
+    "finding:par-partner353"
+  ],
+  "context": "WWOX · cycle 354 · public research",
+  "endpoint": "Donor",
+  "finding": "Transient sulforaphane exposure can sustain astrocyte antioxidant responses.",
+  "limits": "Release from a cell line cannot establish transfer to a neuron.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.77",
+  "evidence_sets": [
+    "pmid-20888844",
+    "pmid-24191238",
+    "pmid-14762128",
+    "pmid-20166144"
+  ],
+  "show_limits": true,
+  "source_blob": "edd1670a68442468e3e3cae078ce720a639037e1",
+  "portfolio": "RP-082",
+  "pmid": "20888844"
+}

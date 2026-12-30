@@ -2142,3 +2142,33 @@ Require training-only selection before assigning value to a firing marker pair.
 [Cycle 351 · Choosing a pair without seeing the test animals](../protection_activation_recovery/nested351.md) · [Paired review](2026-12-30.74.json)
 
 Retain the fixed markers for external checking. The training-only choice is unstable.
+
+### Cycle 352 · 2026-12-30 22:44:04 UTC
+
+[Cycle 352 · What remains in a typical animal?](../protection_activation_recovery/influence352.md) · [Paired review](2026-12-30.75.json)
+
+A small group of mice influences the apparent matrix increment. Retain a separate stress comparison.
+
+### Cycle 353 · 2026-12-30 22:45:03 UTC
+
+[Cycle 353 · Which benefit actually needs two compounds?](../protection_activation_recovery/protection353.md) · [Paired review](2026-12-30.76.json)
+
+Keep sulforaphane alone as an alternative. Require useful recovery beyond both components.
+
+### Cycle 354 · 2026-12-30 22:45:45 UTC
+
+[Cycle 354 · Does the protected cell determine the timing outcome?](../protection_activation_recovery/donor354.md) · [Paired review](2026-12-30.77.json)
+
+Separate the protective donor from the recipient whose timing must recover.
+
+### Cycle 355 · 2026-12-30 22:46:36 UTC
+
+[Cycle 355 · A rapid signal in the wrong compartment](../protection_activation_recovery/sulfur355.md) · [Paired review](2026-12-30.78.json)
+
+Separate vascular responses and neuronal effects before assigning a channel.
+
+### Cycle 356 · 2026-12-30 22:47:09 UTC
+
+[Cycle 356 · One precursor, separable sulfur pools](../protection_activation_recovery/branch356.md) · [Paired review](2026-12-30.79.json)
+
+Separate reactive sulfur turnover from glutathione synthesis and functional recruitment.

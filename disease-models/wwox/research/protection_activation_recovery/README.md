@@ -573,3 +573,13 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 350 · Selection can manufacture a better pair](selection350.md) · Require training-only selection before assigning value to a firing marker pair.
 
 [Cycle 351 · Choosing a pair without seeing the test animals](nested351.md) · Retain the fixed markers for external checking. The training-only choice is unstable.
+
+[Cycle 352 · What remains in a typical animal?](influence352.md) · A small group of mice influences the apparent matrix increment. Retain a separate stress comparison.
+
+[Cycle 353 · Which benefit actually needs two compounds?](protection353.md) · Keep sulforaphane alone as an alternative. Require useful recovery beyond both components.
+
+[Cycle 354 · Does the protected cell determine the timing outcome?](donor354.md) · Separate the protective donor from the recipient whose timing must recover.
+
+[Cycle 355 · A rapid signal in the wrong compartment](sulfur355.md) · Separate vascular responses and neuronal effects before assigning a channel.
+
+[Cycle 356 · One precursor, separable sulfur pools](branch356.md) · Separate reactive sulfur turnover from glutathione synthesis and functional recruitment.

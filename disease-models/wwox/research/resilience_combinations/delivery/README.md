@@ -4,6 +4,36 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 356 · 2026-12-30 22:47:09 UTC
+
+[Paired delivery review](2026-12-30.79.json) · [Evidence and decision](../../protection_activation_recovery/branch356.md)
+
+Paired exposure and recipient delivery unresolved.
+
+### Cycle 355 · 2026-12-30 22:46:36 UTC
+
+[Paired delivery review](2026-12-30.78.json) · [Evidence and decision](../../protection_activation_recovery/sulfur355.md)
+
+No evidence of co-exposure.
+
+### Cycle 354 · 2026-12-30 22:45:45 UTC
+
+[Paired delivery review](2026-12-30.77.json) · [Evidence and decision](../../protection_activation_recovery/donor354.md)
+
+No exposure upgrade from culture.
+
+### Cycle 353 · 2026-12-30 22:45:03 UTC
+
+[Paired delivery review](2026-12-30.76.json) · [Evidence and decision](../../protection_activation_recovery/protection353.md)
+
+No joint exposure margin established.
+
+### Cycle 352 · 2026-12-30 22:44:04 UTC
+
+[Paired delivery review](2026-12-30.75.json) · [Evidence and decision](../../protection_activation_recovery/influence352.md)
+
+No change to the delivery comparison.
+
 ### Cycle 351 · 2026-12-30 22:42:26 UTC
 
 [Paired delivery review](2026-12-30.74.json) · [Evidence and decision](../../protection_activation_recovery/nested351.md)

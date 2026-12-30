@@ -1,0 +1,29 @@
+{
+  "id": "par-alt354",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "donor354.md",
+  "line": 5,
+  "topics": [
+    "KCNS3",
+    "KCNB1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-pore347",
+    "finding:par-availability347"
+  ],
+  "context": "WWOX · cycle 354 · public research",
+  "endpoint": "Alternative current",
+  "finding": "Kcns3 deficiency alters spike regularity and gamma recruitment in mouse prefrontal PV basket cells.",
+  "limits": "Kv2.1 contribution modeled. No direct WWOX deficit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.77",
+  "evidence_sets": [
+    "pmid-33940180"
+  ],
+  "show_limits": true,
+  "source_blob": "edd1670a68442468e3e3cae078ce720a639037e1",
+  "portfolio": "RP-082",
+  "pmid": "33940180"
+}

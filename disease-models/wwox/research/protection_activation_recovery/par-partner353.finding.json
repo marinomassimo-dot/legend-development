@@ -1,0 +1,30 @@
+{
+  "id": "par-partner353",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "protection353.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "GSH"
+  ],
+  "related": [
+    "finding:par-single353",
+    "finding:par-cost353"
+  ],
+  "context": "WWOX · cycle 353 · public research",
+  "endpoint": "Increment",
+  "finding": "The later disease outcome does not isolate a partner contribution. Retain the single-agent alternative.",
+  "limits": "No matched WWOX combination response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.76",
+  "evidence_sets": [
+    "pmid-31145451",
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "source_blob": "c23c88d3ac72861cc82d7bf44fa64e9c6a2c0c2c",
+  "portfolio": "RP-082",
+  "pmid": "31145451"
+}

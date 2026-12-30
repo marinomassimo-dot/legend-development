@@ -1,0 +1,28 @@
+{
+  "id": "par-activity352",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "influence352.md",
+  "line": 11,
+  "topics": [
+    "GSH",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-panel352",
+    "finding:par-increment352"
+  ],
+  "context": "WWOX · cycle 352 · public research",
+  "endpoint": "Function",
+  "finding": "Keep weak-input recruitment and post-load recovery separate from interval prediction.",
+  "limits": "The dataset lacks redox intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.75",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "99846d9ded372ec9e467596e6ac712404bee71c6",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

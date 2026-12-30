@@ -8256,3 +8256,58 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Healthy recordings. No intervention.
 - [Cycle 351 · Choosing a pair without seeing the test animals](protection_activation_recovery/nested351.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-444 — Do a few animals dominate the increment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 352 · RP-082.
+- **Causal statement:** A gain can be real on average while offering little in a typical animal.
+- **Falsifying experiment / counter:** Assess each marker beyond the other, inspect contributions and trim extremes.
+- **Transfer limit to WWOX:** One selected healthy cohort.
+- [Cycle 352 · What remains in a typical animal?](protection_activation_recovery/influence352.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-445 — Does the partner add function beyond protection?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 353 · RP-082.
+- **Causal statement:** A gain in neuronal survival could leave recruitment limited.
+- **Falsifying experiment / counter:** Compare the combination to each component on weak-input responses and unsolicited spikes.
+- **Transfer limit to WWOX:** Acquired models and different exposure windows.
+- [Cycle 353 · Which benefit actually needs two compounds?](protection_activation_recovery/protection353.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-446 — Can a glial benefit leave spike timing unchanged?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 354 · RP-082.
+- **Causal statement:** Protection could persist independently of an intrinsic current response.
+- **Falsifying experiment / counter:** Look for dissociation between donor protection, current and timing in the recipient.
+- **Transfer limit to WWOX:** Non-WWOX studies and grouped prediction only.
+- [Cycle 354 · Does the protected cell determine the timing outcome?](protection_activation_recovery/donor354.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-447 — Could early and late responses have opposite signs?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 355 · RP-082.
+- **Causal statement:** Early activation might be followed by suppression.
+- **Falsifying experiment / counter:** Separate intrinsic and field responses across time, with a specific sulfur readout.
+- **Transfer limit to WWOX:** Different agents, tissues and species.
+- [Cycle 355 · A rapid signal in the wrong compartment](protection_activation_recovery/sulfur355.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-448 — Must both compounds increase one protective sulfur pool?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 356 · RP-082.
+- **Causal statement:** The routes could diverge despite increased glutathione.
+- **Falsifying experiment / counter:** Check whether recipient protection persists without a shared sulfur contribution at comparable uptake and GSH.
+- **Transfer limit to WWOX:** No verified paired WWOX exposure or functional comparison.
+- [Cycle 356 · One precursor, separable sulfur pools](protection_activation_recovery/branch356.md) · RP-082
+- **Not medical advice.**

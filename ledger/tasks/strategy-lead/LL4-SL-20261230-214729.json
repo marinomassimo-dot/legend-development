@@ -37,7 +37,7 @@
     "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
   ],
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_341": {
       "order": 341,
       "started": "2026-12-30T21:51:46Z",
@@ -408,35 +408,173 @@
       "steps": [
         {
           "step": "Does a few-mouse tail drive the fixed pair gain under batch holdout?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/influence352.md"
         },
         {
           "step": "Does Kcnb1 add information to Acan and vice versa for a typical animal?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/influence352.md"
         },
         {
           "step": "Does a redox panel improve prediction beyond both markers?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/influence352.md"
         },
         {
           "step": "Which functional comparison should survive a negative result?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/influence352.md"
         },
         {
           "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.75.json"
         }
-      ]
+      ],
+      "finished": "2026-12-30T22:44:04Z"
+    },
+    "OBJ_353": {
+      "order": 353,
+      "started": "2026-12-30T22:44:04Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/influence352.md",
+      "steps": [
+        {
+          "step": "Can an antioxidant move an ionic current without restoring recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/protection353.md"
+        },
+        {
+          "step": "Does sulforaphane alone preserve function as well as tissue under stress?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/protection353.md"
+        },
+        {
+          "step": "Is there a counterexample to assuming that cysteine supply always protects the circuit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/protection353.md"
+        },
+        {
+          "step": "Which evidence would make adding a second compound worthwhile?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/protection353.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.76.json"
+        }
+      ],
+      "finished": "2026-12-30T22:45:03Z"
+    },
+    "OBJ_354": {
+      "order": 354,
+      "started": "2026-12-30T22:45:03Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/protection353.md",
+      "steps": [
+        {
+          "step": "Does a different potassium current explain timing failure despite normal recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/donor354.md"
+        },
+        {
+          "step": "Which cell type could mediate sulforaphane protection independently of neuronal channel changes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/donor354.md"
+        },
+        {
+          "step": "Can more inhibitory current coexist with poorer timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/donor354.md"
+        },
+        {
+          "step": "Which public observation would defeat a unified antioxidant and channel mechanism?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/donor354.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.77.json"
+        }
+      ],
+      "finished": "2026-12-30T22:45:45Z"
+    },
+    "OBJ_355": {
+      "order": 355,
+      "started": "2026-12-30T22:45:45Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/donor354.md",
+      "steps": [
+        {
+          "step": "Is there direct electrophysiological evidence that sulforaphane acts on a relevant potassium conductance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md"
+        },
+        {
+          "step": "Which alternate acute conductance could mimic a redox-dependent change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md"
+        },
+        {
+          "step": "Can the exposure required for an acute effect be distinguished from delayed antioxidant induction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md"
+        },
+        {
+          "step": "Which test would separate an acute channel effect from antioxidant protection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.78.json"
+        }
+      ],
+      "finished": "2026-12-30T22:46:36Z"
+    },
+    "OBJ_356": {
+      "order": 356,
+      "started": "2026-12-30T22:46:36Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md",
+      "steps": [
+        {
+          "step": "Does NAC supply reactive sulfur independently of glutathione synthesis?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/branch356.md"
+        },
+        {
+          "step": "Does that link have direct neural evidence or just non-neural support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/branch356.md"
+        },
+        {
+          "step": "Is there direct evidence that a common sulfur pathway is necessary for the pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/branch356.md"
+        },
+        {
+          "step": "Which finding would eliminate the need for a common pathway?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/branch356.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.79.json"
+        }
+      ],
+      "finished": "2026-12-30T22:47:09Z"
     }
   },
   "HANDOFFS": [],
-  "RELEASE_STATUS": "Local only.",
-  "NEXT_ACTION": "Does a few-mouse tail drive the fixed pair gain under batch holdout? ",
+  "RELEASE_STATUS": "Local research changes only. Check local landing separately. No remote publication.",
+  "NEXT_ACTION": "Timed research window closed. Four future questions held in branch356.md. No restart.",
   "METHOD": "Independent initial decision followed by Explore First 3.5 Experimental in each cycle. Solo work has no independent reader.",
   "SINAPSI": "30 December 11:04 CET R1, section 5 previously reviewed. Preserve useful target response independently of GABA release. No ATP cost per unit effect inferable from RNA.",
-  "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T22:42:26Z",
-  "LAST_VERIFIED_BASE": "fe40a32a11a5e3ed586154996d66c14276af58bb",
+  "CURRENT_STATE": "COMPLETE",
+  "UPDATED_UTC": "2026-12-30T22:47:51Z",
+  "LAST_VERIFIED_BASE": "a260dff3f9b3078810bfcac1e819dee371f06f62",
   "WAVE_341_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/joint341.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/joint341.md#next-four",
@@ -456,7 +594,7 @@
       "par-increment341"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/nested351.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/branch356.md#next-four",
   "WAVE_342_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/conditional342.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/conditional342.md#next-four",
@@ -632,5 +770,105 @@
       "par-batch351",
       "par-search351"
     ]
+  },
+  "WAVE_352_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/influence352.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/influence352.md#next-four",
+    "review": "2026-12-30.75",
+    "decision": "A small group of mice influences the apparent matrix increment. Retain a separate stress comparison. No change to the delivery comparison.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:44:04Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-influence352",
+      "par-increment352",
+      "par-panel352",
+      "par-activity352"
+    ]
+  },
+  "WAVE_353_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/protection353.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/protection353.md#next-four",
+    "review": "2026-12-30.76",
+    "decision": "Keep sulforaphane alone as an alternative. Require useful recovery beyond both components. No joint exposure margin established.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:45:03Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-recruit353",
+      "par-single353",
+      "par-cost353",
+      "par-partner353"
+    ]
+  },
+  "WAVE_354_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/donor354.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/donor354.md#next-four",
+    "review": "2026-12-30.77",
+    "decision": "Separate the protective donor from the recipient whose timing must recover. No exposure upgrade from culture.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:45:45Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-alt354",
+      "par-donor354",
+      "par-timing354",
+      "par-separate354"
+    ]
+  },
+  "WAVE_355_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/sulfur355.md#next-four",
+    "review": "2026-12-30.78",
+    "decision": "Separate vascular responses and neuronal effects before assigning a channel. No evidence of co-exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:46:36Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-vessel355",
+      "par-current355",
+      "par-field355",
+      "par-phase355"
+    ]
+  },
+  "WAVE_356_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/branch356.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/branch356.md#next-four",
+    "review": "2026-12-30.79",
+    "decision": "Separate reactive sulfur turnover from glutathione synthesis and functional recruitment. Paired exposure and recipient delivery unresolved.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T22:47:09Z",
+    "reviewed_pairs": [
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-route356",
+      "par-opposite356",
+      "par-gsh356",
+      "par-decision356"
+    ]
+  },
+  "FINISHED_UTC": "2026-12-30T22:47:51Z",
+  "SELF_EVALUATION": {
+    "method": "Free assessment followed by Explore First 3.5 Experimental and a solo Galeno 2.0 delivery check. No independent review or external handoff.",
+    "correction": "The marker pair recurred yet a training-only search lost its apparent predictive advantage. Test transfer of marker selection as well as a fixed post hoc pair.",
+    "limitation": "Same Pvalb data reused across endpoints. No new biological replication, no direct WWOX combination exposure or paired functional benefit.",
+    "next": "Separate delivery to the neuron from glial support and reactive sulfur turnover before using a change in GSH to predict firing."
+  },
+  "CLOSURE": {
+    "cycles": 16,
+    "findings": 65,
+    "related_links": 129,
+    "consultations": 0,
+    "editions": 16,
+    "active_research": false
   }
 }

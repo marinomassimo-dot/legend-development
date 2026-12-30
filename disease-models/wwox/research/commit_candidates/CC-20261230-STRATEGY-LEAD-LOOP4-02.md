@@ -45,3 +45,23 @@ Require training-only selection before assigning value to a firing marker pair. 
 ### [Cycle 351 · Choosing a pair without seeing the test animals](../protection_activation_recovery/nested351.md)
 
 Retain the fixed markers for external checking. The training-only choice is unstable. Healthy recordings. No intervention.
+
+### [Cycle 352 · What remains in a typical animal?](../protection_activation_recovery/influence352.md)
+
+A small group of mice influences the apparent matrix increment. Retain a separate stress comparison. One selected healthy cohort.
+
+### [Cycle 353 · Which benefit actually needs two compounds?](../protection_activation_recovery/protection353.md)
+
+Keep sulforaphane alone as an alternative. Require useful recovery beyond both components. Acquired models and different exposure windows.
+
+### [Cycle 354 · Does the protected cell determine the timing outcome?](../protection_activation_recovery/donor354.md)
+
+Separate the protective donor from the recipient whose timing must recover. Non-WWOX studies and grouped prediction only.
+
+### [Cycle 355 · A rapid signal in the wrong compartment](../protection_activation_recovery/sulfur355.md)
+
+Separate vascular responses and neuronal effects before assigning a channel. Different agents, tissues and species.
+
+### [Cycle 356 · One precursor, separable sulfur pools](../protection_activation_recovery/branch356.md)
+
+Separate reactive sulfur turnover from glutathione synthesis and functional recruitment. No verified paired WWOX exposure or functional comparison.
