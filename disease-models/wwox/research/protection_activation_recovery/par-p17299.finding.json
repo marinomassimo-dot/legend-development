@@ -1,0 +1,28 @@
+{
+  "id": "par-p17299",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sensor299.md",
+  "line": 21,
+  "topics": [
+    "Wwox",
+    "Syt7",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-new299"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "Deletion transfer",
+  "finding": "Cortical Syt7 coding TPM is lower relative to a vesicle reference in P17 deletion. The hippocampal ratio to Pvalb is above one.",
+  "limits": "No intrinsic effect identified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082"
+}

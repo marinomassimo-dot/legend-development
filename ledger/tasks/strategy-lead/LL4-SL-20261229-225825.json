@@ -861,6 +861,39 @@
         }
       ],
       "finished": "2026-12-30T06:01:52Z"
+    },
+    "OBJ_299": {
+      "order": 299,
+      "started": "2026-12-30T06:06:51Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/cortex298.md",
+      "steps": [
+        {
+          "step": "Does cortical Syt2 remain low across the complete P47T counts and appropriate cell and release references, including the seven labels shared between regions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sensor299.md"
+        },
+        {
+          "step": "Which loss of excitatory recruitment or cell composition could account for a sensor signature without a sensor defect in inhibitory terminals?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sensor299.md"
+        },
+        {
+          "step": "Can loss of rapid release preserve cumulative output by shifting it later, and how should a proposed intervention be tested for useful timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sensor299.md"
+        },
+        {
+          "step": "Which intervention could restore rapid inhibition without increasing untimed release, and what counterexample would stop a premature combination?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sensor299.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.22.json"
+        }
+      ],
+      "finished": "2026-12-30T06:20:28Z"
     }
   },
   "HANDOFFS": [
@@ -1153,13 +1186,33 @@
       "utc": "2026-12-30T05:43:27Z",
       "evidence": "Reported thematic familiarity. Test individual overlap of early and late gains before attributing sustained recovery to a connection. Ordinary depression is sufficient as an alternative. No blind adjudication.",
       "last_update": "2026-12-30T05:44:13Z"
+    },
+    {
+      "id": "LL4-PH06",
+      "reader": "Independent specialist delegate 06",
+      "brief": "Conditional value of intervention after a possible redistribution from fast to late synaptic release.",
+      "method": "Explore First 3.5 and Galeno 2.0, public packet and abstracts, no prior ranking.",
+      "state": "answered",
+      "utc": "2026-12-30T06:05:36Z",
+      "evidence": "Explore First 3.5 and Galeno 2.0 specialist delegate, prior WWOX familiarity. Questions competition between delayed and immediate transmission. Points to a controlled probe interaction and the risk of losing beneficial inhibition.",
+      "last_update": "2026-12-30T06:09:43Z"
+    },
+    {
+      "id": "LL4-299-GA",
+      "reader": "Galeno",
+      "brief": "Personal delivery classification of the calcium-buffer experiment with roscovitine after the new timing evidence.",
+      "method": "Galeno 2.0 persistent consultation with public sources only.",
+      "state": "answered",
+      "utc": "2026-12-30T06:12:48Z",
+      "evidence": "Galeno concurs on H as an ex vivo control only. Insist on absolute inhibition, avoid credit for relative gain from loss of excitation. Shared PMID 34622493 counted once.",
+      "last_update": "2026-12-30T06:20:28Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does cortical Syt2 remain low across the complete P47T counts and appropriate cell and release references, including the seven labels shared between regions? ",
+  "NEXT_ACTION": "Does the postnatal Syt7 contrast appear in cells supplying excitation to inhibitory neurons or elsewhere, after matching by cell class, animal and depth? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:01:52Z",
-  "LAST_VERIFIED_BASE": "f690c6f458287a63ef1468059b05cf22f6f96903",
+  "UPDATED_UTC": "2026-12-30T06:20:28Z",
+  "LAST_VERIFIED_BASE": "3508ae3777edc83eca6ae1c0ff43f151d6586575",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1185,7 +1238,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/cortex298.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/sensor299.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1776,6 +1829,30 @@
       "par-shift298",
       "par-terminal298",
       "par-test298"
+    ]
+  },
+  "WAVE_299_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/sensor299.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/sensor299.md#next-four",
+    "review": "2026-12-30.22",
+    "decision": "Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold. No delivery promotion or active-rank movement.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:20:28Z",
+    "reviewed_pairs": [
+      "roscovitine-egta-am",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-time299",
+      "par-slow299",
+      "par-help299",
+      "par-tags299",
+      "par-rel299",
+      "par-new299",
+      "par-p17299",
+      "par-cell299",
+      "par-ca299",
+      "par-hold299"
     ]
   }
 }

@@ -1822,3 +1822,9 @@ Separate the first returning event, subsequent mean and every individual respons
 [Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](../protection_activation_recovery/cortex298.md) · [Paired review](2026-12-30.21.json)
 
 Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity.
+
+### Cycle 299 · 2026-12-30 06:20:28 UTC
+
+[Cycle 299 · Two release sensors and a reversal of priority](../protection_activation_recovery/sensor299.md) · [Paired review](2026-12-30.22.json)
+
+Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold.

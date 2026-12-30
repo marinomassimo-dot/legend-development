@@ -7558,3 +7558,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Adult P47T and P17 neuronal deletion are separate models and technical repeat blocks are dependent.
 - [Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](protection_activation_recovery/cortex298.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-383 — Does the first-run Syt2 tag signal support a sensor deficit in inhibitory terminals?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 299 · RP-082.
+- **Causal statement:** A separate, calcium-sensitive step in vesicle replenishment could change transmission despite adequate metabolic pools.
+- **Falsifying experiment / counter:** Revisit full counts, cell context and functional evidence, and test the opposite effect of removing asynchronous release.
+- **Transfer limit to WWOX:** Secondary search with multiple comparisons. Reference synapses and bulk RNA cannot localize the affected synapse.
+- [Cycle 299 · Two release sensors and a reversal of priority](protection_activation_recovery/sensor299.md) · RP-082
+- **Not medical advice.**
