@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-junctions",
+  "source": "v9.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP6V0B",
+    "ATP6V0A1",
+    "GABA",
+    "VGAT"
+  ],
+  "related": [
+    "finding:vesicle-v0b",
+    "finding:vesicle-history"
+  ],
+  "context": "Single human stem cell background, two control and four KO organoid libraries in GSE156243.",
+  "endpoint": "Exact junction support relative to vesicle, catalytic and synaptic RNA markers",
+  "finding": "Seven covered ATP6V0B junctions decreased. The gene ratio is 0.770 per read, 0.791 against a vesicle panel but 1.057 against SYN1/SNAP25/SYT1. One control lacks both GAD2 and VGAT junction reads.",
+  "limits": "Technical check of the same libraries. Cell composition and reference choice unresolved. No selective pump or transport defect established.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "f225953c1fb70d26d141f30d9091d542432d2f3e",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

@@ -1,0 +1,3 @@
+# Last sensitivity before consolidation
+
+The exploratory GSE158684 ratio of SLC6A1 to SLC32A1 is lower in the hippocampal inhibitory selection. The cause could be higher VGAT RNA on a background of nearly conserved GAT1. A route-specific uptake explanation should also show deficient SLC6A1 relative to vesicle material in the independent postnatal guide mosaic. Check hippocampal GABA profiles, cortical GABA profiles and cortical PV profiles with the V4 method, the two guide controls and litter omissions. Preserve any contradiction and do not claim comparability of ages or targeting. Gene selection after inspection. No terminal target assignment.

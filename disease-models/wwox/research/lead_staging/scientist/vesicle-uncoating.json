@@ -1,0 +1,14 @@
+{
+ "kind": "MECH",
+ "title": "Delayed coat removal could limit vesicle acidification after membrane entry in WWOX loss",
+ "tag": "IPOTESI",
+ "status": "open",
+ "source": "Kepler LL4-KE-VES-20261230. Transfer from PMID 29652249 Fig. 4 and 29953872 Fig. 6. Wwox RNA comparisons in vesicle_recovery_20261230/v3.md.",
+ "causal_statement": "A membrane can return to the inhibitory terminal while its coat still restricts proton pump function. This could couple delayed reuse to low GABA per fusion. DL-MECH-196 asks the opposite question of impaired filling reducing the cycling pool.",
+ "falsifier": "Deprioritize if coat clearance follows normal timing after matching membrane entry and prior work, or if uncoated vesicles still show the same gradient defect at equal energy availability.",
+ "transfer_limit": "No direct paired measurement in WWOX-null terminals. No consistent combined loss of endophilins in the selected RNA panels. The relative contribution of coated intermediates can vary.",
+ "links": [
+  "[Mechanistic contrast](vesicle_recovery_20261230/v3.md)",
+  "[Pump and membrane counterexample](vesicle_recovery_20261230/v12.md)"
+ ]
+}

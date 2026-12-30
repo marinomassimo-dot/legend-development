@@ -1,0 +1,34 @@
+{
+  "id": "vesicle-fuel",
+  "source": "v8.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "MPC1",
+    "lactate",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-history",
+    "finding:vesicle-transmitter"
+  ],
+  "context": "External hippocampal CA1 inhibitory and separate excitatory preparations with fuel manipulations.",
+  "endpoint": "First IPSC under low-affinity competition and late transmission",
+  "finding": "Replacing glucose with lactate increased blocker sensitivity at the first response. A deficit already present at onset could precede train-driven depletion. Compare cleft GABA per fusion at fixed glucose and then history-dependent demand.",
+  "limits": "Low-affinity competition also depends on release geometry and receptor kinetics. No demonstrated WWOX effect, drug response or selectivity.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-32653807",
+    "pmid-29430661",
+    "pmid-38758651",
+    "pmid-39546604",
+    "pmid-24430741"
+  ],
+  "source_blob": "7807ac87a32a1ae5c365f77a93275d2a36397255",
+  "line": 3,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}
