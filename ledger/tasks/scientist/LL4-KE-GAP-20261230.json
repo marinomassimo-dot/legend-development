@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Timed release, adaptive function, uptake discriminator and expected molecular footprint.",
+  "CURRENT_STATE": "Test identity, Syn2, maturity and averaging.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -100,6 +100,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
         }
       ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Can late release leave less for the next input?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "Which timing effect protects function?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "Can prolonged exposure be traced to clearance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "What molecular signature would separate the two accounts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -120,6 +150,14 @@
     "decision": "Retain the original and the local reference.",
     "gap": "One selected pilot, no transmitter measurement.",
     "next": "Timed release, adaptive function, uptake discriminator and expected molecular footprint.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T23:09:13+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md",
+    "decision": "A mixed disturbance can be hidden by averaging.",
+    "gap": "No proof of shared lesion or conservation.",
+    "next": "Test identity, Syn2, maturity and averaging.",
     "release": "Local only"
   }
 }
