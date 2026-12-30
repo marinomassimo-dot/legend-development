@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Useful recovery needs spike timing and absence of delayed harm. Identify the minimum existing observations that could distinguish this from compensating for a deficit created by the first compound.",
+  "CURRENT_STATE": "Single-compartment recovery at the published time constants seems slow for the short train. Check measured times, matched load, sensitivity and alternatives.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -45,9 +45,9 @@
       "detail": "Independent method delegate n2delivery. Galeno 2.0 and Explore First 3.5 Experimental, pre-existing KCC2 context, no blind vote. Flagged AUT041206 formulation effects and precursor CETSA. Verify each, integrate in compound comparison."
     },
     "N6-F": {
-      "utc": "2026-12-30T16:35:39+00:00",
-      "status": "dispatched",
-      "detail": "Empty-context neutral packet, one fresh planning assessment, medium requested, no tools, no further delegation, due by 16:43 UTC. Suggest next use of the remaining window."
+      "utc": "2026-12-30T16:36:27+00:00",
+      "status": "received",
+      "detail": "n6fresh, short neutral packet. Disclosed earlier knowledge of unverified native chloride impairment and no verdict on this comparison. Not blind. Retain the proposed early versus late target response per successful spike and challenge selection induced by recruitment. Methods only."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -207,18 +207,48 @@
       "steps": [
         {
           "step": "Which functional margin is required?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
         },
         {
           "step": "Do aggregate outcomes identify the joint response?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
         },
         {
           "step": "Does conditioning on input generate a misleading benefit?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
         },
         {
           "step": "Which measurement could most alter the causal interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "How large is the difference on a ten-pulse train?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What does the recovery trajectory itself support?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can equal peak establish equal effective challenge?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can a single slow time constant account for the fast contrast?",
           "status": "TODO"
         },
         {
@@ -269,6 +299,14 @@
     "decision": "Do not transfer tissue beta subunit ratios to all target cells. Separate inputs and deployment of receptors.",
     "gap": "Composition, nuclear measurement and weak Wwox RNA response to guide all limit transfer.",
     "next": "Obtain a fresh prioritization and test causal comparison limits.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T16:41:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n6.md",
+    "decision": "A matched estimator supports prevention of late harm. Do not equate this with net benefit. Require same-command joint response.",
+    "gap": "Acute seizure conditional on persistence, non-drug interventions and distinct animals by delay.",
+    "next": "Compare within-train depression and longer recovery constants from the same source, separate preparations.",
     "release": "Local only"
   }
 }
