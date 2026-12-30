@@ -261,8 +261,8 @@ def sweep(path, pin):
                     CASE WHEN next_check<=due+1800 THEN 7200 ELSE 86400 END WHERE due=?""", checks)
         try:
             if checks:
-                queue(thread, "Internal LEGEND request · EVOLVI · PLAN, esegui ora Evolvi richiesto da "
-                      "Massimo. Dal checkout LEGEND esegui python3 framework/scripts/harness_feedback.py "
+                queue(thread, "Internal LEGEND request · EVOLVI · PLAN, esegui ora Evolvi. "
+                      "Dal checkout LEGEND esegui python3 framework/scripts/harness_feedback.py "
                       "--pending e segui framework/protocols/loop4_feedback.md#evolvi per le finestre "
                       "scadute. Verifica anche le autodiagnosi mancanti, le risposte degli Scientist "
                       "e le azioni aperte. Nessuna riattivazione scientifica.", resume=True)
