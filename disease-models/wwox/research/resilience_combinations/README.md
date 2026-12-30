@@ -1750,3 +1750,9 @@ Ppargc1a perturbation accompanies an unusually low Wwox RNA signal. A mouse cort
 [Cycle 286 · An open promoter and a narrow window for an energy signal](../protection_activation_recovery/coupling286.md) · [Paired review](2026-12-30.09.json)
 
 An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment.
+
+### Cycle 287 · 2026-12-30 01:42:26 UTC
+
+[Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](../protection_activation_recovery/mobility287.md) · [Paired review](2026-12-30.10.json)
+
+Presynaptic immobilization and renewal can help in different settings. Pvalb transcripts diverge. One fitted latency cannot measure release jitter.

@@ -7426,3 +7426,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No evidence of co-treatment efficacy or presynaptic engagement in WWOX loss.
 - [Cycle 286 · An open promoter and a narrow window for an energy signal](protection_activation_recovery/coupling286.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-371 — Does improving mitochondrial docking sustain inhibition or trap stressed organelles?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 287 · RP-082.
+- **Causal statement:** Local docking helps healthy terminals whereas release could assist renewal after injury.
+- **Falsifying experiment / counter:** Contrast survival, energy and facilitation, then check whether the timing measure is free to vary.
+- **Transfer limit to WWOX:** No targeting of a WOREE terminal or verified intervention.
+- [Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](protection_activation_recovery/mobility287.md) · RP-082
+- **Not medical advice.**

@@ -431,3 +431,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 285 · Can the maturation program itself influence Wwox?](promoter285.md) · Ppargc1a perturbation accompanies an unusually low Wwox RNA signal. A mouse cortical promoter interval overlaps both factors. Independent conditional RNA depends on sample depth.
 
 [Cycle 286 · An open promoter and a narrow window for an energy signal](coupling286.md) · An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment.
+
+[Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](mobility287.md) · Presynaptic immobilization and renewal can help in different settings. Pvalb transcripts diverge. One fitted latency cannot measure release jitter.

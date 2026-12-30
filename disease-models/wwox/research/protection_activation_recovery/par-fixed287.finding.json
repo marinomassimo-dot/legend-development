@@ -1,0 +1,27 @@
+{
+  "id": "par-fixed287",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mobility287.md",
+  "line": 25,
+  "topics": [
+    "Latency",
+    "Inhibition",
+    "Reproducibility"
+  ],
+  "related": [
+    "finding:par-pair286"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Fixed latency",
+  "finding": "Zero of 1900 mouse pairs with finite deconvolved delays show within-pair variation by design.",
+  "limits": "No measurement of release precision.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "allen-synphys-r2.1"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082"
+}

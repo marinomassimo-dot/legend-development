@@ -1,0 +1,28 @@
+{
+  "id": "par-bin287",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "mobility287.md",
+  "line": 21,
+  "topics": [
+    "SYT2",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-mix286",
+    "finding:par-sst287"
+  ],
+  "context": "WWOX · cycle 287 · public research",
+  "endpoint": "Unassigned Syt2",
+  "finding": "Weakly marked nuclei drive the unresolved excess, with pronounced depth sensitivity.",
+  "limits": "Two pooled libraries. Flags are exploratory.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.10",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "dbc55a4689b0efea149f56d404a89b08369145fc",
+  "portfolio": "RP-082"
+}

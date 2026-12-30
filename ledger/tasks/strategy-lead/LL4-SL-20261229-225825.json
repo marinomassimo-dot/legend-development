@@ -465,6 +465,39 @@
         }
       ],
       "finished": "2026-12-30T01:34:14Z"
+    },
+    "OBJ_287": {
+      "order": 287,
+      "started": "2026-12-30T01:35:51Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/coupling286.md",
+      "steps": [
+        {
+          "step": "Does Wwox loss alter the AMPK–PAK–myosin VI–syntaphilin machinery of presynaptic mitochondrial recruitment, especially in Pvalb cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/mobility287.md"
+        },
+        {
+          "step": "When might retaining mitochondria interfere with renewal, with benefit instead from releasing damaged organelles?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/mobility287.md"
+        },
+        {
+          "step": "Which unassigned cells account for the Syt2 excess, and does it survive a check for inhibitory lineage and depth?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/mobility287.md"
+        },
+        {
+          "step": "Which functional comparison can separate a shift in inhibitory timing from additional total inhibition after a metabolic intervention?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/mobility287.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.10.json"
+        }
+      ],
+      "finished": "2026-12-30T01:42:26Z"
     }
   },
   "HANDOFFS": [
@@ -640,10 +673,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does Wwox loss alter the AMPK–PAK–myosin VI–syntaphilin machinery of presynaptic mitochondrial recruitment, especially in Pvalb cells? ",
+  "NEXT_ACTION": "Does the Snph versus Myo6 separation in Pvalb cells, and the apparent Trak1 signal in Sst cells, survive guide quality, permutation comparators and plausible cell-state shifts? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T01:34:14Z",
-  "LAST_VERIFIED_BASE": "03747ae9090e08306882ebde783e8548f3db8f58",
+  "UPDATED_UTC": "2026-12-30T01:42:26Z",
+  "LAST_VERIFIED_BASE": "c06fd877c5c64609ebe7ebe721452ee7d68fd48c",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -669,7 +702,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/coupling286.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/mobility287.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -952,6 +985,30 @@
       "par-anch286",
       "par-pc286",
       "par-pair286"
+    ]
+  },
+  "WAVE_287_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/mobility287.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/mobility287.md#next-four",
+    "review": "2026-12-30.10",
+    "decision": "Presynaptic immobilization and renewal can help in different settings. Pvalb transcripts diverge. One fitted latency cannot measure release jitter. No new compound exposure. No promotion from activity suppression.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T01:42:26Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "aut00206-pyruvate"
+    ],
+    "graph": [
+      "par-inj287",
+      "par-renew287",
+      "par-fac287",
+      "par-pv287",
+      "par-sst287",
+      "par-region287",
+      "par-bin287",
+      "par-fixed287",
+      "par-lag287",
+      "par-test287"
     ]
   }
 }
