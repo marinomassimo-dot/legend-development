@@ -1,0 +1,27 @@
+{
+  "id": "timing-flag",
+  "source": "n13.md",
+  "classification": "DATA",
+  "topics": [
+    "WWOX",
+    "P47T"
+  ],
+  "related": [
+    "finding:timing-collision",
+    "finding:timing-reversal"
+  ],
+  "context": "Mouse GSE215425 tissue labels WT/WT_F4. First mates, two acquisitions per region.",
+  "endpoint": "Mixed expressed codons under one repeated designation",
+  "finding": "Both sequence words at residue 47 are present at Q20 across the 31-base site in all eight runs. Keep inclusion and exclusion analyses together.",
+  "limits": "RNA alone cannot resolve animal provenance, DNA genotype or cause. No relabelling. Regional libraries cannot be treated as independent mice.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "618bd26037d26d577379bcebdff61d2eb4c90f8a",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

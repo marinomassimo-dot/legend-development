@@ -1,0 +1,30 @@
+{
+  "id": "timing-pumps",
+  "source": "n4.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "ATP6V0A1",
+    "PMCA"
+  ],
+  "related": [
+    "finding:receiver-tail",
+    "finding:vesicle-a1"
+  ],
+  "context": "Postnatal hippocampal bulk transcript allocation across Wwox deletions.",
+  "endpoint": "Parallel shift of PMCA2 carrier and V-ATPase a1 insert",
+  "finding": "Nestin hippocampus shows a 25.81-point decrease in the a1 insert share and a 0.72-point increase for the PMCA2 carrier. This challenges an obligatory parallel decrease in the Syn comparison.",
+  "limits": "Two control and two deletion libraries, annotation dependent. Different functions, no localization, protein or pumping measured. Related postnatal samples.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "6b1f0e2a243d3834508a0f48304c2a906f95c42b",
+  "line": 16,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

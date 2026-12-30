@@ -1,0 +1,27 @@
+{
+  "id": "timing-bridge",
+  "source": "n5.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP6V0A1",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:timing-pumps"
+  ],
+  "context": "Ideal 101-base reference read starts, local splice joins.",
+  "endpoint": "Dependence of boundary measurements",
+  "finding": "Of 79 ideal starts detecting a1 inclusion at entry, 58 also detect its exit. Gabrg2 has 58 of 82. The two boundaries share information.",
+  "limits": "Assumes reference sequence and exact matching. No probability of real fragment start or complete translated molecule inferred.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "76e070e53c33c795f4ad4acb692b4c0d934eba3a",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

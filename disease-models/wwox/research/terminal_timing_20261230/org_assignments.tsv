@@ -1,0 +1,13 @@
+subset	path	reference	change	upper	absolute	all
+total	enter	skip_plus	0.06981352	3	8	15
+total	enter	upstream	0.0023712263	7	13	15
+total	direct_exit	skip_plus	0.1262987	2	2	15
+total	direct_exit	upstream	0.034251814	3	6	15
+total	inner	skip_plus	0.011904762	10	15	15
+total	inner	upstream	-0.011904762	14	15	15
+q20	enter	skip_plus	0.1875	3	6	15
+q20	enter	upstream	0.032430213	5	9	15
+q20	direct_exit	skip_plus	0.21279762	2	2	15
+q20	direct_exit	upstream	0.054242557	4	8	15
+q20	inner	skip_plus	0.083333333	10	15	15
+q20	inner	upstream	0.0086206897	10	15	15

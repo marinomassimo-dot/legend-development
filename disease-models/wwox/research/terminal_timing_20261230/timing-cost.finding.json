@@ -1,0 +1,32 @@
+{
+  "id": "timing-cost",
+  "source": "pharmacology.md",
+  "classification": "HYPOTHESIS",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "AUT00206",
+    "OV350",
+    "KCC2"
+  ],
+  "related": [
+    "finding:timing-offset",
+    "finding:timing-depth",
+    "finding:receiver-partner"
+  ],
+  "context": "Timing after improved recruitment. AUT00206 and conditional consideration of OV350.",
+  "endpoint": "Residual deficit after reliable arrivals",
+  "finding": "A gain in reliable inhibitory arrivals could coexist with impaired useful recruitment after the train. Require improved timed suppression and next response, then establish a residual chloride defect before prioritizing a partner.",
+  "limits": "Hypothesis only. Different modulators and models. No direct benefit of the pair or native chloride premise established in WWOX.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-34539351"
+  ],
+  "source_blob": "df705a8f3daf0135be51c48464dca8d5faceabe3",
+  "line": 11,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

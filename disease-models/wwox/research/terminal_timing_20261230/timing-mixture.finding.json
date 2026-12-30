@@ -1,0 +1,30 @@
+{
+  "id": "timing-mixture",
+  "source": "n11.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABRG2",
+    "SNAP25",
+    "P47T"
+  ],
+  "related": [
+    "finding:timing-age",
+    "finding:timing-reversal"
+  ],
+  "context": "Adult P47T RNA versus normal two-class P56 reference. Exploratory mixing bound.",
+  "endpoint": "Common odds multiplier with fixed assay bias",
+  "finding": "Fixed class contrasts would require at least 5.84 and 3.96 times the relative inhibitory contribution for Gabrg2 and Snap25 entry. A marker proxy gives 1.55.",
+  "limits": "The assigned Gabrg2 class contrast reverses by reference label. Subtypes and changes per cell remain open. No estimate of actual cell proportions.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425",
+    "pmid-38594596"
+  ],
+  "source_blob": "8ebeaf76ed440bcdac865082d5c37f3a26437c4c",
+  "line": 30,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}
