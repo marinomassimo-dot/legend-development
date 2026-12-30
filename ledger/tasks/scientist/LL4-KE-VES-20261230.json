@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "A L-glutamine response can arise in several cell classes. No pharmacological restoration verified. Prioritize a primary contrast between phasic response, substrate availability and recovery.",
+  "CURRENT_STATE": "No known pharmacological resolution. Before closure, try to disprove a necessary terminal defect using the measured controls and check whether an indirect candidate earns a change in status.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -454,18 +454,48 @@
       "steps": [
         {
           "step": "Is inhibitory substrate dependence selective for prior activity?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
         },
         {
           "step": "Which excitatory counterexample applies when inhibition is intact?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
         },
         {
           "step": "Do current absolute endpoints identify the latent cost of recovery?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
         },
         {
           "step": "Which compound or discriminating condition survives these objections in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Can a competing uptake route explain the perisomatic evidence?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which support for retrieval survives absolute-output normalization?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which measurements distinguish surface pumping from loading and expenditure?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does any candidate meet the WWOX target, compartment, work and risk criteria?",
           "status": "TODO"
         },
         {
@@ -590,6 +620,14 @@
     "decision": "Keep the boundary observation, withhold whole isoform and terminal inferences. Use the absolute train denominator.",
     "gap": "One cell background. Fusion vs filling unresolved at equal work.",
     "next": "Probe whether a genuine restoration can be distinguished from increased excitation or lower output.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-30T13:48:49+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v14.md",
+    "decision": "Preserve an anatomical restriction and a risk of altered circuit propagation when testing the substrate explanation.",
+    "gap": "No calorimetric or phasic WWOX rescue. Exposure, terminal transport and actual work remain open.",
+    "next": "Check the compartment and drug decision against remaining limitations, reconcile route, coverage and publication.",
     "release": "Local only"
   }
 }

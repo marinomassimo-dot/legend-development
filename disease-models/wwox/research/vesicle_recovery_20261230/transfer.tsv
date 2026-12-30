@@ -1,0 +1,23 @@
+source	metric	value	definition
+16914680 Fig7	control_product	1.6263	post/pre occurrence times potency from separate means
+16914680 Fig7	control_observed	1.69	post/pre mean response including failures
+16914680 Fig7	control_difference	0.0637	rounding, averaging or dependence unresolved
+16914680 Fig7	MeAIB_product	0.715	post/pre occurrence times potency from separate means
+16914680 Fig7	MeAIB_observed	0.64	post/pre mean response including failures
+16914680 Fig7	MeAIB_difference	-0.075	rounding, averaging or dependence unresolved
+31900092 Figs1-2	plasma	1.119382	ratio of plasma concentrations
+31900092 Figs1-2	convulsive	2.084	early mean daily convulsive frequency ratio
+31900092 Figs1-2	absolute	2.71	early difference in mean convulsive seizures per day
+31900092 Figs1-2	marginal_se	1.811077	assuming independent arms with reported SEM
+31900092 Figs1-2	standardized	1.496347	difference in marginal SE units, not Fisher LSD
+31900092 Figs1-2	ratio_treated	0.694667	ratio of mean convulsive to mean total daily rates
+31900092 Figs1-2	ratio_control	0.492126	ratio of mean convulsive to mean total daily rates
+counterfactual	delivery_fusion	1.0	hypothetical cost per fusion
+counterfactual	delivery_GABA	1.25	hypothetical cost per GABA
+counterfactual	delivery_effect	1.25	hypothetical cost per effect
+counterfactual	receiver_fusion	1.0	hypothetical cost per fusion
+counterfactual	receiver_GABA	1.0	hypothetical cost per GABA
+counterfactual	receiver_effect	1.25	hypothetical cost per effect
+counterfactual	compensated_fusion	0.9	hypothetical cost per fusion
+counterfactual	compensated_GABA	1.125	hypothetical cost per GABA
+counterfactual	compensated_effect	1.125	hypothetical cost per effect

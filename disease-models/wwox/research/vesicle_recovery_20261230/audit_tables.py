@@ -4,7 +4,7 @@ from pathlib import Path
 src=Path(__file__).resolve().parent
 def verify(d,early,primary):
     cmds=[['read_analysis',d/'ves'],['replay',d/'ves'],['short_compare',d,'hs'],['short_controls','hs'],
-          ['a1_decompose'],['swap'],['underfill']]
+          ['a1_decompose'],['swap'],['underfill'],['transfer']]
     inputs=['input_panel.tsv','homology.tsv','a1_inputs.tsv','short_reads.sha256','read.sha256']
     if not early:
         cmds.append(['geometry',d/'ves'])
