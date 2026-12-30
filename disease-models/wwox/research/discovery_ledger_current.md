@@ -7404,3 +7404,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No drug test. A different developmental perturbation cannot be transferred directly.
 - [Cycle 284 · A smaller first inhibitory response can look more sustainable](protection_activation_recovery/signal284.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-369 — Does the maturation program influence Wwox in return?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 285 · RP-082.
+- **Causal statement:** Promoter occupancy and expression under perturbation could implicate a reverse transcriptional dependency.
+- **Falsifying experiment / counter:** Compare guide effects, matched promoter background, exonic RNA in another study and circuit counterexamples.
+- **Transfer limit to WWOX:** P12 whole-cortex occupancy and P21 expression come from the same paper. No pharmacological restoration established.
+- [Cycle 285 · Can the maturation program itself influence Wwox?](protection_activation_recovery/promoter285.md) · RP-082
+- **Not medical advice.**

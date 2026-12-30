@@ -399,6 +399,39 @@
         }
       ],
       "finished": "2026-12-30T01:07:46Z"
+    },
+    "OBJ_285": {
+      "order": 285,
+      "started": "2026-12-30T01:08:59Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/signal284.md",
+      "steps": [
+        {
+          "step": "Is lower Wwox after Ppargc1a perturbation exceptional in the screen, including after accounting for a general expression shift or Pvalb identity loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/promoter285.md"
+        },
+        {
+          "step": "Do published occupancy, expression and temporal data support either direction, including the possibility of a shared activity regulator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/promoter285.md"
+        },
+        {
+          "step": "Can the PGC-1α program distinguish metabolic capacity from release synchrony in direct public Wwox datasets using prespecified gene sets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/promoter285.md"
+        },
+        {
+          "step": "Which pharmacological comparisons could test those two arms separately without assuming that more coactivator or more firing is necessarily beneficial?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/promoter285.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.08.json"
+        }
+      ],
+      "finished": "2026-12-30T01:20:16Z"
     }
   },
   "HANDOFFS": [
@@ -531,13 +564,43 @@
       "utc": "2026-12-30T00:47:14Z",
       "evidence": "Prior constituent familiarity, no disclosed knowledge of hidden judgment. Neither package for confirmation. B warrants exploratory study first. Require an increase in late inhibitory charge per spike beyond the constituents without excitatory cost. Independent packet reader only.",
       "last_update": "2026-12-30T00:47:53Z"
+    },
+    {
+      "id": "LL4-285-GA",
+      "reader": "Galeno",
+      "brief": "Which of ZLN005, fibrates and alternative PGC-1 probes has measured parent or active CNS exposure relevant to interneurons?",
+      "method": "Personal pharmacology and exposure judgement on a new developmental target, public only.",
+      "state": "incomplete",
+      "utc": "2026-12-30T01:09:50Z",
+      "evidence": "Recipient flagged a missing question. No scientific answer. Supply the intended question once under a distinct correction ID.",
+      "last_update": "2026-12-30T01:13:32Z"
+    },
+    {
+      "id": "LL4-285-GA-Q",
+      "reader": "Galeno",
+      "brief": "Correct the incomplete query on species measured in CNS, ZLN005 and alternative PGC-1 probes.",
+      "method": "Same single assignment and scientific question as LL4-285-GA, in response to recipient.",
+      "state": "answered",
+      "utc": "2026-12-30T01:13:32Z",
+      "evidence": "Galeno identified the parent and metabolite distinction and pointed to 34788174. Verified positive and contrary evidence. Require both energy and pathological output endpoints.",
+      "last_update": "2026-12-30T01:18:10Z"
+    },
+    {
+      "id": "LL4-285-FB",
+      "reader": "Independent reader fb285",
+      "brief": "Which causal interpretations can these public readouts distinguish and what observation would change the next comparison?",
+      "method": "Neutral question, source names, lead verdict and chemical priorities withheld. Independent context without tools. Blind Reviewer app turn verification unavailable. Reader signs separately.",
+      "state": "answered",
+      "utc": "2026-12-30T01:15:32Z",
+      "evidence": "Independent fb285, no exact recognition. Clustered starts count once. Determine early nascent Wwox per inhibitory cell before identity can shift. A precise null redirects to maturation or RNA processing.",
+      "last_update": "2026-12-30T01:16:13Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Is lower Wwox after Ppargc1a perturbation exceptional in the screen, including after accounting for a general expression shift or Pvalb identity loss? ",
+  "NEXT_ACTION": "Does the promoter observation survive expression, chromatin accessibility and promoter matching, including alternative Wwox transcription starts? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T01:07:46Z",
-  "LAST_VERIFIED_BASE": "f90f4da6ff762795d5e9f6e0368f11f9e461486e",
+  "UPDATED_UTC": "2026-12-30T01:20:16Z",
+  "LAST_VERIFIED_BASE": "a772feaa88f10d99babdb7916074f3d60d127675",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -563,7 +626,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/signal284.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/promoter285.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -797,6 +860,32 @@
       "par-glut284",
       "par-clocks284",
       "par-pair284"
+    ]
+  },
+  "WAVE_285_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/promoter285.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/promoter285.md#next-four",
+    "review": "2026-12-30.08",
+    "decision": "Ppargc1a perturbation accompanies an unusually low Wwox RNA signal. A mouse cortical promoter interval overlaps both factors. Independent conditional RNA depends on sample depth. New ZLN005 plus creatine comparator held in both reviews. Total mouse brain and adult plasma cannot establish joint activity.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T01:20:16Z",
+    "reviewed_pairs": [
+      "zln005-creatine",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-rar285",
+      "par-cells285",
+      "par-prom285",
+      "par-bg285",
+      "par-six285",
+      "par-dep285",
+      "par-split285",
+      "par-cross285",
+      "par-risk285",
+      "par-induce285",
+      "par-pk285",
+      "par-pair285"
     ]
   }
 }

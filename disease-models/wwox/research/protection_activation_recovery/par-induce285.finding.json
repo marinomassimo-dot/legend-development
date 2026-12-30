@@ -1,0 +1,31 @@
+{
+  "id": "par-induce285",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "promoter285.md",
+  "line": 33,
+  "topics": [
+    "PGC1A",
+    "Creatine",
+    "AMPK",
+    "ZLN005"
+  ],
+  "related": [
+    "finding:par-risk285",
+    "finding:par-cross285"
+  ],
+  "context": "WWOX · cycle 285 · public research",
+  "endpoint": "Pharmacological comparison",
+  "finding": "Creatine might buffer an initial energy cost or suppress later induction.",
+  "limits": "The energy observation was made in muscle.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.08",
+  "evidence_sets": [
+    "pmid-23250358",
+    "pmid-29159732"
+  ],
+  "show_limits": true,
+  "source_blob": "c23f28a7a941ea0b4aef099b16ce510cd746654a",
+  "portfolio": "RP-082",
+  "pmid": "23250358"
+}

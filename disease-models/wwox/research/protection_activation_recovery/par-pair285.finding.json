@@ -1,0 +1,34 @@
+{
+  "id": "par-pair285",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "promoter285.md",
+  "line": 37,
+  "topics": [
+    "Wwox",
+    "Transcription",
+    "Creatine",
+    "ZLN005"
+  ],
+  "related": [
+    "finding:par-bg285",
+    "finding:par-dep285",
+    "finding:par-risk285",
+    "finding:par-pk285"
+  ],
+  "context": "WWOX · cycle 285 · public research",
+  "endpoint": "Discriminating next result",
+  "finding": "Resolve immediate transcription before assigning the promoter. Require a separate WWOX-independent effect in null cells.",
+  "limits": "Held for laboratory discrimination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.08",
+  "evidence_sets": [
+    "pmid-40669459",
+    "pmid-34788174",
+    "pmid-23250358"
+  ],
+  "show_limits": true,
+  "source_blob": "c23f28a7a941ea0b4aef099b16ce510cd746654a",
+  "portfolio": "RP-082",
+  "pmid": "40669459"
+}
