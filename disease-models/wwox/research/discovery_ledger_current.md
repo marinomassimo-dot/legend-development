@@ -7415,3 +7415,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** P12 whole-cortex occupancy and P21 expression come from the same paper. No pharmacological restoration established.
 - [Cycle 285 · Can the maturation program itself influence Wwox?](protection_activation_recovery/promoter285.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-370 — Could a buffered terminal lose the signal needed to recruit energy?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 286 · RP-082.
+- **Causal statement:** Stable ATP can coexist with compromised recruitment. A dynamic signal might be required.
+- **Falsifying experiment / counter:** Check promoter specificity, nuclear abundance and timing-dependent counterexamples.
+- **Transfer limit to WWOX:** No evidence of co-treatment efficacy or presynaptic engagement in WWOX loss.
+- [Cycle 286 · An open promoter and a narrow window for an energy signal](protection_activation_recovery/coupling286.md) · RP-082
+- **Not medical advice.**

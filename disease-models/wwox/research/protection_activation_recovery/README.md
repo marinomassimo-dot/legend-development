@@ -429,3 +429,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 284 · A smaller first inhibitory response can look more sustainable](signal284.md) · Klf5 is a weakly specific lead. Conditional PGC-1α loss highlights release timing. Ppargc1a perturbation in Pvalb nuclei unexpectedly accompanies lower Wwox RNA.
 
 [Cycle 285 · Can the maturation program itself influence Wwox?](promoter285.md) · Ppargc1a perturbation accompanies an unusually low Wwox RNA signal. A mouse cortical promoter interval overlaps both factors. Independent conditional RNA depends on sample depth.
+
+[Cycle 286 · An open promoter and a narrow window for an energy signal](coupling286.md) · An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment.

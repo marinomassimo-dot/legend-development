@@ -432,6 +432,39 @@
         }
       ],
       "finished": "2026-12-30T01:20:16Z"
+    },
+    "OBJ_286": {
+      "order": 286,
+      "started": "2026-12-30T01:21:15Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/promoter285.md",
+      "steps": [
+        {
+          "step": "Does the promoter observation survive expression, chromatin accessibility and promoter matching, including alternative Wwox transcription starts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/coupling286.md"
+        },
+        {
+          "step": "Can the Ppargc1a to Wwox association be distinguished from gene length, intron capture, depth or a broad shift in transcriptional state?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/coupling286.md"
+        },
+        {
+          "step": "Is the opposite behavior of Syt2 and Cplx1 a product of tissue composition or a disproportionate change in release machinery within neurons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/coupling286.md"
+        },
+        {
+          "step": "Could creatine prevent the early metabolic cost of ZLN005 and also prevent its induction signal? Which control separates the two outcomes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/coupling286.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.09.json"
+        }
+      ],
+      "finished": "2026-12-30T01:34:14Z"
     }
   },
   "HANDOFFS": [
@@ -594,13 +627,23 @@
       "utc": "2026-12-30T01:15:32Z",
       "evidence": "Independent fb285, no exact recognition. Clustered starts count once. Determine early nascent Wwox per inhibitory cell before identity can shift. A precise null redirects to maturation or RNA processing.",
       "last_update": "2026-12-30T01:16:13Z"
+    },
+    {
+      "id": "LL4-PH03",
+      "reader": "Independent reader ph03",
+      "brief": "Which complementary pharmacological ideas can test a dissociation of energy, release timing and escalation in WWOX?",
+      "method": "Fresh pharmacological imagination. No rankings or current decision, public sources only, Explore First 3.5 and Galeno methods.",
+      "state": "answered",
+      "utc": "2026-12-30T01:21:29Z",
+      "evidence": "Independent ph03. Exchange timing at fixed conductance and magnitude at fixed timing. Preserve first response, measure native chloride and recovery. Replay cannot recreate ion flux. No immediate compound preference.",
+      "last_update": "2026-12-30T01:22:16Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the promoter observation survive expression, chromatin accessibility and promoter matching, including alternative Wwox transcription starts? ",
+  "NEXT_ACTION": "Does Wwox loss alter the AMPK–PAK–myosin VI–syntaphilin machinery of presynaptic mitochondrial recruitment, especially in Pvalb cells? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T01:20:16Z",
-  "LAST_VERIFIED_BASE": "a772feaa88f10d99babdb7916074f3d60d127675",
+  "UPDATED_UTC": "2026-12-30T01:34:14Z",
+  "LAST_VERIFIED_BASE": "03747ae9090e08306882ebde783e8548f3db8f58",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -626,7 +669,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/promoter285.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/coupling286.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -886,6 +929,29 @@
       "par-induce285",
       "par-pk285",
       "par-pair285"
+    ]
+  },
+  "WAVE_286_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/coupling286.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/coupling286.md#next-four",
+    "review": "2026-12-30.09",
+    "decision": "An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment. ZLN005 plus creatine remains on hold. No new evidence of target exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T01:34:14Z",
+    "reviewed_pairs": [
+      "zln005-creatine",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-start286",
+      "par-dlx286",
+      "par-ctrl286",
+      "par-len286",
+      "par-mix286",
+      "par-pre286",
+      "par-anch286",
+      "par-pc286",
+      "par-pair286"
     ]
   }
 }

@@ -1744,3 +1744,9 @@ Klf5 is a weakly specific lead. Conditional PGC-1α loss highlights release timi
 [Cycle 285 · Can the maturation program itself influence Wwox?](../protection_activation_recovery/promoter285.md) · [Paired review](2026-12-30.08.json)
 
 Ppargc1a perturbation accompanies an unusually low Wwox RNA signal. A mouse cortical promoter interval overlaps both factors. Independent conditional RNA depends on sample depth.
+
+### Cycle 286 · 2026-12-30 01:34:14 UTC
+
+[Cycle 286 · An open promoter and a narrow window for an energy signal](../protection_activation_recovery/coupling286.md) · [Paired review](2026-12-30.09.json)
+
+An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment.
