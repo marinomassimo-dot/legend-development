@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "First view. The true early response should separate connected from control drivers, but late voltage may follow baseline drift. Use same target and sweep.",
+  "CURRENT_STATE": "Check distinct experiments, voltage history, passive decay and functional meaning.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -291,23 +291,28 @@
       "steps": [
         {
           "step": "Which experiments and controls resolve the chosen window?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
         },
         {
           "step": "Does the expected first response appear?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
         },
         {
           "step": "Is there a distinct residual voltage after 60 ms?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
         },
         {
           "step": "Does a local probe reflect absolute voltage?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
         }
       ]
     }
@@ -378,6 +383,14 @@
     "decision": "The molecular shortcut fails. Return to the time window.",
     "gap": "A brain-wide polyA cluster cannot exclude a developmental end.",
     "next": "Audit 32 draws, early response, residual and probe baseline.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T23:58:26+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md",
+    "decision": "The late amplitude is more sensitive to stability filters than the first response.",
+    "gap": "Not a measurement of transmitter, no matched 4 s comparison.",
+    "next": "Check distinct experiments, voltage history, passive decay and functional meaning.",
     "release": "Local only"
   }
 }
