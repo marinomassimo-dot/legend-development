@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 278 · 2026-12-30 00:13:06 UTC
+
+[Paired delivery review](2026-12-30.json) · [Evidence and decision](../../protection_activation_recovery/fork278.md)
+
+Injected racemate reached brain in mice. Free R-(+) exposure at the relevant terminals with creatine remains unverified. Outside both orders.
+
 ### Cycle 277 · 2026-12-29 23:50:18 UTC
 
 [Paired delivery review](2026-12-29.99.json) · [Evidence and decision](../../protection_activation_recovery/burden277.md)

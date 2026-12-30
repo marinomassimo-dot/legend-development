@@ -168,6 +168,39 @@
         }
       ],
       "finished": "2026-12-29T23:50:18Z"
+    },
+    "OBJ_278": {
+      "order": 278,
+      "started": "2026-12-29T23:51:26Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/burden277.md",
+      "steps": [
+        {
+          "step": "Can RNA improve prediction of membrane recovery in new animals once spike timing, work, cell class and recording quality are known?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/fork278.md"
+        },
+        {
+          "step": "Which GluN2D-dependent signal would expose an undesirable increase in excitation before adding a substrate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/fork278.md"
+        },
+        {
+          "step": "Is the proposed receptor accessible in Wwox inhibitory cells, or does the expression contrast depend on developmental stage, cell selection and region?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/fork278.md"
+        },
+        {
+          "step": "Is there any credible exposure and incremental functional rationale for combining a GluN2C/D modulator with creatine, and what would disqualify the pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/fork278.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.json"
+        }
+      ],
+      "finished": "2026-12-30T00:13:06Z"
     }
   },
   "HANDOFFS": [
@@ -226,15 +259,27 @@
       "reader": "Galeno",
       "brief": "Check feasibility and free brain exposure for any GluN2C/D potentiator considered for residual interneuron drive and complementarity with a metabolic substrate.",
       "method": "Named historical specialist. Reappraise after fresh method suggestion.",
-      "state": "planned",
-      "utc": "2026-12-29T23:40:18Z"
+      "state": "queued",
+      "utc": "2026-12-29T23:40:18Z",
+      "evidence": "Queue 01a2c449-a8f3-79d2-8444-5ee80d605c83. Second request after initial verification with list_threads and read_thread. App refresh stalled. Local task-state check before delivery.",
+      "last_update": "2026-12-30T00:12:40Z"
+    },
+    {
+      "id": "LL4-278-LA",
+      "reader": "Lavoisier",
+      "brief": "What can be inferred for absolute second inhibition from published GluN2D effects? Independent analysis with attention to stimulation and omitted readouts.",
+      "method": "Persistent reader requested for prior paired-pulse experience. No decision or rank supplied.",
+      "state": "queued",
+      "utc": "2026-12-29T23:56:58Z",
+      "evidence": "Queue 01a2c44a-9478-7610-a2b7-a5ca698d373d. Prior verified recipient. At natural pause, no interruption.",
+      "last_update": "2026-12-30T00:12:40Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can RNA improve prediction of membrane recovery in new animals once spike timing, work, cell class and recording quality are known? ",
+  "NEXT_ACTION": "Can human two-month reference organoids attribute GRIN2D RNA to inhibitory neurons at all, given depth, line and tissue heterogeneity? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-29T23:50:18Z",
-  "LAST_VERIFIED_BASE": "4b17d546c0e6c26c70bc42b4f5edb95143b1b1de",
+  "UPDATED_UTC": "2026-12-30T00:13:06Z",
+  "LAST_VERIFIED_BASE": "9541b3db13e7174ebef1f70225a4c9e817b4fd68",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -260,7 +305,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/burden277.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/fork278.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -328,6 +373,31 @@
       "par-release277",
       "par-gof277",
       "par-pair277"
+    ]
+  },
+  "WAVE_278_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/fork278.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/fork278.md#next-four",
+    "review": "2026-12-30",
+    "decision": "New held comparison of (+)-EU1180-453 (experimental research compound) with creatine. Paired GABA measurements excluded failed trials. Joint RNA detection has almost no discriminatory power. Injected racemate reached brain in mice. Free R-(+) exposure at the relevant terminals with creatine remains unverified. Outside both orders.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T00:13:06Z",
+    "reviewed_pairs": [
+      "eu1180453-creatine",
+      "aut00206-creatine"
+    ],
+    "graph": [
+      "par-ipsc278",
+      "par-marg278",
+      "par-cond278",
+      "par-circuit278",
+      "par-form278",
+      "par-joint278",
+      "par-fixed278",
+      "par-bulk278",
+      "par-cv278",
+      "par-alt278",
+      "par-pair278"
     ]
   }
 }

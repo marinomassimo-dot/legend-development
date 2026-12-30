@@ -7327,3 +7327,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** One pair meets the strict Pvalb–IT comparison at +20 pA. No estimate transferable to WWOX.
 - [Cycle 277 · Which neuron is asked to do more work?](protection_activation_recovery/burden277.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-362 — Can a PAM and creatine increase absolute second inhibition without enhancing unwanted excitation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 278 · RP-082.
+- **Causal statement:** Interneuron recruitment and terminal release can have opposing consequences at different points in the same circuit.
+- **Falsifying experiment / counter:** Compare failures, first and second absolute responses, local energy and unintended excitation. Reject selective benefit if weak responses become less distinguishable from background.
+- **Transfer limit to WWOX:** Cross-study comparisons do not give a net effect. The public Wwox guides do not certify biallelic loss.
+- [Cycle 278 · Does greater inhibitory drive leave a useful second response?](protection_activation_recovery/fork278.md) · RP-082
+- **Not medical advice.**

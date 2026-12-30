@@ -1696,3 +1696,9 @@ A larger paired-pulse ratio can conceal weaker absolute second excitation of int
 [Cycle 277 · Which neuron is asked to do more work?](../protection_activation_recovery/burden277.md) · [Paired review](2026-12-29.99.json)
 
 Voltage changes cannot identify a differential recovery defect when work hardly overlaps. Separate extra drive to interneurons from extra release onto pyramidal cells.
+
+### Cycle 278 · 2026-12-30 00:13:06 UTC
+
+[Cycle 278 · Does greater inhibitory drive leave a useful second response?](../protection_activation_recovery/fork278.md) · [Paired review](2026-12-30.json)
+
+New held comparison of (+)-EU1180-453 (experimental research compound) with creatine. Paired GABA measurements excluded failed trials. Joint RNA detection has almost no discriminatory power.

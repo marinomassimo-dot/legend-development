@@ -164,8 +164,8 @@ and a mismatch is `BLOCK_SYSTEM` — reading history you cannot trust is worse t
 
 ```yaml
 fulltext_ledger_path: disease-models/wwox/registries/fulltext_read_receipts.jsonl
-fulltext_ledger_events: 4342
-fulltext_ledger_head: 2fea33012c696eb1392cba46dc9792ce4e982b97f0d5f5bc7d4afffca8b05400
+fulltext_ledger_events: 4345
+fulltext_ledger_head: 1081d12339a84d7524e959cf4a987035a7c2b98b5f48a353c6f07507ddbdfac5
 ```
 
 Maintained automatically — `fulltext_receipts.py record` re-anchors after every append.

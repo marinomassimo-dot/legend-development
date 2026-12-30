@@ -1,0 +1,29 @@
+{
+  "id": "par-cond278",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "fork278.md",
+  "line": 11,
+  "topics": [
+    "GRIN2D",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ipsc278",
+    "finding:par-marg278",
+    "finding:par-cov276"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Decision threshold",
+  "finding": "Under a ratio-of-means illustration the first peak would need to rise 15.9% to maintain the second at 50 ms.",
+  "limits": "Conditional sensitivity. Covariance and omitted trials unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-42501328"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "42501328"
+}

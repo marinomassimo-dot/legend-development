@@ -17,3 +17,7 @@ A larger paired-pulse ratio can conceal weaker absolute second excitation of int
 ### [Cycle 277 · Which neuron is asked to do more work?](../protection_activation_recovery/burden277.md)
 
 Voltage changes cannot identify a differential recovery defect when work hardly overlaps. Separate extra drive to interneurons from extra release onto pyramidal cells. One pair meets the strict Pvalb–IT comparison at +20 pA. No estimate transferable to WWOX.
+
+### [Cycle 278 · Does greater inhibitory drive leave a useful second response?](../protection_activation_recovery/fork278.md)
+
+New held comparison of (+)-EU1180-453 (experimental research compound) with creatine. Paired GABA measurements excluded failed trials. Joint RNA detection has almost no discriminatory power. Cross-study comparisons do not give a net effect. The public Wwox guides do not certify biallelic loss.

@@ -1,0 +1,28 @@
+{
+  "id": "par-fixed278",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "fork278.md",
+  "line": 25,
+  "topics": [
+    "GRIN2D",
+    "PVALB",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-joint278"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "How much could the count vary",
+  "finding": "Given paired margins and matching, only 77 or 78 joint detections are possible.",
+  "limits": "Only one stratum is informative. No evidence of exceptional coupling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}
