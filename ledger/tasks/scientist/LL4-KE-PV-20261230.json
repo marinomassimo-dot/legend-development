@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Test transcript assignment and developmental alternatives.",
+  "CURRENT_STATE": "Compare normal development by two estimators.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -161,6 +161,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n4.md"
         }
       ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Map all plausible local joins.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Estimate read geometry.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Ask which proteins share the read evidence.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Define a cross-study comparator with independent support.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -196,6 +226,14 @@
     "decision": "The Nestin comparison separates the two pump allocations. Inspect the receptor-associated alternative.",
     "gap": "Different models share a project. No compartment or protein identity.",
     "next": "Test transcript assignment and developmental alternatives.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T18:59:40+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md",
+    "decision": "Separate the two joins and avoid counting the same reads twice.",
+    "gap": "Local evidence lacks phase and translation.",
+    "next": "Compare normal development by two estimators.",
     "release": "Local only"
   }
 }
