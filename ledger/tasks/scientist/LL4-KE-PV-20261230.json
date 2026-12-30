@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Compare normal development by two estimators.",
+  "CURRENT_STATE": "Check actual phase on the corrected alignments.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -191,6 +191,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n5.md"
         }
       ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Check matching to direct events.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Compare normal developmental series by lineage.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Estimate the offsets required by two markers.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Find the incompatibility that would alter the next test.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -234,6 +264,14 @@
     "decision": "Separate the two joins and avoid counting the same reads twice.",
     "gap": "Local evidence lacks phase and translation.",
     "next": "Compare normal development by two estimators.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T19:02:28+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md",
+    "decision": "Separate normal developmental direction from fitted age.",
+    "gap": "Estimator choice changes scale and inhibitory cells lack coverage.",
+    "next": "Check actual phase on the corrected alignments.",
     "release": "Local only"
   }
 }
