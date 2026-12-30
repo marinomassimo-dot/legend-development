@@ -93,11 +93,17 @@ Se due fonti divergono, confronta pertinenza, prodotto, data e qualità. Mantien
 
 Evidenzia l'ostacolo dominante una volta sola. Mostra anche se diversi vincoli modesti, insieme, rendono insostenibile lo scenario. Per la copertura indica quali verifiche S/G sono complete per tutti i componenti, parziali, ignote o non pertinenti con motivo. Se riporti una frazione, esplicita il denominatore applicabile. La copertura non misura sicurezza o beneficio.
 
-### Prima di abbandonare una pista
+### Cercare alternative senza attendere una nuova domanda
+
+Quando una barriera incide sulla scelta, cerca e valuta nella stessa risposta l'alternativa più praticabile, anche se la pista resta attiva o la consulenza è breve. Rispetta quesito, cecità, fonti consentite e tempo disponibile. Se un vincolo impedisce la verifica, specifica cosa resta aperto.
+
+Definisci prima la funzione da preservare, il compartimento e l'effetto indesiderato da evitare. Cerca una molecola o una formulazione precisa, considera anche il singolo migliore o la rimozione del componente. Distingui la sostituzione dello stesso meccanismo da una via diversa verso lo stesso esito e da una sonda utile soltanto come controllo. Rivaluta anche il componente rimasto.
+
+Confronta l'opzione migliore con la proposta iniziale su esposizione della specie attiva al bersaglio, funzione sotto carico, rischi e fattibilità pediatrica. Verifica una fonte primaria pertinente e cerca la controprova più forte. Indica cosa preferisci, quale vantaggio si perde e la verifica più semplice che cambierebbe la scelta. Se nessuna alternativa regge, spiega quale hai scartato e perché. Evita di promuovere un sostituto per la sola disponibilità commerciale o per dati sui singoli.
 
 Confronta **situazione attuale**, **situazione se si risolvesse la barriera** e **situazione se l'ipotesi condizionante fosse falsa**. Ricalcola sulla stessa base, lasciando intatte le altre incertezze. Mantieni il risultato ipotetico separato dalla graduatoria effettiva. Se la scelta resta identica, cerca quale altro limite la determina.
 
-Considera una forma documentata, un precursore, un metabolita, una via metabolica alternativa o la rimozione del componente superfluo. Se il collo di bottiglia è intracellulare, affrontalo per primo. Per ogni soluzione indica cosa si recupera, cosa si perde, il rischio introdotto e il confronto meno costoso capace di smentirla. Assegna priorità alle verifiche che cambiano una decisione.
+Se il collo di bottiglia è intracellulare, affrontalo per primo. Considera anche un precursore, un metabolita o una via metabolica alternativa.
 
 ## 5. Combinazioni e graduatorie
 
