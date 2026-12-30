@@ -7613,3 +7613,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Multiple views of ten labels. No estimate of therapeutic response.
 - [Cycle 303 · The animal labels that change the conclusion](protection_activation_recovery/robust303.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-388 — Does an anatomical signal warrant an intervention before verifying late output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 304 · RP-082.
+- **Causal statement:** A delayed response can follow distinct afferent, terminal or receiving-cell failures under similar metabolic conditions.
+- **Falsifying experiment / counter:** Stratify inclusion counts by sex and boundary and intersect three response definitions in the reference connections. Remove each main premise from the pharmacological comparison.
+- **Transfer limit to WWOX:** Mouse tissue and reference physiology remain separate. No therapeutic transfer.
+- [Cycle 304 · Which recovery is worth pursuing?](protection_activation_recovery/last304.md) · RP-082
+- **Not medical advice.**

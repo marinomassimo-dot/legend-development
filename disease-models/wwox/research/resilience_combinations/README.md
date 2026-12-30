@@ -1852,3 +1852,9 @@ Do not infer a cortical receptor switch or a channel rescue target from fraction
 [Cycle 303 · The animal labels that change the conclusion](../protection_activation_recovery/robust303.md) · [Paired review](2026-12-30.26.json)
 
 Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts.
+
+### Cycle 304 · 2026-12-30 06:56:47 UTC
+
+[Cycle 304 · Which recovery is worth pursuing?](../protection_activation_recovery/last304.md) · [Paired review](2026-12-30.27.json)
+
+Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.

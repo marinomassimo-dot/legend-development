@@ -1026,6 +1026,39 @@
         }
       ],
       "finished": "2026-12-30T06:51:54Z"
+    },
+    "OBJ_304": {
+      "order": 304,
+      "started": "2026-12-30T06:54:28Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/robust303.md",
+      "steps": [
+        {
+          "step": "Does cortex show concordant Nptn changes at both inclusion boundaries within each sex and technical block, independently of skipping?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/last304.md"
+        },
+        {
+          "step": "Which measurements distinguish altered Np65 from changes in total neuroplastin or a downstream calcium pump defect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/last304.md"
+        },
+        {
+          "step": "Can the available interval data separate a better first return from genuinely sustained recovery when apparent improvement is tested against the pre-gap response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/last304.md"
+        },
+        {
+          "step": "Which of the new combinations retains a specific functional question when the strongest supporting premise is removed, and what should the Foundation compare next?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/last304.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.27.json"
+        }
+      ],
+      "finished": "2026-12-30T06:56:47Z"
     }
   },
   "HANDOFFS": [
@@ -1351,10 +1384,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does cortex show concordant Nptn changes at both inclusion boundaries within each sex and technical block, independently of skipping? ",
+  "NEXT_ACTION": "Does Np65 at identified pyramidal synapses predict inhibitory receptor surface availability better than total neuroplastin at comparable inhibitory input? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:51:54Z",
-  "LAST_VERIFIED_BASE": "73b13c3aebd0902e4d4b9fc9c4f702f36bd2a984",
+  "UPDATED_UTC": "2026-12-30T06:56:47Z",
+  "LAST_VERIFIED_BASE": "d5b4c3e027816b5a8cd45d14d04981c88f98ac36",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1380,7 +1413,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/robust303.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/last304.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -2088,6 +2121,30 @@
       "par-tail303",
       "par-control303",
       "par-decision303"
+    ]
+  },
+  "WAVE_304_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/last304.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/last304.md#next-four",
+    "review": "2026-12-30.27",
+    "decision": "Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy. Retain the existing delivery order and limitations.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:56:47Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "alcar-ala",
+      "nb6-pyruvate",
+      "cpr1b-creatine",
+      "mim111-creatine"
+    ],
+    "graph": [
+      "par-counts304",
+      "par-reference304",
+      "par-fork304",
+      "par-agreement304",
+      "par-order304",
+      "par-test304",
+      "par-close304"
     ]
   }
 }

@@ -121,3 +121,7 @@ Do not infer a cortical receptor switch or a channel rescue target from fraction
 ### [Cycle 303 · The animal labels that change the conclusion](../protection_activation_recovery/robust303.md)
 
 Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts. Multiple views of ten labels. No estimate of therapeutic response.
+
+### [Cycle 304 · Which recovery is worth pursuing?](../protection_activation_recovery/last304.md)
+
+Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy. Mouse tissue and reference physiology remain separate. No therapeutic transfer.
