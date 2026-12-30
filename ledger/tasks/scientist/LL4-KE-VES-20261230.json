@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "First judgment: disease context and maturation may explain ATP6V0B. Explore First 3.5 considers acquired injury and actual loss separately. Exact reads planned only after all six pass.",
+  "CURRENT_STATE": "Working prediction: an apparent energetic deficit may reflect extra cycling at matched GABA. Explore First 3.5 reverse route checks suppressed work and ATP-independent refractory states.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -209,18 +209,48 @@
       "steps": [
         {
           "step": "P47T and acquired injury comparison.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
         },
         {
           "step": "Check H9 and splice measurement feasibility without interpreting incomplete data.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
         },
         {
           "step": "Can uptake machinery support a substrate comparison?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
         },
         {
           "step": "Check exposures and alternatives for useful inhibitory work.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Which energy expenditures can be bounded per fusion?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "How can equally strong second responses conceal unequal reserve?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which measurements jointly capture ATP and release?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can a compound improve recovery at preserved demand?",
           "status": "TODO"
         },
         {
@@ -258,7 +288,14 @@
   "SINAPSI": {
     "edition": "2026-12-30 11:04 Europe/Rome",
     "revision": "a1cfeb7e8, guidance introduced after task start, reviewed in V4",
-    "impact": "Preserve activation, release and postsynaptic inhibition as separate endpoints. Workload may rise after improved recruitment. Hold initial work and evaluate both early and late return. Prior mouse spontaneous responses, nutrient and recovery contrasts are context only. Avoid recounting the 25-connection recovery result, energetic work and selection of release machinery as independent confirmatory evidence."
+    "impact": "Preserve activation, release and postsynaptic inhibition as separate endpoints. Workload may rise after improved recruitment. Hold initial work and evaluate both early and late return. Prior mouse spontaneous responses, nutrient and recovery contrasts are context only. Avoid recounting the 25-connection recovery result, energetic work and selection of release machinery as independent confirmatory evidence.",
+    "approved": {
+      "report": "SINAPSI-3012-KE, 30 December 2026 11:04 CET, four reviews, dated edition read in V6 after earlier latest report",
+      "before": "Separate arrival, recovery and cargo, compare response 2 and WWOX splice results. Avoid reuse of the 25-connection screen as replication.",
+      "after": "Sections 3.2 and 3.5. Test residual cost per fusion versus cost per released GABA with recruitment fixed, before comparing third-response reserve with and without a first workload. Preserve early, late and failed events. Prioritize energy denominator over another VGAT screen.",
+      "opposition": "Density is not flux. Lower content can suppress cycling. Third-response changes can reflect slow vesicle availability or postsynaptic shifts.",
+      "discriminator": "Equal cumulative successful fusion, cargo, firing and calcium in the matched second train. Consider a primary recovery limit only if energy divergence precedes independent third release loss. Restrict conclusions if no direct joint data."
+    }
   },
   "WAVE_4_RESULT": {
     "utc": "2026-12-30T10:44:56+00:00",
@@ -274,6 +311,14 @@
     "decision": "Filling could restrict recycling secondarily. Glutamine affects return, not sustained response in gliosis. Nonselective substrate may also restore recurrent excitation.",
     "gap": "No active comparator with established preserved work and target exposure.",
     "next": "Evaluate independent contexts, human splice pipeline, substrate transport and practical bridges.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T10:59:05+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v6.md",
+    "decision": "P47T opposes a broad V0B reduction. Human silencing and cellular estimates depend on normalization. Glutamine has limited attribution.",
+    "gap": "Six-run counts not all received. Distinguish exposure and physiology.",
+    "next": "Energy cost per effective output, history and joint measurements.",
     "release": "Local only"
   }
 }
