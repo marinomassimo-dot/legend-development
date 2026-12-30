@@ -66,7 +66,10 @@ def startup(root: Path, actor: str, today: dt.date | None = None) -> dict:
     if actor == "plan":
         try:
             import harness_feedback as hfl
-            result["feedback"] = hfl.summary(hfl.rows(hfl.inbox(root)))
+            path = hfl.inbox(root)
+            result["feedback"] = hfl.summary(hfl.rows(path))
+            if review := hfl.next_review(path):
+                result["evolvi"] = review
         except Exception as exc:  # As with radar, an unavailable inbox never gates startup.
             result["feedback"] = f"HFL unavailable ({type(exc).__name__})"
         try:
@@ -95,6 +98,8 @@ def main(argv: list[str] | None = None) -> int:
         print(result["radar"]["line"])
         if "feedback" in result:
             print(result["feedback"])
+        if "evolvi" in result:
+            print(result["evolvi"])
         if "branch_hygiene" in result:
             print(result["branch_hygiene"])
     return 0

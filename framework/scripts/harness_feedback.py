@@ -214,6 +214,22 @@ def reviews(db, pending_only):
     return db.execute(query + " ORDER BY due").fetchall()
 
 
+def next_review(path):
+    """Show PLAN the earliest open review even if no lead has sent a report yet."""
+    if not path.exists():
+        return ""
+    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE name='evolvi'").fetchone():
+            return ""
+        row = db.execute("""SELECT due, leads, due<=unixepoch() FROM evolvi
+                            WHERE evidence IS NULL ORDER BY due LIMIT 1""").fetchone()
+    if not row:
+        return ""
+    due, leads, ready = row
+    when = datetime.fromtimestamp(due, timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    return f"EVOLVI {'due' if ready else 'scheduled'} {when} · {leads} · roles/plan.md#evolvi"
+
+
 def sweep(path, pin):
     """Single local timer. Request a review of the backlog, never replay a report."""
     thread, current = route_key(path)

@@ -46,6 +46,8 @@ another actor's scientific work.
 
 **Harness Engineering does:**
 
+- own [EVOLVI](#evolvi), the permanent duty to turn Loop 4 feedback into verified
+  improvements shared by all Scientist peers.
 - implement harness changes at T0 and **land them on `main` itself** — from the root checkout
   or from its worktree with `git -C <root>` — with no Mirror precondition, no
   INTEGRATION_CANDIDATE, no HUMAN_APPROVAL and no gate 0–5 (§21e "GATES");
@@ -95,9 +97,15 @@ By standing operator assignment on 2026-12-30, Brunelleschi (`plan`) owns the
 run. Act without a reminder. Prioritize consequential errors and inexpensive recurring
 improvements, share reversible fixes across leads and verify them proportionately.
 Respect licenses, token cost and existing authority. No scientific restart is implied.
-When the operator announces timed runs and asks for **Evolvi**, follow the
-[scheduled review](../framework/protocols/loop4_feedback.md#evolvi), including missing reports,
-publication checks and confirmation by the Scientist peers.
+
+### EVOLVI
+
+“Esegui EVOLVI al termine dei Loop 4” invokes the [complete procedure](../framework/protocols/loop4_feedback.md#evolvi)
+for the announced leads and duration. Schedule the check, recover missing reports,
+prioritize and implement shared remedies, verify them, commit and publish to development
+under §21d. Confirm uptake with every Scientist including Blind Reviewer and report
+the outcome to the operator. On restart, recover open reviews from the shared inbox.
+Keep the duty with `plan` across chat, host and role-holder changes.
 
 ## Weekly cadence
 
