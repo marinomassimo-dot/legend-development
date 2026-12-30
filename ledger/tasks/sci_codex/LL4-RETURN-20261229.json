@@ -597,22 +597,25 @@
       "steps": [
         {
           "step": "Cross-sweep dispersion at the first return",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 1, moment and gap"
         },
         {
           "step": "Background, selection and leverage challenge",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 2, same subset with competing noise models"
         },
         {
           "step": "Contrast later positions and the different prefix set",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 3, patch-seq and later response"
         },
         {
           "step": "Test the alternative of a variable postsynaptic effect and consolidate registers",
-          "status": "TODO",
+          "status": "IN_PROGRESS",
           "owner": "SCI_CODEX"
         },
         {
@@ -624,8 +627,8 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR16. Short-gap deficit survives the somatic timing and missingness stress. Small onset shifts usually do little but a half millisecond can affect a useful response first. Separate weak and strong transfer. No ranking changes.",
-    "first_incomplete_work": "Cross-sweep dispersion at the first return",
+    "last_verified_result": "IR17 inhibition_return/IR17.md section 3, patch-seq and later response",
+    "first_incomplete_work": "Section 4 and review of public decision, rankings, registers and derived views",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
     "last_close": "2026-12-30T06:51:17Z"
   },

@@ -4,11 +4,11 @@ from transfer import read,connect,write,np,sys,defaultdict
 
 def control(path,db):
     x,i,g,complete,direct,stable=read(path)
-    c=connect(db)
+    c=None if db=="--cached-only" else connect(db)
     select=(i[:,7]=='coarse')&(i[:,10]=='250')
     p=i[:,0];rate=i[:,14].astype(int)
     wait=np.full(len(p),np.nan);order=wait.copy()
-    for u in np.flatnonzero(select):
+    for u in (np.flatnonzero(select) if c is not None else []):
         if np.isfinite(x[u,0,3]):
             wait[u]=c.execute('SELECT previous_pulse_dt FROM stim_pulse WHERE id=?',(int(x[u,0,3]),)).fetchone()[0]
         order[u]=c.execute('SELECT julianday(start_time)*86400 FROM recording WHERE id=?',(int(i[u,9]),)).fetchone()[0]
@@ -44,6 +44,7 @@ def control(path,db):
                            ('prior_interval_s',np.tile(wait[:,None],(1,12))),('voltage_mV',g['base']),
                            ('resistance_MOhm',g['rin']),('slope_V_s',g['slope']),('peak_mV',g['peak']),
                            ('latency_ms',g['latency'])]:
+                if c is None and (mode in ('wash','nearest') or y=='prior_interval_s'):continue
                 if mode.startswith('all_') and y!='postsyn_mV':continue
                 cols=[0,8]
                 if mode=='all_initials':cols=[0]
@@ -67,7 +68,7 @@ def control(path,db):
                     leave=(diff.sum()-diff)/(len(diff)-1) if len(diff)>1 else [float('nan')]
                     out.append([lo,hi,mode,y,position,len(diff),pairs,*counts,*map(float,[a[:,0].mean(),a[:,1].mean(),diff.mean(),np.median(diff)]),
                                 int(sum(diff>0)),float(min(leave)),float(max(leave))])
-    write('rate_control','low high filter metric position prefixes pairs n_low n_high observed_low observed_high low_avg high_avg change median positive omit_min omit_max',out)
+    write('rate_control' if c is not None else 'rate_subset','low high filter metric position prefixes pairs n_low n_high observed_low observed_high low_avg high_avg change median positive omit_min omit_max',out)
 
 
 if __name__=='__main__':control(*sys.argv[1:])

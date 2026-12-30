@@ -1,0 +1,85 @@
+id	membership	initial_mechanism	closing_mechanism	edition_change	initial_delivery	closing_delivery	delivery_edition_change	initial_tier	closing_tier	additional_mechanism_shift	additional_delivery_shift	decision
+nam-creatine	shared	6	6	0	1	1	0	A	A	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+ascorbate-tocopherol	shared	6	6	0	1	1	0	A	A	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-sfn	shared	1	1	0	3	3	0	B	B	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+b2-ubiquinol	shared	3	3	0	3	3	0	B	B	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+creatine-coq	shared	6	6	0	3	3	0	B	B	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nac-probenecid	shared	6	6	0	3	3	0	B	B	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-creatine	shared	13	14	1	3	3	0	B	B	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+bhb-creatine	shared	13	14	1	3	3	0	B	B	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nam-pyruvate	shared	1	1	0	9	9	0	C	C	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+creatine-pyruvate	shared	3	3	0	9	9	0	C	C	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-nac	shared	3	3	0	9	9	0	C	C	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nr-creatine	shared	13	14	1	9	9	0	C	C	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+alcar-creatine	shared	13	14	1	9	9	0	C	C	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nam-nac	shared	23	24	1	9	9	0	C	C	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-ascorbate	shared	23	24	1	9	9	0	C	C	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+alcar-ala	added		6			9			C	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+b2-naca	shared	6	6	0	16	17	1	D	D	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+omaveloxolone-aebsf	shared	6	6	0	16	17	1	D	D	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+pyruvate-dca	shared	6	6	0	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nr-pyruvate	shared	13	14	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-sfn	shared	13	14	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+thiamine-pyruvate	shared	13	14	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nam-pyruvate-coq	shared	20	21	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+b2-ubiquinol-creatine	shared	20	21	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+creatine-pyruvate-nac	shared	20	21	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+lactate-pyruvate	shared	23	24	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-ag1	shared	23	24	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nam-my9b	shared	23	24	1	16	17	1	D	D	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+pyruvate-az67	shared	23	24	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-s1qel	shared	23	24	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+creatine-lactate	shared	23	24	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+ag1-gsk2795039	shared	23	24	1	16	17	1	D	D	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+tic-nac	shared	23	24	1	16	17	1	D	D	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+sfn-creatine	shared	23	24	1	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+gln-pyruvate	shared	23	24	1	16	17	1	D	D	0	0	Separate absolute post-train benefit from intra-train performance and concurrent excitation.
+creatine-lactate-pyruvate	shared	35	39	4	16	17	1	D	D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+c7-bhb	shared	35	39	4	16	17	1	D	D	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+cpr1b-creatine	added		24			17			D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+mim111-creatine	added		24			17			D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nb6-pyruvate	added		24			17			D	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+b2-ascorbate	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+b2-coq	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+b2-idebenone	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+b2-vatiquinone	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-ceftriaxone	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+thiamine-biotin	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nadph-nac	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nam-sfn	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nam-pyruvate-sfn	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-nb4746	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+aut00206-pyruvate	shared							H	H	0	0	Compare input recruitment, axonal arrival and transmission at equal drive.
+aut00206-creatine	shared							H	H	0	0	Compare input recruitment, axonal arrival and transmission at equal drive.
+aut00206-pyruvate-creatine	shared							H	H	0	0	Compare input recruitment, axonal arrival and transmission at equal drive.
+perampanel-ubiquinol	shared							H	H	0	0	Compare input recruitment, axonal arrival and transmission at equal drive.
+ov350-creatine	shared							H	H	0	0	Hold. Require native reversal, pH, useful input and superiority to both single changes.
+nac-sfn-creatine	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+selenite-nac	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+selenite-tocopherol	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-sb3ct	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+gln-creatine	shared							H	H	0	0	Separate absolute post-train benefit from intra-train performance and concurrent excitation.
+gln-perampanel	shared							H	H	0	0	Separate absolute post-train benefit from intra-train performance and concurrent excitation.
+creatine-ala	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+nv354-creatine	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+tatbck-creatine	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+ggc-sfn	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-dmf	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+sfn-selenite	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+nac-jnj54175446	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+bbp671-bhb	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+retigabine-bhb	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+b5-pz2891	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+c10-perampanel	shared							H	H	0	0	Compare input recruitment, axonal arrival and transmission at equal drive.
+c8-c10	shared							H	H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.
+ganaxolone-tiagabine	shared							H	H	0	0	Hold. Require native reversal, pH, useful input and superiority to both single changes.
+pyruvate-s3qel2	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-gpt	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pyruvate-ddl920	shared							H	H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+eu1180453-creatine	added								H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+zln005-creatine	added								H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+8015p2-creatine	added								H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pw1028-creatine	added								H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+pw0204-creatine	added								H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+relutrigine-creatine	added								H	0	0	Require energy loss preceding transfer failure, confirmed loading and output at matched work.
+roscovitine-egta-am	added								H	0	0	No matched evidence for an incremental functional or delivery gain in this analysis.

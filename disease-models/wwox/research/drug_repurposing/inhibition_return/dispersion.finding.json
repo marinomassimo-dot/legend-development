@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-dispersion",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "IR17.md",
+  "source_blob": "0d5673f72037902ca298a5f32b27dabf9159f12b",
+  "line": 23,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-window",
+    "finding:inhibition-return-delay",
+    "finding:inhibition-return-history"
+  ],
+  "context": "Mouse cortical inhibitory connections at 250 ms, 28 connections in 17 prefixes with at least four eligible sweeps per gap.",
+  "endpoint": "Change in first response dispersion from distinct sweeps.",
+  "finding": "The contrast changes from +0.002202 to −0.000088 mV⁴ on allowing nonzero background mean. A reliable increase is unresolved.",
+  "limits": "Cross-products emphasize large contacts and require exchangeable sweeps. Voltage variability cannot by itself locate the failure.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse"
+  ],
+  "show_limits": true
+}

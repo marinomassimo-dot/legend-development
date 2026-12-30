@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-covariance",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR17.md",
+  "source_blob": "0d5673f72037902ca298a5f32b27dabf9159f12b",
+  "line": 33,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-dispersion",
+    "finding:inhibition-return-missing",
+    "finding:inhibition-return-contacts"
+  ],
+  "context": "Two excitatory targets per PV source with identical presynaptic pulse IDs, six prefixes and 33 paired sweeps.",
+  "endpoint": "Mean within-pair correlation of first response changes.",
+  "finding": "Mean r +0.062, alternative fit −0.018. Omitting one prefix can change the sign.",
+  "limits": "Limited sensitivity to a common failure. Local failures remain possible. No Wwox comparison.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse"
+  ],
+  "show_limits": true
+}

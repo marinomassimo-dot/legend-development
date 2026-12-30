@@ -1,0 +1,36 @@
+{
+  "id": "inhibition-return-decision",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "f3b09e84e1e8afed17f1e19bbda019ca19a65368",
+  "line": 61,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "Parvalbumin",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-close304",
+    "finding:pump-reserve-decision",
+    "finding:inhibition-return-window",
+    "finding:inhibition-return-delay",
+    "finding:inhibition-return-dispersion",
+    "finding:inhibition-return-signed-charge",
+    "finding:inhibition-return-covariance",
+    "finding:inhibition-return-anchoring",
+    "finding:inhibition-return-added"
+  ],
+  "context": "Wwox research. External paired recordings and conditional decisions after intense firing.",
+  "endpoint": "First versus sustained response to weak and useful drive.",
+  "finding": "Pair natural recruitment and imposed spikes with terminal arrival and direct local GABA response in the same target. Examine absolute output and preserved strong input.",
+  "limits": "No disease-matched recovery train at native ions, no compound qualification and no additional shift in either order.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse",
+    "return-model-20261230"
+  ],
+  "show_limits": true
+}
