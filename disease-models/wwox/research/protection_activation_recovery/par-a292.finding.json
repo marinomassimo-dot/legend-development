@@ -1,0 +1,29 @@
+{
+  "id": "par-a292",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "accessory292.md",
+  "line": 15,
+  "topics": [
+    "Fgf14",
+    "Wwox",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-rev292",
+    "finding:par-fgf291"
+  ],
+  "context": "WWOX · cycle 292 · public research",
+  "endpoint": "First-exon check",
+  "finding": "The small 247-aa fraction has opposite direction in S cortex and hippocampus, unstable to omission in both.",
+  "limits": "Fitted abundances in one public study family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.15",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "044c2ab2fb08733dd9d8b0d8bab19408763290f0",
+  "portfolio": "RP-082"
+}

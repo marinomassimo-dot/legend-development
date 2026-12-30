@@ -1,0 +1,32 @@
+{
+  "id": "par-prior292",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "accessory292.md",
+  "line": 23,
+  "topics": [
+    "Recruitment",
+    "Energy",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ini292",
+    "finding:par-b292",
+    "finding:par-p47292",
+    "finding:par-criterion290"
+  ],
+  "context": "WWOX · cycle 292 · public research",
+  "endpoint": "Decision",
+  "finding": "Distinguish absolute sustained current from the initial peak before assigning a favorable channel effect.",
+  "limits": "No combination tested in these experiments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.15",
+  "evidence_sets": [
+    "pmid-19465131",
+    "pmid-16166153"
+  ],
+  "show_limits": true,
+  "source_blob": "044c2ab2fb08733dd9d8b0d8bab19408763290f0",
+  "portfolio": "RP-082",
+  "pmid": "19465131"
+}

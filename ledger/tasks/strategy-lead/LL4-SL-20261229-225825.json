@@ -630,6 +630,39 @@
         }
       ],
       "finished": "2026-12-30T03:52:19Z"
+    },
+    "OBJ_292": {
+      "order": 292,
+      "started": "2026-12-30T03:53:03Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/driver291.md",
+      "steps": [
+        {
+          "step": "Which isoforms of FGF14 could change the relation between sodium-channel abundance and sustained firing? Is an isoform difference identifiable in WWOX datasets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/accessory292.md"
+        },
+        {
+          "step": "Can direct measurements in inhibitory interneurons distinguish an effect on channel availability from one on transmitter release, and do they support a pharmacological comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/accessory292.md"
+        },
+        {
+          "step": "Is the divergent signal confined to Pvalb and Sst or also present in matched excitatory cells and unperturbed controls? Can the Wwox knockdown itself be confirmed within each group?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/accessory292.md"
+        },
+        {
+          "step": "Which functional finding would lead us to prefer selectively protecting an existing contact over raising its probability of release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/accessory292.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.15.json"
+        }
+      ],
+      "finished": "2026-12-30T04:02:32Z"
     }
   },
   "HANDOFFS": [
@@ -872,13 +905,23 @@
       "utc": "2026-12-30T03:48:39Z",
       "evidence": "Independent ph05 with Explore First 3.5 and Galeno v2.0. Disclosed historical thematic exposure. In PMID 22292611 interpret spontaneous activity during washout. Distinguish exposure, longer maintenance and recovery. No added component justified.",
       "last_update": "2026-12-30T03:50:36Z"
+    },
+    {
+      "id": "LL4-293-GA",
+      "reader": "Galeno",
+      "brief": "What is the best exposure-qualified mechanistic comparison if availability of NaV1.6 limits sustained firing in an inhibitory neuron? Challenge FGF14 modulators vs the existing channel controls.",
+      "method": "Personal delivery expertise and continuity. Public evidence only. No ranking or input from other readers.",
+      "state": "queued",
+      "utc": "2026-12-30T03:59:45Z",
+      "evidence": "Galeno delivery question queued once on the verified chat. Awaiting independent advice.",
+      "last_update": "2026-12-30T04:00:39Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Which isoforms of FGF14 could change the relation between sodium-channel abundance and sustained firing? Is an isoform difference identifiable in WWOX datasets? ",
+  "NEXT_ACTION": "Can the direct P47T read signatures be assigned unambiguously, and what sample size is available for each first-exon choice? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T03:52:19Z",
-  "LAST_VERIFIED_BASE": "2f94f556d2e370941d16c0adba260e3f99f78011",
+  "UPDATED_UTC": "2026-12-30T04:02:32Z",
+  "LAST_VERIFIED_BASE": "09ed952e38c9652af9505f9bc2e529eae2dcf5b2",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -904,7 +947,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/driver291.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/accessory292.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1325,6 +1368,28 @@
       "par-nav291",
       "par-fgf291",
       "par-ves291"
+    ]
+  },
+  "WAVE_292_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/accessory292.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/accessory292.md#next-four",
+    "review": "2026-12-30.15",
+    "decision": "No prioritization change from Fgf14. Scn8a junction checks become more informative than another total transcript estimate. No new co-exposure evidence. Cell expression systems do not establish brain delivery.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T04:02:32Z",
+    "reviewed_pairs": [
+      "nb6-pyruvate"
+    ],
+    "graph": [
+      "par-ini292",
+      "par-rev292",
+      "par-ca292",
+      "par-ip292",
+      "par-a292",
+      "par-b292",
+      "par-label292",
+      "par-p47292",
+      "par-prior292"
     ]
   }
 }

@@ -1780,3 +1780,9 @@ Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the tw
 [Cycle 291 · Which failures belong in the denominator?](../protection_activation_recovery/driver291.md) · [Paired review](2026-12-30.14.json)
 
 Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk transmitter signals are inadequate. No added component for an inferred SV2A deficit.
+
+### Cycle 292 · 2026-12-30 04:02:32 UTC
+
+[Cycle 292 · Is channel availability the same as the ability to fire again?](../protection_activation_recovery/accessory292.md) · [Paired review](2026-12-30.15.json)
+
+No prioritization change from Fgf14. Scn8a junction checks become more informative than another total transcript estimate.

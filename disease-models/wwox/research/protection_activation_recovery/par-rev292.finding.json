@@ -1,0 +1,28 @@
+{
+  "id": "par-rev292",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "accessory292.md",
+  "line": 7,
+  "topics": [
+    "FGF14",
+    "Nav1.6",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ini292"
+  ],
+  "context": "WWOX · cycle 292 · public research",
+  "endpoint": "Neuronal reversal",
+  "finding": "Both forms raise average sodium current density in immature rat hippocampal neurons.",
+  "limits": "Subtype mixture and early developmental interval.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.15",
+  "evidence_sets": [
+    "pmid-16166153"
+  ],
+  "show_limits": true,
+  "source_blob": "044c2ab2fb08733dd9d8b0d8bab19408763290f0",
+  "portfolio": "RP-082",
+  "pmid": "16166153"
+}

@@ -7481,3 +7481,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Small selected populations and guide-only attribution.
 - [Cycle 291 · Which failures belong in the denominator?](protection_activation_recovery/driver291.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-376 — Is loss of later sodium availability implicated by the RNA shift?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 292 · RP-082.
+- **Causal statement:** Auxiliary proteins and exon selection can alter availability independently from the first peak.
+- **Falsifying experiment / counter:** Challenge the splice assignment and drug mechanism against response data, alternatives and actual target exposure.
+- **Transfer limit to WWOX:** Heterologous sodium channels, overlapping tissues and limited sex balance.
+- [Cycle 292 · Is channel availability the same as the ability to fire again?](protection_activation_recovery/accessory292.md) · RP-082
+- **Not medical advice.**

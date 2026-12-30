@@ -441,3 +441,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 290 · What survives when transmission starts to fail?](failure290.md) · Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the two-component comparison for within-train output. Separate missing events from successful timing.
 
 [Cycle 291 · Which failures belong in the denominator?](driver291.md) · Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk transmitter signals are inadequate. No added component for an inferred SV2A deficit.
+
+[Cycle 292 · Is channel availability the same as the ability to fire again?](accessory292.md) · No prioritization change from Fgf14. Scn8a junction checks become more informative than another total transcript estimate.
