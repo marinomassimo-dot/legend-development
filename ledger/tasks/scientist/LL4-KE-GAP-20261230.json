@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "No obligatory sign for total release. Distinguish displaced transmission from diminished output and a recipient-only failure before looking at compounds.",
+  "CURRENT_STATE": "Check trace coverage, baselines, post-train window and added information.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -46,25 +46,42 @@
       "steps": [
         {
           "step": "What direct Wwox evidence resolves the time of inhibitory transmission?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
         },
         {
           "step": "Can loss of synchronization conserve output but fail a timed response?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
         },
         {
           "step": "Can late action persist after normal release?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
         },
         {
           "step": "Which data permit separating these effects per intended input, arrival and functional response?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
         }
       ]
     }
+  },
+  "SINAPSI": {
+    "edition": "2026-12-30 11:04 CET",
+    "answer": "Already answered for this edition in LL4-KE-PV-20261230. Application of section 5 in cycle 1 point 4. Same opportunities needed for output and timing. Cost remains unmeasured."
+  },
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T23:02:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md",
+    "decision": "Keep late action distinct from late release.",
+    "gap": "No directly timed Wwox pair assay.",
+    "next": "Check trace coverage, baselines, post-train window and added information.",
+    "release": "Local only"
   }
 }
