@@ -95,6 +95,9 @@ By standing operator assignment on 2026-12-30, Brunelleschi (`plan`) owns the
 run. Act without a reminder. Prioritize consequential errors and inexpensive recurring
 improvements, share reversible fixes across leads and verify them proportionately.
 Respect licenses, token cost and existing authority. No scientific restart is implied.
+When the operator announces timed runs and asks for **Evolvi**, follow the
+[scheduled review](../framework/protocols/loop4_feedback.md#evolvi), including missing reports,
+publication checks and confirmation by the Scientist peers.
 
 ## Weekly cadence
 

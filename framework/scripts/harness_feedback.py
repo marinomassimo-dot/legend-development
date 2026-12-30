@@ -9,6 +9,7 @@ import re
 import sqlite3
 import subprocess
 from contextlib import closing
+from datetime import datetime, timezone
 from pathlib import Path
 from uuid import UUID
 
@@ -27,6 +28,13 @@ def inbox(root: Path) -> Path:
 
 def key_for(slot):
     return f"HFL20-{slot:02}" if slot <= REVIEW else f"HFL-{slot}"
+
+
+def init_runs(db):
+    db.execute("""CREATE TABLE IF NOT EXISTS runs (
+                slot INTEGER PRIMARY KEY, run TEXT UNIQUE, lead TEXT, notes TEXT,
+                feedback_tokens INTEGER, run_tokens INTEGER, delivery TEXT,
+                registered_utc TEXT DEFAULT CURRENT_TIMESTAMP)""")
 
 
 def schema(db):
@@ -91,10 +99,7 @@ def record(path: Path, args: argparse.Namespace) -> str:
         # Serialize just admission, never wait on Codex inside a transaction.
         with db:
             db.execute("BEGIN IMMEDIATE")
-            db.execute("""CREATE TABLE IF NOT EXISTS runs (
-                slot INTEGER PRIMARY KEY, run TEXT UNIQUE, lead TEXT, notes TEXT,
-                feedback_tokens INTEGER, run_tokens INTEGER, delivery TEXT,
-                registered_utc TEXT DEFAULT CURRENT_TIMESTAMP)""")
+            init_runs(db)
             old = db.execute("SELECT slot, delivery FROM runs WHERE run=?", (args.run,)).fetchone()
             if old:
                 return f"{key_for(old[0])} already counted ({old[1]}), no resend"
@@ -165,6 +170,50 @@ def send(db, slot, thread, path):
     return f"{key} queued, check receipt"
 
 
+def review_time(value):
+    try:
+        return int(datetime.strptime(value, "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc).timestamp())
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError("use UTC YYYY-MM-DDTHH:MMZ") from exc
+
+
+def evolvi(path, args, current):
+    """A missing close cannot trigger a notification of its own."""
+    thread, pin = route_key(path)
+    if thread != current:
+        raise ValueError("only bound PLAN can manage Evolvi")
+    with closing(sqlite3.connect(path)) as db, db:
+        db.execute("BEGIN IMMEDIATE")
+        init_runs(db)
+        db.execute("""CREATE TABLE IF NOT EXISTS evolvi (
+            due INTEGER PRIMARY KEY, leads TEXT, route TEXT, next_check INTEGER,
+            created_utc TEXT DEFAULT CURRENT_TIMESTAMP, evidence TEXT)""")
+        if args.evolvi is not None:
+            leads = " ".join(sorted(set(args.leads)))
+            db.execute("INSERT OR IGNORE INTO evolvi(due,leads,route,next_check) VALUES (?,?,?,?)",
+                       (args.evolvi, leads, pin, args.evolvi))
+            row = db.execute("SELECT leads,route,evidence FROM evolvi WHERE due=?", (args.evolvi,)).fetchone()
+            if row != (leads, pin, None):
+                raise ValueError("review time already in use")
+            print("Evolvi scheduled for", leads)
+        else:
+            result = db.execute("""UPDATE evolvi SET evidence=?, next_check=NULL
+                WHERE due=? AND route=? AND due<=unixepoch() AND evidence IS NULL""",
+                (args.evidence, args.finish_evolvi, pin))
+            if not result.rowcount:
+                raise ValueError("no open review due")
+            print("Evolvi completed")
+
+
+def reviews(db, pending_only):
+    if not db.execute("SELECT 1 FROM sqlite_master WHERE name='evolvi'").fetchone():
+        return []
+    query = "SELECT due, leads, created_utc, evidence FROM evolvi"
+    if pending_only:
+        query += " WHERE due<=unixepoch() AND evidence IS NULL"
+    return db.execute(query + " ORDER BY due").fetchall()
+
+
 def sweep(path, pin):
     """Single local timer. Request a review of the backlog, never replay a report."""
     thread, current = route_key(path)
@@ -180,18 +229,35 @@ def sweep(path, pin):
             due = db.execute("""SELECT slot FROM followup JOIN runs USING(slot)
                 WHERE route=? AND outcome IS NULL AND next_check<=unixepoch()
                   AND delivery!='silent' ORDER BY slot""", (pin,)).fetchall()
-            if not due:
+            checks = []
+            if db.execute("SELECT 1 FROM sqlite_master WHERE name='evolvi'").fetchone():
+                checks = db.execute("SELECT due FROM evolvi WHERE route=? AND next_check<=unixepoch() "
+                                   "AND evidence IS NULL", (pin,)).fetchall()
+            if not due and not checks:
                 print("HFL inbox checked, no reminder due")
                 return
             # One wake for the whole queue. Back off to avoid repeated turns on a blocker.
             db.executemany("""UPDATE followup SET attempts=attempts+1,
                 next_check=unixepoch()+CASE WHEN attempts=0 THEN 7200 ELSE 86400 END
                 WHERE slot=?""", due)
+            if checks:
+                db.executemany("""UPDATE evolvi SET next_check=unixepoch()+
+                    CASE WHEN next_check<=due+1800 THEN 7200 ELSE 86400 END WHERE due=?""", checks)
         try:
-            notify(thread, "HFL recovery", resume=True)
+            if checks:
+                queue(thread, "Internal LEGEND request · EVOLVI · PLAN, esegui ora Evolvi richiesto da "
+                      "Massimo. Dal checkout LEGEND esegui python3 framework/scripts/harness_feedback.py "
+                      "--pending e segui framework/protocols/loop4_feedback.md#evolvi per le finestre "
+                      "scadute. Verifica anche le autodiagnosi mancanti, le risposte degli Scientist "
+                      "e le azioni aperte. Nessuna riattivazione scientifica.", resume=True)
+            else:
+                notify(thread, "HFL recovery", resume=True)
         except (OSError, subprocess.SubprocessError):
             # A local outage must not postpone recovery by a full day.
             with db:
+                if checks:
+                    db.executemany("UPDATE evolvi SET next_check=unixepoch()+1800 "
+                                   "WHERE due=? AND evidence IS NULL", checks)
                 db.executemany("UPDATE followup SET next_check=unixepoch()+1800 "
                                "WHERE slot=? AND outcome IS NULL", due)
             raise
@@ -210,6 +276,9 @@ def main(argv=None, *, root=ROOT):
     mode.add_argument("--list", action="store_true", help="show local feedback")
     mode.add_argument("--pending", action="store_true", help="show only open actions")
     mode.add_argument("--sweep", metavar="PIN", help="local recovery with a pinned PLAN route")
+    mode.add_argument("--evolvi", type=review_time, metavar="UTC", help="PLAN: check expected closes")
+    mode.add_argument("--finish-evolvi", type=review_time, metavar="UTC", help="PLAN: close a due review")
+    parser.add_argument("--leads", choices=LEADS, nargs="+")
     mode.add_argument("--resolve", type=feedback_id, help="PLAN only: record a decision after ACK")
     parser.add_argument("--outcome", choices=("applied", "covered", "declined"))
     parser.add_argument("--evidence", help="short change and check reference, or reason")
@@ -227,12 +296,16 @@ def main(argv=None, *, root=ROOT):
     parser.add_argument("--thread", type=lambda value: value if value == "plan" else UUID(value),
                         help="plan for a local ID notice or a freshly verified PLAN UUID for full notes")
     args = parser.parse_args(argv)
-    if args.resolve:
-        if not (args.outcome and args.evidence and args.evidence.strip()
-                and args.evidence.isprintable() and len(args.evidence) <= 400):
-            parser.error("supply --outcome and --evidence (one line, 1–400 characters)")
-    elif args.outcome is not None or args.evidence is not None:
-        parser.error("--outcome and --evidence require --resolve")
+    if (args.evolvi is not None) != bool(args.leads):
+        parser.error("use --evolvi UTC with --leads")
+    if bool(args.resolve) != bool(args.outcome):
+        parser.error("use --resolve with --outcome")
+    if args.resolve or args.finish_evolvi is not None:
+        if not (args.evidence and args.evidence.strip() and args.evidence.isprintable()
+                and len(args.evidence) <= 400):
+            parser.error("supply --evidence (one line, 1–400 characters)")
+    elif args.evidence is not None:
+        parser.error("--evidence requires --resolve or --finish-evolvi")
     if args.run is not None:
         if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,159}", args.run):
             parser.error("use a stable public run ID")
@@ -255,7 +328,9 @@ def main(argv=None, *, root=ROOT):
         route = path.with_suffix(".plan")
         if args.bind_plan or args.ack or args.resolve:
             current = UUID(os.environ.get("CODEX_THREAD_ID", ""))
-        if args.sweep is not None:
+        if args.evolvi is not None or args.finish_evolvi is not None:
+            evolvi(path, args, UUID(os.environ.get("CODEX_THREAD_ID", "")))
+        elif args.sweep is not None:
             sweep(path, args.sweep)
         elif args.bind_plan:
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -301,6 +376,11 @@ def main(argv=None, *, root=ROOT):
             records = rows(path)
             print(summary(records))
             if args.list or args.pending:
+                if path.exists():
+                    with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
+                        for due, leads, created, evidence in reviews(db, args.pending):
+                            print(json.dumps(dict(evolvi=datetime.fromtimestamp(due, timezone.utc).strftime(
+                                "%Y-%m-%dT%H:%MZ"), leads=leads, created_utc=created, evidence=evidence)))
                 for row in records:
                     if args.pending and not pending(row):
                         continue
