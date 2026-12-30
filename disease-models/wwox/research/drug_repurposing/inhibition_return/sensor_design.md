@@ -1,0 +1,7 @@
+# Testing sensor substitution
+
+The tissue directions and marginal sensor estimates have already been seen. The cell-level joint contrasts, balanced co-detection and the substitution criterion below are new. The intended claim is an induced change of RNA allocation. Pre-existing protein redundancy can protect function without satisfying it.
+
+For a putative induced Syt2 to Syt1 substitution require less Syt2 and more Syt1 relative to library depth in the same class, direction maintained for the ratio and when referenced to a broad presynaptic panel. Require agreement against both control guide categories and under litter omission in the public mosaic. A higher Syt1/Syt2 ratio alone can be caused by selective Syt2 loss even while Syt1 falls. Count cells with both transcripts or either one, without conditioning initial eligibility on a sensor. Check whether a few nuclei account for joint signal. Test stages separately. Include matching on Pvalb detection and a Kcnc1/Kcnc2 marker as sensitivity alone. Both could be downstream and selection on them could distort the answer.
+
+Use cell-type and developmental-state gates from IR1 and IR2. Do not equate transcript counts with protein concentration, vesicle localization, within-cell longitudinal change or restoration of synchronous output. Independent comparisons require separate study families. Retain all control and loss directions without meta-analysis. No drug ranking changes from RNA.

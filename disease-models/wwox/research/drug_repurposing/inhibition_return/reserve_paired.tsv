@@ -1,0 +1,10 @@
+sample	margin	lag	denominator	start_both	first_earlier	tie	fourth_earlier	p10_first	median_first	p90_first	p10_fourth	median_fourth	p90_fourth
+main	0.05	-3	all	60	54	2	4	0.03	0.14	0.36	0.23	0.66	1.16
+main	0.05	-3	depleted	56	50	2	4	0.03	0.14	0.36	0.23	0.66	1.13
+main	0.05	-3	both	60	54	2	4	0.03	0.14	0.36	0.23	0.66	1.16
+halfstep	0.05	-3	all	22	18	0	4	0.06	0.17	0.32	0.1	0.51	1.13
+halfstep	0.05	-3	depleted	21	17	0	4	0.06	0.19	0.32	0.1	0.51	1.04
+halfstep	0.05	-3	both	22	18	0	4	0.06	0.17	0.32	0.1	0.51	1.13
+otherfit	0.05	-3	all	19	18	1	0	0.04	0.16	0.35	0.13	0.74	1.06
+otherfit	0.05	-3	depleted	17	16	1	0	0.04	0.16	0.35	0.13	0.7	0.98
+otherfit	0.05	-3	both	19	18	1	0	0.04	0.16	0.35	0.13	0.74	1.06

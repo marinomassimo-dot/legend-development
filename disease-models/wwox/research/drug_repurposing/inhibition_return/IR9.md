@@ -21,6 +21,10 @@ At simultaneous onset the first gain disappears entirely, while 140 of 238 eligi
 
 **Numerical check.** For a fixed inhibitory waveform and initial voltage, subthreshold voltage at each instant is affine in the assumed reversal. Counting first threshold crossings over common noise paths gives the two endpoints independently of the direct voltage integration in [IR8](duration.cpp). The code checks the crossing and premature-response counts for each drive, position and timing at zero and the added-load endpoint. This is a coding cross-check of the same model. Crossing the reference and preserving timely transmission are stricter requirements than raising inhibitory gain.
 
+**Completed sensitivity checks.** [Individual changes of classification](duration_validation.tsv) use the first 96 profiles at a −3 ms lag with position-specific eligibility. A half time step and another random seed together changed the classification of three first and one fourth response for longer decay at fixed reversal. Switching the assumed voltage profile to the ordinary fit instead changed 14 first and **45 fourth** classifications. Fourth-response gains went from 61 to 36 of the 96 original inputs. Eligibility itself changed in 37 profiles, and even among those eligible under both fits, 29 classifications changed. With added load, gains in this subset fell from ten to zero. The observed waveforms dominate the numerical uncertainty in this comparison.
+
+The paired comparison also changes membership. With a half step and new seed, 18 of 22 initially dual-positive profiles lose gain first at the initial position. With the ordinary fit, 18 of 19 do. This conditional pattern is more stable than the identities of the responding profiles. Both simulations pass the independent affine reconstruction at both endpoints. These are repeated calculations on existing inputs.
+
 ## 3. How much of the conditioning charge would need to change?
 
 [Finite-force check](finite_drive.py) · [sweep](finite_drive.tsv) · [equivalent shifts](finite_equivalence.tsv)

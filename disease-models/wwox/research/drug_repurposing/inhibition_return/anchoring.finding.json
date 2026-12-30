@@ -22,8 +22,8 @@
   "evidence_sets": [
     "gse158684",
     "pmc13108593",
-    "gse158681",
-    "gse158682",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
     "gse156243"
   ],
   "show_limits": true

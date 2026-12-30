@@ -453,21 +453,57 @@
       "steps": [
         {
           "step": "Check for joint opposite sensor directions in an inhibitory class",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 1"
         },
         {
           "step": "Stress cell detection and maturity biases",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 2"
         },
         {
           "step": "Look for independent agreement across cohorts and regions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 3"
+        },
+        {
+          "step": "Specify the functional decision distinguishing supply from synchronization",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "title": "IR14 Challenge induction and calibration before choosing the comparison",
+      "steps": [
+        {
+          "step": "Audit the younger shift against litter and guide allocation",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Specify the functional decision distinguishing supply from synchronization",
+          "step": "Calibrate the contrast against other perturbations under similar support",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Match the actual amplitude under two different accounts of the same four voltage observations",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Assess what could change the choice of functional comparison and challenge the initial order",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -480,10 +516,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR12. A late ratio increased despite 48% lower absolute late current in an external perturbation. Kinetic sensor substitution offers an alternative to an input-supply explanation. Rate comparison failed scale sensitivity. No score change.",
-    "first_incomplete_work": "Check for joint opposite sensor directions in an inhibitory class",
+    "last_verified_result": "IR13. A higher bulk sensor ratio can coexist with both falling. In matched mosaic cortical profiles no support for general induced Syt1 substitution. Conditional day-37 signal to audit. No rank change.",
+    "first_incomplete_work": "Audit the younger shift against litter and guide allocation",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T06:14:15Z"
+    "last_close": "2026-12-30T06:19:47Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -638,9 +674,94 @@
     ],
     "STOP_LOG": []
   },
-  "WAVE_8_RESULT": "IR8. Among 138 synthetic profiles, prolongation met the deficit-and-recovery test once on first return and 61 times on fourth at unchanged reversal, falling to 0 and 1 under illustrative load. Single comparator before combination, sensitivities underway. Orders held.",
-  "WAVE_9_RESULT": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores.",
-  "WAVE_10_RESULT": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct.",
-  "WAVE_11_RESULT": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views.",
-  "WAVE_12_RESULT": "IR12. A late ratio increased despite 48% lower absolute late current in an external perturbation. Kinetic sensor substitution offers an alternative to an input-supply explanation. Rate comparison failed scale sensitivity. No score change."
+  "WAVE_8_RESULT": {
+    "outcome": "IR8. Among 138 synthetic profiles, prolongation met the deficit-and-recovery test once on first return and 61 times on fourth at unchanged reversal, falling to 0 and 1 under illustrative load. Single comparator before combination, sensitivities underway. Orders held.",
+    "artifacts": [
+      "inhibition_return/IR8.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No measured anion load with modulation",
+        "default_taken": "Bracket zero and proportionate loading",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Static reversal could overstate gain."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_9_RESULT": {
+    "outcome": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores.",
+    "artifacts": [
+      "inhibition_return/IR9.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The earlier gain depends on timing",
+        "default_taken": "Compute loss at common support and on alternative fits",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Changing eligibility could masquerade as paired improvement."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_10_RESULT": {
+    "outcome": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct.",
+    "artifacts": [
+      "inhibition_return/IR10.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "One voltage deflection has multiple causes",
+        "default_taken": "Hold whole specimen groups out",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "A common penalty would be assumed rather than tested."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_11_RESULT": {
+    "outcome": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views.",
+    "artifacts": [
+      "inhibition_return/IR11.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Later retention may predate the pause",
+        "default_taken": "Compare early train without extra gap",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "A train effect could be credited to recovery."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_12_RESULT": {
+    "outcome": "IR12. A late ratio increased despite 48% lower absolute late current in an external perturbation. Kinetic sensor substitution offers an alternative to an input-supply explanation. Rate comparison failed scale sensitivity. No score change.",
+    "artifacts": [
+      "inhibition_return/IR12.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A rate dependence may reflect scale",
+        "default_taken": "Test paired schedules, rescale and omit two prefixes",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Normalization could be mistaken for greater absolute output."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_13_RESULT": {
+    "outcome": "IR13. A higher bulk sensor ratio can coexist with both falling. In matched mosaic cortical profiles no support for general induced Syt1 substitution. Conditional day-37 signal to audit. No rank change.",
+    "artifacts": [
+      "inhibition_return/IR13.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Sensor compensation is uncertain",
+        "default_taken": "Require opposite component changes within the same class",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Higher ratios can reflect declines in both sensors."
+      }
+    ],
+    "STOP_LOG": []
+  }
 }
