@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Check compatible read ends, alternatives, age and ambiguous assignment.",
+  "CURRENT_STATE": "Local sequence, coding ends, orthogonal support and consequence.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -225,6 +225,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
         }
       ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "How many contexts cover the terminal branch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "Are longer paths compatible with apparent retention?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "What changes across ages?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "How sensitive is the apparent allocation to endpoint tolerance and neighboring junctions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -277,6 +307,14 @@
     "decision": "Annotation explains the Syn2 discrepancy relative to Cplx2.",
     "gap": "No mutant endpoint or protein measurement.",
     "next": "Check compatible read ends, alternatives, age and ambiguous assignment.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T23:21:00+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md",
+    "decision": "Do not infer a retained intron from the assigned terminal fragment.",
+    "gap": "The observed proximal endpoint could be technical.",
+    "next": "Local sequence, coding ends, orthogonal support and consequence.",
     "release": "Local only"
   }
 }
