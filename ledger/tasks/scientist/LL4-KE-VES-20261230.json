@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Selected Atp6v0b low in bulk and P17 nuclear contrast. See extension.md for independent challenge criteria before checking the new guide feature, age comparator and splice results.",
+  "CURRENT_STATE": "Initial view: recruitment and substrate can dominate RNA leads. Explore First 3.5 considers an adverse direction for increasing retrieval or uptake and a mixed phenotype.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -45,6 +45,11 @@
       "utc": "2026-12-30T10:21:10+00:00",
       "status": "returned",
       "detail": "Independent pharmacology reader. Same workbook limitation, CNS free exposure unresolved, candidate remains a probe. See v1.md."
+    },
+    "V5-I": {
+      "utc": "2026-12-30T10:44:57+00:00",
+      "status": "prepared",
+      "detail": "Independent fresh public source check. One active background reader with empty context, no current decision provided. Search functional compensation at preserved inhibitory work."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -144,18 +149,48 @@
       "steps": [
         {
           "step": "Does Dnm2 survive selection?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
         },
         {
           "step": "Assess V0:V1 in WWOX models.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
         },
         {
           "step": "Challenge with healthy age and composition patterns.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
         },
         {
           "step": "Does assembly distinguish release from filling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Is there a joint regulator of filling and cycling?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "When can substrate rescue backfire?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can reduced bulk uptake preserve release?",
+          "status": "TODO"
+        },
+        {
+          "step": "What positive comparator preserves useful inhibition?",
           "status": "TODO"
         },
         {
@@ -188,6 +223,19 @@
     "decision": "Uncoating is a bridge candidate. Acidification can improve during VGAT failure. EN6 lacks vesicle evidence. Glutamine distinguishes supply from entry.",
     "gap": "No verified direct transporter agonist, decisive terminal measurement missing.",
     "next": "Test Dnm2 and V0 versus V1 in context and by differentiation.",
+    "release": "Local only"
+  },
+  "SINAPSI": {
+    "edition": "2026-12-30 11:04 Europe/Rome",
+    "revision": "a1cfeb7e8, guidance introduced after task start, reviewed in V4",
+    "impact": "Preserve activation, release and postsynaptic inhibition as separate endpoints. Workload may rise after improved recruitment. Hold initial work and evaluate both early and late return. Prior mouse spontaneous responses, nutrient and recovery contrasts are context only. Avoid recounting the 25-connection recovery result, energetic work and selection of release machinery as independent confirmatory evidence."
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T10:44:56+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v4.md",
+    "decision": "Atp6v0b deserves an exact splice check. Broad cell-autonomous pump loss fails the direction test. Dnm2 selection sensitive.",
+    "gap": "No vesicular protein, active pump, functional release or flux.",
+    "next": "Probe compartment, substrate counterexample and compounds at preserved demand.",
     "release": "Local only"
   }
 }

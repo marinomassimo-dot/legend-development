@@ -3,7 +3,7 @@ Run with processed UCSC cache in argv[1]. This is a noise scale only, not a sign
 The pseudo-assigned cells are not new independent units. Selectivity assessed post hoc."""
 from compare_guides import genes,load,np,Path,pump,retrieve,sv,m,metrics,score,writer
 import sys
-def contrasts(args,region):
+def contrasts(args,region,rank=None):
     group,lookup,cat,lit,u,tx,regs=args
     sel=regs['CTX_GABA']&~regs['CTX_PV'] if region=='other_CTX_GABA' else regs[region]
     use=sel&np.isin(group,[lookup.index("Wwox"),2,3])
@@ -56,6 +56,21 @@ def contrasts(args,region):
     mat=metrics(np.concatenate((z[0][None],Y)))
     mat['Sh3gl2/vesicle']=mat['Sh3gl2']/mat['vesicle']
     rates={h:score(v) for h,v in mat.items()}
+    if rank is not None:
+        # Calibrate each feature against its own first half, then take the minimum.
+        selected=pump+retrieve+["Slc32a1"]
+        assert len(selected)==30 and len(set(selected))==30
+        for direction in ["low","two-sided"]:
+            def standardized(z):
+                refs=np.sort(z[1:2501])
+                a=np.concatenate((z[:1],z[2501:]))
+                lo=np.searchsorted(refs,a,side="right")
+                hi=len(refs)-np.searchsorted(refs,a,side="left")
+                return lo if direction=="low" else np.minimum(lo,hi)
+            calib=np.stack([standardized(rates[g]) for g in selected])
+            best=calib.min(0)
+            for h,z in zip(selected,calib):
+                rank([h,direction,2500,z[0],sum(z[1:]<=z[0]),sum(best[1:]<=z[0]),sum(best[1:]<z[0])])
     for h,v in rates.items():
         tail=v[1:]
         peers=None
