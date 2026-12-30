@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Bound preferential loss and check the weighting assumption.",
+  "CURRENT_STATE": "Examine reference sensitivity and adult model provenance.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -71,6 +71,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
         }
       ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Bound missing large events.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Does the recording support the event unit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Identify location and non-location controls.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Distinguish time window and functional outcome.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -82,6 +112,14 @@
     "decision": "Separate early delivery from a delayed cost of inhibition.",
     "gap": "No linked native recovery or measured cost per useful response in WWOX.",
     "next": "Bound preferential loss and check the weighting assumption.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T18:47:58+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md",
+    "decision": "Simple loss of large events requires much more attrition under common weighting.",
+    "gap": "Recorded event rates and animal weighting are not reconstructible.",
+    "next": "Examine reference sensitivity and adult model provenance.",
     "release": "Local only"
   }
 }
