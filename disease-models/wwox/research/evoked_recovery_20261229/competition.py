@@ -13,15 +13,15 @@ def main(out):
         r=np.where(obs,y/x,np.nan)
         powers=1 if d=='CPM' else 2
         w0=np.array([-.5]*2+[.25]*4)
-        direction=np.sign(w0@np.log(x))
+        direction=np.sign(w0 @ np.log(x))
         for omit in range(-1,6):
             w=w0.copy()
             if omit>=0:w[omit]=0
             w[w<0]/=-w[w<0].sum()
             w[w>0]/=w[w>0].sum()
             assert np.isclose(abs(w).sum(),2) and np.isclose(w.sum(),0)
-            full=w@np.log(x)
-            cur=w@np.log(np.where(obs,y,x))
+            full=w @ np.log(x)
+            cur=w @ np.log(np.where(obs,y,x))
             rem=abs(w[~obs]).sum()
             needed=np.exp(max(0,direction*cur)/(rem*powers)) if rem else np.nan
             worst=np.exp(max(0,direction*full)/2)

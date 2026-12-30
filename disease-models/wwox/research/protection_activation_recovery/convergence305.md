@@ -2,7 +2,7 @@
 
 **Decision.** Make AUT00206 × OV350 the next conditional **circuit experiment** on this branch. Hold both the combination and the alternative using an oral KCC2 compound outside the active research order. A single assay of firing or chloride cannot qualify either pair. If resources permit one probe, choose AUT00206 only after showing impaired firing on direct drive. If firing is intact but responses fail under a matched chloride load, OV350 moves first. These are experimental probes. No efficacy, sequence of administration or safety in WOREE is established.
 
-[304](last304.md) and Atlas finding:par-close304 at c18b632fb (local graph fallback when MCP was unavailable) gave us a recruitment control and a second-train endpoint. [Plan](design305.md) and [earlier exon audit](ig1.md). Starting question from Massimo. Independent consultations with Kepler, Lavoisier and Galeno. Each read the question with context. Shared papers count once. Public data only. Articles below were checked in selected sections and legends, not read in full. Conference abstracts and company disclosures are labelled separately.
+[304](last304.md) and Atlas finding:par-close304 at c18b632fb (local graph fallback when MCP was unavailable) gave us a recruitment control and a second-train endpoint. [Plan](design305.md) and [earlier exon audit](ig1.md). Independent consultations with Kepler, Lavoisier and Galeno. Each read the question with context. Shared papers count once. Public data only. Articles below were checked in selected sections and legends, not read in full. Conference abstracts and company disclosures are labelled separately.
 
 ## 1. What is known in WWOX?
 
