@@ -12,16 +12,17 @@ def save(out,name,head,rows):
         w=csv.writer(f,delimiter='\t',lineterminator='\n').writerow
         w(head.split())
         for row in rows:w([('NA' if not np.isfinite(x) else format(x,'.10g')) if isinstance(x,(float,np.floating)) else x for x in row])
-def extract(d,out):
+def extract(d,out,manifest='mosaic.sha256',targets=None):
+    selected=labels if targets is None else targets
     info={v['name']:v for v in json.loads((d/'dataset.json').read_text())['metaFields']}
     sub='predicted_subclass'
     def code(k):return np.array([int(v[:3]) if v[:3].isdigit() else -1 for v,n in info[k]['valCounts']])
     def select(ct,pv,sst,raw,match):return ct&np.isin(code(sub)[raw(sub)],[4,5,6,7,52,53])
-    x,depth,mouse,lit,tg,gg,pv,col=load(d,str(here/'mosaic.sha256'),select)
+    x,depth,mouse,lit,tg,gg,pv,col=load(d,str(here/manifest),select)
     types=code(sub)[col(sub)]
     names=list(x)
     ctrl=[gg.index(a)for a in ('Non_target','Safe_target')]
-    ids=[gg.index(a) for a in labels]
+    ids=[gg.index(a) for a in selected]
     keep=np.isin(tg,ctrl+ids)
     y=np.column_stack([x[g][keep] for g in names])
     def binned(vec,n):
@@ -37,7 +38,7 @@ def extract(d,out):
         for alg,n in [('guide',5),('depth',4)]:
             st=np.unique(keys[:,:n],axis=0,return_inverse=True)[1].ravel()
             ii,w,v=weighted(z,k,tg[keep],ctrl,st)
-            for tag,lab in zip(ids,labels):
+            for tag,lab in zip(ids,selected):
                 h=tg[keep][ii]==tag
                 a=ii[h]
                 ls=lit[keep][a]

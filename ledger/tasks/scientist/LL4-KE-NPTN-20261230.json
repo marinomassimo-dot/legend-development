@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "First view. Pump and receptor changes may reflect a shared state. Explore First 3.5 Experimental alternative. Divergent guide responses or poor sensitivity to known perturbations would weaken identification.",
+  "CURRENT_STATE": "Initial view. Improved performance in a different genetic disorder might challenge global suppression. Explore First 3.5 Experimental alternative. Time windows and controls could separate seizure effects from changes in state.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -387,18 +387,48 @@
       "steps": [
         {
           "step": "Test a conditional developmental deletion for shared changes.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
         },
         {
           "step": "Check transfer to Wwox guide cells.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
         },
         {
           "step": "Test target and cross-comparisons with reference guides.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
         },
         {
           "step": "Which comparison could change a combination decision?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Find joint EEG and performance support.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Assess comparator and sampling.",
+          "status": "TODO"
+        },
+        {
+          "step": "Does it establish chloride action in the disease model?",
+          "status": "TODO"
+        },
+        {
+          "step": "What decision about adding OV350 survives?",
           "status": "TODO"
         },
         {
@@ -497,6 +527,14 @@
     "decision": "Separate early half-time, late response and performance. A buffer change could mimic pump failure.",
     "gap": "Differing preparations and intervention types.",
     "next": "Check coordinated development in a public genetic comparison.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-30T17:12:50+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n12.md",
+    "decision": "Joint state remains plausible but insensitive transfer controls prevent adjudication.",
+    "gap": "PV nuclear readouts cannot establish receiver synaptic function.",
+    "next": "Check a developmental pharmacology comparator directly.",
     "release": "Local only"
   }
 }

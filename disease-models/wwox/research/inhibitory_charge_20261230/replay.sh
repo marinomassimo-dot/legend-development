@@ -35,3 +35,7 @@ mkdir "$O/context"
 python3 -B context.py "$B" "$O/context"
 for t in context/*.tsv;do cmp "$t" "$O/$t";done
 echo "Context extension matched"
+mkdir "$O/regulator"
+python3 -B regulator.py "$M" "$O/regulator"
+for t in regulator/*.tsv;do cmp "$t" "$O/$t";done
+echo "Regulator extension matched"
