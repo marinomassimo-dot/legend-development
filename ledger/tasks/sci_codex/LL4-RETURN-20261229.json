@@ -129,21 +129,57 @@
       "steps": [
         {
           "step": "Test the depressed reference on held-out patch-seq mice",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 1"
         },
         {
           "step": "Compare stimulus rates within shared pairs",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 2"
         },
         {
           "step": "Check common-input target divergence",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 3"
+        },
+        {
+          "step": "Test timing, gain and failure distribution within profiles",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "title": "IR5 Mixed-anion recovery and potassium",
+      "steps": [
+        {
+          "step": "Bound shift from measured short-event chloride and pH changes",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Test timing, gain and failure distribution within profiles",
+          "step": "Quantify hidden chloride at apparent recovery",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Compare thermodynamic polarity against primary KCC2 perturbations",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Prioritize a probe under activity and challenge suppression",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -156,10 +192,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
-    "first_incomplete_work": "Test the depressed reference on held-out patch-seq mice",
+    "last_verified_result": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings.",
+    "first_incomplete_work": "Bound shift from measured short-event chloride and pH changes",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T01:58:01Z"
+    "last_close": "2026-12-30T02:46:49Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -191,5 +227,6 @@
   "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
   "WAVE_1_RESULT": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
   "WAVE_2_RESULT": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held.",
-  "WAVE_3_RESULT": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders."
+  "WAVE_3_RESULT": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
+  "WAVE_4_RESULT": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings."
 }

@@ -31,3 +31,16 @@ Enumerating 491 balanced partitions across these six pairs, giving equal weight 
 At an imposed reversal of −53 mV with full model conductance, 528 profiles switch from facilitation of at least five percentage points at −3 ms to veto of at least ten points at 0 ms. That count is 992 at +3 ms. But only 301 and 255 retain at least 80% response probability to the stronger drive in the second condition. Requiring at most five points lost relative to the response to the stronger drive without GABA leaves 122 and 50. At −68 or −85 mV the early facilitation gate is never met. The apparent optimum changes with the requirement to preserve the second signal.
 
 **A recovered mean need not recover the response distribution.** Impose a mean conductance equal to 61% of the starting waveform. Contrast graded reduction on every trial with common failure on 39% and a four-contact independent model. The fractions come from a sensitivity plan. Voltage ratios do not estimate either release probability or conductance. At −68 mV and coincident onset, graded reduction gives at least ten points more veto than common failures in 851 of 1,152 profiles. No such gain retains both the 80% stronger response and a loss of at most five points relative to the competing model. At −53 mV and early onset the direction can change. Common failure has at least ten points more veto in 444 profiles, which can reflect less facilitation. It gives no guarded benefit. Common failures could reflect either correlated vesicle release or branch invasion. Mean postsynaptic voltage and somatic stimulation alone identify neither.
+
+[Independent seed check](timing_validation.tsv). Doubling evaluation trials on the first 192 sampled profiles gave two switch disagreements among 768 profile–reversal combinations for each of the full-strength comparisons. This validates reproducibility conditional on the synthetic waveform, with shared original calibration. The biological question remains open.
+
+## Conclusion and next questions
+
+The earlier control survives the second sample on the mean. Retire the inference that all targets differ in recovery given the same somatic spike. A new task for the target branch is to distinguish timing-dependent polarity from global suppression while preserving informative signals. Keep both orders. There is no direct WWOX intervention in these contrasts.
+
+1. Can measured short-event chloride and pH shifts plausibly bridge the reversal range where timing changed the decision?
+2. Can bicarbonate make apparent recovery precede chloride recovery?
+3. Does the direction of potassium–chloride cotransport remain predictable when extracellular potassium changes?
+4. Which modulator has a discriminating measurement under load, and what would distinguish it from suppression?
+
+The [ion design](ions_design.md) separates empirical comparisons from illustrative thermodynamics.
