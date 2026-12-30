@@ -15,3 +15,7 @@ Use the first mate of the lower numbered ENA run of each of ten libraries, paire
 ## Other open checks
 
 For the primary electrical constraint, ask how selective loss of one subtype of events could account for the reported current and event-frequency summaries under explicit weighting assumptions. A hypothetical common population is a sensitivity test. Never assume that marginal summaries have the same unit. Check against timing and detection controls, both signs of asynchronous transfer, and a second stimulus that must still work. Keep the two sides of the synapse distinct.
+
+## Annotation check before counting
+
+The four coding Atp2b2 references join the common exon directly to the last exon. ENSMUST00000152831.7 uses **two** additional exons (172 and 127 bases). Thus exclusion of the 172-base exon in this comparison does not simply skip one exon. Also look for the unlisted paths retaining just one of these two exons by probing the two possible local joins. A detected unlisted join would challenge identification of full transcript abundance by the existing annotation. It would not establish a translated product. Compare primary entry at the common donor with the sum of annotated and alternative outgoing paths. The 18-base Atp6v0a1 insert that encodes PTEDEV is distinct from an alternative 18-base insert (ARKDFW). Compare with and without that alternative in the denominator. The reference gene Sox11 lacks an eligible splice readout. Retain the missingness.

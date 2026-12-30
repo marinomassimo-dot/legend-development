@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Test the gap between arriving impulse and useful inhibition after a train.",
+  "CURRENT_STATE": "Bound preferential loss and check the weighting assumption.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -47,28 +47,41 @@
       "steps": [
         {
           "step": "Is delivery per arrival known, including timing and refilling?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
         },
         {
           "step": "Can receptor organization alone mimic a presynaptic train change?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
         },
         {
           "step": "Is PMCA separable from buffer and influx?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
         },
         {
           "step": "What would establish a residual chloride defect beyond all single conditions?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md"
         }
       ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
   "SINAPSI": "30 December 11:04 CET. Full edition and R1 already read and answered LL4-KE-VES-20261230. Rechecked sections 3 to 5. Separate delivery, cost and effect. Link early versus late inhibition to useful recovery without duplicating a second test of ATP cost.",
-  "METHOD": "Free first assessment then Explore First 3.5 Experimental. Preserve within-sample and across-assay denominators. Only public aggregate inputs."
+  "METHOD": "Free first assessment then Explore First 3.5 Experimental. Preserve within-sample and across-assay denominators. Only public aggregate inputs.",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T18:45:08+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n1.md",
+    "decision": "Separate early delivery from a delayed cost of inhibition.",
+    "gap": "No linked native recovery or measured cost per useful response in WWOX.",
+    "next": "Bound preferential loss and check the weighting assumption.",
+    "release": "Local only"
+  }
 }
