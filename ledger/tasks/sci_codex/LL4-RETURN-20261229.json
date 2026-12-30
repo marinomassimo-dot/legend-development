@@ -105,7 +105,7 @@
         },
         {
           "step": "Model matched input and target gain",
-          "status": "TODO",
+          "status": "IN_PROGRESS",
           "owner": "SCI_CODEX"
         },
         {
@@ -124,7 +124,8 @@
   },
   "CHECKPOINT": {
     "last_verified_result": "IR3 sections 1, 2 and 4 checked. Stable presynaptic waveform, depressed reference and split late vs during-train evidence.",
-    "first_incomplete_work": "IR3 section 3. Finish the full MC stress grid and independent step check. See veto_design.md."
+    "first_incomplete_work": "IR3 section 3. Finish the full MC stress grid and independent step check. See veto_design.md.",
+    "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d."
   },
   "handoffs": {
     "IR-K1": {
@@ -146,6 +147,11 @@
       "role": "fresh pharmacological reader",
       "state": "Proposal received, prior discussion visible to reader. Glutamine vs creatine and direct postsynaptic rivals. No blind claim.",
       "question": "Test workarounds to simultaneous mitochondrial import and phosphagen transfer limits with glucose intact. No prior rankings."
+    },
+    "IR-F3": {
+      "role": "fresh perspective",
+      "question": "What to prioritize after a gap-dependent waveform distinction and divergent support at two synaptic time windows?",
+      "state": "Received. Reader disclosed prior context. Conditional transmitter check after documented conductance deficit and stable native reversal. Consider background conductance, prefer measuring useful control. No independence claim."
     }
   },
   "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
