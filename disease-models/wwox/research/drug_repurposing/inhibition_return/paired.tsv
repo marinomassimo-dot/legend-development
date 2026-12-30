@@ -948,3 +948,76 @@ IR13	2026-12-30T06:19:47Z	2026-12-29.63	ganaxolone-tiagabine			H	0	0	Use native 
 IR13	2026-12-30T06:19:47Z	2026-12-29.63	pyruvate-s3qel2			H	0	0	No support for classifying sensor differences as energy deficits	Loading and usable supply under matched work remain unverified.
 IR13	2026-12-30T06:19:47Z	2026-12-29.63	pyruvate-gpt			H	0	0	No support for classifying sensor differences as energy deficits	Loading and usable supply under matched work remain unverified.
 IR13	2026-12-30T06:19:47Z	2026-12-29.63	pyruvate-ddl920			H	0	0	No support for classifying sensor differences as energy deficits	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-pyruvate	1	9	C	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-sfn	1	3	B	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	creatine-pyruvate	3	9	C	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-ubiquinol	3	3	B	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-nac	3	9	C	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-creatine	6	1	A	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	creatine-coq	6	3	B	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-naca	6	16	D	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-probenecid	6	3	B	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	ascorbate-tocopherol	6	1	A	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	omaveloxolone-aebsf	6	16	D	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-dca	6	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-creatine	13	3	B	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nr-pyruvate	13	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nr-creatine	13	9	C	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	alcar-creatine	13	9	C	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-sfn	13	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	thiamine-pyruvate	13	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	bhb-creatine	13	3	B	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-pyruvate-coq	20	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-ubiquinol-creatine	20	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	creatine-pyruvate-nac	20	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	lactate-pyruvate	23	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-nac	23	9	C	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-ag1	23	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-my9b	23	16	D	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-az67	23	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-s1qel	23	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	creatine-lactate	23	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	ag1-gsk2795039	23	16	D	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	tic-nac	23	16	D	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	sfn-creatine	23	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-ascorbate	23	9	C	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	gln-pyruvate	23	16	D	0	0	No age-invariant sensor mechanism identified	Terminal uptake, competing excitatory use and incremental exposure remain open.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	creatine-lactate-pyruvate	35	16	D	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	c7-bhb	35	16	D	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-ascorbate			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-coq			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-idebenone			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b2-vatiquinone			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-ceftriaxone			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	thiamine-biotin			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nadph-nac			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-sfn			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nam-pyruvate-sfn			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-nb4746			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	aut00206-pyruvate			H	0	0	Restoration still conditional on local arrival	No joint free exposure linked to successful recruitment.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	aut00206-creatine			H	0	0	Restoration still conditional on local arrival	No joint free exposure linked to successful recruitment.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	aut00206-pyruvate-creatine			H	0	0	Restoration still conditional on local arrival	No joint free exposure linked to successful recruitment.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	perampanel-ubiquinol			H	0	0	Restoration still conditional on local arrival	No joint free exposure linked to successful recruitment.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	ov350-creatine			H	0	0	Prolongation may add no functional recovery even under shifted reversal	Native polarity and target response at free exposure remain unmeasured.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-sfn-creatine			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	selenite-nac			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	selenite-tocopherol			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-sb3ct			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	gln-creatine			H	0	0	No age-invariant sensor mechanism identified	Terminal uptake, competing excitatory use and incremental exposure remain open.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	gln-perampanel			H	0	0	Restoration still conditional on local arrival	No joint free exposure linked to successful recruitment.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	creatine-ala			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nv354-creatine			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	tatbck-creatine			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	ggc-sfn			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-dmf			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	sfn-selenite			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	nac-jnj54175446			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	bbp671-bhb			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	retigabine-bhb			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	b5-pz2891			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	c10-perampanel			H	0	0	Restoration still conditional on local arrival	No joint free exposure linked to successful recruitment.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	c8-c10			H	0	0	No intervention benefit shown by calibrated model	No new incremental exposure data.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	ganaxolone-tiagabine			H	0	0	Prolongation may add no functional recovery even under shifted reversal	Native polarity and target response at free exposure remain unmeasured.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-s3qel2			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-gpt			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.
+IR14	2026-12-30T06:34:36Z	2026-12-29.63	pyruvate-ddl920			H	0	0	Thinner sampling cannot identify transporter reserve	Loading and usable supply under matched work remain unverified.

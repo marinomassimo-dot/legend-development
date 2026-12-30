@@ -489,21 +489,57 @@
       "steps": [
         {
           "step": "Audit the younger shift against litter and guide allocation",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 1"
         },
         {
           "step": "Calibrate the contrast against other perturbations under similar support",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 2"
         },
         {
           "step": "Match the actual amplitude under two different accounts of the same four voltage observations",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 3"
+        },
+        {
+          "step": "Assess what could change the choice of functional comparison and challenge the initial order",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "title": "IR15 When can duration add to partial ion recovery?",
+      "steps": [
+        {
+          "step": "Quantify unique recovery against both single changes",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Assess what could change the choice of functional comparison and challenge the initial order",
+          "step": "Bound residual ion burden including the sign of a conductance change",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Check primary evidence for passive clearance and adaptive KCC2",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Assess comparator evidence and a practical decision rule",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -516,10 +552,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR13. A higher bulk sensor ratio can coexist with both falling. In matched mosaic cortical profiles no support for general induced Syt1 substitution. Conditional day-37 signal to audit. No rank change.",
-    "first_incomplete_work": "Audit the younger shift against litter and guide allocation",
+    "last_verified_result": "IR14. Reweighting the younger contrast by litter changed the number of comparable targets as low from 15 to 259 of 946. Same voltage calibration changes kinetic leverage. Keep rankings and probe partial restoration.",
+    "first_incomplete_work": "Quantify unique recovery against both single changes",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T06:19:47Z"
+    "last_close": "2026-12-30T06:34:36Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -763,5 +799,6 @@
       }
     ],
     "STOP_LOG": []
-  }
+  },
+  "WAVE_14_RESULT": "IR14. Reweighting the younger contrast by litter changed the number of comparable targets as low from 15 to 259 of 946. Same voltage calibration changes kinetic leverage. Keep rankings and probe partial restoration."
 }
