@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "First judgment: reporter and first-response assumptions could overturn retrieval priority. Explore First 3.5 considers load, selection and acidification as rivals.",
+  "CURRENT_STATE": "Initial judgment: acidification and substrate supply can be separated from each other. Explore First 3.5 considers increased resting acidification as a sign of unused gradient.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -84,18 +84,48 @@
       "steps": [
         {
           "step": "Do RNA findings survive alternative support?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
         },
         {
           "step": "Is Sh3gl2 selective?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
         },
         {
           "step": "Can reduced load explain reporter recovery?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
         },
         {
           "step": "Is independent retrieval measured under a compound?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Which optical measurements distinguish retrieval from acidification?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What does VGAT actually require?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does enhanced lysosomal acidification transfer?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does greater cytosolic GABA restore phasic release?",
           "status": "TODO"
         },
         {
@@ -112,6 +142,14 @@
     "decision": "Reporter and relative EPSC improvement survive specific checks in Dnm1. Keep BMS-204352 as a probe.",
     "gap": "Absolute late inhibition, initial work, null status.",
     "next": "Stress-test RNA and optical comparability, cross-check independent uptake.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T10:24:46+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v2.md",
+    "decision": "Retain the simpler workload rival. Bulk uptake under NS11021 concerns another uptake mode. Sh3gl2 discovery sensitive to selection.",
+    "gap": "No verified absolute inhibitory recovery.",
+    "next": "Acidification, VGAT requirements and substrate versus phasic function.",
     "release": "Local only"
   }
 }

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-scale",
+  "source": "v2.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "BMS-204352"
+  ],
+  "related": [
+    "finding:vesicle-bms"
+  ],
+  "context": "External Dnm1 mutant retrieval comparator. Reanalysis of the same imaging observations, pairing uncertain.",
+  "endpoint": "Fall in optical reporter from 52 to 188 s relative to ammonium challenge",
+  "finding": "Under common marginal sampling, all possible pairings give a mean fall between 0.306 and 0.345 for vehicle and 0.297 and 0.334 for BMS-204352. A larger fraction cleared need not mean greater absolute clearance.",
+  "limits": "Conditional bounds from a shared source, no inference on sampling error, exocytosis, lumen pH or functional GABA release.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-37648685"
+  ],
+  "source_blob": "0d52691cb3416cf22be18c887f63f4f18aa18099",
+  "line": 19,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}
