@@ -1,0 +1,29 @@
+{
+  "id": "par-bound320",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "Detection",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-sampling320",
+    "finding:par-detect320"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Restricted model",
+  "finding": "At assumed constant event generation and uniform amplitude scaling, censoring a lower tail would cap the surviving coefficient of variation at 0.599 versus 0.705 reported.",
+  "limits": "Conditional on event SDs, counts per time, common population and nested detection. These are unverified assumptions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

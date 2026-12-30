@@ -503,3 +503,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 318 · What if increasing and decreasing a current give the same sign?](history318.md) · Reject the direction of rebound alone as a criterion for channel modulation. Separate the group transporter pattern from coincident changes within animals.
 
 [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](lags319.md) · Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately.
+
+[Cycle 320 · Can small currents mimic a presynaptic failure?](detection320.md) · Reject a presynaptic assignment from the spontaneous frequency alone. Unequal attenuation can reproduce the summaries at fixed event generation.

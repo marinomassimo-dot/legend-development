@@ -57,3 +57,7 @@ Reject the direction of rebound alone as a criterion for channel modulation. Sep
 ### [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](../protection_activation_recovery/lags319.md)
 
 Weaken the rationale for ganaxolone plus tiagabine. Score the delay and actual success of inhibition separately. No matched axonal, calcium, transmitter and target responses in WWOX. Distinct perturbations and preparations.
+
+### [Cycle 320 · Can small currents mimic a presynaptic failure?](../protection_activation_recovery/detection320.md)
+
+Reject a presynaptic assignment from the spontaneous frequency alone. Unequal attenuation can reproduce the summaries at fixed event generation. The empirical unit behind the reported SDs and the rate summary is uncertain. Calculations are conditional counterexamples.

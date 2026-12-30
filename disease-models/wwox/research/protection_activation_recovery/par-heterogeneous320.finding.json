@@ -1,0 +1,29 @@
+{
+  "id": "par-heterogeneous320",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "GABA",
+    "Sensitivity"
+  ],
+  "related": [
+    "finding:par-bound320",
+    "finding:par-feedback319"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Rival that fits",
+  "finding": "Unequal attenuation in three classes can match the reported peaks, dispersion and frequency at unchanged event generation.",
+  "limits": "Four constructed counterexamples. Amplitude changes cannot identify vesicle content versus receptor availability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-choice320",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 17,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "GABA",
+    "KCC2"
+  ],
+  "related": [
+    "finding:par-mini320",
+    "finding:par-sampling320",
+    "finding:par-heterogeneous320"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Choice",
+  "finding": "Separate weak recruitment, focal response and native reversal before interpreting the contribution of the two probes.",
+  "limits": "No combination tested in Wwox. Fewer observed spontaneous currents alone do not localize presynaptic failure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-43099216"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

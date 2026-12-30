@@ -1,0 +1,28 @@
+{
+  "id": "par-sampling320",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "detection320.md",
+  "line": 3,
+  "topics": [
+    "WWOX",
+    "GABA",
+    "Detection"
+  ],
+  "related": [
+    "finding:par-choice319"
+  ],
+  "context": "WWOX · cycle 320 · public research",
+  "endpoint": "Direct result",
+  "finding": "Spontaneous inhibitory peaks fell from 57.3 to 27.5 pA and reported frequency from 10.3 to 8.4 Hz.",
+  "limits": "High intracellular chloride, detection based on filtered signal, unknown event weighting. Not inhibitory minis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.43",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "12be0496cb113eceeb189d206c4c96c17b2307dd",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

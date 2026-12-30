@@ -7825,3 +7825,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No matched axonal, calcium, transmitter and target responses in WWOX. Distinct perturbations and preparations.
 - [Cycle 319 · Does a distal delay scale up to the loss of timely inhibition?](protection_activation_recovery/lags319.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-406 — Could heterogeneous attenuation account for smaller and apparently less frequent spontaneous inhibitory currents at unchanged generation?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 320 · RP-082.
+- **Causal statement:** Subthreshold events may make a response defect look like a fall in the number generated.
+- **Falsifying experiment / counter:** Fewer arrivals with an unchanged focal response, preserved detection and a calibrated fall in transmitter transients would argue against a purely postsynaptic explanation.
+- **Transfer limit to WWOX:** The empirical unit behind the reported SDs and the rate summary is uncertain. Calculations are conditional counterexamples.
+- [Cycle 320 · Can small currents mimic a presynaptic failure?](protection_activation_recovery/detection320.md) · RP-082
+- **Not medical advice.**
