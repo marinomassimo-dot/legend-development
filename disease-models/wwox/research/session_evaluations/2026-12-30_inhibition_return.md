@@ -28,7 +28,7 @@ The executable session check passed for landed complete reads. Existing warnings
 
 ## Persistence diagnosis
 
-11. DL-MECH-389 is appended to the [discovery ledger](../discovery_ledger_current.md). RP-077 and RP-082 link to the analysis. The graph exposes the decision as `finding:inhibition-return-decision`.
+11. DL-MECH-390 is appended to the [discovery ledger](../discovery_ledger_current.md). RP-077 and RP-082 link to the analysis. The graph exposes the decision as `finding:inhibition-return-decision`.
 12. Followed mechanisms to independent receptor localization, use-dependent transmission and ionic flux controls. No exhaustive reference-tree deduplication was claimed.
 13. Queried the pump decision and chloride topic, then cross-checked previous inhibitory work and cycles 274–304. The same Allen release was used by multiple reviewers. Do not count it twice.
 14. [Cycle 304](../protection_activation_recovery/last304.md) prioritizes recruitment. Requiring a local target comparison at confirmed terminal arrival is the additional test. The link is bidirectional through the programme index and the decision finding.

@@ -7627,7 +7627,29 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 
 ## Run 2026-12-30 — leads appended by the validated writer (discovery_lead.py)
 
-### DL-MECH-389 — The first returning inhibitory response and sustained veto can fail at different stages
+### DL-BIO-156 — Slc38a2 signal could be larger in CA1-like excitatory profiles than in dentate-like profiles
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-20261229-232329. Reanalysis of GSE158684 with GSE74985 markers and independent challenge from the public mouse guide screen, evoked_recovery_20261229/k8.md. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/evoked-region.json`.
+- **Causal statement:** In the P17 conditional model, a regional difference in excitatory precursor handling could alter the response to glutamine even with conserved inhibitory terminal uptake. Nuclear Slc38a2 and extracellular D-serine provide separate predictions.
+- **Falsifying experiment / counter:** Drop regional priority if independent animals with verified deletion, regional identity and matched maturation do not reproduce the CA1 versus dentate interaction. Drop the transport explanation if protein localization and substrate flux are preserved at matched activity.
+- **Transfer limit to WWOX:** One pool per group, post hoc subfield labels and uncertain exposure. The independent mosaic has insufficient CA1 overlap and a state-dependent aggregate sign. RNA is not transport, vesicle content, excitation or inhibitory function.
+- [Evidence, discordant model and decision](evoked_recovery_20261229/k8.md)
+- **Not medical advice.**
+
+### DL-MECH-389 — Recovery of event number before recovery of effective inhibitory output
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-20261229-232329. Conditional sample bounds from PMID 37459438 Supplementary Table 4 and opposing transporter signals in evoked_recovery_20261229/k2.md. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/evoked-transfer.json`.
+- **Causal statement:** In WWOX loss, an intervention that restores terminal event supply could still leave a shorter effective inhibitory response. Recovery of release and recovery of native inhibition could therefore separate after comparable input.
+- **Falsifying experiment / counter:** At comparable weak recruitment and confirmed terminal arrivals, reject the proposed downstream limitation if recovered event supply is accompanied by normal integrated inhibition and late suppression at native chloride. If only axonal arrival fails, test propagation first.
+- **Transfer limit to WWOX:** The bound concerns miniature currents in a different gene deletion under a recording chloride load. The mouse RNA contrasts do not measure transport, synaptic charge, event supply or native inhibition. A competitor is failure to recruit inhibitory cells before any terminal impairment.
+- [Evidence, calculation and alternatives](evoked_recovery_20261229/k2.md)
+- **Not medical advice.**
+
+### DL-MECH-390 — The first returning inhibitory response and sustained veto can fail at different stages
 
 - **Tag:** IPOTESI
 - **Status:** open
