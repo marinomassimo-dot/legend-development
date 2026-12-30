@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-release",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR1.md",
+  "source_blob": "e0ed23462e8577a57396e6186a6498cdc955cf0c",
+  "line": 17,
+  "topics": [
+    "SYT2",
+    "GABA",
+    "Presynaptic release"
+  ],
+  "related": [
+    "finding:inhibition-return-soma",
+    "finding:inhibition-return-mosaic"
+  ],
+  "context": "P17 neuronal deletion, tissue RNA.",
+  "endpoint": "Is the drop specific to the rapid calcium sensor?",
+  "finding": "Hippocampal and cortical Syt2 ratios are 0.562 and 0.541 against vesicle genes, 0.949 and 1.193 against active-zone genes.",
+  "limits": "The denominator itself changes. Cell composition and stage remain open. No observation of exocytosis.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

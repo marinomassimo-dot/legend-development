@@ -1,0 +1,29 @@
+{
+  "id": "inhibition-return-mosaic",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "IR2.md",
+  "source_blob": "1eac0d03da3f6bc9c4275d3af43aa5dd52c04773",
+  "line": 19,
+  "topics": [
+    "CKMT1",
+    "MPC2",
+    "Creatine",
+    "Pyruvate",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-release",
+    "finding:pump-reserve-decision"
+  ],
+  "context": "Postnatal mouse cortical PV profiles with mosaic Wwox guide assignment.",
+  "endpoint": "Is a pair of modest metabolic decreases exceptional after searching the panel?",
+  "finding": "Seven of 985 comparison perturbations meet the observed two raw cutoffs. With a common rank threshold, 11 reach both specified tails and 367 reach any two of 17.",
+  "limits": "Exploratory selection calibration with shared controls. Guide assignment cannot demonstrate protein loss, energy shortage or rescue.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}
