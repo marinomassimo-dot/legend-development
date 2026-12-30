@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "First view. A retained-intron model could capture coding reads. Distinct splice junctions and a gene-level summary would separate processing from reduced transcription.",
+  "CURRENT_STATE": "Check compatible read ends, alternatives, age and ambiguous assignment.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -201,23 +201,28 @@
       "steps": [
         {
           "step": "Which Syn2 transcripts are affected?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
         },
         {
           "step": "Can effective length and annotation reconcile the discrepancy?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
         },
         {
           "step": "What sequence would separate the models?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
         },
         {
           "step": "Does the sign repeat across regions and deletion contexts?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
         }
       ]
     }
@@ -264,6 +269,14 @@
     "decision": "Keep complexin-dependent timing separate from evidence of protein loss.",
     "gap": "Syn2 mismatch exceeds common normalization.",
     "next": "Test transcript identity, scaling, discriminating sequence and development.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T23:19:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md",
+    "decision": "Annotation explains the Syn2 discrepancy relative to Cplx2.",
+    "gap": "No mutant endpoint or protein measurement.",
+    "next": "Check compatible read ends, alternatives, age and ambiguous assignment.",
     "release": "Local only"
   }
 }
