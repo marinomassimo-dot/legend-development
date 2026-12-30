@@ -1,0 +1,31 @@
+{
+  "id": "par-mask334",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "clocks334.md",
+  "line": 7,
+  "topics": [
+    "GABA-A",
+    "Peak",
+    "Inhibitory charge"
+  ],
+  "related": [
+    "finding:par-tail334",
+    "finding:par-gaps334"
+  ],
+  "context": "WWOX · cycle 334 · public research",
+  "endpoint": "Counterexample",
+  "finding": "Combining current shape with slower release recovery can give a near-normal second peak despite a tail ratio of 0.534.",
+  "limits": "Illustrative product only. The inputs come from different experiments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.57",
+  "evidence_sets": [
+    "pmid-24554721",
+    "pmid-28099850",
+    "pmid-11050111"
+  ],
+  "show_limits": true,
+  "source_blob": "1a84e11292f039ad37eac17ef07ab306a0fcbe31",
+  "portfolio": "RP-082",
+  "pmid": "24554721"
+}

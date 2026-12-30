@@ -7935,3 +7935,58 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The functional comparison has pyramidal neurons in place of SST and no loss model.
 - [Cycle 329 · A transcript contrast and an independent chloride challenge](protection_activation_recovery/conditional329.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-416 — Is a different response to matched stimulation enough to assign a target-intrinsic deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 330 · RP-082.
+- **Causal statement:** Intrinsic failure should persist under direct drive bypassing incoming activity.
+- **Falsifying experiment / counter:** A disappearing deficit under direct drive would support altered recruitment or an inhibitory relay.
+- **Transfer limit to WWOX:** Use the same cell and train and monitor downstream firing. No WWOX-specific relay is established.
+- [Cycle 330 · Separate changing the animals from changing the weights](protection_activation_recovery/balance330.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-417 — Does reduced sustained firing identify exhaustion in a stimulated interneuron?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 331 · RP-082.
+- **Causal statement:** A cell-intrinsic deficit should persist when afferent withdrawal is bypassed.
+- **Falsifying experiment / counter:** A common late decline despite an early inhibitory rise is compatible with a circuit effect.
+- **Transfer limit to WWOX:** One separate cortical study, no second train or direct energetic readout.
+- [Cycle 331 · What if recruited interneurons lose their excitatory drive?](protection_activation_recovery/drive331.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-418 — Does an improving inhibitory rate mean useful output has recovered?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 332 · RP-082.
+- **Causal statement:** A functional intervention should preserve a detectable second weak response.
+- **Falsifying experiment / counter:** In the plotting arrays the excitatory average continues to fall even when the inhibitory average rises.
+- **Transfer limit to WWOX:** No stimulus discrimination endpoint in the extracted arrays.
+- [Cycle 332 · The minimum is part of the scale](protection_activation_recovery/scale332.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-419 — Could a functional human signal independently justify advancing the pair?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 333 · RP-082.
+- **Causal statement:** A prospectively defined interpretable functional effect could support a measurement strategy.
+- **Falsifying experiment / counter:** The external exploratory endpoint is sensitive to selection and does not establish compound complementarity.
+- **Transfer limit to WWOX:** No WWOX study in these sources. No estimate of efficacy.
+- [Cycle 333 · What did AUT00206 change beyond an imaging response?](protection_activation_recovery/hearing333.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-420 — Would the time of maximal separation identify the component needing support?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 334 · RP-082.
+- **Causal statement:** Distinct rate constants might lead to diagnostic timing differences.
+- **Falsifying experiment / counter:** Simple recovery curves from unrelated processes yield similar times of maximal separation.
+- **Transfer limit to WWOX:** These are calculated illustrations only, not inferred rates in the disease.
+- [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](protection_activation_recovery/clocks334.md) · RP-082
+- **Not medical advice.**

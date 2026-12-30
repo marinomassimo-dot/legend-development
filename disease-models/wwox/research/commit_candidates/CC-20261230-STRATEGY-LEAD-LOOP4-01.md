@@ -97,3 +97,23 @@ The transporter pattern merits a within-stratum check. Weaken the prolonged-upta
 ### [Cycle 329 · A transcript contrast and an independent chloride challenge](../protection_activation_recovery/conditional329.md)
 
 Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy. The functional comparison has pyramidal neurons in place of SST and no loss model.
+
+### [Cycle 330 · Separate changing the animals from changing the weights](../protection_activation_recovery/balance330.md)
+
+Withdraw the inference of consistently stronger guide engagement in PV. Add an inhibitory relay to the recruitment comparison. Use the same cell and train and monitor downstream firing. No WWOX-specific relay is established.
+
+### [Cycle 331 · What if recruited interneurons lose their excitatory drive?](../protection_activation_recovery/drive331.md)
+
+Test a recurrent feedback explanation before interpreting a late firing loss as energetic exhaustion. One separate cortical study, no second train or direct energetic readout.
+
+### [Cycle 332 · The minimum is part of the scale](../protection_activation_recovery/scale332.md)
+
+Do not count return from a fitted minimum as independent support for rescue. Check absolute output. No stimulus discrimination endpoint in the extracted arrays.
+
+### [Cycle 333 · What did AUT00206 change beyond an imaging response?](../protection_activation_recovery/hearing333.md)
+
+Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison. No WWOX study in these sources. No estimate of efficacy.
+
+### [Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](../protection_activation_recovery/clocks334.md)
+
+A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism. These are calculated illustrations only, not inferred rates in the disease.

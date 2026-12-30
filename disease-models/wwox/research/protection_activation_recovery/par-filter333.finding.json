@@ -1,0 +1,30 @@
+{
+  "id": "par-filter333",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "hearing333.md",
+  "line": 9,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Functional preservation"
+  ],
+  "related": [
+    "finding:par-omit333",
+    "finding:par-audit333",
+    "finding:par-readout332"
+  ],
+  "context": "WWOX · cycle 333 · public research",
+  "endpoint": "Compound consequence",
+  "finding": "Weaken a combination rationale based on this external functional evidence. Compare weak-input detection with spontaneous responses.",
+  "limits": "No same-circuit exposure or pediatric transfer established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.56",
+  "evidence_sets": [
+    "nct03164876",
+    "pmid-36591873"
+  ],
+  "show_limits": true,
+  "source_blob": "36ce0b4e033ca58ba8eead2f67ccd525d05ff69b",
+  "portfolio": "RP-082"
+}

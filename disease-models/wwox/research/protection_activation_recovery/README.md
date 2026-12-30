@@ -523,3 +523,13 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 328 · An uncommon transporter contrast and a separate receptor clock](rivals328.md) · The transporter pattern merits a within-stratum check. Weaken the prolonged-uptake rationale for repeated inhibition.
 
 [Cycle 329 · A transcript contrast and an independent chloride challenge](conditional329.md) · Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy.
+
+[Cycle 330 · Separate changing the animals from changing the weights](balance330.md) · Withdraw the inference of consistently stronger guide engagement in PV. Add an inhibitory relay to the recruitment comparison.
+
+[Cycle 331 · What if recruited interneurons lose their excitatory drive?](drive331.md) · Test a recurrent feedback explanation before interpreting a late firing loss as energetic exhaustion.
+
+[Cycle 332 · The minimum is part of the scale](scale332.md) · Do not count return from a fitted minimum as independent support for rescue. Check absolute output.
+
+[Cycle 333 · What did AUT00206 change beyond an imaging response?](hearing333.md) · Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison.
+
+[Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](clocks334.md) · A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism.

@@ -2010,3 +2010,33 @@ The transporter pattern merits a within-stratum check. Weaken the prolonged-upta
 [Cycle 329 · A transcript contrast and an independent chloride challenge](../protection_activation_recovery/conditional329.md) · [Paired review](2026-12-30.52.json)
 
 Weaken a transporter-specific inference. Test chloride recovery independently of receptor efficacy.
+
+### Cycle 330 · 2026-12-30 14:22:43 UTC
+
+[Cycle 330 · Separate changing the animals from changing the weights](../protection_activation_recovery/balance330.md) · [Paired review](2026-12-30.53.json)
+
+Withdraw the inference of consistently stronger guide engagement in PV. Add an inhibitory relay to the recruitment comparison.
+
+### Cycle 331 · 2026-12-30 14:24:34 UTC
+
+[Cycle 331 · What if recruited interneurons lose their excitatory drive?](../protection_activation_recovery/drive331.md) · [Paired review](2026-12-30.54.json)
+
+Test a recurrent feedback explanation before interpreting a late firing loss as energetic exhaustion.
+
+### Cycle 332 · 2026-12-30 14:25:23 UTC
+
+[Cycle 332 · The minimum is part of the scale](../protection_activation_recovery/scale332.md) · [Paired review](2026-12-30.55.json)
+
+Do not count return from a fitted minimum as independent support for rescue. Check absolute output.
+
+### Cycle 333 · 2026-12-30 14:27:13 UTC
+
+[Cycle 333 · What did AUT00206 change beyond an imaging response?](../protection_activation_recovery/hearing333.md) · [Paired review](2026-12-30.56.json)
+
+Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison.
+
+### Cycle 334 · 2026-12-30 14:28:15 UTC
+
+[Cycle 334 · A nearly recovered peak can conceal a loss of late inhibition](../protection_activation_recovery/clocks334.md) · [Paired review](2026-12-30.57.json)
+
+A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism.

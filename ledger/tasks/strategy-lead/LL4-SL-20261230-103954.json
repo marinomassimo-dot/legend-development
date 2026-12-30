@@ -836,18 +836,183 @@
       "steps": [
         {
           "step": "Does a common source restriction or the finer reweighting explain the transporter sign change?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/balance330.md"
         },
         {
           "step": "Is the apparent PV versus SST difference in Wwox itself reproduced at matched guide strength?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/balance330.md"
         },
         {
           "step": "Can an inhibitory relay invert the sign expected from rescuing inhibition of an interneuron?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/balance330.md"
         },
         {
           "step": "Which readout would justify choosing a recruitment intervention over a receptor intervention alongside chloride rescue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/balance330.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.53.json"
+        }
+      ],
+      "finished": "2026-12-30T14:22:43Z"
+    },
+    "OBJ_331": {
+      "order": 331,
+      "started": "2026-12-30T14:23:16Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/balance330.md",
+      "steps": [
+        {
+          "step": "Does measured disinhibition survive a cell-specific interruption of a competing route?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive331.md"
+        },
+        {
+          "step": "Which timing and input signatures distinguish inhibition of one interneuron by another from direct inhibition of the principal neuron?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive331.md"
+        },
+        {
+          "step": "Can onset and maintenance diverge when the same cell class is recruited repeatedly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive331.md"
+        },
+        {
+          "step": "Which sign of a network response would rule out a useful receptor or ion intervention even with improved single-cell readouts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive331.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.54.json"
+        }
+      ],
+      "finished": "2026-12-30T14:24:34Z"
+    },
+    "OBJ_332": {
+      "order": 332,
+      "started": "2026-12-30T14:24:49Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/drive331.md",
+      "steps": [
+        {
+          "step": "Do the two PV expression series differ at the same relative input as well as by fitted slopes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/scale332.md"
+        },
+        {
+          "step": "Can increasing direct drive reverse the local inhibitory sign while keeping principal neurons suppressed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/scale332.md"
+        },
+        {
+          "step": "Is the direction of the inhibitory response stable when baseline activity falls, and which state comparisons can be matched?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/scale332.md"
+        },
+        {
+          "step": "Which simultaneous output would expose over-suppression without mistaking it for improved control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/scale332.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.55.json"
+        }
+      ],
+      "finished": "2026-12-30T14:25:23Z"
+    },
+    "OBJ_333": {
+      "order": 333,
+      "started": "2026-12-30T14:25:44Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/scale332.md",
+      "steps": [
+        {
+          "step": "Does actual AUT00206 exposure have a measured functional endpoint beyond reduced neuroimaging activation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/hearing333.md"
+        },
+        {
+          "step": "Which conclusions survive the published denominator and outlier rule?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/hearing333.md"
+        },
+        {
+          "step": "Is the functional measure present in the registry and is there independent corroboration in the same disease?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/hearing333.md"
+        },
+        {
+          "step": "Which functional selectivity control should precede a compound comparison in Wwox loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/hearing333.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.56.json"
+        }
+      ],
+      "finished": "2026-12-30T14:27:13Z"
+    },
+    "OBJ_334": {
+      "order": 334,
+      "started": "2026-12-30T14:27:24Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/hearing333.md",
+      "steps": [
+        {
+          "step": "Can early charge improve while late inhibition falls at realistic relative times even when total charge is similar?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clocks334.md"
+        },
+        {
+          "step": "Which recovery intervals best distinguish release machinery from persistence of a postsynaptic disturbance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clocks334.md"
+        },
+        {
+          "step": "Can the two effects offset one another and make a normal-looking response uninformative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clocks334.md"
+        },
+        {
+          "step": "Which measurements would warrant a chloride partner, a receptor comparison or neither?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/clocks334.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.57.json"
+        }
+      ],
+      "finished": "2026-12-30T14:28:15Z"
+    },
+    "OBJ_335": {
+      "order": 335,
+      "started": "2026-12-30T14:28:26Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/clocks334.md",
+      "steps": [
+        {
+          "step": "Can plausible variation in starting depletion reverse which process appears to recover first?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which minimum set of independent readouts separates attenuated discharge from receptor recovery and loss of effective driving force?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does a third challenge separate mechanisms that give identical first and second peaks?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which functional decision would survive if an unmeasured release fraction remained unknown?",
           "status": "TODO"
         },
         {
@@ -873,20 +1038,20 @@
       "reader": "Kepler",
       "brief": "Nell’intersezione Np65–GABA-A–PMCA quale osservazione distingue riduzione della disponibilità recettoriale da diversa cinetica della carica, con lo stesso input? Cerca la controprova più forte e il controllo che cambia il confronto AUT00206 + OV350. Considera PMID 24554721 e 43099216.",
       "method": "Persistent continuity specifically requested. CLI local list and last turn read. Complementary questions to avoid duplicated calculations.",
-      "state": "pending",
+      "state": "returned",
       "utc": "2026-12-30T10:51:16Z",
-      "evidence": "Accepted once via CLI. Awaiting substantive attributed response. No restart.",
-      "last_update": "2026-12-30T10:51:30Z"
+      "evidence": "Kepler suggests measuring early and late charge at fixed GABA and electrochemical driving force alongside surface receptors. The calculated single-exponential crossing at 21.3 ms from the global neuroplastin loss is a model. Reserve OV350 for a persistent native chloride deficit.",
+      "last_update": "2026-12-30T14:26:41Z"
     },
     {
       "id": "SL306-LA-3012",
       "reader": "Lavoisier",
       "brief": "Per la ripresa inibitoria in deficit WWOX, come separare reclutamento, ingresso di calcio e carica per spike quando il primo stimolo è di nuovo efficace? Cerca la controprova che cambierebbe la scelta tra un intervento sulla scarica e sul recupero terminale. Nessuna sovrapposizione con eventuali lavori tuoi, riusa risultati pubblici pertinenti.",
       "method": "Persistent continuity specifically requested. CLI local list and last turn read. Complementary questions to avoid duplicated calculations.",
-      "state": "pending",
+      "state": "returned",
       "utc": "2026-12-30T10:51:16Z",
-      "evidence": "Accepted once via CLI. Awaiting substantive attributed response. No restart.",
-      "last_update": "2026-12-30T10:51:30Z"
+      "evidence": "Lavoisier independently separates axonal arrivals, calcium per arrival, charge with failures and response to preserved release. Retain the recovery interval even if the first peak is restored. Kv3 blockade cannot establish the reverse action of a modulator. Check the synaptotagmin comparison separately.",
+      "last_update": "2026-12-30T14:20:55Z"
     },
     {
       "id": "SL306-GA-3012",
@@ -1000,7 +1165,7 @@
     }
   ],
   "RELEASE_STATUS": "Cycles through 319 integrated on local main at 2350aa3df. Changed-file precheck 753 files, zero blocks. Manual comparison of flagged generated HTML against 0febab085 found only receipt counters changed. Clean-clone battery 20261230-125820-9cacedfb, full release and online verification tracked separately.",
-  "NEXT_ACTION": "Does a common source restriction or the finer reweighting explain the transporter sign change? ",
+  "NEXT_ACTION": "Can plausible variation in starting depletion reverse which process appears to recover first? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -1011,8 +1176,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T14:15:19Z",
-  "LAST_VERIFIED_BASE": "3615380cbf69390a4f79697216dacbcf4e6bae1e",
+  "UPDATED_UTC": "2026-12-30T14:28:26Z",
+  "LAST_VERIFIED_BASE": "4964c82a6cd0a7e138e4a014e71b0fcb48fdeda4",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -1037,7 +1202,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/conditional329.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/clocks334.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -1550,6 +1715,94 @@
       "par-targetrna329",
       "par-optcl329",
       "par-criteria329"
+    ]
+  },
+  "WAVE_330_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/balance330.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/balance330.md#next-four",
+    "review": "2026-12-30.53",
+    "decision": "Withdraw the inference of consistently stronger guide engagement in PV. Add an inhibitory relay to the recruitment comparison. Neither site-specific exposure nor functional delivery has been established.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:22:43Z",
+    "reviewed_pairs": [
+      "azd7325-ov350",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-weights330",
+      "par-strength330",
+      "par-relay330",
+      "par-route330"
+    ]
+  },
+  "WAVE_331_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/drive331.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/drive331.md#next-four",
+    "review": "2026-12-30.54",
+    "decision": "Test a recurrent feedback explanation before interpreting a late firing loss as energetic exhaustion. Require input-specific preservation and downstream inhibition. No pair promoted.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:24:34Z",
+    "reviewed_pairs": [
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-loop331",
+      "par-onset331",
+      "par-bins331",
+      "par-coverage331",
+      "par-overshoot331"
+    ]
+  },
+  "WAVE_332_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/scale332.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/scale332.md#next-four",
+    "review": "2026-12-30.55",
+    "decision": "Do not count return from a fitted minimum as independent support for rescue. Check absolute output. No change to the hold or exposure assessment.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:25:23Z",
+    "reviewed_pairs": [
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-calib332",
+      "par-rates332",
+      "par-statev332",
+      "par-readout332"
+    ]
+  },
+  "WAVE_333_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/hearing333.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/hearing333.md#next-four",
+    "review": "2026-12-30.56",
+    "decision": "Weaken the human function argument for the pair. Keep the mechanistic single-probe comparison. No evidence of co-exposure. One adult trial contributes several endpoints.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:27:13Z",
+    "reviewed_pairs": [
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-win333",
+      "par-omit333",
+      "par-audit333",
+      "par-filter333"
+    ]
+  },
+  "WAVE_334_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/clocks334.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/clocks334.md#next-four",
+    "review": "2026-12-30.57",
+    "decision": "A nearly normal second peak can mask a much smaller late area. Timing alone does not localize the mechanism. No model-based delivery inference or promotion.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T14:28:15Z",
+    "reviewed_pairs": [
+      "azd7325-ov350",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-tail334",
+      "par-gaps334",
+      "par-mask334",
+      "par-gaptest334"
     ]
   }
 }

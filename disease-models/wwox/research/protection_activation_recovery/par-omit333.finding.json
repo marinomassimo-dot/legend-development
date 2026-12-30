@@ -1,0 +1,26 @@
+{
+  "id": "par-omit333",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "hearing333.md",
+  "line": 5,
+  "topics": [
+    "AUT00206",
+    "Selection"
+  ],
+  "related": [
+    "finding:par-win333"
+  ],
+  "context": "WWOX · cycle 333 · public research",
+  "endpoint": "Selection",
+  "finding": "The apparent 2.2 dB contrast becomes 3.36 after a post hoc exclusion. The reported significance belongs to the latter comparison.",
+  "limits": "Original group denominators for the continuous comparison could not be verified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.56",
+  "evidence_sets": [
+    "nct03164876"
+  ],
+  "show_limits": true,
+  "source_blob": "36ce0b4e033ca58ba8eead2f67ccd525d05ff69b",
+  "portfolio": "RP-082"
+}

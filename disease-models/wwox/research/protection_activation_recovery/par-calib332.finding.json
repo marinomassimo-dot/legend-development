@@ -1,0 +1,28 @@
+{
+  "id": "par-calib332",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "scale332.md",
+  "line": 3,
+  "topics": [
+    "Normalization",
+    "PV",
+    "Circuit gain"
+  ],
+  "related": [
+    "finding:par-coverage331"
+  ],
+  "context": "WWOX · cycle 332 · public research",
+  "endpoint": "Calibration",
+  "finding": "Normalization uses a fitted inhibitory minimum. Eight of 42 viral and two of 27 transgenic units change classification by slope versus point contrast.",
+  "limits": "The same recording data set the scale and the response. No absolute input equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.55",
+  "evidence_sets": [
+    "pmid-32598278"
+  ],
+  "show_limits": true,
+  "source_blob": "4ff92590e3058fafc82aedcb01c50c3aba7c682d",
+  "portfolio": "RP-082",
+  "pmid": "32598278"
+}

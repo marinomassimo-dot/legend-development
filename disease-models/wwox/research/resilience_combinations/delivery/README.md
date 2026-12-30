@@ -4,6 +4,36 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 334 · 2026-12-30 14:28:15 UTC
+
+[Paired delivery review](2026-12-30.57.json) · [Evidence and decision](../../protection_activation_recovery/clocks334.md)
+
+No model-based delivery inference or promotion.
+
+### Cycle 333 · 2026-12-30 14:27:13 UTC
+
+[Paired delivery review](2026-12-30.56.json) · [Evidence and decision](../../protection_activation_recovery/hearing333.md)
+
+No evidence of co-exposure. One adult trial contributes several endpoints.
+
+### Cycle 332 · 2026-12-30 14:25:23 UTC
+
+[Paired delivery review](2026-12-30.55.json) · [Evidence and decision](../../protection_activation_recovery/scale332.md)
+
+No change to the hold or exposure assessment.
+
+### Cycle 331 · 2026-12-30 14:24:34 UTC
+
+[Paired delivery review](2026-12-30.54.json) · [Evidence and decision](../../protection_activation_recovery/drive331.md)
+
+Require input-specific preservation and downstream inhibition. No pair promoted.
+
+### Cycle 330 · 2026-12-30 14:22:43 UTC
+
+[Paired delivery review](2026-12-30.53.json) · [Evidence and decision](../../protection_activation_recovery/balance330.md)
+
+Neither site-specific exposure nor functional delivery has been established.
+
 ### Cycle 329 · 2026-12-30 14:14:42 UTC
 
 [Paired delivery review](2026-12-30.52.json) · [Evidence and decision](../../protection_activation_recovery/conditional329.md)
