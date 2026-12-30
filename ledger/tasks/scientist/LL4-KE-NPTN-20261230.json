@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "Initial view. A pump effect might change delivery rather than recipient conductance. Explore First 3.5 Experimental alternative. Cell class and developmental stage could reverse transfer, and messenger abundance can miss pump stabilization.",
+  "CURRENT_STATE": "First judgment. A maturation difference may explain the relative decline. Explore First 3.5 Experimental alternative. Reference sets enriched for other decay-tagged neuronal RNA could track the change. Compare against both. Check locus-specific assignment.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -297,18 +297,48 @@
       "steps": [
         {
           "step": "Where is PMCA2a found and excluded?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
         },
         {
           "step": "What does selective deletion do to pumps?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
         },
         {
           "step": "Is splice-specific support identifiable in WWOX?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
         },
         {
           "step": "How would this change interpretation of a second compound?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Does decay annotation give a rival explanation?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What happens with PV and interneuron references?",
+          "status": "TODO"
+        },
+        {
+          "step": "Check exact version, neighboring models and sampling.",
+          "status": "TODO"
+        },
+        {
+          "step": "Which decision survives?",
           "status": "TODO"
         },
         {
@@ -383,6 +413,14 @@
     "decision": "Keep ionic branch conditional. Do not equate greater GABA-A conductance with more useful charge.",
     "gap": "Unlinked cell sets and test discrepancy. Voltage is an imperfect separation.",
     "next": "Check pump deployment and splicing.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T17:01:41+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n9.md",
+    "decision": "Recover a previously filtered Atp2b2 transcript, conditional indicator only.",
+    "gap": "Possible RNA decay and PV developmental composition, no evidence of local protein.",
+    "next": "Stress-test against within-library reference panels.",
     "release": "Local only"
   }
 }
