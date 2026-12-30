@@ -4,13 +4,13 @@ from pathlib import Path
 src=Path(__file__).resolve().parent
 def verify(d,early,primary):
     cmds=[['read_analysis',d/'ves'],['replay',d/'ves'],['short_compare',d,'hs'],['short_controls','hs'],
-          ['a1_decompose'],['swap'],['underfill'],['transfer']]
-    inputs=['input_panel.tsv','homology.tsv','a1_inputs.tsv','short_reads.sha256','read.sha256']
+          ['a1_decompose'],['swap'],['underfill'],['transfer'],['salvage'],['kinetics']]
+    inputs=['nuclei.tsv','input_panel.tsv','homology.tsv','a1_inputs.tsv','short_reads.sha256','read.sha256']
     if not early:
         cmds.append(['geometry',d/'ves'])
         inputs.append('offset.sha256')
     if primary:
-        cmds.extend([['peak_bounds',d/'bms.xlsx'],['trace_audit',d/'bms.xlsx'],['ampk',d],
+        cmds.extend([['peak_bounds',d/'bms.xlsx'],['trace_audit',d/'bms.xlsx'],['ampk',d],['covariance',d/'bms.xlsx'],
             ['mixture',d,'92'],['mixture',d,'100'],['short_compare',d,'mm92'],['short_controls','mm92']])
         inputs.extend(['geo.sha256','a1.sha256'])
     with tempfile.TemporaryDirectory() as work:
