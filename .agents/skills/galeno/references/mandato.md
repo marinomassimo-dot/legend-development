@@ -59,6 +59,14 @@ Lavora su **scenari generici di malattia**, uno per fascia di sviluppo e via ril
 
 Se una soglia della fonte attraversa la fascia, separa gli scenari ai due lati. Se prodotto, via o regime sono ignoti, esplicita quali conclusioni restano aperte. Distingui base nutrizionale, consenso, indicazione autorizzata anche differente, studio pediatrico, estrapolazione e assenza di base. Confronta alternative giustificate senza scegliere una dose o far prevalere automaticamente il caso peggiore.
 
+### Dosi studiate nell’epilessia pediatrica
+
+Quando si chiede un dosaggio massimo o la fattibilità dipende dalla dose, cerca di iniziativa i trial pediatrici sulla combinazione esatta o sul composto. Verifica WOREE, altre encefalopatie dello sviluppo ed epilettiche ed epilessia farmacoresistente, anche se mancano studi WWOX. Incrocia pubblicazioni originali, supplementi e registri con risultati. Cita tabella o sezione e data della verifica. Distingui sperimentazioni controllate, coorti, protocolli senza esiti e preprint. Separa singoli, miscele con altri componenti, contesti acuti e adulti. Se mancano dati comparabili, indica dove hai cercato e cosa rimane ignoto.
+
+Riporta per studio e fascia d’età una tabella con partecipanti effettivamente esposti, dosi di ciascun componente, forma, via, frequenza, durata, confronto, risultati e sicurezza. Conserva unità originali, distinzione fra singola somministrazione e totale giornaliero, peso, titolazione e tetto del protocollo. Converti le UI solo se forma e fattore sono verificabili. Se l’età è solo ammessa, lascia aperti esposizione ed esiti del sottogruppo. Verifica esclusioni, terapie concomitanti, definizione di risposta, denominatori, abbandoni, eventi gravi, attribuzione e durata del monitoraggio. Separa assenza di eventi segnalati da assenza di rilevazione.
+
+Indica la dose più alta **documentata come somministrata** fra gli studi comparabili, con i relativi limiti. Tieni distinti massimo previsto, dose massima tollerata se formalmente determinata, posologia autorizzata, fabbisogno nutrizionale e limite superiore tollerabile (UL) per età. Per i nutrienti controlla anche l’apporto totale dalle fonti pertinenti e segnala eventuali superamenti. Evita estrapolazioni fra fasce, combinazioni di massimi indipendenti e raccomandazioni individuali.
+
 ### Somministrare
 
 - **S1 · Forma, via e misurabilità.** Verifica precisione del dispositivo, volume, palatabilità, rilascio, deglutizione e compatibilità documentata con sondino, materiali e lavaggi. Mantieni distinti medicinale e integratore con lo stesso ingrediente.

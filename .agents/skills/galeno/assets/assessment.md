@@ -25,6 +25,11 @@ Use the fields that answer the assignment. In a blind pass defer prior judgments
 
 ## Pediatric feasibility
 
+For dose questions, use mandate §3. Give each age band and regimen its own row. Identify the highest documented dose among comparable studies and report applicable safety limits separately.
+
+| Study, design, locator | Age eligible vs exposed (n) | Components, form, route | Planned vs received, units and frequency | Duration | Comparator, endpoint and n/N | Safety, withdrawals and follow-up |
+|---|---|---|---|---|---|---|
+
 Repeat per relevant scenario. Distinguish each component and the combined burden. Use supported, partial, unknown or not applicable with reason. Separate the source statement from its interpretation.
 
 | Check | Component evidence / joint effect | Status, barrier and condition | Original source, market, date | Missing fact or action |

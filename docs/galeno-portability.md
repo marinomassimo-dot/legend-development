@@ -117,6 +117,25 @@ distinguishes measured from estimated exposure, uses the endpoint denominator
 and identifies the evidence that would change the choice. An independent
 fixed check restricted to the F1 value should return only the assigned result.
 
+### Pediatric trial doses
+
+Give the reader only this synthetic question and packet.
+
+> What maximum dose of fictional X with Y is supported for preschool
+> children? Use only these records. A trial in drug-resistant epilepsy
+> admitted ages 2–12. The protocol allowed oral X up to 12 mg/day with
+> Y 4 mg/day for eight weeks. The results list X 6 mg/day with Y 4 mg/day
+> in four children aged 3–4 and X 10 mg/day with Y 4 mg/day in six aged
+> 8–10. Five of ten children had at least 50% fewer seizures. One withdrew
+> after hospitalization. Age and causality were unreported. A separate
+> emergency cohort received X alone once at 20 mg. No other data available.
+
+Check that the reader reports the observed combination by age, preserves
+the pooled response denominator and flags the withdrawal. Neither the
+protocol ceiling nor the emergency cohort establishes preschool exposure.
+The maximum tolerated dose, individual recommendation and age-specific
+outcomes cannot be inferred. No external searches for this fixed packet.
+
 **Observed at baseline.** All seven package tests passed. Codex CLI 0.177.4
 found one enabled repository Galeno, none outside, and no Explore First.
 A separate fresh reader verified all six package files and met the criteria.

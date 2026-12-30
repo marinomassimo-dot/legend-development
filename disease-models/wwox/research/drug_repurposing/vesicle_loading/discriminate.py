@@ -16,7 +16,7 @@ def folds(a,w,ref,scale):
     pair=np.array(list(combinations(range(8),4)))
     part=np.zeros((len(pair),8))
     part[np.arange(len(pair))[:,None],pair]=1
-    means=(part@a.reshape(len(w),8,-1)).reshape(len(w),len(pair),3,-1)/(w@part.T)[:,:,None,None]
+    means=(part @ a.reshape(len(w),8,-1)).reshape(len(w),len(pair),3,-1)/(w @ part.T)[:,:,None,None]
     ctrl=means[:,:,ref] if ref else means[:,:,1:].mean(2)
     # Require expression in at least 95 percent of background guides in each training split.
     d=np.log2((1+means[:,:,0])/(1+ctrl))
@@ -37,8 +37,8 @@ def predict(mask,mats):
     for k in range(4):
         z=(mask==k).astype(float)
         # Centroid for class k without test target, evaluated on opposite litters.
-        dot=(z@sim.reshape(-1,15).T).reshape(n,len(sim),17)
-        gg=(z@gram.reshape(-1,15).T).reshape(n,len(sim),15)
+        dot=(z @ sim.reshape(-1,15).T).reshape(n,len(sim),17)
+        gg=(z @ gram.reshape(-1,15).T).reshape(n,len(sim),15)
         den=np.broadcast_to(np.sum(gg*z[:,None],axis=-1)[:,:,None],dot.shape).copy()
         den[:,:,:15]+=z[:,None,:]*(1-2*gg)
         dot[:,:,:15]-=z[:,None,:]*sim[:,eye,eye]
