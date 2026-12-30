@@ -1,0 +1,74 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "TASK_ID": "LL4-KE-VES-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. In WWOX-null neurons, is synaptic vesicle recycling or filling through VGAT and V-ATPase limiting? Which compounds might compensate?",
+  "SCOPE": "Kepler, operator selected question. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T10:06:58Z",
+  "DEADLINE_UTC": "2026-12-30T14:06:58Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "DEPENDENCIES": [
+    "Public sources",
+    "a91774258",
+    "G65KE30, prior exploratory contrast (retest necessary)"
+  ],
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
+  "CURRENT_STATE": "V1. Energy-dependent retrieval and transmitter filling remain distinct, both can masquerade as failure of recruitment.",
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "HANDOFFS": {
+    "V1-F": {
+      "request": "Independent first direction from neutral physiology packet",
+      "method": "fresh background reader, empty context. Requested medium effort. One active at a time.",
+      "status": "returned",
+      "utc": "2026-12-30T10:09:07+00:00",
+      "detail": "Explore First 3.5. Independent packet reader, no prior ranking, proposes substrate versus filling, including vigabatrin only if phasic work improves. Neutral direction, not evidence review. System-selected runtime, no identity inheritance."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Which Wwox measurements address readiness, GABA per fusion or neither?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does the closest filling intervention separate vesicle availability from content?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which competing mechanism reproduces the same fatigue and recovery?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which chemical discriminator changes the branch choice at comparable activity?",
+          "status": "TODO"
+        },
+        {
+          "step": "Record limits, provenance, choices and next comparisons.",
+          "status": "TODO"
+        }
+      ]
+    }
+  },
+  "METHOD": "Explore First 3.5 Experimental available. Free assessment followed by bidirectional search. Preserve blind and fixed readings. Galeno 2.0 for feasibility."
+}
