@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "First view. A residual ionic failure is a necessary entry criterion for a transporter explanation. Explore First 3.5 Experimental alternative. Restoration of timing can itself spare or increase the chloride load, altering the apparent value of a second probe.",
+  "CURRENT_STATE": "First view. The specific presynaptic carrier is uncertain and useful output missing. Explore First 3.5 Experimental alternative. Evidence overlap or a misleading denominator may explain apparent convergences.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -447,18 +447,48 @@
       "steps": [
         {
           "step": "Take away all expression evidence.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
         },
         {
           "step": "Invert the apparent partner effect and test harm avoidance.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
         },
         {
           "step": "Define a useful response with a common denominator.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
         },
         {
           "step": "Check which discriminator can change selection.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Audit source families and outcomes.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Check reproducibility of priority contrasts.",
+          "status": "TODO"
+        },
+        {
+          "step": "Check visibility and limitations on derived cards.",
+          "status": "TODO"
+        },
+        {
+          "step": "Preserve a falsifiable next decision and remaining gap.",
           "status": "TODO"
         },
         {
@@ -573,6 +603,14 @@
     "decision": "Retain functional interest. Do not require phosphorylation as a proxy for response.",
     "gap": "Conference and preprint abstracts, neuronal engagement and sampling unresolved.",
     "next": "Synthesize causal sequence and prespecify stopping conditions for the add-on.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-30T17:16:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n14.md",
+    "decision": "Comparison against both singles can still miss a return to the unperturbed state. Require all three comparisons.",
+    "gap": "Not a clean factorial. No direct drug pair data.",
+    "next": "Reproduce analyses and weigh what remains unknown.",
     "release": "Local only"
   }
 }

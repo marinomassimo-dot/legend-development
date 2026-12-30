@@ -39,3 +39,7 @@ mkdir "$O/regulator"
 python3 -B regulator.py "$M" "$O/regulator"
 for t in regulator/*.tsv;do cmp "$t" "$O/$t";done
 echo "Regulator extension matched"
+mkdir "$O/margins"
+python3 -B margins.py "$B" "$O/margins"
+cmp margins/duration.tsv "$O/margins/duration.tsv"
+echo "Margins matched"
