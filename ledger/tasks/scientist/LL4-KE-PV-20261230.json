@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Check actual phase on the corrected alignments.",
+  "CURRENT_STATE": "Separate molecular identity and functional efficacy.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -221,6 +221,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n6.md"
         }
       ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Verify coordinate access and read support by library.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Measure chains with both anchors.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Expose alternative paths and dependence on truncation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Compare with assigned RNA and state what remains unidentified.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -272,6 +302,14 @@
     "decision": "Separate normal developmental direction from fitted age.",
     "gap": "Estimator choice changes scale and inhibitory cells lack coverage.",
     "next": "Check actual phase on the corrected alignments.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T19:08:48+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n7.md",
+    "decision": "Do not assign a unique pump tail from the 172-base entry.",
+    "gap": "Normal reference and local corrected alignments, protein unmeasured.",
+    "next": "Separate molecular identity and functional efficacy.",
     "release": "Local only"
   }
 }

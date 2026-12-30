@@ -1,0 +1,6 @@
+model	ORF_aa	matches_human_A_of20	ETSL	last_junction_minus_stop_end_nt
+172+0	1160	4	0	-26
+172+55	1154	20	0	47
+172+58	1154	20	0	50
+172+127	1154	20	0	119
+skip	1198	6	1	-312
