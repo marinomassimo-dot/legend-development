@@ -49,3 +49,9 @@ Each row gives four results and the remaining decision boundary. All rows are lo
 [Attribution](n1.md), [pharmacology](pharmacology.md) and [midpoint perspective](n10.md). Kepler led the analyses, applying Explore First 3.5 Experimental after first judgment to consider timing, contact mix, competing endings, unwanted rebound and assay dependence. Three separate contributions generated alternatives. Their scope included a Galeno v2.0 pharmacology check. No formal blind verdict. Targeted coverage of papers is recorded separately from data calculations. The [next four questions](n17.md#four-questions-left-open) remain unassigned.
 
 [Provisional protein mechanism](../lead_staging/scientist/timing-ending.json) and [provisional return mechanism](../lead_staging/scientist/timing-pause.json). The first can fail while the second survives. The converse is also possible.
+
+## Local evidence check
+
+At 7e06748e9, a clean-directory replay and coverage audit matched **78 recalculated tables, 11,813 data rows**, with five additional cached inputs. Two earlier checks started while more outputs were added and correctly stopped on the newly introduced tables. The frozen replay covered those tables as well. This reconstructs the summaries from verified intermediates. It does not duplicate acquisition of the original archives. The offline package runs the smaller check above.
+
+The 22 finding briefs and 42 directed links to related questions in the committed local graph preserve source, attribution, endpoint, context, depth, classification, limitations and evidence labels. Eleven briefs reuse GSE215425. These links support navigation only. Twenty targeted reading records cover 17 distinct PMIDs. No paper is promoted to a complete review by the number of targeted checks. The two provisional records remain distinct from established biology.

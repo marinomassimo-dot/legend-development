@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Could the extreme within-label observations reflect wholesale label mismatch or broad acquisition changes? Compare without the processed reference and then behind the splice share, before consolidation.",
+  "CURRENT_STATE": "Profiles pair directly. The first-mate discrepancy survives preferential raw-count omission but not every Q20 sign check. Keep timing ahead of drug pairing. Verify delivery, map and task status at close.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -567,23 +567,27 @@
       "steps": [
         {
           "step": "Does each R1 profile identify the other acquisition of its label without the author matrix?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
         },
         {
           "step": "Do the largest Atp2b2 deviations coincide with unusually broad changes across genes?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
         },
         {
           "step": "Does less informative depth alone explain the Atp2b2 discrepancy or do competing joins move differently?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
         },
         {
           "step": "Do independent recalculation, Atlas and the handoff preserve the revised interpretation?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "IN_PROGRESS"
         }
       ]
     }
@@ -726,5 +730,12 @@
     "gap": "Origin of disagreement remains open.",
     "next": "Test paired global concordance, change across other genes, local component rates, and decision after independent replay.",
     "release": "Local only"
+  },
+  "CHECKPOINT_18": {
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n18.md",
+    "checked": "7e06748e9",
+    "readout": "78 recalculated tables plus 5 cached inputs. All 22 briefs and 42 question links verified. Final local integration pending.",
+    "method": "Explore First 3.5 Experimental used across the run. Galeno v2.0 method perspective T10-G. No blinded adjudication claimed.",
+    "contrary": "One selected label has the most global drift. The two pump signals lack a stable common direction. Return timing remains unmeasured in WWOX."
   }
 }
