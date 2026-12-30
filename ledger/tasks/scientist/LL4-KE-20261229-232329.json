@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "Active K5. Original clock retained.",
+  "CURRENT_STATE": "Active K6. Original clock retained.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -95,6 +95,17 @@
       "evidence": "Independent algebra only. The reader derived a maximum retention near 0.681 and minimum required SD near 34.94 pA, without receiving a prior answer.",
       "impact": "Agreement conditional on units. Retain the bound as a model check only. Do not assign a change in production.",
       "at_received": "2026-12-30T02:35:38Z"
+    },
+    "K5-F": {
+      "method": "Independent strategic reader, empty context, packet only",
+      "revision": "da65e06bb",
+      "request": "Where invest next two hours given mixed neuronal, reference and activity findings?",
+      "status": "received",
+      "reader": "k5_fresh",
+      "at_dispatched": "2026-12-30T02:50:34Z",
+      "evidence": "Independent empty-context packet reader prioritized repeated inhibition with measured pH recovery. An improvement in pH alone does not resolve recruitment and native chloride.",
+      "impact": "Start from direct public paired physiology, challenge RNA denominators concurrently. Defer specific transporter attribution.",
+      "at_received": "2026-12-30T02:51:14Z"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -224,18 +235,48 @@
       "steps": [
         {
           "step": "Does the disagreement at ADORA1 reflect position in the transcript or mainly sparse junction coverage, and does it affect SLC16A7?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
         },
         {
           "step": "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
         },
         {
           "step": "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
         },
         {
           "step": "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        },
+        {
+          "step": "Verify records and next four",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Is preserved terminal pH necessary for repeated inhibitory output in any public matched physiology comparison?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which functional effect would redirect the comparison of buffers, currents and fuel support?",
           "status": "TODO"
         },
         {
@@ -319,6 +360,25 @@
       "Can a broader contribution of precursors and glia recreate the transporter and synaptic pattern simultaneously?",
       "Does this test reject ordinary variation even between unperturbed cultures or when labels are rearranged?",
       "Which functional comparison survives the possibility that terminal fuel transport and bicarbonate handling are entangled?"
+    ]
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T02:52:27Z",
+    "evidence": "disease-models/wwox/research/evoked_recovery_20261229/k5.md",
+    "findings": [
+      "Coding and tail support a fall in the ADORA1 to ADK ratio",
+      "Mixture misfit conditional on GAD1 and SLC4A8",
+      "Even seven of twelve WT splits with single-state control pair lack strict fit",
+      "Use local pH calibration and separate scission from reacidification"
+    ],
+    "change": "Test absolute repeated inhibition with measured acid recovery.",
+    "limits": "Unknown local physiology and mixture uncertainty.",
+    "release": "Local research branch only. No publication.",
+    "next_questions": [
+      "Is preserved terminal pH necessary for repeated inhibitory output in any public matched physiology comparison?",
+      "Which measured signal can separate recovery of vesicle handling from altered recruitment or acid-sensitive reporting?",
+      "Does the dependence on GAD1 and SLC4A8 persist with independent inhibitory markers, RNA assignment choices and denominator floors?",
+      "Which functional effect would redirect the comparison of buffers, currents and fuel support?"
     ]
   }
 }

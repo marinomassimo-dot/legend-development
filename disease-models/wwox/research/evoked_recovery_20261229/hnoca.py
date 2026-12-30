@@ -5,7 +5,7 @@ import sys,json,time,zlib,hashlib,gzip
 sys.path.insert(0,str(Path(__file__).parent.parent/'axonal_reserve_20261225'))
 from fetch import get
 root='https://cells.ucsc.edu/hnoca/all/'
-fields='assay_differentiation assay_type_differentiation assay_sc disease bio_sample cell_line organoid_age_days publication total_counts annot_level_1 annot_level_2 annot_ntt_rev2 annot_region_rev2 suspension_type'.split()
+fields='assay_differentiation assay_type_differentiation assay_sc disease bio_sample cell_line organoid_age_days publication total_counts annot_level_1 annot_level_2 annot_ntt_rev2 annot_region_rev2 suspension_type gm state_exact'.split()
 targets='SLC4A8 SLC4A10 ADORA1 SLC16A7 KCNQ2 HCN2 KCNQ3 SLC12A5 SLC12A2 SLC6A8 SLC17A7 GAD1 SYN1 SNAP25 SYT1 SLC4A4 SLC4A7 WWOX ADK MPC1 DCX SLC32A1 PVALB ATP1A3 SV2A'.split()
 def obtain(d,meta_only=False):
     d.mkdir(exist_ok=True,parents=True)
