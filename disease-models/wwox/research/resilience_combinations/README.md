@@ -1866,3 +1866,15 @@ Prioritize the recruitment route by interval comparison. Test Np65 separately fr
 [Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](../protection_activation_recovery/convergence305.md) · [Paired review](2026-12-30.28.json)
 
 Prioritize the conditional AUT00206 by OV350 experiment. Hold the pair and the separate OV4071 alternative. Five adjacent comparisons stay on hold.
+
+### Cycle 306 · 2026-12-30 10:53:45 UTC
+
+[Cycle 306 · A higher inhibitory peak can hide a shorter response](../protection_activation_recovery/sharing306.md) · [Paired review](2026-12-30.29.json)
+
+A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold.
+
+### Cycle 307 · 2026-12-30 11:02:15 UTC
+
+[Cycle 307 · Can inhibition recover its timing as well as its peak?](../protection_activation_recovery/window307.md) · [Paired review](2026-12-30.30.json)
+
+Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position.

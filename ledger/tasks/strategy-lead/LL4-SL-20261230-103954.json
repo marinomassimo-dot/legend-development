@@ -1,0 +1,225 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "strategy-lead",
+  "PRIORITY": "Operator",
+  "ACCEPTANCE_CRITERIA": "Four linked decisions and next questions per cycle, local registries, graph, paired timestamped rankings, report, self-evaluation.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent reader when consequential. No clinical claims.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Plan before each new analysis",
+    "Link four answers and remaining uncertainty",
+    "Validate derived views and paired decisions",
+    "Close window and report"
+  ],
+  "TASK_ID": "LL4-SL-20261230-103954",
+  "OBJECTIVE": "LEGEND Loop 4. Four hybrid hours with fresh strategic perspectives. Start from the last four questions of timed cycle 304 and apply the constraints from separate cycle 305.",
+  "SCOPE": "Public disease-level research. Kepler, Lavoisier, Galeno and independent readers. No patient data, clinical guidance, lab restart or periodic automation. Check local and remote release separately.",
+  "START_UTC": "2026-12-30T10:39:54Z",
+  "DEADLINE_UTC": "2026-12-30T14:39:54Z",
+  "BASE": "a1cfeb7e8e2cab4df7da2a51a12c1c008b588679",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/protection_activation_recovery/last304.md",
+    "disease-models/wwox/research/protection_activation_recovery/convergence305.md"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery on task/sl-loop4-306",
+  "INTERNAL_EDGES": [
+    "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_306": {
+      "order": 306,
+      "started": "2026-12-30T10:40:14Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/last304.md",
+      "steps": [
+        {
+          "step": "Does Np65 at identified pyramidal synapses predict inhibitory receptor surface availability better than total neuroplastin at comparable inhibitory input?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md"
+        },
+        {
+          "step": "Which calcium clearance measure stays abnormal after matching calcium entry, Np55, PMCA abundance, pH and local ATP recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md"
+        },
+        {
+          "step": "Can direct interneuron recruitment restore absolute late restraint on a second weak train without increasing false responses in a WWOX model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md"
+        },
+        {
+          "step": "Conditional on the first failure, does creatine plus pyruvate or ALCAR plus alpha-lipoic acid improve on each single component at demonstrated target exposure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.29.json"
+        }
+      ],
+      "finished": "2026-12-30T10:53:45Z"
+    },
+    "OBJ_307": {
+      "order": 307,
+      "started": "2026-12-30T10:54:06Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
+      "steps": [
+        {
+          "step": "Can receptor trafficking rather than altered transcription explain a selective loss of alpha1, and does preservation of surface receptors preserve late current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md"
+        },
+        {
+          "step": "Which current shape or delay could distinguish a kinetic deficit from loss of conductance without treating peak × decay as actual charge?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md"
+        },
+        {
+          "step": "At the same stimulus opportunity and same driver, is the late return shared by different receiving cells, and which assumption changes that inference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md"
+        },
+        {
+          "step": "Which functional counterexample would favor a postsynaptic comparator over increasing firing, and how should its exposure and arousal costs constrain the pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.30.json"
+        }
+      ],
+      "finished": "2026-12-30T11:02:15Z"
+    }
+  },
+  "HANDOFFS": [
+    {
+      "id": "SL306-FR1",
+      "reader": "Independent strategy reader",
+      "brief": "Where should the next two hours go given conflicting markers, excitability, charge and availability?",
+      "method": "Empty context, public packet only, no lead decisions.",
+      "state": "returned",
+      "utc": "2026-12-30T10:40:14Z",
+      "evidence": "Prior topic familiarity. Independent packet reader would separate recruitment and output per successful spike. Test focal GABA first. PAM conditional on polarity and residual response. Defer combinations.",
+      "last_update": "2026-12-30T10:40:53Z"
+    },
+    {
+      "id": "SL306-KE-3012",
+      "reader": "Kepler",
+      "brief": "Nell’intersezione Np65–GABA-A–PMCA quale osservazione distingue riduzione della disponibilità recettoriale da diversa cinetica della carica, con lo stesso input? Cerca la controprova più forte e il controllo che cambia il confronto AUT00206 + OV350. Considera PMID 24554721 e 43099216.",
+      "method": "Persistent continuity specifically requested. CLI local list and last turn read. Complementary questions to avoid duplicated calculations.",
+      "state": "pending",
+      "utc": "2026-12-30T10:51:16Z",
+      "evidence": "Accepted once via CLI. Awaiting substantive attributed response. No restart.",
+      "last_update": "2026-12-30T10:51:30Z"
+    },
+    {
+      "id": "SL306-LA-3012",
+      "reader": "Lavoisier",
+      "brief": "Per la ripresa inibitoria in deficit WWOX, come separare reclutamento, ingresso di calcio e carica per spike quando il primo stimolo è di nuovo efficace? Cerca la controprova che cambierebbe la scelta tra un intervento sulla scarica e sul recupero terminale. Nessuna sovrapposizione con eventuali lavori tuoi, riusa risultati pubblici pertinenti.",
+      "method": "Persistent continuity specifically requested. CLI local list and last turn read. Complementary questions to avoid duplicated calculations.",
+      "state": "pending",
+      "utc": "2026-12-30T10:51:16Z",
+      "evidence": "Accepted once via CLI. Awaiting substantive attributed response. No restart.",
+      "last_update": "2026-12-30T10:51:30Z"
+    },
+    {
+      "id": "SL306-GA-3012",
+      "reader": "Galeno",
+      "brief": "Applica $galeno v2.0 leggendo .agents/skills/galeno/SKILL.md e references/mandato.md nel repo alla revisione indicata, verifica e dichiara gli accessi. Per creatina + piruvato rispetto ad acetil-L-carnitina + acido alfa-lipoico o all'alternativa più semplice, quale prova di coesposizione al terminale inibitorio modifica davvero la fattibilità? Prima valutazione indipendente senza ranking, segnala familiarità, verifica la migliore controprova. Nessuna consultazione di materiale privato.",
+      "method": "Persistent continuity specifically requested. CLI local list and last turn read. Complementary questions to avoid duplicated calculations.",
+      "state": "returned",
+      "utc": "2026-12-30T10:51:16Z",
+      "evidence": "Galeno recommends pyruvate alone as energy control. Reconsider adding creatine only after showing terminal coexposure and an incremental effect. Sources PMID 31352540, 17290782, 1971006 and Park Fig 6E-G.",
+      "last_update": "2026-12-30T10:58:08Z"
+    },
+    {
+      "id": "SL307-PH",
+      "reader": "Independent pharmacological reader",
+      "brief": "A temporally misplaced phasic signal after correct arrival. Candidate antagonistic effects, single comparator, pairs, exposure and one decisive observation.",
+      "method": "Empty context, open discovery, Galeno 2.0 and Explore First requested. Distinct from longitudinal exposure advice.",
+      "state": "returned",
+      "utc": "2026-12-30T10:56:11Z",
+      "evidence": "Independent reader verified Galeno 2.0 and Explore First 3.5. Candidate AZD7325 in addition to ganaxolone, with an OV350 arm conditional on activity-dependent chloride accumulation. Some prior KCC2 context, no strict blind claim.",
+      "last_update": "2026-12-30T10:59:37Z"
+    }
+  ],
+  "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
+  "NEXT_ACTION": "In public Wwox models, how robust are alpha2 and alpha3 availability relative to alpha1 and gamma2 to cell selection, RNA depth, region and normalization? ",
+  "SINAPSI": [
+    {
+      "cutoff": "2026-12-30T10:04:00Z",
+      "revision": "30 December edition with subsequent 305 addendum",
+      "impact": "Separate recruitment, presynaptic supply and receiving-cell response at equal work. Use previous Allen and chloride comparisons as baselines, avoid recounting shared P17 pools. Test Ca extrusion before crediting energy support. No adoption of a score or benefit.",
+      "application": "Cycles 306–307, sharing306.md shared cells and window307.md simultaneous outputs and selection. Two of ten dyads disagreed on raw late sign versus seven under combined checks. Retain full denominators. Carry the potassium waveform exchange from section 3.3 into 308. Prior decision in 305 already separated receptor availability from chloride clearance."
+    }
+  ],
+  "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
+  "CURRENT_STATE": "IN_PROGRESS",
+  "UPDATED_UTC": "2026-12-30T11:02:15Z",
+  "LAST_VERIFIED_BASE": "a1cfeb7e8e2cab4df7da2a51a12c1c008b588679",
+  "WAVE_306_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
+    "review": "2026-12-30.29",
+    "decision": "A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold. Three reviews unchanged. Distinct challenges and cell types do not prove simultaneous terminal exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T10:53:45Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "alcar-ala",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-aligned306",
+      "par-kinetic306",
+      "par-near306",
+      "par-load306",
+      "par-sharing306",
+      "par-margin306",
+      "par-before306",
+      "par-compete306",
+      "par-fork306"
+    ]
+  },
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
+  "WAVE_307_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
+    "review": "2026-12-30.30",
+    "decision": "Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position. Two new holds. The oral candidates have distinct human evidence, with no established joint cortical exposure or preservation of alert responses.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T11:02:15Z",
+    "reviewed_pairs": [
+      "ganaxolone-ov350",
+      "azd7325-ov350",
+      "ganaxolone-tiagabine",
+      "aut00206-ov350",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-traffic307",
+      "par-phasic307",
+      "par-tonic307",
+      "par-soma307",
+      "par-exposure307",
+      "par-tail307",
+      "par-simultaneous307",
+      "par-selection307",
+      "par-partners307",
+      "par-energy307"
+    ]
+  }
+}

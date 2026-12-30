@@ -1,0 +1,29 @@
+{
+  "id": "par-traffic307",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window307.md",
+  "line": 7,
+  "topics": [
+    "GABRA1",
+    "Neuroplastin",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-aligned306",
+    "finding:par-np305"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Trafficking",
+  "finding": "Higher NPTN increased surface GABRA1 without detected total change and increased miniature peaks in challenged neurons.",
+  "limits": "Seizure models, not WWOX. Repeated numeric labels in Fig. 3e. No assignment of the effect to a specific isoform.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-37814294"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "37814294"
+}

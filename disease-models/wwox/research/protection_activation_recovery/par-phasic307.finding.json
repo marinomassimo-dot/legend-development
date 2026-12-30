@@ -1,0 +1,29 @@
+{
+  "id": "par-phasic307",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "window307.md",
+  "line": 11,
+  "topics": [
+    "Ganaxolone",
+    "Timing",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-kinetic306",
+    "finding:par-traffic307"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Phasic comparator",
+  "finding": "Mouse dentate spontaneous inhibitory current decay increased from 14.4 to 23.6 ms during ganaxolone exposure. No clear peak increment.",
+  "limits": "Acute currents and post-washout tonic inhibition measured separately. No WWOX functional data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-27743930"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "27743930"
+}

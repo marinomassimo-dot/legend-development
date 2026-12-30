@@ -1,0 +1,33 @@
+{
+  "id": "par-exposure307",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "window307.md",
+  "line": 17,
+  "topics": [
+    "Ganaxolone",
+    "AZD7325",
+    "Delivery"
+  ],
+  "related": [
+    "finding:par-soma307",
+    "finding:par-tonic307",
+    "finding:par-pk305"
+  ],
+  "context": "WWOX · cycle 307 · public research",
+  "endpoint": "Exposure and function",
+  "finding": "Adult PET supports brain receptor engagement by AZD7325. Functional preservation requires separate evidence for both candidates.",
+  "limits": "Different populations and outcome windows. No concurrent OV350 cortical exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.30",
+  "evidence_sets": [
+    "pmid-28013354",
+    "pmid-41922399",
+    "pmid-38959712",
+    "ztalmy-label-2025"
+  ],
+  "show_limits": true,
+  "source_blob": "ad64e4c23953bf20ec79430d60120ce1608194e1",
+  "portfolio": "RP-082",
+  "pmid": "28013354"
+}

@@ -4,6 +4,18 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 307 · 2026-12-30 11:02:15 UTC
+
+[Paired delivery review](2026-12-30.30.json) · [Evidence and decision](../../protection_activation_recovery/window307.md)
+
+Two new holds. The oral candidates have distinct human evidence, with no established joint cortical exposure or preservation of alert responses.
+
+### Cycle 306 · 2026-12-30 10:53:45 UTC
+
+[Paired delivery review](2026-12-30.29.json) · [Evidence and decision](../../protection_activation_recovery/sharing306.md)
+
+Three reviews unchanged. Distinct challenges and cell types do not prove simultaneous terminal exposure.
+
 ### Cycle 305 · 2026-12-30 10:05:03 UTC
 
 [Paired delivery review](2026-12-30.28.json) · [Evidence and decision](../../protection_activation_recovery/convergence305.md)

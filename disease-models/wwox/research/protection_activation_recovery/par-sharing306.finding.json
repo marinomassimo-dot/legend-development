@@ -1,0 +1,28 @@
+{
+  "id": "par-sharing306",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sharing306.md",
+  "line": 25,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-agreement304",
+    "finding:par-drive305"
+  ],
+  "context": "WWOX · cycle 306 · public research",
+  "endpoint": "Shared cells",
+  "finding": "Among 25 selected PV output connections there were two same-driver comparisons and no same-recipient comparisons. Both driver comparisons agreed on the conjunction, masking disagreement on the individual windows.",
+  "limits": "Selected healthy mouse recordings. Evoked potentials exclude recruitment failures.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.29",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a0e2e8b3514acab6196618cd75e9b1f3ff4e01c9",
+  "portfolio": "RP-082"
+}

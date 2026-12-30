@@ -7671,3 +7671,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Transfer across separate mouse models. No evidence that Baylor used AUT00206 or that either combination benefits WOREE.
 - [Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](protection_activation_recovery/convergence305.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-392 — Can a short-lived inhibitory response explain failure after the first peak?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 306 · RP-082.
+- **Causal statement:** A faster inhibitory current after a larger peak could diminish restraint at the next weak input.
+- **Falsifying experiment / counter:** Discard the kinetic explanation if matched driving force, verified spikes and intact release show preserved late current and restrained firing.
+- **Transfer limit to WWOX:** The model uses total neuroplastin loss. The reference physiology is from different healthy tissue.
+- [Cycle 306 · A higher inhibitory peak can hide a shorter response](protection_activation_recovery/sharing306.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-393 — Does effective late restraint depend on response duration after spike recruitment has recovered?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 307 · RP-082.
+- **Causal statement:** Increasing residual perisomatic receptor opening may restore a narrow window of inhibition but expose deficient chloride extrusion.
+- **Falsifying experiment / counter:** Remove the extra component if changing conductance alone restores restraint, if clearance is normal at matched load or if weak response detection falls.
+- **Transfer limit to WWOX:** The two modulators have evidence in separate circuits. An interaction with OV350 is unestablished.
+- [Cycle 307 · Can inhibition recover its timing as well as its peak?](protection_activation_recovery/window307.md) · RP-082
+- **Not medical advice.**

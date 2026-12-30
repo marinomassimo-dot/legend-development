@@ -475,3 +475,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [First pulse, sustained inhibition and useful transmission](../drug_repurposing/inhibition_return/README.md) · Complement to cycles 274–304. The first loss survives close somatic latency matching in a separate mouse preparation. Dispersion and target covariance do not localize it. Compare natural recruitment, imposed spikes, successful terminal arrivals and local GABA responses at native ion gradients.
 
 [Cycle 305 · Does improving interneuron firing expose a second limit to inhibition?](convergence305.md) · Prioritize the conditional AUT00206 by OV350 experiment. Hold the pair and the separate OV4071 alternative. Five adjacent comparisons stay on hold.
+
+[Cycle 306 · A higher inhibitory peak can hide a shorter response](sharing306.md) · A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold.
+
+[Cycle 307 · Can inhibition recover its timing as well as its peak?](window307.md) · Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position.
