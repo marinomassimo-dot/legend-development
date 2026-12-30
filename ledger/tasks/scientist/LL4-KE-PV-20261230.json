@@ -51,7 +51,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "ACTIVE",
+    "MANDATE_STATE": "OPEN",
     "OBJ_1": {
       "order": 1,
       "steps": [
