@@ -1,0 +1,74 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "TASK_ID": "LL4-KE-PV-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. Follow unresolved WWOX inhibitory transmission questions and new public findings. Test timing, conditional delivery, maturation and retained function.",
+  "SCOPE": "Kepler, four hours. Public aggregate research only. Hybrid independent and method checks. No change of lab suspension, recurring activity, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T18:32:14Z",
+  "DEADLINE_UTC": "2026-12-30T22:32:14Z",
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "DEPENDENCIES": [
+    "fedcf2e69",
+    "Previous inhibition note n15 and adjacent reacidification assessment RA31",
+    "Public primary and aggregate observations"
+  ],
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
+  "CURRENT_STATE": "Test the gap between arriving impulse and useful inhibition after a train.",
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "HANDOFFS": {
+    "T1-F": {
+      "utc": "2026-12-30T18:33:45+00:00",
+      "status": "requested",
+      "detail": "Fresh perspective on the four open questions. Native background role, medium requested. No conclusion disclosed."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "ACTIVE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Is delivery per arrival known, including timing and refilling?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can receptor organization alone mimic a presynaptic train change?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is PMCA separable from buffer and influx?",
+          "status": "TODO"
+        },
+        {
+          "step": "What would establish a residual chloride defect beyond all single conditions?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
+        }
+      ]
+    }
+  },
+  "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
+  "SINAPSI": "30 December 11:04 CET. Full edition and R1 already read and answered LL4-KE-VES-20261230. Rechecked sections 3 to 5. Separate delivery, cost and effect. Link early versus late inhibition to useful recovery without duplicating a second test of ATP cost.",
+  "METHOD": "Free first assessment then Explore First 3.5 Experimental. Preserve within-sample and across-assay denominators. Only public aggregate inputs."
+}
