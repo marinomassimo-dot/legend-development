@@ -36,7 +36,15 @@ The Orchestrator supplies one internal scientific brief across linked worktrees.
 cat "$(git rev-parse --path-format=absolute --git-common-dir)/../files/handoffs/SINAPSI/latest.md"
 ```
 
-In the existing task record (or read-only handoff), note the cutoff, one implication or reason to keep your course, and any overlap to avoid. Check the original evidence before adopting a suggestion. Preserve the lead’s own questions, scope and independent judgment. The report neither assigns work nor changes rankings. Blind, source-first and fresh independent readers defer exposure until their independent answer is recorded and disclosure is allowed.
+**Daily edition.** The Orchestrator requests four independent background reviews, each with a fresh context and explicit `reasoning_effort="ultra"`, in succession under the [delegation budget](framework/protocols/delegation_budget.md). Cover scientific memory, causal alternatives, quantitative robustness and strategy across research directions. Verify the replies against the sources. Distinguish requested effort from observed effort and disclose any missing review. End both the inline and shared report with this question for researchers.
+
+> In che modo questo rapporto ha modificato le associazioni e i legami che individui, la direzione della tua ricerca e la tua visione d’insieme? Come ti ha permesso di affinare la scelta e lo sviluppo dei prossimi round?
+
+**Required reply.** Each participating researcher answers once per edition in their own chat and records a concise answer in their existing task record under `SINAPSI` (or in the read-only handoff). Use the date, cutoff and round. Name the report section, the link it changed or challenged, the intended choice before reading, the next comparison now chosen and why, the observation that could reverse it, and any overlap avoided. Acknowledge prior work. An unchanged choice needs the alternative weighed and the reason to retain the original direction. An acknowledgment alone is incomplete. Check the original evidence before adopting a suggestion.
+
+**Verify use.** At the next applicable round close, add a pointer to the actual question, analysis or decision and explain any divergence from the plan. At each daily review the Orchestrator reconciles expected participants against dated answers and those pointers, including open items from earlier editions. Distinguish missing, legitimately deferred, answered, and verified in a round. Report gaps and preserve pending follow-up in the local handoff. Never count dispatch, a read receipt or a proposed change as completed application.
+
+For ongoing runs, check for a new edition at the first natural break. Protect the original deadline, scope and independent judgment. Blind, source-first and fresh independent readers defer exposure until their independent answer is recorded and disclosure is allowed. No report authorizes a restart, assigns work or changes rankings.
 
 If absent, incomplete or older than 24 hours, record the gap and use the latest available evidence without waiting. At the next natural break check for a newer edition. Record only what actually changed. Keep reports and private paths out of Git.
 
