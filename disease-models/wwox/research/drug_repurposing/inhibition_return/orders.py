@@ -43,7 +43,7 @@ def review(edition):
     print(path.name,hashlib.sha256(path.read_bytes()).hexdigest())
     with path.open() as f:
         rows=[r for r in csv.DictReader(f,delimiter='\t') if r['scenario']=='base']
-    notes={'Ganaxolone':'Veto and cue retention must be assessed at native anion reversal.',
+    notes={'Ganaxolone':'Acute kinetic gain can be offset by anion load. Check first and late veto with preserved useful input at native reversal.',
            'Perampanel':'Account for loss of inhibitory recruitment alongside reduced excitation.',
            'AUT00206':'Verify terminal arrival and output per spike after the train, including effects on targets.',
            'OV350':'Distinguish chloride recovery from bicarbonate and input resistance before attributing benefit.',

@@ -273,21 +273,93 @@
       "steps": [
         {
           "step": "Look for WWOX evidence for local reversal vs low conductance",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 1"
         },
         {
           "step": "Verify a direct external dissociation at preserved ion gradients",
-          "status": "TODO",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 2"
         },
         {
           "step": "Test stronger drive against functional recovery",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 3"
+        },
+        {
+          "step": "Prioritize a comparative pharmacological readout",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "title": "IR9 Does the kinetic gain tolerate additional ionic load?",
+      "steps": [
+        {
+          "step": "Locate the loss of first and late gain in the same profiles",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 1"
+        },
+        {
+          "step": "Stress the decision under numerical, waveform and gain alternatives",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 2"
+        },
+        {
+          "step": "Check load with finite force, frequency and unmeasured pH",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 3"
+        },
+        {
+          "step": "Challenge timing, compartment and paired gain before selecting the next comparison",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "title": "IR10 Check the conductance assumption at the observed response scale",
+      "steps": [
+        {
+          "step": "Measure support for voltage contrasts at fixed connection and interval",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
         {
-          "step": "Prioritize a comparative pharmacological readout",
+          "step": "Fit a shared mechanism across returning positions and challenge it with the original units",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Vary waveform estimation and starting reference on the same recordings",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Decide what physiological contrast can separate the alternatives",
           "status": "TODO",
           "owner": "SCI_CODEX"
         },
@@ -300,16 +372,16 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR7. Independent localization counterexamples. Lhfpl4 threshold failed across Wwox contexts. Event censoring conclusion depends on a one-pixel difference. Add a local comparison, retain both orders.",
-    "first_incomplete_work": "Look for WWOX evidence for local reversal vs low conductance",
+    "last_verified_result": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores.",
+    "first_incomplete_work": "Measure support for voltage contrasts at fixed connection and interval",
     "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
-    "last_close": "2026-12-30T04:48:31Z"
+    "last_close": "2026-12-30T06:04:18Z"
   },
   "handoffs": {
     "IR-K1": {
       "role": "Kepler",
       "question": "Independent terminal output contrast and denominator",
-      "state": "Initial message accepted. Latest accessible turn interrupted, same-ID recovery message accepted with resume at 23:53 UTC. Awaiting substantive reply."
+      "state": "No identified reply after delivery and one recovery. Separate published-data analysis K6 at db72647b4 is used as context only. No attribution of agreement."
     },
     "IR-G1": {
       "role": "Galeno",
@@ -340,14 +412,124 @@
       "role": "fresh perspective",
       "question": "Where to invest the remaining time given small event loss, threshold ambiguity and large alternative target effects?",
       "state": "Reply received. Reader reported earlier discussion visible. Audit whether Wwox recordings can identify native reversal and conductance separately by pulse position. Retain chloride recovery only when it limits actual inhibition. No blind claim."
+    },
+    "IR-F6": {
+      "role": "fresh perspective",
+      "question": "After a duration and ionic trade-off, which comparator or simpler account is most informative? Consider compartment exposure.",
+      "state": "Reply received from an independent method delegate, not the persistent Galeno. Galeno 2.0 at dae12461 and Explore First 3.5. Prior prompts visible. Test kinetic gain with verified free exposure vs vehicle and preserved timed signal. Only compare a second mechanism if reversal changes with loss of benefit. No new exposure data."
+    },
+    "IR-F7": {
+      "role": "fresh perspective",
+      "question": "Alternative mapping from voltage responses and economical decision check",
+      "state": "Returned. Context exposure declared. A transient loss of driving force can coexist with shunt, but renewed activity may oppose recovery. Test slopes and intercepts corrected for residual current at each position. No formal blind claim."
     }
   },
   "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
-  "WAVE_1_RESULT": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
-  "WAVE_2_RESULT": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held.",
-  "WAVE_3_RESULT": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
-  "WAVE_4_RESULT": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings.",
-  "WAVE_5_RESULT": "IR5. Short event shift insufficient from a negative starting point in the grid. Suppressed activity can recover baseline chloride without restoring kinetics. OV350 is a conditional probe, no Wwox benefit established. Both orders held.",
-  "WAVE_6_RESULT": "IR6. Same diminished potential under three mechanisms. At observed amplitudes only 14/22 separate the two pure alternatives under illustrative 0.05 mV error, none separate the chosen mixture from reversal. Fixed drive vs recalibration changes losses 269 to 60. Numerical sensitivity check continues before release. Orders held.",
-  "WAVE_7_RESULT": "IR7. Independent localization counterexamples. Lhfpl4 threshold failed across Wwox contexts. Event censoring conclusion depends on a one-pixel difference. Add a local comparison, retain both orders."
+  "WAVE_1_RESULT": {
+    "outcome": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
+    "artifacts": [
+      "inhibition_return/IR1.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Four starting strands followed the latest inhibition handoff",
+        "default_taken": "Separate somatic recruitment from actual bouton arrival",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A somatic-only endpoint would overstate recruitment recovery."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_2_RESULT": {
+    "outcome": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held.",
+    "artifacts": [
+      "inhibition_return/IR2.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Two P17 pools and one later mosaic perturbation",
+        "default_taken": "Use conditional guide strata and test alternative reference genes",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A single bulk RNA ratio would have placed more weight on release."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_3_RESULT": {
+    "outcome": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
+    "artifacts": [
+      "inhibition_return/IR3.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Two estimators can use different sweeps",
+        "default_taken": "Retain common complete sweeps, signed responses and specimen-prefix means",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A whole-train average would obscure the first event."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_4_RESULT": {
+    "outcome": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings.",
+    "artifacts": [
+      "inhibition_return/IR4.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "One cohort and timing may not transfer",
+        "default_taken": "Keep the patch-seq cohort and connection denominators separate",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "Pooling would mask selection and the 50 vs 100 Hz starting difference."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_5_RESULT": {
+    "outcome": "IR5. Short event shift insufficient from a negative starting point in the grid. Suppressed activity can recover baseline chloride without restoring kinetics. OV350 is a conditional probe, no Wwox benefit established. Both orders held.",
+    "artifacts": [
+      "inhibition_return/IR5.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Native anion data are missing for Wwox",
+        "default_taken": "Calculate mixed-ion bounds with explicit external anchors",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A chloride-only calculation could miss pH or extracellular potassium."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_6_RESULT": {
+    "outcome": "IR6. Same diminished potential under three mechanisms. At observed amplitudes only 14/22 separate the two pure alternatives under illustrative 0.05 mV error, none separate the chosen mixture from reversal. Fixed drive vs recalibration changes losses 269 to 60. Numerical sensitivity check continues before release. Orders held.",
+    "artifacts": [
+      "inhibition_return/IR6.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A smaller voltage has multiple explanations",
+        "default_taken": "Fit three alternatives, include observed response scale and absolute workload",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "The large simulation signal alone would exaggerate experimental resolution."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_7_RESULT": {
+    "outcome": "IR7. Independent localization counterexamples. Lhfpl4 threshold failed across Wwox contexts. Event censoring conclusion depends on a one-pixel difference. Add a local comparison, retain both orders.",
+    "artifacts": [
+      "inhibition_return/IR7.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Global and synaptic GABA responses can diverge",
+        "default_taken": "Add receptor anchoring and a detection-sensitivity model",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "An event count could otherwise be mistaken for a release measurement."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_8_RESULT": "IR8. Among 138 synthetic profiles, prolongation met the deficit-and-recovery test once on first return and 61 times on fourth at unchanged reversal, falling to 0 and 1 under illustrative load. Single comparator before combination, sensitivities underway. Orders held.",
+  "WAVE_9_RESULT": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores."
 }
