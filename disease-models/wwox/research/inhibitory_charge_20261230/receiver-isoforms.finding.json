@@ -1,0 +1,30 @@
+{
+  "id": "receiver-isoforms",
+  "source": "n2.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "Np65",
+    "PMCA",
+    "NPTN",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:receiver-history"
+  ],
+  "context": "GSE156243, 2 control and 4 KO human organoid libraries, 15 weeks.",
+  "endpoint": "Local Ig1 share versus inclusion counts",
+  "finding": "NPTN Ig1 share fell by 2.21 percentage points but rose on one omission. Mean inclusion per million was 1.072 times control and skipping 1.387. The fraction does not establish Np65 loss.",
+  "limits": "Single stem-cell background. Sparse isoform-specific reads, ATP2B3 and GABRG2 inclusion unresolved. Same reads as other organoid questions.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "04a6e952666c4b8a442b3dd37363f30dce141bb0",
+  "line": 3,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}

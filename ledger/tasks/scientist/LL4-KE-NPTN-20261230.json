@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "A conserved cassette loss would support transfer within tissue, opposite shifts or sparse coverage would redirect.",
+  "CURRENT_STATE": "Prioritize useful inhibition after successful arrival over frequency. A true functional combination comparison can reverse this caution. Targeted public papers retrieved during streaming in N2.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -38,6 +38,11 @@
       "utc": "2026-12-30T14:46:41+00:00",
       "status": "received",
       "detail": "Fresh design judgment with disclosed prior exposure to assessment about Cl. No blindness claim. Preserve presynaptic Ca decay per successful spike and test K recovery. Integrated in n1."
+    },
+    "N2-G": {
+      "utc": "2026-12-30T15:03:35+00:00",
+      "status": "received",
+      "detail": "Independent method delegate n2delivery. Galeno 2.0 and Explore First 3.5 Experimental, pre-existing KCC2 context, no blind vote. Flagged AUT041206 formulation effects and precursor CETSA. Verify each, integrate in compound comparison."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -77,18 +82,48 @@
       "steps": [
         {
           "step": "Human NPTN Ig1 usage?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
         },
         {
           "step": "Does the ATP2B3 event track it?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
         },
         {
           "step": "GABRG2 and chloride transporters?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
         },
         {
           "step": "Do region, composition or denominators explain apparent agreement?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "What does AUT recover per stimulus?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which KCC2 evidence belongs to OV350?",
+          "status": "TODO"
+        },
+        {
+          "step": "What is the actual add-on contrast?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which exposure, potassium and transfer constraints could disqualify the pair?",
           "status": "TODO"
         },
         {
@@ -107,6 +142,14 @@
     "decision": "Separate spontaneous amplitude from kinetic and late ionic failures. Add the delayed readout.",
     "gap": "No native WWOX gradient or release-matched receptor assay.",
     "next": "Test transcript specificity in human public organoid libraries.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T16:14:43+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n2.md",
+    "decision": "Weaker inference to a universal Np65 or KCC2 shortage. Separate share, abundance, compartment and function.",
+    "gap": "No linked full-length transcripts or protein or native Cl measurement. Mosaic phenotype fails reference stress.",
+    "next": "Test AUT and OV against release, pharmacology, actual partner and translation.",
     "release": "Local only"
   }
 }
