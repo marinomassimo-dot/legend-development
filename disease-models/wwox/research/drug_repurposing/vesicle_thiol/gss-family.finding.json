@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-gss-family",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT46.md",
+  "source_blob": "2a4b64926c8f2a1f0fb08456366bbd1ef83fa040",
+  "line": 3,
+  "topics": [
+    "Glutathione",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-metabolite",
+    "finding:vesicle-thiol-gss"
+  ],
+  "context": "Fly heads, RNAi and comparator on LacZ background.",
+  "endpoint": "Do rare assigned Gss counts indicate absent expression?",
+  "finding": "Family-level exact markers recover 3008 and 2963 R1 reads. Size-normalized ratio 1.048.",
+  "limits": "Shared sequence. Normalization changes direction. No separate isoform or catalytic inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-42909904",
+    "e-mtab-14948"
+  ],
+  "show_limits": true
+}

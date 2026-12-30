@@ -1,0 +1,25 @@
+{
+  "id": "vesicle-thiol-geometry",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT3.md",
+  "source_blob": "f67243922b4348da4a5f574c8a999b50f912be68",
+  "line": 8,
+  "topics": [
+    "V-ATPase",
+    "Redox"
+  ],
+  "related": [
+    "finding:vesicle-thiol-oxidation"
+  ],
+  "context": "Resolved cysteine pairs in deposited structures.",
+  "endpoint": "Can a bond be assigned from a static model?",
+  "finding": "The closest observed Cβ pair still needs at least 6.87 Å collective movement under the stated geometry.",
+  "limits": "States overlap and a transient conformation is possible. No oxidation measured.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pdb-mammalian-v1-states"
+  ],
+  "show_limits": true
+}

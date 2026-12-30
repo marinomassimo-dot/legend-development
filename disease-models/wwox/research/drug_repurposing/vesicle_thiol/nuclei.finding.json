@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT50.md",
+  "source_blob": "6742b1e10fe9a1de4f3281d9e8388ae7f11f6b6d",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-joint",
+    "finding:vesicle-thiol-retention"
+  ],
+  "context": "P17 excitatory-enriched hippocampal nuclei matched on depth and marker pattern.",
+  "endpoint": "Does the tissue F/D signal transfer?",
+  "finding": "The loss/reference F/D estimate is 1.055 or 1.009 by two depth treatments at floor 500.",
+  "limits": "One pool per group, different RNA fractions. This does not establish equivalence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-thiol-availability",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT38.md",
+  "source_blob": "b21b4638a646e0d3fe1a87fccebd5d82b0446222",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-assembly"
+  ],
+  "context": "WWOX organoids and juvenile mice.",
+  "endpoint": "Is D-subunit RNA lost?",
+  "finding": "In organoids ATP6V1D rises to 1.347 while ATP6V0D1 is 0.902. Coding mouse estimates do not show consistent depletion.",
+  "limits": "Different genes. RNA does not establish properly targeted assembly.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse156243",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

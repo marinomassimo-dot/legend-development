@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-reductant",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT30.md",
+  "source_blob": "24816dd086e26328784a8d2bb3581dde1a5eece4",
+  "line": 4,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "NADPH"
+  ],
+  "related": [
+    "finding:vesicle-thiol-metabolite"
+  ],
+  "context": "Six human WWOX organoid libraries.",
+  "endpoint": "Is the oxidative pentose RNA pattern stable to recounting?",
+  "finding": "G6PD and PGD geometric mean ratio 0.814 in the 25-mer analysis.",
+  "limits": "Same libraries, two controls, cell composition and nutrient use unresolved.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-gss",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT31.md",
+  "source_blob": "b5b3e548dd023ea004d0c09c5063d7d8aa997151",
+  "line": 8,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "GSS"
+  ],
+  "related": [
+    "finding:vesicle-thiol-isoforms",
+    "finding:vesicle-thiol-reductant"
+  ],
+  "context": "Same six libraries, early and late GSS edges.",
+  "endpoint": "Are local choices incompatible with the longer enzyme?",
+  "finding": "Most informative early and late reads are locally compatible with it.",
+  "limits": "No cis phasing, absolute enzyme amount or neuronal selectivity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

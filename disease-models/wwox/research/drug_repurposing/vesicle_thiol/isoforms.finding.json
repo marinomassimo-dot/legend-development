@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-isoforms",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT21.md",
+  "source_blob": "204be4888fb7bb693ff27549b83f3f805f3c8cda",
+  "line": 9,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "GSS"
+  ],
+  "related": [
+    "finding:vesicle-thiol-pv"
+  ],
+  "context": "Human transcript structures and simulated coverage.",
+  "endpoint": "Are local sequence markers sufficient?",
+  "finding": "GSS path identifiability depends on particular edges and alternative path coverage.",
+  "limits": "A formal rank condition does not measure translated protein.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "ensembl-human-release99"
+  ],
+  "show_limits": true
+}

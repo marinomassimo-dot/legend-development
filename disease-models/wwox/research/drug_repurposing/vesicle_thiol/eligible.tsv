@@ -1,0 +1,13 @@
+group	mode	coding	all_positive	also_external	comparator_n
+Syn_H	abundance	21810	15029	13079	14943
+Syn_H	cell_age	21810	15029	13079	12996
+Syn_H	base_age	21810	15029	13079	12996
+Syn_C	abundance	21810	14360	12698	14274
+Syn_C	cell_age	21810	14360	12698	12615
+Syn_C	base_age	21810	14360	12698	12615
+Nestin_H	abundance	21810	15337	13290	15251
+Nestin_H	cell_age	21810	15337	13290	13207
+Nestin_H	base_age	21810	15337	13290	13207
+global_H	abundance	21810	15345	13288	15259
+global_H	cell_age	21810	15345	13288	13205
+global_H	base_age	21810	15345	13288	13205

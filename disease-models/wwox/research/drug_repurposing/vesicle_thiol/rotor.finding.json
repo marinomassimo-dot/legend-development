@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-rotor",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT41.md",
+  "source_blob": "b38e5b7e416399c01de5b0888e2580e233575888",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-availability",
+    "finding:vesicle-thiol-pv"
+  ],
+  "context": "Matched cortical PV profiles.",
+  "endpoint": "Is the bulk F/D reduction seen in PV?",
+  "finding": "The F/D contrast gives 0.971 and 0.932 against the two control assignments.",
+  "limits": "Low counts and weight dependence. RNA does not measure pump performance.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

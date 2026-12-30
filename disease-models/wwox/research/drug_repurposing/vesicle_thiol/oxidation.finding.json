@@ -1,0 +1,25 @@
+{
+  "id": "vesicle-thiol-oxidation",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT2.md",
+  "source_blob": "713b4e1b49917be4fcd2d993e0d0f10b20572a3e",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Redox"
+  ],
+  "related": [
+    "finding:vesicle-reacid-redox"
+  ],
+  "context": "Healthy male mouse brain, two age groups.",
+  "endpoint": "Is the proposed pump regulator materially oxidized in the reference?",
+  "finding": "C532 averages 0.955% at 16 weeks and 1.073% at 80 weeks.",
+  "limits": "Whole brain can dilute a terminal effect. The measurement does not identify a linkage or WWOX effect.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "oximouse-healthy-brain"
+  ],
+  "show_limits": true
+}

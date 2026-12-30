@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-dispersion",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT48.md",
+  "source_blob": "56ccc82ff7c34eb0dc2114d808f3d496033a6219",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "NAC"
+  ],
+  "related": [
+    "finding:vesicle-thiol-assembly",
+    "finding:vesicle-thiol-pumping"
+  ],
+  "context": "Same slice workbook.",
+  "endpoint": "Which readout is stable to unequal-variance sensitivity?",
+  "finding": "Using sixfold adjustment, the assembled-fraction comparison retains P of 0.0163 while the D abundance result shifts to 0.264.",
+  "limits": "Exploratory reanalysis of very small groups, with no evidence of functional recovery.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-42847994"
+  ],
+  "show_limits": true
+}

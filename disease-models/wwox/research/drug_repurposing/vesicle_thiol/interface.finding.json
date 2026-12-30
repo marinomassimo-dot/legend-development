@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-interface",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT45.md",
+  "source_blob": "65e5c23c1b68b01c2f42a1986f7ba30daa3ca891",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-thiol-retention",
+    "finding:vesicle-thiol-geometry"
+  ],
+  "context": "Rat and human models.",
+  "endpoint": "Is the proposed F/D pairing structurally grounded?",
+  "finding": "31 to 36 modeled F residues lie within 8 Å of D in six reconstructions.",
+  "limits": "Dependent states. Does not show that either subunit limits assembly.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pdb-mammalian-v1-states"
+  ],
+  "show_limits": true
+}

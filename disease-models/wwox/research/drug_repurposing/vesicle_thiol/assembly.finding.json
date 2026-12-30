@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-assembly",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT37.md",
+  "source_blob": "4df9b118923e6cf7ac23a65e6ce983f7039d69e3",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "NAC"
+  ],
+  "related": [
+    "finding:vesicle-thiol-nac-terminal",
+    "compound:acetylcysteine"
+  ],
+  "context": "Mouse slice pretreatment before amyloid challenge.",
+  "endpoint": "Is pump assembly preserved by NAC in any direct comparison?",
+  "finding": "At the higher exposure the assembled fraction increases from 37.22 to 44.01 percent of assayed V0c signal.",
+  "limits": "Five versus three entries. Prevention outside WWOX. No inhibitory cargo measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-42847994"
+  ],
+  "show_limits": true
+}

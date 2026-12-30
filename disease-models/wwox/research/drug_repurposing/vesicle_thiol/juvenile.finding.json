@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-juvenile",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT10.md",
+  "source_blob": "bf06dc05dfb7928b35736b658d04ffaadd7c6309",
+  "line": 3,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-thiol-pv",
+    "finding:vesicle-thiol-search"
+  ],
+  "context": "Juvenile hippocampal nuclei, one pool per genotype.",
+  "endpoint": "Is GPX1 direction independent of weighting?",
+  "finding": "The excitatory estimate changes direction when depth is aggregated.",
+  "limits": "Different estimands and pooled nuclei cannot establish a PV effect.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

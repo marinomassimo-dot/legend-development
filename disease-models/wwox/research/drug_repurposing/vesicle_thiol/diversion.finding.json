@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-thiol-diversion",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT33.md",
+  "source_blob": "ad2c08f8150bb8373e6c85003cb9ada79b5400ae",
+  "line": 5,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "NADPH"
+  ],
+  "related": [
+    "finding:vesicle-thiol-reductant",
+    "finding:vesicle-thiol-pv"
+  ],
+  "context": "Human bulk organoids and older mouse cortical PV-labelled cells.",
+  "endpoint": "Does a higher glycolytic regulator transfer to inhibitory cells?",
+  "finding": "Pfkfb3 direction in PV depends on weighting and comparator.",
+  "limits": "RNA is not stabilization or catalytic activity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse156243"
+  ],
+  "show_limits": true
+}
