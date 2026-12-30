@@ -531,6 +531,39 @@
         }
       ],
       "finished": "2026-12-30T02:43:21Z"
+    },
+    "OBJ_289": {
+      "order": 289,
+      "started": "2026-12-30T02:44:13Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/specimen288.md",
+      "steps": [
+        {
+          "step": "Does the contrast of opposite flash polarities survive an independent protocol, stringent tagging and inclusion of the surrounding visual population?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast289.md"
+        },
+        {
+          "step": "Can starting state be separated from within-trial sensory persistence when movement and baseline are matched in a less selected population?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast289.md"
+        },
+        {
+          "step": "Which Myo6 or Snph transcript choices drive the P17 direction change and could they alter the proposed mitochondrial interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast289.md"
+        },
+        {
+          "step": "What evidence would distinguish a local phosphocreatine buffering benefit from diffusion, calcium handling or an effect on presynaptic development?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast289.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.12.json"
+        }
+      ],
+      "finished": "2026-12-30T03:37:54Z"
     }
   },
   "HANDOFFS": [
@@ -733,13 +766,43 @@
       "utc": "2026-12-30T01:53:58Z",
       "evidence": "Packet reader fb288 reported no recognition. Provisionally A over B by nominal potency-normalized AUC, if peripheral potency transfers. Prefer neither if movement worsens terminal occupancy or gives no incremental functional benefit. Retain the dissent as a within-pair prioritization criterion.",
       "last_update": "2026-12-30T01:54:54Z"
+    },
+    {
+      "id": "LL4-F03",
+      "reader": "Independent reader F03",
+      "brief": "Given the objective and limited independent resources, where should the next two hours go?",
+      "method": "Empty-context packet, public aggregate evidence only, no current interpretations or record locations supplied.",
+      "state": "answered",
+      "utc": "2026-12-30T02:44:19Z",
+      "evidence": "Independent background F03 proposed an ALCAR and lipoate check, late charge per successful axonal spike and an alternative of latency dispersion from developmental myelin. Reader reported earlier thematic exposure despite a no-history request. Treat as a strategic suggestion, no blind validation. Extend the next candidate question and keep pulse delivery separate from vesicle output.",
+      "last_update": "2026-12-30T02:45:15Z"
+    },
+    {
+      "id": "LL4-PH04",
+      "reader": "Independent pharmacological reader PH04",
+      "brief": "Which comparison could help separate transmission timing or release precision from improved local energy?",
+      "method": "Fresh pharmacological imagination. Explore First 3.5 and checkout Galeno v2.0, public primary abstracts or metadata only. No ranking or favored mechanism in packet.",
+      "state": "answered",
+      "utc": "2026-12-30T02:51:21Z",
+      "evidence": "Independent reader ph04 applied Explore First 3.5 and Galeno 2.0. Proposed HCN modulation with NB6 plus pyruvate conditional on axonal delay, with pyramidal and cardiac cautions. Thematic exposure declared. Verify primary evidence and delivery separately before deciding.",
+      "last_update": "2026-12-30T02:54:13Z"
+    },
+    {
+      "id": "LL4-290-GA",
+      "reader": "Galeno",
+      "brief": "Can extracellular HCN activation plus pyruvate be an interpretable research control, and which pharmacological comparators are actually more informative?",
+      "method": "Standing delivery expertise, verify compound identity and target exposure without current prior preference. Public only.",
+      "state": "answered",
+      "utc": "2026-12-30T02:54:43Z",
+      "evidence": "Galeno v2.0. Conditional ex vivo NB6 plus pyruvate, tier D, compare Kv3 and HCN. Track axonal timing separately. NB5 has the isolated pacemaker evidence. No systemically verified neuronal delivery for NB6. Answer used once in this and the following question.",
+      "last_update": "2026-12-30T02:59:00Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the contrast of opposite flash polarities survive an independent protocol, stringent tagging and inclusion of the surrounding visual population? ",
+  "NEXT_ACTION": "Can the early timing window distinguish optical activation from a recording artifact, and does the response to white persist across anatomically comparable populations? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T02:43:21Z",
-  "LAST_VERIFIED_BASE": "f8460d910b68da2e04312f1171004d3412261cd9",
+  "UPDATED_UTC": "2026-12-30T03:37:54Z",
+  "LAST_VERIFIED_BASE": "7d363013b87c31346090f1388f92e622d974f0c4",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -765,7 +828,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/specimen288.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/contrast289.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1104,6 +1167,40 @@
       "par-one288",
       "par-sign288",
       "par-task288"
+    ]
+  },
+  "WAVE_289_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast289.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/contrast289.md#next-four",
+    "review": "2026-12-30.12",
+    "decision": "Weaken the bulk RNA rationale for the two mitofusin combinations. Add NB6 plus pyruvate as a tissue-only timing comparison at equal research position 24. NB6 plus pyruvate enters tier D at 17. Pyramidal cell effects and HCN4 modulation matter. Keep both mitofusin pairs at D. Any numerical shift below the new tie reflects tie size.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T03:37:54Z",
+    "reviewed_pairs": [
+      "cpr1b-creatine",
+      "mim111-creatine",
+      "creatine-pyruvate",
+      "nb6-pyruvate"
+    ],
+    "graph": [
+      "par-trans289",
+      "par-map289",
+      "par-region289",
+      "par-back289",
+      "par-post289",
+      "par-ado289",
+      "par-glu289",
+      "par-invest289",
+      "par-all289",
+      "par-state289",
+      "par-delay289",
+      "par-sub289",
+      "par-fit289",
+      "par-pyr289",
+      "par-nb289",
+      "par-new289",
+      "par-flip289",
+      "par-mismatch289"
     ]
   }
 }

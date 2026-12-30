@@ -1,0 +1,28 @@
+{
+  "id": "par-sub289",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast289.md",
+  "line": 43,
+  "topics": [
+    "HCN1",
+    "HCN4",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-delay289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Channel assignment",
+  "finding": "Extracellular NB6 shifted activation of human HCN1 and rabbit HCN4. No corresponding shift established in mouse HCN2.",
+  "limits": "Heterologous channels and different species. NB5 has distinct evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-41326336"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "41326336"
+}

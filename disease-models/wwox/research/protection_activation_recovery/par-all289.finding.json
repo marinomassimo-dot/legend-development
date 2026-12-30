@@ -1,0 +1,27 @@
+{
+  "id": "par-all289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 35,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-sign288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Original panel",
+  "finding": "The opposite polarity result extends to some broader populations and changes with aggregation.",
+  "limits": "Nested units and overlapping mice do not provide independent validation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

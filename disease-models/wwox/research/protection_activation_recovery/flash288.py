@@ -34,10 +34,16 @@ def metadata(cache,row):
     f=np.load(path,allow_pickle=False)
     p={k:f[k] for k in f.files if not k.startswith('u')}
     t=p['flash_start_time'];col=p['flash_color'].astype(float)
-    assert np.all(np.isin(col,[-1.,1.])) and np.all(p['flash_stop_time']-t>.240)
+    assert np.all(np.isin(col,[-1.,1.]))
+    # One held-out session contains a 233.5 ms flash. Exclude its responses
+    # without changing the order used to assign trial blocks.
+    ok=p['flash_stop_time']-t>.240
+    if not ok.all():
+        assert row['id']=='789848216' and np.sum(~ok)==1
+        col[~ok]=np.nan
     t10=p['tag_start_time'][(abs(p['tag_duration']-.01)<.00001)&(p['tag_stimulus_name']=='pulse')]
     v=speed(p,t)
-    masks={'any':np.ones_like(v,bool),'rest':v<=1,'running':v>=3}
+    masks={'any':ok,'rest':ok&(v<=1),'running':ok&(v>=3)}
     return f,p,t,col,t10,masks
 def session(cache,row):
     f,p,t,col,t10,masks=metadata(cache,row)
@@ -75,7 +81,7 @@ def session(cache,row):
     quality=[sid,line,*p['n'],*np.sum(samples,axis=0),len(t),masks['rest'].sum(),masks['running'].sum(),int(p['size']),p['etag'].item().strip('"'),p['spike_hash'].item()]
     for (mode,pol,mv),vals in sorted(arr.items()):
         z=np.array(vals);n=len(z);counts=ntrial[mode,pol,mv]
-        rr.append([sid,line,mode,pol,mv,n,min(counts,default=np.nan),int(n>=3),*(np.median(z,0)if n>=3 else [np.nan]*5),sum(z[:,3]<0)])
+        rr.append([sid,line,mode,pol,mv,n,min(counts,default=np.nan),int(n>=3),*(np.median(z,0)if n>=3 else [np.nan]*5),sum(z[:,3]<-1e-10)])
     f.close()
     return quality,rr
 def summarize(rows):
@@ -85,7 +91,7 @@ def summarize(rows):
         if ok:x[line,mode,pol,mv].append([n,*v[:-1]])
     for key,r in sorted(x.items()):
         z=np.array(r)
-        out.append([*key,len(z),int(z[:,0].sum()),*np.median(z[:,1:],0),int(sum(z[:,4]<0)),min(z[:,4]),max(z[:,4])])
+        out.append([*key,len(z),int(z[:,0].sum()),*np.median(z[:,1:],0),int(sum(z[:,4]<-1e-10)),min(z[:,4]),max(z[:,4])])
     return out
 def go(cache,out,limit=None,task='brain_observatory_1.1',name='288'):
     panel=cohort(cache,task)[:limit]

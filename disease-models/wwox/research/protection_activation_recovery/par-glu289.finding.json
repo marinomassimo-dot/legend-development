@@ -1,0 +1,30 @@
+{
+  "id": "par-glu289",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "contrast289.md",
+  "line": 19,
+  "topics": [
+    "Glutamate",
+    "Phosphocreatine",
+    "Vesicles"
+  ],
+  "related": [
+    "finding:par-ado289",
+    "finding:par-post289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Opposite synapse",
+  "finding": "One group reported greater vesicle glutamate uptake with phosphocreatine in isolated preparations.",
+  "limits": "Does not identify neural effects of creatine supply, treatment risk or clinical outcomes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-8662761",
+    "pmid-9437660"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "8662761"
+}

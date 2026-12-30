@@ -61,3 +61,7 @@ Presynaptic immobilization and renewal can help in different settings. Pvalb tra
 ### [Cycle 288 · Test whether a moving mitochondrion leaves an uncovered interval](../protection_activation_recovery/specimen288.md)
 
 Compare CPR1-B and trans-MiM111 separately with creatine at equal research position 24. A recent departure may differ from stable absence. Hold 8015-P2 plus creatine. Opposite tissue RNA directions, peripheral efficacy, unverified central engagement. Awake class comparison underpowered.
+
+### [Cycle 289 · Which contrast actually survives the change of measurement?](../protection_activation_recovery/contrast289.md)
+
+Weaken the bulk RNA rationale for the two mitofusin combinations. Add NB6 plus pyruvate as a tissue-only timing comparison at equal research position 24. The animal reference does not identify a disease effect. NB6 is a research probe with no established pediatric delivery.

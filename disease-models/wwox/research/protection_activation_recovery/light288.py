@@ -48,7 +48,7 @@ def go(cache,out,limit=None,task='brain_observatory_1.1',name='288'):
         for sid,a,tag,window,level,n,use,*v in resp:
             if use and level=='all':sets[a,tag,window].append(v)
     for info,data in sorted(sets.items()):
-        arr=np.array(data);summary.append([*info,len(data),*np.median(arr,0),int(sum(arr[:,-1]<0))])
+        arr=np.array(data);summary.append([*info,len(data),*np.median(arr,0),int(sum(arr[:,-1]<-1e-10))])
     dump(out/('timing'+name+'.tsv'),'session line trains singles_10ms levels gap_s run_covered',timings)
     dump(out/('light'+name+'.tsv'),'session line screen window level n eligible '+COLS,detail)
     dump(out/('prob'+name+'.tsv'),'line screen window mice '+COLS+' fewer_adjusted',summary)

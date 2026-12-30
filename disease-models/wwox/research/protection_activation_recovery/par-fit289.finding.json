@@ -1,0 +1,28 @@
+{
+  "id": "par-fit289",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "contrast289.md",
+  "line": 45,
+  "topics": [
+    "HCN1",
+    "HCN4",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-sub289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Source check",
+  "finding": "Independent fits to each voltage series recover the rounded published means despite discrepancies in the supporting point columns.",
+  "limits": "Rabbit treated group contains a repeated series. Removing it changes the shift by less than 0.1 mV.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-41326336"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "41326336"
+}

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 289 · 2026-12-30 03:37:54 UTC
+
+[Paired delivery review](2026-12-30.12.json) · [Evidence and decision](../../protection_activation_recovery/contrast289.md)
+
+NB6 plus pyruvate enters tier D at 17. Pyramidal cell effects and HCN4 modulation matter. Keep both mitofusin pairs at D. Any numerical shift below the new tie reflects tie size.
+
 ### Cycle 288 · 2026-12-30 02:43:21 UTC
 
 [Paired delivery review](2026-12-30.11.json) · [Evidence and decision](../../protection_activation_recovery/specimen288.md)

@@ -7448,3 +7448,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Opposite tissue RNA directions, peripheral efficacy, unverified central engagement. Awake class comparison underpowered.
 - [Cycle 288 · Test whether a moving mitochondrion leaves an uncovered interval](protection_activation_recovery/specimen288.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-373 — Can timely inhibition be limited by axonal delay after energy recovers?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 289 · RP-082.
+- **Causal statement:** An activity-dependent afterhyperpolarization may cause a delay that is not corrected with a substrate alone.
+- **Falsifying experiment / counter:** Reject a propagation explanation when spikes arrive on time. Compare energy, axonal and postsynaptic changes under matched work and native chloride.
+- **Transfer limit to WWOX:** The animal reference does not identify a disease effect. NB6 is a research probe with no established pediatric delivery.
+- [Cycle 289 · Which contrast actually survives the change of measurement?](protection_activation_recovery/contrast289.md) · RP-082
+- **Not medical advice.**

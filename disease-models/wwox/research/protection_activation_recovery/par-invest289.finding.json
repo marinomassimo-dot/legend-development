@@ -1,0 +1,31 @@
+{
+  "id": "par-invest289",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "contrast289.md",
+  "line": 21,
+  "topics": [
+    "Inhibition",
+    "Creatine",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:par-post289",
+    "finding:par-glu289",
+    "finding:par-invest288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Decision",
+  "finding": "Conditional mitofusin comparisons require a demonstrated local defect with temporal and functional specificity.",
+  "limits": "No new evidence for either partner at the relevant exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "pmid-9017669",
+    "pmid-31269433"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082",
+  "pmid": "9017669"
+}
