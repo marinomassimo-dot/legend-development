@@ -19,7 +19,7 @@ def prepare(d):
         subprocess.run([d/'scan','filter',d/'tags.tsv',d/'Homo_sapiens.GRCh38.cdna.all.fa.gz',d/'Homo_sapiens.GRCh38.ncrna.fa.gz',d/'Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz'],check=True,stdout=stream)
     for label,flag in [('cds',(':1:0',':1:1')),('strict',(':1:1',))]:
         (d/(label+'.tsv')).write_text(''.join(i+'\n' for i in (d/'accepted.tsv').read_text().splitlines() if i.split()[0].endswith(flag)))
-def run(d,names=("accepted","cds","strict")):
+def run(d,names=("accepted","cds","strict"),scanner="scan"):
     for line in sorted(csv.DictReader(open(src/'PRJNA657175.tsv'),delimiter='\t'),key=lambda x:x['run_accession']):
         acc=line['run_accession']
         fq=d/(acc+'.fastq.gz')
@@ -49,7 +49,7 @@ def run(d,names=("accepted","cds","strict")):
             out=d/(acc+'.'+label+'.counts')
             if valid(out):continue
             t=out.with_suffix('.partial')
-            with open(t,'w') as stream:subprocess.run([d/'scan','scan',d/(label+'.tsv'),fq],stdout=stream,check=True)
+            with open(t,'w') as stream:subprocess.run([d/scanner,'scan',d/(label+'.tsv'),fq],stdout=stream,check=True)
             assert valid(t)
             t.replace(out)
             print(now(),acc,label,'done',flush=True)

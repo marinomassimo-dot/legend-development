@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "The apparent shift may reflect neuronal representation across genes. Assess exon specificity before exploring a direct drug route.",
+  "CURRENT_STATE": "Keep the pump hypothesis secondary unless the discrepancy resolves and the observed distributions are inconsistent with a simple mixture.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -364,18 +364,48 @@
       "steps": [
         {
           "step": "Can reads cover both ends at once?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
         },
         {
           "step": "How many short alternative events are internally comparable?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
         },
         {
           "step": "Is the direction typical of neuronal events?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
         },
         {
           "step": "Does an independent tissue comparator falsify selectivity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "How much source redistribution is necessary?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can independently chosen neuronal and non-neuronal panels account for it?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which event counts differ between estimators?",
+          "status": "TODO"
+        },
+        {
+          "step": "How should this change target or molecule choice?",
           "status": "TODO"
         },
         {
@@ -476,6 +506,14 @@
     "decision": "The stronger signal maps to C, neuronal association. No direct evidence for N-dependent sorting disruption. Preserve glutamine control recommended by V10-G.",
     "gap": "Cell mixture and assignment, P17 global and cortex contrast weak.",
     "next": "Orthogonal read estimate and developmental splice background.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-30T12:46:10+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v11.md",
+    "decision": "Human C decrease fails alternative estimator. Keep mouse tissue signal conditional.",
+    "gap": "Sparse matched backgrounds and changing support.",
+    "next": "Audit the human positional discrepancy, conditional composition and dependence on markers.",
     "release": "Local only"
   }
 }
