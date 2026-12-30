@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-thiol-duty",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT53.md",
+  "source_blob": "c521a8497ca10af632667e3f167b4273c71fce9e",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "NAC"
+  ],
+  "related": [
+    "finding:vesicle-thiol-assembly",
+    "finding:vesicle-thiol-pumping",
+    "finding:vesicle-thiol-dispersion",
+    "finding:vesicle-thiol-decision"
+  ],
+  "context": "Native isolated rat vesicles and separate mouse slice comparison.",
+  "endpoint": "Can a plateau among responders identify pump availability?",
+  "finding": "On and off lifetime fits imply active shares of 0.643 and 0.471 under a stationarity assumption before and during bafilomycin, while the mean active gradient differs by 0.01 pH unit.",
+  "limits": "No NAC in these traces. Gradient P values do not reproduce from listed units. An assembly increase under a separate challenge is insufficient to assign loading.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-42971968",
+    "pmid-42847994"
+  ],
+  "show_limits": true
+}

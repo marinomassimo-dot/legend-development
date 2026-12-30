@@ -7657,6 +7657,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Causal statement:** In Wwox loss, a small first response after intense firing may reflect altered terminal output or local receptor recruitment despite preserved somatic access. Later responses may instead depend on reversal and ion recovery. A longer inhibitory response could improve rejection of a weak input yet compromise a useful response. A percentage of the first pulse can misrepresent actual sustained output.
 - **Falsifying experiment / counter:** At matched input and prior work, one common change in recruited impulses explains early and late veto across gaps, with preserved local invasion per somatic spike, release per arrival, receptor response, reversal and strong-input responses. No residual timing or ion dependence remains.
 - **Transfer limit to WWOX:** The Wwox comparison measures spontaneous events with imposed internal chloride. Trains are from separate mice without the disease contrast. Models are conditional, with no compound efficacy or exposure estimate.
+- **30 December · LL4-THIOL-20261230.** [Assembly and timing of vesicle activation](drug_repurposing/vesicle_thiol/README.md). A tissue rotor RNA ratio is not reliably lower in matched PV profiles. In a separate mouse challenge, NAC pretreatment preserved an assembled fraction. Active time and useful GABA release remain unresolved. Include vesicles that never acidify in the time window.
 - **30 December · LL4-REACID-20261230.** [Coat removal, pump activity and vesicle cargo](drug_repurposing/vesicle_reacidification/README.md). At equal retrieval age separate coat departure from early gradient formation. Whole-head energy proxies do not certify terminal ATP. The human ATP6V0A1 inclusion contrast changes sign on changing the read rule. No compound promotion.
 - **30 December · LL4-VGAT-20261230.** [Vesicle loading and release](drug_repurposing/vesicle_loading/README.md). A small spontaneous response can reflect fewer coordinated fusions, less released per fusion or altered receptor gain. Compare stored amount in the available pool with discharge and effective inhibition. The P17 pump-sector RNA shift recurs outside inhibitory profiles. The relative substrate carrier advantage changes sign with selection. No compound promotion.
 - - [Evidence, decision and reproducible contrasts](drug_repurposing/inhibition_return/README.md)
@@ -8109,7 +8110,33 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Buffer alternative](inhibitory_charge_20261230/n11.md)
 - **Not medical advice.**
 
-### DL-MECH-431 — Does the joint transcript signal localize a redox-sensitive recruitment defect?
+### DL-MECH-431 — A competing ATP2B2 ending could uncouple an RNA marker from terminal calcium recovery
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-PV-20261230. Normal mouse processed long reads linked to PMID 38594596, compared with GSE158681, GSE158682, GSE215425 and GSE156243. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/timing-ending.json`.
+- **Causal statement:** If a 172-base inclusion can terminate on distinct paths, redistribution among those paths in a subset of inhibitory cells might preserve a marker while altering the protein that determines terminal calcium recovery. An unproductive transcript or cell mixture can account for the marker with no change in pump function.
+- **Falsifying experiment / counter:** Retire the protein route if reciprocal local changes do not alter terminal protein identity or pump activity. If calcium clearance and delayed release remain normal at matched arrivals, remove the proposed link to loss of the next response.
+- **Transfer limit to WWOX:** Most joint direct tags in labelled inhibitory cells map to one barcode. The adult allele fails technical stability for entry. No evidence of translation of the competing path in WWOX loss.
+- [Competing exits](terminal_timing_20261230/n7.md)
+- [Cell support](terminal_timing_20261230/n11.md)
+- [Technical challenge](terminal_timing_20261230/n14.md)
+- **Not medical advice.**
+
+### DL-MECH-432 — Inhibition can miss the return interval from either side
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Kepler LL4-KE-PV-20261230. PMID 34634460 Table 1 and Fig. 6, external contrasts PMID 20927409 Figs. 6 and 8 and PMID 27486107 Figs. 3 to 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/timing-pause.json`.
+- **Causal statement:** In neuronal Wwox loss, excess delayed inhibitory release after recovered presynaptic recruitment could suppress the first required response. A competing history is discharge synchronized to the end of inhibition. Both can coexist and change the value of more reliable PV firing.
+- **Falsifying experiment / counter:** Drop excess delayed delivery if matched arriving impulses give normal delayed release and recipient suppression. Drop the offset account if blank-trial spikes and their synchrony remain normal after aligning to the end of measured conductance. Require the evoked response to recover independently.
+- **Transfer limit to WWOX:** The Wwox pulse is imposed current. Other studies use a separate buffer mutation, paired trains or an optically recruited preparation. No benefit or harm from a drug combination demonstrated.
+- [Paired response](terminal_timing_20261230/n1.md)
+- [Return and threshold](terminal_timing_20261230/n12.md)
+- [Functional distinction](terminal_timing_20261230/n14.md)
+- **Not medical advice.**
+
+### DL-MECH-433 — Does the joint transcript signal localize a redox-sensitive recruitment defect?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8120,7 +8147,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 341 · A redox change and a channel change can occur in different cells](protection_activation_recovery/joint341.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-432 — Would a threshold change following a redox gain preserve useful output?
+### DL-MECH-434 — Would a threshold change following a redox gain preserve useful output?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8131,7 +8158,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 342 · Separating recovery of threshold from release of a protective brake](protection_activation_recovery/conditional342.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-433 — Does the channel effect survive animal-level overlap?
+### DL-MECH-435 — Does the channel effect survive animal-level overlap?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8142,7 +8169,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 343 · Define the compound and test the channel link within mice](protection_activation_recovery/reference343.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-434 — Can a redox change occur without loss of afferent recruitment?
+### DL-MECH-436 — Can a redox change occur without loss of afferent recruitment?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8153,7 +8180,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 344 · A low activity signature after acetylcysteine depends on the control](protection_activation_recovery/cortical344.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-435 — Could positioning of an extracellular organizer alter recruitment with comparable RNA?
+### DL-MECH-437 — Could positioning of an extracellular organizer alter recruitment with comparable RNA?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8164,7 +8191,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 345 · Shared background explains much of the apparent difference](protection_activation_recovery/background345.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-436 — Does an auxiliary channel rather than an oxidant-sensitive pore limit firing regularity?
+### DL-MECH-438 — Does an auxiliary channel rather than an oxidant-sensitive pore limit firing regularity?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8175,7 +8202,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 346 · Cross-model differences within the potassium channel family](protection_activation_recovery/transfer346.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-437 — Can oxidative state change the usefulness of a preserved channel complement?
+### DL-MECH-439 — Can oxidative state change the usefulness of a preserved channel complement?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8186,7 +8213,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 347 · The bulk auxiliary subunit shift does not identify a Pvalb shortage](protection_activation_recovery/modifier347.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-438 — Which transcript predicts regularity beyond passive traits?
+### DL-MECH-440 — Which transcript predicts regularity beyond passive traits?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8197,7 +8224,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 348 · The redox panel fails to add reliable timing information](protection_activation_recovery/function348.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-439 — Does the channel and matrix result exceed a selection-matched reference?
+### DL-MECH-441 — Does the channel and matrix result exceed a selection-matched reference?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8208,7 +8235,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 349 · Regularity tracks two markers better than the redox extension](protection_activation_recovery/challenge349.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-440 — Does selecting markers before the final test change the gain?
+### DL-MECH-442 — Does selecting markers before the final test change the gain?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8219,7 +8246,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 350 · Selection can manufacture a better pair](protection_activation_recovery/selection350.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-441 — Does an apparent signal survive training-only selection?
+### DL-MECH-443 — Does an apparent signal survive training-only selection?
 
 - **Tag:** IPOTESI
 - **Status:** open

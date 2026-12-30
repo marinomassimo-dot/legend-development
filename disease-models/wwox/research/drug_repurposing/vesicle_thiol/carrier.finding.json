@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-carrier",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT6.md",
+  "source_blob": "9b58731132acfffcf53fae824bd0652d62b00456",
+  "line": 4,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "SLC25A39"
+  ],
+  "related": [
+    "finding:vesicle-reacid-gsh"
+  ],
+  "context": "Juvenile mouse hippocampus after neuronal deletion.",
+  "endpoint": "Does relative carrier loss depend on transcript annotation?",
+  "finding": "Relative to other carriers Slc25a39 is 1.037 by total RNA and 0.678 with the complete coding filter on the numerator.",
+  "limits": "A mixed denominator and retained RNA obstruct inference to mitochondrial entry.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

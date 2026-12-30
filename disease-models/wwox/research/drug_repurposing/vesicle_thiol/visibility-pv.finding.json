@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-thiol-visibility-pv",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT55.md",
+  "source_blob": "df3c46bf925020d0427b5fed8842c91a321865e7",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-rotor",
+    "finding:vesicle-thiol-joint",
+    "finding:vesicle-thiol-calibration",
+    "finding:vesicle-thiol-target-check"
+  ],
+  "context": "Resampled matched late mouse PV controls, human ratio used only for scale.",
+  "endpoint": "Could simple profile sampling obscure a shift as large as the bulk signal?",
+  "finding": "A simulated common 0.594 thinning of F crosses an illustrative low-tail boundary in 70 to 97 percent of draws. At 0.80 only 21 to 41 percent do.",
+  "limits": "Conditional simulation on existing litters. Does not recreate full WWOX loss, selective survival or an intervention.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse156243"
+  ],
+  "show_limits": true
+}

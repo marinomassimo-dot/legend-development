@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-thiol-retention",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT44.md",
+  "source_blob": "7ac6534441c263c17182c0681e8f5be89eff4e59",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-rotor",
+    "finding:vesicle-thiol-availability"
+  ],
+  "context": "Juvenile cortical tissue.",
+  "endpoint": "Can model filters change the direction of D?",
+  "finding": "The 247-residue-compatible model rises 98.29 to 126.56 mean TPM as one retained-intron estimate falls from 122.13 to 56.05.",
+  "limits": "Transcript assignment remains uncertain. No protein or terminal-specific measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

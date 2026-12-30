@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-metabolite",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT22.md",
+  "source_blob": "2a18d979778f53cce367a1c41c0931dc6093674e",
+  "line": 3,
+  "topics": [
+    "Glutathione",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-carrier"
+  ],
+  "context": "Fly head extracts, Wwox RNAi vs reference.",
+  "endpoint": "Is the reduced glutathione-compatible signal depleted in the whole head?",
+  "finding": "The putative GSH feature increases in both recorded polarities.",
+  "limits": "Shared extracts, putative ion assignment and unmeasured turnover. No compartment or tissue flux inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "mtbls12344",
+    "pmid-42909904"
+  ],
+  "show_limits": true
+}

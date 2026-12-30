@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-search",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT8.md",
+  "source_blob": "4ec722799b19d8b9061ac2ce4c015babe856315e",
+  "line": 6,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-thiol-pv"
+  ],
+  "context": "Same perturbation family with matched comparison targets.",
+  "endpoint": "How much was selected?",
+  "finding": "The apparent rarity of a selected pair weakens when other pairs are allowed.",
+  "limits": "Real perturbations are not an exchangeable control distribution.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

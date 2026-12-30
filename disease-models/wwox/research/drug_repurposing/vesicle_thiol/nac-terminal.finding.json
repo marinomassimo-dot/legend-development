@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-nac-terminal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT16.md",
+  "source_blob": "406cf782354a2213ca992a711fa9d1a7b73ba91b",
+  "line": 6,
+  "topics": [
+    "NAC",
+    "Glutathione",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reacid-nac",
+    "compound:acetylcysteine"
+  ],
+  "context": "Isolated rat cortical terminals under receptor stimulation.",
+  "endpoint": "Can lower oxidation coincide with lower GABA release?",
+  "finding": "NAC reduced the evoked oxidation and radiolabelled release signals in that context.",
+  "limits": "Companion panel and abstract overlap. Tracer signal cannot assign cargo per fusion.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-22864357"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-thiol-joint",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT43.md",
+  "source_blob": "672dfb3dd06270e05141cdd68f0078e92ffeaf13",
+  "line": 6,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-thiol-selection",
+    "finding:vesicle-thiol-rotor"
+  ],
+  "context": "Common animals in cortical excitatory and PV gates.",
+  "endpoint": "Is selective loss by cell class established?",
+  "finding": "The ratios of effects are 0.835 and 0.969. Litter resampling covers one for both.",
+  "limits": "Shared mouse profiles, limited biological replication and stratum sensitivity. No proof of equality.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

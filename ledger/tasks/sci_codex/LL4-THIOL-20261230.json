@@ -1,0 +1,2557 @@
+{
+  "TASK_ID": "LL4-THIOL-20261230",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "operator",
+  "ACTOR_ID": "SCI_CODEX",
+  "lead": "Lavoisier",
+  "assigned_on": "2026-12-30",
+  "OBJECTIVE": "LEGEND Loop 4. Four hours on the open questions of RA31, including reversible pump control, terminal function and compound comparisons.",
+  "branch": "task/sci-ll4-thiol",
+  "start": "2026-12-30T18:32:42+00:00",
+  "deadline": "2026-12-30T22:32:42+00:00",
+  "base": "fedcf2e6963a25632b8fc8204acb146bd447b887",
+  "source": "Operator-selected continuation from vesicle_reacidification, RA31. Local VT numbering.",
+  "scope": "Only this hybrid run. Public preclinical data, temporary readers per Loop 4, no other activation, external publication or clinical advice.",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
+  "SESSION_PROFILE": "STANDARD",
+  "TASK_ACK": "2026-12-30T18:32:42Z",
+  "TASK_CLAIM": "SCI_CODEX Lavoisier, task/sci-ll4-thiol",
+  "AUTHORISED_QUEUE": {
+    "OBJ_1": {
+      "order": 1,
+      "title": "VT1 What has actually been observed?",
+      "steps": [
+        {
+          "step": "Can WWOX data resolve time since retrieval?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT1.md Fig 4 and pulse denominators."
+        },
+        {
+          "step": "Can they report active fraction after coat removal?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT1.md Golgi versus vesicular coats and 29 SRA records."
+        },
+        {
+          "step": "What would establish a redox-sensitive lesion at adequate energy?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT1.md HeLa probe recovery diverges from resting dye endpoint."
+        },
+        {
+          "step": "Is any recovery selective for inhibition under demand?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT1.md Spike-conditional response with parallel excitation."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT1.md Reference cysteines, occupancy, dilution and rivals."
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "title": "VT2 Native redox sites",
+      "steps": [
+        {
+          "step": "What sequence positions and chemical states are measurable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT2.md cys_hits"
+        },
+        {
+          "step": "How much baseline occupancy is observed in brain?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT2.md redox_overlap"
+        },
+        {
+          "step": "What could an aggregate fraction conceal?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT2.md bounds"
+        },
+        {
+          "step": "Are comparable sites detectable in other components?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT2.md redox_checked"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT2.md structure and transfer"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "title": "VT3 Catalytic geometry",
+      "steps": [
+        {
+          "step": "Can both sites be placed unambiguously?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT3.md mapped_sites"
+        },
+        {
+          "step": "How does the separation compare with disulfides?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT3.md ss_controls"
+        },
+        {
+          "step": "How does it change with ligand and state?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT3.md geometry_ranges"
+        },
+        {
+          "step": "Is the inference sensitive to modeled side chains?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT3.md distances"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT3.md sorted terminal reference"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "title": "VT4 Terminal reference",
+      "steps": [
+        {
+          "step": "Which preparations and experimental units are measured?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT4.md sorted_units"
+        },
+        {
+          "step": "Does catalytic representation favor inhibitory fractions?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT4.md sorted_panel S2"
+        },
+        {
+          "step": "Is the subunit enriched among PV terminals?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT4.md S5"
+        },
+        {
+          "step": "Which alternative mechanisms are covered in the same data?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT4.md sorted_medians"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT4.md direct mouse"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "title": "VT5 Tissue pattern",
+      "steps": [
+        {
+          "step": "Do pump and redox routes move together in KO?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT5.md tissue_folds"
+        },
+        {
+          "step": "Can terminal or glial composition explain direction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT5.md external_covariates"
+        },
+        {
+          "step": "Which changes exceed matched reference shifts?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT5.md calibration"
+        },
+        {
+          "step": "Does genotype alter the pattern?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT5.md gene_match"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT5.md transcript completeness and mixture"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "title": "VT6 Transport or denominator",
+      "steps": [
+        {
+          "step": "What accounts for the carrier discrepancy?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT6.md path_usage"
+        },
+        {
+          "step": "Does it survive other carrier references?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT6.md carrier_context"
+        },
+        {
+          "step": "Could blood or glia explain Prdx2?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT6.md erythroid_sensitivity"
+        },
+        {
+          "step": "Does a second Wwox setting support the change?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT6.md PMID 38157846 Fig. 4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT6.md independent perturbation"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "title": "VT7 Matched perturbation",
+      "steps": [
+        {
+          "step": "How much common support is there?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT7.md matched_coverage"
+        },
+        {
+          "step": "Does the redox signature replicate against two types of control?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT7.md matched_effects"
+        },
+        {
+          "step": "Is any response preferentially inhibitory?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT7.md interaction"
+        },
+        {
+          "step": "How much of a negative result can we trust?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT7.md label_screen"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT7.md competing perturbations"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "title": "VT8 Perturbation specificity",
+      "steps": [
+        {
+          "step": "Can all matched guide families supply an empirical benchmark?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT8.md 97 profiles and 1,047 other assignments with similar support"
+        },
+        {
+          "step": "Does depth, animal weighting or maturation undo the effect?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT8.md 21 variants, prespecified percentile threshold fails"
+        },
+        {
+          "step": "What does shared assignment or guide burden explain?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT8.md Own-label controls separate pump RNA from synthesis, assignment ambiguity remains"
+        },
+        {
+          "step": "Would this change which comparison to pursue?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT8.md 110 other perturbations match when allowed to choose a pair"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT8.md Challenge transfer to juvenile nuclei with a detectable denominator"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "title": "VT9 Independent tissue and cell eligibility",
+      "steps": [
+        {
+          "step": "Can juvenile depth support a cell-specific contrast?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT9.md Four vs three Pvalb-positive profiles"
+        },
+        {
+          "step": "Which lineage and state definitions can reverse it?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT9.md No general loss in larger inhibitory gates"
+        },
+        {
+          "step": "Is molecule detection the limiting feature?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT9.md Excitatory Gpx1 flips after losing three UMIs"
+        },
+        {
+          "step": "Does tissue add independent support?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT9.md Regional coding directions diverge"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT9.md Distinguish leverage, co-detection and counting scales"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "title": "VT10 Same samples, different denominators",
+      "steps": [
+        {
+          "step": "Can normalization drive the switch in Gpx1?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT10.md 0.632 to 1.073 same cells"
+        },
+        {
+          "step": "How many profiles actually determine direction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT10.md One control contributes 23 percent, insufficient alone"
+        },
+        {
+          "step": "Does Gss distinguish neurons from glia relative to matched genes?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT10.md Unusual interclass difference, low-count leverage"
+        },
+        {
+          "step": "Is the late mosaic pair measured together or inferred from different profiles?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT10.md 15 of 98 co-detected, near depth-conditional marginal expectation"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT10.md Admixture, state, specificity, remaining constraint"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "title": "VT11 Synthesis and glial support",
+      "steps": [
+        {
+          "step": "Which glial identity changes remove the enrichment?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT11.md 15 of 21 simple-gate KO molecules outside broader selection"
+        },
+        {
+          "step": "Does reactive selection account for opposing shifts?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT11.md 11 positive directional ratios for Gclc, partially reactive"
+        },
+        {
+          "step": "How unusual is the contrast on strict support?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT11.md 2 to 20 of 100 comparable genes after Ttr matching"
+        },
+        {
+          "step": "If adaptive supply rises what remains limiting?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT11.md Gclm and export do not move in parallel"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT11.md Kinetics, alternative use, functional transfer, comparison"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "title": "VT12 Catalytic reserve or apparent compensation",
+      "steps": [
+        {
+          "step": "How does GCLM change kinetic interpretation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT12.md Ratio scenarios, not measurements"
+        },
+        {
+          "step": "Can the alternative glutamate sink matter?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT12.md GCLC vs GSS primary, cancer cells"
+        },
+        {
+          "step": "What neuronal function requires GSH under repeated use?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT12.md PV function in visual cortex and regional gamma"
+        },
+        {
+          "step": "Which precursor or bypass deserves direct comparison?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT12.md No bypass superiority. Preserve spillover rival"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT12.md Endogenous comparators within perturbation screen"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "title": "VT13 Shared perturbation comparison",
+      "steps": [
+        {
+          "step": "Where do Wwox, Gclc, Gclm and controls actually overlap?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT13.md Five-arm overlap 22 mice"
+        },
+        {
+          "step": "What remains after excluding targeted components?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT13.md Gss 17/16/17 UMIs and mixed support"
+        },
+        {
+          "step": "Do PV and SST diverge?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT13.md No useful SST engagement"
+        },
+        {
+          "step": "What physiology would discriminate upstream supply from utilization?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT13.md Carrier divergence must survive third-label checks"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT13.md Selection and functional carrier comparison"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "title": "VT14 Selection by an unrelated label",
+      "steps": [
+        {
+          "step": "Could conditioning on the presence of Gclm manufacture the carrier gap?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT14.md 3/911 under broad overlap, 127/692 after depth matching"
+        },
+        {
+          "step": "What do omitted cells show?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT14.md Eight omitted mice give reversed sign"
+        },
+        {
+          "step": "Does transcript balance or state explain it?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT14.md Reference denominators do not remove conditional difference"
+        },
+        {
+          "step": "Would the same sign predict matrix function?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT14.md Functional sign unresolved by protein regulation"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT14.md Verify junction geometry before reading the organoid comparison"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "title": "VT15 Sequence visibility",
+      "steps": [
+        {
+          "step": "Which junction words are distinguishable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT15.md 103 paths"
+        },
+        {
+          "step": "Do both orientations recover the same features?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT15.md Orientation recovery checked"
+        },
+        {
+          "step": "Can the local reads identify full products?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT15.md Local paths compatible, not exclusive"
+        },
+        {
+          "step": "What limits GPX1 assignment?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT15.md Pseudogene ambiguity at 25 and 41 bases"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT15.md Test pharmacological direction in parallel with live counts"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "title": "VT16 Prevention, recovery and the wrong organelle",
+      "steps": [
+        {
+          "step": "Is there a neural terminal rescue after oxidation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT16.md Rat synaptosome pretreatment only"
+        },
+        {
+          "step": "What does lysosomal rescue say about vesicles?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT16.md Fibroblast lysosomal function vs morphology"
+        },
+        {
+          "step": "Can GSH fail to restore pump activity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT16.md GSH fails nitrosothiol comparison"
+        },
+        {
+          "step": "Which result changes repeated inhibition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT16.md Krupko Fig 6 receptor-evoked vs direct stimulation"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT16.md Tracer mechanism, fuel interaction and combination decision"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "title": "VT17 Stimulus, substrate and release",
+      "steps": [
+        {
+          "step": "Can tracer release isolate fusion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT17.md Early tracer not explained by uptake alone"
+        },
+        {
+          "step": "How does the fuel comparison change with stimulus?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT17.md Kainate relative signal sensitive to 70 percent baseline threshold"
+        },
+        {
+          "step": "Is the apparent difference consistent with preserving direct inhibitory output?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT17.md Fig 7D late NAC frequency with n discrepancy"
+        },
+        {
+          "step": "Is there evidence of incremental rescue by pyruvate and NAC?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT17.md No joint rescue trial, different transmitters"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT17.md Reopen amplitude mechanism, selectivity and recovery"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "title": "VT18 Reverse the premise from amplitude",
+      "steps": [
+        {
+          "step": "Can postsynaptic sensitivity explain a similar pattern?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT18.md Conditional CDF inequality."
+        },
+        {
+          "step": "Can redox intervention show the wrong selectivity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT18.md Tonic versus phasic comparison."
+        },
+        {
+          "step": "Do trains distinguish adaptation from restoration?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT18.md Paired inhibition versus plasticity."
+        },
+        {
+          "step": "Which pharmacological comparison retains discriminatory value?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT18.md NAC control and missing matched responses."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT18.md External event validation."
+        }
+      ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "title": "VT19 A counterexample with measured event weights",
+      "steps": [
+        {
+          "step": "What does the bound give on pump-mutant inhibitory events?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT19.md External inhibitory events."
+        },
+        {
+          "step": "Can weighting undo it?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT19.md Arbitrary cell pairing envelope."
+        },
+        {
+          "step": "Do excitatory events behave similarly?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT19.md Excitation comparison."
+        },
+        {
+          "step": "Could this criterion miss a real pump lesion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT19.md Absence fails as rule-out."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT19.md Human carrier annotation and direct challenge."
+        }
+      ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "title": "VT20 Separate carrier sequence from carrier function",
+      "steps": [
+        {
+          "step": "Which residues differ?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT20.md Reference comparison."
+        },
+        {
+          "step": "Does the sequence affect a tested motif?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT20.md Uptake under GSH depletion."
+        },
+        {
+          "step": "Is the natural product independently seen?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT20.md Public peptide reannotation."
+        },
+        {
+          "step": "What would overturn a directional interpretation of short reads?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT20.md Alternatives for GSS and GPX1."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT20.md Ideal identifiability and rivals."
+        }
+      ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "title": "VT21 How many proteins can short reads distinguish?",
+      "steps": [
+        {
+          "step": "Do local counts distinguish complete pathways?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT21.md Exact kernel."
+        },
+        {
+          "step": "Can the conclusion depend on annotation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT21.md Incomplete paths."
+        },
+        {
+          "step": "Which molecules can exactly substitute for a long path?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT21.md WWOX substitution."
+        },
+        {
+          "step": "How would coverage errors propagate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT21.md GSS pressure."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT21.md Orthogonal metabolite check."
+        }
+      ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "title": "VT22 Is the metabolic substrate itself depleted?",
+      "steps": [
+        {
+          "step": "Does the putative precursor identify itself?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT22.md Fresh formula screen."
+        },
+        {
+          "step": "What do blanks imply?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT22.md Blanks and coelution."
+        },
+        {
+          "step": "Which product and substrate contrasts survive common denominators?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT22.md Same sample cross-mode comparison."
+        },
+        {
+          "step": "What opposes a precursor diagnosis?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT22.md Competing mechanisms."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT22.md Untargeted controls and sample context."
+        }
+      ]
+    },
+    "OBJ_23": {
+      "order": 23,
+      "title": "VT23 Is glutathione an exceptional signal?",
+      "steps": [
+        {
+          "step": "Can local ionization or material explain the contrast?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT23.md Empirical controls."
+        },
+        {
+          "step": "Does the apparent oxidation marker withstand interference?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT23.md Supplementary peaks."
+        },
+        {
+          "step": "Which sources are independently informative?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT23.md Nested samples."
+        },
+        {
+          "step": "What is exceptional under empirical comparators?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT23.md Global scope."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT23.md Background challenge."
+        }
+      ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "title": "VT24 How much evidence survives a search?",
+      "steps": [
+        {
+          "step": "One vs two contexts?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT24.md Independent candidate search within source."
+        },
+        {
+          "step": "How many assignments pass a maximum-over-panel test?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT24.md Joint maximum calibration."
+        },
+        {
+          "step": "What if sample or normalization changes?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT24.md Omissions and normalization."
+        },
+        {
+          "step": "Does gain reverse loss in both backgrounds?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT24.md Nonreciprocal gain."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT24.md Paired peak challenge."
+        }
+      ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "title": "VT25 Both acquisitions must tell the same story",
+      "steps": [
+        {
+          "step": "How many pair uniquely?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT25.md Dual acquisitions."
+        },
+        {
+          "step": "How many retain the same direction in both backgrounds?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT25.md Shared pool concordance."
+        },
+        {
+          "step": "Does scaling change their standing?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT25.md Global maxima."
+        },
+        {
+          "step": "What rival could produce a head-only signal?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT25.md Fly enzyme distinction."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT25.md Transcript comparison."
+        }
+      ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "title": "VT26 Separate thioredoxin and glutathione in the fly",
+      "steps": [
+        {
+          "step": "Both Gss genes and synthesis?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT26.md Gss counts."
+        },
+        {
+          "step": "Are thioredoxin and NADPH genes lowered?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT26.md Trx and oxidative PPP."
+        },
+        {
+          "step": "Is use altered?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT26.md GST sums."
+        },
+        {
+          "step": "Is there a mammalian bridge?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT26.md Chromosome rival."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT26.md RNA specificity."
+        }
+      ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "title": "VT27 A chromosome competitor for the NADPH hypothesis",
+      "steps": [
+        {
+          "step": "Can Gss loci be counted separately?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT27.md Reference identity."
+        },
+        {
+          "step": "What do chromosome and expression controls change?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT27.md Matched neighbors."
+        },
+        {
+          "step": "Does transcription move oppositely with gain?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT27.md Gain challenge."
+        },
+        {
+          "step": "Is the pair exceptional?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT27.md Pair counts."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT27.md Family recount and mammalian bridge."
+        }
+      ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "title": "VT28 How far does oxidative pentose evidence transfer?",
+      "steps": [
+        {
+          "step": "What is measurable in the mammalian data?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT28.md Human steps."
+        },
+        {
+          "step": "Does G6PD fall relative to Pgd or together?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT28.md References."
+        },
+        {
+          "step": "Does Trx support move in the opposite direction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT28.md Thioredoxin distinction."
+        },
+        {
+          "step": "What is selective to the responding cells?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT28.md Cell evidence."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT28.md Functional pharmacology."
+        }
+      ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "title": "VT29 Would driving the oxidative pathway help?",
+      "steps": [
+        {
+          "step": "Which direct activator has relevant evidence?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT29.md AG1 WT vs variant"
+        },
+        {
+          "step": "Which redirection comparator engages its target?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT29.md AZ67 injury and glia"
+        },
+        {
+          "step": "What competes for ATP?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT29.md respiration.py and cln_source.tsv"
+        },
+        {
+          "step": "Which adverse finding changes the choice?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT29.md oxidase countermodel"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT29.md Human fastq verification and allocation signal"
+        }
+      ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "title": "VT30 How robust is the organoid redox contrast?",
+      "steps": [
+        {
+          "step": "Which six libraries can be counted?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT30.md archived_counts.tsv"
+        },
+        {
+          "step": "What do unique sequence hits say?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT30.md human_unit.tsv"
+        },
+        {
+          "step": "Does read stringency reverse the result?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT30.md human_fold.tsv"
+        },
+        {
+          "step": "How does the interpretation depend on the denominator?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT30.md reference challenge"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT30.md Carrier, PRDX2 and GSS junctions"
+        }
+      ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "title": "VT31 Is the coding-compatible signal consistent with altered splicing?",
+      "steps": [
+        {
+          "step": "Does the local 24-base choice change?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT31.md local_tests.tsv B_share"
+        },
+        {
+          "step": "What does upstream skipping contribute?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT31.md upstream_skip"
+        },
+        {
+          "step": "Does PRDX2 change splice usage?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT31.md skip_avg"
+        },
+        {
+          "step": "Does GSS lose the longer-compatible route?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT31.md early and late"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT31.md Tissue composition sensitivity"
+        }
+      ]
+    },
+    "OBJ_32": {
+      "order": 32,
+      "title": "VT32 Can an anatomical shift mimic G6PD and PGD?",
+      "steps": [
+        {
+          "step": "How large a mixture shift is needed?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT32.md mixture.py"
+        },
+        {
+          "step": "Can a single two-source mixture fit all mean changes?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT32.md mixture_bound.tsv"
+        },
+        {
+          "step": "Which samples overlap on cell markers?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT32.md organoid_mix.tsv"
+        },
+        {
+          "step": "Does an independent context support this interpretation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT32.md cage_scale.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT32.md Context-resolved redirection check"
+        }
+      ]
+    },
+    "OBJ_33": {
+      "order": 33,
+      "title": "VT33 Is excessive diversion to glycolysis plausible in Wwox-targeted neurons?",
+      "steps": [
+        {
+          "step": "Do PFKFB3 and oxidative RNA directions concur?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT33.md extended_matched_effects.tsv"
+        },
+        {
+          "step": "Which cells actually support it?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT33.md extended_matched_support.tsv"
+        },
+        {
+          "step": "Is the direction robust to weights?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT33.md weight sensitivity"
+        },
+        {
+          "step": "What compensatory route survives?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT33.md diversion_label.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT33.md Alternative substrate and acidification evidence"
+        }
+      ]
+    },
+    "OBJ_34": {
+      "order": 34,
+      "title": "VT34 Can alternate reducing equivalents support vesicle acidification?",
+      "steps": [
+        {
+          "step": "Which substrate has a mechanistic basis?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT34.md HMC3 context"
+        },
+        {
+          "step": "Which NADPH measurement is available?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT34.md Fig 4A and measurement validation"
+        },
+        {
+          "step": "Does combining improve the acidic readout over either parent?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT34.md Fig 4D controls"
+        },
+        {
+          "step": "What would be a compartment or measurement error?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT34.md acidification vs count"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT34.md IDH-selective transfer test"
+        }
+      ]
+    },
+    "OBJ_35": {
+      "order": 35,
+      "title": "VT35 Is an alternate NADPH source actually constrained by isocitrate?",
+      "steps": [
+        {
+          "step": "What does the intervention change?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT35.md Fig 5 AD"
+        },
+        {
+          "step": "Is IDH1 necessary?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT35.md Fig 5I"
+        },
+        {
+          "step": "Could compartment or flux explain benefit?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT35.md other model flux"
+        },
+        {
+          "step": "Is it transferable as a compound?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT35.md exposure and decision"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT35.md Direct G6PD loss vs vesicle phenotype"
+        }
+      ]
+    },
+    "OBJ_36": {
+      "order": 36,
+      "title": "VT36 Does G6PD loss identify a smaller release pool?",
+      "steps": [
+        {
+          "step": "Where is enzyme measured?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT36.md source Fig 5 A-E"
+        },
+        {
+          "step": "Does density imply fewer vesicles?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT36.md g6_scale.tsv"
+        },
+        {
+          "step": "Do complex ratios identify abundance?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT36.md g6_complex.tsv"
+        },
+        {
+          "step": "Which alternative can decide this?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT36.md missing joint observations"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT36.md NAC/V1D primary quantitative check"
+        }
+      ]
+    },
+    "OBJ_37": {
+      "order": 37,
+      "title": "VT37 Can NAC preserve the assembled pump under stress?",
+      "steps": [
+        {
+          "step": "Are the correct panels identifiable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT37.md workbook crosswalk"
+        },
+        {
+          "step": "What is the V1D signal?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT37.md V1D"
+        },
+        {
+          "step": "How much assembly is retained?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT37.md assembly"
+        },
+        {
+          "step": "Does this support functional recovery?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT37.md Fig 5 vs 7"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT37.md V1D transfer"
+        }
+      ]
+    },
+    "OBJ_38": {
+      "order": 38,
+      "title": "VT38 Is the NAC-sensitive D subunit actually depleted in WWOX models?",
+      "steps": [
+        {
+          "step": "What does RNA say for the two different subunits?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT38.md human_fold.tsv"
+        },
+        {
+          "step": "Do coding-compatible junctions and weights agree?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT38.md v1_markers.tsv"
+        },
+        {
+          "step": "Is any shift specific to V1D?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT38.md v1_cells.tsv"
+        },
+        {
+          "step": "Does Wwox interact with another stress at this level?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT38.md v1_interaction.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT38.md NAC exposure and counterexamples"
+        }
+      ]
+    },
+    "OBJ_39": {
+      "order": 39,
+      "title": "VT39 How far can the NAC slice finding travel?",
+      "steps": [
+        {
+          "step": "Are nominal exposures comparable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT39.md CSF exposure"
+        },
+        {
+          "step": "Is indirect precursor delivery still plausible?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT39.md mouse neuronal GSH"
+        },
+        {
+          "step": "Does GABA establish recovery?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT39.md MRS"
+        },
+        {
+          "step": "What would stop this route?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT39.md exposure and output"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT39.md transcript, assembly, hydrolysis, curve"
+        }
+      ]
+    },
+    "OBJ_40": {
+      "order": 40,
+      "title": "VT40 Can the source data quantify an ATP-resistant deficit?",
+      "steps": [
+        {
+          "step": "How severe is depletion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT40.md RNA vs protein"
+        },
+        {
+          "step": "Does assembly scale?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT40.md V0c fractions"
+        },
+        {
+          "step": "How does hydrolysis partition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT40.md subtraction"
+        },
+        {
+          "step": "Does curve interpretation depend on time zero or background?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT40.md 62 traces"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT40.md F/D contrasts"
+        }
+      ]
+    },
+    "OBJ_41": {
+      "order": 41,
+      "title": "VT41 Is the paired F/D shaft signal an inhibitory deficit?",
+      "steps": [
+        {
+          "step": "How robust is bulk F/D?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT41.md five summaries"
+        },
+        {
+          "step": "Does it transfer to matched PV?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT41.md same matched profiles"
+        },
+        {
+          "step": "Is F independently supported by external protein data?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT41.md mouse workbook discrepancy"
+        },
+        {
+          "step": "How selective is it among pump pairs?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT41.md ninety pairs"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT41.md empirical comparison"
+        }
+      ]
+    },
+    "OBJ_42": {
+      "order": 42,
+      "title": "VT42 How selective is this signal across perturbations?",
+      "steps": [
+        {
+          "step": "Where does it recur?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT42.md support"
+        },
+        {
+          "step": "Does it survive other targets?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT42.md real perturbations"
+        },
+        {
+          "step": "What changes under litter weighting?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT42.md litter"
+        },
+        {
+          "step": "Does RNA justify an intervention?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT42.md intervention guard"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT42.md influence"
+        }
+      ]
+    },
+    "OBJ_43": {
+      "order": 43,
+      "title": "VT43 Is this an excitatory versus inhibitory interaction?",
+      "steps": [
+        {
+          "step": "Can shared mice be matched?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT43.md shared mice"
+        },
+        {
+          "step": "How uneven is support?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT43.md litter resampling"
+        },
+        {
+          "step": "Are numerator or denominator responsible?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT43.md component levels"
+        },
+        {
+          "step": "How stable is the differential?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT43.md contrast of contrasts"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT43.md assignment ambiguity"
+        }
+      ]
+    },
+    "OBJ_44": {
+      "order": 44,
+      "title": "VT44 Does F/D survive transcript identity?",
+      "steps": [
+        {
+          "step": "What changes when only complete models are included?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT44.md protein-length filter"
+        },
+        {
+          "step": "Which mouse isoform moves?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT44.md retained intron"
+        },
+        {
+          "step": "Can the human 119-aa form be counted separately?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT44.md human split"
+        },
+        {
+          "step": "Does transcript length offer another explanation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT44.md matched controls"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT44.md F function"
+        }
+      ]
+    },
+    "OBJ_45": {
+      "order": 45,
+      "title": "VT45 How well supported is a requirement for F?",
+      "steps": [
+        {
+          "step": "Are F/D paired structurally?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT45.md six states"
+        },
+        {
+          "step": "Do functional F data transfer?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT45.md yeast"
+        },
+        {
+          "step": "What would mimic a defect?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT45.md structural limits"
+        },
+        {
+          "step": "What should change for the pharmacological comparison?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT45.md efficacy guard"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT45.md fly recovery"
+        }
+      ]
+    },
+    "OBJ_46": {
+      "order": 46,
+      "title": "VT46 What happened to the essentially missing Gss reads?",
+      "steps": [
+        {
+          "step": "What can be assigned at family level?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT46.md complete 24-library R1"
+        },
+        {
+          "step": "Does this change under amyloid?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT46.md two backgrounds"
+        },
+        {
+          "step": "Does gain reverse loss?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT46.md gain"
+        },
+        {
+          "step": "Does this support reductant rescue?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT46.md no flux inference"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT46.md R2 and assignment"
+        }
+      ]
+    },
+    "OBJ_47": {
+      "order": 47,
+      "title": "VT47 Does a second read end change the decision?",
+      "steps": [
+        {
+          "step": "Can R1 be corroborated analytically?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT47.md same fragments"
+        },
+        {
+          "step": "Can F/D be seen in fly heads?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT47.md F/D proxy"
+        },
+        {
+          "step": "Do different denominators agree?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT47.md reference"
+        },
+        {
+          "step": "What is independent here?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT47.md no extra biological replication"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT47.md parallel VT48"
+        }
+      ]
+    },
+    "OBJ_48": {
+      "order": 48,
+      "title": "VT48 Is the apparent V1F protein discrepancy a statistical artifact?",
+      "steps": [
+        {
+          "step": "What does the panel show?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT48.md Fig 4"
+        },
+        {
+          "step": "Does heterogeneous variance explain the estimate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT48.md Welch and dispersion"
+        },
+        {
+          "step": "Can paired-pulse ratio identify second charge?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT48.md Fig 6"
+        },
+        {
+          "step": "Does the experiment test NAC?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT48.md no NAC currents"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT48.md portfolio"
+        }
+      ]
+    },
+    "OBJ_49": {
+      "order": 49,
+      "title": "VT49 Compound comparison after the direct challenges",
+      "steps": [
+        {
+          "step": "Which source evidence is incremental?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT49.md new transfer"
+        },
+        {
+          "step": "Have editions drifted?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT49.md rank snapshots"
+        },
+        {
+          "step": "What is the strongest adverse explanation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT49.md counterexample"
+        },
+        {
+          "step": "What would change the order?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT49.md stop rule"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT49.md young and mosaic controls"
+        }
+      ]
+    },
+    "OBJ_50": {
+      "order": 50,
+      "title": "VT50 How well does the rotor hypothesis transfer?",
+      "steps": [
+        {
+          "step": "What do P17 nuclei resolve?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT50.md P17 molecules"
+        },
+        {
+          "step": "Do real pump perturbations phenocopy the observations?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT50.md pump controls"
+        },
+        {
+          "step": "Does family-aware inference support specificity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT50.md 50k allocations"
+        },
+        {
+          "step": "What would be a calibrated null?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT50.md calibration"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT50.md synthesis"
+        }
+      ]
+    },
+    "OBJ_51": {
+      "order": 51,
+      "title": "VT51 How reproducible is the result?",
+      "steps": [
+        {
+          "step": "Can the source bytes and outputs be pinned?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT51.md 206 tables across public source families, technical checks distinct from replication"
+        },
+        {
+          "step": "Which grades of evidence must stay separate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT51.md Different models for assembly, pumping and output"
+        },
+        {
+          "step": "Which question replaces a single-marker ranking?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT51.md Count all newly uncoated vesicles"
+        },
+        {
+          "step": "Do all new records and cross-links resolve?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT51.md 37 Atlas findings and 82 declared links at a25127f12, all detail views opened"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT51.md Four discriminating questions in VT51 remain inactive"
+        }
+      ]
+    },
+    "OBJ_52": {
+      "order": 52,
+      "title": "VT52 Can a redox versus pump expression comparison recognize known interventions?",
+      "steps": [
+        {
+          "step": "Can known targets be held out by enzyme?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT52.md four distinct labels"
+        },
+        {
+          "step": "Do profiles generalize across litters?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT52.md 70 directed halves"
+        },
+        {
+          "step": "Do alternative supports keep the sign?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT52.md weights and controls"
+        },
+        {
+          "step": "May proximity guide the choice?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT52.md threshold not met"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT52.md reconciliation"
+        }
+      ]
+    },
+    "OBJ_53": {
+      "order": 53,
+      "title": "VT53 Is assembled V-ATPase enough?",
+      "steps": [
+        {
+          "step": "Does assembly imply activity in a native synaptic membrane?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT53.md Native rat brain Fig 1d, 4a-d"
+        },
+        {
+          "step": "How frequent are active pumps and long interruptions in direct recordings?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT53.md duty.tsv Fig 4e-g mismatch"
+        },
+        {
+          "step": "How little change in another factor would erase the slice assembly difference?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT53.md duty_limit.tsv"
+        },
+        {
+          "step": "What would separate these explanations in the WWOX question?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT53.md VT53, active fraction and gradient"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT53.md Return to VT51 integration"
+        }
+      ]
+    },
+    "OBJ_54": {
+      "order": 54,
+      "title": "VT54 Can the known RNA perturbations be detected at their own targets?",
+      "steps": [
+        {
+          "step": "How many measured profiles contribute on the original PV support?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT54.md own_support.tsv and path_support.tsv"
+        },
+        {
+          "step": "Is the own RNA lower than both controls?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT54.md own_target.tsv"
+        },
+        {
+          "step": "Is the predicted target the lowest of the five relative to pooled controls?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT54.md own_target.tsv own_rank"
+        },
+        {
+          "step": "Does specificity survive more restrictive co-occurrence and litter weighting?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT54.md own_shared.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT54.md Integrate separately from VT52"
+        }
+      ]
+    },
+    "OBJ_55": {
+      "order": 55,
+      "title": "VT55 Would a broad rotor RNA shift be visible on the available PV support?",
+      "steps": [
+        {
+          "step": "Can the exact control strata supply mock guide groups?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT55.md 75 control strata with both arms"
+        },
+        {
+          "step": "Would a 0.594 F-only signal commonly look at least as high as the observed F/D?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT55.md 50,000 draws under each donor definition"
+        },
+        {
+          "step": "Does a smaller 0.80 signal or subset-restricted loss change that answer?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT55.md Restricted vs uniform RNA loss"
+        },
+        {
+          "step": "Do control identity and litter weighting agree?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT55.md Mass and litter results in visibility_pv.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_thiol/VT55.md Integration within VT51"
+        }
+      ]
+    },
+    "MANDATE_STATE": "COMPLETE"
+  },
+  "CHECKPOINT": {
+    "last_verified_result": "No compound qualifies. Prioritize entry into pumping on time, then cargo and useful inhibitory output at comparable energy and work.",
+    "first_incomplete_work": "None in this run. Future directions inactive."
+  },
+  "handoffs": {
+    "VT1-F": {
+      "role": "Independent reader, Explore First 3.5 Experimental, high effort requested",
+      "question": "Initial decision and counterexample. Neutral functional packet only.",
+      "state": "Returned. Recruitment versus output per spike already a limit. Added leak at equal start, distinct from pumping. No independent full-text assessment."
+    },
+    "VT2-G": {
+      "role": "Galeno temporary pharmacological reader",
+      "question": "Discriminate thiol protection vs reversal and functional inhibition",
+      "state": "Returned. OPA1 fibroblast lysosomal NAC vs MitoQ, EAAC1 and synaptic comparisons require verification. No compound promotion."
+    },
+    "VT7-I": {
+      "role": "Independent numerical reviewer, no peer credential",
+      "question": "How to distinguish a real but sparse RNA module in a clustered screen from opportunity and assignment effects?",
+      "state": "Returned without prior verdict exposure. Reassign labels by stratum, challenge strongest module, remove a litter and a dominant transcript, test subtype interaction. Controls are not biologically independent."
+    },
+    "VT12-G": {
+      "role": "Independent Galeno v2 temporary method reader, reported Explore First 3.5 Experimental",
+      "question": "What could support repeated inhibition beyond precursor supply?",
+      "state": "Returned. Prior task context possibly visible, no certified blind judgment. Emphasized intracellular GPX1 dependence, glutamate spillover and bidirectional NAC effects. Abstract transfer only. Adopt clearance as competing route."
+    },
+    "VT18-F": {
+      "role": "Temporary fresh perspective, Explore First 3.5 Experimental reported, high effort requested",
+      "question": "Main scientific choice from public descriptive results with no leading preference.",
+      "state": "Returned. Proposed disappearing large events requiring ~189 pA mean, and replay detector. Earlier VL4 and VL5 already constrain selective loss. Expand to heterogeneous mixture bounds, do not treat frequency ratio as retention."
+    },
+    "VT29-G": {
+      "role": "Temporary Galeno 2.0 pharmacology method reader, medium",
+      "question": "Assess one oxidative PPP opportunity and strongest challenge at repeated work.",
+      "state": "Returned. AZ67 if excess glycolytic diversion. Check NOX oxidants and PGD backlog. Abstracts 31406177, 31183991, 22677172, 19107988, 24529383. Not blind. See VT29."
+    },
+    "VT34-G": {
+      "role": "Temporary public Galeno 2.0 and Explore First 3.5 delegate, revision 25ac2fc17",
+      "question": "What suggests or argues against a chemically tractable alternate cytosolic source of neuronal NADPH if G6PD is constrained?",
+      "state": "Returned. Trimethyl isocitrate probe in DJ-1-deficient models, uncertain compartment, malate cell-mixing rival. Abstracts PMID 31058257/28827794/1453491/8455034/2073677. See VT34 and VT35."
+    },
+    "VT45-G": {
+      "role": "Temporary public drug opportunity analyst, Codex default model, medium effort, Galeno 2.0 and Explore First 3.5",
+      "question": "Most promising reversible alternative or reason to withhold a compound for uncertain vesicular pump efficiency, with energy provision and excitation guard",
+      "state": "Returned. Prior messages visible, not certified blind. Integrate once in VT45. pHoenix as a mechanistic comparator only, with attention to alkalinization during successful GABA transport."
+    }
+  },
+  "WAVE_1_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Use the latest integrated local research as the starting point. Do not equate inaccessible reads with absent signal."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Direct measurements do not separate retrieval, pumping and delivered inhibition. Add proton leak as a specific competitor.",
+    "artifacts": [
+      "vesicle_thiol/VT1.md"
+    ]
+  },
+  "WAVE_2_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Specific C532 peptide with low bulk oxidation, no bound in WWOX.",
+    "artifacts": [
+      "vesicle_thiol/VT2.md"
+    ]
+  },
+  "WAVE_3_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Structure coordinates describe existing states. Do not infer the frequency of a redox event."
+    ],
+    "STOP_LOG": [],
+    "outcome": "C254 and C532 require structural rearrangement in models. Site-specific mechanism conditional.",
+    "artifacts": [
+      "vesicle_thiol/VT3.md"
+    ]
+  },
+  "WAVE_4_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No resolved PV preference for A despite PV-only vs P2 significance. GAD1 and GAT1 differ by subtype.",
+    "artifacts": [
+      "vesicle_thiol/VT4.md"
+    ]
+  },
+  "WAVE_5_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Matched declines do not enrich the panel. Prdx2 and Slc25a39 warrant falsification.",
+    "artifacts": [
+      "vesicle_thiol/VT5.md"
+    ]
+  },
+  "WAVE_6_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Cortical carrier reduction recurs in RNA. RNA allocation and protein feedback remain alternatives.",
+    "artifacts": [
+      "vesicle_thiol/VT6.md"
+    ]
+  },
+  "WAVE_7_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Use matched profiles and two controls in animals and litters, without treating guide identity as full deletion."
+    ],
+    "STOP_LOG": [],
+    "outcome": "A synthesis signal merits scrutiny in PV profiles. Pooled redox and carrier findings cannot simply transfer.",
+    "artifacts": [
+      "vesicle_thiol/VT7.md"
+    ]
+  },
+  "WAVE_8_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Empirical alternative pairs are retrospective sensitivity checks."
+    ],
+    "STOP_LOG": [],
+    "outcome": "RNA pair unusually low but highly sensitive to the search space.",
+    "artifacts": [
+      "vesicle_thiol/VT8.md"
+    ]
+  },
+  "WAVE_9_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No usable P17 PV comparison. Gss declines in excitatory nuclei, Gpx1 direction flips on depth restriction.",
+    "artifacts": [
+      "vesicle_thiol/VT9.md"
+    ]
+  },
+  "WAVE_10_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Aggregation flips excitatory Gpx1 while leaving Gss lower. No joint PV defect identified.",
+    "artifacts": [
+      "vesicle_thiol/VT10.md"
+    ]
+  },
+  "WAVE_11_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Gclc outlasts Gss under stricter glial selection. A functioning export circuit remains unverified.",
+    "artifacts": [
+      "vesicle_thiol/VT11.md"
+    ]
+  },
+  "WAVE_12_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Substrate and kinetic sensitivity could reverse glial inference. Alternate glutamate use matters.",
+    "artifacts": [
+      "vesicle_thiol/VT12.md"
+    ]
+  },
+  "WAVE_13_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Gss opposition fragile. A carrier contrast emerges only under selected overlap.",
+    "artifacts": [
+      "vesicle_thiol/VT13.md"
+    ]
+  },
+  "WAVE_14_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Third-label restriction concentrates the PV carrier gap and excludes a subgroup of opposite sign.",
+    "artifacts": [
+      "vesicle_thiol/VT14.md"
+    ]
+  },
+  "WAVE_15_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Read visibility calibrated. Central GPX1 junction not identifiable with current 25-mers.",
+    "artifacts": [
+      "vesicle_thiol/VT15.md"
+    ]
+  },
+  "WAVE_16_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Visual estimates from a thesis figure, overlap the article. Keep the denominator unresolved."
+    ],
+    "STOP_LOG": [],
+    "outcome": "NAC can protect an oxidation readout and suppress a GABA tracer response. Direction depends on stimulus.",
+    "artifacts": [
+      "vesicle_thiol/VT16.md"
+    ]
+  },
+  "WAVE_17_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Glutamate recovery and partial frequency normalization do not establish loading rescue.",
+    "artifacts": [
+      "vesicle_thiol/VT17.md"
+    ]
+  },
+  "WAVE_18_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Mixtures constrain simple loss but do not distinguish cargo from reduced postsynaptic sensitivity.",
+    "artifacts": [
+      "vesicle_thiol/VT18.md"
+    ]
+  },
+  "WAVE_19_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Small amplitude witness despite a pump mutation, cell weights matter.",
+    "artifacts": [
+      "vesicle_thiol/VT19.md"
+    ]
+  },
+  "WAVE_20_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Preserved carrier cysteines and shared peptides prevent inferring a lost feedback loop.",
+    "artifacts": [
+      "vesicle_thiol/VT20.md"
+    ]
+  },
+  "WAVE_21_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Compatible local sequence does not imply a long protein."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Full path assignments depend on annotation and coverage.",
+    "artifacts": [
+      "vesicle_thiol/VT21.md"
+    ]
+  },
+  "WAVE_22_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No usable gamma-GC peak, no resolved whole-head glycine deficit, high GSH signal.",
+    "artifacts": [
+      "vesicle_thiol/VT22.md"
+    ]
+  },
+  "WAVE_23_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "GSH signal exceptional locally, direction of apparent oxidation depends on context.",
+    "artifacts": [
+      "vesicle_thiol/VT23.md"
+    ]
+  },
+  "WAVE_24_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Head pools do not measure inhibitory terminals."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Directional GSH-compatible signal survives omissions but empirical rarity is conditional.",
+    "artifacts": [
+      "vesicle_thiol/VT24.md"
+    ]
+  },
+  "WAVE_25_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "The paired head signature is real at signal level, less exceptional after scaling.",
+    "artifacts": [
+      "vesicle_thiol/VT25.md"
+    ]
+  },
+  "WAVE_26_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Lower fly oxidative pentose transcripts are more coherent than synthesis, but X linkage is a rival.",
+    "artifacts": [
+      "vesicle_thiol/VT26.md"
+    ]
+  },
+  "WAVE_27_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Gss copies are indistinguishable as single reads. PPP direction withstands X matching, but gain does not mirror it.",
+    "artifacts": [
+      "vesicle_thiol/VT27.md"
+    ]
+  },
+  "WAVE_28_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Human organoid oxidative PPP transcription lower with alternative routes higher. No selective PV confirmation.",
+    "artifacts": [
+      "vesicle_thiol/VT28.md"
+    ]
+  },
+  "WAVE_29_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Require useful repeated work before interpreting basal oxygen use."
+    ],
+    "STOP_LOG": [],
+    "outcome": "AZ67 distinguishes allocation from entry only if an excess diversion is demonstrable. Independent CLN7 workbook reproduces basal but unresolved ATP-linked OCR evidence.",
+    "artifacts": [
+      "vesicle_thiol/VT29.md"
+    ]
+  },
+  "WAVE_30_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Reuse existing public library assignments. No new donor is created by a recount."
+    ],
+    "STOP_LOG": [],
+    "outcome": "6/6 FASTQ validated, oxidative pair 0.814. Composition and enzyme capacity unresolved.",
+    "artifacts": [
+      "vesicle_thiol/VT30.md"
+    ]
+  },
+  "WAVE_31_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "SLC25A39 longer-branch share change crosses zero. GSS carries both local long-compatible junctions. No phase inference.",
+    "artifacts": [
+      "vesicle_thiol/VT31.md"
+    ]
+  },
+  "WAVE_32_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Two sources fit G6PD/PGD means but fail exact samples, no human matched cell pool, PFKFB3 high with progenitor markers.",
+    "artifacts": [
+      "vesicle_thiol/VT32.md"
+    ]
+  },
+  "WAVE_33_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Same 98 PV labelled profiles do not support high PFKFB3 RNA. IDH1 direction is exploratory after selection.",
+    "artifacts": [
+      "vesicle_thiol/VT33.md"
+    ]
+  },
+  "WAVE_34_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Citrate and malate have a non-neuronal acidic punctum readout. WST-8 cannot assign NADPH here. No incremental vesicle benefit established.",
+    "artifacts": [
+      "vesicle_thiol/VT34.md"
+    ]
+  },
+  "WAVE_35_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "TIC benefit survives either single knockdown in another model. No unique IDH1 assignment and no free exposure case.",
+    "artifacts": [
+      "vesicle_thiol/VT35.md"
+    ]
+  },
+  "WAVE_36_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "G6PD precedent changes two denominators. Unpaired margins do not identify per-bouton release or fusion.",
+    "artifacts": [
+      "vesicle_thiol/VT36.md"
+    ]
+  },
+  "WAVE_37_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Workbook labels matched by the assays and reported group comparisons. Preserve the discrepancy between concentrations."
+    ],
+    "STOP_LOG": [],
+    "outcome": "NAC preserves assembled share at the upper pretreatment exposure in a mouse slice challenge. The ATP and acidification result is a separate contrast.",
+    "artifacts": [
+      "vesicle_thiol/VT37.md"
+    ]
+  },
+  "WAVE_38_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No consistent V1D RNA depletion in WWOX. Distinguish V1D from V0d1 and protein from RNA.",
+    "artifacts": [
+      "vesicle_thiol/VT38.md"
+    ]
+  },
+  "WAVE_39_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "NAC precursor activity remains separable from a much higher-exposure slice assembly effect.",
+    "artifacts": [
+      "vesicle_thiol/VT39.md"
+    ]
+  },
+  "WAVE_40_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "No claim of calibrated pH from dye quench."
+    ],
+    "STOP_LOG": [],
+    "outcome": "With supplied ATP, both external mouse preparations show impaired quenching. The affected component of hydrolysis can be missed by total hydrolysis.",
+    "artifacts": [
+      "vesicle_thiol/VT40.md"
+    ]
+  },
+  "WAVE_41_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Post-selection of rotor pair. Check components separately."
+    ],
+    "STOP_LOG": [],
+    "outcome": "A lower F/D in whole juvenile tissue and organoids fails the PV test.",
+    "artifacts": [
+      "vesicle_thiol/VT41.md"
+    ]
+  },
+  "WAVE_42_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Hippocampal excitatory signal strongest under equal litter weight. PV signal depends on weighting.",
+    "artifacts": [
+      "vesicle_thiol/VT42.md"
+    ]
+  },
+  "WAVE_43_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Hippocampal F/D sensitive to local comparison support. E vs PV unresolved across controls.",
+    "artifacts": [
+      "vesicle_thiol/VT43.md"
+    ]
+  },
+  "WAVE_44_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Cortical D retained-intron and coding models diverge. Human F119 path unresolved by short markers.",
+    "artifacts": [
+      "vesicle_thiol/VT44.md"
+    ]
+  },
+  "WAVE_45_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Physical pairing is credible. Quantitative transfer of F loss to WWOX remains open.",
+    "artifacts": [
+      "vesicle_thiol/VT45.md"
+    ]
+  },
+  "WAVE_46_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Family pooling recovers thousands of Gss reads, no stable loss direction. Gain contrast asymmetric.",
+    "artifacts": [
+      "vesicle_thiol/VT46.md"
+    ]
+  },
+  "WAVE_48_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Unequal variance check with six comparisons. No new independent unit."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Welch reproduces V1F P=.052. Assembly contrast more robust than V1D abundance to the same variance challenge. Excitatory PPR is not a cargo assay.",
+    "artifacts": [
+      "vesicle_thiol/VT48.md"
+    ]
+  },
+  "WAVE_49_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Carry forward existing base round and mechanism/delivery editions. Apply zero shift on incomplete evidence."
+    ],
+    "STOP_LOG": [],
+    "outcome": "NAC stronger as an assembly comparator than before, without priority or delivery changes.",
+    "artifacts": [
+      "vesicle_thiol/VT49.md"
+    ]
+  },
+  "WAVE_50_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Matched young excitatory nuclei do not reproduce the lower ratio. Pooled cellular label sensitivity is weak.",
+    "artifacts": [
+      "vesicle_thiol/VT50.md"
+    ]
+  },
+  "WAVE_52_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Diagnostic threshold for an internal control only. Code excludes the guide targets."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Pathway classifier fails held-enzyme and held-litter calibration. No proximity-based attribution.",
+    "artifacts": [
+      "vesicle_thiol/VT52.md"
+    ]
+  },
+  "WAVE_47_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Second mate is a sensitivity test on the same material."
+    ],
+    "STOP_LOG": [],
+    "outcome": "R2 supports family measurement, discrepancies track denominator more than read end. Head F/D near reference.",
+    "artifacts": [
+      "vesicle_thiol/VT47.md"
+    ]
+  },
+  "WAVE_53_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Illustrative linear scaling and stationary approximation. No estimated WWOX kinetics."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Assembly can improve without useful acidification. Duty-cycle sensitivity added to the discriminator.",
+    "artifacts": [
+      "vesicle_thiol/VT53.md"
+    ]
+  },
+  "WAVE_54_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Require comparison to both guide controls before using RNA suppression as a calibration check."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Cognate RNA suppression is visible in all five groups. It does not validate downstream class recovery.",
+    "artifacts": [
+      "vesicle_thiol/VT54.md"
+    ]
+  },
+  "WAVE_55_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Alternative mass, equal-litter and nested animal weights kept distinct. No power claim for a biological knockout."
+    ],
+    "STOP_LOG": [],
+    "outcome": "A uniform organoid-sized RNA shift would be hard to hide under control resampling. A smaller or restricted effect is easy to miss.",
+    "artifacts": [
+      "vesicle_thiol/VT55.md"
+    ]
+  },
+  "SINAPSI": [
+    {
+      "date": "2026-12-30",
+      "cutoff": "11:04 CET",
+      "round": "VT1, VT16–19, VT40, VT51 and VT53",
+      "sections": "3, 4 and 5",
+      "prior": "The previous run separated coat loss, cargo and useful effect. Reused the daily edition, no duplicate acknowledgment.",
+      "application": "Track participation in pumping before comparing the gradient among responders. Keep stored transmitter apart from GABA discharged per independent fusion, ATP expenditure per discharged GABA and ATP expenditure per useful inhibition. Hold work and excitation comparable.",
+      "objection": "A fully assembled pump can be temporarily inactive. A recovered gradient can coexist with poor transport or less released GABA.",
+      "change": "Retain vesicles that never acidify in the denominator after retrieval. If participation and gradient recover, move to cargo, release or the target neuron.",
+      "verification": "vesicle_thiol/design.md and VT51, VT53. The rat single-particle comparison and mouse assembly experiment are distinct transfers."
+    }
+  ],
+  "review_scope": "Explore First 3.5 Experimental applied after free judgment in open discovery. Galeno 2.0 for feasibility. Eight temporary contributions recorded. Familiarity and exposure not ruled out in all readers. No certified blind adjudication. Fixed validation kept separate.",
+  "publication": "Research records on local task branch for integration. No external publication, push, ongoing activation or change to ranking.",
+  "source_checks": "43 targeted local reading receipts. Public primary data only. Access gaps preserved. No new complete read declared.",
+  "next_action": "Check the fraction initiating acidification at equal retrieval age and work before inferring GABA output. No follow-up scheduled.",
+  "WAVE_51_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No compound qualifies. Prioritize entry into pumping on time, then cargo and useful inhibitory output at comparable energy and work.",
+    "artifacts": [
+      "vesicle_thiol/VT51.md",
+      "vesicle_thiol/README.md",
+      "vesicle_thiol/reproduction.md",
+      "vesicle_thiol/verify.py",
+      "session_evaluations/2026-12-30_thiol.md"
+    ]
+  },
+  "verification": {
+    "research_revision": "a25127f1295e141ee603cb358429ceb0e8920cfd",
+    "graph": "37 entries, 82 declared links. All details rendered and all reachable from decision.",
+    "replay": "205 TSV then 206 and plot with the late check integrated separately in clean working folders. Reused public input and read-count caches.",
+    "quality": "Reading, manifest structure, landing, lint complete. Same 16 previous support warnings and historical evidence gaps as documented in the evaluation."
+  },
+  "closed_utc": "2026-12-30T22:32:59+00:00",
+  "review": "55 completed cycles within the authorized research window. No WWOX-specific loss of pumping at adequate ATP or rescue by NAC established. Separate early participation, gradient, GABA per fusion and useful inhibition. Local integration and feedback only."
+}

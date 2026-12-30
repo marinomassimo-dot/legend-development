@@ -1,0 +1,25 @@
+{
+  "id": "vesicle-thiol-positive-control",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VT19.md",
+  "source_blob": "56ff86d08a0f442457591d1576ce982a632ff3a2",
+  "line": 3,
+  "topics": [
+    "GABA",
+    "V-ATPase"
+  ],
+  "related": [
+    "finding:vesicle-thiol-events"
+  ],
+  "context": "Separate Atp6v0a1 model.",
+  "endpoint": "Is this bound diagnostic for pump defects?",
+  "finding": "A defined pump lesion can have a much smaller distributional bound.",
+  "limits": "Different model and recording conditions. No transfer of magnitude.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-33833240"
+  ],
+  "show_limits": true
+}

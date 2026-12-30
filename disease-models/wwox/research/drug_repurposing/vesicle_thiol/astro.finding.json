@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-astro",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VT11.md",
+  "source_blob": "09ad15323c1859cf45958f8b299bb6a033ca6227",
+  "line": 6,
+  "topics": [
+    "Glutathione",
+    "WWOX",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:vesicle-thiol-juvenile"
+  ],
+  "context": "Astrocyte-enriched nuclear comparisons.",
+  "endpoint": "Does apparent precursor compensation extend across steps?",
+  "finding": "Gclc 1.916 and Gclm 0.848 accompany Slc7a11 0.497 on the selected state support.",
+  "limits": "Sparse and composition-sensitive. No glutathione export or activity assigned.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-thiol-selection",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VT42.md",
+  "source_blob": "0e40c760a502fd73ae931f8e34b8c6125e31ee60",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-thiol-rotor"
+  ],
+  "context": "Other real perturbations under similar support.",
+  "endpoint": "Is the excitatory profile effect specific?",
+  "finding": "98 of 831 other perturbations show an equally extreme cortical excitatory log F/D effect.",
+  "limits": "Perturbations share controls. The count grows when allowing other subunit ratios.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}
