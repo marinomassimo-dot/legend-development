@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Expect V0B RNA to remain relatively low if stable across high-quality coding junctions. Hold if normalization or event coverage dominates.",
+  "CURRENT_STATE": "First suspect cellular maturity for the putative cassette signal. Require independent assignment to a sorting motif and comparable mouse direction before changing priorities.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -50,6 +50,11 @@
       "utc": "2026-12-30T10:51:29+00:00",
       "status": "returned",
       "detail": "Independent reader Explore First 3.5 and Galeno v2.0. Same BMS, glutamine comparisons and caution, no independent replication. Identified identical WT traces, separately verify and bound. SINAPSI matched cutoff."
+    },
+    "V10-G": {
+      "utc": "2026-12-30T11:50:08+00:00",
+      "status": "prepared",
+      "detail": "Fresh neutral public direction and pharmacological comparison. Empty context, requested medium effort, Galeno 2.0 and Explore First after independent first judgment."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -299,18 +304,48 @@
       "steps": [
         {
           "step": "Are six libraries, references and accepted junctions verifiable?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
         },
         {
           "step": "What is the effect of read quality and specificity?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
         },
         {
           "step": "Does human V0B cohere with the pump or retrieval apparatus?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
         },
         {
           "step": "Are transmitter vesicle markers stable across reference choices?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Which splice event maps to axonal sorting?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do both junction boundaries agree?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can the effect be distinguished from context and coverage?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can an independent mouse series challenge the model?",
           "status": "TODO"
         },
         {
@@ -395,6 +430,14 @@
     "decision": "Keep glucose support fixed. Compare first-pulse exposure against sustained and post-train release. Receiver changes can alter event counts.",
     "gap": "Separate conditions with distinct metabolic demands, no WWOX transfer established.",
     "next": "Audit completeness of six libraries and coding splice panels.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T11:50:08+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v9.md",
+    "decision": "V0B RNA holds per input across seven sites, changes sign vs synaptic markers. No GAD2/VGAT geometric result.",
+    "gap": "One cell background. Selected targets. No native pump activity or turnover. A/G and A/I unidentified.",
+    "next": "Inspect V0A1 sorting versus neuronal identity and mature retrieval variants.",
     "release": "Local only"
   }
 }

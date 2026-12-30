@@ -34,7 +34,15 @@ def run(d):
         if shutil.disk_usage(d).free<7*2**30+int(line['fastq_bytes']):raise OSError('low space')
         print(now(),acc,'begin',flush=True)
         if fresh or fq.stat().st_size<int(line['fastq_bytes']):
-            subprocess.run(['curl','-fsS','--connect-timeout','30','--speed-time','180','--speed-limit','4096','--retry','3','-C','-','-o',str(fq),'https://'+url],check=True)
+            for t in range(10):
+                before=fq.stat().st_size if fq.exists() else 0
+                proc=subprocess.run(['curl','-fsS','--connect-timeout','30','--speed-time','180',
+                    '--speed-limit','4096','--retry','3','-C','-','-o',str(fq),'https://'+url])
+                if not proc.returncode:break
+                if proc.returncode not in (18,28,56) or (fq.stat().st_size if fq.exists() else 0)<=before:
+                    proc.check_returncode()
+                print(now(),acc,'resuming partial transfer',fq.stat().st_size,flush=True)
+            else:proc.check_returncode()
         assert fq.stat().st_size==int(line['fastq_bytes'])
         with open(fq,'rb') as f:assert hashlib.file_digest(f,'md5').hexdigest()==line['fastq_md5']
         print(now(),acc,'verified',flush=True)

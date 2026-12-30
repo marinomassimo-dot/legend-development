@@ -1,0 +1,9 @@
+mode	floor	features	best	next	given	group_consistent	order
+all	10	90	0.098421	0.138838	0.098421	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+all	20	88	0.094122	0.132326	0.094122	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+all	50	80	0.116398	0.154895	0.116398	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+all	100	73	0.080776	0.115961	0.080776	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+Q20	10	88	0.113389	0.150371	0.113389	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+Q20	20	87	0.10766	0.145621	0.10766	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+Q20	50	74	0.102842	0.136736	0.102842	1	cwt1,cwt2,cko1,cko2,cko3,cko4
+Q20	100	62	0.097346	0.130017	0.097346	1	cwt1,cwt2,cko1,cko2,cko3,cko4

@@ -29,7 +29,9 @@ def effect(x):
     perm=[contrast(~np.isin(idx,L)) for L in combinations(idx,2)]
     return [*np.round([est,min(om),max(om)],6),sum(z<=est+1e-10 for z in perm),sum(z>=est-1e-10 for z in perm)]
 def gm(v,L):
-    return np.prod([v.get(g,np.zeros(6)) for g in L.split()],axis=0)**(1/len(L.split()))
+    z=np.asarray([v[g] for g in L.split()],dtype=float)
+    assert np.all(z>0)
+    return np.exp(np.mean(np.log(z),axis=0))
 def run(d):
     manifest=[]
     labels=['accepted','cds','strict']
