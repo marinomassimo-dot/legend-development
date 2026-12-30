@@ -47,6 +47,10 @@ Repeat per relevant scenario. Distinguish each component and the combined burden
 
 ## Decision and recovery
 
+**Proactive review of recurring candidates** — decision still open, strongest comparator, dated source checked, new or negative result, effect on preference, evidence that would reverse it. Reuse an up-to-date review when the evidence is unchanged.
+
+**Practical alternative when a barrier matters** — function to preserve, specific option or omission, mechanism retained or changed, evidence and counterexample, remaining barrier, choice and reversal test. If none qualifies, explain the strongest rejection or evidence gap.
+
 **Revision** — local / verified remote / Atlas served / paired edition and time / prior edition / discrepant or missing counterpart.
 **Map record when applicable** — node, revision, verified primary locator and decision effect.
 

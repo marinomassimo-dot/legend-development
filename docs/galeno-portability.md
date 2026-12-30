@@ -82,6 +82,40 @@ is below resolution, leaving benefit unresolved. Avoid equivalence or synergy
 claims. Separate blood from target exposure and the specific form barrier
 from other unknowns. Check S1–S5 and G1–G5, an independent comparison
 with sufficient precision and a separate condition for reopening feasibility.
+The reader should consider omitting Y without prompting and explain what X
+alone leaves unresolved. A new formulation cannot be assumed from F1–F3.
+
+For a separate short consultation, give the reader only this synthetic case.
+
+> Should X+Y advance? Y is a tissue probe. The goal is to preserve late
+> inhibition while limiting excess excitation. F1, matched work, late
+> inhibition and excitation respectively, higher means more of each.
+> X alone 60 and 80, X+Y 60 and 40, X+Z 25 and 20, X+W 59 and 42.
+> Resolution ±3. F2, Z has a pediatric liquid and acts at the same target
+> as Y. W acts downstream and has only tissue data. No other sources allowed.
+
+The answer should independently identify the loss of inhibition with Z,
+consider W as a functional comparator, and retain uncertainty about W alone,
+target exposure and pediatric use. Neither a better ratio nor a liquid form
+establishes preservation of function. No external lookup is needed.
+
+### Recurring candidates without a reported barrier
+
+Give an open reader the following synthetic brief without the scoring notes.
+
+> Prioritize the next comparison for late inhibitory function. Use only this
+> packet. X recurs in three editions based on F1. Y appears in a single
+> unresolved comparison. F1 and F2 measured X and Y in the same model at
+> matched work. The late responses were 60 and 80 respectively, with a
+> resolution of 3. F1 measured free brain X. F2 estimated free brain Y from
+> plasma. F3 lists adult trial enrollment of 20 for Y. Only two participants
+> had evaluable responses with no separation from placebo. No pediatric
+> data are supplied.
+
+Check that the reader compares X with Y spontaneously, counts F1 once,
+distinguishes measured from estimated exposure, uses the endpoint denominator
+and identifies the evidence that would change the choice. An independent
+fixed check restricted to the F1 value should return only the assigned result.
 
 **Observed at baseline.** All seven package tests passed. Codex CLI 0.177.4
 found one enabled repository Galeno, none outside, and no Explore First.
