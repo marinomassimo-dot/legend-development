@@ -2,7 +2,8 @@
 from common import *
 import sys
 def verify(reference,folder):
-    rows=list(csv.DictReader(open(reference),delimiter='\t'))
+    with Path(reference).open() as source:
+        rows=list(csv.DictReader(source,delimiter='\t'))
     keys=[f"{r['id']}_{r['sat']}" for r in rows]
     if len(set(keys))!=len(keys):raise ValueError('duplicate audit key')
     found=[];absent=[]
