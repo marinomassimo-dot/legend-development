@@ -1840,3 +1840,9 @@ Split delayed recruitment from replenishment. Nuclei alone do not localize inhib
 [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](../protection_activation_recovery/refine301.md) · [Paired review](2026-12-30.24.json)
 
 Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment.
+
+### Cycle 302 · 2026-12-30 06:44:21 UTC
+
+[Cycle 302 · Technical return, anatomical transfer and a receptor control](../protection_activation_recovery/repeat302.md) · [Paired review](2026-12-30.25.json)
+
+Do not infer a cortical receptor switch or a channel rescue target from fractions.

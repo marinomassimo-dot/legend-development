@@ -113,3 +113,7 @@ Split delayed recruitment from replenishment. Nuclei alone do not localize inhib
 ### [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](../protection_activation_recovery/refine301.md)
 
 Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment. Marker restriction is not a subtype experiment. No proof of WWOX docking deficiency.
+
+### [Cycle 302 · Technical return, anatomical transfer and a receptor control](../protection_activation_recovery/repeat302.md)
+
+Do not infer a cortical receptor switch or a channel rescue target from fractions. Sparse tags are not gene counts, and guide assignment is not intervention efficacy.

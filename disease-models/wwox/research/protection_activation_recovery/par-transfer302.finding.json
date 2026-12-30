@@ -1,0 +1,27 @@
+{
+  "id": "par-transfer302",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 23,
+  "topics": [
+    "Grin2d",
+    "Fmr1",
+    "Mosaic"
+  ],
+  "related": [
+    "finding:par-scale302"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Transfer check",
+  "finding": "The Fmr1 guide contrast does not reproduce a strong redistribution of Grin2d RNA under the paired analysis.",
+  "limits": "Different perturbation and outcome from constitutional functional evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

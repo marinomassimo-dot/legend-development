@@ -7591,3 +7591,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Marker restriction is not a subtype experiment. No proof of WWOX docking deficiency.
 - [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](protection_activation_recovery/refine301.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-386 — Do technical repeats and reference perturbations support the candidate functional direction?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 302 · RP-082.
+- **Causal statement:** An apparent coordination of two inclusion fractions could mask different absolute changes.
+- **Falsifying experiment / counter:** Use all technical blocks within experiments and independently challenge the receptor comparison with the Fmr1 guide.
+- **Transfer limit to WWOX:** Sparse tags are not gene counts, and guide assignment is not intervention efficacy.
+- [Cycle 302 · Technical return, anatomical transfer and a receptor control](protection_activation_recovery/repeat302.md) · RP-082
+- **Not medical advice.**

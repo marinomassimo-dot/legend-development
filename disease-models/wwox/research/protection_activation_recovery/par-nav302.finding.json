@@ -1,0 +1,28 @@
+{
+  "id": "par-nav302",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 11,
+  "topics": [
+    "Scn8a",
+    "Scn2a",
+    "Gating"
+  ],
+  "related": [
+    "finding:par-complete302",
+    "finding:par-start302"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Sodium channels",
+  "finding": "Cortical Scn8a D contrast changes sign between technical blocks.",
+  "limits": "Single right-side alternative hit. No full-length assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

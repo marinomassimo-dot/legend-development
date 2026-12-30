@@ -960,6 +960,39 @@
         }
       ],
       "finished": "2026-12-30T06:37:14Z"
+    },
+    "OBJ_302": {
+      "order": 302,
+      "started": "2026-12-30T06:41:25Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/refine301.md",
+      "steps": [
+        {
+          "step": "Does a complete second set of P47T cortical prefixes reproduce the first evidence on the two Fgf14 starts and on Scn8a or Scn2a?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat302.md"
+        },
+        {
+          "step": "Do the two regions have distinct Nptn and Gabrg2 inclusion or skipping changes under the same labels, and how much depends on sparse counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat302.md"
+        },
+        {
+          "step": "Is the apparent Syt2 tag deficit reproduced after pooling technical blocks, relative to full counts and capture controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat302.md"
+        },
+        {
+          "step": "Is there evidence for redistributing Grin2d between afferent sources and interneurons, and which pharmacological decision could it change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat302.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.25.json"
+        }
+      ],
+      "finished": "2026-12-30T06:44:21Z"
     }
   },
   "HANDOFFS": [
@@ -1285,10 +1318,10 @@
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does a complete second set of P47T cortical prefixes reproduce the first evidence on the two Fgf14 starts and on Scn8a or Scn2a? ",
+  "NEXT_ACTION": "How exceptional is the shared seven-label cortical estimate against all sex- and genotype-compatible seven-label subsets? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T06:37:14Z",
-  "LAST_VERIFIED_BASE": "bf3c2226a896c8d779fa0535a2051c781c58c7f2",
+  "UPDATED_UTC": "2026-12-30T06:44:21Z",
+  "LAST_VERIFIED_BASE": "c24cfcb158411b79d103f557e96367932bb13ab5",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -1314,7 +1347,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/refine301.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/repeat302.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1976,6 +2009,30 @@
       "par-fixed301",
       "par-reverse301",
       "par-demand301"
+    ]
+  },
+  "WAVE_302_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/repeat302.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/repeat302.md#next-four",
+    "review": "2026-12-30.25",
+    "decision": "Do not infer a cortical receptor switch or a channel rescue target from fractions. Keep the three holds.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T06:44:21Z",
+    "reviewed_pairs": [
+      "pw1028-creatine",
+      "ganaxolone-tiagabine",
+      "eu1180453-creatine"
+    ],
+    "graph": [
+      "par-complete302",
+      "par-start302",
+      "par-nav302",
+      "par-paths302",
+      "par-labels302",
+      "par-capture302",
+      "par-scale302",
+      "par-transfer302",
+      "par-decision302"
     ]
   }
 }

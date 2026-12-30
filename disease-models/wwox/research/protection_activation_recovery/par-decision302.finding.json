@@ -1,0 +1,31 @@
+{
+  "id": "par-decision302",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 25,
+  "topics": [
+    "Recruitment",
+    "Channel",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-capture302",
+    "finding:par-transfer302",
+    "finding:par-labels302",
+    "finding:par-nav302"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Decision",
+  "finding": "Require current and output before assigning direction or a second agent.",
+  "limits": "No disease-specific intervention or exposure evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "whole-brain-perturb",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

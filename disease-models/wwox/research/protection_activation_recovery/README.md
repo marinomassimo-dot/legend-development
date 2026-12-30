@@ -461,3 +461,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 300 · When late excitation recruits inhibition](circuit300.md) · Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure.
 
 [Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](refine301.md) · Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment.
+
+[Cycle 302 · Technical return, anatomical transfer and a receptor control](repeat302.md) · Do not infer a cortical receptor switch or a channel rescue target from fractions.
