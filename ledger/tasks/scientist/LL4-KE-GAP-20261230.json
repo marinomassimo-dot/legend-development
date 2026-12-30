@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Audit 32 draws, early response, residual and probe baseline.",
+  "CURRENT_STATE": "First view. The true early response should separate connected from control drivers, but late voltage may follow baseline drift. Use same target and sweep.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -283,6 +283,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Which experiments and controls resolve the chosen window?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does the expected first response appear?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is there a distinct residual voltage after 60 ms?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does a local probe reflect absolute voltage?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
