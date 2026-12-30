@@ -7492,3 +7492,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Heterologous sodium channels, overlapping tissues and limited sex balance.
 - [Cycle 292 · Is channel availability the same as the ability to fire again?](protection_activation_recovery/accessory292.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-377 — What makes a rise in sodium availability useful to inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 293 · RP-082.
+- **Causal statement:** A gain near threshold could increase failures at stronger drive and leave an energy deficit hard to interpret.
+- **Falsifying experiment / counter:** Resolve spike arrival and late synaptic output across drive. Challenge the apparent splice signature by removing individual transcripts.
+- **Transfer limit to WWOX:** Genetic counterexample in a different disorder. Source columns are not mice and one discrepancy remains.
+- [Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](protection_activation_recovery/channel293.md) · RP-082
+- **Not medical advice.**

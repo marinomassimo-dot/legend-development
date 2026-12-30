@@ -1,0 +1,28 @@
+{
+  "id": "par-initial293",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "channel293.md",
+  "line": 9,
+  "topics": [
+    "PW0204",
+    "FGF14",
+    "Nav1.6"
+  ],
+  "related": [
+    "finding:par-ini292"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Initial current",
+  "finding": "In HEK cells first current magnitude rises and fourth-to-first retention declines.",
+  "limits": "Different control counts and protocols. Absolute fourth current unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "pmid-32722255"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082",
+  "pmid": "32722255"
+}

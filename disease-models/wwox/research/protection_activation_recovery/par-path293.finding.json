@@ -1,0 +1,29 @@
+{
+  "id": "par-path293",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "channel293.md",
+  "line": 7,
+  "topics": [
+    "Scn8a",
+    "Splicing",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-b292",
+    "finding:par-seq293"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Path dependence",
+  "finding": "Removing one estimated N transcript leaves small contrasts in both P17 regions.",
+  "limits": "Dropping a path is a dependency diagnostic only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082"
+}

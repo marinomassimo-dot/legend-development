@@ -443,3 +443,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 291 · Which failures belong in the denominator?](driver291.md) · Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk transmitter signals are inadequate. No added component for an inferred SV2A deficit.
 
 [Cycle 292 · Is channel availability the same as the ability to fire again?](accessory292.md) · No prioritization change from Fgf14. Scn8a junction checks become more informative than another total transcript estimate.
+
+[Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](channel293.md) · Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tissue comparator. No active position moves.

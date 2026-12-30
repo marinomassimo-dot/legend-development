@@ -1,0 +1,27 @@
+{
+  "id": "par-seq293",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "channel293.md",
+  "line": 5,
+  "topics": [
+    "Fgf14",
+    "Scn8a",
+    "Scn2a"
+  ],
+  "related": [
+    "finding:par-a292"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Sequence specificity",
+  "finding": "Fgf14 first-exon signatures have no extra one-base alternatives in the r92 cDNA panel. Two sodium words have near-matches.",
+  "limits": "Not a whole-genome specificity claim.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082"
+}

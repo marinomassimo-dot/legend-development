@@ -1786,3 +1786,9 @@ Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk 
 [Cycle 292 · Is channel availability the same as the ability to fire again?](../protection_activation_recovery/accessory292.md) · [Paired review](2026-12-30.15.json)
 
 No prioritization change from Fgf14. Scn8a junction checks become more informative than another total transcript estimate.
+
+### Cycle 293 · 2026-12-30 04:13:05 UTC
+
+[Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](../protection_activation_recovery/channel293.md) · [Paired review](2026-12-30.16.json)
+
+Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tissue comparator. No active position moves.

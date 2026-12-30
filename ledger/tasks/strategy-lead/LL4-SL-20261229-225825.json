@@ -663,6 +663,39 @@
         }
       ],
       "finished": "2026-12-30T04:02:32Z"
+    },
+    "OBJ_293": {
+      "order": 293,
+      "started": "2026-12-30T04:03:20Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/accessory292.md",
+      "steps": [
+        {
+          "step": "Can the direct P47T read signatures be assigned unambiguously, and what sample size is available for each first-exon choice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel293.md"
+        },
+        {
+          "step": "Can one separate a change at the fifth sodium-channel exon from other coupled splice choices or an artifact of transcript fitting?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel293.md"
+        },
+        {
+          "step": "Is either direction of pharmacological FGF14–NaV modulation defensible for inhibitory output, given selectivity, access and excitatory costs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel293.md"
+        },
+        {
+          "step": "Which current and timing changes would make a mechanistic pair with creatine more informative than each component or a simpler firing control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel293.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.16.json"
+        }
+      ],
+      "finished": "2026-12-30T04:13:05Z"
     }
   },
   "HANDOFFS": [
@@ -911,17 +944,27 @@
       "reader": "Galeno",
       "brief": "What is the best exposure-qualified mechanistic comparison if availability of NaV1.6 limits sustained firing in an inhibitory neuron? Challenge FGF14 modulators vs the existing channel controls.",
       "method": "Personal delivery expertise and continuity. Public evidence only. No ranking or input from other readers.",
-      "state": "queued",
+      "state": "answered",
       "utc": "2026-12-30T03:59:45Z",
-      "evidence": "Galeno delivery question queued once on the verified chat. Awaiting independent advice.",
-      "last_update": "2026-12-30T04:00:39Z"
+      "evidence": "Galeno prioritizes PW1028 over PW0204 as tissue comparison. Primary Fig. 3-5, S11 in PMID 39747162 and Figs. 2/6 in PMID 39435659 for depolarization block. Both D.",
+      "last_update": "2026-12-30T04:04:45Z"
+    },
+    {
+      "id": "LL4-293-FB",
+      "reader": "Independent packet reviewer 293",
+      "brief": "Which if any of two sodium-channel probes deserves a tissue comparison with an energy buffer?",
+      "method": "No prior, names, ranking, preferred outcome or path. Fresh context, anonymous packet, no tools. Specialist exposure attribution withheld.",
+      "state": "answered",
+      "utc": "2026-12-30T04:08:55Z",
+      "evidence": "Anonymous reader recognized the general problem only. Retain the tissue probe ordering but hold both combinations until energy, recruitment and late output can be separated.",
+      "last_update": "2026-12-30T04:09:55Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can the direct P47T read signatures be assigned unambiguously, and what sample size is available for each first-exon choice? ",
+  "NEXT_ACTION": "How much independent coverage of Fgf14 first-exon choice does one complete P47T cerebellar run block provide? Keep zero events visible. ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T04:02:32Z",
-  "LAST_VERIFIED_BASE": "09ed952e38c9652af9505f9bc2e529eae2dcf5b2",
+  "UPDATED_UTC": "2026-12-30T04:13:05Z",
+  "LAST_VERIFIED_BASE": "06c41c1273a839360a1831b21413c5cebd3c2ed7",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -947,7 +990,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/accessory292.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/channel293.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1390,6 +1433,30 @@
       "par-label292",
       "par-p47292",
       "par-prior292"
+    ]
+  },
+  "WAVE_293_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/channel293.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/channel293.md#next-four",
+    "review": "2026-12-30.16",
+    "decision": "Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tissue comparator. No active position moves. Direct tissue effects and total rodent brain measurements favor PW1028 as a research probe. Free target exposure, joint benefit and developmental relevance remain open for both.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T04:13:05Z",
+    "reviewed_pairs": [
+      "pw1028-creatine",
+      "pw0204-creatine",
+      "creatine-pyruvate"
+    ],
+    "graph": [
+      "par-seq293",
+      "par-path293",
+      "par-initial293",
+      "par-select293",
+      "par-shift293",
+      "par-delivery293",
+      "par-flip293",
+      "par-fail293",
+      "par-hold293"
     ]
   }
 }
