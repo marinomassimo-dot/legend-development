@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "First view. More residual calcium might facilitate within-train output. Explore First 3.5 Experimental alternative. Less slow buffering can also reduce later release. The functional sign may change with the window.",
+  "CURRENT_STATE": "First view. Pump and receptor changes may reflect a shared state. Explore First 3.5 Experimental alternative. Divergent guide responses or poor sensitivity to known perturbations would weaken identification.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -357,18 +357,48 @@
       "steps": [
         {
           "step": "What does parvalbumin loss do during trains?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
         },
         {
           "step": "Does late release move the same way?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
         },
         {
           "step": "Can calcium decay separate a buffer from a pump?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
         },
         {
           "step": "What would this mean for OV350 after AUT00206?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Test a conditional developmental deletion for shared changes.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Check transfer to Wwox guide cells.",
+          "status": "TODO"
+        },
+        {
+          "step": "Test target and cross-comparisons with reference guides.",
+          "status": "TODO"
+        },
+        {
+          "step": "Which comparison could change a combination decision?",
           "status": "TODO"
         },
         {
@@ -459,6 +489,14 @@
     "decision": "Strong enough to test timing but opposite marker-relative RNA in global loss. Hold any transfer to pump failure.",
     "gap": "RNA identity and shifts of the marker denominator.",
     "next": "Check calcium-dependent redistribution during versus after stimulation.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-30T17:08:48+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n11.md",
+    "decision": "Separate early half-time, late response and performance. A buffer change could mimic pump failure.",
+    "gap": "Differing preparations and intervention types.",
+    "next": "Check coordinated development in a public genetic comparison.",
     "release": "Local only"
   }
 }
