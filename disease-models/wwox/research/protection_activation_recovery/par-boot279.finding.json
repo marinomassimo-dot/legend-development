@@ -1,0 +1,27 @@
+{
+  "id": "par-boot279",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 21,
+  "topics": [
+    "KATP",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rsk279"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Resampling",
+  "finding": "The KATP panel improves squared error in only 50.3% of exon mouse resamples.",
+  "limits": "Bootstrap samples contain fewer unique animals. No estimate of channel current.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

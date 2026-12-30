@@ -1,0 +1,27 @@
+{
+  "id": "par-field279",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 25,
+  "topics": [
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-flat279",
+    "finding:par-cond278"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Consequence for measurement",
+  "finding": "The public source shows a shared list accumulator. Use event-level responses to check the affected summary.",
+  "limits": "Code revision cannot certify database build. Other fields require their own checks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082"
+}

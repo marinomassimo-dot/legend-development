@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 279 · 2026-12-30 00:21:41 UTC
+
+[Paired delivery review](2026-12-30.02.json) · [Evidence and decision](../../protection_activation_recovery/history279.md)
+
+Galeno confirms the R-(+) plus creatine hold. No new active position. RNA contrasts and selected successful responses cannot qualify an exposure.
+
 ### Cycle 278 · 2026-12-30 00:13:06 UTC
 
 [Paired delivery review](2026-12-30.json) · [Evidence and decision](../../protection_activation_recovery/fork278.md)

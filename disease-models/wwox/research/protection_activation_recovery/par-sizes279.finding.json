@@ -1,0 +1,28 @@
+{
+  "id": "par-sizes279",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 9,
+  "topics": [
+    "GRIN2D",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-kor279"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Small comparison groups",
+  "finding": "60/189 evaluable line-balanced partitions yield opposite GRIN2D signs for two denominators. Two retain additional NPY and SST directions.",
+  "limits": "Overlapping partitions. Detection differs from bulk counts. No single-line six-organoid comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "pmid-31619793",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082",
+  "pmid": "31619793"
+}

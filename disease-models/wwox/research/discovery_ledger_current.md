@@ -7338,3 +7338,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Cross-study comparisons do not give a net effect. The public Wwox guides do not certify biallelic loss.
 - [Cycle 278 · Does greater inhibitory drive leave a useful second response?](protection_activation_recovery/fork278.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-363 — Does the GABA marker shift identify useful inhibitory transmission?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 279 · RP-082.
+- **Causal statement:** An apparent gain can arise from changing cell mixture or loss of difficult trials.
+- **Falsifying experiment / counter:** Compare mixtures to additional marker signs. Require effective inhibition per command under matched input and confirm each pulse independently.
+- **Transfer limit to WWOX:** No paired functional WWOX intervention in these references.
+- [Cycle 279 · Is an inhibitory signature a recovery signal?](protection_activation_recovery/history279.md) · RP-082
+- **Not medical advice.**

@@ -201,6 +201,39 @@
         }
       ],
       "finished": "2026-12-30T00:13:06Z"
+    },
+    "OBJ_279": {
+      "order": 279,
+      "started": "2026-12-30T00:14:32Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/fork278.md",
+      "steps": [
+        {
+          "step": "Can human two-month reference organoids attribute GRIN2D RNA to inhibitory neurons at all, given depth, line and tissue heterogeneity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history279.md"
+        },
+        {
+          "step": "Can changing cell composition alone reproduce the GABA and receptor contrasts in human KO organoids, including markers not used to select the explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history279.md"
+        },
+        {
+          "step": "Is the IT KATP signal concentrated in a tail of the voltage distribution or reproducible across animals and preparations, and does it justify changing a compound comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history279.md"
+        },
+        {
+          "step": "Which published synaptic measurements can distinguish successful second transmission, loss of trials and later recovery after a train?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/history279.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.02.json"
+        }
+      ],
+      "finished": "2026-12-30T00:21:41Z"
     }
   },
   "HANDOFFS": [
@@ -259,10 +292,10 @@
       "reader": "Galeno",
       "brief": "Check feasibility and free brain exposure for any GluN2C/D potentiator considered for residual interneuron drive and complementarity with a metabolic substrate.",
       "method": "Named historical specialist. Reappraise after fresh method suggestion.",
-      "state": "queued",
+      "state": "answered",
       "utc": "2026-12-29T23:40:18Z",
-      "evidence": "Queue 01a2c449-a8f3-79d2-8444-5ee80d605c83. Second request after initial verification with list_threads and read_thread. App refresh stalled. Local task-state check before delivery.",
-      "last_update": "2026-12-30T00:12:40Z"
+      "evidence": "Galeno at 00:15 UTC independently retains a circuit probe only, no active comparison. Table 9 racemate vs rat plasma binding. S3 in the inhibitory paper concerns NAB14. Already reflected by the held status.",
+      "last_update": "2026-12-30T00:17:14Z"
     },
     {
       "id": "LL4-278-LA",
@@ -273,13 +306,23 @@
       "utc": "2026-12-29T23:56:58Z",
       "evidence": "Queue 01a2c44a-9478-7610-a2b7-a5ca698d373d. Prior verified recipient. At natural pause, no interruption.",
       "last_update": "2026-12-30T00:12:40Z"
+    },
+    {
+      "id": "LL4-279-KE",
+      "reader": "Kepler",
+      "brief": "Is the human GABA signal informative about useful inhibition or mainly lineage mixture? Distinguishing observation, no numeric reanalysis.",
+      "method": "Continuous specialist who reviewed organoid contrasts. Public sources only at next natural pause.",
+      "state": "queued",
+      "utc": "2026-12-30T00:17:34Z",
+      "evidence": "01a2c44f-56ef-7b72-9c73-aae35e9a433b. Earlier verified recipient and current task-state check. Natural pause only.",
+      "last_update": "2026-12-30T00:17:59Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Can human two-month reference organoids attribute GRIN2D RNA to inhibitory neurons at all, given depth, line and tissue heterogeneity? ",
+  "NEXT_ACTION": "Can a background mixture of several reference cell types reproduce the remaining marker signs with profiles fixed, including after excluding a line? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T00:13:06Z",
-  "LAST_VERIFIED_BASE": "9541b3db13e7174ebef1f70225a4c9e817b4fd68",
+  "UPDATED_UTC": "2026-12-30T00:21:41Z",
+  "LAST_VERIFIED_BASE": "591bf34777e7f8ef5a4199ba67dea48b37817619",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -305,7 +348,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/fork278.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/history279.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -398,6 +441,30 @@
       "par-cv278",
       "par-alt278",
       "par-pair278"
+    ]
+  },
+  "WAVE_279_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/history279.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/history279.md#next-four",
+    "review": "2026-12-30.02",
+    "decision": "A simple cortical shift predicts the GABA markers but conflicts on NPY and POU3F4. The IT KATP gain depends on large errors. Exclude one repeated-amplitude field pending event analysis. Galeno confirms the R-(+) plus creatine hold. No new active position. RNA contrasts and selected successful responses cannot qualify an exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T00:21:41Z",
+    "reviewed_pairs": [
+      "eu1180453-creatine",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-kor279",
+      "par-sizes279",
+      "par-org279",
+      "par-two279",
+      "par-altmix279",
+      "par-rsk279",
+      "par-boot279",
+      "par-flat279",
+      "par-field279",
+      "par-ga279"
     ]
   }
 }

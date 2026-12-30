@@ -21,3 +21,7 @@ Voltage changes cannot identify a differential recovery defect when work hardly 
 ### [Cycle 278 · Does greater inhibitory drive leave a useful second response?](../protection_activation_recovery/fork278.md)
 
 New held comparison of (+)-EU1180-453 (experimental research compound) with creatine. Paired GABA measurements excluded failed trials. Joint RNA detection has almost no discriminatory power. Cross-study comparisons do not give a net effect. The public Wwox guides do not certify biallelic loss.
+
+### [Cycle 279 · Is an inhibitory signature a recovery signal?](../protection_activation_recovery/history279.md)
+
+A simple cortical shift predicts the GABA markers but conflicts on NPY and POU3F4. The IT KATP gain depends on large errors. Exclude one repeated-amplitude field pending event analysis. No paired functional WWOX intervention in these references.

@@ -1,0 +1,28 @@
+{
+  "id": "par-altmix279",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 15,
+  "topics": [
+    "Composition",
+    "GAD1"
+  ],
+  "related": [
+    "finding:par-two279"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Counterexample",
+  "finding": "Four of 116 depth-matched comparisons reproducing GABA directions have no stable opposite sign but resolve few further markers.",
+  "limits": "Exploratory search. Complex mixture possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "pmid-31619793",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082",
+  "pmid": "31619793"
+}
