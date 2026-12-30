@@ -20,6 +20,8 @@ def run():
     execute('bounds',d,d)
     execute('offset',d)
     for s in ('adult','guard','mixture','odds','rates','boundary','scale'):execute(s,d,d)
+    execute('choices',d)
+    execute('technical',d,d)
     execute('org',root.parent/'inhibitory_charge_20261230',d)
     for t in sorted(d.glob('*.tsv')):
         if t.stem in inp:continue

@@ -1,0 +1,29 @@
+{
+  "id": "timing-selection",
+  "source": "selection.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "P47T",
+    "GABRG2",
+    "SNAP25"
+  ],
+  "related": [
+    "finding:timing-flag",
+    "finding:timing-reversal"
+  ],
+  "context": "Adult P47T hippocampal labels, two acquisitions within each library. Exploratory reassignment preserving recorded sex strata.",
+  "endpoint": "Sensitivity to selecting two repeatable entrance signals",
+  "finding": "Both Gabrg2 and Snap25 directions recur together in 8 of 12 same-stratum cross-arm comparisons. Within a 33-gene search, 7/100 assignments yield a pair as strong. Omitting either WT female gives 32/40 or 26/40.",
+  "limits": "There are ten libraries, not twelve independent comparisons. Thresholds change with omissions. Neither sex dependence nor a unique regulatory mechanism is identified.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "63563ea5f09b92b742fd429cc944a05b53b4e08f",
+  "line": 27,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-30",
+  "show_limits": true
+}
