@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Test the organoid alternative exit.",
+  "CURRENT_STATE": "Test the adult hypothesis on completed samples.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -281,6 +281,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n8.md"
         }
       ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Verify secondary-exon boundaries.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Assess direct exit and skip.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Separate allele, library and quality.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Test the paired receptor alternative at identical anchoring rules.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -348,6 +378,14 @@
     "decision": "Reject the colliding QC tag and keep the unmodified pump comparisons.",
     "gap": "Secondary detector needs support in real reads.",
     "next": "Test the organoid alternative exit.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T19:12:25+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n9.md",
+    "decision": "Human direct exits are observable but too sparse to transfer protein direction.",
+    "gap": "One cell line and one to three reads in individual libraries.",
+    "next": "Test the adult hypothesis on completed samples.",
     "release": "Local only"
   }
 }
