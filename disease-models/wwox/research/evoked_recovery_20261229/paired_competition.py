@@ -1,7 +1,9 @@
 """One fixed filter applied to both references, plus calibration to complete read sets."""
 from splice import Path,tab,fc,np
 import csv,sys,re
+from settings import validate
 def main(parent,out):
+    validate(parent)
     d=parent/'restricted'
     long={r['transcript'] for r in csv.DictReader((out/'terminal_map.tsv').open(),delimiter='\t') if r['class']=='long'}
     assert len(long)==2

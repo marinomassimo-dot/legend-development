@@ -29,7 +29,7 @@
     "Verification and closure"
   ],
   "DELIVERABLE": "disease-models/wwox/research/evoked_recovery_20261229/",
-  "CURRENT_STATE": "K8 scientific record reconciled. Final graph, ledger, local landing, operator report and end-window evaluation pending.",
+  "CURRENT_STATE": "K1 through K8 complete. Local consolidation only. No standing authorization, public release, or restart.",
   "INTERNAL_EDGES": [
     "Dulla 2005 and 2009 share a research group. Separate protection from rescue."
   ],
@@ -175,7 +175,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_1": {
       "order": 1,
       "steps": [
@@ -568,5 +568,14 @@
       "Does terminal GABA per successful arrival recover before, with or after the recovery of native inhibition and weak-input discrimination?",
       "Is a deficit still present at matched prior work and pH that creatine plus pyruvate resolves beyond each constituent, without stronger recurrent excitation?"
     ]
+  },
+  "CLOSE": {
+    "scientific_review_utc": "2026-12-30T07:15:14Z",
+    "decision": "Assess preserved weak-input recruitment and effective late inhibition under matched work. Regional RNA is exploratory. No additional reorder.",
+    "control": "All twelve restricted runs matched to the full input settings. Reject joint filtered inference. Only one full genomic-competitor library completed.",
+    "index": "disease-models/wwox/research/evoked_recovery_20261229/README.md",
+    "next_four": "disease-models/wwox/research/evoked_recovery_20261229/k8.md#next-four",
+    "ranking": "disease-models/wwox/research/evoked_recovery_20261229/parallel_orders.tsv",
+    "release": "Local. Two proposals referred for review. No clinical or publication authority. Operator report and feedback recorded separately at end of window."
   }
 }

@@ -1,6 +1,7 @@
 """Paired sensitivity on matched sets of reads. Original total input used for CPM."""
 from pathlib import Path
 import subprocess,sys,csv,json,re,os
+from settings import design
 def run(parent,out,order):
     d=parent/'restricted'
     d.mkdir(exist_ok=True)
@@ -33,11 +34,14 @@ def run(parent,out,order):
             print(acc,log.strip(),flush=True)
         for k in ('ext_short','ext_compete'):
             q=d/k/acc
-            if (q/'valid').exists():continue
+            if (q/'valid').exists():
+                if design(q)[2:4] != (200, 50):
+                    raise ValueError(f'stale quantification in {q}')
+                continue
             q.mkdir(exist_ok=True,parents=True)
             assert '0.48.0' in subprocess.check_output(['kallisto','version'],text=True)
             with (q/'log').open('w') as err:
-                subprocess.run(['kallisto','quant','--single','--plaintext','-i',parent/k/'tx.idx','-l','200','-s','40','-t','1','-o',q,'--rf-stranded',d/fq],stderr=err,check=True)
+                subprocess.run(['kallisto','quant','--single','--plaintext','-i',parent/k/'tx.idx','-l','200','-s','50','-t','1','-o',q,'--rf-stranded',d/fq],stderr=err,check=True)
             assert json.loads((q/'run_info.json').read_text())['n_processed']==int(result.read_text().split()[1])
             (q/'valid').touch()
             print(acc,k,flush=True)
