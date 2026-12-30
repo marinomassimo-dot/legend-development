@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "First suspect cellular maturity for the putative cassette signal. Require independent assignment to a sorting motif and comparable mouse direction before changing priorities.",
+  "CURRENT_STATE": "The apparent shift may reflect neuronal representation across genes. Assess exon specificity before exploring a direct drug route.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -52,9 +52,9 @@
       "detail": "Independent reader Explore First 3.5 and Galeno v2.0. Same BMS, glutamine comparisons and caution, no independent replication. Identified identical WT traces, separately verify and bound. SINAPSI matched cutoff."
     },
     "V10-G": {
-      "utc": "2026-12-30T11:50:08+00:00",
-      "status": "prepared",
-      "detail": "Fresh neutral public direction and pharmacological comparison. Empty context, requested medium effort, Galeno 2.0 and Explore First after independent first judgment."
+      "utc": "2026-12-30T11:53:58+00:00",
+      "status": "returned",
+      "detail": "V10-G fresh method reader, medium requested. Explore First 3.5 and Galeno v2.0. Reports prior context visible so no certified blinding. Same Liang, Ortinski, Tani, Egashira families, not replications. Prioritize substrate control and separate post-train benefit from maintenance, consistent with V3/V5. No combination or WWOX exposure evidence."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -334,18 +334,48 @@
       "steps": [
         {
           "step": "Which splice event maps to axonal sorting?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
         },
         {
           "step": "Do both junction boundaries agree?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
         },
         {
           "step": "Can the effect be distinguished from context and coverage?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
         },
         {
           "step": "Can an independent mouse series challenge the model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Can reads cover both ends at once?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "How many short alternative events are internally comparable?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the direction typical of neuronal events?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does an independent tissue comparator falsify selectivity?",
           "status": "TODO"
         },
         {
@@ -438,6 +468,14 @@
     "decision": "V0B RNA holds per input across seven sites, changes sign vs synaptic markers. No GAD2/VGAT geometric result.",
     "gap": "One cell background. Selected targets. No native pump activity or turnover. A/G and A/I unidentified.",
     "next": "Inspect V0A1 sorting versus neuronal identity and mature retrieval variants.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-30T12:02:07+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v10.md",
+    "decision": "The stronger signal maps to C, neuronal association. No direct evidence for N-dependent sorting disruption. Preserve glutamine control recommended by V10-G.",
+    "gap": "Cell mixture and assignment, P17 global and cortex contrast weak.",
+    "next": "Orthogonal read estimate and developmental splice background.",
     "release": "Local only"
   }
 }

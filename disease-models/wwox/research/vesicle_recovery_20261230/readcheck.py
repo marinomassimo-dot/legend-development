@@ -19,7 +19,7 @@ def prepare(d):
         subprocess.run([d/'scan','filter',d/'tags.tsv',d/'Homo_sapiens.GRCh38.cdna.all.fa.gz',d/'Homo_sapiens.GRCh38.ncrna.fa.gz',d/'Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz'],check=True,stdout=stream)
     for label,flag in [('cds',(':1:0',':1:1')),('strict',(':1:1',))]:
         (d/(label+'.tsv')).write_text(''.join(i+'\n' for i in (d/'accepted.tsv').read_text().splitlines() if i.split()[0].endswith(flag)))
-def run(d):
+def run(d,names=("accepted","cds","strict")):
     for line in sorted(csv.DictReader(open(src/'PRJNA657175.tsv'),delimiter='\t'),key=lambda x:x['run_accession']):
         acc=line['run_accession']
         fq=d/(acc+'.fastq.gz')
@@ -29,7 +29,6 @@ def run(d):
         fresh=not fq.exists()
         def valid(out):
             return out.is_file() and out.read_text().splitlines()[0].split()[:3]==['TOTAL',line['read_count'],line['base_count']]
-        names=['accepted','cds','strict']
         if all(valid(d/(acc+'.'+name+'.counts')) for name in names):continue
         if shutil.disk_usage(d).free<7*2**30+int(line['fastq_bytes']):raise OSError('low space')
         print(now(),acc,'begin',flush=True)
