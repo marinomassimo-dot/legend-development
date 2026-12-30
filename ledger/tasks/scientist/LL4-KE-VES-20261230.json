@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Keep the pump hypothesis secondary unless the discrepancy resolves and the observed distributions are inconsistent with a simple mixture.",
+  "CURRENT_STATE": "Neither the centered nor wide human fraction should be privileged without positional support. Resolve shared reads and ask which selective functional controls survive.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -394,18 +394,48 @@
       "steps": [
         {
           "step": "How much source redistribution is necessary?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
         },
         {
           "step": "Can independently chosen neuronal and non-neuronal panels account for it?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
         },
         {
           "step": "Which event counts differ between estimators?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
         },
         {
           "step": "How should this change target or molecule choice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Do the wider paths count the same reads?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Is the apparent shift driven by particular positions or quality?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can reducing release masquerade as better replenishment?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which result would promote a transport route rather than a substrate supply control?",
           "status": "TODO"
         },
         {
@@ -514,6 +544,14 @@
     "decision": "Human C decrease fails alternative estimator. Keep mouse tissue signal conditional.",
     "gap": "Sparse matched backgrounds and changing support.",
     "next": "Audit the human positional discrepancy, conditional composition and dependence on markers.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-30T13:14:42+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v12.md",
+    "decision": "Simple glial dilution fits poorly. Preserve excitatory maturation and a pump effect on retrieval as rivals.",
+    "gap": "Shared-read geometry and source-specific expression are unresolved.",
+    "next": "Reconcile overlap and reassess what a selective loading comparator would need to show.",
     "release": "Local only"
   }
 }

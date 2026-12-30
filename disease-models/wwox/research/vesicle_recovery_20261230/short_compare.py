@@ -4,11 +4,12 @@ from pathlib import Path
 from compare_guides import writer
 import numpy as np,sys,csv,math,itertools,gzip,collections,re
 H={x['event']:x for x in csv.DictReader(open('homology.tsv'),delimiter='\t')}
-def mouse(d):
+def mouse(d,release):
     tx=collections.defaultdict(list)
     meta={}
     genes={e.split(':')[0] for e in H}
-    for l in gzip.open(d/'Mus_musculus.GRCm38.100.gtf.gz','rt'):
+    annotation=(d/'reference_ensembl_r92' if release=='92' else d)/f'Mus_musculus.GRCm38.{release}.gtf.gz'
+    for l in gzip.open(annotation,'rt'):
         if '\texon\t' not in l or 'transcript_biotype "protein_coding"' not in l:continue
         g=re.search(r'gene_name "([^"]+)',l)
         if not g or g[1].upper() not in genes:continue
@@ -77,8 +78,8 @@ if __name__=='__main__':
     log=writer(prefix+'_counts','source event arm include skip')
     out=writer(prefix+'_site','source event external minimum WT KO diff mean_depth omit_low omit_high')
     match=writer(prefix+'_match','source floor reference event WT KO diff mean_depth')
-    if prefix=='mm':
-        for s,L,A in mouse(d):run(s,L,A,[1,.25,5])
+    if prefix in ('mm','mm92'):
+        for s,L,A in mouse(d,'92' if prefix=='mm92' else '100'):run(s,L,A,[1,.25,5])
     elif prefix=='hs':
         m=[]
         Z=load(d/'ves','short',m)

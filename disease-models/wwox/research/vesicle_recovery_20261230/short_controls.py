@@ -18,7 +18,7 @@ def check(prefix):
             j=~np.isin(range(len(k)),i)
             pool.append(metric(z,j))
         perm([s,min(t),round(obs*100,4),len(pool),sum(v<=obs+1e-10 for v in pool),round(min(pool)*100,4),round(max(pool)*100,4)])
-        for floor in ([1,.25,5] if prefix=='mm' else [30,15,50]):
+        for floor in ([1,.25,5] if prefix.startswith('mm') else [30,15,50]):
             if min(t)<floor:continue
             u0=z[0]/t
             D=np.exp(np.log(t).mean())

@@ -19,9 +19,13 @@ def estimate(x,k):
     if min(x)<=0:return ['NA']*3
     r=[ratio(np.delete(x,j),np.delete(k,j)) for j in range(len(x))]
     return np.round([ratio(x,k),min(r),max(r)],6)
-def measurements(d):
+def measurements(d,release):
     tx={}
-    for s in gzip.open(d/'Mus_musculus.GRCm38.cdna.all.fa.gz','rt'):
+    ref=(d/'reference_ensembl_r92' if release=='92' else d)/'Mus_musculus.GRCm38.cdna.all.fa.gz'
+    assert hashlib.sha256(ref.read_bytes()).hexdigest() in (Path('geo.sha256').read_text()+Path('a1.sha256').read_text())
+    inventory=set()
+    for s in gzip.open(ref,'rt'):
+        if s.startswith('>'):inventory.add(s[1:].split()[0])
         if not s.startswith('>') or 'transcript_biotype:protein_coding ' not in s:continue
         v=re.search('gene_symbol:(\\S+)',s)
         if v and v[1].upper() in want:tx[s.split()[0][1:]]=v[1].upper()
@@ -37,11 +41,18 @@ def measurements(d):
             L=next(reader)[start:]
             D=collections.defaultdict(lambda:np.zeros(len(L)))
             SUM=np.zeros(len(L))
+            observed=set()
             for line in reader:
+                observed.add(line[0])
                 vals=np.array(line[start:],float)
                 SUM+=vals
                 gen=line[0].upper() if h else tx.get(line[0])
                 if gen in want:D[gen]+=vals
+        if not h:
+            print(g,release,len(observed),len(inventory),len(inventory&observed))
+            for gene in sorted(want):
+                q={i for i in tx if tx[i]==gene}
+                mapping([g,gene,len(q),len(q&observed),int(np.min(D[gene])>0)])
         for model in sorted({r['source'] for r in rows if r['source'].startswith(g if not h else 'organoid_Q20')}):
             for contrast in (['Cleft','Cright'] if h else ['C_vs_rest']):
                 u=[r for r in rows if r['source']==model and r['contrast']==contrast]
@@ -55,10 +66,13 @@ def measurements(d):
                     a,b=a/mult,b/mult
                 yield model,contrast,l,t,markers,a,b
 if __name__=='__main__':
-    base=writer('mixture_units','source event markers library marker_value includes skips')
-    w=writer('mixture','source event markers min_gene_ratio max_gene_ratio ratio low high')
-    mix=writer('fixed_sources','source event n g feasible neuro_ratio other_ratio redistribution minimum_share maximum_share')
-    for s,h,L,k,D,a,b in measurements(Path(sys.argv[1])):
+    release=sys.argv[2]
+    prefix='r'+release+'_'
+    mapping=writer(prefix+'availability','model gene annotated exact positive_everywhere')
+    base=writer(prefix+'mixture_units','source event markers library marker_value includes skips')
+    w=writer(prefix+'mixture','source event markers min_gene_ratio max_gene_ratio ratio low high')
+    mix=writer(prefix+'fixed_sources','source event n g feasible neuro_ratio other_ratio redistribution minimum_share maximum_share')
+    for s,h,L,k,D,a,b in measurements(Path(sys.argv[1]),release):
         for z in sorted(want):
             for label,x,y,v in zip(L,D[z],a,b):base([s,h,z,label,x,y,v])
         P={}

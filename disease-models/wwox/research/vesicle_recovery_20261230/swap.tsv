@@ -1,0 +1,13 @@
+screen	inclusion	skip	wt_n	ko_n	wt_s	ko_s	diff_pp
+all	center	center	126	297	52	132	-1.3997
+all	center	wide	126	297	84	233	-4.9538
+all	Cleft	center	123	252	52	132	-4.2732
+all	Cleft	wide	123	252	84	233	-8.2219
+all	Cright	center	120	254	52	132	-3.7196
+all	Cright	wide	120	254	84	233	-7.5264
+Q20	center	center	71	188	26	65	0.8439
+Q20	center	wide	71	188	52	148	-3.2887
+Q20	Cleft	center	73	154	26	65	-3.8402
+Q20	Cleft	wide	73	154	52	148	-8.8681
+Q20	Cright	center	73	162	26	65	-2.6245
+Q20	Cright	wide	73	162	52	148	-7.6252
