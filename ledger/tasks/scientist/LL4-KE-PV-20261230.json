@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/terminal_timing_20261230/",
-  "CURRENT_STATE": "Examine reference sensitivity and adult model provenance.",
+  "CURRENT_STATE": "Test a coordinated change at P17 without treating regions as replication.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -101,6 +101,36 @@
           "evidence": "disease-models/wwox/research/terminal_timing_20261230/n2.md"
         }
       ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Verify all P17 public SRA links.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Check adult labels and repeated runs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Identify sequence-compatible alternatives.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Audit junction coverage before counting.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md"
+        }
+      ]
     }
   },
   "INITIAL_POSITION": "Different timing of delivery or response to the same GABA could account for low effective inhibition. Check whether a change of state rather than a selective pump defect accounts for marker shifts.",
@@ -120,6 +150,14 @@
     "decision": "Simple loss of large events requires much more attrition under common weighting.",
     "gap": "Recorded event rates and animal weighting are not reconstructible.",
     "next": "Examine reference sensitivity and adult model provenance.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T18:50:56+00:00",
+    "evidence": "disease-models/wwox/research/terminal_timing_20261230/n3.md",
+    "decision": "Keep postnatal estimates separate from the adult read test.",
+    "gap": "No verified postnatal source reads, adult sex labels conflict with protocol.",
+    "next": "Test a coordinated change at P17 without treating regions as replication.",
     "release": "Local only"
   }
 }

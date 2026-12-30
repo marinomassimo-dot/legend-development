@@ -54,7 +54,7 @@ def fetch(t,d,action):
     assert dest.stat().st_size==expected
     with dest.open('rb') as src:assert hashlib.file_digest(src,'md5').hexdigest()==token
  tmp=path.with_suffix('.counting')
- with tmp.open('w')as f:subprocess.run([d/'scan','scan',d/'accepted.tsv',dest],stdout=f,check=True)
+ with tmp.open('w')as f:subprocess.run([d/'scan','scan',d/'combined.tsv',dest],stdout=f,check=True)
  assert tmp.read_text().splitlines()[0].split()[:3]==sig
  tmp.replace(path)
  if fresh:dest.unlink()
