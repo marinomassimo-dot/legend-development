@@ -19,7 +19,7 @@ def boot(x,y,m,counts,lam=.1):
         j=(m==left)
         w=ww*(~j)/(total-counts[left])
         obs=np.isfinite(x)
-        mu=(w@np.where(obs,x,0))/np.maximum(w@obs,1e-12)
+        mu=(w @ np.where(obs,x,0))/np.maximum(w @ obs,1e-12)
         z=np.where(obs,x-mu,0)
         scale=np.sqrt(w@(z*z))
         z/=np.where(scale<1e-9,1,scale)

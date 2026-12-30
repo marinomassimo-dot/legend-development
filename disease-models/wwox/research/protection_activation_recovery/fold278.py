@@ -70,7 +70,7 @@ def fold(x,y,m,j,penalty):
     w=weights(m[tr])
     f=x[tr]
     ok=np.isfinite(f)
-    mu=(w@np.where(ok,f,0))/np.maximum(w@ok,1e-12)
+    mu=(w @ np.where(ok,f,0))/np.maximum(w @ ok,1e-12)
     z=np.where(np.isfinite(x),x-mu,0)
     scale=np.sqrt(w@(z[tr]**2))
     z/=np.where(scale<1e-9,1,scale)
@@ -93,7 +93,7 @@ def metrics(y,base,pred,m,boot):
     b=w@((y-base)**2);a=w@((y-pred)**2)
     lo,hi=np.quantile(ag[boot].mean(1),[.025,.975])
     loo=(ag.sum()-ag)/(len(ag)-1)
-    return [len(y),len(ag),b,a,b-a,1-a/b,lo,hi,min(loo),max(loo),np.mean(ag>0),w@np.abs(y-base),w@np.abs(y-pred)]
+    return [len(y),len(ag),b,a,b-a,1-a/b,lo,hi,min(loo),max(loo),np.mean(ag>0),w @ np.abs(y-base),w @ np.abs(y-pred)]
 def test(rows,which):
     rng=np.random.default_rng(278)
     for family in ['Pvalb','IT','Sst']:
