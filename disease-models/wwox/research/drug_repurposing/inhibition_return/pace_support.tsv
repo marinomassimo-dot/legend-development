@@ -1,0 +1,10 @@
+family	condition	prefixes	pairs	n1	n2
+coarse	10Hz250-50Hz250	11	17	80	87
+coarse	20Hz250-50Hz250	20	32	186	190
+coarse	100Hz250-50Hz250	12	18	104	112
+patch	50Hz250-50Hz4000	6	6	29	31
+patch	50Hz125	14	14	106	NA
+patch	50Hz250	8	9	59	NA
+patch	50Hz500	8	8	37	NA
+patch	50Hz1000	10	10	48	NA
+patch	50Hz4000	9	10	46	NA

@@ -7648,3 +7648,15 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The bound concerns miniature currents in a different gene deletion under a recording chloride load. The mouse RNA contrasts do not measure transport, synaptic charge, event supply or native inhibition. A competitor is failure to recruit inhibitory cells before any terminal impairment.
 - [Evidence, calculation and alternatives](evoked_recovery_20261229/k2.md)
 - **Not medical advice.**
+
+### DL-MECH-390 — The first returning inhibitory response and sustained veto can fail at different stages
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · SCI_CODEX, LL4-RETURN-20261229, PMID 34634460 Table 1 and Fig. 4, Allen SynPhys release 2.1, IR1–16 and conditional sensitivity models in disease-models/wwox/research/drug_repurposing/inhibition_return/. Appended by `discovery_lead.py`.
+- **Causal statement:** In Wwox loss, a small first response after intense firing may reflect altered terminal output or local receptor recruitment despite preserved somatic access. Later responses may instead depend on reversal and ion recovery. A longer inhibitory response could improve rejection of a weak input yet compromise a useful response. A percentage of the first pulse can misrepresent actual sustained output.
+- **Falsifying experiment / counter:** At matched input and prior work, one common change in recruited impulses explains early and late veto across gaps, with preserved local invasion per somatic spike, release per arrival, receptor response, reversal and strong-input responses. No residual timing or ion dependence remains.
+- **Transfer limit to WWOX:** The Wwox comparison measures spontaneous events with imposed internal chloride. Trains are from separate mice without the disease contrast. Models are conditional, with no compound efficacy or exposure estimate.
+- - [Evidence, decision and reproducible contrasts](drug_repurposing/inhibition_return/README.md)
+- - Related portfolio entries RP-077 and RP-082.
+- **Not medical advice.**

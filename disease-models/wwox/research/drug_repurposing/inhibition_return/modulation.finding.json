@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-modulation",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "IR8.md",
+  "source_blob": "793f11afc1ccf43c27c11e341505bcbdbdd8ba35",
+  "line": 17,
+  "topics": [
+    "Ganaxolone",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:inhibition-return-silence",
+    "finding:inhibition-return-ov350",
+    "finding:inhibition-return-timing"
+  ],
+  "context": "External mouse dentate granule cells at 3–5 weeks. Acute exposure.",
+  "endpoint": "Which change was measured with ganaxolone?",
+  "finding": "Spontaneous current decay rose from 14.4 to 23.6 ms in six cells. Tonic current also increased. The change in peak did not reach significance.",
+  "limits": "Native anion load, selective spike prevention, WWOX response and tissue exposure are unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-27743930"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "inhibition-return-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR4.md",
+  "source_blob": "1133a6cea88f59bfbc66f419c732668c35be51ec",
+  "line": 9,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-window",
+    "finding:inhibition-return-release"
+  ],
+  "context": "Allen mouse visual cortex patch-seq sample. No shared specimen prefixes with the coarse cohort.",
+  "endpoint": "Does the first response lose more than later positions?",
+  "finding": "Mean first deficit −0.0972 mV and later deficit −0.0443 mV. The mean interaction remains negative on omission but only four of eight prefixes have a negative interaction.",
+  "limits": "59 stable sweeps in nine pairs. Same programme, external model. Selection for complete recordings.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-patchseq"
+  ],
+  "show_limits": true
+}

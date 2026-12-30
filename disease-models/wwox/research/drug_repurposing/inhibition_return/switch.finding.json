@@ -1,0 +1,32 @@
+{
+  "id": "inhibition-return-switch",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR13.md",
+  "source_blob": "599d162423e32c8c7f328147b4495cea55a26302",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "SYT1",
+    "SYT2",
+    "GABA"
+  ],
+  "related": [
+    "finding:inhibition-return-allocation",
+    "finding:inhibition-return-sensors",
+    "finding:inhibition-return-release"
+  ],
+  "context": "Cortex and hippocampus in a neuronal Wwox deletion study.",
+  "endpoint": "Can a higher ratio occur without induction of either sensor?",
+  "finding": "In cortex Syt1/Syt2 was 1.383 times control even though Syt1 was 0.912 and Syt2 0.647 of control. Hippocampal ratio was 0.969.",
+  "limits": "Bulk expression, mixed cells and few libraries. The ratio is not protein allocation or compensatory release.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,15 @@
+panel	circuit	selection	sweeps	gap_errors	frequency_errors	min_delay_error_ms	max_delay_error_ms
+primary	PV-ex	complete	1283	0	0	1.5	3.02
+primary	PV-ex	stable	1141	0	0	1.5	3.02
+primary	PV-in	complete	4472	0	0	1.5	3.02
+primary	PV-in	stable	4293	0	0	1.5	3.02
+primary	ex-PV	complete	1310	2	3	-748.48	3.02
+primary	ex-PV	stable	443	0	0	1.5	3.02
+primary	sst-ex	complete	787	0	0	1.5	3.02
+primary	sst-ex	stable	468	0	0	1.5	3.02
+primary	vip-ex	complete	50	0	0	1.5	3.02
+primary	vip-ex	stable	24	0	0	1.5	3.02
+extension	coarse	complete	1739	0	0	1.5	3.02
+extension	coarse	stable	1550	0	0	1.5	3.02
+extension	patch	complete	495	0	0	1.5	3.02
+extension	patch	stable	366	0	0	1.5	3.02

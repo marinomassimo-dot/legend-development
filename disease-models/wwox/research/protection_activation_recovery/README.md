@@ -469,3 +469,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 304 · Which recovery is worth pursuing?](last304.md) · Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.
 
 [Kepler parallel series from cycle 273](../evoked_recovery_20261229/README.md) · Distinguish restored event supply from effective inhibition. The separate K numbers preserve the ordered series above.
+
+## Linked analysis · when does an inhibitory response return?
+
+[First pulse, sustained inhibition and useful transmission](../drug_repurposing/inhibition_return/README.md) · Complement to cycles 274–304. The first loss survives close somatic latency matching in a separate mouse preparation. Dispersion and target covariance do not localize it. Compare natural recruitment, imposed spikes, successful terminal arrivals and local GABA responses at native ion gradients.

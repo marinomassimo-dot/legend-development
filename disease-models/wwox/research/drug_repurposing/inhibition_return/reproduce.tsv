@@ -1,0 +1,11 @@
+circuit	metric	comparisons	max_abs_error	n_mismatch
+PV-ex	stp_recovery	252	0.0	0
+PV-ex	stp_recovery_single	255	0.0	0
+PV-in	stp_recovery	880	0.0	0
+PV-in	stp_recovery_single	882	0.0	0
+ex-PV	stp_recovery	239	0.0	0
+ex-PV	stp_recovery_single	239	0.0	0
+sst-ex	stp_recovery	169	0.0	0
+sst-ex	stp_recovery_single	171	0.0	0
+vip-ex	stp_recovery	10	0.0	0
+vip-ex	stp_recovery_single	10	0.0	0

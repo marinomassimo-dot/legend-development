@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-signed-charge",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "IR16.md",
+  "source_blob": "327940f467c3bf3d2ac9fdb8557c02210798b054",
+  "line": 31,
+  "topics": [
+    "Chloride",
+    "GABA",
+    "Ganaxolone"
+  ],
+  "related": [
+    "finding:inhibition-return-direction",
+    "finding:inhibition-return-reserve",
+    "finding:inhibition-return-clearance"
+  ],
+  "context": "Illustrative charge scale combining incompatible current and kinetic conditions.",
+  "endpoint": "Dependence of concentration change on local volume.",
+  "finding": "253 fC of net monovalent charge would correspond to 0.0026 mM in 1 pL or 0.262 mM in 0.01 pL.",
+  "limits": "Neither volume nor signed native chloride transfer is measured in Wwox loss.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "return-model-20261230"
+  ],
+  "show_limits": true
+}

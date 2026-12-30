@@ -1,0 +1,27 @@
+{
+  "id": "inhibition-return-contacts",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "IR4.md",
+  "source_blob": "1133a6cea88f59bfbc66f419c732668c35be51ec",
+  "line": 25,
+  "topics": [
+    "GABA",
+    "Synaptic recovery",
+    "Presynaptic release"
+  ],
+  "related": [
+    "finding:inhibition-return-window",
+    "finding:inhibition-return-transfer"
+  ],
+  "context": "Two excitatory targets of identical presynaptic PV stimuli.",
+  "endpoint": "Is common-spike recovery reliably target specific?",
+  "finding": "Initial differences recur more consistently than a difference in fractional return. The latter fails the cross-sweep check.",
+  "limits": "Six pairs of targets, 33 shared trials. Repeated partitions are dependent. No proof of a shared biological mechanism.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse"
+  ],
+  "show_limits": true
+}

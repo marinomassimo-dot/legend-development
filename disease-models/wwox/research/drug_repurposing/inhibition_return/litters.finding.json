@@ -1,0 +1,29 @@
+{
+  "id": "inhibition-return-litters",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR14.md",
+  "source_blob": "426f74408ee8f10151344b190fa2b8c1afafa8fd",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "SYT1",
+    "SYT2",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-allocation",
+    "finding:inhibition-return-switch",
+    "finding:inhibition-return-mosaic"
+  ],
+  "context": "Postnatal mouse mosaic, 32 younger profiles in 15 animals and three litters.",
+  "endpoint": "Does the lower ratio persist at equal litter weight?",
+  "finding": "The younger Syt1/Syt2 ratios change from 0.618 and 0.690 to 0.852 and 0.911 when litters contribute equally. Other targets as low change from 15 to 259 of 946.",
+  "limits": "Age and litter are confounded. Two profiles represent the smallest litter. No longitudinal evidence of recovery.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

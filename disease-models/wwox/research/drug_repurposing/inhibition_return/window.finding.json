@@ -1,0 +1,28 @@
+{
+  "id": "inhibition-return-window",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR3.md",
+  "source_blob": "1ccd87b1c7a06e6eb8de5b16ab2e32b7abfacc8f",
+  "line": 18,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-soma",
+    "finding:inhibition-return-release",
+    "finding:recovery71-release"
+  ],
+  "context": "External mouse visual cortex. Same 41 connections in 22 specimen prefixes.",
+  "endpoint": "How much of the postsynaptic voltage response returns?",
+  "finding": "At a nominal 250 ms the first returning response reaches 61% of the starting response. Later pulses reach 88% of their own earlier positions and 47% of the starting response.",
+  "limits": "Stable somatic action potentials in selected complete sweeps. No terminal recording, native reversal or Wwox comparison.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "allen-synphys-21-mouse-v1-coarse"
+  ],
+  "show_limits": true
+}

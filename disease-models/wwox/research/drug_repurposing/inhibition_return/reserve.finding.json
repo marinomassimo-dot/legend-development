@@ -1,0 +1,31 @@
+{
+  "id": "inhibition-return-reserve",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "IR9.md",
+  "source_blob": "261626991492899392b81ff4f4cd5b2bf148652c",
+  "line": 7,
+  "topics": [
+    "Chloride",
+    "GABA",
+    "Ganaxolone"
+  ],
+  "related": [
+    "finding:inhibition-return-duration",
+    "finding:inhibition-return-polarity",
+    "finding:inhibition-return-anions",
+    "finding:inhibition-return-precision"
+  ],
+  "context": "Conditional model, 3 ms inhibitory lead, unchanged peak.",
+  "endpoint": "How much additional load removes gain in the same profiles?",
+  "finding": "Among 60 synthetic profiles with initial gain at both positions, 54 lost it earlier at first return. Median imposed increments were 0.14 and 0.66 mM.",
+  "limits": "A simultaneous input or stricter benefit margin eliminates the initial overlap. The ion load is unmeasured.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "return-model-20261230",
+    "allen-synphys-21-mouse-v1-coarse",
+    "pmid-27743930"
+  ],
+  "show_limits": true
+}

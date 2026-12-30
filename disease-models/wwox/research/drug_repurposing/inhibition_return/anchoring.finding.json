@@ -1,0 +1,30 @@
+{
+  "id": "inhibition-return-anchoring",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR7.md",
+  "source_blob": "604451466966bd20c9d986fca391685746687ce6",
+  "line": 34,
+  "topics": [
+    "GABA",
+    "Receptor localization"
+  ],
+  "related": [
+    "finding:inhibition-return-location",
+    "finding:inhibition-return-mosaic"
+  ],
+  "context": "Juvenile Wwox mouse hippocampus and distinct postnatal mosaic model.",
+  "endpoint": "Is Lhfpl4 selectively decreased across genotype contexts?",
+  "finding": "The strict P17 excitatory estimate was 0.769. Later guide-assigned hippocampal cells gave 0.935 and 0.995 against two controls.",
+  "limits": "One P17 pool per genotype. Assignment does not establish complete loss. RNA cannot resolve synaptic retention.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684",
+    "shi-2026-whole-brain-perturb",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243"
+  ],
+  "show_limits": true
+}

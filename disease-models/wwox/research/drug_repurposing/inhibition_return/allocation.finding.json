@@ -1,0 +1,29 @@
+{
+  "id": "inhibition-return-allocation",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "IR13.md",
+  "source_blob": "599d162423e32c8c7f328147b4495cea55a26302",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "SYT1",
+    "SYT2",
+    "Parvalbumin"
+  ],
+  "related": [
+    "finding:inhibition-return-mosaic",
+    "finding:inhibition-return-sensors",
+    "finding:inhibition-return-release"
+  ],
+  "context": "Mouse postnatal mosaic screen. Isocortical PV subclass.",
+  "endpoint": "Do the two sensors show evidence of induced Syt1 substitution?",
+  "finding": "Both transcripts were detected in 88 of 98 matched target profiles. Relative Syt1/Syt2 was 0.860 and 0.918 against the two control assignments.",
+  "limits": "Not a protein-null comparison. Dependent control contrasts, sparse juvenile overlap and possible survivor bias.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

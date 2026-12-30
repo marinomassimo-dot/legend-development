@@ -1,0 +1,949 @@
+{
+  "TASK_ID": "LL4-RETURN-20261229",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "operator",
+  "ACTOR_ID": "SCI_CODEX",
+  "lead": "Lavoisier",
+  "assigned_on": "2026-12-29",
+  "OBJECTIVE": "LEGEND Loop 4. Eight hybrid hours, four mechanisms of recovery of inhibition after intense activity in WWOX. Test alternatives and update Atlas, Map, research registers and both rankings.",
+  "branch": "task/sci-ll4-return",
+  "start": "2026-12-29T23:22:48+00:00",
+  "deadline": "2026-12-30T07:22:48+00:00",
+  "base": "837f600c1b52031d6f82f0bdbf23bc19d119dd3e",
+  "source": "Operator-selected follow-up LL4-274-LA, expanding Q2 at 93f5de138 lag273. Independent local series IR, no overlap in numbering with RP-082.",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
+  "AUTHORISED_QUEUE": {
+    "OBJ_1": {
+      "order": 1,
+      "title": "IR1 Localize the first failed step",
+      "steps": [
+        {
+          "step": "At matched weak input, does loss affect firing or axonal invasion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 1 recruitment"
+        },
+        {
+          "step": "Does terminal release fall per arriving spike, independent of recruitment?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 2 sparse measurements and First return"
+        },
+        {
+          "step": "Does native target chloride recover independently of pH and bicarbonate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 3 native anions"
+        },
+        {
+          "step": "Does a shunt explain weak voltage with preserved inhibition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md 4 membrane conductance"
+        },
+        {
+          "step": "Reconcile functional and delivery comparisons, rank review, Atlas links and next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR1.md Decision and next four"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "title": "IR2 Matched counterexamples",
+      "steps": [
+        {
+          "step": "Check axon and channel signals in mosaic PV cells",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 1 mosaic profiles"
+        },
+        {
+          "step": "Challenge fast-release denominators and measure recovery on identical sweeps",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 2 guide background and pulse audit"
+        },
+        {
+          "step": "Cortical versus hippocampal chloride transport proxy",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 3 target gradients"
+        },
+        {
+          "step": "Challenge A1 and K coupling and alternative sites",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md 4 A1 potassium"
+        },
+        {
+          "step": "Ranking review and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR2.md Pulse audit and next questions"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "title": "IR3 Absolute response",
+      "steps": [
+        {
+          "step": "Control somatic waveform",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md 1 Stable somatic waveform"
+        },
+        {
+          "step": "Compare absolute vs position-matched output and gaps",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md 2 Denominator challenge"
+        },
+        {
+          "step": "Model matched input and target gain",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md The model challenge"
+        },
+        {
+          "step": "Check glutamine and energy supply",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md 4 Glutamine or energy"
+        },
+        {
+          "step": "Review rankings, Atlas and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "title": "IR4 Transfer and timing",
+      "steps": [
+        {
+          "step": "Test the depressed reference on held-out patch-seq mice",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 1"
+        },
+        {
+          "step": "Compare stimulus rates within shared pairs",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 2"
+        },
+        {
+          "step": "Check common-input target divergence",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 3"
+        },
+        {
+          "step": "Test timing, gain and failure distribution within profiles",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR4.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "title": "IR5 Mixed-anion recovery and potassium",
+      "steps": [
+        {
+          "step": "Bound shift from measured short-event chloride and pH changes",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 1"
+        },
+        {
+          "step": "Quantify hidden chloride at apparent recovery",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 2"
+        },
+        {
+          "step": "Compare thermodynamic polarity against primary KCC2 perturbations",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 3"
+        },
+        {
+          "step": "Prioritize a probe under activity and challenge suppression",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR5.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "title": "IR6 Matched-response causal comparison",
+      "steps": [
+        {
+          "step": "Fit three mechanisms to the same voltage change",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR6.md section 1"
+        },
+        {
+          "step": "Compare restoring reversal, conductance or both",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR6.md section 2"
+        },
+        {
+          "step": "Test timing, strength and residual voltage",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR6.md section 3"
+        },
+        {
+          "step": "Find the smallest second readout and its failure mode",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR6.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR6.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "title": "IR7 Postsynaptic localization versus release",
+      "steps": [
+        {
+          "step": "Compare molecule, anchoring and neuronal references",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR7.md section 1"
+        },
+        {
+          "step": "Check P17 nuclei and independent mosaic cells",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR7.md section 2"
+        },
+        {
+          "step": "Test censoring as a rival explanation of event counts",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR7.md section 3"
+        },
+        {
+          "step": "Determine what discriminates targeting, release and ionic change",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR7.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR7.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "title": "IR8 Functional discrimination at native chloride",
+      "steps": [
+        {
+          "step": "Look for WWOX evidence for local reversal vs low conductance",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 1"
+        },
+        {
+          "step": "Verify a direct external dissociation at preserved ion gradients",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 2"
+        },
+        {
+          "step": "Test stronger drive against functional recovery",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 3"
+        },
+        {
+          "step": "Prioritize a comparative pharmacological readout",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR8.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "title": "IR9 Does the kinetic gain tolerate additional ionic load?",
+      "steps": [
+        {
+          "step": "Locate the loss of first and late gain in the same profiles",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 1"
+        },
+        {
+          "step": "Stress the decision under numerical, waveform and gain alternatives",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 2"
+        },
+        {
+          "step": "Check load with finite force, frequency and unmeasured pH",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 3"
+        },
+        {
+          "step": "Challenge timing, compartment and paired gain before selecting the next comparison",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR9.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "title": "IR10 Check the conductance assumption at the observed response scale",
+      "steps": [
+        {
+          "step": "Measure support for voltage contrasts at fixed connection and interval",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR10.md section 1"
+        },
+        {
+          "step": "Fit a shared mechanism across returning positions and challenge it with the original units",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR10.md section 2"
+        },
+        {
+          "step": "Vary waveform estimation and starting reference on the same recordings",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR10.md section 3"
+        },
+        {
+          "step": "Decide what physiological contrast can separate the alternatives",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR10.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR10.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "title": "IR11 Does the gap itself change position-dependent attenuation?",
+      "steps": [
+        {
+          "step": "Measure a matched residual of later versus first responses at two gaps",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 1"
+        },
+        {
+          "step": "Remove the bias of pooling by using cross-sweep products at each connection",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 2"
+        },
+        {
+          "step": "Test transfer to a second pathway with the same postsynaptic class",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 3"
+        },
+        {
+          "step": "Stress the temporal interpretation against event history and select a discriminator",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR11.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "title": "IR12 Rate dependence and a mechanistic counterexample",
+      "steps": [
+        {
+          "step": "Check the same pairs at slower input and fixed nominal gap",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 1"
+        },
+        {
+          "step": "Challenge a large-connection and scale artifact",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 2"
+        },
+        {
+          "step": "Check transfer across recording protocol and fit",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 3"
+        },
+        {
+          "step": "Find a direct functional counterexample to equating late output with recovered first output",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR12.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "title": "IR13 Syt1 and Syt2 in Wwox models",
+      "steps": [
+        {
+          "step": "Check for joint opposite sensor directions in an inhibitory class",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 1"
+        },
+        {
+          "step": "Stress cell detection and maturity biases",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 2"
+        },
+        {
+          "step": "Look for independent agreement across cohorts and regions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 3"
+        },
+        {
+          "step": "Specify the functional decision distinguishing supply from synchronization",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR13.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "title": "IR14 Challenge induction and calibration before choosing the comparison",
+      "steps": [
+        {
+          "step": "Audit the younger shift against litter and guide allocation",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 1"
+        },
+        {
+          "step": "Calibrate the contrast against other perturbations under similar support",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 2"
+        },
+        {
+          "step": "Match the actual amplitude under two different accounts of the same four voltage observations",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 3"
+        },
+        {
+          "step": "Assess what could change the choice of functional comparison and challenge the initial order",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR14.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "title": "IR15 When can duration add to partial ion recovery?",
+      "steps": [
+        {
+          "step": "Quantify unique recovery against both single changes",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 1"
+        },
+        {
+          "step": "Bound residual ion burden including the sign of a conductance change",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 2"
+        },
+        {
+          "step": "Check primary evidence for passive clearance and adaptive KCC2",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 3"
+        },
+        {
+          "step": "Assess comparator evidence and a practical decision rule",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR15.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "title": "IR16 Which readout is robust to timing, compartment and missingness?",
+      "steps": [
+        {
+          "step": "Constrain the somatic timing alternative with public traces",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 1"
+        },
+        {
+          "step": "Test selecting the best delay against a separate noise sample",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 2"
+        },
+        {
+          "step": "Convert candidate ionic load to a charge and volume requirement",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 3"
+        },
+        {
+          "step": "Check all four routes, comparator prerequisites and decision",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR16.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "title": "IR17 Is a variable response evidence of failed release?",
+      "steps": [
+        {
+          "step": "Cross-sweep dispersion at the first return",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 1"
+        },
+        {
+          "step": "Background, selection and leverage challenge",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 2"
+        },
+        {
+          "step": "Contrast later positions and the different prefix set",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 3"
+        },
+        {
+          "step": "Test the alternative of a variable postsynaptic effect and consolidate registers",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md section 4"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR17.md Conclusion and next questions"
+        }
+      ]
+    },
+    "MANDATE_STATE": "COMPLETE"
+  },
+  "CHECKPOINT": {
+    "last_verified_result": "47 findings, 135 declared links. 84 interactive views. First response after the short gap survives the recorded somatic timing and missingness stress in external mouse recordings. Cause unresolved. DL-MECH-390, RP-077 and RP-082.",
+    "first_incomplete_work": "None within this mandate. Subsequent research questions remain inactive.",
+    "independent_update": "17 audits on the frozen 73 entries. 84 in the reconciled edition, 40 ordered and 44 held. Base single-agent scores retained across 232 rows. No publication.",
+    "last_close": "2026-12-30T07:22:50Z"
+  },
+  "handoffs": {
+    "IR-K1": {
+      "role": "Kepler",
+      "question": "Independent terminal output contrast and denominator",
+      "state": "No identified reply after delivery and one recovery. Separate published-data analysis K6 at db72647b4 is used as context only. No attribution of agreement.",
+      "parallel_close": "Separate work ff769205f. Both orders checked against parallel_orders.tsv. Same 84/84 IDs and both positions agree for every row after normalizing hold. Shared edition, no independent efficacy claim."
+    },
+    "IR-G1": {
+      "role": "Galeno",
+      "question": "Exposure and delivery alternatives at recovery",
+      "state": "Received and checked. Galeno 2.0, Explore First 3.5. Native reversal vs direct response before changing exposure priorities. No blinded comparison."
+    },
+    "IR-F1": {
+      "role": "Fresh reader",
+      "question": "Competing direction from neutral four-mechanism brief",
+      "state": "received. Context-free proposal, compare native recruitment and imposed spikes for target veto, add bouton invasion. No new empirical observations."
+    },
+    "IR-F2": {
+      "role": "fresh pharmacological reader",
+      "state": "Proposal received, prior discussion visible to reader. Glutamine vs creatine and direct postsynaptic rivals. No blind claim.",
+      "question": "Test workarounds to simultaneous mitochondrial import and phosphagen transfer limits with glucose intact. No prior rankings."
+    },
+    "IR-F3": {
+      "role": "fresh perspective",
+      "question": "What to prioritize after a gap-dependent waveform distinction and divergent support at two synaptic time windows?",
+      "state": "Received. Reader disclosed prior context. Conditional transmitter check after documented conductance deficit and stable native reversal. Consider background conductance, prefer measuring useful control. No independence claim."
+    },
+    "IR-F4": {
+      "role": "fresh perspective",
+      "question": "Is a timing or anion shift worth the next test after grounding in short events? Independent route and rival.",
+      "state": "Proposal received. Context visible. Distinguish reversal vs strength conditional on the same voltage reduction and stronger cue. Implement in IR6. No blind claim."
+    },
+    "IR-F5": {
+      "role": "fresh perspective",
+      "question": "Where to invest the remaining time given small event loss, threshold ambiguity and large alternative target effects?",
+      "state": "Reply received. Reader reported earlier discussion visible. Audit whether Wwox recordings can identify native reversal and conductance separately by pulse position. Retain chloride recovery only when it limits actual inhibition. No blind claim."
+    },
+    "IR-F6": {
+      "role": "fresh perspective",
+      "question": "After a duration and ionic trade-off, which comparator or simpler account is most informative? Consider compartment exposure.",
+      "state": "Reply received from an independent method delegate, not the persistent Galeno. Galeno 2.0 at dae12461 and Explore First 3.5. Prior prompts visible. Test kinetic gain with verified free exposure vs vehicle and preserved timed signal. Only compare a second mechanism if reversal changes with loss of benefit. No new exposure data."
+    },
+    "IR-F7": {
+      "role": "fresh perspective",
+      "question": "Alternative mapping from voltage responses and economical decision check",
+      "state": "Returned. Context exposure declared. A transient loss of driving force can coexist with shunt, but renewed activity may oppose recovery. Test slopes and intercepts corrected for residual current at each position. No formal blind claim."
+    },
+    "IR-F8": {
+      "role": "fresh perspective",
+      "question": "Most economical test of physiological control after matched input",
+      "state": "Returned with prior exposure. A shift in the timing window can mimic weaker output. Compare the same input with and without a verified impulse and distinguish naturally recruited from imposed spikes."
+    }
+  },
+  "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
+  "WAVE_1_RESULT": {
+    "outcome": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
+    "artifacts": [
+      "inhibition_return/IR1.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Four starting strands followed the latest inhibition handoff",
+        "default_taken": "Separate somatic recruitment from actual bouton arrival",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A somatic-only endpoint would overstate recruitment recovery."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_2_RESULT": {
+    "outcome": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held.",
+    "artifacts": [
+      "inhibition_return/IR2.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Two P17 pools and one later mosaic perturbation",
+        "default_taken": "Use conditional guide strata and test alternative reference genes",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A single bulk RNA ratio would have placed more weight on release."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_3_RESULT": {
+    "outcome": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
+    "artifacts": [
+      "inhibition_return/IR3.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Two estimators can use different sweeps",
+        "default_taken": "Retain common complete sweeps, signed responses and specimen-prefix means",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A whole-train average would obscure the first event."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_4_RESULT": {
+    "outcome": "IR4. The depressed reference transfers in group means. A rate advantage shrinks after conditioning on start. Common-spike divergence fails a relative check. At fixed reversal timing can switch veto, with loss of strong responses. Hold rankings.",
+    "artifacts": [
+      "inhibition_return/IR4.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "One cohort and timing may not transfer",
+        "default_taken": "Keep the patch-seq cohort and connection denominators separate",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "Pooling would mask selection and the 50 vs 100 Hz starting difference."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_5_RESULT": {
+    "outcome": "IR5. Short event shift insufficient from a negative starting point in the grid. Suppressed activity can recover baseline chloride without restoring kinetics. OV350 is a conditional probe, no Wwox benefit established. Both orders held.",
+    "artifacts": [
+      "inhibition_return/IR5.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Native anion data are missing for Wwox",
+        "default_taken": "Calculate mixed-ion bounds with explicit external anchors",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "A chloride-only calculation could miss pH or extracellular potassium."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_6_RESULT": {
+    "outcome": "IR6. Same diminished potential under three mechanisms. At observed amplitudes only 14/22 separate the two pure alternatives under illustrative 0.05 mV error, none separate the chosen mixture from reversal. Fixed drive vs recalibration changes losses 269 to 60. Numerical sensitivity check continues before release. Orders held.",
+    "artifacts": [
+      "inhibition_return/IR6.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A smaller voltage has multiple explanations",
+        "default_taken": "Fit three alternatives, include observed response scale and absolute workload",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "The large simulation signal alone would exaggerate experimental resolution."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_7_RESULT": {
+    "outcome": "IR7. Independent localization counterexamples. Lhfpl4 threshold failed across Wwox contexts. Event censoring conclusion depends on a one-pixel difference. Add a local comparison, retain both orders.",
+    "artifacts": [
+      "inhibition_return/IR7.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Global and synaptic GABA responses can diverge",
+        "default_taken": "Add receptor anchoring and a detection-sensitivity model",
+        "why_safe": "Explicit sensitivity test without ranking promotion.",
+        "what_would_have_differed": "An event count could otherwise be mistaken for a release measurement."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_8_RESULT": {
+    "outcome": "IR8. Among 138 synthetic profiles, prolongation met the deficit-and-recovery test once on first return and 61 times on fourth at unchanged reversal, falling to 0 and 1 under illustrative load. Single comparator before combination, sensitivities underway. Orders held.",
+    "artifacts": [
+      "inhibition_return/IR8.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No measured anion load with modulation",
+        "default_taken": "Bracket zero and proportionate loading",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Static reversal could overstate gain."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_9_RESULT": {
+    "outcome": "IR9. In 54 of 60 synthetic profiles gaining at both positions, the first-probe benefit disappears sooner. No paired overlap at simultaneous onset. Revisit assumptions mapping voltage to conductance. Retain scores.",
+    "artifacts": [
+      "inhibition_return/IR9.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The earlier gain depends on timing",
+        "default_taken": "Compute loss at common support and on alternative fits",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Changing eligibility could masquerade as paired improvement."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_10_RESULT": {
+    "outcome": "IR10. No adequate within-connection voltage leverage. +0.070 mV residual across held-out prefixes at 250 ms, +0.072 mV at 4 s. Failed omission robustness in other prefixes. Keep four functional comparisons distinct.",
+    "artifacts": [
+      "inhibition_return/IR10.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "One voltage deflection has multiple causes",
+        "default_taken": "Hold whole specimen groups out",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "A common penalty would be assumed rather than tested."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_11_RESULT": {
+    "outcome": "IR11. Relative late sparing precedes the gap. A cross-sweep control removes support for a special short-gap penalty on this scale. Retain the absolute amplitudes and both ranking views.",
+    "artifacts": [
+      "inhibition_return/IR11.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Later retention may predate the pause",
+        "default_taken": "Compare early train without extra gap",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "A train effect could be credited to recovery."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_12_RESULT": {
+    "outcome": "IR12. A late ratio increased despite 48% lower absolute late current in an external perturbation. Kinetic sensor substitution offers an alternative to an input-supply explanation. Rate comparison failed scale sensitivity. No score change.",
+    "artifacts": [
+      "inhibition_return/IR12.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A rate dependence may reflect scale",
+        "default_taken": "Test paired schedules, rescale and omit two prefixes",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Normalization could be mistaken for greater absolute output."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_13_RESULT": {
+    "outcome": "IR13. A higher bulk sensor ratio can coexist with both falling. In matched mosaic cortical profiles no support for general induced Syt1 substitution. Conditional day-37 signal to audit. No rank change.",
+    "artifacts": [
+      "inhibition_return/IR13.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Sensor compensation is uncertain",
+        "default_taken": "Require opposite component changes within the same class",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Higher ratios can reflect declines in both sensors."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_14_RESULT": {
+    "outcome": "IR14. Reweighting the younger contrast by litter changed the number of comparable targets as low from 15 to 259 of 946. Same voltage calibration changes kinetic leverage. Keep rankings and probe partial restoration.",
+    "artifacts": [
+      "inhibition_return/IR14.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Unequal contributions and voltage used twice.",
+        "default_taken": "Equalize litter and calibrate conductance to each voltage before changing the ionic state.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "The apparent sensor shift and the estimate of benefit would be stronger under the earlier calculation."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_15_RESULT": {
+    "outcome": "IR15. Partial correction plus kinetics gives strictly incremental recovery in three of eleven conditional deficits at zero load, none with half load. Alternate fit removes dual deficit denominator. Negative voltage can reverse the loading argument. Hold ranks.",
+    "artifacts": [
+      "inhibition_return/IR15.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Extra anion flux can change sign.",
+        "default_taken": "Vary residual load independently of the extent of reversal correction.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Assuming invariant extra load would eliminate a conditional gain by construction."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_16_RESULT": {
+    "outcome": "IR16. Short-gap deficit survives the somatic timing and missingness stress. Small onset shifts usually do little but a half millisecond can affect a useful response first. Separate weak and strong transfer. No ranking changes.",
+    "artifacts": [
+      "inhibition_return/IR16.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A stable peak does not fix somatic timing.",
+        "default_taken": "Repeat within 0.05 and 0.10 ms then test the selection of timing against a second sample.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "The preferred lag from the same draws would overstate performance."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_17_RESULT": {
+    "outcome": "IR17. A variance-based inference about release failed robustness across background, fit and specimen checks. Shared timing and covariance cannot identify the failed stage. No additional score or rank changes. See exact edition comparison in reconciled.tsv.",
+    "artifacts": [
+      "inhibition_return/IR17.md"
+    ],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A loss of release and an intermittent target failure can share a voltage distribution.",
+        "default_taken": "Compare distinct-sweep moments, two targets and missing trials, then keep the contact-level question open.",
+        "why_safe": "Conditional sensitivity test. No evidence or exposure upgrade.",
+        "what_would_have_differed": "Assuming a fixed postsynaptic response would have promoted the release hypothesis."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "closed_utc": "2026-12-30T07:22:51+00:00",
+  "review": "See session_evaluations/2026-12-30_inhibition_return.md. Reader context limits blinding. Galeno replied. Kepler K6 used separately without inferring an answer. One timed window, no continuing activity."
+}

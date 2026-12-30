@@ -1,0 +1,30 @@
+{
+  "id": "inhibition-return-direction",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "IR15.md",
+  "source_blob": "96844f54898e6765bf8ef7a615eb290fce465e0f",
+  "line": 27,
+  "topics": [
+    "Chloride",
+    "Bicarbonate",
+    "GABA",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:inhibition-return-clearance",
+    "finding:inhibition-return-potassium",
+    "finding:inhibition-return-anions",
+    "finding:inhibition-return-balance"
+  ],
+  "context": "Illustrative intracellular chloride of 10.2 mM, extracellular 130 mM.",
+  "endpoint": "Can a depolarizing response accompany passive chloride exit?",
+  "finding": "At −74 mV chloride leaves while the mixed current is depolarizing. At −65 mV it enters while the response is still depolarizing. Transport direction also depends on potassium.",
+  "limits": "Local concentrations, conductance, voltage history and active transport remain unknown in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "return-model-20261230"
+  ],
+  "show_limits": true
+}
