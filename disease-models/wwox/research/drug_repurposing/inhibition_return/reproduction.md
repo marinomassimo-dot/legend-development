@@ -45,3 +45,7 @@ python3 -B check_records.py "$ATLAS"
 ```
 
 All 17 first-profile numerical outputs agreed byte for byte with the corresponding starts of the original series after recompilation. That check covers one profile per series. The other profiles enter the aggregate replay from cached output.
+
+### Verification scope in this run
+
+The first cached comparison reproduced 86 whole TSVs exactly and 136/196 rows of the rate table. It flagged three missing outputs from the replay harness. The small-database audit had written beside its source when run as a separate module, while the sample table had originally been emitted only during extraction. The corrected replay sends all three to the temporary output directory and checks sample eligibility against the small-release connection table. A targeted rerun verified those three plus the three order tables and the rate subset. Together these checks cover 89 entire derived tables and the stated rate subset, with zero byte mismatches on the checked outputs. No second complete end-to-end rerun is claimed. The 91st TSV records decisions as inputs.

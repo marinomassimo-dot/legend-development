@@ -12,7 +12,25 @@ from pathlib import Path
 import synphys
 synphys.P=Path(sys.argv[1])
 sys.argv=sys.argv[2:]
-runpy.run_path(sys.argv[0],run_name='__main__')
+if Path(sys.argv[0]).name=='synphys.py':
+    import hashlib
+    db=Path(sys.argv[1])
+    with db.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==synphys.SMALL
+    c=synphys.connect(db)
+    synphys.audit(c)
+    original=synphys.QUERY
+    coverage=[]
+    overlap=set()
+    for group in ('coarse','patch'):
+        if group=='patch':
+            synphys.QUERY=original.replace('mouse V1 coarse matrix','patch-seq').replace('Standard K-Gluc','PatchSeq')
+        rows=[(prefix,ok) for kind,prefix,ok,r in synphys.folds(c) if kind=='PV-ex']
+        if group=='coarse':overlap={prefix for prefix,ok in rows}
+        common=sum(group=='patch' and prefix in overlap for prefix,ok in rows)
+        keep=[prefix for prefix,ok in rows if ok and (group=='coarse' or prefix not in overlap)]
+        coverage.append([group,len(rows),sum(ok for prefix,ok in rows),common,len(keep),len(set(keep))])
+    synphys.write('transfer_sample','family pairs qc shared_pairs eligible prefixes',coverage)
+else:runpy.run_path(sys.argv[0],run_name='__main__')
 """
 
 def main():
