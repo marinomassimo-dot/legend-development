@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Initial view: recruitment and substrate can dominate RNA leads. Explore First 3.5 considers an adverse direction for increasing retrieval or uptake and a mixed phenotype.",
+  "CURRENT_STATE": "First judgment: disease context and maturation may explain ATP6V0B. Explore First 3.5 considers acquired injury and actual loss separately. Exact reads planned only after all six pass.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -47,9 +47,9 @@
       "detail": "Independent pharmacology reader. Same workbook limitation, CNS free exposure unresolved, candidate remains a probe. See v1.md."
     },
     "V5-I": {
-      "utc": "2026-12-30T10:44:57+00:00",
-      "status": "prepared",
-      "detail": "Independent fresh public source check. One active background reader with empty context, no current decision provided. Search functional compensation at preserved inhibitory work."
+      "utc": "2026-12-30T10:51:29+00:00",
+      "status": "returned",
+      "detail": "Independent reader Explore First 3.5 and Galeno v2.0. Same BMS, glutamine comparisons and caution, no independent replication. Identified identical WT traces, separately verify and bound. SINAPSI matched cutoff."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -179,18 +179,48 @@
       "steps": [
         {
           "step": "Is there a joint regulator of filling and cycling?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
         },
         {
           "step": "When can substrate rescue backfire?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
         },
         {
           "step": "Can reduced bulk uptake preserve release?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
         },
         {
           "step": "What positive comparator preserves useful inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "P47T and acquired injury comparison.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Check H9 and splice measurement feasibility without interpreting incomplete data.",
+          "status": "TODO"
+        },
+        {
+          "step": "Can uptake machinery support a substrate comparison?",
+          "status": "TODO"
+        },
+        {
+          "step": "Check exposures and alternatives for useful inhibitory work.",
           "status": "TODO"
         },
         {
@@ -236,6 +266,14 @@
     "decision": "Atp6v0b deserves an exact splice check. Broad cell-autonomous pump loss fails the direction test. Dnm2 selection sensitive.",
     "gap": "No vesicular protein, active pump, functional release or flux.",
     "next": "Probe compartment, substrate counterexample and compounds at preserved demand.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T10:53:45+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v5.md",
+    "decision": "Filling could restrict recycling secondarily. Glutamine affects return, not sustained response in gliosis. Nonselective substrate may also restore recurrent excitation.",
+    "gap": "No active comparator with established preserved work and target exposure.",
+    "next": "Evaluate independent contexts, human splice pipeline, substrate transport and practical bridges.",
     "release": "Local only"
   }
 }
