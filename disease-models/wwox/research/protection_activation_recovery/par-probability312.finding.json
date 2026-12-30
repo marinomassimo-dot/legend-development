@@ -1,0 +1,30 @@
+{
+  "id": "par-probability312",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "parallel312.md",
+  "line": 42,
+  "topics": [
+    "Glutamine",
+    "Inhibition",
+    "GABA",
+    "GAD65"
+  ],
+  "related": [
+    "finding:par-precursor311",
+    "finding:par-reserve305"
+  ],
+  "context": "WWOX · cycle 312 · public research",
+  "endpoint": "Release challenge",
+  "finding": "In a System A blockade model, greater post-burst occurrence coexisted with less potency per successful event.",
+  "limits": "Limited sampling, separate uncaging experiments, no direct GAD65 requirement or WWOX rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.35",
+  "evidence_sets": [
+    "pmid-16914680"
+  ],
+  "show_limits": true,
+  "source_blob": "d680c7921093d78e00113cf6b037858de7fb2b09",
+  "portfolio": "RP-082",
+  "pmid": "16914680"
+}

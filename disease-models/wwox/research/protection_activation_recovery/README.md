@@ -487,3 +487,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 310 · More interneuron spikes can buy little additional control](recruit310.md) · Use a phasic comparison and verify tonic effects. Retain the direct recruitment branch with a downstream check. No change of position.
 
 [Cycle 311 · Check the spike clock before choosing a recruitment intervention](precision311.md) · Retain the release alternative and test the pump and receptor functions independently. No exposure or position change.
+
+[Cycle 312 · Shared pump support and selective synaptic loss](parallel312.md) · Keep terminal supply in contention. Separate release potency and target competence from frequency.

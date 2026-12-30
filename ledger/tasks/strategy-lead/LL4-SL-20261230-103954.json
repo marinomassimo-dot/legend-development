@@ -242,18 +242,51 @@
       "steps": [
         {
           "step": "Does lower Nptn/Bsg survive direct within-animal comparisons, other perturbation labels and mouse model transfer, and where does the pattern fail?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel312.md"
         },
         {
           "step": "Can basigin or Np55 maintain PMCA or monocarboxylate transport while leaving Np65-dependent inhibitory transmission vulnerable?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel312.md"
         },
         {
           "step": "What separates reduced release per fusion from a receptor deficit when native chloride, imposed chloride and a direct target response disagree?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel312.md"
         },
         {
           "step": "Which energetic or inhibitory pair should be retained, weakened or ruled out if calcium clearance and GABA-A availability recover independently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel312.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.35.json"
+        }
+      ],
+      "finished": "2026-12-30T11:45:00Z"
+    },
+    "OBJ_313": {
+      "order": 313,
+      "started": "2026-12-30T11:45:09Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/parallel312.md",
+      "steps": [
+        {
+          "step": "Can the P47T cerebellar ratio be explained by changes in vascular, glial or synaptic composition rather than compensation in a neuron?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which Nptn and Bsg coding paths and protein domains account for the difference between all-transcript and coding-only estimates?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is there a measured neuronal separation between release probability, vesicle content and receptor availability, with a way to challenge the GAD65 interpretation?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which comparison has the strongest evidence of target exposure and preserved output if presynaptic supply is limiting while direct responses are intact?",
           "status": "TODO"
         },
         {
@@ -326,7 +359,7 @@
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "Does lower Nptn/Bsg survive direct within-animal comparisons, other perturbation labels and mouse model transfer, and where does the pattern fail? ",
+  "NEXT_ACTION": "Can the P47T cerebellar ratio be explained by changes in vascular, glial or synaptic composition rather than compensation in a neuron? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
@@ -337,8 +370,8 @@
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T11:35:58Z",
-  "LAST_VERIFIED_BASE": "26af327fb285d1cd0ac5269f1684c87f72261121",
+  "UPDATED_UTC": "2026-12-30T11:45:09Z",
+  "LAST_VERIFIED_BASE": "6ef53909580519ff746ba6bcb0c110b92d52a7e7",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -363,7 +396,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/precision311.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/parallel312.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -491,6 +524,28 @@
       "par-input311",
       "par-precursor311",
       "par-gate311"
+    ]
+  },
+  "WAVE_312_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel312.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/parallel312.md#next-four",
+    "review": "2026-12-30.35",
+    "decision": "Keep terminal supply in contention. Separate release potency and target competence from frequency. No change to coexposure or position for the three comparisons.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T11:45:00Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "creatine-pyruvate",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-paired312",
+      "par-transfer312",
+      "par-mct312",
+      "par-hearing312",
+      "par-probability312",
+      "par-potency312",
+      "par-comparison312"
     ]
   }
 }

@@ -25,3 +25,7 @@ Use a phasic comparison and verify tonic effects. Retain the direct recruitment 
 ### [Cycle 311 · Check the spike clock before choosing a recruitment intervention](../protection_activation_recovery/precision311.md)
 
 Retain the release alternative and test the pump and receptor functions independently. No exposure or position change. Gene-level ratios, heterogeneous models and incomplete functional coverage. No identified causal effect in WWOX.
+
+### [Cycle 312 · Shared pump support and selective synaptic loss](../protection_activation_recovery/parallel312.md)
+
+Keep terminal supply in contention. Separate release potency and target competence from frequency. One screen, bulk RNA, distant organs and a transport blockade. No WWOX neuronal flux.

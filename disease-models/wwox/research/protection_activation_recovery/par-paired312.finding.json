@@ -1,0 +1,29 @@
+{
+  "id": "par-paired312",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "parallel312.md",
+  "line": 7,
+  "topics": [
+    "NPTN",
+    "BSG",
+    "Pvalb",
+    "Cell identity"
+  ],
+  "related": [
+    "finding:par-bsg311",
+    "finding:par-partners311"
+  ],
+  "context": "WWOX · cycle 312 · public research",
+  "endpoint": "Shared animals",
+  "finding": "Shared Pvalb versus intratelencephalic Nptn/Bsg fold ratios of 0.832 and 0.854 contrast with estimates above one against corticothalamic cells.",
+  "limits": "Different sets of animals support each comparison. One mosaic study and gene-level RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.35",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "d680c7921093d78e00113cf6b037858de7fb2b09",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "par-comparison312",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "parallel312.md",
+  "line": 48,
+  "topics": [
+    "Glutamine",
+    "Pyruvate",
+    "AUT00206",
+    "OV350"
+  ],
+  "related": [
+    "finding:par-potency312",
+    "finding:par-mct312",
+    "finding:par-paired312"
+  ],
+  "context": "WWOX · cycle 312 · public research",
+  "endpoint": "Decision",
+  "finding": "A functional precursor or terminal supply limit could persist after recovery of firing and native chloride.",
+  "limits": "Drop this explanation if verified transmitter delivery is adequate while direct target responses remain impaired.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.35",
+  "evidence_sets": [
+    "pmid-16914680",
+    "pmid-24260123"
+  ],
+  "show_limits": true,
+  "source_blob": "d680c7921093d78e00113cf6b037858de7fb2b09",
+  "portfolio": "RP-082",
+  "pmid": "16914680"
+}

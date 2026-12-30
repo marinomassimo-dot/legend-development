@@ -1902,3 +1902,9 @@ Use a phasic comparison and verify tonic effects. Retain the direct recruitment 
 [Cycle 311 · Check the spike clock before choosing a recruitment intervention](../protection_activation_recovery/precision311.md) · [Paired review](2026-12-30.34.json)
 
 Retain the release alternative and test the pump and receptor functions independently. No exposure or position change.
+
+### Cycle 312 · 2026-12-30 11:45:00 UTC
+
+[Cycle 312 · Shared pump support and selective synaptic loss](../protection_activation_recovery/parallel312.md) · [Paired review](2026-12-30.35.json)
+
+Keep terminal supply in contention. Separate release potency and target competence from frequency.

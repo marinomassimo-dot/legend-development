@@ -7737,3 +7737,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Gene-level ratios, heterogeneous models and incomplete functional coverage. No identified causal effect in WWOX.
 - [Cycle 311 · Check the spike clock before choosing a recruitment intervention](protection_activation_recovery/precision311.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-398 — Can a synapse lose transmitter potency despite apparent recruitment and maintained direct responsiveness?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 312 · RP-082.
+- **Causal statement:** Delivery per release may fall during activity despite greater event occurrence.
+- **Falsifying experiment / counter:** Adequate transmitter at verified arrivals with diminished direct target response would redirect the search to the target.
+- **Transfer limit to WWOX:** One screen, bulk RNA, distant organs and a transport blockade. No WWOX neuronal flux.
+- [Cycle 312 · Shared pump support and selective synaptic loss](protection_activation_recovery/parallel312.md) · RP-082
+- **Not medical advice.**
