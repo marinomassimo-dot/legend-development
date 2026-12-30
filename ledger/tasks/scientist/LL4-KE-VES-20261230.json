@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/vesicle_recovery_20261230/",
-  "CURRENT_STATE": "Initial judgment: acidification and substrate supply can be separated from each other. Explore First 3.5 considers increased resting acidification as a sign of unused gradient.",
+  "CURRENT_STATE": "Initial view: broad neuronal maturation may explain reciprocal transcript changes. Explore First 3.5 asks what would persist among same-stage inhibitory profiles with conserved material.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -114,18 +114,48 @@
       "steps": [
         {
           "step": "Which optical measurements distinguish retrieval from acidification?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
         },
         {
           "step": "What does VGAT actually require?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
         },
         {
           "step": "Does enhanced lysosomal acidification transfer?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
         },
         {
           "step": "Does greater cytosolic GABA restore phasic release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does Dnm2 survive selection?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Assess V0:V1 in WWOX models.",
+          "status": "TODO"
+        },
+        {
+          "step": "Challenge with healthy age and composition patterns.",
+          "status": "TODO"
+        },
+        {
+          "step": "Does assembly distinguish release from filling?",
           "status": "TODO"
         },
         {
@@ -150,6 +180,14 @@
     "decision": "Retain the simpler workload rival. Bulk uptake under NS11021 concerns another uptake mode. Sh3gl2 discovery sensitive to selection.",
     "gap": "No verified absolute inhibitory recovery.",
     "next": "Acidification, VGAT requirements and substrate versus phasic function.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T10:37:24+00:00",
+    "evidence": "disease-models/wwox/research/vesicle_recovery_20261230/v3.md",
+    "decision": "Uncoating is a bridge candidate. Acidification can improve during VGAT failure. EN6 lacks vesicle evidence. Glutamine distinguishes supply from entry.",
+    "gap": "No verified direct transporter agonist, decisive terminal measurement missing.",
+    "next": "Test Dnm2 and V0 versus V1 in context and by differentiation.",
     "release": "Local only"
   }
 }
