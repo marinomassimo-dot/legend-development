@@ -7437,3 +7437,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No targeting of a WOREE terminal or verified intervention.
 - [Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](protection_activation_recovery/mobility287.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-372 — Can a brief loss of local mitochondrial support create an actionable gap despite adequate average ATP?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 288 · RP-082.
+- **Causal statement:** Local phosphocreatine might bridge departures before useful mitochondrial replacement. Stable absence need not be energetically limiting.
+- **Falsifying experiment / counter:** Follow departures and stable absence in the same axon with matched work, ATP, phosphocreatine, pH and release precision. Require an increment over each constituent.
+- **Transfer limit to WWOX:** Opposite tissue RNA directions, peripheral efficacy, unverified central engagement. Awake class comparison underpowered.
+- [Cycle 288 · Test whether a moving mitochondrion leaves an uncovered interval](protection_activation_recovery/specimen288.md) · RP-082
+- **Not medical advice.**

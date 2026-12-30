@@ -57,3 +57,7 @@ An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a 
 ### [Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](../protection_activation_recovery/mobility287.md)
 
 Presynaptic immobilization and renewal can help in different settings. Pvalb transcripts diverge. One fitted latency cannot measure release jitter. No targeting of a WOREE terminal or verified intervention.
+
+### [Cycle 288 · Test whether a moving mitochondrion leaves an uncovered interval](../protection_activation_recovery/specimen288.md)
+
+Compare CPR1-B and trans-MiM111 separately with creatine at equal research position 24. A recent departure may differ from stable absence. Hold 8015-P2 plus creatine. Opposite tissue RNA directions, peripheral efficacy, unverified central engagement. Awake class comparison underpowered.

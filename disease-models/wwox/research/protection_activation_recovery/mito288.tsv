@@ -1,0 +1,3 @@
+drug	MW	EC50	low	high	plasma_auc	plasma_free_auc	plasma_rounded	brain_auc	brain_free_auc	brain_rounded	total_ratio	free_ratio	free_from_rounded	estimated_brain_free_peak	brain_half_h
+trans-MiM111	289.4	3.3	2.0	5.3	30612	1121	1010.196	7392	717	717.024	0.2414739	0.6396075	0.709787	970	0.999
+CPR1-B	301.4	11.2	5.8	21.0	59567	2697	2680.515	23465	1347	1337.505	0.3939262	0.4994438	0.4989731	774	1.77

@@ -1,0 +1,29 @@
+{
+  "id": "par-mix288",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 33,
+  "topics": [
+    "CPR1",
+    "Mitofusin",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-peak288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Identity matters",
+  "finding": "CPR1 efficacy and 8015 brain exposure cannot be attributed to individual isomers without specific evidence.",
+  "limits": "Mixtures, models and regimens differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-36416308",
+    "pmid-39284622"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "36416308"
+}

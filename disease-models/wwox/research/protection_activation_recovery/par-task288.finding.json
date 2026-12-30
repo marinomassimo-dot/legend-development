@@ -1,0 +1,28 @@
+{
+  "id": "par-task288",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "specimen288.md",
+  "line": 65,
+  "topics": [
+    "Recruitment",
+    "Timing",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-sign288",
+    "finding:par-lag287"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Direct challenge",
+  "finding": "The two supported optical contrasts differ by baseline handling. Sensory and light trains are separated by over two hours.",
+  "limits": "No concurrent movement trace for light trains. No WWOX effect measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082"
+}

@@ -433,3 +433,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 286 · An open promoter and a narrow window for an energy signal](coupling286.md) · An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment.
 
 [Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](mobility287.md) · Presynaptic immobilization and renewal can help in different settings. Pvalb transcripts diverge. One fitted latency cannot measure release jitter.
+
+[Cycle 288 · Test whether a moving mitochondrion leaves an uncovered interval](specimen288.md) · Compare CPR1-B and trans-MiM111 separately with creatine at equal research position 24. A recent departure may differ from stable absence. Hold 8015-P2 plus creatine.

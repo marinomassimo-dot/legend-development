@@ -1,0 +1,32 @@
+{
+  "id": "par-invest288",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 35,
+  "topics": [
+    "Creatine",
+    "Mitochondria",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-risk288",
+    "finding:par-tissue288",
+    "finding:par-peak288",
+    "finding:par-receptor288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Research order",
+  "finding": "Test whether phosphocreatine bridges a supply gap without increasing variability or reducing recruitment.",
+  "limits": "No validated benefit in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-23891000",
+    "pmid-36507849"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "23891000"
+}

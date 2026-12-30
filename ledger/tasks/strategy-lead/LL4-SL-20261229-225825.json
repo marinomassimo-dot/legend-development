@@ -498,6 +498,39 @@
         }
       ],
       "finished": "2026-12-30T01:42:26Z"
+    },
+    "OBJ_288": {
+      "order": 288,
+      "started": "2026-12-30T01:44:14Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/mobility287.md",
+      "steps": [
+        {
+          "step": "Does the Snph versus Myo6 separation in Pvalb cells, and the apparent Trak1 signal in Sst cells, survive guide quality, permutation comparators and plausible cell-state shifts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/specimen288.md"
+        },
+        {
+          "step": "Can TRAK1 distinguish defects in delivery of mitochondria from altered inhibitory receptor availability?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/specimen288.md"
+        },
+        {
+          "step": "Can repeated responses of identified inhibitory cells be separated from movement and starting activity in awake mouse recordings?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/specimen288.md"
+        },
+        {
+          "step": "Which interventions might preserve mitochondrial quality without reducing useful firing, and which drug comparisons would disambiguate these mechanisms?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/specimen288.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.11.json"
+        }
+      ],
+      "finished": "2026-12-30T02:43:21Z"
     }
   },
   "HANDOFFS": [
@@ -670,13 +703,43 @@
       "utc": "2026-12-30T01:21:29Z",
       "evidence": "Independent ph03. Exchange timing at fixed conductance and magnitude at fixed timing. Preserve first response, measure native chloride and recovery. Replay cannot recreate ion flux. No immediate compound preference.",
       "last_update": "2026-12-30T01:22:16Z"
+    },
+    {
+      "id": "LL4-288-GA",
+      "reader": "Galeno",
+      "brief": "Check CNS transfer and evidence against the candidate mitofusin activation plus creatine comparison.",
+      "method": "Galeno v2.0. Standing delivery expertise, public sources, no rankings disclosed.",
+      "state": "answered",
+      "utc": "2026-12-30T01:45:31Z",
+      "evidence": "Galeno v2.0. Compare 5B for duration with trans-MiM111 for short exposure, both tier D. Distinguish the 8015 mixture from P2. Greater motility may undermine resident supply.",
+      "last_update": "2026-12-30T01:50:35Z"
+    },
+    {
+      "id": "LL4-288-BR",
+      "reader": "Blind Reviewer",
+      "brief": "Which if any paired mobility intervention warrants a mechanistic comparison for temporal reliability?",
+      "method": "Attempt a peer with masked labels and withheld verdict, prior stored privately.",
+      "state": "unresolved",
+      "utc": "2026-12-30T01:53:05Z",
+      "evidence": "Persistent peer history unavailable from read_thread. Nothing sent. No sign-off.",
+      "last_update": "2026-12-30T01:53:58Z"
+    },
+    {
+      "id": "LL4-288-FB",
+      "reader": "Independent packet reader fb288",
+      "brief": "Does any candidate justify a mobility-buffer comparison for temporal reliability?",
+      "method": "Fresh read-only context. Identities, rankings and prior judgment withheld.",
+      "state": "answered",
+      "utc": "2026-12-30T01:53:58Z",
+      "evidence": "Packet reader fb288 reported no recognition. Provisionally A over B by nominal potency-normalized AUC, if peripheral potency transfers. Prefer neither if movement worsens terminal occupancy or gives no incremental functional benefit. Retain the dissent as a within-pair prioritization criterion.",
+      "last_update": "2026-12-30T01:54:54Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "Does the Snph versus Myo6 separation in Pvalb cells, and the apparent Trak1 signal in Sst cells, survive guide quality, permutation comparators and plausible cell-state shifts? ",
+  "NEXT_ACTION": "Does the contrast of opposite flash polarities survive an independent protocol, stringent tagging and inclusion of the surrounding visual population? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T01:42:26Z",
-  "LAST_VERIFIED_BASE": "c06fd877c5c64609ebe7ebe721452ee7d68fd48c",
+  "UPDATED_UTC": "2026-12-30T02:43:21Z",
+  "LAST_VERIFIED_BASE": "f8460d910b68da2e04312f1171004d3412261cd9",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -702,7 +765,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/mobility287.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/specimen288.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -1009,6 +1072,38 @@
       "par-fixed287",
       "par-lag287",
       "par-test287"
+    ]
+  },
+  "WAVE_288_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/specimen288.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/specimen288.md#next-four",
+    "review": "2026-12-30.11",
+    "decision": "Compare CPR1-B and trans-MiM111 separately with creatine at equal research position 24. A recent departure may differ from stable absence. Hold 8015-P2 plus creatine. Both comparisons enter tier D at 17. Peak versus duration remains unresolved. The mixture cannot establish 8015-P2 brain delivery.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T02:43:21Z",
+    "reviewed_pairs": [
+      "cpr1b-creatine",
+      "mim111-creatine",
+      "8015p2-creatine"
+    ],
+    "graph": [
+      "par-guide288",
+      "par-sst288",
+      "par-receptor288",
+      "par-risk288",
+      "par-nerve288",
+      "par-exposure288",
+      "par-peak288",
+      "par-mix288",
+      "par-tissue288",
+      "par-invest288",
+      "par-near288",
+      "par-ratio288",
+      "par-depart288",
+      "par-spec288",
+      "par-one288",
+      "par-sign288",
+      "par-task288"
     ]
   }
 }
