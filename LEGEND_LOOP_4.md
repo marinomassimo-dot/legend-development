@@ -44,7 +44,13 @@ cat "$(git rev-parse --path-format=absolute --git-common-dir)/../files/handoffs/
 
 **Verify use.** At the next applicable round close, add a pointer to the actual question, analysis or decision and explain any divergence from the plan. At each daily review the Orchestrator reconciles expected participants against dated answers and those pointers, including open items from earlier editions. Distinguish missing, legitimately deferred, answered, and verified in a round. Report gaps and preserve pending follow-up in the local handoff. Never count dispatch, a read receipt or a proposed change as completed application.
 
-For ongoing runs, check for a new edition at the first natural break. Protect the original deadline, scope and independent judgment. Blind, source-first and fresh independent readers defer exposure until their independent answer is recorded and disclosure is allowed. No report authorizes a restart, assigns work or changes rankings.
+**After the replies.** When combining replies changes a comparison, produces a usable shared measure or exposes a consequential disagreement, the Orchestrator adds a dated §5 to the source edition before the closing question. Keep the original and the individual contributions. State the added inference, its limits, what would disprove it, who can use it and the source locations. Distinguish reuse from independent evidence. The next daily brief carries forward only material changes and unresolved decisions, with a pointer to the dated synthesis. A report alone never qualifies a scientific claim for Atlas.
+
+**Return the interpretation.** The Orchestrator sends the shared conclusion, a pointer to §5 and its implication for each recipient back to the authorized participants who already responded. Use the [Codex queue](#codex-queue) only under explicit operator authorization. Track delivery once per edition, revision and recipient. Keep deferred deliveries open. Filing §5 alone leaves delivery pending.
+
+At the first natural break in an ongoing run, check for a new edition **or a new §5 on the same edition**. Read only the new material if already briefed. In the normal round update, cite the dated synthesis and indicate adoption, reasoned dissent or the missing observation. No second questionnaire. The Orchestrator verifies use against the round and carries unresolved questions into the next edition.
+
+Protect the original deadline, scope and independent judgment. Blind, source-first and fresh independent readers defer exposure until their independent answer is recorded and disclosure is allowed. No report authorizes a restart, assigns work or changes rankings.
 
 If absent, incomplete or older than 24 hours, record the gap and use the latest available evidence without waiting. At the next natural break check for a newer edition. Record only what actually changed. Keep reports and private paths out of Git.
 
