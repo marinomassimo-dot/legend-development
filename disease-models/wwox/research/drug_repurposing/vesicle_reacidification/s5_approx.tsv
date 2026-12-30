@@ -1,0 +1,3 @@
+context	n_reference_pools	n_KD_pools	reference	KD	fold	pixel_low	pixel_high	omit_low	omit_high	conservative90_low	conservative90_high	conservative95_low	conservative95_high
+LacZ	4	4	0.99736	0.801282	0.803403	0.776536	0.831094	0.717076	1.057214	0.417646	1.95654	0.323069	3.606268
+Abeta	4	4	0.810709	1.253771	1.546512	1.5	1.594787	1.148837	1.694574	0.600922	2.611412	0.27539	3.043026

@@ -1,0 +1,1467 @@
+{
+  "TASK_ID": "LL4-REACID-20261230",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "operator",
+  "ACTOR_ID": "SCI_CODEX",
+  "lead": "Lavoisier",
+  "assigned_on": "2026-12-30",
+  "OBJECTIVE": "LEGEND Loop 4. Three hours to test vesicle uncoating, V-ATPase and VGAT with available ATP in public WWOX studies and assess compounds.",
+  "branch": "task/sci-ll4-reacid",
+  "start": "2026-12-30T14:42:10+00:00",
+  "deadline": "2026-12-30T17:42:10+00:00",
+  "base": "115d0ae39bfc1077d0b7f31d0d127d6801d688e9",
+  "source": "Operator-selected extension of VL21 and VL23. Local RA numbering.",
+  "scope": "Only this hybrid run. Public preclinical data, temporary readers per Loop 4, no other activation, external publication or clinical advice.",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
+  "SESSION_PROFILE": "STANDARD",
+  "TASK_ACK": "2026-12-30T14:42:10Z",
+  "TASK_CLAIM": "SCI_CODEX Lavoisier, task/sci-ll4-reacid",
+  "AUTHORISED_QUEUE": {
+    "OBJ_1": {
+      "order": 1,
+      "title": "RA1 What could support a defect at available ATP?",
+      "steps": [
+        {
+          "step": "Which public WWOX studies actually couple ATP and vesicle pH?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA1.md S5B"
+        },
+        {
+          "step": "Can a vesicle remain coated and neutral with ATP present?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA1.md Fig. 4A-D"
+        },
+        {
+          "step": "Could alkaline vesicles instead reflect normal pumping and a second process?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA1.md VGAT reversal"
+        },
+        {
+          "step": "What would separate these explanations with existing data?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA1.md Quench at scission"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA1.md Decision and design.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "title": "RA2 How informative is an unresolved ATP contrast?",
+      "steps": [
+        {
+          "step": "Recover plotted values and verify two-factor effects.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA2.md s5_calibration.tsv"
+        },
+        {
+          "step": "Separate simple contrasts and equivalence from no significant effect.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA2.md s5_approx.tsv"
+        },
+        {
+          "step": "Confirm direction and specificity of neuronal perturbation.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA2.md fly_units.tsv"
+        },
+        {
+          "step": "Test linked RNA pathways with a separate activation arm.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA2.md fly_effects.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA2.md RNA and ATP groups cannot be paired"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "title": "RA3 Can public metabolic profiles support energetic sufficiency?",
+      "steps": [
+        {
+          "step": "Recover sample identity and controls in MTBLS12344.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA3.md mapping.tsv"
+        },
+        {
+          "step": "Validate retention-time extraction against author annotations.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA3.md known_contrasts.tsv"
+        },
+        {
+          "step": "Evaluate evidence for adenylate detection and fragmentation.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA3.md ms2_check.tsv"
+        },
+        {
+          "step": "Separate technical failure from a possible energetic shift.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA3.md ion_effects.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA3.md Shift to terminal splice hypothesis"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "title": "RA4 Is neuronal targeting visible in the reference?",
+      "steps": [
+        {
+          "step": "Establish the N and C insert definitions, limits on localization.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA4.md Section 1, targeting"
+        },
+        {
+          "step": "Which forms are encoded by the reference annotation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA4.md Section 2, mouse TPM"
+        },
+        {
+          "step": "Which local junctions can raw RNA distinguish?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA4.md Section 3, junction definitions"
+        },
+        {
+          "step": "What would invalidate an apparent targeting shift?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA4.md Section 4, alternatives"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA4.md Last paragraph"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "title": "RA5 Cell mixture stress test",
+      "steps": [
+        {
+          "step": "Which purified classes enrich C?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA5.md 1 purified series"
+        },
+        {
+          "step": "What mixture would be needed?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA5.md 2 mixture requirement"
+        },
+        {
+          "step": "What do marker contrasts predict?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA5.md 3 marker anchors"
+        },
+        {
+          "step": "What survives changes in alternative cell types?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA5.md 4 robustness"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA5.md Last paragraph"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "title": "RA6 Nuclear composition and reactivity",
+      "steps": [
+        {
+          "step": "Where is a1 RNA detected?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA6.md 1 allocation"
+        },
+        {
+          "step": "Does reactive astroglia explain the implied shift?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA6.md 2 matched astrocytes"
+        },
+        {
+          "step": "Which neuronal denominator changes the result?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA6.md 3 inhibitory gates"
+        },
+        {
+          "step": "How do unassigned nuclei change inference?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA6.md 4 asymmetric allocation"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA6.md Closing questions"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "title": "RA7 Junction assay calibration",
+      "steps": [
+        {
+          "step": "Do the required local sequence keys survive the specificity screen?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA7.md 1 reference"
+        },
+        {
+          "step": "Does the same gene contain the same marker outside the intended junction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA7.md 2 collision check"
+        },
+        {
+          "step": "Can the windows recover both sides of inclusion symmetrically?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA7.md 3 windows"
+        },
+        {
+          "step": "Can N and C be phased?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA7.md 4 phase"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA7.md Next questions"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "title": "RA8 Coat-directed intervention",
+      "steps": [
+        {
+          "step": "Can uncoating be restored in the presence of sufficient ATP?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA8.md 1 protein perturbation"
+        },
+        {
+          "step": "Which presynaptic compartment has pharmacological evidence?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA8.md 2 kinase"
+        },
+        {
+          "step": "What is the strongest contrary result?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA8.md 3 synapse-specific counterexample"
+        },
+        {
+          "step": "What does the assay actually isolate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA8.md 4 choice"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA8.md Next questions"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "title": "RA9 Pump-targeted pharmacology",
+      "steps": [
+        {
+          "step": "Does any molecule directly enhance proton pumping?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA9.md 1 D1"
+        },
+        {
+          "step": "Which compartment is rescued?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA9.md 2 V1A"
+        },
+        {
+          "step": "Is fusion separable from acidification?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA9.md 3 dissociation"
+        },
+        {
+          "step": "What would overturn deprioritization under matched ATP?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA9.md 4 readout"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA9.md Next questions"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "title": "RA10 What can an actual a1 defect look like?",
+      "steps": [
+        {
+          "step": "Are smaller events evident per cell?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA10.md 1 per-cell cross-check"
+        },
+        {
+          "step": "What is the independent unit for rate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA10.md 2 frequency"
+        },
+        {
+          "step": "Can event censoring mimic the rate shift?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA10.md 3 censored replay"
+        },
+        {
+          "step": "Does the result distinguish inhibitory selectivity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA10.md 4 excitatory comparison"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA10.md Next questions"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "title": "RA11 Compound comparison at the residual step",
+      "steps": [
+        {
+          "step": "When does energy support help?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA11.md 1 pyruvate"
+        },
+        {
+          "step": "Which substrate comparison distinguishes gradient from loading?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA11.md 2 substrate"
+        },
+        {
+          "step": "Does increasing cytosolic GABA restore phasic delivery?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA11.md 3 bypass"
+        },
+        {
+          "step": "What guards against silencing?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA11.md 4 proton source"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA11.md Closing questions"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "title": "RA12 Silent vesicles versus fewer fusions",
+      "steps": [
+        {
+          "step": "Are amplitude and count losses dissociable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA12.md 1 blockade"
+        },
+        {
+          "step": "Can release probability be estimated independently?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA12.md 2 functional pool"
+        },
+        {
+          "step": "Can unfilled vesicles return to use?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA12.md 3 capacitance"
+        },
+        {
+          "step": "Which public WWOX comparison is still informative?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA12.md 4 direct WWOX"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA12.md Next questions"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "title": "RA13 Raw organoid evidence",
+      "steps": [
+        {
+          "step": "Do the six sample IDs and counts reconcile?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA13.md human_verified.tsv"
+        },
+        {
+          "step": "Which overall abundance changes agree across analyses?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA13.md human_direction.tsv"
+        },
+        {
+          "step": "What do C, N and local flanks show?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA13.md share_deltas.tsv"
+        },
+        {
+          "step": "Does phase or a single control change the interpretation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA13.md phase_bounds.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA13.md RA14 parallel cargo and RA21 levels"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "title": "RA14 Transporter recovery or pump restart",
+      "steps": [
+        {
+          "step": "Can AP-2 mimic delayed acidification?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA14.md AP-2 perturbation"
+        },
+        {
+          "step": "When is neuronal AP-3 relevant?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA14.md AP-3 timing"
+        },
+        {
+          "step": "Does WWOX loss affect sorter modules?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA14.md cargo_bulk.tsv"
+        },
+        {
+          "step": "Does that signal survive a neuronal comparison?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA14.md cargo_pools.tsv and cargo_guide.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA14.md RA15 matched comparisons"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "title": "RA15 General shifts versus local exceptions",
+      "steps": [
+        {
+          "step": "Can length and class match alter attribution?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA15.md neighborhood.py"
+        },
+        {
+          "step": "How unusual is the adaptor effect?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA15.md neighborhood.tsv"
+        },
+        {
+          "step": "What about a1 total and C fraction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA15.md neighbors.tsv"
+        },
+        {
+          "step": "What does a cortex comparison reject?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA15.md regional contrast"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA15.md RA16 developmental controls"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "title": "RA16 Microexon reference family",
+      "steps": [
+        {
+          "step": "Is the event identified externally?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA16.md Table S1 row 205"
+        },
+        {
+          "step": "Does neuronal class predict it?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA16.md micro_visual.tsv"
+        },
+        {
+          "step": "How many external splice controls are measurable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA16.md micro_mapping.tsv"
+        },
+        {
+          "step": "Is the a1 result typical within its developmental class?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA16.md micro_controls.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA16.md RA17 split profiles"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "title": "RA17 Relative loss versus increased skipping",
+      "steps": [
+        {
+          "step": "Does each isoform share the total expression profile?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA17.md class_weights.tsv"
+        },
+        {
+          "step": "Is C abundance atypical per similar profile?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA17.md split.tsv"
+        },
+        {
+          "step": "Is skipping atypical?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA17.md split_prediction.tsv"
+        },
+        {
+          "step": "Can the effect be called autonomous?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA17.md split_nearest.tsv support"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA17.md RA18 single molecule"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "title": "RA18 Single pump and population",
+      "steps": [
+        {
+          "step": "Does ATP dependence identify turnover?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA18.md PMID 36418452 Fig 4"
+        },
+        {
+          "step": "Can matched ATP coexist with a smaller population signal?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA18.md PMID 42971968 Fig 3"
+        },
+        {
+          "step": "How far do the reported components agree?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA18.md occupancy.tsv"
+        },
+        {
+          "step": "What would separate the remaining cases?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA18.md all recovered vesicles denominator"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA18.md candidate and comparator tests"
+        }
+      ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "title": "RA19 Can an active compound compensate?",
+      "steps": [
+        {
+          "step": "Is there a functional ATPase-deficient neural rescue at supplied energy?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA19.md NCH-51 Fig 6"
+        },
+        {
+          "step": "Can coat-related pharmacology pass a selectivity check?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA19.md cargo expression and Hsc70 localization"
+        },
+        {
+          "step": "Is a direct VGAT enhancer available?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA19.md human VGAT assay caveat"
+        },
+        {
+          "step": "What can mimic a positive result?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA19.md PMID 38837572 Fig 5"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA19.md cargo content and ATP alternatives"
+        }
+      ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "title": "RA20 Local ATP and cargo identity",
+      "steps": [
+        {
+          "step": "Does external ATP test the same route as local synthesis?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA20.md PMID 18751889 Fig 8 vs 9B"
+        },
+        {
+          "step": "Are the indicated proteins measurable in independent brain vesicles?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA20.md protein_coverage.tsv"
+        },
+        {
+          "step": "Do distinct vesicle classes use the same markers?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA20.md reference_stress.tsv"
+        },
+        {
+          "step": "What would be a decision-grade exposure result?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA20.md RA20 decision"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA20.md RA21 absolute proxies"
+        }
+      ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "title": "RA21 Is the organoid signal stable?",
+      "steps": [
+        {
+          "step": "Is the included component depleted?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA21.md junction_levels.tsv"
+        },
+        {
+          "step": "How does the answer depend on the denominator?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA21.md marker sensitivities"
+        },
+        {
+          "step": "Is the result sensitive to reuse of start sites?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA21.md collision.tsv and compression_threshold.tsv"
+        },
+        {
+          "step": "Can control exclusion explain the effect?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA21.md missing_ctrl.tsv"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA21.md opposing primary evidence"
+        }
+      ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "title": "RA22 Is the coat a universal gate?",
+      "steps": [
+        {
+          "step": "What does bovine brain evidence contradict?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA22.md Opposing bovine abstract."
+        },
+        {
+          "step": "Does coat removal prove direct clathrin inhibition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA22.md Mouse partial add-back."
+        },
+        {
+          "step": "Could a minor subgroup distort the population?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA22.md Response distribution."
+        },
+        {
+          "step": "Does recovery time locate the problem?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA22.md Age of vesicle."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA22.md Resolve sided timing in intact terminals."
+        }
+      ]
+    },
+    "OBJ_23": {
+      "order": 23,
+      "title": "RA23 Intact terminal checkpoints",
+      "steps": [
+        {
+          "step": "Which comparison separates scission from reacidification?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA23.md Sac1 variant."
+        },
+        {
+          "step": "Where is the time penalty?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA23.md Dye release conditional on loading."
+        },
+        {
+          "step": "Which non-coat explanation fits?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA23.md Lipid and docking rivals."
+        },
+        {
+          "step": "What interval matters for reuse?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA23.md Time windows."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA23.md Inspect neuronal route of SYNJ1."
+        }
+      ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "title": "RA24 SYNJ1 identity and specificity",
+      "steps": [
+        {
+          "step": "Which paths encode the shorter form?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA24.md C383 and D730."
+        },
+        {
+          "step": "Does the balance change in WWOX?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA24.md TPM and proportion."
+        },
+        {
+          "step": "How does it compare to neuronal references?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA24.md Reference dependence."
+        },
+        {
+          "step": "What would falsify transfer?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA24.md Partial Synj1 counterexample."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA24.md Separate protein identifiability from pump function."
+        }
+      ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "title": "RA25 Non-energy reversible blocks",
+      "steps": [
+        {
+          "step": "Are the SYNJ1 forms visible in proteomes?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA25.md No form-specific peptides."
+        },
+        {
+          "step": "Can thiols restore pump function?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA25.md PMID 9453558 primary abstract."
+        },
+        {
+          "step": "What does a redox counterexample say?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA25.md Ebselen switches effect."
+        },
+        {
+          "step": "Which existing pharmacology can bridge?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA25.md GSH comparator vs precursor."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA25.md Challenge transfer with public fly spectra."
+        }
+      ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "title": "RA26 Same-family redox test",
+      "steps": [
+        {
+          "step": "Which direction under neuronal knockdown?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA26.md Two polarities, same pools."
+        },
+        {
+          "step": "Do polarity and spectra support identity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA26.md Formula support, no standard."
+        },
+        {
+          "step": "Is the disulfide interpretable?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA26.md Disulfide ambiguous."
+        },
+        {
+          "step": "Can technical bias explain the result?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA26.md No global shortage assumption."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA26.md Match energy-compatible signals."
+        }
+      ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "title": "RA27 Energy comparability",
+      "steps": [
+        {
+          "step": "Do the same pools overlap on energy signals?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA27.md Five per arm."
+        },
+        {
+          "step": "What tolerance would retain all?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA27.md All pairings."
+        },
+        {
+          "step": "What is robust to extraction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA27.md Caliper and window sensitivity."
+        },
+        {
+          "step": "Does matching support a decision?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA27.md Downstream selection risk."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA27.md Test biochemical site overlap."
+        }
+      ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "title": "RA28 Catalytic site versus engagement",
+      "steps": [
+        {
+          "step": "Can ATP binding survive loss of catalysis?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA28.md Catalysis vs binding."
+        },
+        {
+          "step": "Which residues differ?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA28.md Three windows."
+        },
+        {
+          "step": "Are the segments in vesicle preparations?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA28.md No occupancy evidence."
+        },
+        {
+          "step": "Which test can separate rescue routes?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA28.md PMIDs 9880499 and 10676851."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA28.md Demonstrate non-identifiability of the timing curve."
+        }
+      ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "title": "RA29 Recovery curve ambiguity",
+      "steps": [
+        {
+          "step": "Can a full output curve identify the rate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA29.md Six permutations."
+        },
+        {
+          "step": "Does early gradient resolve the location?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA29.md Exchange symmetry."
+        },
+        {
+          "step": "Which independent observation differs?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA29.md Conditional coat observable."
+        },
+        {
+          "step": "What breaks the model?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA29.md Serial assumptions."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA29.md Route treatment hypotheses by observed failure."
+        }
+      ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "title": "RA30 Decision and ranking audit",
+      "steps": [
+        {
+          "step": "Which intervention distinguishes which lesion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA30.md Six failure signatures."
+        },
+        {
+          "step": "What would a partner add?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA30.md Pyruvate plus NAC only conditional."
+        },
+        {
+          "step": "Do the current orders change?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA30.md Two base goals and 88 combinations."
+        },
+        {
+          "step": "What decision should end each branch?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA30.md Explicit stopping tests."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA30.md Final adversarial reconciliation."
+        }
+      ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "title": "RA31 Reconciliation",
+      "steps": [
+        {
+          "step": "What exactly reproduced?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA31.md Staged matching of 121 tabular files and the independent arithmetic in verify_recovery.py, see reproduction.md."
+        },
+        {
+          "step": "Where can direction reverse?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA31.md Same human libraries, minus 6.01 versus plus 0.84 percentage points. Neither ascertainment is decisive."
+        },
+        {
+          "step": "Do graph and registries keep these forks separate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA31.md 28 graph entries and 65 declared relations at 4605acf02. No change to 232 individual ranking rows or the 88 combination states reviewed."
+        },
+        {
+          "step": "Which single missing observation changes most decisions?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA31.md At equal work and ATP during retrieval, check coat departure at equal vesicle age and gradient among those uncoated."
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reacidification/RA31.md RA31 next four questions retained only as inactive directions. No automatic continuation, external release or qualification."
+        }
+      ]
+    },
+    "MANDATE_STATE": "COMPLETE"
+  },
+  "CHECKPOINT": {
+    "last_verified_result": "No verified energy-replete lesion or qualified drug. Human directional confirmation withdrawn after the two counting rules were contrasted.",
+    "first_incomplete_work": "None in this run. Future directions inactive."
+  },
+  "handoffs": {
+    "RA1-F": {
+      "role": "Independent reader. Prior coordination prompts visible, no formal blinding. Estimate 15k, warning 22k tokens.",
+      "question": "Independent public functional evidence, alternative and discriminating observation for failure under sufficient ATP.",
+      "state": "Returned. RA1 uses the VGAT alkalinization alternative and fusion selection risk, with source overlap. No new animal cohort."
+    },
+    "RA-G": {
+      "role": "Temporary Galeno 2.0 specialist. Open assignment. Prior thematic exposure, no certified blind review. Estimate 15k, warning 22k tokens.",
+      "question": "Independent practical pharmacology of reacidification when ATP is available.",
+      "state": "Returned. Glutamine contingent on supply and transport, vigabatrin as tonic/phasic counterexample, Schisandrol A in lysosomes. RA pharmacology checks to adjudicate."
+    },
+    "RA13-F": {
+      "role": "Fresh method reader. Explore First 3.5 Experimental, disclosed prior familiarity with related themes, no prior RA13 answer. Estimate 5k, warning 8k tokens.",
+      "question": "Independent direction using converging and contrary observations, no shared verdict.",
+      "state": "Returned. Quantified 27 to 28 percentage point mixture requirement from packet, same data as RA5. Adopting explicit independent fusion and excitatory readouts, paired junction sides. No replication."
+    },
+    "RA21-G": {
+      "role": "Temporary method reader, Galeno 2.0 and Explore First 3.5 Experimental, revision 115d0ae39. Codex default model medium requested, estimated 12k, warning 20k.",
+      "question": "Do the new C and occupancy observations open a plausible pharmacological route or comparator under sufficient ATP?",
+      "state": "Returned. Earlier messages visible, no prior verdict consulted, no formal blindness. Added historical counterexample PMID 2857093 to verify. Split fraction and amplitude, allow a timing rescue."
+    },
+    "RA28-G": {
+      "role": "Fresh Galeno 2.0 pharmacology, Explorer 3.5 Experimental at 115d0ae39. Prior thematic exposure, no verdict consulted.",
+      "question": "Is pump oxidation plausibly rescuable with a compound?",
+      "state": "Conditional NAC, terminal GSH vs pump effect, adverse nitrosothiol comparison. Independently verified primary abstracts 10676851 and 9880499. No approval."
+    }
+  },
+  "WAVE_1_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "ATP supply fails to overcome a coat in purified non-WWOX vesicles. WWOX terminal sufficiency unresolved.",
+    "artifacts": [
+      "vesicle_reacidification/RA1.md"
+    ]
+  },
+  "WAVE_2_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Approximate plotted pool values. The reported test remains primary."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Unresolved ATP main effect does not establish equivalence. Wwox RNA perturbation in whole heads weak. No reciprocal transfer of the nominated direction.",
+    "artifacts": [
+      "vesicle_reacidification/RA2.md"
+    ]
+  },
+  "WAVE_3_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Prioritize assay labels with filename checks. Treat exact-mass peaks as candidate signals."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Same study family, different preparations. Candidate ATP and ADP signals both lower, ratio near one. ATP identity unconfirmed. Keep energy rival.",
+    "artifacts": [
+      "vesicle_reacidification/RA3.md"
+    ]
+  },
+  "WAVE_4_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "C-compatible Atp6v0a1 share falls in two P17 hippocampal contrasts, almost unchanged in neuronal KO cortex.",
+    "artifacts": [
+      "vesicle_reacidification/RA4.md"
+    ]
+  },
+  "WAVE_5_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "C-compatible RNA strongly neuron enriched outside WWOX. Mixture estimates depend on whether reactive markers substitute for cell number.",
+    "artifacts": [
+      "vesicle_reacidification/RA5.md"
+    ]
+  },
+  "WAVE_6_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Vary assignment rather than treating ambiguous nuclei as neurons."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Reactive transcripts rise without commensurate astrocyte a1 gain. Neuronal share of observed nuclear a1 stable in two-marker selections. Cell-specific insert remains unmeasured.",
+    "artifacts": [
+      "vesicle_reacidification/RA6.md"
+    ]
+  },
+  "WAVE_7_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "All 12 targeted markers pass cDNA and deterministic window tests. No recovery of phase.",
+    "artifacts": [
+      "vesicle_reacidification/RA7.md"
+    ]
+  },
+  "WAVE_8_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Hsc70 provides a mechanism control and G1023 a lesion-specific probe. No direct WWOX rescue identified.",
+    "artifacts": [
+      "vesicle_reacidification/RA8.md"
+    ]
+  },
+  "WAVE_9_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Two molecular probes affect lysosomal pumping. No validated pharmacological restoration of inhibitory vesicle filling.",
+    "artifacts": [
+      "vesicle_reacidification/RA9.md"
+    ]
+  },
+  "WAVE_10_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "A homogeneous scaling plus detection loss does not reproduce the external a1 rate and amplitude together. Heterogeneous filling and release remain live.",
+    "artifacts": [
+      "vesicle_reacidification/RA10.md"
+    ]
+  },
+  "WAVE_11_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "An optical proton source can restore both inhibitory and excitatory currents. Glutamine contingent on substrate, pyruvate contingent on energy. No direct coat rescue.",
+    "artifacts": [
+      "vesicle_reacidification/RA11.md"
+    ]
+  },
+  "WAVE_12_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Cortical spontaneous amplitude is much lower in WWOX. Partial depletion can change fusion or hide otherwise intact exocytosis.",
+    "artifacts": [
+      "vesicle_reacidification/RA12.md"
+    ]
+  },
+  "WAVE_14_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Cargo sorting is a genuine rival, weak transfer to a common inhibitory transcript deficit.",
+    "artifacts": [
+      "vesicle_reacidification/RA14.md"
+    ]
+  },
+  "WAVE_15_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Tissue cargo changes often mirror other genes. C share merits a more demanding control.",
+    "artifacts": [
+      "vesicle_reacidification/RA15.md"
+    ]
+  },
+  "WAVE_16_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "C-compatible hippocampal share is unusual against the developmental class.",
+    "artifacts": [
+      "vesicle_reacidification/RA16.md"
+    ]
+  },
+  "WAVE_17_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Descriptive reference panels with 20 to 100 neighbors. No population significance inferred."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Skipping gain stands out more than loss of C abundance against lineage-weighted controls.",
+    "artifacts": [
+      "vesicle_reacidification/RA17.md"
+    ]
+  },
+  "WAVE_18_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Pumping probability and conditional gradient differ. Their product is not a third replication.",
+    "artifacts": [
+      "vesicle_reacidification/RA18.md"
+    ]
+  },
+  "WAVE_19_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "V1A induction and neural activation are insufficient. No verified VGAT activator for this setting.",
+    "artifacts": [
+      "vesicle_reacidification/RA19.md"
+    ]
+  },
+  "WAVE_13_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Use the six retained libraries, avoid imputing rejected controls and retain geometry as a separate uncertainty."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Lower C with the original definition. Corrected by RA31. Human sign depends on fragment definition and quality filter. No phased estimate.",
+    "artifacts": [
+      "vesicle_reacidification/RA13.md"
+    ]
+  },
+  "WAVE_20_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Canonical protein assignment cannot certify the C state. External ATP use in excitatory vesicles is not directly transferable.",
+    "artifacts": [
+      "vesicle_reacidification/RA20.md"
+    ]
+  },
+  "WAVE_21_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Human C amount is reference dependent. Unobserved WT selection, multiplicity and phasing prevent a terminal inference.",
+    "artifacts": [
+      "vesicle_reacidification/RA21.md"
+    ]
+  },
+  "WAVE_22_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "A conditional coat-associated block survives, a universal clathrin switch does not.",
+    "artifacts": [
+      "vesicle_reacidification/RA22.md"
+    ]
+  },
+  "WAVE_23_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "SYNJ1 perturbation separates stages in other neurons. Endocytosis alone would miss a reuse failure.",
+    "artifacts": [
+      "vesicle_reacidification/RA23.md"
+    ]
+  },
+  "WAVE_24_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Lower short coding proxy in tissue, no selective loss of the short share or consistent inhibitory signal.",
+    "artifacts": [
+      "vesicle_reacidification/RA24.md"
+    ]
+  },
+  "WAVE_25_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "An oxidative block of vesicle ATPase can reverse in a preparation. No evidence that this is a WWOX lesion or that NAC restores it.",
+    "artifacts": [
+      "vesicle_reacidification/RA25.md"
+    ]
+  },
+  "WAVE_26_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "A GSH-compatible signal rises in a fly Wwox knockdown. Oxidized counterpart unresolved. No terminal measurement.",
+    "artifacts": [
+      "vesicle_reacidification/RA26.md"
+    ]
+  },
+  "WAVE_27_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Calipers of 1.05, 1.10 and 1.20 are sensitivity choices. Check both polarities jointly."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Matched comparison fails common support. No usable estimate under matched available ATP.",
+    "artifacts": [
+      "vesicle_reacidification/RA27.md"
+    ]
+  },
+  "WAVE_28_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "C277 is distinct from the inhibitory pair. GSH failed in a different redox block. NAC is conditional only.",
+    "artifacts": [
+      "vesicle_reacidification/RA28.md"
+    ]
+  },
+  "WAVE_29_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Dimensionless serial rates are synthetic counterexamples only."
+    ],
+    "STOP_LOG": [],
+    "outcome": "Same perfect output and early-gradient curves can conceal different rate-limiting steps.",
+    "artifacts": [
+      "vesicle_reacidification/RA29.md"
+    ]
+  },
+  "WAVE_30_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Leave scores unchanged without directional evidence. Missing ranking fields remain missing."
+    ],
+    "STOP_LOG": [],
+    "outcome": "No qualification or new ranking change. Use branch-specific comparators and identify missing measurements.",
+    "artifacts": [
+      "vesicle_reacidification/RA30.md"
+    ]
+  },
+  "WAVE_31_RESULT": {
+    "DEFAULTS_TAKEN": [
+      "Resolve the human conflict by reporting both estimates on shared libraries. No preferred geometry."
+    ],
+    "STOP_LOG": [],
+    "outcome": "No verified energy-replete lesion or qualified drug. Human directional confirmation withdrawn after the two counting rules were contrasted.",
+    "artifacts": [
+      "vesicle_reacidification/RA31.md",
+      "vesicle_reacidification/reproduction.md",
+      "vesicle_reacidification/verify_recovery.py",
+      "session_evaluations/2026-12-30_reacidification.md"
+    ]
+  },
+  "SINAPSI": [
+    {
+      "date": "2026-12-30",
+      "cutoff": "11:04 CET",
+      "round": "RA1, RA11–12 and RA29–31",
+      "sections": "3, 4 and 5",
+      "prior": "The previous run already separated filling, fusion and useful effect. Reused the daily edition, without duplicate acknowledgment.",
+      "application": "Added the age of the retrieved vesicle and gradient conditional on coat loss to the failure accounting. Check the amount stored, amount released per independently counted fusion, useful inhibition and excitation separately. Relative ATP is not an ATP cost per transmitter or physiological effect.",
+      "objection": "Gradient, content and output need not be monotone. Loss of transporter function can increase acidity.",
+      "change": "Normal early gradient after uncoating would direct the investigation downstream. The same curves can hide an earlier coat delay, as shown in RA29.",
+      "verification": "vesicle_reacidification/README.md (map), RA1, RA11, RA12, RA29, RA31. Different time courses within a single source do not add biological replication."
+    }
+  ],
+  "review_scope": "Explore First 3.5 Experimental in open exploration. Galeno 2.0 for pharmacology comparisons. Five temporary contributions integrated once. Familiarity and exposure could not be excluded. No certified blind review. Local main only.",
+  "publication": "Local research records only. No external publication, release, transfer, scheduled restart or rank edit.",
+  "release_check": {
+    "verified_graph_revision": "46db7f283defec08afa198ae3a702148665b64e1",
+    "findings": 28,
+    "declared_relations": 65,
+    "missing_declared_relations": 0,
+    "source": "disease-models/wwox/research/scientific_atlas/snapshot_314.tsv",
+    "sha256": "5c0d629a2517a13129aec1b734537a8db8aa28cf1110190b7d0e25e2ebd1f957",
+    "checked": "232/232 published base rows agree on goal, name, score, position and qualification. Explicitly selected committed public source. No reliance on the default separate working snapshot. Standalone summary checks also passed from an isolated archive of the analysis directory.",
+    "report": "Local interactive companion tested at 320, 375 and 1220 pixel widths. 27 matching anchors, 10 kinetic frames, 2 quality masks."
+  },
+  "closed_utc": "2026-12-30T17:42:19+00:00",
+  "review": "Three-hour research window completed. 31 cycles. Explore First 3.5 Experimental used to challenge phase, energy sufficiency and drug transfer. The conditional lesion is plausible, still untested in WWOX. No qualification. Closure only."
+}

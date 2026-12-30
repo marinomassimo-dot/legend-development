@@ -1,0 +1,5 @@
+path	N	C	segment	tryptic_length
+ENSMUST00000044721.12	short	C	C	63
+ENSMUST00000103110.9	extended	skip	N	35
+ENSMUST00000103110.9	extended	skip	C	57
+ENSMUST00000092663.3	short	skip	C	57

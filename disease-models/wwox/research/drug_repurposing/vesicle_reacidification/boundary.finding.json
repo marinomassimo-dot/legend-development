@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-reacid-boundary",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA22.md",
+  "source_blob": "12f3bdb283ed93ddc648279c879a8e8289c8efef",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reacid-coat"
+  ],
+  "context": "Mouse single particles and bovine brain bulk dye.",
+  "endpoint": "Is the coat a universal switch?",
+  "finding": "Earlier bulk measurements reported no transport change on removal. Add-back in the later study yielded about 9% detectable recoating.",
+  "limits": "The studies differ in species, preparation and endpoint. Earlier abstract only. No causal assignment to clathrin alone.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-29652249",
+    "pmid-2857093"
+  ],
+  "show_limits": true
+}

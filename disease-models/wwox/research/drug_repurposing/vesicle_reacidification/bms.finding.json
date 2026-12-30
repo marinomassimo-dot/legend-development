@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reacid-bms",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA31.md",
+  "source_blob": "9f424a305eec6586cb6045eb96d80a82de06634a",
+  "line": 9,
+  "topics": [
+    "Synaptic recovery",
+    "GABA",
+    "V-ATPase"
+  ],
+  "related": [
+    "finding:vesicle-bms",
+    "finding:vesicle-reacid-synj",
+    "finding:vesicle-reacid-bypass"
+  ],
+  "context": "Dnm1 model and separate receptor expression assay.",
+  "endpoint": "Does faster quenching establish beneficial GABA recovery?",
+  "finding": "BMS-204352 improved an optical endpoint and excitatory responses elsewhere. It negatively modulated two GABA-A receptor combinations in oocytes.",
+  "limits": "No net WWOX inference or assignment to the proton pump.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-37648685",
+    "pmid-15814569"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-probe",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA9.md",
+  "source_blob": "08b25c6a62ccd31e1046a25c339e8e63130ea40d",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reacid-occupancy",
+    "finding:vesicle-reacid-bypass"
+  ],
+  "context": "Lysosomal pharmacology.",
+  "endpoint": "What do EN6 and Schisandrol A establish?",
+  "finding": "Both justify a compartment-transfer question. Neither establishes restoration of inhibitory vesicle pumping.",
+  "limits": "Lysosomal readouts and protein engagement do not establish terminal exposure or phasic output.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-31285595",
+    "pmid-36213534"
+  ],
+  "show_limits": true
+}

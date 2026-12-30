@@ -1,0 +1,89 @@
+id	membership	initial_mechanism	closing_mechanism	edition_change	initial_delivery	closing_delivery	delivery_edition_change	initial_tier	closing_tier	additional_mechanism_shift	additional_delivery_shift	decision
+nam-creatine	shared	6	6	0	1	1	0	A	A	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+ascorbate-tocopherol	shared	6	6	0	1	1	0	A	A	0	0	No matched evidence for an additional shift from reacidification.
+nac-sfn	shared	1	1	0	3	3	0	B	B	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+b2-ubiquinol	shared	3	3	0	3	3	0	B	B	0	0	No matched evidence for an additional shift from reacidification.
+creatine-coq	shared	6	6	0	3	3	0	B	B	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nac-probenecid	shared	6	6	0	3	3	0	B	B	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+nac-creatine	shared	14	14	0	3	3	0	B	B	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+bhb-creatine	shared	14	14	0	3	3	0	B	B	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nam-pyruvate	shared	1	1	0	9	9	0	C	C	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+creatine-pyruvate	shared	3	3	0	9	9	0	C	C	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-nac	shared	3	3	0	9	9	0	C	C	0	0	Separate direct peroxide removal, local energy and terminal glutathione. Neither partner has a matched WWOX rescue. RA25-28.
+nr-creatine	shared	14	14	0	9	9	0	C	C	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+alcar-creatine	shared	14	14	0	9	9	0	C	C	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nam-nac	shared	24	24	0	9	9	0	C	C	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+nac-ascorbate	shared	24	24	0	9	9	0	C	C	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+alcar-ala	shared	6	6	0	9	9	0	C	C	0	0	No matched evidence for an additional shift from reacidification.
+b2-naca	shared	6	6	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from reacidification.
+omaveloxolone-aebsf	shared	6	6	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from reacidification.
+pyruvate-dca	shared	6	6	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nr-pyruvate	shared	14	14	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-sfn	shared	14	14	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+thiamine-pyruvate	shared	14	14	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nam-pyruvate-coq	shared	21	21	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+b2-ubiquinol-creatine	shared	21	21	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+creatine-pyruvate-nac	shared	21	21	0	17	17	0	D	D	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+lactate-pyruvate	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-ag1	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nam-my9b	shared	24	24	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from reacidification.
+pyruvate-az67	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-s1qel	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+creatine-lactate	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+ag1-gsk2795039	shared	24	24	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from reacidification.
+tic-nac	shared	24	24	0	17	17	0	D	D	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+sfn-creatine	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+gln-pyruvate	shared	24	24	0	17	17	0	D	D	0	0	Require normal initial gradient, inadequate cytosolic GABA and useful output without excess excitation. RA11.
+creatine-lactate-pyruvate	shared	39	39	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+c7-bhb	shared	39	39	0	17	17	0	D	D	0	0	No matched evidence for an additional shift from reacidification.
+cpr1b-creatine	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+mim111-creatine	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nb6-pyruvate	shared	24	24	0	17	17	0	D	D	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+b2-ascorbate	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+b2-coq	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+b2-idebenone	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+b2-vatiquinone	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+nac-ceftriaxone	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+thiamine-biotin	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+nadph-nac	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+nam-sfn	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+nam-pyruvate-sfn	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-nb4746	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+aut00206-pyruvate	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+aut00206-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+aut00206-pyruvate-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+perampanel-ubiquinol	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+ov350-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nac-sfn-creatine	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+selenite-nac	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+selenite-tocopherol	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+nac-sb3ct	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+gln-creatine	shared							H	H	0	0	Require normal initial gradient, inadequate cytosolic GABA and useful output without excess excitation. RA11.
+gln-perampanel	shared							H	H	0	0	Require normal initial gradient, inadequate cytosolic GABA and useful output without excess excitation. RA11.
+creatine-ala	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+nv354-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+tatbck-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+ggc-sfn	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+nac-dmf	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+sfn-selenite	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+nac-jnj54175446	shared							H	H	0	0	Only conditional on redox-sensitive pump inhibition and terminal delivery. Nitrosothiol precedent opposes universal transfer. RA26-28.
+bbp671-bhb	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+retigabine-bhb	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+b5-pz2891	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+c10-perampanel	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+c8-c10	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+ganaxolone-tiagabine	shared							H	H	0	0	Recipient response cannot identify the upstream lesion. RA12.
+pyruvate-s3qel2	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-gpt	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pyruvate-ddl920	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+eu1180453-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+zln005-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+8015p2-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pw1028-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+pw0204-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+relutrigine-creatine	shared							H	H	0	0	Energy comparison contingent on a local shortfall during retrieval. No rescue assumed at matched energy. RA1 and RA27.
+roscovitine-egta-am	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+aut00206-ov350	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+aut00206-ov4071	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.
+ganaxolone-ov350	shared							H	H	0	0	Recipient response cannot identify the upstream lesion. RA12.
+azd7325-ov350	shared							H	H	0	0	No matched evidence for an additional shift from reacidification.

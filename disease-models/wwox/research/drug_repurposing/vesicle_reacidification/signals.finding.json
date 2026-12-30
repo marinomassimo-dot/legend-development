@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-signals",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA3.md",
+  "source_blob": "c9b08455f43836b1e63fbac9e4c66a20a9e7f8d0",
+  "line": 6,
+  "topics": [
+    "WWOX",
+    "ATP",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-reacid-atp"
+  ],
+  "context": "Fly head extracts, five pools per arm without amyloid.",
+  "endpoint": "Can the ATP to ADP signal ratio conceal lower signals?",
+  "finding": "Area ratios were 0.996 and 1.018 of control across modes while ATP-compatible signals were 0.866 and 0.887.",
+  "limits": "Same heads in both modes. Candidate masses are not confirmed ATP or ADP. No bouton measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "mtbls12344",
+    "pmid-42909904"
+  ],
+  "show_limits": true
+}

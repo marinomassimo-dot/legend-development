@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-proteins",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA20.md",
+  "source_blob": "dc825a815021e4014a7f512dd49eccf0a859084a",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "RNA processing"
+  ],
+  "related": [
+    "finding:vesicle-reacid-reference",
+    "finding:vesicle-reacid-split"
+  ],
+  "context": "Two overlapping mouse vesicle protein sets.",
+  "endpoint": "Do reported peptides resolve the insert?",
+  "finding": "No C-discriminating peptide in the two searches allowing an additional plausible path.",
+  "limits": "No WWOX comparison. Long tryptic segments make a negative peptide search weak evidence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pxd048771",
+    "pmid-40312501"
+  ],
+  "show_limits": true
+}

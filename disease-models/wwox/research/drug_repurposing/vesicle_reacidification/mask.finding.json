@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-mask",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA10.md",
+  "source_blob": "32ff64f974c0061698221f9c113dcfc5f253ff26",
+  "line": 7,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-reacid-bypass",
+    "finding:vesicle-loading-amplitude"
+  ],
+  "context": "Separate Atp6v0a1 mutant cortical cultures.",
+  "endpoint": "Can uniform shrinkage alone explain fewer miniatures?",
+  "finding": "Under fixed detection and underlying rate, the observed frequency loss implies smaller retained amplitudes than observed.",
+  "limits": "Heterogeneous changes, completely empty vesicles or different underlying release remain open. No transfer of magnitude.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-33833240"
+  ],
+  "show_limits": true
+}

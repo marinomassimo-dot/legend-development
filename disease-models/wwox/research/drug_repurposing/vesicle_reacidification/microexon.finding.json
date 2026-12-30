@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reacid-microexon",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA16.md",
+  "source_blob": "baee855ad01c57e20eaa570863966d21b062df14",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "V-ATPase",
+    "RNA processing"
+  ],
+  "related": [
+    "finding:vesicle-reacid-a1",
+    "finding:vesicle-reacid-mixture"
+  ],
+  "context": "One eligible developmentally increasing microexon per comparator gene.",
+  "endpoint": "Is the P17 shift generic across these events?",
+  "finding": "None of 66 other eligible hippocampal events fell as far in neuronal deletion. The cortex lacks this distinction.",
+  "limits": "Exploratory selection. This is a comparator count, not a significance test or an independent WWOX replication.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "pmid-33482885"
+  ],
+  "show_limits": true
+}

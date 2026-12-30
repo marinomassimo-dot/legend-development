@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reacid-sign",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA1.md",
+  "source_blob": "a40dcd10fb78f1b36ce188dafda1939225ebc6ce",
+  "line": 5,
+  "topics": [
+    "VGAT",
+    "V-ATPase",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reacid-coat",
+    "finding:vesicle-uncoating",
+    "finding:vesicle-loading-kinetics"
+  ],
+  "context": "Mouse hippocampal cultures without VGAT.",
+  "endpoint": "Can greater acidity accompany less loading?",
+  "finding": "Resting vesicle pH was 5.98 versus 6.42 in controls. Uptake normally contributes a later alkalinization.",
+  "limits": "Separate the initial gradient from later GABA transport. The subtracted component depends on assumptions.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-27601664"
+  ],
+  "show_limits": true
+}

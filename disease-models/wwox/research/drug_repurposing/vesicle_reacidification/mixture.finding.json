@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-reacid-mixture",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "RA5.md",
+  "source_blob": "43ff1da65bd34654f1f027e64ed499a1ca7e18b0",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Astrocytes",
+    "RNA processing"
+  ],
+  "related": [
+    "finding:vesicle-reacid-a1"
+  ],
+  "context": "Separate mouse purified cortical profiles.",
+  "endpoint": "Could neuronal contribution affect the C share?",
+  "finding": "The C-compatible share was 96.1 to 97.5% in neuronal profiles and 3.8 to 6.7% in astrocyte profiles.",
+  "limits": "Different annotation and tissue context. Does not estimate the fraction of cells in WWOX tissue.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse52564"
+  ],
+  "show_limits": true
+}

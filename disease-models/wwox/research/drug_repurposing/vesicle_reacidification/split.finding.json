@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reacid-split",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "RA17.md",
+  "source_blob": "e8108d96005df29f4836ff5a53a326e0129b9e2a",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "V-ATPase",
+    "RNA processing"
+  ],
+  "related": [
+    "finding:vesicle-reacid-microexon",
+    "finding:vesicle-reacid-allocation"
+  ],
+  "context": "Hippocampus, coding paths matched separately to other genes.",
+  "endpoint": "Which side of the change looks unusual?",
+  "finding": "C-positive abundance fell to 0.657 against a comparator median of 0.699. Skipping rose to 1.876 against 0.783.",
+  "limits": "Matching does not recover the producing cell. The skipping profile has imperfect comparators. No proof of inadequate pumps.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse52564"
+  ],
+  "show_limits": true
+}

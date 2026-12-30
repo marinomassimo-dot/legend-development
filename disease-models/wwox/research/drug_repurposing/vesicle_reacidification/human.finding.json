@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "RA13.md",
+  "source_blob": "d23324e47e92b6266e1b6238e3560f85df81d2a8",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "V-ATPase",
+    "Organoids"
+  ],
+  "related": [
+    "finding:vesicle-reacid-a1",
+    "finding:vesicle-reacid-split"
+  ],
+  "context": "15-week human cerebral organoids, two retained controls and four knockout libraries.",
+  "endpoint": "Does the local C junction change in the same direction?",
+  "finding": "The inclusion proxy fell by 5.90 percentage points. Three of fifteen label allocations were at least as extreme by absolute difference.",
+  "limits": "Counting geometry reverses direction. See RA31. One line, unphased sites and two excluded controls.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

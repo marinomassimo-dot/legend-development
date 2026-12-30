@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-a1",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "RA4.md",
+  "source_blob": "9539722c4da9226ced9b9a3a9fc611b616de0c4a",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "V-ATPase",
+    "RNA processing"
+  ],
+  "related": [
+    "finding:vesicle-loading-subunit"
+  ],
+  "context": "Juvenile neuronal Wwox deletion, brain regions at P17.",
+  "endpoint": "Does total Atp6v0a1 RNA track C insert usage?",
+  "finding": "Hippocampal total coding proxy was 1.045 of control while the insert share declined from 67.7 to 42.7%. Cortical share changed little.",
+  "limits": "Fitted transcript abundances. No direct localization, phasing or protein assignment.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

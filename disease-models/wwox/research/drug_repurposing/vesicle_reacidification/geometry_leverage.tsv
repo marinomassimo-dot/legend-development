@@ -1,0 +1,5 @@
+mask	initial	alternative	log2_C_contribution	log2_skip_contribution	sum
+all	sided25	center31	0.165471	0.103111	0.268582
+all	wide	center31	0.166583	0.205778	0.372361
+Q20	sided25	center31	0.27202	0.177275	0.449294
+Q20	wide	center31	0.274523	0.261281	0.535804

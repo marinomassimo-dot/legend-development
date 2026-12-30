@@ -1,0 +1,5 @@
+species	file	sha256
+human	gtf.99.gz	2ab0cfa8017e2a13285ce052ba88bbf39ee8494b95647401a5b7cc7c0f4d4491
+human	cdna.99.gz	43c6278e4f4037ab3e1dbd8f68bd12f1ba34cebd08442a5da6901e8b9e6f7d0c
+mouse	r92.gtf.gz	2d60a8dd1ce98c88dbd4419f40044ecd55f0faa644d2da233683f827641d4b6b
+mouse	Mus_musculus.GRCm38.cdna.all.fa.gz	7d2fcb0cbe069c08eff61a77a056f76baadad5f112dcc4e9dd7888832084e3e7
