@@ -4238,3 +4238,11 @@ The earlier need for reproducible spreadsheet checks recurred across two public 
 **AUDIT.** Use the [local comparison](presynaptic_nad_20261229/analogs.py) to test one duplicate ID, one missing ID and one repeated arm with a changed denominator before reusing its logic. Require a traceable batch to reconcile discrepant versions. No import, new cost, API or private data required.
 
 Strategic Advisor — assess the gap against the roadmap and route it to the relevant owner under cross-session transport section 12 if useful.
+
+## 2026-12-30 · Kepler · Matching a restricted RNA input to a full reference
+
+New local gap in this log. K8 first used a fragment SD of 40 for selected reads versus 50 for full libraries. [Settings audit](evoked_recovery_20261229/settings.py) rejected the first run. Repeating all twelve selected runs at 50 still left one carrier inflated 1.72–2.35 times while the other long estimate differed by under 0.35%. Check each endpoint independently.
+
+**AUDIT** the [replay and rejected comparison](evoked_recovery_20261229/README.md#verification-of-the-final-comparisons) on one unrelated assignment before reuse. Compare an index content digest in addition to the current path check. Local metadata, no new service, purchase or data transfer.
+
+Strategic Advisor — assess relevance to the roadmap and route to the appropriate owner under cross-session transport section 12 if useful.
