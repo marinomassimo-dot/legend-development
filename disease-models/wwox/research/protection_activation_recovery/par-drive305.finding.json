@@ -1,0 +1,32 @@
+{
+  "id": "par-drive305",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 54,
+  "topics": [
+    "AUT00206",
+    "Kv3",
+    "PVALB",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-bay305",
+    "finding:par-au193",
+    "finding:par-site305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Drive",
+  "finding": "AUT00206 improves PV firing fidelity in adult Kcnc1 mutant mice. Impaired synaptic transfer was measured in younger animals.",
+  "limits": "Different genotype. The selected spontaneous seizure comparison in six mice had paired p = 0.1441. AUT1 is a different modulator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-34539351"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "38266642"
+}

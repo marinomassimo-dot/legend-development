@@ -1,0 +1,33 @@
+{
+  "id": "par-rule305",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 77,
+  "topics": [
+    "AUT00206",
+    "OV350",
+    "Recovery",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-fact305",
+    "finding:par-receiver305",
+    "finding:par-test304"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Promotion rule",
+  "finding": "Require improvement over each component and vehicle in excess spikes prevented per input, while preserving detection and timing of weak stimuli.",
+  "limits": "No demonstrated incremental benefit. Canceled harm and pharmacological interaction are separate outcomes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-30874549",
+    "pmid-38266642",
+    "pmid-36889319"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "30874549"
+}

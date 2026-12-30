@@ -1,0 +1,30 @@
+{
+  "id": "par-feedback305",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 19,
+  "topics": [
+    "KCC2",
+    "GABA-A",
+    "WNK1",
+    "Chloride"
+  ],
+  "related": [
+    "finding:par-np305",
+    "finding:par-receiver305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Feedback",
+  "finding": "Receptor blockade in mature hippocampal cultures reduces surface KCC2 to 78% of control and shifts glycine reversal.",
+  "limits": "Acute blockade cannot establish chronic Np65 mediation in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-29176664"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "29176664"
+}

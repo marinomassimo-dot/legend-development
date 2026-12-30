@@ -1,0 +1,29 @@
+{
+  "id": "par-receiver305",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "GABA-A",
+    "KCC2"
+  ],
+  "related": [
+    "finding:par-bay305",
+    "finding:par-accl"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Receiving cell",
+  "finding": "Mean cortical inhibitory current amplitude was 27.5 versus 57.3 pA in neuronal Wwox loss versus pooled controls despite imposed chloride.",
+  "limits": "Spontaneous current cannot localize the lesion or determine native chloride polarity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

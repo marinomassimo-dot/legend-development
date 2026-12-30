@@ -1,0 +1,32 @@
+{
+  "id": "par-ov305",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "convergence305.md",
+  "line": 56,
+  "topics": [
+    "OV350",
+    "KCC2",
+    "SLC12A5",
+    "Chloride"
+  ],
+  "related": [
+    "finding:par-clock305",
+    "finding:par-path305",
+    "finding:par-site305"
+  ],
+  "context": "WWOX · cycle 305 · public research",
+  "endpoint": "Transport",
+  "finding": "OV350 shifts GABA reversal under imposed chloride load and delays late recurrent discharges in a separate slice assay.",
+  "limits": "11K denotes an inhibitor. Physiological clearance under repeated drive and WWOX benefit remain unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.28",
+  "evidence_sets": [
+    "pmid-36889319",
+    "pmid-41709000"
+  ],
+  "show_limits": true,
+  "source_blob": "28cced56d6ac24923934505741eb97549c56cb82",
+  "portfolio": "RP-082",
+  "pmid": "36889319"
+}
