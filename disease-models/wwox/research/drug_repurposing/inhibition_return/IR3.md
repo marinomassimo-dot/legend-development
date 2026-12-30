@@ -40,3 +40,16 @@ The model takes resting voltage, threshold, resistance and time constant from th
 **Timing matters even below threshold.** With no added leak and reversal −53 mV in the first half of the grid, veto exceeds or equals ten points in 641/1,152 profiles and facilitation reaches five points in 262. The latter split 251/361 when GABA starts before the drive, 11/345 between zero and four ms, and 0/446 later. These strata have different draws. They motivate changing only timing within each draw. At −85 mV the same screening condition yields no such facilitation. Setting −40 mV is an intentionally extreme sensitivity test.
 
 [Somatic timing in mature rat cortical cells, abstract](https://pubmed.ncbi.nlm.nih.gov/12546824/) supplies a biological precedent for a change in sign with timing below spike threshold. A different compartment provides a counterexample. In [mouse prefrontal pyramidal cells P24–50, Figs. 1E–F and 2A,D](https://pmc.ncbi.nlm.nih.gov/articles/PMC10500977/), initial-segment GABA still suppresses firing at imposed reversal −50 mV with the GABA response timed to peak around the spike. Median within-sweep delay was 0.26 ms in 23 cells in the latency analysis. Ion channel availability, dendrites, axonal geometry and activity-dependent changes of reversal are absent from our passive model. Timing, location and excitation must be carried together in the next comparison.
+
+[Step and seed check](veto_validation.tsv). For the first 384 profiles (64 per cell-anchor and background stratum), halving the time step and refreshing both noise banks changed veto by at most 2.28 percentage points across leak and reversal settings. At −53 mV four of 1,152 paired gain contrasts changed side around the five-point threshold, counting zero-change reference rows in this denominator. This checks numerical stability only. The unknown physiological input range dominates any inference.
+
+## Conclusion and next questions
+
+Favor temporal localization before any metabolic or GABAergic escalation. Keep both comparison orders, including the holds for OV350 with creatine and ganaxolone with tiagabine. One objection changes the next comparison. A second window may look recovered simply because its denominator was weak. Read absolute first and later outputs alongside successful spike prevention and preservation of useful responses. A second reader supported the native-reversal gate. The fresh perspective also recognized the prior context. Neither counts as independent biological replication.
+
+1. Does a separate patch-seq sample reproduce the first vs later deficits?
+2. Do higher rates exacerbate them at matched pulse count?
+3. Does recovery differ across targets of the same somatic spike?
+4. When timing varies within the same artificial cell, can identical average input permit both failure and useful control?
+
+The [locked extension](transfer_design.md) distinguishes a biological transfer test from a model of timing and failure dependence.

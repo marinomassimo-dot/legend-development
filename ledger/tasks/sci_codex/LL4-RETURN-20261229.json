@@ -95,27 +95,60 @@
           "step": "Control somatic waveform",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR3.md section 1"
+          "evidence": "inhibition_return/IR3.md 1 Stable somatic waveform"
         },
         {
           "step": "Compare absolute vs position-matched output and gaps",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR3.md section 2"
+          "evidence": "inhibition_return/IR3.md 2 Denominator challenge"
         },
         {
           "step": "Model matched input and target gain",
-          "status": "IN_PROGRESS",
-          "owner": "SCI_CODEX"
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md The model challenge"
         },
         {
           "step": "Check glutamine and energy supply",
           "status": "DONE",
           "owner": "SCI_CODEX",
-          "evidence": "inhibition_return/IR3.md section 4"
+          "evidence": "inhibition_return/IR3.md 4 Glutamine or energy"
         },
         {
           "step": "Review rankings, Atlas and next questions",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "inhibition_return/IR3.md Conclusion and next questions"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "title": "IR4 Transfer and timing",
+      "steps": [
+        {
+          "step": "Test the depressed reference on held-out patch-seq mice",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Compare stimulus rates within shared pairs",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Check common-input target divergence",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Test timing, gain and failure distribution within profiles",
+          "status": "TODO",
+          "owner": "SCI_CODEX"
+        },
+        {
+          "step": "Review both orders, Atlas, evidence and next questions",
           "status": "TODO",
           "owner": "SCI_CODEX"
         }
@@ -123,9 +156,10 @@
     }
   },
   "CHECKPOINT": {
-    "last_verified_result": "IR3 sections 1, 2 and 4 checked. Stable presynaptic waveform, depressed reference and split late vs during-train evidence.",
-    "first_incomplete_work": "IR3 section 3. Finish the full MC stress grid and independent step check. See veto_design.md.",
-    "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d."
+    "last_verified_result": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders.",
+    "first_incomplete_work": "Test the depressed reference on held-out patch-seq mice",
+    "independent_update": "IR3 baseline 73 pairs in both orders, 232 base single-agent rows checked separately with orders.py. Next held-out transfer comparison frozen fdee3877d.",
+    "last_close": "2026-12-30T01:58:01Z"
   },
   "handoffs": {
     "IR-K1": {
@@ -156,5 +190,6 @@
   },
   "scope": "One window. Public disease data. Named specialists and bounded background reviews. No treatment guidance or new recurring activity.",
   "WAVE_1_RESULT": "IR1. Receptor voltage not sufficient. 23/27 Allen specimen prefixes show smaller first vs four-pulse recovery. Check matched trials. SYT2 sign changes with active-zone reference. Both ranking reviews held pending functional evidence.",
-  "WAVE_2_RESULT": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held."
+  "WAVE_2_RESULT": "IR2. PV RNA cannot identify release loss, Ckmt1 and Mpc2 joint signal weak after selection. Common 256 sweeps retain first vs train contrast. Both orders held.",
+  "WAVE_3_RESULT": "IR3. Stable soma at 250 ms coexists with a 61% first recovery and 47% absolute later response. The apparent first-versus-later rate difference fails omission. Timing and reversal need a within-profile comparison. Keep both orders."
 }
