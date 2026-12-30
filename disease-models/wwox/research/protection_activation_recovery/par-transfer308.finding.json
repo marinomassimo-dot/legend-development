@@ -1,0 +1,28 @@
+{
+  "id": "par-transfer308",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange308.md",
+  "line": 31,
+  "topics": [
+    "GABRD",
+    "Organoids",
+    "GABRA2"
+  ],
+  "related": [
+    "finding:par-regional308",
+    "finding:par-deep308"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Human exception",
+  "finding": "Human bulk organoids give the opposite relative GABRD signal. Both control libraries have zero GABRA2 counts.",
+  "limits": "One cell line, two controls. No correction for human maturation or cell composition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082"
+}

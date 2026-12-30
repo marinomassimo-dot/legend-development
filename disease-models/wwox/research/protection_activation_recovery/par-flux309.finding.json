@@ -1,0 +1,30 @@
+{
+  "id": "par-flux309",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target309.md",
+  "line": 30,
+  "topics": [
+    "KCC2",
+    "Potassium",
+    "GABA-A"
+  ],
+  "related": [
+    "finding:par-sign308",
+    "finding:par-physical308"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Ion evidence",
+  "finding": "Opposite potassium responses to transporter perturbation occur in differing synaptic conditions.",
+  "limits": "Distinct preparations and inhibitors. No drug comparison in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "pmid-20211979",
+    "pmid-37537840"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082",
+  "pmid": "20211979"
+}

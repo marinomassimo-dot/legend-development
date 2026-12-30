@@ -479,3 +479,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 306 · A higher inhibitory peak can hide a shorter response](sharing306.md) · A larger peak can hide less late current. Shared-cell comparisons remain underdetermined. Keep two energy comparisons conditional and the circuit pair on hold.
 
 [Cycle 307 · Can inhibition recover its timing as well as its peak?](window307.md) · Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position.
+
+[Cycle 308 · The same transporter can give opposite early and late readouts](exchange308.md) · Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion.
+
+[Cycle 309 · Which cell pays for stronger inhibition?](target309.md) · Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled.

@@ -102,6 +102,99 @@
         }
       ],
       "finished": "2026-12-30T11:02:15Z"
+    },
+    "OBJ_308": {
+      "order": 308,
+      "started": "2026-12-30T11:03:29Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/window307.md",
+      "steps": [
+        {
+          "step": "In public Wwox models, how robust are alpha2 and alpha3 availability relative to alpha1 and gamma2 to cell selection, RNA depth, region and normalization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange308.md"
+        },
+        {
+          "step": "Does chloride recovery follow a potassium trajectory exchanged across otherwise identical cells, or must intrinsic extrusion also change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange308.md"
+        },
+        {
+          "step": "Does agreement between two recipients disappear because of pre-gap subtraction, baseline correction, trial noise or different underlying responses?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange308.md"
+        },
+        {
+          "step": "Which of the two new modulator comparisons survives the strongest availability and functional counterexample, and what would make a second component redundant?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange308.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.31.json"
+        }
+      ],
+      "finished": "2026-12-30T11:10:16Z"
+    },
+    "OBJ_309": {
+      "order": 309,
+      "started": "2026-12-30T11:10:47Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/exchange308.md",
+      "steps": [
+        {
+          "step": "Does lower delta persist within mature granule-like cells, other hippocampal states and a separate postnatal Wwox perturbation screen, or does cell mixture explain it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target309.md"
+        },
+        {
+          "step": "Can an external potassium signal sufficient to mask chloride clearance survive feedback onto potassium, pH and finite cellular volume?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target309.md"
+        },
+        {
+          "step": "Across held-out events is late discordance between two targets repeatable, or can apparent disagreement arise with a common driver and imprecise measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target309.md"
+        },
+        {
+          "step": "Which sign of tonic inhibition is protective in the affected cell class, and how should a delta-independent response change the value of ganaxolone, AZD7325 and their partners?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/target309.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.32.json"
+        }
+      ],
+      "finished": "2026-12-30T11:19:14Z"
+    },
+    "OBJ_310": {
+      "order": 310,
+      "started": "2026-12-30T11:19:19Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/target309.md",
+      "steps": [
+        {
+          "step": "Does a postnatal cortical Pvalb signal survive matched guide and gene controls, and is a comparable thalamic stratum actually informative?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can stronger tonic conductance improve weak interneuron recruitment under a depolarizing reversal, yet reduce recruitment under another chloride or input history?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is response reliability better captured by spike timing, failures or absolute output across multiple intervals, with the recording order and baseline held comparable?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which partner could distinguish a phasic benefit from a tonic recruitment cost, and what direct functional or delivery result would rule it out?",
+          "status": "TODO"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "TODO"
+        }
+      ]
     }
   },
   "HANDOFFS": [
@@ -157,19 +250,19 @@
     }
   ],
   "RELEASE_STATUS": "Cycle 305 integrated locally. Remote pending correction in the regression runner inventory. No assumption of publication.",
-  "NEXT_ACTION": "In public Wwox models, how robust are alpha2 and alpha3 availability relative to alpha1 and gamma2 to cell selection, RNA depth, region and normalization? ",
+  "NEXT_ACTION": "Does a postnatal cortical Pvalb signal survive matched guide and gene controls, and is a comparable thalamic stratum actually informative? ",
   "SINAPSI": [
     {
       "cutoff": "2026-12-30T10:04:00Z",
       "revision": "30 December edition with subsequent 305 addendum",
       "impact": "Separate recruitment, presynaptic supply and receiving-cell response at equal work. Use previous Allen and chloride comparisons as baselines, avoid recounting shared P17 pools. Test Ca extrusion before crediting energy support. No adoption of a score or benefit.",
-      "application": "Cycles 306–307, sharing306.md shared cells and window307.md simultaneous outputs and selection. Two of ten dyads disagreed on raw late sign versus seven under combined checks. Retain full denominators. Carry the potassium waveform exchange from section 3.3 into 308. Prior decision in 305 already separated receptor availability from chloride clearance."
+      "application": "Cycles 306–307, sharing306.md shared cells and window307.md simultaneous outputs and selection. Two of ten dyads disagreed on raw late sign versus seven under combined checks. Retain full denominators. Carry the potassium waveform exchange from section 3.3 into 308. Prior decision in 305 already separated receptor availability from chloride clearance. Section 3.3 implemented analytically in cycle 308 exchange308.md and cross308.tsv. Waveform exchange can reverse an early effect. Matched genotype observations remain missing. Section 5, cycle 309 target309.md. Defined useful target effect with a weak-input guard. The split supports no stable raw direction and the published observations do not identify energetic cost per spike avoided."
     }
   ],
   "METHOD": "Free assessment plus Explore First 3.5 Experimental in each cycle. Galeno v2.0 for feasibility. Blind or fresh readers receive only the designated packet. End of run feedback once.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T11:02:15Z",
-  "LAST_VERIFIED_BASE": "a1cfeb7e8e2cab4df7da2a51a12c1c008b588679",
+  "UPDATED_UTC": "2026-12-30T11:19:19Z",
+  "LAST_VERIFIED_BASE": "ff776f142827e2418d6ca69ad3ab0c613abb1f15",
   "WAVE_306_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/sharing306.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/sharing306.md#next-four",
@@ -194,7 +287,7 @@
       "par-fork306"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/target309.md#next-four",
   "WAVE_307_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/window307.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/window307.md#next-four",
@@ -220,6 +313,59 @@
       "par-selection307",
       "par-partners307",
       "par-energy307"
+    ]
+  },
+  "WAVE_308_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange308.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/exchange308.md#next-four",
+    "review": "2026-12-30.31",
+    "decision": "Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion. No rank change. Adult occupancy, delivery and receptor availability answer different questions. One rationale weakened without any inferred change in absorption.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T11:10:16Z",
+    "reviewed_pairs": [
+      "ganaxolone-tiagabine",
+      "ganaxolone-ov350",
+      "azd7325-ov350",
+      "aut00206-ov350",
+      "ov350-creatine"
+    ],
+    "graph": [
+      "par-physical308",
+      "par-sign308",
+      "par-disp308",
+      "par-subunit308",
+      "par-deep308",
+      "par-regional308",
+      "par-transfer308",
+      "par-delta308",
+      "par-disagree308",
+      "par-exchange308"
+    ]
+  },
+  "WAVE_309_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/target309.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/target309.md#next-four",
+    "review": "2026-12-30.32",
+    "decision": "Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled. Delivery order unchanged. The new obstacle concerns cell identity and functional direction.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T11:19:14Z",
+    "reviewed_pairs": [
+      "ganaxolone-tiagabine",
+      "ganaxolone-ov350",
+      "azd7325-ov350",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-prox309",
+      "par-screen309",
+      "par-flux309",
+      "par-cost309",
+      "par-repeat309",
+      "par-output309",
+      "par-circuit309",
+      "par-cell309",
+      "par-opposed309",
+      "par-recipient309"
     ]
   }
 }

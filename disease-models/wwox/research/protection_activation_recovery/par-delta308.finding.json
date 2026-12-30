@@ -1,0 +1,30 @@
+{
+  "id": "par-delta308",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "exchange308.md",
+  "line": 35,
+  "topics": [
+    "Ganaxolone",
+    "GABRD",
+    "Tonic inhibition"
+  ],
+  "related": [
+    "finding:par-regional308",
+    "finding:par-transfer308",
+    "finding:par-phasic307"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Delta caveat",
+  "finding": "In a separate model, delta loss attenuated tonic response and ganaxolone protection against kindling. Verify the delta-dependent component explicitly.",
+  "limits": "A knockout is not a quantitative transfer curve for lower RNA. A phasic response can remain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "pmid-29602830"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082",
+  "pmid": "29602830"
+}

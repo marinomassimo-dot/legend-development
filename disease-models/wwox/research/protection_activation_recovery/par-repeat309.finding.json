@@ -1,0 +1,28 @@
+{
+  "id": "par-repeat309",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "target309.md",
+  "line": 38,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-disagree308",
+    "finding:par-simultaneous307"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Split records",
+  "finding": "Given raw between-target discordance in a half-split, no complementary half repeated its direction among ten reference dyads.",
+  "limits": "Forty-four matched contrasts, shared events and small halves. A different criterion changes the conclusion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082"
+}

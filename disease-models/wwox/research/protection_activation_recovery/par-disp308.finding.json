@@ -1,0 +1,28 @@
+{
+  "id": "par-disp308",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange308.md",
+  "line": 9,
+  "topics": [
+    "AZD7325",
+    "GABA-A",
+    "Delivery"
+  ],
+  "related": [
+    "finding:par-exposure307"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Exposure check",
+  "finding": "Adult tracer displacement supports brain engagement but cannot identify peri-somatic function or preserved arousal.",
+  "limits": "No joint exposure data or regional alpha2 efficacy in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "pmid-28013354"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082",
+  "pmid": "28013354"
+}

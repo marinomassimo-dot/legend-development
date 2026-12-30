@@ -7693,3 +7693,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The two modulators have evidence in separate circuits. An interaction with OV350 is unestablished.
 - [Cycle 307 · Can inhibition recover its timing as well as its peak?](protection_activation_recovery/window307.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-394 — Can a transient external potassium load change the sign of a chloride intervention?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 308 · RP-082.
+- **Causal statement:** An elevated extracellular potassium trajectory could transiently favor inward KCl transport and reverse an apparent intervention benefit at early times.
+- **Falsifying experiment / counter:** Weaken this mechanism if exchanging realistic potassium trajectories at matched chloride does not alter recovery. Test feedback and voltage independently.
+- **Transfer limit to WWOX:** An idealized transporter and separate rodent preparations provide no rate or benefit estimate for WOREE.
+- [Cycle 308 · The same transporter can give opposite early and late readouts](protection_activation_recovery/exchange308.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-395 — Which cell gains tonic inhibition and which loses recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 309 · RP-082.
+- **Causal statement:** Stronger inhibition could help control activity at the target while reducing recruitment of the inhibitory cell.
+- **Falsifying experiment / counter:** Drop the recruitment penalty if appropriate input still elicits timely inhibitory firing and late target restraint improves in the same preparation.
+- **Transfer limit to WWOX:** Different animal models and simulated ionic effects. No action on pediatric exposure inferred.
+- [Cycle 309 · Which cell pays for stronger inhibition?](protection_activation_recovery/target309.md) · RP-082
+- **Not medical advice.**

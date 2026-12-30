@@ -1,0 +1,28 @@
+{
+  "id": "par-disagree308",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "exchange308.md",
+  "line": 37,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-simultaneous307",
+    "finding:par-selection307"
+  ],
+  "context": "WWOX · cycle 308 · public research",
+  "endpoint": "Discordance audit",
+  "finding": "Both baseline correction and pre-gap subtraction alter agreement among simultaneous outputs in the same ten dyads.",
+  "limits": "Each sign criterion reuses the same reference events. No direct inference to biological reliability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.31",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "3d20f5008052cb67a49942cf602081a7da1e101a",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-output309",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "target309.md",
+  "line": 47,
+  "topics": [
+    "Inhibition",
+    "GABA",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-repeat309",
+    "finding:par-cost309"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Cost of control",
+  "finding": "A costly inhibitory response could reflect lost target restraint per released GABA even with normal presynaptic expenditure per unit released.",
+  "limits": "No concurrent ATP expenditure, release and target counterfactual. Ratios are meaningless when useful control vanishes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082"
+}

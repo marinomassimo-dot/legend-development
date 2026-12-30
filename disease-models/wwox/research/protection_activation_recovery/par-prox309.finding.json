@@ -1,0 +1,28 @@
+{
+  "id": "par-prox309",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "target309.md",
+  "line": 7,
+  "topics": [
+    "GABRD",
+    "PROX1",
+    "GABRG2"
+  ],
+  "related": [
+    "finding:par-regional308",
+    "finding:par-subunit308"
+  ],
+  "context": "WWOX · cycle 309 · public research",
+  "endpoint": "Within hippocampus",
+  "finding": "The lower excitatory Gabrd signal remains on both sides of the Prox1 detection split in matched P17 profiles.",
+  "limits": "One mutant molecule in the putative mature subset. No recoverable animal precision.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.32",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "ff6d9bb6ed0aa524877c66056f37b30c832d12a1",
+  "portfolio": "RP-082"
+}

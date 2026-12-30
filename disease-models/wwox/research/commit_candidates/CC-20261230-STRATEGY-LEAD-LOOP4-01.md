@@ -9,3 +9,11 @@ A larger peak can hide less late current. Shared-cell comparisons remain underde
 ### [Cycle 307 · Can inhibition recover its timing as well as its peak?](../protection_activation_recovery/window307.md)
 
 Add AZD7325 plus OV350 and ganaxolone plus OV350 as conditional research holds. Resolve duration and native chloride before either. Three other comparisons retain position. The two modulators have evidence in separate circuits. An interaction with OV350 is unestablished.
+
+### [Cycle 308 · The same transporter can give opposite early and late readouts](../protection_activation_recovery/exchange308.md)
+
+Weaken the general delta-dependent tonic rationale for ganaxolone plus tiagabine. All five comparisons stay on hold. Separate potassium history from intrinsic chloride extrusion. An idealized transporter and separate rodent preparations provide no rate or benefit estimate for WOREE.
+
+### [Cycle 309 · Which cell pays for stronger inhibition?](../protection_activation_recovery/target309.md)
+
+Weaken the rationale for ganaxolone plus tiagabine. Retain all four comparisons on hold. Separate the recipient of tonic inhibition from the cell whose firing is to be controlled. Different animal models and simulated ionic effects. No action on pediatric exposure inferred.
