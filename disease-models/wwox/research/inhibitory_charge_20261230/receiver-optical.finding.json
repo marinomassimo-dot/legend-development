@@ -1,0 +1,29 @@
+{
+  "id": "receiver-optical",
+  "source": "n4.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "KCC2",
+    "GABA",
+    "OV350"
+  ],
+  "related": [
+    "finding:receiver-history",
+    "finding:receiver-mosaic"
+  ],
+  "context": "External low-magnesium mouse slices, reanalysis of Fig. 4 and S8 of the same experiment family.",
+  "endpoint": "Paired optical response sign before, after and late",
+  "finding": "After events, 15/15 pyramidal cells flipped sign, compared with 1/10 just before. Only four of twelve interneurons in two recordings were evaluable immediately after. An endogenous receptor check supports transient reversal.",
+  "limits": "Driving force proxy. Eight additional interneurons triggered bursts with the probe. Return of sign alone does not establish restored magnitude or proper firing. No WWOX or compound comparison.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-39414774"
+  ],
+  "source_blob": "6a860b2cea55bd0b82b504a963bbf1d602cbf177",
+  "line": 16,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-30",
+  "show_limits": true
+}

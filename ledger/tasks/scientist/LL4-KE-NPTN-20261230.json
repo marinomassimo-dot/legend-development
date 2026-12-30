@@ -29,7 +29,7 @@
     "Replay and consolidate locally"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_charge_20261230/",
-  "CURRENT_STATE": "A conductance loss can spare Cl by reducing load. Compare natural recovery to imposed load. Calcium, pH or loading could make the pair redundant or only remove harm.",
+  "CURRENT_STATE": "Low beta2 relative to beta3 and gamma2 is a tissue clue in the selected human panel. A recipient-specific explanation needs directional transfer at matched maturation. Disagreement across contexts would limit attribution.",
   "INTERNAL_EDGES": [
     "Count common collections once."
   ],
@@ -142,18 +142,48 @@
       "steps": [
         {
           "step": "Does altered Cl precede or follow activity?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
         },
         {
           "step": "How would scaffold loss differ from receptor loss?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
         },
         {
           "step": "Can calcium handling explain altered recovery despite preserved KCC2 abundance?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
         },
         {
           "step": "Where is an added inhibitory window useful rather than costly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Does the author pipeline support the same ratio?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does this transfer to S-KO tissue?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does it hold at similar excitatory state and depth?",
+          "status": "TODO"
+        },
+        {
+          "step": "Could the inhibitory compartment or a different model reverse it?",
           "status": "TODO"
         },
         {
@@ -188,6 +218,14 @@
     "decision": "Guard against response per arrival and conditioning on seizure burden. AUT00206 is a comparator only. OV350 improved a separate drug comparison.",
     "gap": "Neither drug nor the combination has direct WWOX transfer, free co-exposure or human target engagement verified.",
     "next": "Test temporal and calcium alternatives including a substrate change caused by the first compound.",
+    "release": "Local only"
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T16:28:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_charge_20261230/n4.md",
+    "decision": "Track sign and magnitude and count triggered bursts. Add common calcium history as rival to a dual lesion.",
+    "gap": "Different neuronal contexts and no paired WWOX observation.",
+    "next": "Test beta subunit composition against coding models, authors, tissue and nuclei at matched state.",
     "release": "Local only"
   }
 }
