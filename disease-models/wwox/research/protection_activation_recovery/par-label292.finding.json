@@ -1,0 +1,29 @@
+{
+  "id": "par-label292",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "accessory292.md",
+  "line": 19,
+  "topics": [
+    "Fgf14",
+    "Wwox",
+    "Sst",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-a292",
+    "finding:par-ip292"
+  ],
+  "context": "WWOX · cycle 292 · public research",
+  "endpoint": "Guide differential",
+  "finding": "Fgf14 is modestly higher in labelled Pvalb profiles, with little evidence for a shared Wwox RNA change across cell classes.",
+  "limits": "Sparse target evidence in Sst and layer 6.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.15",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "044c2ab2fb08733dd9d8b0d8bab19408763290f0",
+  "portfolio": "RP-082"
+}

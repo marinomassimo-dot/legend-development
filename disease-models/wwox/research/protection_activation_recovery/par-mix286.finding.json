@@ -1,0 +1,29 @@
+{
+  "id": "par-mix286",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling286.md",
+  "line": 17,
+  "topics": [
+    "Syt2",
+    "Cplx1",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-split285",
+    "finding:par-len286"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Assignment check",
+  "finding": "The unresolved category accounts for more than the entire pooled Syt2 excess.",
+  "limits": "One pool per genotype. Guide tissue differs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "gse158684",
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082"
+}

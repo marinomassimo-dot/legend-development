@@ -1,0 +1,30 @@
+{
+  "id": "par-dl260",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "boundary260.md",
+  "line": 21,
+  "topics": [
+    "GJA1",
+    "GJB6",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:par-tm260",
+    "finding:par-sw260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Distributed load",
+  "finding": "Local supply can change sign if sodium spreads but the acid shift persists at the donor site.",
+  "limits": "Inventory sensitivity and abstract evidence for coupling only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-22025386",
+    "pmid-27785828"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "22025386"
+}

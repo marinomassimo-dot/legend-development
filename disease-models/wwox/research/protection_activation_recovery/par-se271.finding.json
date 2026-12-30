@@ -1,0 +1,27 @@
+{
+  "id": "par-se271",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "firing271.md",
+  "line": 17,
+  "topics": [
+    "KCNJ11",
+    "Lactate"
+  ],
+  "related": [
+    "finding:par-di271"
+  ],
+  "context": "WWOX · cycle 271 · public research",
+  "endpoint": "Sensitivity",
+  "finding": "Two-sided exchangeability fraction for mean contrast 0.411 in 92378 partitions.",
+  "limits": "Donor identity and label exchangeability unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.93",
+  "evidence_sets": [
+    "pmid-34766906"
+  ],
+  "show_limits": true,
+  "source_blob": "05a0118a72c17db87d4e1b5f90bedd691db242e5",
+  "portfolio": "RP-082",
+  "pmid": "34766906"
+}

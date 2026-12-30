@@ -1,0 +1,28 @@
+{
+  "id": "par-te252",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary252.md",
+  "line": 19,
+  "topics": [
+    "pH",
+    "HCN1",
+    "Synaptic release"
+  ],
+  "related": [
+    "finding:par-ph251"
+  ],
+  "context": "WWOX · cycle 252 · public research",
+  "endpoint": "Terminal comparison",
+  "finding": "Bouton, active-zone and preterminal axon pH signals need separate measurements.",
+  "limits": "Peripheral and cultured central observations. No simultaneous HCN protocol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.74",
+  "evidence_sets": [
+    "pmid-21172612",
+    "pmid-28793259"
+  ],
+  "show_limits": true,
+  "source_blob": "07ea46e6cf477373586a2d86c0da89656e733664",
+  "portfolio": "RP-082"
+}

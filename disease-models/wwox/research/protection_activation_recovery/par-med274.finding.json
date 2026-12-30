@@ -1,0 +1,28 @@
+{
+  "id": "par-med274",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ion274.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "pH",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ion274"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Curve reanalysis",
+  "finding": "Published median curves reach pH 7.17 in PV and 7.09 in pyramidal cells. Half-return at 2.34 and 4.12 event lengths from onset.",
+  "limits": "Curve sensitivity only. Individual times and function are unavailable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-37034992"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "37034992"
+}

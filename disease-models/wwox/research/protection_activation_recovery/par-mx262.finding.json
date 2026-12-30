@@ -1,0 +1,27 @@
+{
+  "id": "par-mx262",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "excursion262.md",
+  "line": 9,
+  "topics": [
+    "HCN1",
+    "HCN2"
+  ],
+  "related": [
+    "finding:par-ds262"
+  ],
+  "context": "WWOX · cycle 262 · public research",
+  "endpoint": "Common excursion",
+  "finding": "Resistance-group sag gap +0.314 mV at equal current becomes −0.007 at equal excursion in 55 cells.",
+  "limits": "Only seven mice have both resistance groups.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.84",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "a7540fa716d9ff037cfac80c8a45dddb8778c9d7",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-dn260",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "boundary260.md",
+  "line": 29,
+  "topics": [
+    "WWOX",
+    "SLC38A3",
+    "GLUL",
+    "ATP1A2"
+  ],
+  "related": [
+    "finding:par-dl260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Changing denominator",
+  "finding": "Slc38a3 was lower per astrocyte-enriched profile, higher relative to Atp1a2 and lower relative to Glul.",
+  "limits": "One nuclear pool per arm. Cell state can drive each comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-tm260",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 19,
+  "topics": [
+    "Astrocytes",
+    "pH",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-rv260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Time window",
+  "finding": "A late acid peak may outlast a sodium transient. Combining separate peaks as synchronous gives a different threshold from the recovery state.",
+  "limits": "Different cells, no paired time-resolved substrate flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-8757252"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "8757252"
+}

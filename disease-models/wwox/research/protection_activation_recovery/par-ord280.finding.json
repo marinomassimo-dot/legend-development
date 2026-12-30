@@ -1,0 +1,26 @@
+{
+  "id": "par-ord280",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 17,
+  "topics": [
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-coverage280"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Chronology",
+  "finding": "95,011 sweep-pairs start at label 0, 410 start at 1. Order by onset.",
+  "limits": "Mouse r2.1 only, excluding longer protocols from 12-pulse comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082"
+}

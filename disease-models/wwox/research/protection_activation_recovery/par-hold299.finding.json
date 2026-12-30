@@ -1,0 +1,33 @@
+{
+  "id": "par-hold299",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "sensor299.md",
+  "line": 27,
+  "topics": [
+    "Syt7",
+    "Release",
+    "Roscovitine"
+  ],
+  "related": [
+    "finding:par-ca299",
+    "finding:par-cell299",
+    "finding:par-transfer297"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "Decision",
+  "finding": "Calcium buffering must preserve the timing and total effect of inhibition before considering any amplification.",
+  "limits": "Control experiment only. No WOREE exposure demonstration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "pmid-34622493",
+    "pmid-28521135",
+    "pmid-18588979",
+    "pmid-20822897"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082",
+  "pmid": "34622493"
+}

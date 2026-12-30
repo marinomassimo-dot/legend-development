@@ -1,0 +1,28 @@
+{
+  "id": "par-ko291",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "driver291.md",
+  "line": 5,
+  "topics": [
+    "SV2A",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-node290"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Cell-type test",
+  "finding": "Conditional Sv2a loss in Pvalb and Sst has different time courses in mice.",
+  "limits": "Different ascertainment. Loss cannot specify drug effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "pmid-39753304"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082",
+  "pmid": "39753304"
+}

@@ -338,10 +338,134 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 [ATP1A2, ATP1B2 and FXYD1](../drug_repurposing/pump_reserve/README.md) · Follow-up to cycle 241. Retain the joint comparison of local ATP, sodium, potassium and glutamate at matched release and evoked work. The P series has separate numbering. No delivery or functional promotion.
 
+[Cycle 242 · Does an astrocyte protect pH at the expense of weak recruitment?](state242.md) · Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold.
+
+[Cycle 243 · Which part of the extracellular pH response persists?](phase243.md) · Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question.
+
+[Cycle 244 · Does the glial pH signal survive matching and where is the ketone receptor?](program244.md) · Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects.
+
+[Cycle 245 · Can bulk glial changes and ketone responses be assigned to one mechanism?](contrast245.md) · Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs.
+
+[Cycle 246 · When do stronger inputs reveal two different pH responses?](split246.md) · Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts.
+
+[Cycle 247 · Can bicarbonate move in opposite directions within one astrocyte?](local247.md) · Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes.
+
+[Cycle 248 · Is a redox-sensitive Kv7 subtype hidden by the aggregate channel signal?](redox248.md) · Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens.
+
+[Cycle 249 · A larger relative increase need not identify the affected interneuron](subunit249.md) · Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation.
+
+[Cycle 250 · Repeating the selection process changes the meaning of an exceptional pair](search250.md) · Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available.
+
+[Cycle 251 · An effective recovery process can temporarily make firing harder](pump251.md) · Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating.
+
+[Cycle 252 · Potassium clearance can uncover a voltage cost of recovery](boundary252.md) · Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling.
+
+[Cycle 253 · A slower successful spike and a failed spike need different denominators](arrival253.md) · Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number.
+
+[Cycle 254 · Potassium can modify performance without identifying the pH signal](state254.md) · Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state.
+
+[Cycle 255 · When occupied time changes, check the denominator for staying and entering](duration255.md) · Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal.
+
+[Cycle 256 · A dentate-enriched bicarbonate signal survives ordinary mixing](source256.md) · Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure.
+
+[Cycle 257 · Two sites of bicarbonate transport and a chemical interaction before entry](tails257.md) · Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison.
+
+[Cycle 258 · A regional RNA contrast, a local buffer and the meaning of a stronger second response](resolution258.md) · Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons.
+
+[Cycle 259 · When available glucose and active glucose use diverge](origin259.md) · Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure.
+
+[Cycle 260 · Can a sodium signal change who receives glutamine?](boundary260.md) · Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input.
+
+[Cycle 261 · When a doubling of voltage sag needs little change in channel gain](voltage261.md) · Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance.
+
+[Cycle 262 · Equal current, equal excursion and equal minimum voltage give different answers](excursion262.md) · Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks.
+
+[Cycle 263 · A better intracellular pH can coexist with a weaker glutamate driving force](trade263.md) · Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake.
+
+[Cycle 264 · When can astrocytes improve bicarbonate influx and glutamate uptake together?](window264.md) · Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional.
+
 ## Linked analysis · presynaptic NAD supply and consumption
 
 [WWOX-null terminal recovery and SARM1](../presynaptic_nad_20261229/README.md) · Following cycle 241, separate new NAD production from slower consumption and reduced work. Test local loss before adding a SARM1 probe. Preserve absolute repeated release per starting population. The linked report includes the conflicting compound 55 source tables and the adverse distal NR response.
 
-## Linked analysis · evoked recruitment and recovery
+[Cycle 265 · First-spike timing and current threshold can select different explanations](recruitment265.md) · Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative.
+
+[Cycle 266 · Is a delayed first spike a channel signature or a sampling effect?](independent266.md) · Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity.
+
+[Cycle 267 · Could a small cortical acid tail change a potassium brake?](current267.md) · Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart.
+
+[Cycle 268 · A cell may normalize its pH while another remains acidified](return268.md) · Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks.
+
+[Cycle 269 · Is the neuronal proton response specific to parvalbumin cells?](exchange269.md) · Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently.
+
+[Cycle 270 · More fuel and less access can coexist](access270.md) · Retain lactate as a state-dependent control and require first and second absolute responses.
+
+[Cycle 271 · Entry into activity and sustaining a driven response are different questions](firing271.md) · Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional.
+
+[Cycle 272 · Why an increase in evoked rate can miss poor access to a weak stimulus](charge272.md) · Preserve weak access and matched late output together. No channel-specific or delivery upgrade.
+
+[Cycle 273 · Is a delayed neuronal pH signal enough to explain delayed re-entry?](lag273.md) · Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy.
+
+[Cycle 274 · The largest acid shift and the latest recovery occur in different cells](ion274.md) · Creatine plus pyruvate holds mechanism rank 3. Require better detection at matched false alarm rates and preserved late restraint. A larger PV acid shift does not imply later recovery.
+
+[Cycle 275 · Bicarbonate transport separates models and separates endpoints](split275.md) · Reject a shared direction for SLC4A8/SLC4A10 RNA. Keep creatine plus pyruvate conditional on useful detection beyond altered baseline gain.
+
+[Cycle 276 · Recruiting the inhibitory neuron and delivering inhibition](target276.md) · A larger paired-pulse ratio can conceal weaker absolute second excitation of interneurons. Keep AUT00206 pairs on hold until deficient drive is separated from intrinsic firing.
+
+[Cycle 277 · Which neuron is asked to do more work?](burden277.md) · Voltage changes cannot identify a differential recovery defect when work hardly overlaps. Separate extra drive to interneurons from extra release onto pyramidal cells.
+
+[Cycle 278 · Does greater inhibitory drive leave a useful second response?](fork278.md) · New held comparison of (+)-EU1180-453 (experimental research compound) with creatine. Paired GABA measurements excluded failed trials. Joint RNA detection has almost no discriminatory power.
+
+[Cycle 279 · Is an inhibitory signature a recovery signal?](history279.md) · A simple cortical shift predicts the GABA markers but conflicts on NPY and POU3F4. The IT KATP gain depends on large errors. Exclude one repeated-amplitude field pending event analysis.
+
+[Cycle 280 · What is actually preserved from command to response?](pulse280.md) · Flexible mixtures can satisfy the signs with very small shifts. Event fits reproduce every populated scalar tested. Only 40.2% of Pvalb output series have one timed spike and a usable response at every position.
+
+[Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](later281.md) · At similar first amplitudes, later inhibition separates projections. At 20 Hz 48/169 connections change direction between ratio and difference, all with at least one wrong-sign denominator.
+
+[Cycle 282 · A paired intervention in developing inhibitory neurons](combined282.md) · Add ALCAR plus alpha-lipoic acid at equal research position 6. Human developmental interneuron GABA accumulation improved under challenge. Contribution of either constituent and late WWOX inhibition remain open.
+
+[Cycle 283 · Extracellular GABA and useful inhibition can move in opposite directions](clearance283.md) · Selective inhibitory support weakens. A slower GABA clearance could imitate the signal. Pvalb Klf5 RNA is lower against both controls in an independent perturbation resource.
+
+[Cycle 284 · A smaller first inhibitory response can look more sustainable](signal284.md) · Klf5 is a weakly specific lead. Conditional PGC-1α loss highlights release timing. Ppargc1a perturbation in Pvalb nuclei unexpectedly accompanies lower Wwox RNA.
+
+[Cycle 285 · Can the maturation program itself influence Wwox?](promoter285.md) · Ppargc1a perturbation accompanies an unusually low Wwox RNA signal. A mouse cortical promoter interval overlaps both factors. Independent conditional RNA depends on sample depth.
+
+[Cycle 286 · An open promoter and a narrow window for an energy signal](coupling286.md) · An open promoter is common among matched genes. Reduced Wwox RNA under Ppargc1a guides survives long-gene normalization. Separate induction from timely energy recruitment.
+
+[Cycle 287 · A terminal can need both stable supply and removal of damaged mitochondria](mobility287.md) · Presynaptic immobilization and renewal can help in different settings. Pvalb transcripts diverge. One fitted latency cannot measure release jitter.
+
+[Cycle 288 · Test whether a moving mitochondrion leaves an uncovered interval](specimen288.md) · Compare CPR1-B and trans-MiM111 separately with creatine at equal research position 24. A recent departure may differ from stable absence. Hold 8015-P2 plus creatine.
+
+[Cycle 289 · Which contrast actually survives the change of measurement?](contrast289.md) · Weaken the bulk RNA rationale for the two mitofusin combinations. Add NB6 plus pyruvate as a tissue-only timing comparison at equal research position 24.
+
+[Cycle 290 · What survives when transmission starts to fail?](failure290.md) · Weaken the extrapolation of ALCAR effects to between-train recovery. Keep the two-component comparison for within-train output. Separate missing events from successful timing.
+
+[Cycle 291 · Which failures belong in the denominator?](driver291.md) · Keep the ALCAR and alpha-lipoic acid comparison conditional. Frequency and bulk transmitter signals are inadequate. No added component for an inferred SV2A deficit.
+
+[Cycle 292 · Is channel availability the same as the ability to fire again?](accessory292.md) · No prioritization change from Fgf14. Scn8a junction checks become more informative than another total transcript estimate.
+
+[Cycle 293 · Does a gain in sodium availability preserve inhibitory output?](channel293.md) · Add PW1028 and PW0204 each with creatine on hold. PW1028 is the better first tissue comparator. No active position moves.
+
+[Cycle 294 · When failure begins before high demand](cost294.md) · Add relutrigine plus creatine on hold. Separate the pre-existing synaptic loss from a further deficit under high drive. Check Gabrg2 inclusion before proposing a receptor partner.
+
+[Cycle 295 · Can channel history or receptor composition change the sign?](history295.md) · Weaken the rationale for ganaxolone plus tiagabine from this splice signal. A lower fraction coexists with increased inclusion tags. Keep the pair held.
+
+[Cycle 296 · Does an inhibitory connection recover beyond its first returning spike?](interval296.md) · Time has value as a comparator. Preserve the two branch-specific laboratory contrasts without inferring an energetic defect.
+
+[Cycle 297 · Shared recovery in time and between cells](same297.md) · Separate the first returning event, subsequent mean and every individual response. Same-cell input and output have very sparse common support.
+
+[Cycle 298 · Does a similar exon fraction reflect the same change in two brain regions?](cortex298.md) · Keep both combinations held. Challenge the apparent Syt2 loss against full counts, region and cell identity.
+
+[Cycle 299 · Two release sensors and a reversal of priority](sensor299.md) · Advance the timing question to Syt7. Keep roscovitine plus EGTA-AM only as a control on hold.
+
+[Cycle 300 · When late excitation recruits inhibition](circuit300.md) · Split delayed recruitment from replenishment. Nuclei alone do not localize inhibitory failure.
+
+[Cycle 301 · Vesicle delivery and the narrowing of an SST hypothesis](refine301.md) · Downgrade the exceptional SST contrast against safe guides. Retain the target-fixed control experiment.
+
+[Cycle 302 · Technical return, anatomical transfer and a receptor control](repeat302.md) · Do not infer a cortical receptor switch or a channel rescue target from fractions.
+
+[Cycle 303 · The animal labels that change the conclusion](robust303.md) · Prefer the direction of Nptn for validation, not a directional receptor intervention. Start with two non-drug contrasts.
+
+[Cycle 304 · Which recovery is worth pursuing?](last304.md) · Prioritize the recruitment route by interval comparison. Test Np65 separately from calcium clearance and energy.
 
 [Kepler parallel series from cycle 273](../evoked_recovery_20261229/README.md) · Distinguish restored event supply from effective inhibition. The separate K numbers preserve the ordered series above.

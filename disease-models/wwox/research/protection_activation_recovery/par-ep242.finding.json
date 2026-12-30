@@ -1,0 +1,29 @@
+{
+  "id": "par-ep242",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "state242.md",
+  "line": 9,
+  "topics": [
+    "SLC4A4",
+    "Astrocyte",
+    "pH"
+  ],
+  "related": [
+    "finding:par-de242",
+    "finding:nbc-ph-alternate"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "Evoked acidity",
+  "finding": "In the external mouse study all 14 induced animals have a lower signed pH integral than all 7 controls.",
+  "limits": "Power overlap does not establish equal work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

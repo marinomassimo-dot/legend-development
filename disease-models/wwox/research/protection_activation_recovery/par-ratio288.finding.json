@@ -1,0 +1,30 @@
+{
+  "id": "par-ratio288",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 45,
+  "topics": [
+    "ATP",
+    "ADP",
+    "pH"
+  ],
+  "related": [
+    "finding:par-near288",
+    "finding:par-risk288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "An apparently opposite result",
+  "finding": "A relative nucleotide signal separated by occupancy under repeated trains. Loss of a vesicle signal gap can occur as both responses deteriorate.",
+  "limits": "Perceval is distinct from an ATP-only reporter and the population pH trace cannot correct each region.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-23891000",
+    "pmid-26126824"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "23891000"
+}

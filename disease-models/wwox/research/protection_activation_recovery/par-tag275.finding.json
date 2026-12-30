@@ -1,0 +1,27 @@
+{
+  "id": "par-tag275",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split275.md",
+  "line": 19,
+  "topics": [
+    "SCAR12",
+    "SLC4A8",
+    "SLC4A10"
+  ],
+  "related": [
+    "finding:par-den275"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "P47T comparison",
+  "finding": "Three-region average ratio is 0.702 of WT in P47T. Dropping whole tags gives 0.666–0.777.",
+  "limits": "Repeated suffixes analysed together. One family of observations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082"
+}

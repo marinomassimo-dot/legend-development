@@ -1,0 +1,27 @@
+{
+  "id": "par-lo268",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "return268.md",
+  "line": 5,
+  "topics": [
+    "pH",
+    "Cleft"
+  ],
+  "related": [
+    "finding:par-fc267"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Local sign",
+  "finding": "At mouse calyx activity raises cleft pH and reduces presynaptic pH in different reporter series.",
+  "limits": "Very fast bursts and incomplete spatial resolution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-31964719"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "31964719"
+}

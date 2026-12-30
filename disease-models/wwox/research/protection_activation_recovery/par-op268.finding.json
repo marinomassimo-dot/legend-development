@@ -1,0 +1,27 @@
+{
+  "id": "par-op268",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "return268.md",
+  "line": 9,
+  "topics": [
+    "SLC9A1",
+    "pH"
+  ],
+  "related": [
+    "finding:par-mi268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Other direction",
+  "finding": "Cortical culture hyperactivity can acidify extracellular sites via sodium proton exchange.",
+  "limits": "Does not establish the exchanger isoform or WWOX effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-28254883"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "28254883"
+}

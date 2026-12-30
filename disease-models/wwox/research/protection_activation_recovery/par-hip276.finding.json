@@ -1,0 +1,27 @@
+{
+  "id": "par-hip276",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "target276.md",
+  "line": 7,
+  "topics": [
+    "SLC4A8",
+    "SLC4A10",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-syn275"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Hippocampal reversal",
+  "finding": "Slc4a8 retained-intron share is 39.5% and 20.3%. Effective-length weighting reverses the hippocampal ratio.",
+  "limits": "Sensitivity to annotation and weighting cannot establish a splicing event.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "gse158681"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082"
+}

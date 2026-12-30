@@ -1,0 +1,27 @@
+{
+  "id": "par-complete302",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 7,
+  "topics": [
+    "Cortex",
+    "P47T",
+    "Coverage"
+  ],
+  "related": [
+    "finding:par-prim298"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Completion",
+  "finding": "All 34 fixed sequencing prefixes are complete. All twenty cortical hashes and previous exon results agree.",
+  "limits": "Reanalysis of the same experiments.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "par-rp259",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "origin259.md",
+  "line": 50,
+  "topics": [
+    "WWOX",
+    "Glutamine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-ex259",
+    "finding:par-rt259",
+    "finding:par-ar259",
+    "finding:par-mi259"
+  ],
+  "context": "WWOX · cycle 259 · public research",
+  "endpoint": "Research choice",
+  "finding": "Separate unresponsive energy conversion from limited recruitment before pairing a precursor with metabolic support.",
+  "limits": "No joint rescue or demonstrated effective exposure in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.81",
+  "evidence_sets": [
+    "pmid-20418874",
+    "pmid-29083247",
+    "pmid-38266642"
+  ],
+  "show_limits": true,
+  "source_blob": "1b74129efbf673bb211c6ad1ac2be2c28be0d134",
+  "portfolio": "RP-082",
+  "pmid": "20418874"
+}

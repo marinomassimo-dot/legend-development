@@ -1,0 +1,27 @@
+{
+  "id": "par-gof277",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "burden277.md",
+  "line": 35,
+  "topics": [
+    "GRIN2D",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-release277"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Genetic counterexample",
+  "finding": "More inhibition coincided with increased action potential generation.",
+  "limits": "Mouse gain of function differs from short-term PAM exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-40200555"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "40200555"
+}

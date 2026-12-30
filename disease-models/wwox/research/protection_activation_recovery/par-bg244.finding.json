@@ -1,0 +1,29 @@
+{
+  "id": "par-bg244",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "program244.md",
+  "line": 7,
+  "topics": [
+    "SLC4A4",
+    "ATP1A2",
+    "KCNJ10",
+    "GJA1"
+  ],
+  "related": [
+    "finding:par-rg242"
+  ],
+  "context": "WWOX · cycle 244 · public research",
+  "endpoint": "Background challenge",
+  "finding": "Against 50 comparison genes Slc4a4 is 0.885, Atp1a2 0.962 and Gja1 0.778 in older P47T tissue.",
+  "limits": "Common cellular programs in external young tissue cannot resolve composition in older tissue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.66",
+  "evidence_sets": [
+    "gse215425",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "4023f2e5196100e74eed2425eed00b4234c9ba00",
+  "portfolio": "RP-082"
+}

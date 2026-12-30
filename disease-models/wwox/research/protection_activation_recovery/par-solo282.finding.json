@@ -1,0 +1,29 @@
+{
+  "id": "par-solo282",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "combined282.md",
+  "line": 15,
+  "topics": [
+    "CRAT",
+    "Lipoate",
+    "ALCAR"
+  ],
+  "related": [
+    "finding:par-resp282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Single-component rival",
+  "finding": "ALCAR alone sufficed for an aged rat brain CrAT endpoint. Lipoate alone suppressed lipid peroxidation.",
+  "limits": "No support for automatic synergy or restored protein lipoylation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "pmid-11854488",
+    "pmid-42624371"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082",
+  "pmid": "11854488"
+}

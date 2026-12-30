@@ -1,0 +1,10 @@
+shift	bound	transferred_fraction	B_C_fold	min_omit	max_omit
+loss	central	0.0832238	1.0	0.8306183	1.3513687
+loss	minimum_after_omission	0.0582086	1.2371389	1.0	1.7388788
+loss	maximum_after_omission	0.119986	0.7697251	0.6564992	1.0
+control	central	0.0857502	1.0	0.6943726	1.7106708
+control	minimum_after_omission	0.0621326	1.440149	1.0	2.4636208
+control	maximum_after_omission	0.1101182	0.3277143	0.1883791	1.0
+both	central	0.0422508	1.0	0.7890383	1.4539328
+both	minimum_after_omission	0.0298658	1.2988914	1.0	1.9526732
+both	maximum_after_omission	0.0583811	0.7116867	0.5753983	1.0

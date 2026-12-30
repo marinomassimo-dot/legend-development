@@ -1,0 +1,31 @@
+{
+  "id": "par-pur275",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split275.md",
+  "line": 33,
+  "topics": [
+    "Adenosine",
+    "Bicarbonate",
+    "pH"
+  ],
+  "related": [
+    "finding:par-ad268",
+    "finding:par-ar259",
+    "finding:par-cond274"
+  ],
+  "context": "WWOX · cycle 275 · public research",
+  "endpoint": "Purinergic alternative",
+  "finding": "Response to matched intracellular acidification varies with extracellular conditions and network state. Removing A1 restraint can also restore bursting.",
+  "limits": "Rat and mouse slice challenges. Same study families as 259 and 268.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.97",
+  "evidence_sets": [
+    "pmid-16364904",
+    "pmid-19625534"
+  ],
+  "show_limits": true,
+  "source_blob": "dbd2f81dcac6a57513f31f333e26e5ad7eca32af",
+  "portfolio": "RP-082",
+  "pmid": "16364904"
+}

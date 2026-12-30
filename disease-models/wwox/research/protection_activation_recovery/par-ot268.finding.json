@@ -1,0 +1,27 @@
+{
+  "id": "par-ot268",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "return268.md",
+  "line": 24,
+  "topics": [
+    "pH",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-fr268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Opposite trajectory",
+  "finding": "Bulk inferred intracellular pH can overshoot while extracellular acidity persists.",
+  "limits": "Pooled and different seizure paradigm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-3972923"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "3972923"
+}

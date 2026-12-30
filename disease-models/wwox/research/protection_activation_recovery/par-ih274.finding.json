@@ -1,0 +1,29 @@
+{
+  "id": "par-ih274",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "ion274.md",
+  "line": 32,
+  "topics": [
+    "HCN",
+    "pH",
+    "Kv7"
+  ],
+  "related": [
+    "finding:par-bc273",
+    "finding:par-cond274"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Channel specificity",
+  "finding": "Pipette pH 6.7 versus 7.1 shifts relay-cell Ih activation 2–3 mV negative.",
+  "limits": "Rat thalamus. No subunit or interval specificity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-10457065"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "10457065"
+}

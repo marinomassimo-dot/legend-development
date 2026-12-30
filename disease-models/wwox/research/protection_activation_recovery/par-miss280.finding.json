@@ -1,0 +1,28 @@
+{
+  "id": "par-miss280",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 21,
+  "topics": [
+    "PVALB",
+    "SST",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-coverage280",
+    "finding:par-verify280"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "What disappears",
+  "finding": "Complete spike timing versus complete fit and spike coverage falls from 78.4 to 40.2 percent for Pvalb outputs, 64.4 to 38.9 for Sst outputs.",
+  "limits": "Selection of connections and recordings. No inference on intrinsic failures.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082"
+}

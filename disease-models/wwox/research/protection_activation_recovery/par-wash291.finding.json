@@ -1,0 +1,29 @@
+{
+  "id": "par-wash291",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "driver291.md",
+  "line": 11,
+  "topics": [
+    "SV2A",
+    "Activity",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-lt291",
+    "finding:par-rest290"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Activity during washout",
+  "finding": "Match activity during recovery to separate retained drug effect and persistent synaptic change.",
+  "limits": "No matched WWOX exposure evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "pmid-22292611"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082",
+  "pmid": "22292611"
+}

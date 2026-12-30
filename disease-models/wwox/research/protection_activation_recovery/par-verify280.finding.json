@@ -1,0 +1,27 @@
+{
+  "id": "par-verify280",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pulse280.md",
+  "line": 19,
+  "topics": [
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ord280",
+    "finding:par-field279"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Scalar control",
+  "finding": "Every populated first, second, paired ratio, initial and single-recovery field tested is reconstructed from chronological fits.",
+  "limits": "Some extra computable values. No raw trace re-fitting.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082"
+}

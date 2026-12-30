@@ -1,0 +1,28 @@
+{
+  "id": "par-match296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 32,
+  "topics": [
+    "Time",
+    "Pvalb",
+    "Matching"
+  ],
+  "related": [
+    "finding:par-order296",
+    "finding:par-pregap296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Paired history",
+  "finding": "Only 25 Pvalb output connections qualify for a strict matched comparison in both recording orders.",
+  "limits": "Both orders still leave possible selection and drift.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

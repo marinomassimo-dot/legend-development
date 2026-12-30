@@ -1,0 +1,28 @@
+{
+  "id": "par-load277",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "burden277.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-time277"
+  ],
+  "context": "WWOX · cycle 277 · public research",
+  "endpoint": "Load changes the comparison",
+  "finding": "At +20 pA Pvalb cells fired a median 19 spikes and IT cells 3. Late changes were −1.102 and −0.507 mV.",
+  "limits": "Room preparation. Non-Wwox and unequal workload.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.99",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "83202cf28ec3578aa6f88c2e2417d8d170f02c04",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

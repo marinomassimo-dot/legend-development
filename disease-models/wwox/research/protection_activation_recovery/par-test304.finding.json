@@ -1,0 +1,30 @@
+{
+  "id": "par-test304",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "last304.md",
+  "line": 23,
+  "topics": [
+    "Recruitment",
+    "Energy",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-order304",
+    "finding:par-fork304",
+    "finding:par-decision303"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "Remove the main premise",
+  "finding": "Interval and direct-drive contrasts remain informative if the metabolic explanation fails.",
+  "limits": "The direct comparison is untested in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "allen-synphys-r2-1",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082"
+}

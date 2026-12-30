@@ -1,0 +1,28 @@
+{
+  "id": "par-state289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 37,
+  "topics": [
+    "Movement",
+    "Timing",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-all289",
+    "finding:par-task288"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Motion support",
+  "finding": "Only two of 22 first-panel session and polarity strata support a tight time and baseline comparison among all visual units.",
+  "limits": "Relaxing support changes the population estimated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

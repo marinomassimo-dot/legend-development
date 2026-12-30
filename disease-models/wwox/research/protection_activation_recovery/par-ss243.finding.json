@@ -1,0 +1,31 @@
+{
+  "id": "par-ss243",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "phase243.md",
+  "line": 15,
+  "topics": [
+    "ATP",
+    "Astrocyte",
+    "Potassium",
+    "SLC4A4"
+  ],
+  "related": [
+    "finding:par-de242",
+    "finding:par-er243"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Supply signal",
+  "finding": "K stimulation can increase glial ATP while reducing glial respiration.",
+  "limits": "Spike blockade alters tissue workload. No isolated WWOX result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-29378955",
+    "pmid-21976511"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "29378955"
+}

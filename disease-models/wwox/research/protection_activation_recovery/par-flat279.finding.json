@@ -1,0 +1,27 @@
+{
+  "id": "par-flat279",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 23,
+  "topics": [
+    "PVALB",
+    "Inhibition",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ipsc278"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Position audit",
+  "finding": "All 10,521 complete mouse condition vectors in the nested amplitude field repeat the same values at 12 pulse positions.",
+  "limits": "Restricted to r2.1 small. Independent scalar fields differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082"
+}

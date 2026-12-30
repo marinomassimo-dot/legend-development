@@ -1,0 +1,28 @@
+{
+  "id": "par-start302",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "repeat302.md",
+  "line": 9,
+  "topics": [
+    "Fgf14",
+    "Cortex",
+    "P47T"
+  ],
+  "related": [
+    "finding:par-complete302",
+    "finding:par-fg298"
+  ],
+  "context": "WWOX · cycle 302 · public research",
+  "endpoint": "Fgf14 starts",
+  "finding": "Junction fraction for the shorter protein increases without more absolute hits.",
+  "limits": "Sparse counts. No change of protein demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.25",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "60ddd11e4b53200a260f534b301cbb3040290480",
+  "portfolio": "RP-082"
+}

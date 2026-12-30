@@ -1,0 +1,32 @@
+{
+  "id": "par-de273",
+  "classification": "EXPANSION",
+  "reading_depth": "partial_fulltext_read",
+  "source": "lag273.md",
+  "line": 23,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Lactate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-cu273",
+    "finding:par-et273",
+    "finding:par-de272"
+  ],
+  "context": "WWOX · cycle 273 · public research",
+  "endpoint": "Decision",
+  "finding": "Require initial weak access and late output while checking local buffering, work and substrate use.",
+  "limits": "No WWOX combination effect demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.95",
+  "evidence_sets": [
+    "pmid-27358457",
+    "pmid-24647960"
+  ],
+  "show_limits": true,
+  "source_blob": "3fb78aaf4a3a89838e093c911ad3b9e261779ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

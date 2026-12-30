@@ -1,0 +1,30 @@
+{
+  "id": "par-trunc284",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "signal284.md",
+  "line": 11,
+  "topics": [
+    "PPARGC1A",
+    "Kcnc1",
+    "Syt2",
+    "Cplx1"
+  ],
+  "related": [
+    "finding:par-pgc284"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "A direction trap",
+  "finding": "Higher disrupted coactivator RNA accompanies lower maturation markers.",
+  "limits": "Exon structure is specific to the conditional model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "pmid-40669459",
+    "pmid-25339750"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082",
+  "pmid": "40669459"
+}

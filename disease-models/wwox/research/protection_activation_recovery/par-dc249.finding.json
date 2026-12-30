@@ -1,0 +1,29 @@
+{
+  "id": "par-dc249",
+  "classification": "EXPANSION",
+  "reading_depth": "queried_not_full_read",
+  "source": "subunit249.md",
+  "line": 15,
+  "topics": [
+    "Inhibition",
+    "Glutathione",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-su249",
+    "finding:par-rg249"
+  ],
+  "context": "WWOX · cycle 249 · public research",
+  "endpoint": "Decision",
+  "finding": "Pair recruitment with timed downstream inhibition and principal-cell phase fidelity.",
+  "limits": "No WWOX combination result or exposure advantage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.71",
+  "evidence_sets": [
+    "pmid-25649132",
+    "pmid-20164340"
+  ],
+  "show_limits": true,
+  "source_blob": "277085b0a3294a7d6e4e2338212fbf71923f1ae5",
+  "portfolio": "RP-082"
+}

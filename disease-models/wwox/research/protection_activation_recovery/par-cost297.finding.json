@@ -1,0 +1,28 @@
+{
+  "id": "par-cost297",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "same297.md",
+  "line": 17,
+  "topics": [
+    "Sampling",
+    "Time",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-impact297",
+    "finding:par-order296"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Reliability limit",
+  "finding": "Four of 25 show both changes in each order. Only seven could satisfy this under any partition of the observed matches.",
+  "limits": "Secondary check. One match on one side in 21 connections.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082"
+}

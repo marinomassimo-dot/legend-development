@@ -1,0 +1,8 @@
+# Cycle 252 · does restoration unmask inhibition?
+
+1. Begin with two competing voltage contributions. A drop in pericellular potassium makes potassium reversal more negative. Outward pump current also drives hyperpolarization, but a drop in external potassium can reduce pump turnover. Find the boundary at which these effects oppose rather than reinforce one another. Keep sodium loading, extracellular volume and recruitment visible. A model must admit sign reversals. Distinguish voltage, input resistance and the next spike.
+2. Seek evidence for intraterminal acidification, alkalinization and time dependence. Insist on the reporter compartment, firing pattern and temperature. Reassess the proposed coupling between local pH and HCN in light of absent or opposing observations.
+3. Identify experiments measuring potassium and extracellular space under altered astroglial coupling. Correct for changes in recruited axons. Distinguish a concentration difference from amount, geometry or synchronized discharge. A failure to demonstrate gain-of-coupling with matched stimulation should keep the direction open.
+4. Adjudicate how creatine plus pyruvate, NAC plus sulforaphane and a Kv7 / ketone control can each fail even when their immediate proxies improve. Compare spontaneous activity with commanded output.
+
+Second reading. Substrate demand and protection may be compatible with fewer spikes. Determine whether increased reliability of the surviving response or reduced rescue of a weak command is being measured. No direct WWOX inference from a generic voltage model. Use public primary data and keep assumptions explicit.

@@ -1,0 +1,32 @@
+{
+  "id": "par-jc257",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "tails257.md",
+  "line": 25,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-cb257",
+    "finding:par-pa256"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Joint chemistry",
+  "finding": "Apparent additional effect changes sign across conditions. Conjugate can release parent.",
+  "limits": "No WWOX pair evidence. Neural work and chemical exposure unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "pmid-34202008",
+    "pmid-20541518",
+    "pmid-34638900",
+    "pmid-31145451"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082",
+  "pmid": "34202008"
+}

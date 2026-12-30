@@ -1,0 +1,29 @@
+{
+  "id": "par-co269",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "exchange269.md",
+  "line": 25,
+  "topics": [
+    "SLC9A1",
+    "SLC8A1",
+    "Calcium"
+  ],
+  "related": [
+    "finding:par-cl269",
+    "finding:par-al269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Ion cost",
+  "finding": "An injury model supports a sodium and calcium cost of acid extrusion.",
+  "limits": "Severe deprivation and reoxygenation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-16339021"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "16339021"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-bouton294",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 11,
+  "topics": [
+    "Bouton",
+    "pH",
+    "Transmission"
+  ],
+  "related": [
+    "finding:par-pause294"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Proton cost",
+  "finding": "Holding pH greatly attenuates synaptic suppression with preserved pump current in a different preparation.",
+  "limits": "Different illumination and excitatory projection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-27524609"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "27524609"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-de268",
+  "classification": "EXPANSION",
+  "reading_depth": "dataset_only",
+  "source": "return268.md",
+  "line": 34,
+  "topics": [
+    "pH",
+    "Adenosine",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-tc268",
+    "finding:par-ad268",
+    "finding:par-ot268"
+  ],
+  "context": "WWOX · cycle 268 · public research",
+  "endpoint": "Decision",
+  "finding": "Prioritize the interval between glial and neuronal pH recovery for testing sodium and response.",
+  "limits": "No paired WWOX outcome.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.90",
+  "evidence_sets": [
+    "pmid-27358457",
+    "pmid-19625534"
+  ],
+  "show_limits": true,
+  "source_blob": "cb5dbced005d68a4de72b50e96c6295b2bab6ea8",
+  "portfolio": "RP-082",
+  "pmid": "27358457"
+}

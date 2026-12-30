@@ -1,0 +1,27 @@
+{
+  "id": "par-mi256",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "source256.md",
+  "line": 15,
+  "topics": [
+    "SLC4A4",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-dg256",
+    "finding:par-sp256"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Mixture envelope",
+  "finding": "Under nonnegative average-profile contamination the upper dentate-like ratio stays below 0.58 across two panels and three depth choices.",
+  "limits": "Bound conditional on anchor and source assumptions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-la242",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "state242.md",
+  "line": 11,
+  "topics": [
+    "SLC4A4",
+    "pH",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-ep242",
+    "finding:par-rs241"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "Late signal",
+  "finding": "At recording seconds 70–90 the re-centered extracellular pH mean difference is −0.01132. Median difference is −0.00313.",
+  "limits": "The mean need not describe most animals. No ATP or second input measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "pmid-33033238"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082",
+  "pmid": "33033238"
+}

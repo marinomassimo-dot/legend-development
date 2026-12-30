@@ -1,0 +1,29 @@
+{
+  "id": "par-bc257",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "tails257.md",
+  "line": 9,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-lo257",
+    "finding:par-fc256"
+  ],
+  "context": "WWOX · cycle 257 · public research",
+  "endpoint": "Terminal classes",
+  "finding": "P17 cortex B/C fold 2.619, hippocampus 1.032 for putative coding paths.",
+  "limits": "Low abundance and shared sequence. No junction or protein result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.79",
+  "evidence_sets": [
+    "gse158682",
+    "gse158681",
+    "pmid-31040187"
+  ],
+  "show_limits": true,
+  "source_blob": "27f30f2c2f252610f7768147aefbec94a9372899",
+  "portfolio": "RP-082"
+}

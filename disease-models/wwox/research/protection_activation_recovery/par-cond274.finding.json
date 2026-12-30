@@ -1,0 +1,28 @@
+{
+  "id": "par-cond274",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ion274.md",
+  "line": 28,
+  "topics": [
+    "Adenosine",
+    "GABA",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rev274"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Input conductance",
+  "finding": "Adenosine more than doubled CA3 target conductance. Reversal recovery under receptor blockade was inconclusive.",
+  "limits": "Separate rat assays. A reduced depolarizing response may protect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-22496577"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "22496577"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-vivo274",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "ion274.md",
+  "line": 22,
+  "topics": [
+    "Chloride",
+    "pH",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-lag274"
+  ],
+  "context": "WWOX · cycle 274 · public research",
+  "endpoint": "Independent timing check",
+  "finding": "Cortical chloride began recovery as fast firing ended. Acidification evolved more slowly than chloride loading.",
+  "limits": "Five anaesthetized mice. No cell-class comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.96",
+  "evidence_sets": [
+    "pmid-28973889"
+  ],
+  "show_limits": true,
+  "source_blob": "0d1f2ff00a8180d229bb7b48ed0e21a431136fe0",
+  "portfolio": "RP-082",
+  "pmid": "28973889"
+}

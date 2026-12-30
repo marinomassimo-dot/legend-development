@@ -1,0 +1,27 @@
+{
+  "id": "par-es256",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "source256.md",
+  "line": 17,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-mi256"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Escape condition",
+  "finding": "Erasing the decline requires substantial selective target enrichment within the model.",
+  "limits": "Ambient RNA can be selective. No measured correction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "gse158684",
+    "pmid-36240767"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

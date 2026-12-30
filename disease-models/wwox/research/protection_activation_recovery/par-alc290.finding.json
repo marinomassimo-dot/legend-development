@@ -1,0 +1,28 @@
+{
+  "id": "par-alc290",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 17,
+  "topics": [
+    "ALCAR",
+    "Timing",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-ap290"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Train maintenance",
+  "finding": "In aged mice, ALCAR exposure raises normalized 100 Hz steady response and shortens estimated synaptic delay.",
+  "limits": "Excitatory auditory relay. No WWOX or alpha-lipoic acid comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-29656010"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "29656010"
+}

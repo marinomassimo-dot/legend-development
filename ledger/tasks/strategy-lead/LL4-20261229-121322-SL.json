@@ -1,0 +1,1535 @@
+{
+  "TASK_ID": "LL4-20261229-121322-SL",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "strategy-lead",
+  "PRIORITY": "Operator",
+  "OBJECTIVE": "LEGEND Loop 4. Start at cycle 242 with astrocytic pH, coupling, recruitment, redox and energy in WWOX research.",
+  "SCOPE": "Public sources only. Hybrid delegation, independent blind review when useful, authorized scientific specialists and final harness feedback. No laboratory reactivation, clinical or publication authority.",
+  "START_UTC": "2026-12-29T12:13:22Z",
+  "DEADLINE_UTC": "2026-12-29T20:13:22Z",
+  "BASE": "aefb1fc05",
+  "ACCEPTANCE_CRITERIA": "Four linked decisions and next questions per cycle, local registries, graph, paired timestamped rankings, report, self-evaluation.",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/protection_activation_recovery/recovery241.md"
+  ],
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent reader when consequential. No clinical claims.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Plan before each new analysis",
+    "Link four answers and remaining uncertainty",
+    "Validate derived views and paired decisions",
+    "Close window and report"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery on task/sl-loop4-242",
+  "INTERNAL_EDGES": [
+    "Count shared samples once across RNA analyses, including regional and pooled nuclear contrasts."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_242": {
+      "order": 242,
+      "steps": [
+        {
+          "step": "How do glial pH and Cx30/Cx43 coupling affect local K and weak responses?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "What distinguishes Kv7 from KATP and HCN in WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "Could redox recovery change near-threshold recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "Which energy comparisons preserve functional access?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.64.json"
+        }
+      ]
+    },
+    "OBJ_243": {
+      "order": 243,
+      "steps": [
+        {
+          "step": "Does the late extracellular acid shift occur in most animals or reflect subset and drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Does K clearance reduce a metabolic signal while reducing sodium load?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Separate Kv7 protection in somata from conduction under high potassium.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Separate pH-sensitive ATP and glutamate signals from real energy gain and determine which pairs merit testing.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.65.json"
+        }
+      ]
+    },
+    "OBJ_244": {
+      "order": 244,
+      "steps": [
+        {
+          "step": "Is bicarbonate handling selectively altered after adjusting for shared cell programs across regions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Does the potassium-versus-glutamate signal change direction in the same tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Can we distinguish GIRK, KATP, Kv7 and another BHB site at equivalent fuel and pH?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Which energy comparison minimizes a reduced-work artifact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.66.json"
+        }
+      ]
+    },
+    "OBJ_245": {
+      "order": 245,
+      "steps": [
+        {
+          "step": "Normalize Hcar2 and test transfer",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Separate shared glial state and genotype",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Ketone receptor versus fuel",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Pyruvate controls for pH, peroxide and work",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.67.json"
+        }
+      ]
+    },
+    "OBJ_246": {
+      "order": 246,
+      "steps": [
+        {
+          "step": "Mutant correlations and unrelated astrocyte comparisons",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Compartment-specific fast versus residual pH",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Oxidative supply and weak recruitment at constant glucose",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Distinguish extracellular pH versus A1 and peroxide chemistry",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.68.json"
+        }
+      ]
+    },
+    "OBJ_247": {
+      "order": 247,
+      "steps": [
+        {
+          "step": "Test pH versus calcium in astrocyte coupling",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "NBCe1 directional switches during voltage and sodium changes",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "Spacing versus nucleotide scarcity and purinergic feedback",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "Seek energy support with preserved afferent selectivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.69.json"
+        }
+      ]
+    },
+    "OBJ_248": {
+      "order": 248,
+      "steps": [
+        {
+          "step": "Local proton effects on glutamate transport at matched release",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "KCNQ oxidation, receptor signaling and WWOX linkage",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "Reporter-specific pH controls for energy estimates",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "Reassess paired redox support with delivery constraints",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.70.json"
+        }
+      ]
+    },
+    "OBJ_249": {
+      "order": 249,
+      "steps": [
+        {
+          "step": "Matched animal and guide controls on Kcnq5 and Gpx1",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Synapse specificity and Baylor transfer",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Oxidative stress versus compensated gain",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Comparator that distinguishes electrode recruitment and timing",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.71.json"
+        }
+      ]
+    },
+    "OBJ_250": {
+      "order": 250,
+      "steps": [
+        {
+          "step": "How do detection, intensity and inhibitory subtype affect the Kcnq5 result?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "When do muscarinic gating, peroxide and shunting predict opposing effects?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "What separates weak input effects of Kir, HCN and KATP from Kv7?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "Can paired support improve first recruitment at a cost to spike timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.72.json"
+        }
+      ]
+    },
+    "OBJ_251": {
+      "order": 251,
+      "steps": [
+        {
+          "step": "Do independent Wwox models preserve both the Kcnq5 and antioxidant directions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "Does electrogenic pump recovery itself block recruitment independent of ATP?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "How can astrocyte pH or K buffering change their relative timing with HCN?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "Which pair warrants a control for useful late output at equal first work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.73.json"
+        }
+      ]
+    },
+    "OBJ_252": {
+      "order": 252,
+      "steps": [
+        {
+          "step": "Could efficient potassium clearance unmask pump-driven inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "Is a relevant activity-linked pH shift localized inside axons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "When does extracellular volume distort coupling or potassium readouts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "Which pair preserves activation without increasing unprompted output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.74.json"
+        }
+      ]
+    },
+    "OBJ_253": {
+      "order": 253,
+      "steps": [
+        {
+          "step": "What changes first in PV output under HCN blockade, conduction speed or failures?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Are pump-sensitive voltage and failures paired within the same axons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Is the K to norepinephrine link local and how finely was it measured?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Which pair warrants a change in function or exposure priority?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.75.json"
+        }
+      ]
+    },
+    "OBJ_254": {
+      "order": 254,
+      "steps": [
+        {
+          "step": "Reconstruct monoamine responses against potassium and contemporaneous controls.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Separate locomotor state, opportunity and precision with source-level data.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Identify the feedback from noradrenaline to astrocyte pH, potassium uptake and extracellular volume.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Distinguish buffering from excess suppression for substrate plus recruitment modulation.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.76.json"
+        }
+      ]
+    },
+    "OBJ_255": {
+      "order": 255,
+      "steps": [
+        {
+          "step": "Separate state entry, duration and spectral amplitude in the public sleep data.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Compare clearance by time, slope and mass at matched peak load.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Test WWOX population support for glial and neuronal pH control.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Choose a functional antioxidant and energy comparison conditional on preserved recruitment.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.77.json"
+        }
+      ]
+    },
+    "OBJ_256": {
+      "order": 256,
+      "steps": [
+        {
+          "step": "Extend prior Wwox lineage controls to mature oligodendroglia and gene-length comparisons.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Challenge Slc4a4 source in excitatory neurons and test alternative explanations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Audit Gsr and Gclc as part of a coherent antioxidant pathway against cell state.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Identify tests of protection and recruitment that survive omission of the pooled RNA.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.78.json"
+        }
+      ]
+    },
+    "OBJ_257": {
+      "order": 257,
+      "steps": [
+        {
+          "step": "Cross-check dentate expression in Hipposeq and audit identifiable Slc4a4 splice features in Wwox tissue.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Evaluate neuronal bicarbonate direction under physiological load and matched K.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Separate extracellular pH sensitivity of cystine exchange from Slc7a11 abundance.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Evaluate pair selection conditional on extracellular chemistry, uptake and target access.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.79.json"
+        }
+      ]
+    },
+    "OBJ_258": {
+      "order": 258,
+      "steps": [
+        {
+          "step": "Can independent cell-specific reads discriminate the cortical tail contrast and resolve which cell type carries C?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "Can carbonic anhydrase or surface redistribution mimic abundance changes and change extracellular timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "Where can local pH change exceed the chemical bound or alter transmission by a faster route?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "What separates dose-specific chemical loss from biological gain in the paired comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.80.json"
+        }
+      ]
+    },
+    "OBJ_259": {
+      "order": 259,
+      "steps": [
+        {
+          "step": "Can direct healthy hippocampal junctions distinguish the dentate signal from astrocytic coverage, and does same-gene selection bias matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Does terminal regulation transfer to the developing glial state, including calcineurin, SNX27 and alternative splicing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Can altered pH selectively change recruitment of inhibition before changing principal-cell firing, and how does timing separate Kv7 and other channels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Which named pairs still distinguish protection from functional access once redox chemistry and paired output are both controlled?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.81.json"
+        }
+      ]
+    },
+    "OBJ_260": {
+      "order": 260,
+      "steps": [
+        {
+          "step": "Does the pH and sodium profile oppose glutamine supply or uptake?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Which K and sodium conditions would couple Cx exchange to actual pump work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Could a receiving cell limitation imitate reduced interneuron recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Which energy or redox combinations have a separable residual substrate target?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.82.json"
+        }
+      ]
+    },
+    "OBJ_261": {
+      "order": 261,
+      "steps": [
+        {
+          "step": "Are weak and saturating inhibitory responses dissociable in an acid load?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "Which compartment of Kv7, KATP and HCN predicts actual Wwox output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "Which redox effects preserve temporal signal without overactivation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "What reserve combination addresses a gradient-limited response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.83.json"
+        }
+      ]
+    },
+    "OBJ_262": {
+      "order": 262,
+      "steps": [
+        {
+          "step": "Matched voltages in public cortical recordings",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Competing T and SK currents in alertness",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Glial pH and weak recruitment",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Timing-preserving metabolic comparisons",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.84.json"
+        }
+      ]
+    },
+    "OBJ_263": {
+      "order": 263,
+      "steps": [
+        {
+          "step": "Common support under voltage and excursion",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "History versus pulse order and channel inference",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "Glial voltage and afferent feedback",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "Redox versus glial voltage protection",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.85.json"
+        }
+      ]
+    },
+    "OBJ_264": {
+      "order": 264,
+      "steps": [
+        {
+          "step": "NBCe1 and EAAT joint drive",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Cx30 Cx43 sodium versus K in recipient sites",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Oxidative constraint on transfer at fixed voltage",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Pair timing challenge",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.86.json"
+        }
+      ]
+    },
+    "OBJ_265": {
+      "order": 265,
+      "steps": [
+        {
+          "step": "Join measured recruitment and passive properties in the same mouse cortical cells.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Test whether Kcnq5 or its alternatives predict threshold in the Pvalb family beyond known context.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Distinguish a redox association from cell subtype, access and quality.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Translate signs back to Wwox profiles and conditional comparisons.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.87.json"
+        }
+      ]
+    },
+    "OBJ_266": {
+      "order": 266,
+      "steps": [
+        {
+          "step": "Separate fitted overdrive, timing and the stimulus grid in public Pvalb recordings.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Test exon detection, intronic signal and expression-matched alternatives.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Seek independent warm visual cortex data retaining the original endpoints where feasible.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Determine which comparator could distinguish timing from a metabolic recruitment defect in WWOX.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.88.json"
+        }
+      ]
+    },
+    "OBJ_267": {
+      "order": 267,
+      "steps": [
+        {
+          "step": "Map measured pH changes to voltage-specific M-current bounds",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/current267.md"
+        },
+        {
+          "step": "Estimate the smallest K or voltage change to reverse the comparison",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/current267.md"
+        },
+        {
+          "step": "Separate ATP-supported phosphoinositide from KATP recovery",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/current267.md"
+        },
+        {
+          "step": "Protect later performance while preserving weak input",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/current267.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.89.json"
+        }
+      ]
+    },
+    "OBJ_268": {
+      "order": 268,
+      "steps": [
+        {
+          "step": "Compare synaptic and interstitial pH",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Test the causal order of intracellular acid and adenosine",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Dissociate early input and persistent response",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Decide which recovery combinations need timing controls",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.90.json"
+        }
+      ]
+    },
+    "OBJ_269": {
+      "order": 269,
+      "steps": [
+        {
+          "step": "Assess neuronal sodium proton exchange during recovery",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Test exchange pathways in independent Wwox RNA contexts",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Identify conditions for sodium or calcium cost of restoring pH",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Separate proton coupled supply from reserve",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.91.json"
+        }
+      ]
+    },
+    "OBJ_270": {
+      "order": 270,
+      "steps": [
+        {
+          "step": "Lactate availability versus access to activity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Resolve HCAR1 proton and carbon mechanisms",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Audit sustained transmission and matched work",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Reassess reserve pairs and the discriminating endpoint",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.92.json"
+        }
+      ]
+    },
+    "OBJ_271": {
+      "order": 271,
+      "steps": [
+        {
+          "step": "Quantify lactate response in depolarized cortex",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Evaluate the Kcnj11 comparison including single omissions",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Audit stimulus, denominators, overlap and subgroup clues",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Bound what would move a paired priority",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.93.json"
+        }
+      ]
+    },
+    "OBJ_272": {
+      "order": 272,
+      "steps": [
+        {
+          "step": "Separate a threshold shift from gain at sustained drive",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Test opposing threshold constraints in Wwox cortical recordings",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Audit current-grid and rheobase alignment",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Apply the results to the paired weak and late decision",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.94.json"
+        }
+      ]
+    },
+    "OBJ_273": {
+      "order": 273,
+      "steps": [
+        {
+          "step": "How much neuronal acidification can still be present after glial pH reset, allowing for missing records?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Can cell-type-specific recruitment or release failure be identified in this interval?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Which pH-sensitive conductances can explain a fall in excitability at fixed potassium?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Could a creatine plus substrate gain in late output be explained by changes in pH alone?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md"
+        },
+        {
+          "step": "Update registries, graph and paired rankings. Select next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-29.95.json"
+        }
+      ]
+    }
+  },
+  "HANDOFFS": {
+    "242-Q2": {
+      "method": "Independent public reader, medium",
+      "question": "Discriminate Kv7, HCN and KATP using direct WWOX and channel physiology.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:17:05Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Ion reader. PMID 34634460 Table 1, Methods, 6B-C and PMID 16840518 abstract. Sag not current. Distal fidelity can diverge from threshold. See disease-models/wwox/research/protection_activation_recovery/state242.md.",
+      "updated": "2026-12-29T12:20:06Z"
+    },
+    "242-B1": {
+      "method": "Independent blind reader, high, verdict and identities masked",
+      "question": "What could justify selecting one mechanism from cross-reference contrasts? Withhold candidate labels, prior decision and literature until reply.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:22:13Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Blind to verdict, targets and external sources, no reported recognition. No individual choice justified. A and B co-move, D increases, C sparse. Seek matched A/B functional change across animals. See state242.md.",
+      "updated": "2026-12-29T12:23:03Z"
+    },
+    "242-G": {
+      "method": "Galeno v2.0 method, medium",
+      "question": "Exposure and separation of target effects for ketones and redox pairs under different pH conditions.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:23:13Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent Galeno 2.0 read, public targeted sources. See state242.md. No pediatric joint exposure established. BHB and retigabine may overlap at Kv7. Extracellular NAC can lower free SFN.",
+      "updated": "2026-12-29T12:26:39Z"
+    },
+    "244-H": {
+      "method": "Primary evidence reader as hybrid fallback. Persistent thread list pending without delivery.",
+      "question": "What most weakens a neuronal HCAR2 inference in Wwox, including receptor localization vs ketone conversion?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:47:06Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review. Microgliosis challenges cell identity. CA1 ketone glycerides vs niacin differ in direction (Zampieri et al., Fig. 6). Same-work comparison against pyruvate needed. See program244.md.",
+      "updated": "2026-12-29T12:48:47Z"
+    },
+    "246-access": {
+      "method": "Independent background scientist using free reading and Explore First",
+      "question": "Constant glucose substrate and initial access. Seek a dissociation in non-WWOX or WWOX.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T12:59:53Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review, targeted. Herrera-López et al. doi:10.1371/journal.pone.0242309 recurrent CA3 versus mossy fiber input, zur Nedden 2011 salvage and A1, Ruusuvuori 2010 lactate and early pH. External circuits only.",
+      "updated": "2026-12-29T13:05:16Z"
+    },
+    "247-direction": {
+      "method": "Blind method, independent fresh context. Equations and outcomes withheld.",
+      "question": "Thermodynamic NBC transfer direction using public ionic values, no source or labels.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:09:28Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh blinded read without prior knowledge or formula. 1:2 ideal E=-70.77 mV. Predicted outward at -83, inward at -68.7 for fixed ions. Sensitivity to Na and CO2. Not an observed switch.",
+      "updated": "2026-12-29T13:10:11Z"
+    },
+    "248-transport": {
+      "method": "Independent Galeno-method reader, prior ranks withheld, e1b5ebe25",
+      "question": "Is redox support ready to test at neural exposures? Compare NAC, sulforaphane and redox plus fuel.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:16:04Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "delivery248 verified Galeno v2.0 e1b5ebe25 independent of rankings. Different route/age measures and SFN uptake interaction. No evidence of paired WOREE brain exposure, no clinical inference.",
+      "updated": "2026-12-29T13:20:38Z"
+    },
+    "249-K5": {
+      "method": "Independent fresh scientific challenge, background reader",
+      "question": "Alternative explanation for Kv7.5 RNA plus redox sensitivity and what connects to Baylor.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:30:18Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review kv249. Goff Fig6 cortical VIP enrichment and little PV RNA, Jing Fig7D PV Kv7.2 contribution. Distinguish intrinsic firing and late inhibitory output before inferring Kv7.5. No direct WWOX subunit evidence.",
+      "updated": "2026-12-29T13:34:19Z"
+    },
+    "250-BR": {
+      "method": "Blind Reviewer method, no shared context. Aggregate diagnostics only.",
+      "question": "What meaning can be attached to a joint threshold count when outcomes were selected after inspection? Name a stronger adversarial test.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:42:26Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind250 fresh blind audit. Hidden names, verdict, predictions. No recognition. Four-threshold dominance can be sparse for ordinary points. Compare maximum of weakest empirical percentiles across all ordered feature pairs per focal label. No functional claims.",
+      "updated": "2026-12-29T13:43:45Z"
+    },
+    "252-AX": {
+      "method": "Independent public physiology reader. No prior answers shown.",
+      "question": "What direct axonal measurement could discriminate a pH-induced HCN delay from ordinary pump recovery? Seek opposite or absent primary effect.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T13:59:07Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "axon252 targeted primary. PMID in PMC3021129 mouse motor terminal pH biphasic, preterminal no detected acidification. Bodzeta Figs 2H-I & reported S3B-C central cytosolic and active-zone reporters diverge. Matched local pH, sodium load, pump and HCN current. No WWOX mediation.",
+      "updated": "2026-12-29T14:05:48Z"
+    },
+    "254-ne": {
+      "method": "Independent physiological review, public sources, fresh context",
+      "question": "Is there a direct signed effect of noradrenaline on astroglial potassium, pH and volume?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:19:51Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public review adr254. Counterexamples in mouse olfactory glia and opposed K recovery measures. Separate concentration, volume, K mass and cell pH. PMID 42013853 abstract and doi:10.1186/s12964-026-03055-z Results, no WWOX inference.",
+      "updated": "2026-12-29T14:27:16Z"
+    },
+    "255-b": {
+      "method": "Independent blind method, no access to paper, plot labels, RNA or decision",
+      "question": "Infer feasible state-specific durations from marginal summary bounds before accepting a duration assignment.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:34:15Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh blinded method reader blind255, concealed labels and verdict, no recognition. W maps to V conditional on complete accounting. Bounds are necessary only and per-state risk times are missing. No peer ID or independent dataset.",
+      "updated": "2026-12-29T14:35:23Z"
+    },
+    "256-bic": {
+      "method": "Independent focused review, fresh context",
+      "question": "Resolve the strongest evidence for and against neuronal NBCe1 in growing hippocampus and consequences for interpreting nuclear RNA.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:47:16Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Bic256 independent physiology, public targeted results. PMID 21562261 verified via PMC3135169. Quantify neuronal NBCe1 versus extracellular and astrocyte pH without inferring chloride rescue from protein. Contrasts in PMID 37881493.",
+      "updated": "2026-12-29T14:55:11Z"
+    },
+    "257-exposure": {
+      "method": "Fresh Galeno-method 2.0 public review",
+      "question": "Does chemistry of NAC or sulforaphane change effective exposure to their partner before reaching a neural compartment?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T14:58:53Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "delivery257 verified Galeno v2.0 e1b5ebe25, full public mandate, no ranks. SFN-NAC reversible but no proof of joint delivery. PMC8508668 Fig2A-B mixed vs single, PMID31145451 Fig3 redox advantage.",
+      "updated": "2026-12-29T15:05:58Z"
+    },
+    "258-buffer": {
+      "method": "fresh Explore First 3.5 reader",
+      "question": "Distinguish extracellular carbonic anhydrase versus NBCe1 surface delivery under physiological activity with primary evidence. Public only.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T15:13:41Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "buffer258 targeted public primary. CA inhibition can invert the extracellular sign (Lamsa Fig 5A) and dissociate signal from carrier current (PMC10103014 Fig2, renal form). No WWOX inference.",
+      "updated": "2026-12-29T15:20:20Z"
+    },
+    "258-bounds": {
+      "method": "independent blind methods reviewer",
+      "question": "Masked competing molecular counts and two class coverage, healthy labels and effect withheld. Ask under which calibration an observed inclusion contrast would identify a source. No data lookups.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T15:33:03Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind258 reported no recognition. Masked gene, identities, other samples and verdict. 19.25x vs 8.22x observation sensitivity in first library, five informative flanked comparator units. Use local common exons with known mixtures.",
+      "updated": "2026-12-29T15:33:55Z"
+    },
+    "259-circuit": {
+      "method": "independent public circuit physiology",
+      "question": "Matched activity and pH sensitivity of inhibitory versus excitatory recruitment. Identify direct contrary result and transfer limits.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T15:59:57Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "circuit259 public targeted Explore First 3.5. PMC10010452 Fig2-4 at 7.2 pyramidal sum drops without mild comparator. PMC2553357, 10.1371/journal.pone.0140324 and PMC1924599 distinguish onset, output and disinhibition. No WWOX-dependent sign.",
+      "updated": "2026-12-29T16:07:06Z"
+    },
+    "259-gaba": {
+      "method": "Galeno 2.0 chemistry and exposure reader at zero history",
+      "question": "Does any new direct evidence support better inhibitory recruitment with glutamine or AUT00206 and pyruvate or creatine, especially versus a pH-only effect?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T16:13:23Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Galeno 2.0 and Explore First 3.5 external-method reader at 0a8d4b612. PMC6757603 Fig 5 vs PMC2290136 Fig 8 distinguish neuronal and astroglial transport, PMC3448902 Fig 7 buffer confound. No grant of joint access.",
+      "updated": "2026-12-29T16:20:27Z"
+    },
+    "259-mix": {
+      "method": "Blind Reviewer method, not persistent identity",
+      "question": "Before other anchors. Can a change of an unobserved positive mixture explain or constrain the direction of a tissue cassette effect? Hold out target sign, its scale, tissue and lead judgment.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T16:23:18Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh masked first sample, no recognition. Predicted lower aggregate for both path and matrix representations with fixed class fractions and recovery. Challenged sparse reference by reassigning three CA observations. Numerical limits checked by mixture259.py.",
+      "updated": "2026-12-29T16:24:08Z"
+    },
+    "260-eq": {
+      "method": "Blind Reviewer compact independent physics audit",
+      "question": "Predict ideal reversal without source equation, interpretation or results. Test impact of occupancy and proton coupling.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T17:14:30Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Fresh masked transport audit, no recognition. Predicted 6.38 then 5.05 mM ideal, dependence on chemical activities. Check detailed balance against model kinetics.",
+      "updated": "2026-12-29T17:15:16Z"
+    },
+    "261-timing": {
+      "method": "Fresh, independent physiology review. Public only. No private history.",
+      "question": "Do antioxidants preserve timing or weak recruitment independently of dampening activity? Seek direct and contrary evidence.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T17:36:26Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Cabungcal 2014 F6 and 7 suppression vs difference wave. Gclm mouse Fig 3E-I T current rescued, no threshold impairment in comparison. Wwox compound unnamed.",
+      "updated": "2026-12-29T17:39:23Z"
+    },
+    "262-design": {
+      "method": "Independent masked method reader. Withhold context, observed voltages, ranking and preferred mechanism.",
+      "question": "Choose resistance and voltage estimands for sag. Identify biases before cohort analysis.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T17:47:33Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Masked no known outcome. Reserved weak steps for R, pooled median excursion, same cells, joint cluster resampling. Shared extrema and fixed order limit inference.",
+      "updated": "2026-12-29T17:48:51Z"
+    },
+    "263-delivery": {
+      "method": "Galeno v2.0 fresh method reader, no counterpart access, neutral public pair",
+      "question": "Would NAC plus ceftriaxone be a credible exposure-matched transport control? Compare selective support, counterevidence and assay linkage for early cortical or afferent output.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:07:17Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Galeno v2.0 method b45c98bb9, partial independent. Separate single exposure reports, no paired WWOX. Rat SCI claim needs source and over-both confirmation. Require GSH and matching decay with maintained first response.",
+      "updated": "2026-12-29T18:11:54Z"
+    },
+    "264-neutral": {
+      "method": "Blind physical model check. No source-specific priors or proposed sign supplied. Independent before projections.",
+      "question": "Derive compatibility and relative benefits of two uphill transport mechanisms with different charges.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:18:36Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Blind to proposed equation. Independent constant CO2 a^5 k g 10^(3d) criterion and test case. Distinguish driving force from flux and absolute sign.",
+      "updated": "2026-12-29T18:19:17Z"
+    },
+    "265-threshold": {
+      "method": "Blind Reviewer, independent blank method reader. Withhold signs, gene prioritization, study and preliminary results.",
+      "question": "Which matched transport domains could generalize to low recruitment threshold and latency, conditional on cell type and passive resistance?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:32:36Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "threshold265 declared no recognition. Predicted Kcna1 best for latency then current and least for voltage, Kcnq2 alternative. Concern residual maturation and subtype. No prior data.",
+      "updated": "2026-12-29T18:33:17Z"
+    },
+    "266-func": {
+      "method": "Independent reader for physiological transfer. Public articles only. No ranking.",
+      "question": "What direct axonal or genetic evidence could falsify the link between Kv7.5 RNA and delayed recruitment in Pvalb interneurons, including pH and metabolism?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T18:47:02Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "func266 public physiology reader. Closest delay evidence supports Kv1.1 at axon origin, Kv7.5 was tested mainly in hippocampus. Include 1.25x relative command comparison. PMID 18466749 Figs 1-3 S3, 35691372 Figs 3-5. No direct temporal WWOX inference.",
+      "updated": "2026-12-29T18:50:43Z"
+    },
+    "267-competition": {
+      "method": "Hybrid independent physiology reader",
+      "question": "Does redox protection disinhibit or suppress weak recruitment in a native central circuit and what counterexample changes selection?",
+      "status": "REPLIED",
+      "utc": "2026-12-29T19:30:31Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "Independent public physiology reader competition267. Native ROS can support firing PMID 21248136 Fig 5, 21503158 Fig 4. Kv7 blockade improves first transmission and weakens late output in calyx 35256530 Fig 8. Separate experiments, no combination.",
+      "updated": "2026-12-29T19:34:07Z"
+    },
+    "268-blind": {
+      "method": "Blank Blind Reviewer method, no peer identity",
+      "question": "Independent quantitative critique of disjoint peak and recovery summaries under differential denominator changes, blinded to forecasts and identities.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T19:40:06Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind268 masked first pass, agreement conditional. Under nesting and nonnegativity, M minimum 2.583 vs 1.388 and C missing A must exceed 5.660 plus 34.09 times missing B mean. Linkage and absolute durations lacking. Method attribution only.",
+      "updated": "2026-12-29T19:40:45Z"
+    },
+    "269-G": {
+      "method": "Specialist delegate Galeno v2.0 at bc3c5f2ea",
+      "question": "Does the new concern with pH and MCT transport change the delivery interpretation of creatine-pyruvate versus creatine-lactate under matched glucose? Human central exposure priority.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T19:48:37Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "delivery269 Galeno 2.0 at bc3c5f2ea. Targeted results and abstracts. Atlas unavailable, local cycle 241 after first judgment. Keep creatine plus pyruvate as first of two lab comparisons, lactate active comparator. No paired delivery improvement. PMID 37634883, 24477453, 17997838, 35247821, 23951229.",
+      "updated": "2026-12-29T19:52:55Z"
+    },
+    "271-blind": {
+      "method": "Blind Reviewer method, blank comparative reader",
+      "question": "Audit of two masked normalized response groups before using the difference to select a mechanism.",
+      "status": "REPLIED",
+      "utc": "2026-12-29T20:01:46Z",
+      "runtime": "Codex blank context. Host model. No further delegation.",
+      "evidence": "blind271 first pass with identity and inference withheld, no recognition. Difference 0.348 independent Welch interval approx -0.47 to 1.16, no exclusive mechanism identified. Require matched baseline and donor-level contrast.",
+      "updated": "2026-12-29T20:03:27Z"
+    }
+  },
+  "CURRENT_STATE": "Cycles 242–273 complete. Thirty hybrid replies reconciled. Locally validated science and paired rankings through 2026-12-29.95 on task/sl-loop4-242 only. No land or remote publication. The next four questions are in lag273.md.",
+  "UPDATED_UTC": "2026-12-29T20:18:17Z",
+  "LAST_VERIFIED_BASE": "6ccfdcb85",
+  "WAVE_242_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/state242.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/state242.md#next-four",
+    "review": "2026-12-29.64",
+    "decision": "Resolve pH and potassium before choosing how to change excitability. The direction of retigabine plus BHB remains unresolved and the pair stays on hold. Separate exposures preserve existing bands. Brain ketone concentration and blood pH cannot establish local channel engagement.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:31:31Z"
+  },
+  "WAVE_243_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/phase243.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/phase243.md#next-four",
+    "review": "2026-12-29.65",
+    "decision": "Prioritize the early recovery interval. BHB plus creatine weakens for low-input recruitment. Preserve its separate reserve question. Keep exposure bands unchanged. The slice ketone concentration differs from the MRS range and compartment.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:39:50Z"
+  },
+  "WAVE_244_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/program244.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/program244.md#next-four",
+    "review": "2026-12-29.66",
+    "decision": "Identify the cell expressing Hcar2 before predicting BHB sensitivity. Distinguish the fuel and electrical effects. BHB plus creatine remains in B. Glyceride, monoester and free ketone measurements are not interchangeable.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:51:56Z"
+  },
+  "WAVE_245_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/contrast245.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/contrast245.md#next-four",
+    "review": "2026-12-29.67",
+    "decision": "Measure first recruitment separately from sustained output. Retain glucose and acellular peroxide controls for pyruvate pairs. Exposure tiers preserved. Pyruvate substitution and excess drug in buffer cannot define paired brain exposure.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T12:59:04Z"
+  },
+  "WAVE_246_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/split246.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/split246.md#next-four",
+    "review": "2026-12-29.68",
+    "decision": "Weaken uniform access claims for lactate pairs. Require separate afferent, recurrent and late readouts. Keep delivery tiers for lactate combinations. Mechanistic caution propagates without inferring lower absorption.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:07:40Z"
+  },
+  "WAVE_247_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/local247.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/local247.md#next-four",
+    "review": "2026-12-29.69",
+    "decision": "Measure local bicarbonate direction and sodium cost. Keep creatine combinations conditional on first recruitment without secondary spikes. No new paired delivery data. Experimental tissue exposure and restoration of reservoir size are separate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:14:56Z"
+  },
+  "WAVE_248_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/redox248.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/redox248.md#next-four",
+    "review": "2026-12-29.70",
+    "decision": "Prioritize the subtype test and antioxidant turnover. Inhibition alone can improve as fast coordination worsens. No paired brain exposure advantage. Verify free SFN species with NAC and distinguish IV tracer from absorbed pyruvate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:24:50Z"
+  },
+  "WAVE_249_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/subunit249.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/subunit249.md#next-four",
+    "review": "2026-12-29.71",
+    "decision": "Measure subtype and timing before attributing the recruitment problem to Kv7.5. Hold indiscriminate potentiation. No pair-specific delivery change. Channel engagement and useful timed output remain separate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:36:15Z"
+  },
+  "WAVE_250_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/search250.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/search250.md#next-four",
+    "review": "2026-12-29.72",
+    "decision": "Measure the terminal after recruitment. A hyperpolarizing recovery current can interfere with precisely timed transmission even with energy available. Keep delivery constraints unchanged. Transcript selection and control pharmacology supply no new combination exposure evidence.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:49:18Z"
+  },
+  "WAVE_251_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/pump251.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/pump251.md#next-four",
+    "review": "2026-12-29.73",
+    "decision": "Measure the interval between pump-dependent voltage recovery, neuron pH and evoked output. Do not equate extracellular pH with neuronal HCN2 gating. No new paired delivery result. Retain conditional exposure tiers.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T13:58:02Z"
+  },
+  "WAVE_252_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary252.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/boundary252.md#next-four",
+    "review": "2026-12-29.74",
+    "decision": "Compare potassium, space, local pH and spike transfer concurrently. No unqualified direction for increasing astroglial coupling. No pair-specific exposure change. Meclofenamate is a confounded assay probe only.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:08:00Z"
+  },
+  "WAVE_253_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/arrival253.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/arrival253.md#next-four",
+    "review": "2026-12-29.75",
+    "decision": "Keep spike timing, failures and postsynaptic output as separate endpoints. Do not join records across panels by row number. No new paired delivery result. Local perturbation evidence cannot establish useful joint exposure.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:18:12Z"
+  },
+  "WAVE_254_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/state254.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/state254.md#next-four",
+    "review": "2026-12-29.76",
+    "decision": "Separate entry, duration and accuracy. Record neuronal and astroglial pH separately before linking noradrenaline to state. No paired cortical exposure evidence. Performance conditional on an assigned concentration does not establish a delivery advantage.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:30:27Z"
+  },
+  "WAVE_255_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/duration255.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/duration255.md#next-four",
+    "review": "2026-12-29.77",
+    "decision": "Compare weak recruitment, continued activity and re-entry separately. Audit glial identity before attributing the pH signal. Neither a shift in wake occupancy nor a nuclear transcript can improve a joint exposure estimate.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:45:52Z"
+  },
+  "WAVE_256_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/source256.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/source256.md#next-four",
+    "review": "2026-12-29.78",
+    "decision": "Resolve neuronal pH, astrocyte pH and extracellular pH in parallel. Preserve uncertainty over cell source, flux and exposure. No effective paired neuronal concentrations were established. Changes in EPSCs crossed direction in a non-WWOX circuit.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T14:56:55Z"
+  },
+  "WAVE_257_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/tails257.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/tails257.md#next-four",
+    "review": "2026-12-29.79",
+    "decision": "Investigate the cortical terminal contrast separately. Weaken the simultaneous NAC plus sulforaphane assumption while retaining the timed comparison. Disposition weakens for simultaneous exposure. Reversible conversion and sparse adult CSF quantification leave use in the same neural compartment unverified.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T15:11:51Z"
+  },
+  "WAVE_258_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/resolution258.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/resolution258.md#next-four",
+    "review": "2026-12-29.80",
+    "decision": "Separate exposure, recruitment, pulse fidelity and late spikes. Decrease specificity of the tissue splicing interpretation and preserve time-matched antioxidant comparisons. The enzymatic and spike data do not establish brain exposure. Distinct rat regimens and endpoints leave co-exposure and any incremental functional effect unverified.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T15:57:59Z"
+  },
+  "WAVE_259_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/origin259.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/origin259.md#next-four",
+    "review": "2026-12-29.81",
+    "decision": "Require effective carbon use and a correct second response. Resolve sequence, cell source, membrane localization and input before assigning transport failure. Blood pH can shift without a detectable pyruvate rise. Muscle loading can dissociate from brain phosphocreatine. No paired pediatric target access demonstrated.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T17:10:41Z"
+  },
+  "WAVE_260_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/boundary260.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/boundary260.md#next-four",
+    "review": "2026-12-29.82",
+    "decision": "Weaken glutamine plus pyruvate as a general approach. Test usable carbon, local substrate entry and native inhibition under the same weak input. CSF, plasma and interstitial concentrations cannot substitute for one another. Keep the delivery tier conditional.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T17:29:55Z"
+  },
+  "WAVE_261_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/voltage261.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/voltage261.md#next-four",
+    "review": "2026-12-29.83",
+    "decision": "Match voltage history and measure weak recruitment. No channel pairing advanced on sag or transcript abundance. Neither current rescue nor an auditory difference wave establishes delivery of the relevant combination to its terminal.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T17:44:01Z"
+  },
+  "WAVE_262_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/excursion262.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/excursion262.md#next-four",
+    "review": "2026-12-29.84",
+    "decision": "Challenge the shared-sag interpretation on common support. Weaken broad clearance enhancement with NAC and retain weak response and plasticity checks. Sustained central exposure in a juvenile rat study does not demonstrate suitable exposure in WWOX. No delivery upgrade.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:05:51Z"
+  },
+  "WAVE_263_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/trade263.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/trade263.md#next-four",
+    "review": "2026-12-29.85",
+    "decision": "Retain conditional fuel comparisons. Require concurrent ion and pH measurements before inferring weak-response rescue or selecting enhanced uptake. Separate striatal exposure and neuronal GSH results do not demonstrate pair co-engagement.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:15:47Z"
+  },
+  "WAVE_264_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/window264.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/window264.md#next-four",
+    "review": "2026-12-29.86",
+    "decision": "Check uptake kinetics and weak activation separately at donor and receiver locations. Keep redox and energy pairs conditional. No dual exposure, astrocyte recovery and weak activation result in WWOX.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:30:16Z"
+  },
+  "WAVE_265_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/recruitment265.md#next-four",
+    "review": "2026-12-29.87",
+    "decision": "Keep Kv7 potentiation on hold. Separate delay, recruitment and delivered inhibition. Test for grid effects and an expression-matched alternative. There is no new paired exposure or WWOX delivery observation.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T18:42:44Z"
+  },
+  "WAVE_266_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/independent266.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/independent266.md#next-four",
+    "review": "2026-12-29.88",
+    "decision": "Weaken an RNA-driven rationale for retigabine with beta-hydroxybutyrate. Keep on hold and separate axonal delay from firing capacity. Preserve the exposure ceiling. A different preparation cannot identify which compound would reach the relevant process.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:28:33Z"
+  },
+  "WAVE_267_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/current267.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/current267.md#next-four",
+    "review": "2026-12-29.89",
+    "decision": "Keep candidate status. Measure voltage together with potassium and pH. Early recruitment and late transmission can move apart. No new evidence that paired exposures reach the required compartment and interval.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:35:40Z"
+  },
+  "WAVE_268_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/return268.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/return268.md#next-four",
+    "review": "2026-12-29.90",
+    "decision": "Prioritize joint neuronal pH and sodium recovery after glial pH normalizes. Maintain combination ranks. Require monocarboxylate flux controls before interpreting bicarbonate pharmacology.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:43:17Z"
+  },
+  "WAVE_269_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/exchange269.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/exchange269.md#next-four",
+    "review": "2026-12-29.91",
+    "decision": "Reject the directional transfer of the dentate pattern and the predicted cortical PV transcript deficit. Resolve transport and GABA physiology independently. Keep creatine with pyruvate ahead of lactate as a laboratory contrast. Neither oral pair has verified target exposure.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T19:54:45Z"
+  },
+  "WAVE_270_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/access270.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/access270.md#next-four",
+    "review": "2026-12-29.92",
+    "decision": "Retain lactate as a state-dependent control and require first and second absolute responses. No new paired delivery result or pediatric inference.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:00:15Z"
+  },
+  "WAVE_271_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/firing271.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/firing271.md#next-four",
+    "review": "2026-12-29.93",
+    "decision": "Preserve improved activity under drive as distinct from entry into activity. Keep priorities conditional. No oral inference from selected high substrate conditions.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:05:27Z"
+  },
+  "WAVE_272_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/charge272.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/charge272.md#next-four",
+    "review": "2026-12-29.94",
+    "decision": "Preserve weak access and matched late output together. No channel-specific or delivery upgrade. Paired substrate access in neuronal compartments remains unverified, independently of stimulus selection.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:12:12Z"
+  },
+  "WAVE_273_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/lag273.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/lag273.md#next-four",
+    "review": "2026-12-29.95",
+    "decision": "Keep absolute weak access and the later response separate. Compare local pH with bicarbonate and substrate use before attributing benefit to energy. No new combination or evidence of joint exposure. Retain the delivery ordering and the feasibility caveats.",
+    "status": "Local, pending integration",
+    "utc": "2026-12-29T20:16:38Z"
+  },
+  "FINISHED_UTC": "2026-12-29T20:18:17Z",
+  "RELEASE_STATUS": "Checked on task/sl-loop4-242 only. Integration into main blocked by automatic approval review. No push. Historical entries describe state at wave close.",
+  "SELF_EVALUATION": "Independent criticism changed the uniqueness assessment of Kcnq5 and Gpx1. Reusing the same active cells could overstate replication of a lactate effect. The next discriminant requires local ion, pH and weak-input response in the same Wwox circuit. Datasets and analyses are not independent confirmations.",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/lag273.md#next-four"
+}

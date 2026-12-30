@@ -1,0 +1,29 @@
+{
+  "id": "par-pr263",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "trade263.md",
+  "line": 25,
+  "topics": [
+    "SLC4A4",
+    "SLC1A2",
+    "pH"
+  ],
+  "related": [
+    "finding:par-av263"
+  ],
+  "context": "WWOX · cycle 263 · public research",
+  "endpoint": "Protection cost",
+  "finding": "Separate genetic and inhibitor scenarios yield 1.32 and 1.83 times the equilibrium level despite better pH preservation.",
+  "limits": "Artificial pairing of non-simultaneous peaks during severe perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.85",
+  "evidence_sets": [
+    "pmid-38067105",
+    "pmid-9822723"
+  ],
+  "show_limits": true,
+  "source_blob": "4cab3fb621075a9634da4e0c16fdec72ebb6e79e",
+  "portfolio": "RP-082",
+  "pmid": "38067105"
+}

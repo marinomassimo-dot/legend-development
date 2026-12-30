@@ -1,0 +1,28 @@
+{
+  "id": "par-contact291",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "driver291.md",
+  "line": 7,
+  "topics": [
+    "VPS35",
+    "SV2A",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-ko291"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Maintenance test",
+  "finding": "Spontaneous frequency and miniature events improve after levetiracetam in a distinct excitatory deletion model.",
+  "limits": "Synaptic persistence was not directly followed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "pmid-42875809"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082",
+  "pmid": "42875809"
+}

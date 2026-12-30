@@ -1,0 +1,28 @@
+{
+  "id": "par-select293",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "channel293.md",
+  "line": 11,
+  "topics": [
+    "FGF14",
+    "Nav1.6",
+    "Nav1.2"
+  ],
+  "related": [
+    "finding:par-initial293"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Selectivity",
+  "finding": "A separate interaction probe suppressed currents in two isoforms.",
+  "limits": "Different agent and computational spike prediction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "pmid-41010287"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082",
+  "pmid": "41010287"
+}

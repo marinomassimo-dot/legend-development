@@ -1,0 +1,5 @@
+line_rule	sets	valid	opposite	add_npy_down	add_sst_up
+any	581400	406980	114319	100294	29464
+same_line	0	0	0	0	0
+same_line_mix	297	189	60	59	2
+distinct	43740	30960	8351	7304	2860

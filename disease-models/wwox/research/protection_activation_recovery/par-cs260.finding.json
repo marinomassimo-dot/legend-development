@@ -1,0 +1,30 @@
+{
+  "id": "par-cs260",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 15,
+  "topics": [
+    "Glutamine",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:par-sw260",
+    "finding:par-ch260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Compartment switch",
+  "finding": "Using mouse CSF in place of measured interstitial fluid can reverse the calculated direction.",
+  "limits": "Distinct cohorts. No patient exposure inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-26661195",
+    "pmid-3790989",
+    "pmid-15198679"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "26661195"
+}

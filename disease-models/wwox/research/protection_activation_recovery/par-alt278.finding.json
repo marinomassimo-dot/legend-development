@@ -1,0 +1,28 @@
+{
+  "id": "par-alt278",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "fork278.md",
+  "line": 33,
+  "topics": [
+    "KATP",
+    "HCN",
+    "SLC4A10"
+  ],
+  "related": [
+    "finding:par-cv278"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Contrasting cell type",
+  "finding": "An IT Hcn association reverses with introns. A smaller KATP gain fails to transfer to the second preparation.",
+  "limits": "Different temperature and only three warm IT mice.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

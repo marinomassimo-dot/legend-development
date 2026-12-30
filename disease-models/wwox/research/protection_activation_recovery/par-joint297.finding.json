@@ -1,0 +1,28 @@
+{
+  "id": "par-joint297",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "same297.md",
+  "line": 13,
+  "topics": [
+    "Pvalb",
+    "Recovery",
+    "Transmission"
+  ],
+  "related": [
+    "finding:par-tail296",
+    "finding:par-match296"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Joint outcome",
+  "finding": "Of 25 connections, 17 show positive first and subsequent average changes, but only two at every position.",
+  "limits": "Presynaptic somatic timing, estimated potentials and selected overlap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082"
+}

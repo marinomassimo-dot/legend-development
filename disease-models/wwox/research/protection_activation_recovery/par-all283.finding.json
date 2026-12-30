@@ -1,0 +1,26 @@
+{
+  "id": "par-all283",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clearance283.md",
+  "line": 5,
+  "topics": [
+    "KLF5",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-klf282"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "Klf5 in the mosaic",
+  "finding": "Broad cortical inhibitory contrast 0.983. Hippocampal overlap weight only seven.",
+  "limits": "Guide perturbation and P17 neuronal deletion are distinct.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082"
+}

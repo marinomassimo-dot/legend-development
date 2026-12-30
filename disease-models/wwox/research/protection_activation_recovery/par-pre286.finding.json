@@ -1,0 +1,28 @@
+{
+  "id": "par-pre286",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "coupling286.md",
+  "line": 21,
+  "topics": [
+    "AMPK",
+    "Activity",
+    "ATP"
+  ],
+  "related": [
+    "finding:par-induce285"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Pre-activation",
+  "finding": "Constant ATP content accompanied impaired stimulation-dependent respiration after prolonged AMPK activation.",
+  "limits": "No matched work or compound pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "pmid-30368077"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082",
+  "pmid": "30368077"
+}

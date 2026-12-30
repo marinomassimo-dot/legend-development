@@ -1,0 +1,29 @@
+{
+  "id": "par-four284",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "signal284.md",
+  "line": 13,
+  "topics": [
+    "Wwox",
+    "PPARGC1A",
+    "Syt2",
+    "Cplx1"
+  ],
+  "related": [
+    "finding:par-trunc284",
+    "finding:par-cond284"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "Transfer to Wwox",
+  "finding": "All four markers exceed unity against both controls in Wwox guide-labelled cortical Pvalb nuclei.",
+  "limits": "Ppargc1a guide fails to recapitulate all four output directions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082"
+}

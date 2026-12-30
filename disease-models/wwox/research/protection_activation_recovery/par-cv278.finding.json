@@ -1,0 +1,30 @@
+{
+  "id": "par-cv278",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "fork278.md",
+  "line": 31,
+  "topics": [
+    "PVALB",
+    "HCN",
+    "Kv7",
+    "SLC4A8"
+  ],
+  "related": [
+    "finding:par-support277",
+    "finding:par-load277"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Held-out prediction",
+  "finding": "The joint channel and transporter panel increased held-out squared error in Pvalb cells at +20 pA.",
+  "limits": "Healthy mouse M1. Voltage after stimulation does not measure a second evoked response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

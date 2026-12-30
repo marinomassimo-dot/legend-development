@@ -1,0 +1,29 @@
+{
+  "id": "par-ph243",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "phase243.md",
+  "line": 27,
+  "topics": [
+    "ATP",
+    "pH",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-rp242",
+    "finding:par-ss243"
+  ],
+  "context": "WWOX · cycle 243 · public research",
+  "endpoint": "Reporter control",
+  "finding": "Parallel intracellular pH measurement can remove apparent ATP changes while leaving others.",
+  "limits": "The KATP response was studied in an expression system.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.65",
+  "evidence_sets": [
+    "pmid-24096541"
+  ],
+  "show_limits": true,
+  "source_blob": "5b9b7469115880a9b97d5a9839ee736e93b88b21",
+  "portfolio": "RP-082",
+  "pmid": "24096541"
+}

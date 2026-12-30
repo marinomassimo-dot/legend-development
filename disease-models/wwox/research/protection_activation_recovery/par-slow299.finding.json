@@ -1,0 +1,29 @@
+{
+  "id": "par-slow299",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "sensor299.md",
+  "line": 9,
+  "topics": [
+    "Syt7",
+    "Inhibition",
+    "Replenishment"
+  ],
+  "related": [
+    "finding:par-time299",
+    "finding:par-tail296"
+  ],
+  "context": "WWOX · cycle 299 · public research",
+  "endpoint": "A different deficit",
+  "finding": "Basket-cell recovery changes from 3.89 to 7.05 seconds under Syt7 loss despite similar estimated releasable pools.",
+  "limits": "Mouse cerebellum. No ATP readout or Wwox perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.22",
+  "evidence_sets": [
+    "pmid-29166601"
+  ],
+  "show_limits": true,
+  "source_blob": "2ed6c2a385998b908e4ddbbb34f68ad5c62274ec",
+  "portfolio": "RP-082",
+  "pmid": "29166601"
+}

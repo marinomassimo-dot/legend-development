@@ -1,0 +1,28 @@
+{
+  "id": "par-reverse296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 43,
+  "topics": [
+    "Pvalb",
+    "Input",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-tail296",
+    "finding:par-order296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Reverse direction",
+  "finding": "The incoming later contrast changes sign when both sweep orders are required.",
+  "limits": "Support varies between comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-vc247",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "local247.md",
+  "line": 11,
+  "topics": [
+    "Astrocytes",
+    "KCNJ10",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-ca247"
+  ],
+  "context": "WWOX · cycle 247 · public research",
+  "endpoint": "Voltage contrast",
+  "finding": "Estimated 19.2 vs 5.1 mV local and adjacent astrocyte depolarization after a brief burst.",
+  "limits": "Indirect voltage calibration. No colocated bicarbonate flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.69",
+  "evidence_sets": [
+    "pmid-35484406"
+  ],
+  "show_limits": true,
+  "source_blob": "b14432f6badcf0273772552399a571484cacf549",
+  "portfolio": "RP-082",
+  "pmid": "35484406"
+}

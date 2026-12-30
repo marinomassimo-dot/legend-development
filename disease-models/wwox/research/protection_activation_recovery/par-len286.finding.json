@@ -1,0 +1,28 @@
+{
+  "id": "par-len286",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling286.md",
+  "line": 15,
+  "topics": [
+    "PPARGC1A",
+    "Wwox",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-ctrl286",
+    "finding:par-rar285"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Nuclear context",
+  "finding": "Long-gene residual 0.728 or 0.782, attenuated with nuclear abundance matching.",
+  "limits": "Same perturbation family. No intron or nascent resolution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082"
+}

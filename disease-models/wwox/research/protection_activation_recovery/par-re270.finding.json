@@ -1,0 +1,27 @@
+{
+  "id": "par-re270",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "access270.md",
+  "line": 9,
+  "topics": [
+    "HCAR1",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-rc270"
+  ],
+  "context": "WWOX · cycle 270 · public research",
+  "endpoint": "Resolution check",
+  "finding": "Reported mean thresholds need finer resolution than the stated grid with five cells.",
+  "limits": "Protocol clarification needed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.92",
+  "evidence_sets": [
+    "pmid-30926749"
+  ],
+  "show_limits": true,
+  "source_blob": "0170154e71deebe235b2d4554a8f02d76a69e07e",
+  "portfolio": "RP-082",
+  "pmid": "30926749"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-fc256",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "source256.md",
+  "line": 19,
+  "topics": [
+    "SLC4A4",
+    "pH",
+    "KCC2"
+  ],
+  "related": [
+    "finding:par-dg256",
+    "finding:par-es256"
+  ],
+  "context": "WWOX · cycle 256 · public research",
+  "endpoint": "Functional competitor",
+  "finding": "Global NBCe1 loss reduces neuronal depolarization-dependent alkalinization. A separate study did not detect chloride recovery loss.",
+  "limits": "No in vivo WWOX or neuronal-specific causal measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.78",
+  "evidence_sets": [
+    "pmid-18582537",
+    "pmid-21562261",
+    "pmid-37881493"
+  ],
+  "show_limits": true,
+  "source_blob": "3076fb3185d6d739d4fee1f972059b6f59660461",
+  "portfolio": "RP-082"
+}

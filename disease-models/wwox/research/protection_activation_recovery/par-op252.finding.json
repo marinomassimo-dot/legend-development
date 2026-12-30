@@ -1,0 +1,28 @@
+{
+  "id": "par-op252",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary252.md",
+  "line": 9,
+  "topics": [
+    "ATP1A3",
+    "ATP1A2",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-mg252"
+  ],
+  "context": "WWOX · cycle 252 · public research",
+  "endpoint": "Opposing pump effect",
+  "finding": "Apparent external K half-activation differed by pump assembly. Extreme K restoration can hyperpolarize.",
+  "limits": "Oocyte pumps and separate reptile axon abstract.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.74",
+  "evidence_sets": [
+    "pmid-24482245",
+    "pmid-8294960"
+  ],
+  "show_limits": true,
+  "source_blob": "07ea46e6cf477373586a2d86c0da89656e733664",
+  "portfolio": "RP-082"
+}

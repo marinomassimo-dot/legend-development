@@ -1,0 +1,27 @@
+{
+  "id": "par-rc252",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary252.md",
+  "line": 21,
+  "topics": [
+    "ATP",
+    "pH",
+    "Synaptic release"
+  ],
+  "related": [
+    "finding:par-te252"
+  ],
+  "context": "WWOX · cycle 252 · public research",
+  "endpoint": "Reporter consequence",
+  "finding": "Acute pH shift can account for an apparent ATP reporter change during activity.",
+  "limits": "Post-stimulus ATP can still fall. No local ATP nanodomain measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.74",
+  "evidence_sets": [
+    "pmid-24529383"
+  ],
+  "show_limits": true,
+  "source_blob": "07ea46e6cf477373586a2d86c0da89656e733664",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-motor295",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history295.md",
+  "line": 15,
+  "topics": [
+    "Slc6a1",
+    "Cerebellum",
+    "Tonic"
+  ],
+  "related": [
+    "finding:par-up295"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Motor constraint",
+  "finding": "GAT1 deletion increased tonic conductance and worsened motor endpoints.",
+  "limits": "Deletion cannot determine the pharmacological response in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-15788781"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "15788781"
+}

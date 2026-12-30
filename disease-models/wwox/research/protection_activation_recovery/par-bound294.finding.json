@@ -1,0 +1,27 @@
+{
+  "id": "par-bound294",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "cost294.md",
+  "line": 5,
+  "topics": [
+    "Scn8a",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-ref294"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Allocation sensitivity",
+  "finding": "The high-frequency W contrast over baseline reaches zero under conservative allocation sensitivity. The D contrast stays positive.",
+  "limits": "Positive allocations of sampled pairs only. No animal sampling intervals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "pmid-39435659"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082",
+  "pmid": "39435659"
+}

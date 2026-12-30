@@ -1,0 +1,28 @@
+{
+  "id": "par-kor279",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "history279.md",
+  "line": 7,
+  "topics": [
+    "GRIN2D",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-bulk278",
+    "finding:par-joint278"
+  ],
+  "context": "WWOX · cycle 279 · public research",
+  "endpoint": "Reference direction",
+  "finding": "GRIN2D detection 1.88% in MGE/CGE versus 2.20% in matched excitatory cells. LGE comparison has the opposite sign.",
+  "limits": "Reference two-month organoids, rare RNA and no WWOX perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.02",
+  "evidence_sets": [
+    "pmid-31619793"
+  ],
+  "show_limits": true,
+  "source_blob": "f1e2acabf997712e2a2137cc89edfab9a117dd04",
+  "portfolio": "RP-082",
+  "pmid": "31619793"
+}

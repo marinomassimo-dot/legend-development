@@ -1,0 +1,27 @@
+{
+  "id": "par-order304",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "last304.md",
+  "line": 19,
+  "topics": [
+    "Pvalb",
+    "Interval",
+    "Control"
+  ],
+  "related": [
+    "finding:par-agreement304"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "Order matters",
+  "finding": "Two of 25 meet the three joint comparisons plus the unadjusted gain in each order.",
+  "limits": "Sparse matches and restrictive endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082"
+}

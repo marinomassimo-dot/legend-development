@@ -1,0 +1,28 @@
+{
+  "id": "par-gaba294",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cost294.md",
+  "line": 23,
+  "topics": [
+    "Gabrg2",
+    "Nptn",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-four294",
+    "finding:par-criterion294"
+  ],
+  "context": "WWOX · cycle 294 · public research",
+  "endpoint": "Rival signal",
+  "finding": "The relative inclusion measure is lower by about six percentage points on both-edge averaging. Nptn signs differ across sides.",
+  "limits": "Only seven mice and a common skip denominator. Need a second block.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.17",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "bb23e7a0adad73cbb29f702b40fbd0283a2820e5",
+  "portfolio": "RP-082"
+}

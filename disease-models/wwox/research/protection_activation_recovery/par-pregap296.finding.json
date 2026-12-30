@@ -1,0 +1,28 @@
+{
+  "id": "par-pregap296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 26,
+  "topics": [
+    "Pvalb",
+    "Recovery",
+    "History"
+  ],
+  "related": [
+    "finding:par-gaps296",
+    "finding:par-use296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Pre-gap control",
+  "finding": "The within-connection Pvalb early shape contrast can change sign under one slice omission after subtracting the preceding shape.",
+  "limits": "Secondary control with unequal train lengths.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

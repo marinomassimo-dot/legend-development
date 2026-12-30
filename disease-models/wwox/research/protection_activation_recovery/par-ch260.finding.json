@@ -1,0 +1,27 @@
+{
+  "id": "par-ch260",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 13,
+  "topics": [
+    "SLC38A3",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-sw260"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "External check",
+  "finding": "Oocyte accumulation supports an electroneutral reference yet differs from ideal values at some gradients.",
+  "limits": "Different preparation and conditional kinetic transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-11850497"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "11850497"
+}

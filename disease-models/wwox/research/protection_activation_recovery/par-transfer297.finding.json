@@ -1,0 +1,32 @@
+{
+  "id": "par-transfer297",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "same297.md",
+  "line": 27,
+  "topics": [
+    "Pvalb",
+    "Recruitment",
+    "Transmission"
+  ],
+  "related": [
+    "finding:par-split297",
+    "finding:par-ax297",
+    "finding:par-same297",
+    "finding:par-hold293"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Compound decision",
+  "finding": "Require a reliable late response per input and a separate residual energetic deficit before advancing an excitability and substrate pair.",
+  "limits": "No disease-specific joint exposure or benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "pmid-42495533",
+    "pmid-42257687"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082",
+  "pmid": "42495533"
+}

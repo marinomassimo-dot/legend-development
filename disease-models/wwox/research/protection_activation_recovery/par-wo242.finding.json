@@ -1,0 +1,29 @@
+{
+  "id": "par-wo242",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "state242.md",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "HCN",
+    "Kv7",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-em241"
+  ],
+  "context": "WWOX · cycle 242 · public research",
+  "endpoint": "WWOX boundary",
+  "finding": "Pyramidal sag increased at fixed current in juvenile Wwox loss alongside increased resistance.",
+  "limits": "Sag in mV cannot resolve Ih. ATP was supplied through the pipette.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.64",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "ec469a0fa8c033a08c95d6c29a62cbb743c66e08",
+  "portfolio": "RP-082",
+  "pmid": "34634460"
+}

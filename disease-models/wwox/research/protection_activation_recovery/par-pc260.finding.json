@@ -1,0 +1,33 @@
+{
+  "id": "par-pc260",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "boundary260.md",
+  "line": 39,
+  "topics": [
+    "WWOX",
+    "Pyruvate",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:par-os260",
+    "finding:par-pr260",
+    "finding:par-cs260",
+    "finding:par-rp259"
+  ],
+  "context": "WWOX · cycle 260 · public research",
+  "endpoint": "Pair decision",
+  "finding": "Prioritize a delivered-work and precursor-use comparison over a general glutamine intervention.",
+  "limits": "No joint efficacy, selectivity or exposure established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.82",
+  "evidence_sets": [
+    "pmid-24070846",
+    "pmid-35136061",
+    "pmid-26661195"
+  ],
+  "show_limits": true,
+  "source_blob": "ae0875aa3a6a38c2cc91c554f482997ef7069e86",
+  "portfolio": "RP-082",
+  "pmid": "24070846"
+}

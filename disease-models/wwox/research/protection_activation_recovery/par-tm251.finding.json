@@ -1,0 +1,30 @@
+{
+  "id": "par-tm251",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "pump251.md",
+  "line": 27,
+  "topics": [
+    "Pyruvate",
+    "Creatine",
+    "HCN1",
+    "Potassium"
+  ],
+  "related": [
+    "finding:par-ph251",
+    "finding:par-kv251"
+  ],
+  "context": "WWOX · cycle 251 · public research",
+  "endpoint": "Timed response",
+  "finding": "Energy-supported pump work may transiently limit output if compensating axonal conductance lags.",
+  "limits": "No WWOX timing or combination result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.73",
+  "evidence_sets": [
+    "pmid-23926257",
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "bc7e78a404665f0f66efbc271d5412db16bd58c1",
+  "portfolio": "RP-082"
+}

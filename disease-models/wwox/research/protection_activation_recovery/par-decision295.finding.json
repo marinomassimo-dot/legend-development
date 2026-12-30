@@ -1,0 +1,33 @@
+{
+  "id": "par-decision295",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "history295.md",
+  "line": 29,
+  "topics": [
+    "Gabrg2",
+    "Tiagabine",
+    "Ganaxolone"
+  ],
+  "related": [
+    "finding:par-repeat295",
+    "finding:par-motor295",
+    "finding:par-site295",
+    "finding:par-unstable295"
+  ],
+  "context": "WWOX · cycle 295 · public research",
+  "endpoint": "Decision",
+  "finding": "Tonic compensation could make two inhibitory changes redundant or harmful to functional recruitment.",
+  "limits": "No disease-specific joint response or exposure result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.18",
+  "evidence_sets": [
+    "pmid-15788781",
+    "pmid-16957088",
+    "pmid-25278033"
+  ],
+  "show_limits": true,
+  "source_blob": "a57b27406e4efe3ce9cdb4b401613e1425aa6ef3",
+  "portfolio": "RP-082",
+  "pmid": "15788781"
+}

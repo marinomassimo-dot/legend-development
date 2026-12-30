@@ -1,0 +1,28 @@
+{
+  "id": "par-lt291",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "driver291.md",
+  "line": 9,
+  "topics": [
+    "SV2A",
+    "GABA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-contact291"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "Train counterexample",
+  "finding": "An acute exposure depresses later IPSCs at high frequency.",
+  "limits": "Rat CA1. Separate context and time scale.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "pmid-22292611"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082",
+  "pmid": "22292611"
+}

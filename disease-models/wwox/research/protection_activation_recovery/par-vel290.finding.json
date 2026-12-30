@@ -1,0 +1,28 @@
+{
+  "id": "par-vel290",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "failure290.md",
+  "line": 5,
+  "topics": [
+    "Myelin",
+    "PVALB",
+    "Timing"
+  ],
+  "related": [
+    "finding:par-ado289"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Path against speed",
+  "finding": "The path estimate reproduces an association with myelinated length, r² 0.446 in twelve pairs.",
+  "limits": "The common synaptic delay and diameter are important assumptions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "pmid-33704414"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082",
+  "pmid": "33704414"
+}

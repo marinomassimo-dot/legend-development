@@ -1,0 +1,31 @@
+{
+  "id": "par-cost283",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "clearance283.md",
+  "line": 17,
+  "topics": [
+    "Lipoate",
+    "ALCAR",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:par-pair282",
+    "finding:par-mode283"
+  ],
+  "context": "WWOX · cycle 283 · public research",
+  "endpoint": "Cost of a mixture",
+  "finding": "Alpha-lipoic acid facilitates cortical terminal glutamate release. Acetylcarnitine has context-dependent adverse comparators.",
+  "limits": "Distinct models and exposure routes. No joint study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.06",
+  "evidence_sets": [
+    "pmid-16949179",
+    "pmid-7952289",
+    "pmid-6738826"
+  ],
+  "show_limits": true,
+  "source_blob": "727dc7c45390155b0ab4b29fa9b3d7237692d7db",
+  "portfolio": "RP-082",
+  "pmid": "16949179"
+}

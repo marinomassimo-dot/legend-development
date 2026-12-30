@@ -1,0 +1,29 @@
+{
+  "id": "par-mus280",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "pulse280.md",
+  "line": 29,
+  "topics": [
+    "PVALB",
+    "Acetylcholine",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-miss280",
+    "finding:par-cond278"
+  ],
+  "context": "WWOX · cycle 280 · public research",
+  "endpoint": "Neuromodulatory alternative",
+  "finding": "Muscarinic modulation reduced paired depression and IPSCs while failures increased.",
+  "limits": "Juvenile CA1. Calcium dynamics inferred by modeling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.03",
+  "evidence_sets": [
+    "pmid-25632072"
+  ],
+  "show_limits": true,
+  "source_blob": "f0490f167d10d7d8edbd110eb891421e3b30a2dd",
+  "portfolio": "RP-082",
+  "pmid": "25632072"
+}

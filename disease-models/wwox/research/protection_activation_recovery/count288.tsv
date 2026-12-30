@@ -1,0 +1,3 @@
+session	line	pulses	screen	full	draws	min	p05	median	p95	max
+797828357	Pvalb	75	main	27	500	24.0	26.0	28.0	31.0	33.0
+797828357	Pvalb	75	paired	26	500	14.0	15.95	19.0	21.0	24.0

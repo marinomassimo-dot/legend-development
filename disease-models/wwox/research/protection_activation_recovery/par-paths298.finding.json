@@ -1,0 +1,28 @@
+{
+  "id": "par-paths298",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cortex298.md",
+  "line": 13,
+  "topics": [
+    "Nptn",
+    "Gabrg2",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-prim298",
+    "finding:par-repeat295"
+  ],
+  "context": "WWOX · cycle 298 · public research",
+  "endpoint": "Two distinct patterns",
+  "finding": "The first cortical block shows less Nptn inclusion but higher Gabrg2 inclusion counts despite lower fractions for both.",
+  "limits": "Shared cohorts and two flanks per event.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.21",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "0951698646e73b0ab5958866b0f71c3900c0aedd",
+  "portfolio": "RP-082"
+}

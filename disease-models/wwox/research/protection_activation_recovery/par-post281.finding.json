@@ -1,0 +1,28 @@
+{
+  "id": "par-post281",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "later281.md",
+  "line": 13,
+  "topics": [
+    "SST",
+    "PVALB",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-snr281",
+    "finding:par-delay280"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "A common start",
+  "finding": "After matching first response and target layer, returning Pvalb output is lower by about 0.102 mV at 20 Hz and 0.144 at 50 Hz versus Sst output.",
+  "limits": "Between-projection contrast in non-WWOX mouse visual cortex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082"
+}

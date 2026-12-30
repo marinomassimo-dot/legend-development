@@ -1,0 +1,29 @@
+{
+  "id": "par-ec251",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "pump251.md",
+  "line": 13,
+  "topics": [
+    "Potassium",
+    "ATP",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-pu250"
+  ],
+  "context": "WWOX · cycle 251 · public research",
+  "endpoint": "Electrical cost",
+  "finding": "Pump-sensitive voltage suppression can reduce subsequent weak firing, while impaired pumping can also raise hyperexcitability.",
+  "limits": "Distinct systems and interventions without a simultaneous ATP assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.73",
+  "evidence_sets": [
+    "pmid-23926257",
+    "pmid-28123025",
+    "pmid-19666602"
+  ],
+  "show_limits": true,
+  "source_blob": "bc7e78a404665f0f66efbc271d5412db16bd58c1",
+  "portfolio": "RP-082"
+}

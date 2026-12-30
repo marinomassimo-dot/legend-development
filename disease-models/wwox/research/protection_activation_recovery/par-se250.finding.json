@@ -1,0 +1,27 @@
+{
+  "id": "par-se250",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "search250.md",
+  "line": 17,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-rf250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Selection penalty",
+  "finding": "Allowing each label any up-down pair produces 209 equally or more extreme pairs among 1946 others.",
+  "limits": "Shared controls and uncalibrated earlier search.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

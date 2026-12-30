@@ -1,0 +1,28 @@
+{
+  "id": "par-gaps296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 17,
+  "topics": [
+    "Pvalb",
+    "Sst",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-driver296",
+    "finding:par-trap296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Which phase",
+  "finding": "Long versus short pauses give a larger descriptive early gain in Pvalb outputs and a larger following gain in the reverse projection.",
+  "limits": "No requirement for the same interneuron. Separate medians and a selected sample.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

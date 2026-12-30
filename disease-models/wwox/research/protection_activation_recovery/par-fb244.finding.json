@@ -1,0 +1,29 @@
+{
+  "id": "par-fb244",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "program244.md",
+  "line": 27,
+  "topics": [
+    "BHB",
+    "Pyruvate",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:par-op244",
+    "finding:par-cl244"
+  ],
+  "context": "WWOX · cycle 244 · public research",
+  "endpoint": "Fuel boundary",
+  "finding": "Ketone utilization did not guarantee dentate ATP and PCr preservation during acute stimulation.",
+  "limits": "No recovery kinetics or compound combination benefit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.66",
+  "evidence_sets": [
+    "pmid-37798473"
+  ],
+  "show_limits": true,
+  "source_blob": "4023f2e5196100e74eed2425eed00b4234c9ba00",
+  "portfolio": "RP-082",
+  "pmid": "37798473"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-new289",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contrast289.md",
+  "line": 55,
+  "topics": [
+    "Pvalb",
+    "Sst",
+    "Optotagging"
+  ],
+  "related": [
+    "finding:par-one288",
+    "finding:par-all289"
+  ],
+  "context": "WWOX · cycle 289 · public research",
+  "endpoint": "Replication base",
+  "finding": "The second panel yields more paired optical responses even with the pulse-count sensitivity.",
+  "limits": "Timing and acquisition settings remain confounded with protocol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.12",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "38fade25e5bfae0e9e4cb20f585dd0bf8a96e9af",
+  "portfolio": "RP-082"
+}

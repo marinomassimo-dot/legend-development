@@ -1,0 +1,28 @@
+{
+  "id": "par-split297",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "same297.md",
+  "line": 25,
+  "topics": [
+    "Pvalb",
+    "Timing",
+    "Replication"
+  ],
+  "related": [
+    "finding:par-series297",
+    "finding:par-cost297"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Repeats",
+  "finding": "Fourteen of 23 retain the first return change in both alternating halves, eight retain the later change.",
+  "limits": "Splits are not independent animal replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-pgc284",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "signal284.md",
+  "line": 9,
+  "topics": [
+    "PPARGC1A",
+    "PVALB",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-spec284"
+  ],
+  "context": "WWOX · cycle 284 · public research",
+  "endpoint": "A mechanistic comparator",
+  "finding": "Across separate developmental models deletion lowers and excess increases maximal firing.",
+  "limits": "Cell-level observations and possible selection by firing capacity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.07",
+  "evidence_sets": [
+    "pmid-40669459"
+  ],
+  "show_limits": true,
+  "source_blob": "49cb0e7eb845c0b0d9e9943147cd228bc80901d6",
+  "portfolio": "RP-082",
+  "pmid": "40669459"
+}

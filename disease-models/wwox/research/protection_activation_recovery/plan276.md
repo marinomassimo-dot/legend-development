@@ -1,0 +1,10 @@
+# Cycle 276 · Follow-up after the reversed RNA contrast
+
+Test the gap between annotation classes. Sum TPM by biotype. Omit one transcript at a time from the two-gene ratio, also try effective-length weighting as a sensitivity check. Failure under reweighting weakens abundance claims. Use [the same nucleus definitions as the earlier redox audit](../drug_repurposing/redox_lipid_recovery_20261225/replay.py) and shared depth, identity and state strata. Evaluate SLC4A8/SLC4A10 in excitatory, inhibitory and astrocyte-enriched cells. Where counts are sparse, leave the sign open.
+
+In P47T use two simultaneous contrasts of tissue RNA. The first is a maturing synaptic panel over immature neuronal markers. The second is vesicular glutamate markers over GABA markers. Ask whether they can reproduce the between-tag difference before assigning a required role to a specific transporter. Keep unadjusted estimates and look for covariate overlap. No causal inference from conditioning on a possible consequence of Wwox loss. Evaluate the afferent comparison against evidence that adenosine acts differently depending on which neuron receives the signal.
+
+## Separate prospective analysis of membrane recovery after a positive step
+
+
+Before looking at positive-step recovery, compare each cell at rheobase and +20 pA. Population is Pvalb L2/3 and L5 cells in public Scala M1 patch-seq with IT and SST as comparators. Primary endpoint is median voltage minus local baseline at 130-180 ms after the end of the pulse. Early 10-40 ms contrast, residual spikes and V reliability are separate. Require matched initial work (spike count, last spike to offset and current, with V, resistance and layer checks) before interpreting a subtype effect. Never equate afterhyperpolarization with failure of an evoked second response. Ask whether Hcn1/2 or Kcnq2/3/5 and Slc4a8/10 add prediction in held-out animals. Swap exonic with total counts and withhold the warm condition. No Wwox functional inference. Six test assets have no timestamps between sweeps. Verify the rest. No conversion of ordering to delay or recovery claims.

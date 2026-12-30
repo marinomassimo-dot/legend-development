@@ -1,0 +1,28 @@
+{
+  "id": "par-pt269",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "exchange269.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "SLC9A1"
+  ],
+  "related": [
+    "finding:par-cl269",
+    "finding:par-ht269"
+  ],
+  "context": "WWOX · cycle 269 · public research",
+  "endpoint": "Cortical transfer",
+  "finding": "Slc9a1 is 1.09 and 1.08 in 98 supported cortical PV profiles. The lower RNA prediction fails.",
+  "limits": "No evidence of terminal transport capacity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.91",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "3f3916df74ca914cc2f313d6c304e614fecb102f",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-po250",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "search250.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "VIP",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-ds250",
+    "finding:par-vi249"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Population check",
+  "finding": "Two targeted cortical Vip profiles before matching and zero chandelier profiles. Excitatory ratios 0.951 and 0.915 on common mice.",
+  "limits": "Sparse subtype coverage and support changes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

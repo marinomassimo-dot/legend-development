@@ -1,0 +1,29 @@
+{
+  "id": "par-vo251",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "pump251.md",
+  "line": 21,
+  "topics": [
+    "SLC4A4",
+    "Astrocytes",
+    "Potassium",
+    "pH"
+  ],
+  "related": [
+    "finding:par-tc251",
+    "finding:par-sp247"
+  ],
+  "context": "WWOX · cycle 251 · public research",
+  "endpoint": "Volume alternative",
+  "finding": "Bicarbonate and monocarboxylate transport can influence extracellular shrinkage without a parallel potassium transient effect.",
+  "limits": "Concentration does not establish movement of ions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.73",
+  "evidence_sets": [
+    "pmid-28744903"
+  ],
+  "show_limits": true,
+  "source_blob": "bc7e78a404665f0f66efbc271d5412db16bd58c1",
+  "portfolio": "RP-082"
+}

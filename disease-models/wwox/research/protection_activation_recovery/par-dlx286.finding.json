@@ -1,0 +1,27 @@
+{
+  "id": "par-dlx286",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling286.md",
+  "line": 9,
+  "topics": [
+    "Wwox",
+    "Dlx",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-start286"
+  ],
+  "context": "WWOX · cycle 286 · public research",
+  "endpoint": "Earlier accessibility",
+  "finding": "The shared interval is prominent against local flanks in three Dlx-lineage preparations.",
+  "limits": "Mixture and one family with GSE165018.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.09",
+  "evidence_sets": [
+    "gse165031"
+  ],
+  "show_limits": true,
+  "source_blob": "1f105d045cb03857a315fa9a08fd5db592ecf40f",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-same297",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "same297.md",
+  "line": 21,
+  "topics": [
+    "Pvalb",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-joint297",
+    "finding:par-reverse296"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Common cells",
+  "finding": "Only three PV cells have both measured input and output in the matched two-order comparison.",
+  "limits": "Different trials. No simultaneous circuit transmission.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082"
+}

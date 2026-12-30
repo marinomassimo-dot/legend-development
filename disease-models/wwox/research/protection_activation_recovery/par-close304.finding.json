@@ -1,0 +1,31 @@
+{
+  "id": "par-close304",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "last304.md",
+  "line": 32,
+  "topics": [
+    "ALCAR",
+    "Pyruvate",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-test304",
+    "finding:par-pair282",
+    "finding:par-new289",
+    "finding:par-hold299"
+  ],
+  "context": "WWOX · cycle 304 · public research",
+  "endpoint": "Close",
+  "finding": "Test the route of failure before crediting a combination with recovery beyond individual components.",
+  "limits": "No established combination efficacy or exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.27",
+  "evidence_sets": [
+    "allen-synphys-r2-1",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "cd26f441c401fb1446f923e9c145c4bb431a37c0",
+  "portfolio": "RP-082"
+}

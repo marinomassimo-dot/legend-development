@@ -1,0 +1,29 @@
+{
+  "id": "par-cs258",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "resolution258.md",
+  "line": 15,
+  "topics": [
+    "SLC4A4",
+    "Splicing"
+  ],
+  "related": [
+    "finding:par-jo258",
+    "finding:par-dj258"
+  ],
+  "context": "WWOX · cycle 258 · public research",
+  "endpoint": "Capture sensitivity",
+  "finding": "The B and C paths require markedly different 3-prime read reach. Calibrate differential recovery before attributing lineage selectivity.",
+  "limits": "Other short inclusion forms and alternative ends weaken extrapolation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.80",
+  "evidence_sets": [
+    "pmid-38594596",
+    "gencode-m21"
+  ],
+  "show_limits": true,
+  "source_blob": "e11bab75e67b5da3b27c3e094d92bd231bef1aa6",
+  "portfolio": "RP-082",
+  "pmid": "38594596"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-exposure288",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "specimen288.md",
+  "line": 19,
+  "topics": [
+    "Mitofusin",
+    "Exposure"
+  ],
+  "related": [
+    "finding:par-nerve288"
+  ],
+  "context": "WWOX · cycle 288 · public research",
+  "endpoint": "Delivery audit",
+  "finding": "Apparent unbound brain exposure differed between compounds 5B and 2 after matched mouse oral administration.",
+  "limits": "Derived from binding and tissue measurements. No terminal PK.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.11",
+  "evidence_sets": [
+    "pmid-34415150",
+    "pmid-39284622"
+  ],
+  "show_limits": true,
+  "source_blob": "da27a0e47e2c6a7d046e3c3f2844cf839aa3b89e",
+  "portfolio": "RP-082",
+  "pmid": "34415150"
+}

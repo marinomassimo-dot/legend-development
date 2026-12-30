@@ -1,0 +1,28 @@
+{
+  "id": "par-ves291",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "driver291.md",
+  "line": 29,
+  "topics": [
+    "Sv2a",
+    "Vps35",
+    "Wwox"
+  ],
+  "related": [
+    "finding:par-contact291",
+    "finding:par-fgf291"
+  ],
+  "context": "WWOX · cycle 291 · public research",
+  "endpoint": "No vesicle diagnosis",
+  "finding": "Neither Sv2a nor Vps35 shows a large transcript decrease in Pvalb guide-labelled cells.",
+  "limits": "Does not exclude protein loss or altered trafficking.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.14",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "a24466ba9daeffe11276852eff74239563046b71",
+  "portfolio": "RP-082"
+}

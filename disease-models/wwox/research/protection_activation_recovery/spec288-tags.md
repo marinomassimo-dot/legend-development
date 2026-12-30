@@ -1,0 +1,7 @@
+# Stress test for apparent light responses
+
+The first Sst archive, session 715093703, yielded ten main tags and seven at an identical window moved 200 ms earlier. This tests the filter, not the false-positive count among the ten. Keep the original result visible and the first mouse in the primary panel. No contraction of the denominator after seeing the other sessions.
+
+Before evaluating any other mouse use a separate sensitivity requiring the preassigned main condition and a positive paired difference in the probability of at least one spike. Count discordant before and after windows on 10 ms pulses. Adjust one-sided exact binomial reference probabilities across all eligible visual cortical units in each mouse by the Benjamini–Hochberg rule at 0.05. Correlated units and baseline nonstationarity limit formal error control. As another sensitivity require a positive change on 5 ms impulses, between 1 and 4 ms versus a 3 ms pre-pulse interval clear of onset. Require at least 3 extra responsive trials. Neither rule is a cell label. Apply identical screens to offsets before light. Keep tag definition distinct from any sensory endpoint and the held-out protocol.
+
+If few independent sessions survive the stronger optical criteria or the apparent effect fails important negative controls, retain the technical result and avoid a subclass inference. No response classification is allowed to certify direct synaptic transmission or a disease mechanism.

@@ -1,0 +1,27 @@
+{
+  "id": "par-order296",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval296.md",
+  "line": 30,
+  "topics": [
+    "Time",
+    "Stimulus",
+    "Control"
+  ],
+  "related": [
+    "finding:par-driver296"
+  ],
+  "context": "WWOX · cycle 296 · public research",
+  "endpoint": "Order check",
+  "finding": "Most adjacent sweep intervals agree with the source clock within two milliseconds.",
+  "limits": "Intervening unobserved events are possible in 21 gaps.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.19",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "a21e16512e77c08d1236ce5cb2f50a849464e044",
+  "portfolio": "RP-082"
+}

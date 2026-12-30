@@ -1,0 +1,31 @@
+{
+  "id": "par-bulk278",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "fork278.md",
+  "line": 27,
+  "topics": [
+    "GRIN2D",
+    "GAD1",
+    "Composition"
+  ],
+  "related": [
+    "finding:par-fixed278",
+    "finding:par-v2277"
+  ],
+  "context": "WWOX · cycle 278 · public research",
+  "endpoint": "Transfer",
+  "finding": "In human organoid bulk, relative GRIN2D changes from 1.366 versus synaptic markers to 0.078 versus three GABA markers.",
+  "limits": "One control has very few GABA marker counts. Different models give different signs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30",
+  "evidence_sets": [
+    "gse156243",
+    "gse158681",
+    "gse158682",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "e131a7a2bc8d488f4c92da9f95bde26b6003ff4a",
+  "portfolio": "RP-082"
+}

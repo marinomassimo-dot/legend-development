@@ -1,0 +1,28 @@
+{
+  "id": "par-comp297",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "same297.md",
+  "line": 7,
+  "topics": [
+    "Scn1a",
+    "Scn8a",
+    "Pvalb"
+  ],
+  "related": [
+    "finding:par-shift293"
+  ],
+  "context": "WWOX · cycle 297 · public research",
+  "endpoint": "Possible compensation",
+  "finding": "Nav1.6 staining increased and shifted proximally at the P35–37 PV initial segment in Scn1a heterozygotes.",
+  "limits": "Neocortical localization, not a causal demonstration of compensation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.20",
+  "evidence_sets": [
+    "pmid-42257687"
+  ],
+  "show_limits": true,
+  "source_blob": "fe1de20c83ab8139186b21de5913269a8a07a86e",
+  "portfolio": "RP-082",
+  "pmid": "42257687"
+}

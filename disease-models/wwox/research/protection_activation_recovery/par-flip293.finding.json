@@ -1,0 +1,29 @@
+{
+  "id": "par-flip293",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "channel293.md",
+  "line": 17,
+  "topics": [
+    "Pvalb",
+    "Scn8a",
+    "Depolarization"
+  ],
+  "related": [
+    "finding:par-shift293",
+    "finding:par-rev292"
+  ],
+  "context": "WWOX · cycle 293 · public research",
+  "endpoint": "Functional reversal",
+  "finding": "Genetic gain of function raises weak-drive firing but lowers it for the highest ten steps in both backgrounds.",
+  "limits": "Separate models from WWOX. Broad-mutant column count differs from caption.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.16",
+  "evidence_sets": [
+    "pmid-39435659"
+  ],
+  "show_limits": true,
+  "source_blob": "90ae901519b7b45eeb57fb8f1122769708b3cda7",
+  "portfolio": "RP-082",
+  "pmid": "39435659"
+}

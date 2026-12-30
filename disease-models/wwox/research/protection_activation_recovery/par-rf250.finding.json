@@ -1,0 +1,27 @@
+{
+  "id": "par-rf250",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "search250.md",
+  "line": 13,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-co250"
+  ],
+  "context": "WWOX · cycle 250 · public research",
+  "endpoint": "Reference screen",
+  "finding": "No other label of 1946 meets all four fixed fold thresholds jointly.",
+  "limits": "Thresholds and features emerged after inspection.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.72",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "00b75aa323bcd2281d864cd6ca927cf22623a7b7",
+  "portfolio": "RP-082"
+}

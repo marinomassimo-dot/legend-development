@@ -1,0 +1,28 @@
+{
+  "id": "par-vo253",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "arrival253.md",
+  "line": 15,
+  "topics": [
+    "HCN1",
+    "Potassium",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-ar253",
+    "finding:par-bo252"
+  ],
+  "context": "WWOX · cycle 253 · public research",
+  "endpoint": "Voltage",
+  "finding": "Peak axonal hyperpolarization rose 7.57 to 18.45 mV. Pump blockade removed the voltage signal in a six-recording comparison.",
+  "limits": "No proof that combined blockade rescued axonal transmission.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.75",
+  "evidence_sets": [
+    "pmid-32382046"
+  ],
+  "show_limits": true,
+  "source_blob": "e6b2bb9e9bcc06f10cbae9bf49555bc5a23a89ac",
+  "portfolio": "RP-082"
+}

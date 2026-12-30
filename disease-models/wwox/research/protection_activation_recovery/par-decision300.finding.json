@@ -1,0 +1,32 @@
+{
+  "id": "par-decision300",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "circuit300.md",
+  "line": 25,
+  "topics": [
+    "Recruitment",
+    "Syt7",
+    "Kv3"
+  ],
+  "related": [
+    "finding:par-human300",
+    "finding:par-gain300",
+    "finding:par-caution300",
+    "finding:par-hold299"
+  ],
+  "context": "WWOX · cycle 300 · public research",
+  "endpoint": "Decision",
+  "finding": "Compare natural recruitment with direct drive and test late principal-cell gain along with restraint.",
+  "limits": "Research comparison. No WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.23",
+  "evidence_sets": [
+    "pmid-34519352",
+    "pmid-43102881"
+  ],
+  "show_limits": true,
+  "source_blob": "cfee886450bb969344bb4025ab38c024feb6702c",
+  "portfolio": "RP-082",
+  "pmid": "34519352"
+}

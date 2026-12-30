@@ -10,7 +10,6 @@ PMID	depth	receipt	article	evidence_notes
 27450651	abstract_only	FTR-20261229-KEev.27450651-01	https://pubmed.ncbi.nlm.nih.gov/27450651/	k1.md
 21593314	queried_not_full_read	FTR-20261229-KEev.21593314-01	https://pubmed.ncbi.nlm.nih.gov/21593314/	k1.md,k2.md
 37459438	queried_not_full_read	FTR-20261229-KEev.37459438-01	https://pubmed.ncbi.nlm.nih.gov/37459438/	k1.md,k2.md
-18165320	queried_not_full_read	FTR-20261229-KEev.18165320-01	https://pubmed.ncbi.nlm.nih.gov/18165320/	k1.md
 37459438	queried_not_full_read	FTR-20261229-KEev.37459438-02	https://pubmed.ncbi.nlm.nih.gov/37459438/	k2.md
 26930002	queried_not_full_read	FTR-20261229-KEevk3.26930002-01	https://pubmed.ncbi.nlm.nih.gov/26930002/	k3.md
 21593314	queried_not_full_read	FTR-20261230-KEevk4.21593314-01	https://pubmed.ncbi.nlm.nih.gov/21593314/	k4.md
@@ -19,7 +18,6 @@ PMID	depth	receipt	article	evidence_notes
 21593314	queried_not_full_read	FTR-20261230-KEevk4.21593314-02	https://pubmed.ncbi.nlm.nih.gov/21593314/	k4.md
 34634460	queried_not_full_read	FTR-20261230-KEevk4.34634460-01	https://pubmed.ncbi.nlm.nih.gov/34634460/	k4.md
 24529383	queried_not_full_read	FTR-20261230-KEevk5.24529383-01	https://pubmed.ncbi.nlm.nih.gov/24529383/	k5.md
-26126824	queried_not_full_read	FTR-20261230-KEevk5.26126824-01	https://pubmed.ncbi.nlm.nih.gov/26126824/	k5.md
 37748571	queried_not_full_read	FTR-20261230-KEevk6.37748571-01	https://pubmed.ncbi.nlm.nih.gov/37748571/	k6.md
 17321506	queried_not_full_read	FTR-20261230-KEevk6.17321506-01	https://pubmed.ncbi.nlm.nih.gov/17321506/	k6.md
 21106843	queried_not_full_read	FTR-20261230-KEevk6.21106843-01	https://pubmed.ncbi.nlm.nih.gov/21106843/	k6.md
@@ -45,3 +43,5 @@ PMID	depth	receipt	article	evidence_notes
 32661027	queried_not_full_read	FTR-20261230-KEevk8.32661027-01	https://pubmed.ncbi.nlm.nih.gov/32661027/	k8.md
 19240036	queried_not_full_read	FTR-20261230-KEevk8.19240036-01	https://pubmed.ncbi.nlm.nih.gov/19240036/	k8.md
 42756628	queried_not_full_read	FTR-20261230-KEevk8.42756628-01	https://pubmed.ncbi.nlm.nih.gov/42756628/	k8.md
+18165320	queried_not_full_read	FTR-20261230-KEevk1.18165320-02	https://pubmed.ncbi.nlm.nih.gov/18165320/	k1.md
+26126824	queried_not_full_read	FTR-20261230-KEevk5.26126824-02	https://pubmed.ncbi.nlm.nih.gov/26126824/	k5.md

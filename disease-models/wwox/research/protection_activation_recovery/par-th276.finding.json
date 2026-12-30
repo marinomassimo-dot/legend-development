@@ -1,0 +1,29 @@
+{
+  "id": "par-th276",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "target276.md",
+  "line": 38,
+  "topics": [
+    "ADORA1",
+    "Thalamus",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-ei276",
+    "finding:par-hull276"
+  ],
+  "context": "WWOX · cycle 276 · public research",
+  "endpoint": "Projection challenge",
+  "finding": "Adenosine reduced thalamocortical excitation of both target classes.",
+  "limits": "Seven inhibitory and three excitatory targets. Equivalence untested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.98",
+  "evidence_sets": [
+    "pmid-16343787"
+  ],
+  "show_limits": true,
+  "source_blob": "3881da5b72afa670863c8c613ee6f72da118e88a",
+  "portfolio": "RP-082",
+  "pmid": "16343787"
+}

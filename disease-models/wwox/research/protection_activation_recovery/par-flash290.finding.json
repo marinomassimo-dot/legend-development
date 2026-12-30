@@ -1,0 +1,28 @@
+{
+  "id": "par-flash290",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "failure290.md",
+  "line": 25,
+  "topics": [
+    "Pvalb",
+    "Sst",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-bin290",
+    "finding:par-flip289"
+  ],
+  "context": "WWOX · cycle 290 · public research",
+  "endpoint": "Visual contrast",
+  "finding": "With tight area and initial response matching only three of five Pvalb medians are lower than outside-screen comparators on white flashes.",
+  "limits": "Visual reference with uncertain cell identity and overlap sensitivity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.13",
+  "evidence_sets": [
+    "allen-visual-coding-neuropixels"
+  ],
+  "show_limits": true,
+  "source_blob": "6ed6353c5d76a2318c185fd42d2ccbee410d7907",
+  "portfolio": "RP-082"
+}

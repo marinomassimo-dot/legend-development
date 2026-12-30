@@ -1,0 +1,27 @@
+{
+  "id": "par-klf282",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "combined282.md",
+  "line": 25,
+  "topics": [
+    "KLF5",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-xfer282"
+  ],
+  "context": "WWOX · cycle 282 · public research",
+  "endpoint": "Cell assignment",
+  "finding": "Klf5 rises in P17 S-KO hippocampal bulk and trends lower in a sparse inhibitory gate.",
+  "limits": "Only 19 and 12 UMIs in the broad gate, one pool per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.05",
+  "evidence_sets": [
+    "gse158681",
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "b4f91701a3fbc2ee3e441e78ea821647059b05e9",
+  "portfolio": "RP-082"
+}

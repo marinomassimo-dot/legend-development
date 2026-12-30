@@ -1,0 +1,7 @@
+# Promoter context, transcript capture and release
+
+Before inspecting the new promoter readouts, test one common interval in mm10 identified in [285](promoter285.md). Use the same public peak calls. Compare 9–12-week sham cortical PV-positive and PV-negative RNA and ATAC in GSE157359, then independent mature PV and SST MEF2C tracks in GSE165018. Ask whether both repressive and activating interpretations remain possible. Require peaks in each available replicate for a claim of repeated accessibility. Test earlier Dlx-labelled cortical interneuron fragments from GSE165031 at P10 and P28, conditional on barcode quality and depth. Treat this as one study family with GSE165018. Count local opening without calling TF occupancy in individual cells.
+
+Contrast Wwox with other coding genes selected on expression, locus length, number of starts and accessibility. Consider both the exact start overlap and a 3 kb window. Related starts or similar peak calls count once per locus. If the overlap is common in this context, retain a transcriptional question but lower confidence in privileged promoter recruitment.
+
+Check sensitivity of the reverse RNA association using length and expression controls along with the distinction between nuclear and whole-cell observations. Separate changes in Syt2 and Cplx1 expression within a cell type from redistribution of cell types. Evaluate the counteraction between an energy buffer and a drug whose signal may depend on AMPK. There is no assumed benefit to a combination.

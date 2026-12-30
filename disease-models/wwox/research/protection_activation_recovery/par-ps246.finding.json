@@ -1,0 +1,29 @@
+{
+  "id": "par-ps246",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "split246.md",
+  "line": 19,
+  "topics": [
+    "Lactate",
+    "Recruitment",
+    "CA3"
+  ],
+  "related": [
+    "finding:par-fe246",
+    "finding:par-fr245"
+  ],
+  "context": "WWOX · cycle 246 · public research",
+  "endpoint": "Pathway selectivity",
+  "finding": "Added lactate induced delayed potentiation of recurrent input while mossy fiber input transiently declined.",
+  "limits": "ATP and PCr in recording pipette. No WWOX transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-29.68",
+  "evidence_sets": [
+    "pmid-33180836"
+  ],
+  "show_limits": true,
+  "source_blob": "d3811ed848c3c7f3c4632b3b3c5aaa1a8f7172e8",
+  "portfolio": "RP-082",
+  "pmid": "33180836"
+}

@@ -1,0 +1,11 @@
+hz	projection	pairs	rev	neg	odd	odd_positive	rev_neg	rev_pos_even	baseline_flip	ratio1	gain
+20	E_pvalb	49	14	30	32	12	14	0	9	9	21
+20	E_sst	34	17	30	24	3	17	0	10	6	23
+20	all	169	48	96	115	50	48	0	34	29	71
+20	pvalb_E	46	7	17	30	18	7	0	3	6	13
+20	sst_E	40	10	19	29	17	10	0	12	8	14
+50	E_pvalb	70	23	37	49	24	23	0	9	10	31
+50	E_sst	49	26	41	25	6	26	0	10	10	30
+50	all	241	69	131	146	69	68	1	44	39	98
+50	pvalb_E	76	11	28	42	25	10	1	13	13	22
+50	sst_E	46	9	25	30	14	9	0	12	6	15
