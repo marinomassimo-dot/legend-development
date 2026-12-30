@@ -20,6 +20,21 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.baseline("second", **(ref | change))
 
+    def test_endpoint_preserves_multiplicity_and_flags_only_full_row_repeats(self):
+        # Both columns have the same set of values but different counts.
+        rows = [(1, 2), (1, 2), (2, 1)]
+        result = checks.endpoint_audit([10, 20], rows, [1, 2, 1], label=20)
+        self.assertEqual(result, dict(matches=[10], unique_label_match=False,
+                                      repeated_rows=[[0, 1]]))
+        tied = checks.endpoint_audit([10, 20], [(1, 2), (2, 1)], [2, 1], label=20)
+        self.assertEqual(tied, dict(matches=[10, 20], unique_label_match=False, repeated_rows=[]))
+        exact = checks.endpoint_audit([10, 20], rows, [2, 1, 2], label=20)
+        self.assertTrue(exact["unique_label_match"])
+        self.assertEqual(checks.endpoint_audit([10, 20], rows, [1, 2], label=20)["matches"], [])
+        for bad in ([(1,)], [(1, float("nan"))], []):
+            with self.assertRaises(ValueError):
+                checks.endpoint_audit([10, 20], bad, [1], label=20)
+
     def test_selection_before_adjustment(self):
         values = dict(before=1.094, restricted=1.003, after=1.)
         d = checks.selection(range(40), range(33), reversed(range(33)), **values)

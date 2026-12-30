@@ -1,5 +1,6 @@
 """Small opt-in checks for Loop 4. See framework/protocols/loop4_feedback.md."""
 import argparse
+from collections import Counter
 import json
 import math
 from pathlib import Path
@@ -25,6 +26,25 @@ def unique(keys):
     if len(set(items)) != len(items):
         raise ValueError("duplicate key, check reuse and the unit of analysis")
     return set(items)
+
+
+def endpoint_audit(times, trajectories, endpoint, *, label):
+    """Compare exact multisets per time. Each row is one unit's entire ordered trajectory."""
+    times, target = tuple(times), tuple(endpoint)
+    if not times or len(set(times)) != len(times) or not target:
+        raise ValueError("expected unique times and an endpoint sample")
+    rows = [tuple(row) for row in trajectories]
+    groups = {}
+    for index, vector in enumerate(rows):
+        if len(vector) != len(times) or not all(map(math.isfinite, vector)):
+            raise ValueError("incomplete trajectory")
+        groups.setdefault(vector, []).append(index)
+    if not groups or not all(map(math.isfinite, target)):
+        raise ValueError("missing trajectory or endpoint value")
+    expected = Counter(target)
+    matches = [time for time, column in zip(times, zip(*rows)) if Counter(column) == expected]
+    return dict(matches=matches, unique_label_match=matches == [label],
+                repeated_rows=[indices for indices in groups.values() if len(indices) > 1])
 
 
 def selection(original, kept, adjusted, *, before, restricted, after, neutral=None):
