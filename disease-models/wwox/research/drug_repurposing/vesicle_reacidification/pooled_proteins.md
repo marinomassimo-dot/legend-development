@@ -1,0 +1,10 @@
+# Why assembled-sector markers can mislead
+
+A secondary check on [RA1](RA1.md), using [supplementary file 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC5935483.1/elife-32569-supp1.xlsx) of the mouse brain study [PMID 29652249](https://pmc.ncbi.nlm.nih.gov/articles/PMC5935483/), MS-pooled worksheet, columns C–F, rows 2–103. [Row-specific data](ms_panel.tsv), [normalizations](ms_relative.tsv), [script](coated.py). Same source as the coat removal result. Descriptive only.
+
+* Coated vesicles contain detectable ATP6V0A1. Its iBAQ signal is 3,777,800 versus 62,557,000 in synaptic vesicle preparations. Equal input protein does not mean equal numbers of vesicles. The coat is a major fraction of input protein.
+* Divide this ratio of 0.060 by the corresponding ratios for Syp, Vamp2 and Sv2a. Results are 0.245, 0.268 and 0.430 respectively. Against the summed three markers the result is 0.272. No reference is an actual count of synaptic vesicles. Different sources or recoveries could drive these numbers.
+* The same a1 ratio normalized to V1B2 is **1.001** but to V1A it is **0.352**. Summing three available V0 and nine V1 protein signals gives a relative sector balance of 0.896 by iBAQ and 0.734 by intensity. These are exploratory panels, not stoichiometry or the antibody readout of Fig. 3C. The two MS columns are related, not replication.
+* The worksheet is a selected list. No separate Slc32a1 row appears. Absence from the sheet is not protein absence. A pool has no biological variance estimate, and its average cannot establish which complexes were assembled together on each membrane.
+
+**Consequence.** A nearly preserved sector ratio can coexist with poor pumping. Less pump per membrane and a different parent population remain serious alternatives to interpreting the between-fraction ATPase contrast. The restoration after removing coats *within a coated preparation* in Fig. 4 is more discriminating. No fixed conversion of the WWOX V0/V1 RNA change to a proportion of functional vesicles is supported.

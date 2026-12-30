@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-reacid-redox",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "RA25.md",
+  "source_blob": "5110377900581d3502ff3544f3a02a6d4f8f459e",
+  "line": 5,
+  "topics": [
+    "Glutathione",
+    "V-ATPase",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-reacid-probe"
+  ],
+  "context": "Bovine brain synaptic vesicles after peroxide inhibition.",
+  "endpoint": "Can the enzyme recover through a non-energy lever?",
+  "finding": "Reduced glutathione reversed enzyme inhibition. ATP gave partial protection.",
+  "limits": "No GABA-specific recovery, WWOX loss or NAC comparison.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-9453558"
+  ],
+  "show_limits": true
+}

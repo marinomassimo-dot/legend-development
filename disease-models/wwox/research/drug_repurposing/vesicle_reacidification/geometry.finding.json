@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reacid-geometry",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "RA31.md",
+  "source_blob": "9f424a305eec6586cb6045eb96d80a82de06634a",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Organoids",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-reacid-human",
+    "finding:vesicle-reacid-reference",
+    "finding:vesicle-cassette",
+    "finding:vesicle-a1"
+  ],
+  "context": "Same six libraries under distinct read rules.",
+  "endpoint": "Does the human direction reproduce across counting geometries?",
+  "finding": "At Q20 the average boundary estimator gives −6.01 points and the centered 31-base assay +0.84. Both inclusion and skipping counts contribute.",
+  "limits": "One dataset. Different positions, error tolerance and finite support. Human directional confirmation withdrawn.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

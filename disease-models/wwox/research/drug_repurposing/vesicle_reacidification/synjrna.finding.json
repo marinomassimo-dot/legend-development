@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-reacid-synjrna",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "RA24.md",
+  "source_blob": "16629d2bd71cd334c7e4492b6cd916bcdf46b529",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "SYNJ1",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reacid-synj"
+  ],
+  "context": "Mouse neuronal deletion and separate cellular sensitivity checks.",
+  "endpoint": "Is the short brain-enriched path specifically depleted?",
+  "finding": "Short coding TPM fell to 0.856 in hippocampus and 0.800 in cortex. Its share among complete paths increased in both.",
+  "limits": "No selective loss relative to the inhibitory reference. Other datasets measure gene abundance only.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684",
+    "shi-2026-whole-brain-perturb",
+    "gse156243"
+  ],
+  "show_limits": true
+}

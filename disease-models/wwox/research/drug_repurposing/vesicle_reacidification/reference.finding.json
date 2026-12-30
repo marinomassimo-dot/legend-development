@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-reacid-reference",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "RA21.md",
+  "source_blob": "0431be5f8eeb34be9f64ca36e50b61a7279ad715",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Organoids",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-reacid-human"
+  ],
+  "context": "Same six WiBR3 profiles.",
+  "endpoint": "Is there less C-positive RNA per terminal?",
+  "finding": "The C junction proxy was 0.912 per million relative to control, 0.967 per vesicle reference and 1.245 per neuronal reference.",
+  "limits": "No denominator counts terminals. Conclusions depend on sampling, annotation and coverage.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

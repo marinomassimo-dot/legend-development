@@ -1,0 +1,4 @@
+feature	samples	overall	KD_LacZ	KD_AB42	gain_LacZ	gain_AB42
+GSH	40	0.99531	0.987879	0.987879	0.987879	0.987879
+late_disulfide	40	0.785178	0.624242	0.684848	0.890909	0.539394
+reduced_over_disulfide	40	0.649531	0.69697	0.648485	0.806061	0.769697

@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reacid-nac",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "RA28.md",
+  "source_blob": "d1bfcdb125b493eeddda44adc49256e35a5d98c2",
+  "line": 9,
+  "topics": [
+    "Glutathione",
+    "V-ATPase",
+    "NAC"
+  ],
+  "related": [
+    "finding:vesicle-reacid-redox",
+    "compound:acetylcysteine",
+    "finding:neuronal-gss-entry"
+  ],
+  "context": "Two different preparations and oxidative challenges.",
+  "endpoint": "Does raising synaptosomal glutathione ensure pump rescue?",
+  "finding": "NAC increased rat synaptosomal glutathione. In a separate nitrosothiol challenge reduced glutathione failed to reverse pump inhibition.",
+  "limits": "Separate studies. Neither demonstrates a WWOX response. Oxidant identity and compartment matter.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-9880499",
+    "pmid-10676851"
+  ],
+  "show_limits": true
+}

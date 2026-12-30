@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reacid-sorting",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "RA14.md",
+  "source_blob": "aca8c9e9b68f6496436a7073a8b28e0b9eb0e174",
+  "line": 7,
+  "topics": [
+    "VGAT",
+    "Synaptic recovery",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reacid-synjrna",
+    "finding:vesicle-loading-trafficking"
+  ],
+  "context": "P17 neuronal deletion and human organoids.",
+  "endpoint": "Is there a general deficiency of retrieval adaptors?",
+  "finding": "AP-2 and neuronal AP-3 transcript panels fell in mouse tissue and rose in human organoids.",
+  "limits": "No measured sorting defect. Cell state, annotation and sampling differ.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243"
+  ],
+  "show_limits": true
+}

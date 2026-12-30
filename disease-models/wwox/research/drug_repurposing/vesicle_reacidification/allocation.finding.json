@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-reacid-allocation",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "RA6.md",
+  "source_blob": "30906a370abbab386afc9b84d40f2b694b7e0d84",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Astrocytes",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-reacid-mixture"
+  ],
+  "context": "P17 pooled hippocampal nuclei.",
+  "endpoint": "Can nuclear assignment resolve bulk cell mixture?",
+  "finding": "Broad neuronal assignments gave similar shares of detected a1. Ambiguous assignments leave mixture open.",
+  "limits": "One pool per group, selection and nuclear detection. Cannot assign terminal RNA or protein.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

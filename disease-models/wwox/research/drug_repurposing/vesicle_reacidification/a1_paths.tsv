@@ -1,0 +1,11 @@
+species	transcript	length	CDS	up129	N	Npeptide	N_CDS_offset	C	Cpeptide	C_CDS_offset
+mouse	ENSMUST00000044721.12	4008	2514	1	short	-	-	C	PTEDEV	2115
+mouse	ENSMUST00000103110.9	2716	2517	1	extended	AELHHQQ	423	skip	-	-
+mouse	ENSMUST00000168757.8	3967	2514	1	short	-	-	alt18	ARKDFW	2115
+mouse	ENSMUST00000092663.3	3813	2496	1	short	-	-	skip	-	-
+human	ENST00000393829.6	3028	2493	1	short	-	-	skip	-	-
+human	ENST00000537728.5	2774	2364	0	short	-	-	skip	-	-
+human	ENST00000264649.10	4110	2514	1	extended	AELHHQQ	423	skip	-	-
+human	ENST00000585525.5	2679	2382	0	short	-	-	C	PSEDEV	1983
+human	ENST00000343619.8	4128	2511	1	short	-	-	C	PSEDEV	2112
+human	ENST00000544137.5	3047	1449	0	no_site	-	-	C	PSEDEV	1050

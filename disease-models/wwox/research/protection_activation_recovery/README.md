@@ -472,6 +472,8 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 ## Linked analysis · when does an inhibitory response return?
 
+[Coat departure and conditional pumping](../drug_repurposing/vesicle_reacidification/README.md) · A regional Atp6v0a1 RNA change survives in mouse hippocampus. Two methods using the same human sequencing reads disagree. Confirm the early gradient on age-matched uncoated vesicles before selecting a comparator.
+
 [GABA loading and usable vesicles](../drug_repurposing/vesicle_loading/README.md) · Public WWOX reanalysis. Lower pump-sector RNA ratio in both P17 inhibitory selections also extends to other lineages. Test compartment, availability and fraction expelled before inferring cargo from a smaller response.
 
 [First pulse, sustained inhibition and useful transmission](../drug_repurposing/inhibition_return/README.md) · Complement to cycles 274–304. The first loss survives close somatic latency matching in a separate mouse preparation. Dispersion and target covariance do not localize it. Compare natural recruitment, imposed spikes, successful terminal arrivals and local GABA responses at native ion gradients.

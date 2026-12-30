@@ -1,0 +1,233 @@
+mode	route	assay	sample_column	assigned_intervention	background	actual_injection
+neg	assay	Pool2_6	C1_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool1_6	C2_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool1_1	C4_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool1_2	C5_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool1_3	D1_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool1_4	D2_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool1_5	D3_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool2_1	D4_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool2_2	D5_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool2_3	FRAG_NEG	Not Applicable	Not Applicable	pool
+neg	assay	Pool2_4	G1_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Pool2_5	G2_KDExp	Not Applicable	Not Applicable	pool
+neg	assay	Matrix_Blank_1	G3_KDExp	Not Applicable	Not Applicable	blank
+neg	assay	Matrix_Blank_2	G4_KDExp	Not Applicable	Not Applicable	blank
+neg	assay	Matrix_Blank_3	G5_KDExp	Not Applicable	Not Applicable	blank
+neg	assay	Matrix_Blank_4	H1_KDExp	Not Applicable	Not Applicable	blank
+neg	assay	Matrix_Blank_5	H2_KDExp	Not Applicable	Not Applicable	blank
+neg	assay	Matrix_Blank_6	H3_KDExp	Not Applicable	Not Applicable	blank
+neg	assay	I2_OEExp	H4_KDExp	Control gRNA	LacZ	biological
+neg	assay	C1_KDExp	H5_KDExp	RNAi Control	LacZ	biological
+neg	assay	C2_KDExp	I1_OEExp	RNAi Control	LacZ	biological
+neg	assay	C3_KDExp	I2_OEExp	RNAi Control	LacZ	biological
+neg	assay	C4_KDExp	I3_OEExp	RNAi Control	LacZ	biological
+neg	assay	C5_KDExp	I4_OEExp	RNAi Control	LacZ	biological
+neg	assay	D1_KDExp	I5_OEExp	Wwox RNAi	LacZ	biological
+neg	assay	D2_KDExp	J1_OEExp	Wwox RNAi	LacZ	biological
+neg	assay	D3_KDExp	J2_OEExp	Wwox RNAi	LacZ	biological
+neg	assay	D4_KDExp	J3_OEExp	Wwox RNAi	LacZ	biological
+neg	assay	D5_KDExp	J4_OEExp	Wwox RNAi	LacZ	biological
+neg	assay	G1_KDExp	J5_OEExp	RNAi Control	AB42	biological
+neg	assay	G2_KDExp	K1_OEExp	RNAi Control	AB42	biological
+neg	assay	G3_KDExp	K2_OEExp	RNAi Control	AB42	biological
+neg	assay	G4_KDExp	K3_OEExp	RNAi Control	AB42	biological
+neg	assay	G5_KDExp	K4_OEExp	RNAi Control	AB42	biological
+neg	assay	H1_KDExp	K5_OEExp	Wwox RNAi	AB42	biological
+neg	assay	H2_KDExp	L1_OEExp	Wwox RNAi	AB42	biological
+neg	assay	H3_KDExp	L2_OEExp	Wwox RNAi	AB42	biological
+neg	assay	H4_KDExp	L3_OEExp	Wwox RNAi	AB42	biological
+neg	assay	H5_KDExp	L4_OEExp	Wwox RNAi	AB42	biological
+neg	assay	I1_OEExp	L5_OEExp	Control gRNA	LacZ	biological
+neg	assay	I3_OEExp	Matrix_Blank_1	Control gRNA	LacZ	biological
+neg	assay	I4_OEExp	Matrix_Blank_2	Control gRNA	LacZ	biological
+neg	assay	I5_OEExp	Matrix_Blank_3	Control gRNA	LacZ	biological
+neg	assay	J1_OEExp	Matrix_Blank_4	Wwox gRNA	LacZ	biological
+neg	assay	J2_OEExp	Matrix_Blank_5	Wwox gRNA	LacZ	biological
+neg	assay	J3_OEExp	Matrix_Blank_6	Wwox gRNA	LacZ	biological
+neg	assay	J4_OEExp	Pool1_1	Wwox gRNA	LacZ	biological
+neg	assay	J5_OEExp	Pool1_2	Wwox gRNA	LacZ	biological
+neg	assay	K1_OEExp	Pool1_3	Control gRNA	AB42	biological
+neg	assay	K2_OEExp	Pool1_4	Control gRNA	AB42	biological
+neg	assay	K3_OEExp	Pool1_5	Control gRNA	AB42	biological
+neg	assay	K4_OEExp	Pool1_6	Control gRNA	AB42	biological
+neg	assay	K5_OEExp	Pool2_1	Control gRNA	AB42	biological
+neg	assay	L1_OEExp	Pool2_2	Wwox gRNA	AB42	biological
+neg	assay	L2_OEExp	Pool2_3	Wwox gRNA	AB42	biological
+neg	assay	L3_OEExp	Pool2_4	Wwox gRNA	AB42	biological
+neg	assay	L4_OEExp	Pool2_5	Wwox gRNA	AB42	biological
+neg	assay	L5_OEExp	Pool2_6	Wwox gRNA	AB42	biological
+neg	sample	Pool2_6	C1_KDExp	RNAi Control	LacZ	pool
+neg	sample	Pool1_6	C2_KDExp	RNAi Control	LacZ	pool
+neg	sample	Pool1_1	C4_KDExp	RNAi Control	LacZ	pool
+neg	sample	Pool1_2	C5_KDExp	RNAi Control	LacZ	pool
+neg	sample	Pool1_3	D1_KDExp	Wwox RNAi	LacZ	pool
+neg	sample	Pool1_4	D2_KDExp	Wwox RNAi	LacZ	pool
+neg	sample	Pool1_5	D3_KDExp	Wwox RNAi	LacZ	pool
+neg	sample	Pool2_1	D4_KDExp	Wwox RNAi	LacZ	pool
+neg	sample	Pool2_2	D5_KDExp	Wwox RNAi	LacZ	pool
+neg	sample	Pool2_3	FRAG_NEG	Not Applicable	Not Applicable	pool
+neg	sample	Pool2_4	G1_KDExp	RNAi Control	AB42	pool
+neg	sample	Pool2_5	G2_KDExp	RNAi Control	AB42	pool
+neg	sample	Matrix_Blank_1	G3_KDExp	RNAi Control	AB42	blank
+neg	sample	Matrix_Blank_2	G4_KDExp	RNAi Control	AB42	blank
+neg	sample	Matrix_Blank_3	G5_KDExp	RNAi Control	AB42	blank
+neg	sample	Matrix_Blank_4	H1_KDExp	Wwox RNAi	AB42	blank
+neg	sample	Matrix_Blank_5	H2_KDExp	Wwox RNAi	AB42	blank
+neg	sample	Matrix_Blank_6	H3_KDExp	Wwox RNAi	AB42	blank
+neg	sample	I2_OEExp	H4_KDExp	Wwox RNAi	AB42	biological
+neg	sample	C1_KDExp	H5_KDExp	Wwox RNAi	AB42	biological
+neg	sample	C2_KDExp	I1_OEExp	Control gRNA	LacZ	biological
+neg	sample	C3_KDExp	I2_OEExp	Control gRNA	LacZ	biological
+neg	sample	C4_KDExp	I3_OEExp	Control gRNA	LacZ	biological
+neg	sample	C5_KDExp	I4_OEExp	Control gRNA	LacZ	biological
+neg	sample	D1_KDExp	I5_OEExp	Control gRNA	LacZ	biological
+neg	sample	D2_KDExp	J1_OEExp	Wwox gRNA	LacZ	biological
+neg	sample	D3_KDExp	J2_OEExp	Wwox gRNA	LacZ	biological
+neg	sample	D4_KDExp	J3_OEExp	Wwox gRNA	LacZ	biological
+neg	sample	D5_KDExp	J4_OEExp	Wwox gRNA	LacZ	biological
+neg	sample	G1_KDExp	J5_OEExp	Wwox gRNA	LacZ	biological
+neg	sample	G2_KDExp	K1_OEExp	Control gRNA	AB42	biological
+neg	sample	G3_KDExp	K2_OEExp	Control gRNA	AB42	biological
+neg	sample	G4_KDExp	K3_OEExp	Control gRNA	AB42	biological
+neg	sample	G5_KDExp	K4_OEExp	Control gRNA	AB42	biological
+neg	sample	H1_KDExp	K5_OEExp	Control gRNA	AB42	biological
+neg	sample	H2_KDExp	L1_OEExp	Wwox gRNA	AB42	biological
+neg	sample	H3_KDExp	L2_OEExp	Wwox gRNA	AB42	biological
+neg	sample	H4_KDExp	L3_OEExp	Wwox gRNA	AB42	biological
+neg	sample	H5_KDExp	L4_OEExp	Wwox gRNA	AB42	biological
+neg	sample	I1_OEExp	L5_OEExp	Wwox gRNA	AB42	biological
+neg	sample	I3_OEExp	Matrix_Blank_1	Not Applicable	Not Applicable	biological
+neg	sample	I4_OEExp	Matrix_Blank_2	Not Applicable	Not Applicable	biological
+neg	sample	I5_OEExp	Matrix_Blank_3	Not Applicable	Not Applicable	biological
+neg	sample	J1_OEExp	Matrix_Blank_4	Not Applicable	Not Applicable	biological
+neg	sample	J2_OEExp	Matrix_Blank_5	Not Applicable	Not Applicable	biological
+neg	sample	J3_OEExp	Matrix_Blank_6	Not Applicable	Not Applicable	biological
+neg	sample	J4_OEExp	Pool1_1	Not Applicable	Not Applicable	biological
+neg	sample	J5_OEExp	Pool1_2	Not Applicable	Not Applicable	biological
+neg	sample	K1_OEExp	Pool1_3	Not Applicable	Not Applicable	biological
+neg	sample	K2_OEExp	Pool1_4	Not Applicable	Not Applicable	biological
+neg	sample	K3_OEExp	Pool1_5	Not Applicable	Not Applicable	biological
+neg	sample	K4_OEExp	Pool1_6	Not Applicable	Not Applicable	biological
+neg	sample	K5_OEExp	Pool2_1	Not Applicable	Not Applicable	biological
+neg	sample	L1_OEExp	Pool2_2	Not Applicable	Not Applicable	biological
+neg	sample	L2_OEExp	Pool2_3	Not Applicable	Not Applicable	biological
+neg	sample	L3_OEExp	Pool2_4	Not Applicable	Not Applicable	biological
+neg	sample	L4_OEExp	Pool2_5	Not Applicable	Not Applicable	biological
+neg	sample	L5_OEExp	Pool2_6	Not Applicable	Not Applicable	biological
+pos	assay	Pool2_6	C1_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool1_6	C2_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool1_1	C4_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool1_2	C5_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool1_3	D1_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool1_4	D2_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool1_5	D3_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool2_1	D4_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool2_2	D5_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool2_3	FRAG_POS	Not Applicable	Not Applicable	pool
+pos	assay	Pool2_4	G1_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Pool2_5	G2_KDExp	Not Applicable	Not Applicable	pool
+pos	assay	Matrix_Blank_1	G3_KDExp	Not Applicable	Not Applicable	blank
+pos	assay	Matrix_Blank_2	G4_KDExp	Not Applicable	Not Applicable	blank
+pos	assay	Matrix_Blank_3	G5_KDExp	Not Applicable	Not Applicable	blank
+pos	assay	Matrix_Blank_4	H1_KDExp	Not Applicable	Not Applicable	blank
+pos	assay	Matrix_Blank_5	H2_KDExp	Not Applicable	Not Applicable	blank
+pos	assay	Matrix_Blank_6	H3_KDExp	Not Applicable	Not Applicable	blank
+pos	assay	I2_OEExp	H4_KDExp	Control gRNA	LacZ	biological
+pos	assay	C1_KDExp	H5_KDExp	RNAi Control	LacZ	biological
+pos	assay	C2_KDExp	I1_OEExp	RNAi Control	LacZ	biological
+pos	assay	C3_KDExp	I2_OEExp	RNAi Control	LacZ	biological
+pos	assay	C4_KDExp	I3_OEExp	RNAi Control	LacZ	biological
+pos	assay	C5_KDExp	I4_OEExp	RNAi Control	LacZ	biological
+pos	assay	D1_KDExp	I5_OEExp	Wwox RNAi	LacZ	biological
+pos	assay	D2_KDExp	J1_OEExp	Wwox RNAi	LacZ	biological
+pos	assay	D3_KDExp	J2_OEExp	Wwox RNAi	LacZ	biological
+pos	assay	D4_KDExp	J3_OEExp	Wwox RNAi	LacZ	biological
+pos	assay	D5_KDExp	J4_OEExp	Wwox RNAi	LacZ	biological
+pos	assay	G1_KDExp	J5_OEExp	RNAi Control	AB42	biological
+pos	assay	G2_KDExp	K1_OEExp	RNAi Control	AB42	biological
+pos	assay	G3_KDExp	K2_OEExp	RNAi Control	AB42	biological
+pos	assay	G4_KDExp	K3_OEExp	RNAi Control	AB42	biological
+pos	assay	G5_KDExp	K4_OEExp	RNAi Control	AB42	biological
+pos	assay	H1_KDExp	K5_OEExp	Wwox RNAi	AB42	biological
+pos	assay	H2_KDExp	L1_OEExp	Wwox RNAi	AB42	biological
+pos	assay	H3_KDExp	L2_OEExp	Wwox RNAi	AB42	biological
+pos	assay	H4_KDExp	L3_OEExp	Wwox RNAi	AB42	biological
+pos	assay	H5_KDExp	L4_OEExp	Wwox RNAi	AB42	biological
+pos	assay	I1_OEExp	L5_OEExp	Control gRNA	LacZ	biological
+pos	assay	I3_OEExp	Matrix_Blank_1	Control gRNA	LacZ	biological
+pos	assay	I4_OEExp	Matrix_Blank_2	Control gRNA	LacZ	biological
+pos	assay	I5_OEExp	Matrix_Blank_3	Control gRNA	LacZ	biological
+pos	assay	J1_OEExp	Matrix_Blank_4	Wwox gRNA	LacZ	biological
+pos	assay	J2_OEExp	Matrix_Blank_5	Wwox gRNA	LacZ	biological
+pos	assay	J3_OEExp	Matrix_Blank_6	Wwox gRNA	LacZ	biological
+pos	assay	J4_OEExp	Pool1_1	Wwox gRNA	LacZ	biological
+pos	assay	J5_OEExp	Pool1_2	Wwox gRNA	LacZ	biological
+pos	assay	K1_OEExp	Pool1_3	Control gRNA	AB42	biological
+pos	assay	K2_OEExp	Pool1_4	Control gRNA	AB42	biological
+pos	assay	K3_OEExp	Pool1_5	Control gRNA	AB42	biological
+pos	assay	K4_OEExp	Pool1_6	Control gRNA	AB42	biological
+pos	assay	K5_OEExp	Pool2_1	Control gRNA	AB42	biological
+pos	assay	L1_OEExp	Pool2_2	Wwox gRNA	AB42	biological
+pos	assay	L2_OEExp	Pool2_3	Wwox gRNA	AB42	biological
+pos	assay	L3_OEExp	Pool2_4	Wwox gRNA	AB42	biological
+pos	assay	L4_OEExp	Pool2_5	Wwox gRNA	AB42	biological
+pos	assay	L5_OEExp	Pool2_6	Wwox gRNA	AB42	biological
+pos	sample	Pool2_6	C1_KDExp	RNAi Control	LacZ	pool
+pos	sample	Pool1_6	C2_KDExp	RNAi Control	LacZ	pool
+pos	sample	Pool1_1	C4_KDExp	RNAi Control	LacZ	pool
+pos	sample	Pool1_2	C5_KDExp	RNAi Control	LacZ	pool
+pos	sample	Pool1_3	D1_KDExp	Wwox RNAi	LacZ	pool
+pos	sample	Pool1_4	D2_KDExp	Wwox RNAi	LacZ	pool
+pos	sample	Pool1_5	D3_KDExp	Wwox RNAi	LacZ	pool
+pos	sample	Pool2_1	D4_KDExp	Wwox RNAi	LacZ	pool
+pos	sample	Pool2_2	D5_KDExp	Wwox RNAi	LacZ	pool
+pos	sample	Pool2_3	FRAG_POS	Not Applicable	Not Applicable	pool
+pos	sample	Pool2_4	G1_KDExp	RNAi Control	AB42	pool
+pos	sample	Pool2_5	G2_KDExp	RNAi Control	AB42	pool
+pos	sample	Matrix_Blank_1	G3_KDExp	RNAi Control	AB42	blank
+pos	sample	Matrix_Blank_2	G4_KDExp	RNAi Control	AB42	blank
+pos	sample	Matrix_Blank_3	G5_KDExp	RNAi Control	AB42	blank
+pos	sample	Matrix_Blank_4	H1_KDExp	Wwox RNAi	AB42	blank
+pos	sample	Matrix_Blank_5	H2_KDExp	Wwox RNAi	AB42	blank
+pos	sample	Matrix_Blank_6	H3_KDExp	Wwox RNAi	AB42	blank
+pos	sample	I2_OEExp	H4_KDExp	Wwox RNAi	AB42	biological
+pos	sample	C1_KDExp	H5_KDExp	Wwox RNAi	AB42	biological
+pos	sample	C2_KDExp	I1_OEExp	Control gRNA	LacZ	biological
+pos	sample	C3_KDExp	I2_OEExp	Control gRNA	LacZ	biological
+pos	sample	C4_KDExp	I3_OEExp	Control gRNA	LacZ	biological
+pos	sample	C5_KDExp	I4_OEExp	Control gRNA	LacZ	biological
+pos	sample	D1_KDExp	I5_OEExp	Control gRNA	LacZ	biological
+pos	sample	D2_KDExp	J1_OEExp	Wwox gRNA	LacZ	biological
+pos	sample	D3_KDExp	J2_OEExp	Wwox gRNA	LacZ	biological
+pos	sample	D4_KDExp	J3_OEExp	Wwox gRNA	LacZ	biological
+pos	sample	D5_KDExp	J4_OEExp	Wwox gRNA	LacZ	biological
+pos	sample	G1_KDExp	J5_OEExp	Wwox gRNA	LacZ	biological
+pos	sample	G2_KDExp	K1_OEExp	Control gRNA	AB42	biological
+pos	sample	G3_KDExp	K2_OEExp	Control gRNA	AB42	biological
+pos	sample	G4_KDExp	K3_OEExp	Control gRNA	AB42	biological
+pos	sample	G5_KDExp	K4_OEExp	Control gRNA	AB42	biological
+pos	sample	H1_KDExp	K5_OEExp	Control gRNA	AB42	biological
+pos	sample	H2_KDExp	L1_OEExp	Wwox gRNA	AB42	biological
+pos	sample	H3_KDExp	L2_OEExp	Wwox gRNA	AB42	biological
+pos	sample	H4_KDExp	L3_OEExp	Wwox gRNA	AB42	biological
+pos	sample	H5_KDExp	L4_OEExp	Wwox gRNA	AB42	biological
+pos	sample	I1_OEExp	L5_OEExp	Wwox gRNA	AB42	biological
+pos	sample	I3_OEExp	Matrix_Blank_1	Not Applicable	Not Applicable	biological
+pos	sample	I4_OEExp	Matrix_Blank_2	Not Applicable	Not Applicable	biological
+pos	sample	I5_OEExp	Matrix_Blank_3	Not Applicable	Not Applicable	biological
+pos	sample	J1_OEExp	Matrix_Blank_4	Not Applicable	Not Applicable	biological
+pos	sample	J2_OEExp	Matrix_Blank_5	Not Applicable	Not Applicable	biological
+pos	sample	J3_OEExp	Matrix_Blank_6	Not Applicable	Not Applicable	biological
+pos	sample	J4_OEExp	Pool1_1	Not Applicable	Not Applicable	biological
+pos	sample	J5_OEExp	Pool1_2	Not Applicable	Not Applicable	biological
+pos	sample	K1_OEExp	Pool1_3	Not Applicable	Not Applicable	biological
+pos	sample	K2_OEExp	Pool1_4	Not Applicable	Not Applicable	biological
+pos	sample	K3_OEExp	Pool1_5	Not Applicable	Not Applicable	biological
+pos	sample	K4_OEExp	Pool1_6	Not Applicable	Not Applicable	biological
+pos	sample	K5_OEExp	Pool2_1	Not Applicable	Not Applicable	biological
+pos	sample	L1_OEExp	Pool2_2	Not Applicable	Not Applicable	biological
+pos	sample	L2_OEExp	Pool2_3	Not Applicable	Not Applicable	biological
+pos	sample	L3_OEExp	Pool2_4	Not Applicable	Not Applicable	biological
+pos	sample	L4_OEExp	Pool2_5	Not Applicable	Not Applicable	biological
+pos	sample	L5_OEExp	Pool2_6	Not Applicable	Not Applicable	biological

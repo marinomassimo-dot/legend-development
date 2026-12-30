@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reacid-separate",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "RA29.md",
+  "source_blob": "32016033d5df6070da7257994621ab10b7ba8dcb",
+  "line": 6,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery",
+    "Measurement uncertainty"
+  ],
+  "related": [
+    "finding:vesicle-reacid-synj",
+    "finding:vesicle-reacid-occupancy"
+  ],
+  "context": "Illustrative serial waiting times with constant energy.",
+  "endpoint": "Does a perfect recovery curve locate a delay?",
+  "finding": "Swapping uncoating and pump rates can preserve both apparent output and gradient curves while changing the uncoated fraction.",
+  "limits": "Synthetic example only. Real steps can overlap. No rates estimated for WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "illustration-ra29-serial-waits"
+  ],
+  "show_limits": true
+}

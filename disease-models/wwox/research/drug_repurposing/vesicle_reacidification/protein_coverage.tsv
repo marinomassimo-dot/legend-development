@@ -1,0 +1,3 @@
+set	sha256	rows	distinct	max_len	at_least57	a1_peptides	path_subset	only_C	only_skip	only_Nplus
+1	5f98da272b4a2c16a96103f391fb84108702d4a139238a207fc44a4ddeba0a5b	38105	29954	47	0	25	0	0	0	0
+2	176d219ae7a2f510519bb41ea68beb99f57113fc3fe282a5cd3d4d7fb933d419	35780	29034	46	0	25	1	0	0	1

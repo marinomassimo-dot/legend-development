@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-reacid-atp",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "RA2.md",
+  "source_blob": "4afd3454f1ecf4f87a3441a383cd9dc1aa2b53c1",
+  "line": 4,
+  "topics": [
+    "WWOX",
+    "ATP",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reacid-coat"
+  ],
+  "context": "Neuronal Wwox RNAi in flies on the LacZ background, four three-brain pools per arm.",
+  "endpoint": "Does the brain ATP assay establish availability?",
+  "finding": "Approximate luminescence ratio 0.80, single-pool omissions 0.72 to 1.06.",
+  "limits": "Plotted values. No equivalence, test during firing or terminal readout. Head spectra are a different preparation.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-30.1",
+  "evidence_sets": [
+    "pmid-42909904"
+  ],
+  "show_limits": true
+}

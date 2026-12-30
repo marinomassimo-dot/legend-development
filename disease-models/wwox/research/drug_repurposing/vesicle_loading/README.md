@@ -6,6 +6,8 @@
 
 **Priority.** Recover the distinction between available vesicles, stored GABA and actual discharge before selecting a substrate. Current public WWOX sources examined here lack simultaneous information at that level. L-glutamine has an external precedent for recovery after a train when precursor supply is limited. The [carrier comparison fails an eligibility test](VL19.md) and can no longer support prioritizing it over sodium pyruvate. Pyruvate becomes informative if the energy deficit precedes a demonstrably low gradient. Creatine would test a third question about reserve and recharge. No compound or pair is qualified for this purpose.
 
+[Follow-up on energy availability](../vesicle_reacidification/README.md) · Distinct roles of retrieval, uncoating, pump activation and VGAT.
+
 ## Hypothesis layer
 
 Solid arrows mark observed contrasts in the labelled model, not proven mediation. Dashed arrows with a question mark are removable hypotheses. The assay in one tissue cannot complete an arrow in another.
