@@ -1,0 +1,28 @@
+{
+  "id": "par-gad281",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "later281.md",
+  "line": 25,
+  "topics": [
+    "GAD1",
+    "Glutamine",
+    "Creatine"
+  ],
+  "related": [
+    "finding:par-hypox281"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "Opposite cost",
+  "finding": "Creatine reduced labelled GABA production from precursor in a rat slice preparation.",
+  "limits": "Prior source, high bath exposure and different tissue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "pmid-1971006"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082",
+  "pmid": "1971006"
+}

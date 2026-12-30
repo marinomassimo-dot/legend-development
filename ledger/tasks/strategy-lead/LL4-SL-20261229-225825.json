@@ -267,6 +267,39 @@
         }
       ],
       "finished": "2026-12-30T00:32:27Z"
+    },
+    "OBJ_281": {
+      "order": 281,
+      "started": "2026-12-30T00:33:25Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/pulse280.md",
+      "steps": [
+        {
+          "step": "At a measured 50 ms interval, how often does apparent facilitation survive a change from trial ratios to paired absolute amplitudes in individual connections?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/later281.md"
+        },
+        {
+          "step": "Do late output and the returning response rank the same projections, including with matched first responses, baseline noise and slice omission checks?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/later281.md"
+        },
+        {
+          "step": "Is recovery after a longer gap identifiable within the same connection at a fixed induction rate when limiting actual spike timing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/later281.md"
+        },
+        {
+          "step": "Which published perturbation distinguishes a release or filling deficit from failure to replenish energy, and which component of a proposed pair would it actually support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/later281.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.04.json"
+        }
+      ],
+      "finished": "2026-12-30T00:39:04Z"
     }
   },
   "HANDOFFS": [
@@ -349,13 +382,21 @@
       "utc": "2026-12-30T00:17:34Z",
       "evidence": "01a2c44f-56ef-7b72-9c73-aae35e9a433b. Earlier verified recipient and current task-state check. Natural pause only.",
       "last_update": "2026-12-30T00:17:59Z"
+    },
+    {
+      "id": "LL4-282-GA",
+      "reader": "Galeno",
+      "brief": "Could ALCAR and alpha-lipoic acid reach the relevant CNS compartment together in the reported chemical forms, with what counterevidence?",
+      "method": "Named peer, public, v2.0 exposure and specific delivery uncertainty, before a possible new entry.",
+      "state": "planned",
+      "utc": "2026-12-30T00:36:53Z"
     }
   ],
   "RELEASE_STATUS": "Previous scientific branch carried locally for continuity. No remote integration assumed.",
-  "NEXT_ACTION": "At a measured 50 ms interval, how often does apparent facilitation survive a change from trial ratios to paired absolute amplitudes in individual connections? ",
+  "NEXT_ACTION": "Does the ALCAR and alpha-lipoic acid co-treatment in developmental interneurons actually improve the relevant GABA comparison and when? ",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T00:32:27Z",
-  "LAST_VERIFIED_BASE": "400d5143b55c8a6ceaca7060cf3f8619e8e5c318",
+  "UPDATED_UTC": "2026-12-30T00:39:04Z",
+  "LAST_VERIFIED_BASE": "e245735058eb4864a65fa3f918f622bccd392236",
   "WAVE_274_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/ion274.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/ion274.md#next-four",
@@ -381,7 +422,7 @@
       "par-hit274"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/pulse280.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/later281.md#next-four",
   "WAVE_275_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/split275.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/split275.md#next-four",
@@ -522,6 +563,29 @@
       "par-mus280",
       "par-deplete280",
       "par-fork280"
+    ]
+  },
+  "WAVE_281_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/later281.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/later281.md#next-four",
+    "review": "2026-12-30.04",
+    "decision": "At similar first amplitudes, later inhibition separates projections. At 20 Hz 48/169 connections change direction between ratio and difference, all with at least one wrong-sign denominator. No route change. The new hypoxia control concerns a reserve component, not a combination or achievable coexposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T00:39:04Z",
+    "reviewed_pairs": [
+      "creatine-pyruvate",
+      "gln-creatine"
+    ],
+    "graph": [
+      "par-rvs281",
+      "par-snr281",
+      "par-post281",
+      "par-del281",
+      "par-long281",
+      "par-hypox281",
+      "par-gad281",
+      "par-calyx281",
+      "par-test281"
     ]
   }
 }

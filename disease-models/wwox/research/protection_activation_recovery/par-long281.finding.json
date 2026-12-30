@@ -1,0 +1,27 @@
+{
+  "id": "par-long281",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "later281.md",
+  "line": 19,
+  "topics": [
+    "PVALB",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-post281",
+    "finding:par-del281"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "Delay coverage",
+  "finding": "Four seconds versus 250 ms returns differ by +0.0787 mV across 59 Pvalb outputs at 50 Hz. No common support at 20 Hz.",
+  "limits": "Order and previous activity not balanced.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "allen-synphys-r2-1"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082"
+}

@@ -29,3 +29,7 @@ A simple cortical shift predicts the GABA markers but conflicts on NPY and POU3F
 ### [Cycle 280 · What is actually preserved from command to response?](../protection_activation_recovery/pulse280.md)
 
 Flexible mixtures can satisfy the signs with very small shifts. Event fits reproduce every populated scalar tested. Only 40.2% of Pvalb output series have one timed spike and a usable response at every position. Healthy mouse reference, human cross-platform stress test and non-WWOX qualitative controls.
+
+### [Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](../protection_activation_recovery/later281.md)
+
+At similar first amplitudes, later inhibition separates projections. At 20 Hz 48/169 connections change direction between ratio and difference, all with at least one wrong-sign denominator. Non-WWOX cortical reference. No direct comparison of a compound pair.

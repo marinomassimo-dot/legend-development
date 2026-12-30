@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 281 · 2026-12-30 00:39:04 UTC
+
+[Paired delivery review](2026-12-30.04.json) · [Evidence and decision](../../protection_activation_recovery/later281.md)
+
+No route change. The new hypoxia control concerns a reserve component, not a combination or achievable coexposure.
+
 ### Cycle 280 · 2026-12-30 00:32:27 UTC
 
 [Paired delivery review](2026-12-30.03.json) · [Evidence and decision](../../protection_activation_recovery/pulse280.md)

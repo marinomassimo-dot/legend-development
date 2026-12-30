@@ -7360,3 +7360,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Healthy mouse reference, human cross-platform stress test and non-WWOX qualitative controls.
 - [Cycle 280 · What is actually preserved from command to response?](protection_activation_recovery/pulse280.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-365 — Does the first pair suffice to judge functional support?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 281 · RP-082.
+- **Causal statement:** A similar start could conceal different inhibitory output after activity.
+- **Falsifying experiment / counter:** Compare signed paired differences, return measurements, baseline fits and changes after matched stimulation.
+- **Transfer limit to WWOX:** Non-WWOX cortical reference. No direct comparison of a compound pair.
+- [Cycle 281 · When is a better paired response an unreliable guide to later inhibition?](protection_activation_recovery/later281.md) · RP-082
+- **Not medical advice.**

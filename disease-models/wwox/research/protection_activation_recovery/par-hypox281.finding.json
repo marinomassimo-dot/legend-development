@@ -1,0 +1,29 @@
+{
+  "id": "par-hypox281",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "later281.md",
+  "line": 23,
+  "topics": [
+    "Creatine",
+    "KATP",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-fork280",
+    "finding:par-post281"
+  ],
+  "context": "WWOX · cycle 281 · public research",
+  "endpoint": "Reserve and inhibition",
+  "finding": "Inhibitory signals fell more than excitation in hypoxia. Creatine preloading reportedly protected both. Gliquidone affected a separate circuit readout.",
+  "limits": "Acute rat cortex, no co-treatment or WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.04",
+  "evidence_sets": [
+    "pmid-1316953"
+  ],
+  "show_limits": true,
+  "source_blob": "c0b1a3470bc6a3d888ef1839cf2541c3bee6af6f",
+  "portfolio": "RP-082",
+  "pmid": "1316953"
+}
