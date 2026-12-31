@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge cell assignment, compositional support and within-pool selectivity.",
+  "CURRENT_STATE": "Check whether transporter location and function permit compensation.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -830,6 +830,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
         }
       ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "steps": [
+        {
+          "step": "Does it require neuronal markers in astrocytes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "Which inhibitory subtypes carry the shift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "Can shared depth and cell-class changes explain the aggregate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "How unusual is it among comparably detected genes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1045,6 +1075,14 @@
     "decision": "Opposite cell-enriched Slc6a1 shifts and no excess joint loss under the anchor.",
     "gap": "No flux. One matrix per arm and non-neuronal secondary changes.",
     "next": "Challenge cell assignment, compositional support and within-pool selectivity.",
+    "release": "Local only"
+  },
+  "WAVE_27_RESULT": {
+    "utc": "2026-12-31T12:31:27+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md",
+    "decision": "Compartment-specific contrast withstands some exclusions, with severe support loss.",
+    "gap": "Tiny subtype and strict lineage coverage.",
+    "next": "Check whether transporter location and function permit compensation.",
     "release": "Local only"
   }
 }
