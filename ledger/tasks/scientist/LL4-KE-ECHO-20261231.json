@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check whether absolute distal counts rise under competing denominators.",
+  "CURRENT_STATE": "Challenge a common developmental clock.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1080,6 +1080,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
         }
       ]
+    },
+    "OBJ_35": {
+      "order": 35,
+      "steps": [
+        {
+          "step": "Does the distal form rise?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Do independent word rules agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Can one KO or one culture set the apparent direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Can a developmental state account for it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1359,6 +1389,14 @@
     "decision": "Do not optimize low second spikes. A1 blockade also confounds prior work.",
     "gap": "Rapid offset and free active exposure unknown.",
     "next": "Check whether absolute distal counts rise under competing denominators.",
+    "release": "Local only"
+  },
+  "WAVE_35_RESULT": {
+    "utc": "2026-12-31T12:49:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md",
+    "decision": "Distal fraction changes alongside fewer proximal reads. Distal level more fragile.",
+    "gap": "Subtypes and excluded controls.",
+    "next": "Challenge a common developmental clock.",
     "release": "Local only"
   }
 }
