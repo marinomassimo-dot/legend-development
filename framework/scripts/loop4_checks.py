@@ -174,7 +174,7 @@ def check_new_findings(planned, existing):
 
 def check_findings(paths):
     """Check all batch IDs and active evidence before staging. The graph owns edges."""
-    from scientific_graph_sources import evidence_sets
+    from scientific_graph_sources import PMID, evidence_sets
     ids, active = {}, 0
     for path in paths:
         row = json.loads(path.read_text(encoding="utf-8"))
@@ -189,10 +189,17 @@ def check_findings(paths):
         blob = subprocess.check_output(["git", "hash-object", "--", src.name],
                                        cwd=src.parent, text=True).strip()
         line = row["line"]
-        body = src.read_text(encoding="utf-8").splitlines()
+        body = src.read_text(encoding="utf-8")
+        lines = body.splitlines()
         if (row["source_blob"] != blob or type(line) is not int
-                or not 1 <= line <= len(body) or not body[line - 1].strip()):
+                or not 1 <= line <= len(lines) or not lines[line - 1].strip()):
             raise ValueError(f"{path}: stale source or locator")
+        if "pmid" in row:
+            pmid = row["pmid"]
+            if not isinstance(pmid, str) or len(pmid) > 600 or not pmid.strip().isascii():
+                raise ValueError(f"{path}: invalid PMID")
+            if pmid.strip() not in PMID.findall(body):
+                raise ValueError(f"{path}: declared PMID missing in {src.name}")
     return active
 
 
