@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "How much evidence transfers to a weak physical input?",
+  "CURRENT_STATE": "Can fresh signals encode the stimulus?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -261,18 +261,48 @@
       "steps": [
         {
           "step": "Verify original archive and index conventions.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
         },
         {
           "step": "Count region-specific support.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
         },
         {
           "step": "Contrast low and strong against zero.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
         },
         {
           "step": "Challenge with side, movement and sparse labeling.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Can repeats identify which image in held periods?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Is identity present before reappearance?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can the population count alone suffice?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does gain survive testing in other cells?",
           "status": "TODO"
         },
         {
@@ -343,6 +373,14 @@
     "decision": "Raw gain persists in previously quiet cells, despite a near-zero simple difference after background subtraction.",
     "gap": "Absence of double omission prevents direct assignment to evoked gain.",
     "next": "Check genuinely weak inputs in a different study.",
+    "release": "Local only"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-31T11:18:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md",
+    "decision": "Keep intensity and zero contrast separate, classify the narrow predecessor contrast as unsupported.",
+    "gap": "Only four mice initially for VISp, eight with changed selection.",
+    "next": "Test image identity, withhold training neighbors and separate ordered state blocks.",
     "release": "Local only"
   }
 }
