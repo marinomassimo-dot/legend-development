@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Search jointly for fixed sources and constant end efficiency.",
+  "CURRENT_STATE": "Stress technical read variance with actual totals and no new biological units.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1170,6 +1170,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
         }
       ]
+    },
+    "OBJ_38": {
+      "order": 38,
+      "steps": [
+        {
+          "step": "Is each edge compatible separately?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Can one source pair fit both?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Does compatibility require extreme capture?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Which held-out library could reverse this?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1473,6 +1503,14 @@
     "decision": "Ranking alone overstates a two-source explanation. An inhibitory proxy survives read uncertainty.",
     "gap": "Necessary bounds are insufficient.",
     "next": "Search jointly for fixed sources and constant end efficiency.",
+    "release": "Local only"
+  },
+  "WAVE_38_RESULT": {
+    "utc": "2026-12-31T12:52:47+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md",
+    "decision": "Two-source mathematical witness exists at expanded intervals, not a measured explanation.",
+    "gap": "Joint fit may rely on several extremes.",
+    "next": "Stress technical read variance with actual totals and no new biological units.",
     "release": "Local only"
   }
 }
