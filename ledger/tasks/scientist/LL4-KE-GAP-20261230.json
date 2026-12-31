@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Intersect gaps, separate sample effects, compare both empty intervals and hold sources constant.",
+  "CURRENT_STATE": "Calibrate cutoff, reverse sets, score timing and dispersed signal.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1025,6 +1025,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
         }
       ]
+    },
+    "OBJ_33": {
+      "order": 33,
+      "steps": [
+        {
+          "step": "Which recordings support all gaps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "Does matching eliminate the reversal?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "How does the real change compare to both empty changes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "Does the control set matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1285,6 +1315,14 @@
     "decision": "A local decrement can occur with no next command.",
     "gap": "Control choice and changing samples remain confounded.",
     "next": "Intersect gaps, separate sample effects, compare both empty intervals and hold sources constant.",
+    "release": "Local only"
+  },
+  "WAVE_33_RESULT": {
+    "utc": "2026-12-31T07:19:57+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md",
+    "decision": "Sample selection alone fails to explain opposite contrasts.",
+    "gap": "Quiet subset below ten. No release mechanism identified.",
+    "next": "Calibrate cutoff, reverse sets, score timing and dispersed signal.",
     "release": "Local only"
   }
 }
