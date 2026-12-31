@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-reuse-history",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR13.md",
+  "source_blob": "bed25450e5c7824b60d68860cb642926f33be960",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-combined",
+    "finding:vesicle-reuse-scheduler",
+    "finding:vesicle-reuse-simultaneous",
+    "finding:vesicle-reuse-timing"
+  ],
+  "context": "Probabilities conditional on prior inter-use time.",
+  "endpoint": "Can a single rule produce an apparent class preference?",
+  "finding": "Two of 320 joint-margin settings pass replay. Both require different gaps and 15 extra refractory seconds.",
+  "limits": "No measured inactive-state history. Terminal challenges unaligned in time.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

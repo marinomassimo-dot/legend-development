@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-resupply",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VR6.md",
+  "source_blob": "b21018d50941b64fc5978a2fc0c1726cc52e53bb",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "SYT3",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-sensor",
+    "finding:vesicle-reuse-miniature"
+  ],
+  "context": "Juvenile hippocampal nuclear pools, overlapping inhibitory definitions.",
+  "endpoint": "Is a resupply transcript selectively depleted?",
+  "finding": "Seven Syt3 molecules on the loss side after taking the union. Mean CPM ratio 0.98, 0.40 after balancing.",
+  "limits": "One pool per group, sensitive to selection. No recovery kinetics.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

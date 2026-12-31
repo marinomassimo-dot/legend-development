@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reuse-criteria",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR11.md",
+  "source_blob": "cbf7e9deafa62059f2603c710e4a6f3aa535f581",
+  "line": 7,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:vesicle-reuse-restart",
+    "finding:vesicle-reuse-combined"
+  ],
+  "context": "Relaxed cargo limits.",
+  "endpoint": "Can looser margins reverse the shared-state conclusion?",
+  "finding": "Two shared solutions appear if four times the required inhibitory change is allowed on excitation.",
+  "limits": "No net electrical benefit inferred.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

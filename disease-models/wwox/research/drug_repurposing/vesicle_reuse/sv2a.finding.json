@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-sv2a",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VR16.md",
+  "source_blob": "032867b0125e77d6a696b3fc988d4ada4c6219b0",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "SV2A"
+  ],
+  "related": [
+    "finding:vesicle-reuse-local",
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-sv-drug"
+  ],
+  "context": "Hippocampal excitatory mosaic assignments.",
+  "endpoint": "Is the Sv2a difference unusual among matched assignments?",
+  "finding": "Thirty of 764 other targets have equally low or lower ratios. Relative to three vesicle genes, 69 of 764.",
+  "limits": "Other perturbations are not independent null draws. No ligand engagement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}
