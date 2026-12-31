@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Direct models, compound identity, inhibitory arm and denominator.",
+  "CURRENT_STATE": "Technical validation, component shares, timing signature and flag removal.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -840,6 +840,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
         }
       ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "steps": [
+        {
+          "step": "Which model isolates an inhibitory defect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "Can the compound be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "Does functional follow-up measure transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "What would overturn the next comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1052,6 +1082,14 @@
     "decision": "Tonic rescue may compromise a later opportunity.",
     "gap": "No verified KCC2 incremental benefit in WWOX.",
     "next": "Direct models, compound identity, inhibitory arm and denominator.",
+    "release": "Local only"
+  },
+  "WAVE_27_RESULT": {
+    "utc": "2026-12-31T05:11:06+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md",
+    "decision": "Direct evidence supports recruitment as a first check. Conditional output unknown.",
+    "gap": "No verified complete arrival to function record.",
+    "next": "Technical validation, component shares, timing signature and flag removal.",
     "release": "Local only"
   }
 }
