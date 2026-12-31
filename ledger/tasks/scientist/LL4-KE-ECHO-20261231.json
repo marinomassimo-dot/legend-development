@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Count direct intervening stimulation and its relation to recovery.",
+  "CURRENT_STATE": "Hold the final interval similar and vary earlier work.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -680,6 +680,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
         }
       ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "steps": [
+        {
+          "step": "How many sweeps actually leave the recipient undriven?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "Are other inhibitory routes active?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "How does the first probe change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "What would be observed if first-response drift dominated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -855,6 +885,14 @@
     "decision": "No usable within-route timing difference across intact adjacent trains.",
     "gap": "Blocked timing support before fitting.",
     "next": "Count direct intervening stimulation and its relation to recovery.",
+    "release": "Local only"
+  },
+  "WAVE_22_RESULT": {
+    "utc": "2026-12-31T12:11:41+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md",
+    "decision": "Nominal four-second gaps contain direct stimulation of the recipient.",
+    "gap": "Firing, native chloride and the spontaneous background remain unresolved.",
+    "next": "Hold the final interval similar and vary earlier work.",
     "release": "Local only"
   }
 }
