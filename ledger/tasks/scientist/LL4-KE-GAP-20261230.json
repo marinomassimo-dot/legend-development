@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "First view. Direct current could be less sensitive to prior target activation. Clamp choice also changes recruitment and sensitivity near reversal.",
+  "CURRENT_STATE": "Early 18/20. Late 10/20. Freeze held current and timing-vs-amount calibration. R2 files retrieved.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",

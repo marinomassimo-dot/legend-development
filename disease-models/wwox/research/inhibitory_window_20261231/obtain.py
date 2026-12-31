@@ -24,7 +24,7 @@ def fetch(folder,row,idx):
             if size>3_000_000_000 or shutil.disk_usage(f.parent).free < size+2_000_000_000:
                 info['skip']='size'
                 break
-            if idx==0:
+            if idx==0 and (folder/'pilot.nwb').exists():
                 f=folder/'pilot.nwb'
             if not f.exists() or f.stat().st_size!=size:
                 offset=f.stat().st_size if f.exists() else 0
