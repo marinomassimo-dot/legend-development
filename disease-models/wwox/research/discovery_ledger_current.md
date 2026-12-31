@@ -8592,3 +8592,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Extracellular measurements and cross-model reports cannot establish a WWOX drug interaction.
 - [Cycle 380 · When less oxidation can coincide with less transmitter output](protection_activation_recovery/synthesis380.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-474 — Distinguish a lower workload from retained redox and phosphocreatine reserve
+
+- **Tag:** INFERENZA + IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Galeno, scientist-galeno, LL4-GA-20261231-073636. Secondary analysis of PMID 38126335 Figure 7 F–G, PMID 35370554 Figure 8A and PMID 39644170 Figures 5–6. Separate studies. No joint treatment. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist-galeno/ga-sulfur-20261231.json`.
+- **Causal statement:** In a WWOX-deficient circuit, an apparent reserve after stress could reflect fewer requested responses or earlier vascular supply. A specific improvement by SFN plus creatine would require increased later useful output beyond both single components while preserving weak recruitment. Energy spent restoring the redox pool also matters for gamma-glutamylcysteine.
+- **Falsifying experiment / counter:** At overlapping active exposures and a measurable pre-existing deficit, the incremental reserve interpretation fails if the pair only reduces initial work, worsens the next weak response, increases extra discharges or fails to outperform the stronger single at matched work. A result sensitive only to the no-command control remains unresolved.
+- **Transfer limit to WWOX:** Mouse cortical pyramidal current steps, juvenile rat circulation and fetal sheep background EEG do not measure inhibitory recruitment in WOREE. No oral pediatric coexposure is established.
+- RP-082. See disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/README.md and findings galeno-sulfur-weak, galeno-sulfur-flow and galeno-sulfur-overlap.
+- **Not medical advice.**
