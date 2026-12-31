@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Measure which exact reads and start offsets create discordance at the two markers",
+  "CURRENT_STATE": "Assess independent developmental transfer while the positional control runs",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2413,6 +2413,56 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        }
+      ]
+    },
+    "OBJ_79": {
+      "order": 79,
+      "steps": [
+        {
+          "step": "How many are common?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Are unmatched ends technically unable to cover both?",
+          "status": "TODO"
+        },
+        {
+          "step": "What happens under unique start counts?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the same sensitivity present for other local controls?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
+        }
+      ]
+    },
+    "OBJ_80": {
+      "order": 80,
+      "steps": [
+        {
+          "step": "Is there a separate public developmental series with comparable genes?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does B2 over B1 rise across maturation?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does ADORA1 decline with it?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which other developmental ratios would have to move in parallel?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
