@@ -95,6 +95,26 @@ class Checks(unittest.TestCase):
         with self.assertRaises(ValueError):
             stages(1, -2, -1, float("nan"))
 
+    def test_reused_blocks_do_not_establish_fresh_export_coverage(self):
+        def digest(data):
+            return hashlib.sha256(data).hexdigest()
+
+        expected = {"a": digest(b"first"), "b": digest(b"second")}
+        saved = {"input": digest(b"input"), "output": expected["a"]}
+        current = {"input": digest(b"input"), "output": digest(b"first")}
+        self.assertEqual(checks.replay_blocks(saved, current)["status"], "complete")
+        for key in saved:
+            altered = current | {key: digest(b"changed")}
+            self.assertEqual(checks.replay_blocks(saved, altered)["changed"], [key])
+        fresh = {"b": expected["b"]}
+        self.assertEqual(checks.replay_blocks(expected, fresh)["missing"], ["a"])
+        all_blocks = fresh | {"a": saved["output"]}
+        self.assertEqual(checks.replay_blocks(expected, all_blocks)["status"], "complete")
+        exports = checks.coverage("exports", ["summary", "audit"], ["summary"],
+                                  required=[], available=[])
+        self.assertEqual((exports["status"], exports["checked"], exports["total"]),
+                         ("partial", 1, 2))
+
     def test_full_table_can_hide_missing_or_changed_blocks(self):
         table = checks.coverage("summary", [1], [1], required=[], available=[])
         self.assertEqual(table["status"], "complete")
