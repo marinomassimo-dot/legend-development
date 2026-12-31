@@ -1,0 +1,13 @@
+recipient	no_command	long_ms	modes	slices
+ex	own	1000	35	22
+ex	own	2000	0	0
+ex	own	4000	0	0
+ex	other	1000	4	4
+ex	other	2000	0	0
+ex	other	4000	0	0
+in	own	1000	121	57
+in	own	2000	0	0
+in	own	4000	0	0
+in	other	1000	11	10
+in	other	2000	0	0
+in	other	4000	0	0

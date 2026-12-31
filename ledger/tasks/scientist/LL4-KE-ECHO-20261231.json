@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test identical-delay work overlap from simultaneous commands.",
+  "CURRENT_STATE": "Verify direct GIRK selectivity and the asymmetry of receptor convergence.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1660,6 +1660,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
         }
       ]
+    },
+    "OBJ_54": {
+      "order": 54,
+      "steps": [
+        {
+          "step": "Does any equal-gap trial vary target work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "Can outside commands be varied independently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "Can short and long trials share an actual quiet history?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "What does a different comparator rescue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2091,6 +2121,14 @@
     "decision": "Kcnj3/Kcnj6 co-detection tracks marginal opportunity, subtype comparison underpowered.",
     "gap": "No synaptic localization.",
     "next": "Test identical-delay work overlap from simultaneous commands.",
+    "release": "Local only"
+  },
+  "WAVE_54_RESULT": {
+    "utc": "2026-12-31T13:20:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md",
+    "decision": "No strict comparison varies target stimulation at fixed route and interval.",
+    "gap": "The sole other-command contrast carries drift.",
+    "next": "Verify direct GIRK selectivity and the asymmetry of receptor convergence.",
     "release": "Local only"
   }
 }
