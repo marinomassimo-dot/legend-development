@@ -27,6 +27,10 @@ The useful outcome is suppression of unwanted activity **and** preserved respons
 * [Both directions](n38.md) are visible in 11 paired recordings. The next response relative to the first can look preserved in one direction depending on the interval and baseline. [Shared controls](n39.md) do not resolve this ambiguity. Only 13 of 23 eligible files were re-extracted in original order before the acquisition cutoff. No outcome imputation.
 * The [single-model challenge](n40.md) and [coding-end restriction](n41.md) alter the interpretation of cycle 21. The neuronal hippocampal ratio remains higher with **lower values on both sides**. Do not equate it with a universal rise in functional Doc2a. A second deletion contrast becomes close to one.
 
+## Scope and verification
+
+[Decision and open questions](n42.md) · [replay](replay.sh) · [portable checks](portable.py). 125 tables, two accession inputs retained and 123 derived tables regenerated identically from the local extracts. The sparse matrix cache was checked against the public source files. This is transformation reproducibility, not a second acquisition. At 813d0c1e4 all 32 finding cards and 64 inquiry links passed the committed graph lookup, including attribution, cited evidence families, limitations and source location. These are navigational relationships. The ledger contains 25 targeted reading records for 23 articles in this review. A targeted reading does not clear a full-reading obligation. The local records do not authorize any intervention, release or program.
+
 
 ## Cycle record
 
@@ -75,3 +79,4 @@ Each row links to the four checks, including negative results. Date of closure i
 | [39](n39.md) | 31 07:48 | 155 shared sweeps • both directions • interval changes input • reference changes sign | Matched controls preserve the sensitivity of the input result. | The apparent asymmetry depends on interval and reference. | Local |
 | [40](n40.md) | 31 07:49 | All labels agree • one omission reverses Nestin • one denominator • incomplete coding end | A short model reverses one Doc2 comparison. | Sequence attribution remains unresolved. | Local |
 | [41](n41.md) | 31 07:50 | 64/151 words • one complete label • 86% to 5.5% by unit • denominator survives | The neuronal ratio survives despite no complete-model increase of Doc2a. | The bulk ratio does not assign a mechanism. | Local |
+| [42](n42.md) | 31 07:55 | Timing unresolved • useful cost conditional • compounds gated • replay bounded | Check arrivals and timing at matched work before selecting a partner. | No integrated functional Wwox assay or verified persistence after reuse. | Local |

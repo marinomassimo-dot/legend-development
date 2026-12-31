@@ -76,7 +76,33 @@ def checks():
     assert s['timing']['prompt_pA']==s['amount']['prompt_pA']
     assert abs(float(s['timing']['area_to_235_pAms'])-float(s['reference']['area_to_235_pAms']))<.00001
     print('trace labels, joint signs, signal totals and template counts checked')
+def paired():
+    def group(filename,**conditions):
+        z,=[x for x in table(filename)if all(x[k]==v for k,v in conditions.items())]
+        return z
+    for gap in ['250','500']:
+        for g in ['all','fixed']:
+            n=24 if g=='all' else 17
+            r=lambda tag:group('triple',rule=g,kind='difference',delta='0',block='all',endpoint='local',comparison=tag)
+            x=r('real');y=r('empty'+gap);diff=r('net'+gap)
+            assert all(int(v['experiments'])==n for v in (x,y,diff))
+            assert abs(float(diff['mean'])-(float(x['mean'])-float(y['mean'])))<2e-6
+            assert (float(diff['median'])>0)==(gap=='500')
+    inp=table('reverse_files')
+    assert len(inp)==len({r['experiment']for r in inp})==23
+    keep=[r for r in inp if r['status']=='pass']
+    assert len(keep)==13 and sum(int(r['joint'])>0 for r in keep)==11
+    joint=sum(int(r['joint'])for r in keep)
+    row=group('reverse_joint',rule='main',endpoint='first')
+    assert joint==int(row['sweeps'])==155 and int(row['both'])==11
+    for t in table('doc_end'):
+        assert abs(float(t['ratio'])-float(t['a'])/float(t['b']))<7e-6
+    m=group('doc_end',model='hip_S',policy='ends',weight='TPM')
+    assert float(m['a'])<1 and float(m['b'])<1 and float(m['ratio'])>2
+    print('Paired mean identities, sign switches, reciprocal attrition and two-end ratios checked.')
+
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Assertions must be enabled.')
     checks()
+    paired()
     for tag in ('r1','r2','ctx','ctxr2'):test(tag)
