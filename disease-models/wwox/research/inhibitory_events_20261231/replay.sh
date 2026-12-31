@@ -67,3 +67,4 @@ run quiet
 run voltage "$out"
 run timeaxis "$out"
 run voltage_order "$out"
+run startsites "${CTSS:?}" "$ISO" "$ASSETS" "$out"

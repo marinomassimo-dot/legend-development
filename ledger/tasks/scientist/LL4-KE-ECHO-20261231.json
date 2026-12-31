@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Seek alternative promoter evidence independent of the organoid splice reads.",
+  "CURRENT_STATE": "Audit the receptor-retention probe and its adverse comparator while the new streams complete.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -67,6 +67,11 @@
       "utc": "2026-12-31T13:19:43+00:00",
       "status": "received",
       "detail": "echo52gal reports Explore First 3.5 Experimental and Galeno 2.0. ML297 as GIRK1 comparator, occlusion asymmetry and lower evoked function. Targeted results to audit."
+    },
+    "E65-G": {
+      "utc": "2026-12-31T13:54:57+00:00",
+      "status": "received",
+      "detail": "echo65gal used Explore First 3.5 Experimental, Galeno 2.0. General history, no blind credit. R1-Pep timing inconsistency, co-restored GIRK2 and decreased firing. Audit before interpretation."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -1990,6 +1995,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
         }
       ]
+    },
+    "OBJ_65": {
+      "order": 65,
+      "steps": [
+        {
+          "step": "Are the neural promoter files usable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Is the initiating region for B separated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Does the ratio transfer after differentiation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Can the gene sums contradict local counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2509,6 +2544,14 @@
     "decision": "Bracket both trial orders with the same short delay and test the sending spike",
     "gap": "Periodic confounding, peak estimator and downstream response unresolved.",
     "next": "Seek alternative promoter evidence independent of the organoid splice reads.",
+    "release": "Local only"
+  },
+  "WAVE_65_RESULT": {
+    "utc": "2026-12-31T13:55:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md",
+    "decision": "Withhold promoter replication after strand-specific recount and chromosome coverage audit",
+    "gap": "Single H9 libraries with different assays and no usable raw precursor control.",
+    "next": "Audit the receptor-retention probe and its adverse comparator while the new streams complete.",
     "release": "Local only"
   }
 }
