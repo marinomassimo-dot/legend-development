@@ -1,0 +1,29 @@
+{
+  "id": "par-syn385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 15,
+  "topics": [
+    "SYN2",
+    "SYN3",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-asynchrony384",
+    "finding:par-relative385"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Synapsin check",
+  "finding": "Coding Syn3/Syn2 is higher in synapsin hippocampus but lower in cortex.",
+  "limits": "Model ambiguity and no identification of functional protein forms.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082"
+}

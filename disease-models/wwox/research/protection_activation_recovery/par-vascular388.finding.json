@@ -1,0 +1,29 @@
+{
+  "id": "par-vascular388",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "contact388.md",
+  "line": 19,
+  "topics": [
+    "Bindarit",
+    "C3AR1"
+  ],
+  "related": [
+    "finding:par-opposite388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Pharmacological challenge",
+  "finding": "Vascular preservation could explain some benefit after status. Neonatal hypoxic injury offers the opposite sign.",
+  "limits": "No Wwox functional comparison or established exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "pmid-41975466",
+    "pmid-34975856",
+    "pmid-33551801"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082",
+  "pmid": "41975466"
+}

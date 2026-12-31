@@ -1,0 +1,26 @@
+{
+  "id": "par-overlap392",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "uptake392.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-branch391"
+  ],
+  "context": "WWOX · cycle 392 · public research",
+  "endpoint": "Support",
+  "finding": "Only eight tightly matched events remain, with an imbalance even before the gap.",
+  "limits": "Earlier output is not controlled well enough to identify a recovery mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.31",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "56d7c7cacdecd57a42d634d1c7484f70b34a551b",
+  "portfolio": "RP-082"
+}

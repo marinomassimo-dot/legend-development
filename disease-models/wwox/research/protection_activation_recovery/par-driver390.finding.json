@@ -1,0 +1,28 @@
+{
+  "id": "par-driver390",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recipient390.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-probed389",
+    "finding:par-followers387",
+    "finding:par-active390"
+  ],
+  "context": "WWOX · cycle 390 · public research",
+  "endpoint": "Synchronous targets",
+  "finding": "Nine common drivers permit comparison of recovery on two targets at 250 ms. Mean and median differences disagree.",
+  "limits": "Seven slices. Different passive properties and selected connections.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.29",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "4d67f7733ab9340bb1284c32884b5508c03dc3f4",
+  "portfolio": "RP-082"
+}

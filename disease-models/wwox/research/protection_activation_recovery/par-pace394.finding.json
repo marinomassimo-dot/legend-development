@@ -1,0 +1,26 @@
+{
+  "id": "par-pace394",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "rate394.md",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-timing393"
+  ],
+  "context": "WWOX · cycle 394 · public research",
+  "endpoint": "Drive",
+  "finding": "At a fixed pause the late response falls from 0.188 to 0.136 mV at the higher rate.",
+  "limits": "Twenty-three slices. Total train duration differs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.33",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "192a9a788aa1a70ee106788d7c73c2a679442036",
+  "portfolio": "RP-082"
+}

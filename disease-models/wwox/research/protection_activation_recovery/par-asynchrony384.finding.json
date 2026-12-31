@@ -1,0 +1,29 @@
+{
+  "id": "par-asynchrony384",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "spend384.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "SYN3",
+    "SYN2"
+  ],
+  "related": [
+    "finding:par-commit383",
+    "finding:par-probe381"
+  ],
+  "context": "WWOX · cycle 384 · public research",
+  "endpoint": "Timing cost",
+  "finding": "In a synapsin triple knockout rescue, IIIa restored peak inhibitory current with persistent asynchronous release, nearly doubled estimated output and faster depression.",
+  "limits": "Overexpression in cultured hippocampal cells. No evidence that this isoform changes in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.23",
+  "evidence_sets": [
+    "pmid-27335405"
+  ],
+  "show_limits": true,
+  "source_blob": "86c69f0055f076c5fd2676e78a526d73d003716f",
+  "portfolio": "RP-082",
+  "pmid": "27335405"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "par-offset383",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-presoma383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Fixed shift",
+  "finding": "A fixed 2 ms shift gave 0.271 mV in the same early window. Trial-specific correction adds little to the group mean.",
+  "limits": "Post hoc comparison. Small contributions remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082"
+}

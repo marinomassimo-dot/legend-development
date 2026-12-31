@@ -8620,3 +8620,179 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Human support](inhibitory_events_20261231/n92.md)
 - [Decision and falsifier](inhibitory_events_20261231/n93.md)
 - **Not medical advice.**
+
+### DL-MECH-476 — Can a stronger real minus control difference conceal fewer useful events?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 381 · RP-082.
+- **Causal statement:** A quieter baseline during a sustained response could inflate the apparent selectivity of a probe.
+- **Falsifying experiment / counter:** Consistent gains in absolute evoked output while both baselines are stable would weaken this explanation.
+- **Transfer limit to WWOX:** Mouse voltage thresholds, healthy RNA and separate pharmacology studies cannot demonstrate WWOX rescue.
+- [Cycle 381 · A better difference can conceal fewer responses](protection_activation_recovery/response381.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-477 — Does an apparent gain in sustained inhibition depend on equalizing the first response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 382 · RP-082.
+- **Causal statement:** Lower utilization or different recruitment might preserve late voltage despite a deficit at fixed input.
+- **Falsifying experiment / counter:** Command-matched recovery and a stable early transfer function with equal spike arrivals would argue against this.
+- **Transfer limit to WWOX:** Healthy mouse visual and motor readouts, Scn1a circuitry and separate hippocampal cultures cannot localize WWOX dysfunction.
+- [Cycle 382 · What survives to the next image?](protection_activation_recovery/meaning382.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-478 — Is a larger early event after re-alignment mostly a fixed delay or trial-specific variability?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 383 · RP-082.
+- **Causal statement:** Somatic timing could account for early voltage change independently of reserve.
+- **Falsifying experiment / counter:** An equivalent gain after a fixed offset weakens a trial-specific account. Compare absolute response after matching arrival.
+- **Transfer limit to WWOX:** The analog clock is somatic. Direct vesicle timing and recipient control are unobserved, with no replicated WWOX metabolic effect.
+- [Cycle 383 · Which clock and which reserve?](protection_activation_recovery/clue383.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-479 — Does additional GABA simply spread release in time and raise first expenditure?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 384 · RP-082.
+- **Causal statement:** Demand after an apparently normal first peak depends on total release, onset and active-zone availability.
+- **Falsifying experiment / counter:** Compare two separate matches for early useful inhibition and total first cost. Faster depression alone is inconclusive if absolute late action improves.
+- **Transfer limit to WWOX:** Synapsin rescue culture, adult mouse vessels, healthy motor cortex and mosaic RNA are distinct settings. No functional WWOX comparison of the pairs.
+- [Cycle 384 · Can a larger release spend the next response?](protection_activation_recovery/spend384.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-480 — Would a longer rest improve inhibitory output, or allow fusion competence to decay?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 385 · RP-082.
+- **Causal statement:** If fusion competence is lost during the pause, a later command may fail despite recovered energy and few spontaneous events.
+- **Falsifying experiment / counter:** Preserved or improved late output at equal first expenditure, adequate timing and matched drive weakens the de-priming account.
+- **Transfer limit to WWOX:** Transfer from excitatory models is speculative. Expression contrasts are compositional, and neither of the healthy recordings tests WWOX loss.
+- [Cycle 385 · Can a cell lose readiness without spending its vesicles?](protection_activation_recovery/readiness385.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-481 — Is the best rest interval for inhibition reproducible?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 386 · RP-082.
+- **Causal statement:** A rest optimum should predict a held-out response beyond a fixed longer pause at matched initial expenditure.
+- **Falsifying experiment / counter:** Loss of the advantage in new trains or after conditioning on preceding release would weaken the optimum.
+- **Transfer limit to WWOX:** Allen fits in healthy slices and transcript estimates in a different preparation do not establish terminal availability in WOREE.
+- [Cycle 386 · Does an intermediate pause outperform a longer rest?](protection_activation_recovery/interval386.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-482 — Can a return of voltage and early responsiveness hide a failure of sustained inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 387 · RP-082.
+- **Causal statement:** A cell may start another response after switch-off yet fail during maintained drive, while the first return overstates the restoration of inhibitory followers.
+- **Falsifying experiment / counter:** Restored output in the weakest followers at matched drive together with successful inhibition on the next weak input would challenge this limitation.
+- **Transfer limit to WWOX:** Healthy soma and fitted slice responses are distinct samples. The buffer intervention tested one component in a different epilepsy setting.
+- [Cycle 387 · A good first return can hide an uncertain train](protection_activation_recovery/return387.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-483 — Does selective C3aR regulation mark excessive removal of still useful inhibitory contacts?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 388 · RP-082.
+- **Causal statement:** If removal is causal, excess engulfment per viable bouton should precede contact loss and selective preservation should improve timed spike restraint.
+- **Falsifying experiment / counter:** Preserved contacts without timely target restraint, or receptor change only after loss, breaks the simple interpretation.
+- **Transfer limit to WWOX:** Different animal preparations, sparse nuclei and unknown native GABA polarity leave the direction open.
+- [Cycle 388 · Fewer contacts or less inhibition per surviving contact?](protection_activation_recovery/contact388.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-484 — Does a Vgf-associated response change recurrent inhibition before useful output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 389 · RP-082.
+- **Causal statement:** A gain in contacts onto PV cells could coexist with impaired timed principal-cell inhibition.
+- **Falsifying experiment / counter:** No change in recurrent currents or in PV recruitment under matched input would weaken a functional interpretation of density.
+- **Transfer limit to WWOX:** Different ages, regions and models. A cell label or precursor transcript does not identify a released peptide.
+- [Cycle 389 · A receptor increase also seen after seizures](protection_activation_recovery/select389.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-485 — Can stronger recruitment also strengthen a restraint on PV cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 390 · RP-082.
+- **Causal statement:** Greater recurrent inhibition might change the timing or number of subsequent PV spikes even if inhibitory output initially increases.
+- **Falsifying experiment / counter:** Preserved PV timing and renewed recruitment with isolated principal-cell failure favor a downstream limitation.
+- **Transfer limit to WWOX:** Mouse structural and miniature measures in separate preparations. Neither measured WWOX treatment.
+- [Cycle 390 · A direct return onto another inhibitory cell](protection_activation_recovery/recipient390.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-486 — Could a Kv2 contact determine how much of a vesicle pool can actually participate?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 391 · RP-082.
+- **Causal statement:** A change in membrane contact organization could impair access to reserve vesicles even when recruitment and potassium conduction look adequate.
+- **Falsifying experiment / counter:** Normal mobilization and timely inhibitory followers with verified contact disruption would weaken the bridge.
+- **Transfer limit to WWOX:** The reporter measures predominantly glutamatergic output. No WWOX terminal result or probe combination established.
+- [Cycle 391 · Kv2 contacts and vesicles available for use](protection_activation_recovery/contact391.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-487 — Could uptake change residual transmitter and subsequent output in opposite directions?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 392 · RP-082.
+- **Causal statement:** Uptake may shorten extracellular exposure while contributing to vesicle refill and modulating feedback on release.
+- **Falsifying experiment / counter:** Matched removal, cytosolic supply and evoked conductance despite altered residual transmitter favor an alternative.
+- **Transfer limit to WWOX:** Hypoxic terminals, immature synapses, mouse tissue and healthy circuit contrasts do not establish functional rescue in WOREE.
+- [Cycle 392 · A longer GABA signal can accompany a smaller response](protection_activation_recovery/uptake392.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-488 — Does the first recovered inhibitory response favor the wrong recipient?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 393 · RP-082.
+- **Causal statement:** Additional recruitment might support a large recurrent restart without sustained useful inhibition at principal cells.
+- **Falsifying experiment / counter:** Matched PV and principal recipient response recovery throughout the second train under controlled presynaptic work would weaken this asymmetry.
+- **Transfer limit to WWOX:** Few slices and selected connections. Mosaic and healthy mouse measurements lack a combined drug contrast.
+- [Cycle 393 · A shared cell is not a shared deficit](protection_activation_recovery/source393.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-489 — Does an apparent return reflect reduced expenditure on earlier arrivals?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 394 · RP-082.
+- **Causal statement:** Matched arrivals can accompany weaker earlier output, inflating an apparent recovery ratio without better follow-through.
+- **Falsifying experiment / counter:** Better absolute followers with preserved early output and no increase in false activity would favor improved recovery.
+- **Transfer limit to WWOX:** Coarse voltage measure in healthy slices, no paired metabolic intervention.
+- [Cycle 394 · Eight arrivals can spend different amounts](protection_activation_recovery/rate394.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-490 — Does the apparent loss of useful inhibition depend on conditioning on accepted trains?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 395 · RP-082.
+- **Causal statement:** Frequency-dependent acceptance could amplify a single-event recovery pattern and distort follow-through.
+- **Falsifying experiment / counter:** A common-support effect with calibrated detection and informative bounds at all command positions would weaken this explanation.
+- **Transfer limit to WWOX:** Fitted inhibitory voltage is not recipient spike suppression.
+- [Cycle 395 · A finite estimate can still fail quality control](protection_activation_recovery/selection395.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-491 — Does the measurement lose visibility where timely inhibitory output is most important?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 396 · RP-082.
+- **Causal statement:** A frequency-associated quality difference can distort the apparent separation of restart and follow-through.
+- **Falsifying experiment / counter:** Comparable acceptance across positions together with persistent target-specific loss in unselected observations would weaken the concern.
+- **Transfer limit to WWOX:** Healthy mouse quality flags and fitted voltages cannot establish the inhibitory mechanism in WWOX.
+- [Cycle 396 · When an assay loses visibility](protection_activation_recovery/visibility396.md) · RP-082
+- **Not medical advice.**

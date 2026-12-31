@@ -10,6 +10,102 @@ From cycle 55 onwards, the shared time in delivery method field `updated_at` rec
 
 Three tier gains and five tier declines follow changes in scientific priority. Each ID retains its own exposure constraint. The revised explanation separates oral ALA availability from unverified common exposure with ALCAR. Neither top-tier pairing has verified joint brain availability.
 
+### Cycle 396 · 2026-12-31 14:45:26 UTC
+
+[Paired delivery review](2026-12-31.35.json) · [Evidence and decision](../../protection_activation_recovery/visibility396.md)
+
+No transferability changes. Observation coverage is independent of candidate exposure.
+
+### Cycle 395 · 2026-12-31 14:43:08 UTC
+
+[Paired delivery review](2026-12-31.34.json) · [Evidence and decision](../../protection_activation_recovery/selection395.md)
+
+Filter-induced differences add no new evidence about delivery.
+
+### Cycle 394 · 2026-12-31 14:41:18 UTC
+
+[Paired delivery review](2026-12-31.33.json) · [Evidence and decision](../../protection_activation_recovery/rate394.md)
+
+No observation of greater delivery or functional co-exposure.
+
+### Cycle 393 · 2026-12-31 14:39:19 UTC
+
+[Paired delivery review](2026-12-31.32.json) · [Evidence and decision](../../protection_activation_recovery/source393.md)
+
+The same guide nucleus provides no evidence for concurrent protein engagement or candidate access.
+
+### Cycle 392 · 2026-12-31 14:33:07 UTC
+
+[Paired delivery review](2026-12-31.31.json) · [Evidence and decision](../../protection_activation_recovery/uptake392.md)
+
+No patient or joint target exposure data. Hold transferability constant.
+
+### Cycle 391 · 2026-12-31 14:27:12 UTC
+
+[Paired delivery review](2026-12-31.30.json) · [Evidence and decision](../../protection_activation_recovery/contact391.md)
+
+No delivery promotion. Channel localization RNA and acute ischemia do not show terminal exposure in WOREE.
+
+### Cycle 390 · 2026-12-31 14:18:31 UTC
+
+[Paired delivery review](2026-12-31.29.json) · [Evidence and decision](../../protection_activation_recovery/recipient390.md)
+
+No transferability upgrade. A change in one recipient cannot settle joint drug exposure.
+
+### Cycle 389 · 2026-12-31 14:09:06 UTC
+
+[Paired delivery review](2026-12-31.28.json) · [Evidence and decision](../../protection_activation_recovery/select389.md)
+
+No transferability upgrade. A peptide response in mouse cells cannot support human target engagement.
+
+### Cycle 388 · 2026-12-31 14:00:28 UTC
+
+[Paired delivery review](2026-12-31.27.json) · [Evidence and decision](../../protection_activation_recovery/contact388.md)
+
+Hold both comparisons. Central exposure and cell-specific engagement remain independent transfer limits.
+
+### Cycle 387 · 2026-12-31 13:51:23 UTC
+
+[Paired delivery review](2026-12-31.26.json) · [Evidence and decision](../../protection_activation_recovery/return387.md)
+
+Keep the held pair out of both active orders. The transfer barrier remains additional to the functional result.
+
+### Cycle 386 · 2026-12-31 13:13:38 UTC
+
+[Paired delivery review](2026-12-31.25.json) · [Evidence and decision](../../protection_activation_recovery/interval386.md)
+
+No transferability upgrade for channel or metabolic pairs. A compound with binding but no timed inhibitory output remains a probe.
+
+### Cycle 385 · 2026-12-31 13:00:12 UTC
+
+[Paired delivery review](2026-12-31.24.json) · [Evidence and decision](../../protection_activation_recovery/readiness385.md)
+
+Keep the metabolic pairs conditional and channel combinations on hold. Reject a chaperone addition based on a relative RNA shift alone.
+
+### Cycle 384 · 2026-12-31 12:50:09 UTC
+
+[Paired delivery review](2026-12-31.23.json) · [Evidence and decision](../../protection_activation_recovery/spend384.md)
+
+Maintain the existing pairs. More GABA or a wider vascular response does not demonstrate that both agents reach a useful site together.
+
+### Cycle 383 · 2026-12-31 12:28:19 UTC
+
+[Paired delivery review](2026-12-31.22.json) · [Evidence and decision](../../protection_activation_recovery/clue383.md)
+
+Keep both pyruvate partnerships conditional. A matched RNA contrast is insufficient to infer pyruvate transport or pediatric co-exposure.
+
+### Cycle 382 · 2026-12-31 11:34:19 UTC
+
+[Paired delivery review](2026-12-31.21.json) · [Evidence and decision](../../protection_activation_recovery/meaning382.md)
+
+No transfer change. Glutamate-terminal MPC blockade and separate sodium channel physiology establish no joint exposure.
+
+### Cycle 381 · 2026-12-31 11:04:56 UTC
+
+[Paired delivery review](2026-12-31.20.json) · [Evidence and decision](../../protection_activation_recovery/response381.md)
+
+Keep SFN plus creatine in B, glutamine plus pyruvate in C, pyruvate plus NAC in D. No joint neuronal window established.
+
 ### Cycle 380 · 2026-12-31 07:56:00 UTC
 
 [Paired delivery review](2026-12-31.18.json) · [Evidence and decision](../../protection_activation_recovery/synthesis380.md)

@@ -1,0 +1,28 @@
+{
+  "id": "par-mini390",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recipient390.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "VGF",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-vgf390"
+  ],
+  "context": "WWOX · cycle 390 · public research",
+  "endpoint": "Function",
+  "finding": "Mean miniature inhibitory frequency difference is minus 3.34 Hz. Mouse allocation sensitivity spans both signs.",
+  "limits": "Four animals per group. No equivalence or source-specific readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.29",
+  "evidence_sets": [
+    "pmid-40307547"
+  ],
+  "show_limits": true,
+  "source_blob": "4d67f7733ab9340bb1284c32884b5508c03dc3f4",
+  "portfolio": "RP-082",
+  "pmid": "40307547"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-vgf390",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recipient390.md",
+  "line": 5,
+  "topics": [
+    "VGF",
+    "SYT2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-peptide389"
+  ],
+  "context": "WWOX · cycle 390 · public research",
+  "endpoint": "Structure",
+  "finding": "Mean density ratios of labelled to neighbouring cells rise from 0.899 to 1.369.",
+  "limits": "Five brains per condition. Contacts alone do not measure transmission.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.29",
+  "evidence_sets": [
+    "pmid-40307547"
+  ],
+  "show_limits": true,
+  "source_blob": "4d67f7733ab9340bb1284c32884b5508c03dc3f4",
+  "portfolio": "RP-082",
+  "pmid": "40307547"
+}

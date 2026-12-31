@@ -1,0 +1,26 @@
+{
+  "id": "par-sides389",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select389.md",
+  "line": 9,
+  "topics": [
+    "C3AR1",
+    "C3"
+  ],
+  "related": [
+    "finding:par-acquired389"
+  ],
+  "context": "WWOX · cycle 389 · public research",
+  "endpoint": "Different trajectories",
+  "finding": "Peak raw-scale and myeloid-relative increases diverge after injury. Paired day 3 side contrast 2.65.",
+  "limits": "Relative to four markers, four mice per group and time.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.28",
+  "evidence_sets": [
+    "gse213393"
+  ],
+  "show_limits": true,
+  "source_blob": "b2abeb5a7e10a0a747d5fc90c7e2c1e31cd384e0",
+  "portfolio": "RP-082"
+}

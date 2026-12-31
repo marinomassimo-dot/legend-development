@@ -1,0 +1,30 @@
+{
+  "id": "par-fuel383",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "clue383.md",
+  "line": 13,
+  "topics": [
+    "MPC1",
+    "Pyruvate",
+    "SLC17A7"
+  ],
+  "related": [
+    "finding:par-uptake383",
+    "finding:par-carrier382"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Carbon context",
+  "finding": "A slowed train signal under mitochondrial perturbation must be separated from outright scission block on pyruvate and from reacidification.",
+  "limits": "Different buffers, agents and reporter scales.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "pmid-38758651",
+    "pmid-26126824"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082",
+  "pmid": "38758651"
+}

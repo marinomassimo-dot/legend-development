@@ -1,0 +1,28 @@
+{
+  "id": "par-uptake383",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "clue383.md",
+  "line": 11,
+  "topics": [
+    "SLC2A4",
+    "Glucose",
+    "PRKAA1"
+  ],
+  "related": [
+    "finding:par-reuse382"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Glucose access",
+  "finding": "Transport-defective GLUT4 reached the surface without restoring vesicle recycling. Loss most evident under greater demand.",
+  "limits": "Glutamate reporter and selection of responders. No WWOX data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "pmid-28111082"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082",
+  "pmid": "28111082"
+}

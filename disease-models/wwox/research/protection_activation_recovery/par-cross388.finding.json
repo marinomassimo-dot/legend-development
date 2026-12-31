@@ -1,0 +1,26 @@
+{
+  "id": "par-cross388",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact388.md",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "C3AR1"
+  ],
+  "related": [
+    "finding:par-immune388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Transfer",
+  "finding": "P47T hippocampal C3ar1 is 2.064 with equal sex weighting.",
+  "limits": "Strong sex dispersion and weak evidence for regional interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,15 @@
+sample	path	BED	info	polyA	TSS	exact	compact	cells	shared_mode	near_end
+P14_SC_M5_HIPP	include	0	0	0	0	0	0	0	0	0
+P14_SC_M5_HIPP	skip	24	5	5	0	5	5	5	4	0
+P14_SC_M6_HIPP	include	0	0	0	0	0	0	0	0	0
+P14_SC_M6_HIPP	skip	14	2	0	0	2	2	1	1	0
+P21_SC_M1_HIPP	include	0	1	1	0	1	1	1	0	1
+P21_SC_M1_HIPP	skip	13	22	18	0	22	21	21	13	10
+P21_SC_M5_HIPP	include	0	1	1	0	1	1	1	0	0
+P21_SC_M5_HIPP	skip	12	18	17	0	18	18	16	10	9
+P28_SC_M1_HIPP	include	1	0	0	0	0	0	0	0	0
+P28_SC_M1_HIPP	skip	13	0	0	0	0	0	0	0	0
+P28_SC_M2_HIPP	include	12	2	2	0	2	1	1	0	2
+P28_SC_M2_HIPP	skip	5	0	0	0	0	0	0	0	0
+P56_SC_M1_HIPP	include	0	0	0	0	0	0	0	0	0
+P56_SC_M1_HIPP	skip	19	0	0	0	0	0	0	0	0

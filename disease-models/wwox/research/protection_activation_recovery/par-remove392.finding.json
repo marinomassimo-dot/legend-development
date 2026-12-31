@@ -1,0 +1,29 @@
+{
+  "id": "par-remove392",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "uptake392.md",
+  "line": 24,
+  "topics": [
+    "SLC6A1",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-transport392",
+    "finding:par-overlap392"
+  ],
+  "context": "WWOX · cycle 392 · public research",
+  "endpoint": "Removal",
+  "finding": "Blocking GAT1 can prolong decay despite diminishing the evoked peak.",
+  "limits": "Immature excitatory GABA. Pyruvate uptake observation from a different rat preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.31",
+  "evidence_sets": [
+    "pmid-16624942",
+    "pmid-20970472"
+  ],
+  "show_limits": true,
+  "source_blob": "56d7c7cacdecd57a42d634d1c7484f70b34a551b",
+  "portfolio": "RP-082",
+  "pmid": "16624942"
+}

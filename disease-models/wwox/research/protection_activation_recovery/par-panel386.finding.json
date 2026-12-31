@@ -1,0 +1,29 @@
+{
+  "id": "par-panel386",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval386.md",
+  "line": 13,
+  "topics": [
+    "KCNC1",
+    "KCNB1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-drive381",
+    "finding:par-transport385"
+  ],
+  "context": "WWOX · cycle 386 · public research",
+  "endpoint": "Specificity",
+  "finding": "The 600 pA Kcnc1 gain has 1287 gene peers meeting it and changes sign at other inputs.",
+  "limits": "Healthy mouse held-out prediction on a selected threshold, not causal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.25",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "318ad00c455a15aa7a17b2adf3ebabfe1dfc873c",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

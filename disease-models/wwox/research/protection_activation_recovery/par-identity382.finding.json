@@ -1,0 +1,26 @@
+{
+  "id": "par-identity382",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "meaning382.md",
+  "line": 9,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-next382"
+  ],
+  "context": "WWOX · cycle 382 · public research",
+  "endpoint": "Identity",
+  "finding": "Mean held-block next-image classification gained 2.15 points in 17 healthy mice during the task.",
+  "limits": "Repeated familiar stimuli. No inference of normal perception.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.21",
+  "evidence_sets": [
+    "allen-vbn"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2eb6cef3b624d3ca48e1983dee349555054a24",
+  "portfolio": "RP-082"
+}

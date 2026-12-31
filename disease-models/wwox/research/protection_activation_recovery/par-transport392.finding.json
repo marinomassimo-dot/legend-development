@@ -1,0 +1,28 @@
+{
+  "id": "par-transport392",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "uptake392.md",
+  "line": 11,
+  "topics": [
+    "SLC6A1",
+    "SLC6A11",
+    "GAD2"
+  ],
+  "related": [
+    "finding:par-cell391"
+  ],
+  "context": "WWOX · cycle 392 · public research",
+  "endpoint": "Transport and synthesis",
+  "finding": "In Syn hippocampus normalized ratios are 0.683, 0.839 and 1.289 respectively.",
+  "limits": "Tissue data cannot resolve transporter direction or flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.31",
+  "evidence_sets": [
+    "pmid-33914858"
+  ],
+  "show_limits": true,
+  "source_blob": "56d7c7cacdecd57a42d634d1c7484f70b34a551b",
+  "portfolio": "RP-082",
+  "pmid": "33914858"
+}

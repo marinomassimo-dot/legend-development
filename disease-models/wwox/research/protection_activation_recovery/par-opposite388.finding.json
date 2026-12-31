@@ -1,0 +1,30 @@
+{
+  "id": "par-opposite388",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "contact388.md",
+  "line": 17,
+  "topics": [
+    "GABA",
+    "C3AR1",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:par-place388",
+    "finding:par-anatomy388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Opposing signs",
+  "finding": "Removal and displacement of GABAergic contacts can have different consequences in different seizure models.",
+  "limits": "Different developmental states and distinct processes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "pmid-40425792",
+    "pmid-33147450"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082",
+  "pmid": "40425792"
+}

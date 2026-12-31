@@ -1,0 +1,28 @@
+{
+  "id": "par-choice394",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "rate394.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-spent394",
+    "finding:par-remove392"
+  ],
+  "context": "WWOX · cycle 394 · public research",
+  "endpoint": "RNA-free decision",
+  "finding": "Prioritize retention of effective late inhibition over an isolated recovery peak.",
+  "limits": "Separate preparations, no joint rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.33",
+  "evidence_sets": [
+    "pmid-17290782"
+  ],
+  "show_limits": true,
+  "source_blob": "192a9a788aa1a70ee106788d7c73c2a679442036",
+  "portfolio": "RP-082",
+  "pmid": "17290782"
+}

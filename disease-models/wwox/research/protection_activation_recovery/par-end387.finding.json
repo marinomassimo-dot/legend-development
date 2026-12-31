@@ -1,0 +1,25 @@
+{
+  "id": "par-end387",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "return387.md",
+  "line": 19,
+  "topics": [
+    "UNC13A"
+  ],
+  "related": [
+    "finding:par-align386"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Ends",
+  "finding": "All 14 inclusions end near the same internal site shared with 41 skips.",
+  "limits": "Healthy mouse hippocampal alignments, uncertain end processing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "nemo-hipp-mouse"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "par-landmark382",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "meaning382.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-cost381"
+  ],
+  "context": "WWOX · cycle 382 · public research",
+  "endpoint": "Landmark",
+  "finding": "In active versus replay mouse visual recordings the ordinary minus empty difference increased by 2.46 points despite lower absolute responses.",
+  "limits": "Different block order and expectation. No assignment to inhibitory neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.21",
+  "evidence_sets": [
+    "allen-vbn"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2eb6cef3b624d3ca48e1983dee349555054a24",
+  "portfolio": "RP-082"
+}

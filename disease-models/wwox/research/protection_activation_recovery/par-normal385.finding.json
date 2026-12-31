@@ -1,0 +1,28 @@
+{
+  "id": "par-normal385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 11,
+  "topics": [
+    "UNC13A",
+    "STXBP1"
+  ],
+  "related": [
+    "finding:par-relative385",
+    "finding:par-chaperone385"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Denominator",
+  "finding": "Synapsin hippocampus normalized counts rise for both genes while their ratio falls.",
+  "limits": "The two supplementary files and deposited expression estimates reuse samples.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "pmid-33914858"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082",
+  "pmid": "33914858"
+}

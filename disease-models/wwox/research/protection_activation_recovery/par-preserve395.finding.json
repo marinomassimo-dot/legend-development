@@ -1,0 +1,26 @@
+{
+  "id": "par-preserve395",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "selection395.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-range395"
+  ],
+  "context": "WWOX · cycle 395 · public research",
+  "endpoint": "Choice",
+  "finding": "Avoid attributing recipient fit failure to impaired recruitment or to vesicle reuse.",
+  "limits": "No intervention was tested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.34",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "d940295c7ab5d11587109721656e8b00e03ae016",
+  "portfolio": "RP-082"
+}

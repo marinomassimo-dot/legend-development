@@ -1,0 +1,31 @@
+{
+  "id": "par-cell391",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact391.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "KCNB1",
+    "VAPB"
+  ],
+  "related": [
+    "finding:par-channels391",
+    "finding:par-trap390"
+  ],
+  "context": "WWOX · cycle 391 · public research",
+  "endpoint": "Cell assignment",
+  "finding": "Dual channel and partner detection changes direction with the inhibitory gate.",
+  "limits": "One pool per group and low guide counts prevent cell-specific attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.30",
+  "evidence_sets": [
+    "gse158684",
+    "whole-brain-perturb",
+    "gse223038",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "75fbd0023c8d82f32f4ce33a98f1e1cea07b6bb0",
+  "portfolio": "RP-082"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "par-entry383",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "clue383.md",
+  "line": 23,
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "NAC",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:par-guide383",
+    "finding:par-commit383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Compound comparison",
+  "finding": "Challenge pyruvate utilization before choosing between rapid reserve and antioxidant precursor supply.",
+  "limits": "Separate fuel, uptake and function studies, no joint inhibitory benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "pmid-35188099",
+    "pmid-10417314",
+    "pmid-38895313",
+    "pmid-31352540",
+    "pmid-1316953",
+    "pmid-18541342",
+    "pmid-34634460",
+    "pmid-22864357",
+    "pmid-24841105",
+    "pmid-28572496",
+    "pmid-25765302"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082",
+  "pmid": "35188099"
+}

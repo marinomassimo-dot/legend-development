@@ -1,0 +1,26 @@
+{
+  "id": "par-residual387",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "return387.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-followers387"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Residual imbalance",
+  "finding": "At an interpolated zero ninth difference the weakest follower gained 0.002 mV.",
+  "limits": "14 slice labels with overlap. Conditioning on a post-gap variable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082"
+}

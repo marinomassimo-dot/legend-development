@@ -1,0 +1,29 @@
+{
+  "id": "par-drive381",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "response381.md",
+  "line": 17,
+  "topics": [
+    "KCNC1",
+    "KCNB1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-probe381",
+    "finding:par-fixed380"
+  ],
+  "context": "WWOX · cycle 381 · public research",
+  "endpoint": "Strong drive",
+  "finding": "Kcnb1 adds inconsistently to healthy late somatic response prediction after the initial output.",
+  "limits": "Transcript and current threshold dependence. No perfusion or axonal measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.20",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "110f69cfecd765cef5dae4a795a4b5a7455fd4b6",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

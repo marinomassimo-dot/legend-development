@@ -1,0 +1,26 @@
+{
+  "id": "par-denom383",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-presoma383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Command denominator",
+  "finding": "Short-gap trains and probes met somatic criteria on 154 of 159 commands within the 24 selected labels.",
+  "limits": "Successful repeat selection, no WWOX case estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082"
+}

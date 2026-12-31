@@ -1,0 +1,26 @@
+{
+  "id": "par-probe381",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "response381.md",
+  "line": 5,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-timely380"
+  ],
+  "context": "WWOX · cycle 381 · public research",
+  "endpoint": "Command",
+  "finding": "In 24 experiments mean voltage hit fractions at 0.25 mV were 52.0% with a probe and 15.6% and 19.0% at empty landmarks.",
+  "limits": "Excludes spiking recipients. Not a measurement of transmitter.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.20",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "110f69cfecd765cef5dae4a795a4b5a7455fd4b6",
+  "portfolio": "RP-082"
+}

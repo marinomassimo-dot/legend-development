@@ -1,0 +1,28 @@
+{
+  "id": "par-sugar383",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 17,
+  "topics": [
+    "SLC2A4",
+    "SLC2A3",
+    "MPC2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-uptake383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Public mosaic",
+  "finding": "Slc2a4 was undetected in 98 tagged cortical PV nuclei with sparse references.",
+  "limits": "No inference on transporter activity or absence of glucose entry.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082"
+}

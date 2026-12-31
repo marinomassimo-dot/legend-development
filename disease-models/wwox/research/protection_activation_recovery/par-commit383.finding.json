@@ -1,0 +1,27 @@
+{
+  "id": "par-commit383",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-offset383",
+    "finding:par-reuse382"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Strength versus expenditure",
+  "finding": "Larger initial and subsequent responses correlate across connection labels. Negative covariance within connections is not established.",
+  "limits": "Assumes independent repeat errors. Voltage summation and connection differences can obscure depletion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "640884104ae9059bc99908f83250e0f20444c785",
+  "portfolio": "RP-082"
+}

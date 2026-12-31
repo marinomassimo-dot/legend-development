@@ -2322,3 +2322,99 @@ Retain the redox comparison with explicit functional counterevidence. Compare ti
 [Research review](2026-12-31.19.json) · [Shared functional method](functional_review.md) · [All decisions and sensitivities](functional_reassessment_20261231.md)
 
 All 90 comparisons reassessed, including 50 holds and seven triples. Four research cases strengthened and eleven weakened. Only time-resolved evidence at comparable work can distinguish useful function from lower activity. Earlier positions are preserved in the previous editions.
+
+### Cycle 381 · 2026-12-31 11:04:56 UTC
+
+[Cycle 381 · A better difference can conceal fewer responses](../protection_activation_recovery/response381.md) · [Paired review](2026-12-31.20.json)
+
+Separate correct responses from the background. Retain the timing and vesicle comparison.
+
+### Cycle 382 · 2026-12-31 11:34:19 UTC
+
+[Cycle 382 · What survives to the next image?](../protection_activation_recovery/meaning382.md) · [Paired review](2026-12-31.21.json)
+
+Keep direct and circuit recruitment separate. An improvement after a gap does not establish efficiency per spike.
+
+### Cycle 383 · 2026-12-31 12:28:19 UTC
+
+[Cycle 383 · Which clock and which reserve?](../protection_activation_recovery/clue383.md) · [Paired review](2026-12-31.22.json)
+
+Prioritize the cost of recruitment and early voltage timing at matched input. A fixed offset reproduced most of the apparent gain.
+
+### Cycle 384 · 2026-12-31 12:50:09 UTC
+
+[Cycle 384 · Can a larger release spend the next response?](../protection_activation_recovery/spend384.md) · [Paired review](2026-12-31.23.json)
+
+Keep early timing and total expenditure separate. Test whether the same input buys enough prompt control after a first use.
+
+### Cycle 385 · 2026-12-31 13:00:12 UTC
+
+[Cycle 385 · Can a cell lose readiness without spending its vesicles?](../protection_activation_recovery/readiness385.md) · [Paired review](2026-12-31.24.json)
+
+Ask whether readiness is lost in the pause. The ratio of Unc13a to Stxbp1 merits follow-up, with no established selective inhibitory shortage.
+
+### Cycle 386 · 2026-12-31 13:13:38 UTC
+
+[Cycle 386 · Does an intermediate pause outperform a longer rest?](../protection_activation_recovery/interval386.md) · [Paired review](2026-12-31.25.json)
+
+The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers.
+
+### Cycle 387 · 2026-12-31 13:51:23 UTC
+
+[Cycle 387 · A good first return can hide an uncertain train](../protection_activation_recovery/return387.md) · [Paired review](2026-12-31.26.json)
+
+Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition.
+
+### Cycle 388 · 2026-12-31 14:00:28 UTC
+
+[Cycle 388 · Fewer contacts or less inhibition per surviving contact?](../protection_activation_recovery/contact388.md) · [Paired review](2026-12-31.27.json)
+
+C3ar1 merits a regional question. Neither excess inhibitory contact removal nor the direction of a complement intervention is established.
+
+### Cycle 389 · 2026-12-31 14:09:06 UTC
+
+[Cycle 389 · A receptor increase also seen after seizures](../protection_activation_recovery/select389.md) · [Paired review](2026-12-31.28.json)
+
+Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ.
+
+### Cycle 390 · 2026-12-31 14:18:31 UTC
+
+[Cycle 390 · A direct return onto another inhibitory cell](../protection_activation_recovery/recipient390.md) · [Paired review](2026-12-31.29.json)
+
+PV cells receive inhibition too. Assess output onto principal and inhibitory targets separately before assigning functional benefit.
+
+### Cycle 391 · 2026-12-31 14:27:12 UTC
+
+[Cycle 391 · Kv2 contacts and vesicles available for use](../protection_activation_recovery/contact391.md) · [Paired review](2026-12-31.30.json)
+
+Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection.
+
+### Cycle 392 · 2026-12-31 14:33:07 UTC
+
+[Cycle 392 · A longer GABA signal can accompany a smaller response](../protection_activation_recovery/uptake392.md) · [Paired review](2026-12-31.31.json)
+
+Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes.
+
+### Cycle 393 · 2026-12-31 14:39:19 UTC
+
+[Cycle 393 · A shared cell is not a shared deficit](../protection_activation_recovery/source393.md) · [Paired review](2026-12-31.32.json)
+
+Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question.
+
+### Cycle 394 · 2026-12-31 14:41:18 UTC
+
+[Cycle 394 · Eight arrivals can spend different amounts](../protection_activation_recovery/rate394.md) · [Paired review](2026-12-31.33.json)
+
+Compare absolute late and returning responses at equal earlier output. The same number of arrivals can support different work.
+
+### Cycle 395 · 2026-12-31 14:43:08 UTC
+
+[Cycle 395 · A finite estimate can still fail quality control](../protection_activation_recovery/selection395.md) · [Paired review](2026-12-31.34.json)
+
+Separate absent source spikes from unusable recipient estimates. The direction of the high-frequency difference per command remains unresolved.
+
+### Cycle 396 · 2026-12-31 14:45:26 UTC
+
+[Cycle 396 · When an assay loses visibility](../protection_activation_recovery/visibility396.md) · [Paired review](2026-12-31.35.json)
+
+Prefer the 20 versus 50 Hz check for visibility of both restart and followers. Retain the 100 Hz challenge as a sensitivity check.

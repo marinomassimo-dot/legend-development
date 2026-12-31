@@ -1,0 +1,31 @@
+{
+  "id": "par-cost391",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "contact391.md",
+  "line": 17,
+  "topics": [
+    "KCNB1",
+    "VAPA",
+    "STX1A"
+  ],
+  "related": [
+    "finding:par-conduct391",
+    "finding:par-branch391"
+  ],
+  "context": "WWOX · cycle 391 · public research",
+  "endpoint": "Intervention",
+  "finding": "Cluster disruption can protect after ischemia. The terminal cost of a syntaxin comparison is unresolved.",
+  "limits": "Different organisms and compartments, no paired rescue in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.30",
+  "evidence_sets": [
+    "pmid-32937450",
+    "pmid-31308225",
+    "pmid-20484665"
+  ],
+  "show_limits": true,
+  "source_blob": "75fbd0023c8d82f32f4ce33a98f1e1cea07b6bb0",
+  "portfolio": "RP-082",
+  "pmid": "32937450"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-together393",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source393.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "SLC6A1",
+    "KCNB2"
+  ],
+  "related": [
+    "finding:par-cell391",
+    "finding:par-transport392"
+  ],
+  "context": "WWOX · cycle 393 · public research",
+  "endpoint": "Shared substrate",
+  "finding": "All 98 guide-labelled PV nuclei on five-band support have Slc6a1 detection. Joint detection thus tracks Kcnb2.",
+  "limits": "Conditional co-detection cannot establish localization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.32",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "276f25d71b41b17d75d1da2b93240425e5d3f8ff",
+  "portfolio": "RP-082"
+}

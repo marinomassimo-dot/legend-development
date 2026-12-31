@@ -1,0 +1,27 @@
+{
+  "id": "par-spatial384",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "spend384.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "KCNB1"
+  ],
+  "related": [
+    "finding:par-current382"
+  ],
+  "context": "WWOX · cycle 384 · public research",
+  "endpoint": "Spatial scale",
+  "finding": "After PV suppression, 1 s evoked diameter fell from 3.60 to 0.95 percent in nine vessels despite similar regional flow.",
+  "limits": "Study-specific summary windows. Anonymous rows and disjoint readouts, no direct Kv2.1 perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.23",
+  "evidence_sets": [
+    "pmid-41362612"
+  ],
+  "show_limits": true,
+  "source_blob": "86c69f0055f076c5fd2676e78a526d73d003716f",
+  "portfolio": "RP-082",
+  "pmid": "41362612"
+}

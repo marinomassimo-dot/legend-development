@@ -1,0 +1,27 @@
+{
+  "id": "par-held386",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval386.md",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-gap386",
+    "finding:par-rest385"
+  ],
+  "context": "WWOX · cycle 386 · public research",
+  "endpoint": "Held-out return",
+  "finding": "Selecting an intermediate interval gains 0.078 mV in training but loses 0.120 on holdout vs four seconds for events 9 through 12.",
+  "limits": "Repeated splits of 31 connections in 25 slice labels, no spike restraint endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.25",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "318ad00c455a15aa7a17b2adf3ebabfe1dfc873c",
+  "portfolio": "RP-082"
+}

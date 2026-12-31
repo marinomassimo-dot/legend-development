@@ -1,0 +1,28 @@
+{
+  "id": "par-off387",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "return387.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-continuity387",
+    "finding:par-panel386"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Switch-off",
+  "finding": "After verified offset all 84 quiet cells returned near baseline. In a separate stronger sweep 82 reached three early spikes, one reached three late.",
+  "limits": "Healthy mouse. Different step and no elapsed time. No inference of equivalent recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

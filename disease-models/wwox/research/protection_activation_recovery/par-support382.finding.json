@@ -1,0 +1,26 @@
+{
+  "id": "par-support382",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "meaning382.md",
+  "line": 15,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-identity382"
+  ],
+  "context": "WWOX · cycle 382 · public research",
+  "endpoint": "Natural support",
+  "finding": "Natural equal-count pairs give no consistent gain across different temporal constraints.",
+  "limits": "Population counts match neither energetic work nor inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.21",
+  "evidence_sets": [
+    "allen-vbn"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2eb6cef3b624d3ca48e1983dee349555054a24",
+  "portfolio": "RP-082"
+}

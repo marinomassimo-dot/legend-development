@@ -1,0 +1,28 @@
+{
+  "id": "par-uptake393",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source393.md",
+  "line": 15,
+  "topics": [
+    "SLC6A1",
+    "KCNB2"
+  ],
+  "related": [
+    "finding:par-peptide393",
+    "finding:par-together393"
+  ],
+  "context": "WWOX · cycle 393 · public research",
+  "endpoint": "Transport prediction",
+  "finding": "Adding uptake and channel transcripts to synthesis and packaging does not improve the primary point prediction.",
+  "limits": "Does not exclude a role in terminals.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.32",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "276f25d71b41b17d75d1da2b93240425e5d3f8ff",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

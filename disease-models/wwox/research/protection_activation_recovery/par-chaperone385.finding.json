@@ -1,0 +1,28 @@
+{
+  "id": "par-chaperone385",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "readiness385.md",
+  "line": 7,
+  "topics": [
+    "STXBP1",
+    "Trehalose",
+    "Sorbitol"
+  ],
+  "related": [
+    "finding:par-rest385"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Chaperone challenge",
+  "finding": "Wild-type protein level can rise under chemical chaperones in transduced mouse neurons. Mutant uptake rescue is a separate endpoint.",
+  "limits": "Neither evidence of inhibitory release precision nor evidence for adding a partner in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "pmid-30266908"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082",
+  "pmid": "30266908"
+}

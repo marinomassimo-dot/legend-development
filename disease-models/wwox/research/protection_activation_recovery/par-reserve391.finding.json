@@ -1,0 +1,29 @@
+{
+  "id": "par-reserve391",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "contact391.md",
+  "line": 7,
+  "topics": [
+    "VAPA",
+    "VAPB",
+    "KCNB1"
+  ],
+  "related": [
+    "finding:par-driver390"
+  ],
+  "context": "WWOX · cycle 391 · public research",
+  "endpoint": "Mobilization",
+  "finding": "The fraction reached by prolonged stimulation falls from 64.7 to 41.3 percent with VAP depletion in the preprint.",
+  "limits": "Same family as the journal abstract. No GABA refilling measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.30",
+  "evidence_sets": [
+    "pmid-42146497",
+    "pmid-42945242"
+  ],
+  "show_limits": true,
+  "source_blob": "75fbd0023c8d82f32f4ce33a98f1e1cea07b6bb0",
+  "portfolio": "RP-082",
+  "pmid": "42146497"
+}

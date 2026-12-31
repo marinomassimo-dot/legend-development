@@ -1,0 +1,27 @@
+{
+  "id": "par-select385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 13,
+  "topics": [
+    "UNC13A",
+    "STXBP1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-normal385"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Cell assignment",
+  "finding": "Stricter inhibitory selection changes the matched relative ratio from 0.647 to 1.276.",
+  "limits": "One pool per group, few UMI after restriction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082"
+}

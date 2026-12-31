@@ -1,0 +1,26 @@
+{
+  "id": "par-timing393",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source393.md",
+  "line": 11,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-overlap392"
+  ],
+  "context": "WWOX · cycle 393 · public research",
+  "endpoint": "Restart versus followers",
+  "finding": "A differential return of 0.214 mV falls to 0.053 mV on strict support.",
+  "limits": "Descriptive comparison only. Four slices retained.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.32",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "276f25d71b41b17d75d1da2b93240425e5d3f8ff",
+  "portfolio": "RP-082"
+}

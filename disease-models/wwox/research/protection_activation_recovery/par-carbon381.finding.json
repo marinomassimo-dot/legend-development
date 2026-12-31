@@ -1,0 +1,31 @@
+{
+  "id": "par-carbon381",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "response381.md",
+  "line": 11,
+  "topics": [
+    "MPC1",
+    "Pyruvate",
+    "NAC",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-cost381"
+  ],
+  "context": "WWOX · cycle 381 · public research",
+  "endpoint": "Carbon",
+  "finding": "Fuel-related changes in oxidants can change direction by agonist. Release and retrieval constrain interpretation of ATP.",
+  "limits": "Separate preparations, no joint intervention inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.20",
+  "evidence_sets": [
+    "pmid-22864357",
+    "pmid-17290782",
+    "pmid-39546604"
+  ],
+  "show_limits": true,
+  "source_blob": "110f69cfecd765cef5dae4a795a4b5a7455fd4b6",
+  "portfolio": "RP-082",
+  "pmid": "22864357"
+}

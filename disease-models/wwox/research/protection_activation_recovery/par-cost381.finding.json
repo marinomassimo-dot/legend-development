@@ -1,0 +1,26 @@
+{
+  "id": "par-cost381",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "response381.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-probe381"
+  ],
+  "context": "WWOX · cycle 381 · public research",
+  "endpoint": "Failure of subtraction",
+  "finding": "Stronger late voltage accompanied fewer real threshold crossings but larger net fractions against two controls.",
+  "limits": "The split selects on voltage history and the sign changes with threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.20",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "110f69cfecd765cef5dae4a795a4b5a7455fd4b6",
+  "portfolio": "RP-082"
+}

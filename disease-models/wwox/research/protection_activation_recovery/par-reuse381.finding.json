@@ -1,0 +1,31 @@
+{
+  "id": "par-reuse381",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "response381.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "DNM1",
+    "SLC32A1"
+  ],
+  "related": [
+    "finding:par-carbon381",
+    "finding:par-probe381"
+  ],
+  "context": "WWOX · cycle 381 · public research",
+  "endpoint": "Reuse",
+  "finding": "Ultrafast retrieval signatures do not guarantee useful refilling or release on time.",
+  "limits": "Separate models and readouts. Pits at putative inhibitory contacts in a preprint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.20",
+  "evidence_sets": [
+    "pmid-40501796",
+    "pmid-24094108",
+    "pmid-38758651"
+  ],
+  "show_limits": true,
+  "source_blob": "110f69cfecd765cef5dae4a795a4b5a7455fd4b6",
+  "portfolio": "RP-082",
+  "pmid": "40501796"
+}

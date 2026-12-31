@@ -639,3 +639,35 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 379 · Match elapsed time and work separately](range379.md) · Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.
 
 [Cycle 380 · When less oxidation can coincide with less transmitter output](synthesis380.md) · Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response.
+
+[Cycle 381 · A better difference can conceal fewer responses](response381.md) · Separate correct responses from the background. Retain the timing and vesicle comparison.
+
+[Cycle 382 · What survives to the next image?](meaning382.md) · Keep direct and circuit recruitment separate. An improvement after a gap does not establish efficiency per spike.
+
+[Cycle 383 · Which clock and which reserve?](clue383.md) · Prioritize the cost of recruitment and early voltage timing at matched input. A fixed offset reproduced most of the apparent gain.
+
+[Cycle 384 · Can a larger release spend the next response?](spend384.md) · Keep early timing and total expenditure separate. Test whether the same input buys enough prompt control after a first use.
+
+[Cycle 385 · Can a cell lose readiness without spending its vesicles?](readiness385.md) · Ask whether readiness is lost in the pause. The ratio of Unc13a to Stxbp1 merits follow-up, with no established selective inhibitory shortage.
+
+[Cycle 386 · Does an intermediate pause outperform a longer rest?](interval386.md) · The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers.
+
+[Cycle 387 · A good first return can hide an uncertain train](return387.md) · Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition.
+
+[Cycle 388 · Fewer contacts or less inhibition per surviving contact?](contact388.md) · C3ar1 merits a regional question. Neither excess inhibitory contact removal nor the direction of a complement intervention is established.
+
+[Cycle 389 · A receptor increase also seen after seizures](select389.md) · Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ.
+
+[Cycle 390 · A direct return onto another inhibitory cell](recipient390.md) · PV cells receive inhibition too. Assess output onto principal and inhibitory targets separately before assigning functional benefit.
+
+[Cycle 391 · Kv2 contacts and vesicles available for use](contact391.md) · Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection.
+
+[Cycle 392 · A longer GABA signal can accompany a smaller response](uptake392.md) · Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes.
+
+[Cycle 393 · A shared cell is not a shared deficit](source393.md) · Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question.
+
+[Cycle 394 · Eight arrivals can spend different amounts](rate394.md) · Compare absolute late and returning responses at equal earlier output. The same number of arrivals can support different work.
+
+[Cycle 395 · A finite estimate can still fail quality control](selection395.md) · Separate absent source spikes from unusable recipient estimates. The direction of the high-frequency difference per command remains unresolved.
+
+[Cycle 396 · When an assay loses visibility](visibility396.md) · Prefer the 20 versus 50 Hz check for visibility of both restart and followers. Retain the 100 Hz challenge as a sensitivity check.

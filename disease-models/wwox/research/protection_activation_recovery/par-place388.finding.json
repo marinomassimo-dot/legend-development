@@ -1,0 +1,27 @@
+{
+  "id": "par-place388",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact388.md",
+  "line": 15,
+  "topics": [
+    "C3AR1",
+    "GABBR1",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:par-mixture388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Localization",
+  "finding": "Eight detections in 180 Syn KO myeloid calls and none among 137 controls at the two-marker threshold.",
+  "limits": "One pool each, threshold sensitive.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082"
+}

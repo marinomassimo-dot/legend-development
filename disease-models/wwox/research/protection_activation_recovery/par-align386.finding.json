@@ -1,0 +1,25 @@
+{
+  "id": "par-align386",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval386.md",
+  "line": 11,
+  "topics": [
+    "UNC13A"
+  ],
+  "related": [
+    "finding:par-forms386"
+  ],
+  "context": "WWOX · cycle 386 · public research",
+  "endpoint": "Terminal mismatch",
+  "finding": "No inclusion alignment spanned the annotated terminal chain in the public developmental sample. 67 skipping alignments did.",
+  "limits": "Only 14 inclusions. Cell origin, duplicates and transcript ends unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.25",
+  "evidence_sets": [
+    "nemo-hipp-mouse"
+  ],
+  "show_limits": true,
+  "source_blob": "318ad00c455a15aa7a17b2adf3ebabfe1dfc873c",
+  "portfolio": "RP-082"
+}

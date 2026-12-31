@@ -1,0 +1,28 @@
+{
+  "id": "par-short386",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "interval386.md",
+  "line": 17,
+  "topics": [
+    "UNC13A",
+    "PKC"
+  ],
+  "related": [
+    "finding:par-bryo386",
+    "finding:par-held386"
+  ],
+  "context": "WWOX · cycle 386 · public research",
+  "endpoint": "Functional objection",
+  "finding": "A short-trigger peak can increase severalfold with little detected change at a pool-depleting stimulus.",
+  "limits": "Excitatory calyx, phorbol ester, no direct test of bryostatin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.25",
+  "evidence_sets": [
+    "pmid-18701688"
+  ],
+  "show_limits": true,
+  "source_blob": "318ad00c455a15aa7a17b2adf3ebabfe1dfc873c",
+  "portfolio": "RP-082",
+  "pmid": "18701688"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-two387",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "return387.md",
+  "line": 7,
+  "topics": [
+    "SYN1",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-syn385",
+    "finding:par-buffer387"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Two recoveries",
+  "finding": "Inhibitory recovery can be impaired even with faster excitatory recovery in a different genetic model.",
+  "limits": "Different frequencies per class and synapsin mutation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "pmid-23406870"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082",
+  "pmid": "23406870"
+}

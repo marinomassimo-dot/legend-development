@@ -1,0 +1,29 @@
+{
+  "id": "par-peptide389",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select389.md",
+  "line": 11,
+  "topics": [
+    "VGF",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-cross388",
+    "finding:par-acquired389"
+  ],
+  "context": "WWOX · cycle 389 · public research",
+  "endpoint": "Alternative precursor",
+  "finding": "P47T forebrain Vgf ratios exceed 2.3. Syn deletion values near 1.",
+  "limits": "Different developmental contexts with no direct allele comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.28",
+  "evidence_sets": [
+    "gse215425",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "b2abeb5a7e10a0a747d5fc90c7e2c1e31cd384e0",
+  "portfolio": "RP-082"
+}

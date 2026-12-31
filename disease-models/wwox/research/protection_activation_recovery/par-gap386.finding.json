@@ -1,0 +1,26 @@
+{
+  "id": "par-gap386",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval386.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-probe381"
+  ],
+  "context": "WWOX · cycle 386 · public research",
+  "endpoint": "Choice of delay",
+  "finding": "The paired comparison has 33 labels at 500 ms and none at a second or longer.",
+  "limits": "Eligibility limit, no negative biological result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.25",
+  "evidence_sets": [
+    "allen-n33"
+  ],
+  "show_limits": true,
+  "source_blob": "318ad00c455a15aa7a17b2adf3ebabfe1dfc873c",
+  "portfolio": "RP-082"
+}

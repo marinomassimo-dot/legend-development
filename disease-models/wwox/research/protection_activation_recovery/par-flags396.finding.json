@@ -1,0 +1,27 @@
+{
+  "id": "par-flags396",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "visibility396.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-visibility396",
+    "finding:par-timed396"
+  ],
+  "context": "WWOX · cycle 396 · public research",
+  "endpoint": "Rejected fits",
+  "finding": "No preceding interval below 8 ms appears in 567 evaluable rejected followers.",
+  "limits": "Other quality criteria and exact processing version unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.35",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "c12f7c0ac077706063d195bc0bb281fea445f54f",
+  "portfolio": "RP-082"
+}
