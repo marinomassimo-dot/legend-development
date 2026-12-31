@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test the receiving and sending signatures of the two proposed downstream branches.",
+  "CURRENT_STATE": "Localize conditional downstream readouts in hippocampal Wwox nuclei.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -918,6 +918,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        }
+      ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "steps": [
+        {
+          "step": "Can CA-like populations represent the sender vs the receiver?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What do A1 and GluN2B detection show?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does developmental state change direction?",
+          "status": "TODO"
+        },
+        {
+          "step": "What directly measured result would replace this proxy?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
