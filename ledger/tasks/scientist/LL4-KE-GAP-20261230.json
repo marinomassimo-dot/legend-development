@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Early 18/20. Late 10/20. Freeze held current and timing-vs-amount calibration. R2 files retrieved.",
+  "CURRENT_STATE": "Known signal calibration, delay, integral and identifiability.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -49,9 +49,9 @@
       "detail": "gap10fresh. Medium requested, Explore First 3.5 Experimental. No previous verdict given. Same-sweep disconnected comparison, forward kernels and injected delayed events. Adopt injection and negative controls. Calibrate to voltage only."
     },
     "G12-F": {
-      "utc": "2026-12-31T02:34:26+00:00",
-      "status": "dispatching",
-      "detail": "Fresh empty context independent prioritization, background reader. Public preclinical evidence only."
+      "utc": "2026-12-31T02:36:39+00:00",
+      "status": "received",
+      "detail": "gap12fresh, medium requested, Explore First 3.5 Experimental, abstracts and metadata. Suggested Allen dataset already used, no new evidence credit. Adopt integrated input and conditional success cautions. Check Scn1a arrival PMID35354025 and demyelination PMID35001871, possible upstream loss."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -391,23 +391,28 @@
       "steps": [
         {
           "step": "Which paired voltage-clamp recordings cover a train?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
         },
         {
           "step": "What does changing the holding potential resolve?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
         },
         {
           "step": "Which error can be measured by the same-target negative controls?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
         },
         {
           "step": "Can known timing signals be recovered?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
         }
       ]
     }
@@ -502,6 +507,14 @@
     "decision": "Recent activity can generate a large nominal control difference, but support is limited.",
     "gap": "Seven held experiments below eight, somatic clocks only.",
     "next": "Check clamp mode, held potential, negative control, recovery calibration.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-31T02:37:00+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md",
+    "decision": "Holding difference early 18/20 then 25/29. Late screen missed.",
+    "gap": "Presynaptic command changes too.",
+    "next": "Known signal calibration, delay, integral and identifiability.",
     "release": "Local only"
   }
 }
