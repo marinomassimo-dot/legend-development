@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "One driver, two recipient classes, repeated windows, differential recovery.",
+  "CURRENT_STATE": "A delay onto an inhibitory recipient can disinhibit a later target.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -533,6 +533,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "steps": [
+        {
+          "step": "Which experiments include simultaneous targets?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "How do first and last responses compare?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is late voltage asymmetric?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does a common driver guarantee concordance on recovery?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
