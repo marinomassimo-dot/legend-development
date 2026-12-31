@@ -47,22 +47,30 @@
 #resilience .orders button[aria-pressed=true]{background:#194b3d;color:white}
 #resilience .route{margin-top:.65rem;color:#255848;display:none}
 #resilience .adjusted .route{display:block}
+#resilience .profile-guide{border-left:3px solid #388169;padding:.35rem .9rem;background:#f4f8f6;font-size:.92rem}
+#resilience article details{overflow-wrap:anywhere}
+#resilience .functional dl{display:grid;grid-template-columns:7rem 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:.65rem 0}
+#resilience .functional dt,#resilience .functional dd{margin:0;padding:.48rem .6rem;background:white}
+#resilience .functional dt{font-weight:bold;background:#edf5f1;color:#154c40}
+#resilience .functional dd strong{font-weight:600;color:#405c6a}
+@media(max-width:550px){#resilience .functional dl{grid-template-columns:1fr}}
 </style>
 <div class="eyebrow">Combination rankings · Updated REVIEWED_ON</div>
 <h2 id="combination-heading">Neuronal Resilience &amp; Recovery</h2>
 <p>Which combinations deserve the next laboratory comparison in WWOX deficiency? Priorities reflect the value of testing a mechanism. Clinical benefit and safety in WOREE remain unestablished. Research use only.</p>
 <details class="method"><summary>How to read this ranking · ACTIVE_COUNT ranked · HELD_COUNT on hold</summary>
-<p>Equal ranks indicate equal priority, even across different pathways. We weigh relevant WWOX observations, missing function, comparison with individual components, feasibility, transfer across models and evidence against the idea. A more complex combination must explain what the simpler one leaves unresolved.</p>
+<p>Equal ranks indicate equal priority, even across different pathways. We weigh relevant WWOX observations, missing function, individual controls, transfer across models and contrary evidence. The delivery view adds route and exposure constraints. A more complex combination must explain what the simpler one leaves unresolved.</p>
 <p><strong>Compared with singles</strong> means at least one endpoint has individual comparator arms. <strong>Mixture studied</strong> indicates a combined exposure without a complete component comparison for the question. <strong>Proposed combination</strong> relies on evidence about mechanisms or separate components. None of these labels implies synergy.</p>
 <p>Names show the role of each component. A medicine may have an approved use elsewhere. Experimental probes test a mechanism. Neither label establishes a WOREE indication. Supplement status varies by product and country.</p>
 <p><strong>Baseline</strong> marks the first assessment. ↑ / ↓ indicate stronger or weaker support for the stated comparison. → indicates reassessment without a shift. Carried forward means outside this review. A new entry can move others down without changing their evidence. A hold preserves contrary findings and a reason to reopen. Individual agents remain experimental controls. Compare triples with each pair.</p>
 </details>
 ORDER_CONTROLS
+PROFILE_GUIDE
 <div class="filters">
 <label>Find a compound or mechanism<input type="search" id="combo-query" placeholder="NAC, pyruvate, GPD2…"></label>
 <label>Composition<select id="combo-size"><option value="">All combinations</option><option value="2">Pairs</option><option value="3">Triples</option></select></label>
 <label>Evidence<select id="combo-evidence"><option value="">All evidence</option><option>Compared with singles</option><option>Mixture studied</option><option>Proposed combination</option></select></label>
-<label>Review<select id="combo-change"><option value="">All reviews</option><option value="hold">On hold</option><option value="active">Ranked</option></select></label>
+<label>Review<select id="combo-change"><option value="">All reviews</option><option value="hold">On hold</option><option value="active">Ranked</option><option value="up">Rank moved up</option><option value="down">Rank moved down</option></select></label>
 <button type="button" id="combo-latest">New or reassessed</button>
 <button type="button" id="combo-reset">Reset</button></div>
 <div class="status"><span role="status" id="combo-count"></span><a href="combinations.json">Research data (JSON)</a></div>
@@ -83,7 +91,7 @@ ORDER_CONTROLS
     Array.from(r.querySelector('h3').textContent.matchAll(/\(([A-Z0-9][A-Za-z0-9-]+)\)/g), m => m[1].toLowerCase())));
   const byReview = new Set(['New','Strengthened','Weakened','Unresolved','Stable']);
   change.add(new Option('New or reassessed','reviewed'));
-  const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment')].map(e=>e.textContent).join(' ')));
+  const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment,.functional')].map(e=>e.textContent).join(' ')));
   let expanded = false, order = 'position';
   function switchOrder(key) {
     order = key;
@@ -123,7 +131,10 @@ ORDER_CONTROLS
       const matches = words.every(w => aliases.has(w) ? labels[i].includes(w) :
         index[i].some(t => w.length < 3 ? t === w : t.includes(w)));
       const state = d.position === 'hold' ? 'hold' : 'active';
-      const review = !change.value || [state,d.trend].includes(change.value) ||
+      const previous = Number(order === 'delivery' ? d.oldDelivery : d.oldPosition);
+      const current = Number(d[order]);
+      const move = previous && current && previous !== current ? (previous > current ? 'up' : 'down') : '';
+      const review = !change.value || [state,d.trend,move].includes(change.value) ||
         (change.value === 'reviewed' && byReview.has(d.trend));
       const preview = d.position !== 'hold' && Number(d[order]) <= 5;
       row.hidden = !(matches && review && (!size.value || d.size === size.value) &&

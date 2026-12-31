@@ -2316,3 +2316,9 @@ Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.
 [Cycle 380 · When less oxidation can coincide with less transmitter output](../protection_activation_recovery/synthesis380.md) · [Paired review](2026-12-31.18.json)
 
 Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response.
+
+### Five dimensions · 2026-12-31 09:42:31 UTC
+
+[Research review](2026-12-31.19.json) · [Shared functional method](functional_review.md) · [All decisions and sensitivities](functional_reassessment_20261231.md)
+
+All 90 comparisons reassessed, including 50 holds and seven triples. Four research cases strengthened and eleven weakened. Only time-resolved evidence at comparable work can distinguish useful function from lower activity. Earlier positions are preserved in the previous editions.

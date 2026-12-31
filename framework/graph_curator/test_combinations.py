@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from agent_access import Atlas
-from combinations import DIRECTORY, read_reviews, render, clock_label
+from combinations import DIMENSIONS, DIRECTORY, read_reviews, render, clock_label
 
 
 class CombinationReviewTests(unittest.TestCase):
@@ -92,6 +92,36 @@ class CombinationReviewTests(unittest.TestCase):
             clock_label("2026-06-02T12:30:00")
         self.assertIsNone(read_reviews(self.root, "r", self.nodes)["updated_at"])
 
+    def profiled(self):
+        rows = deepcopy(self.rows)
+        for r in rows:
+            profile = {k: {"basis": "Gap", "note": "Unknown <response>"} for k in DIMENSIONS}
+            profile.update(group="Control", timing="Late", comparison="Compare singles")
+            r.update(functional_profile=profile, change="Stable", reason="Consistent")
+        return rows
+
+    def test_profile_covers_holds_and_exact_omissions(self):
+        rows = self.profiled()
+        self.write(2, rows)
+        report = read_reviews(self.root, "r", self.nodes)
+        triple = report["ranking"][2]
+        self.assertEqual([x["id"] for x in triple["omissions"]], ["ab", "ac", None])
+        page = render(report, self.nodes)
+        self.assertEqual(page.count("Timing precision"), 4)
+        self.assertIn("Unknown &lt;response&gt;", page)
+        self.assertIn("B + C · No separate entry", page)
+        self.assertIn("Rank moved up", page)
+        for name in (*DIMENSIONS, "comparison", "group", "timing"):
+            bad = deepcopy(rows)
+            del bad[-1]["functional_profile"][name]
+            self.write(2, bad)
+            with self.assertRaisesRegex(ValueError, "cd:"):
+                read_reviews(self.root, "r", self.nodes)
+        self.write(2, rows)
+        self.write(3, [dict(r, change="Stable", reason="Unchanged") for r in self.rows])
+        with self.assertRaises(ValueError):
+            read_reviews(self.root, "r", self.nodes)
+
     def test_delivery_is_separate_and_matches_source(self):
         folder = self.folder / "delivery"
         folder.mkdir()
@@ -142,6 +172,37 @@ class CombinationReviewTests(unittest.TestCase):
             file.write_text(json.dumps(bad))
             with self.assertRaises(ValueError):
                 read_reviews(self.root, "r", self.nodes)
+
+    def test_delivery_uses_its_own_predecessor_and_the_same_profile(self):
+        folder = self.folder / "delivery"
+        folder.mkdir()
+        part = dict(form="Form", route="Oral", evidence="CSF", exposure="Low",
+                    bottleneck="Unknown", pediatric="Unknown", sources=["ref"])
+        view = dict(method={}, sources={"ref": dict(url="https://example.org/", locator="Fig", note="Context")},
+                    components={key: part for key in "ABCD"}, rows=[])
+        for i, rank, tier in [(2, 1, "A"), (0, 2, "B"), (1, 2, "B"), (3, None, "H")]:
+            row = self.rows[i]
+            view["rows"].append(dict(id=row["id"], components=row["components"], base_rank=row["rank"],
+                                     rank=rank, tier=tier, reason="Review", delivery="CSF", test="Check"))
+        for day in (1, 2):
+            f = folder / f"2026-01-0{day}.json"
+            if day == 2:
+                self.write(day, self.profiled())
+                for item in view["rows"]:
+                    item.update(previous_delivery_rank=item["rank"], previous_tier=item["tier"])
+            view["method"]["version"] = f.stem
+            f.write_text(json.dumps(view))
+        result = read_reviews(self.root, "r", self.nodes)
+        (self.root / "combinations.json").write_text(json.dumps(result))
+        a = Atlas(self.root)
+        base = a.ranks("combinations", 4)["ranking"][2]
+        adjusted = a.ranks("combinations", 1, "delivery")["ranking"][0]
+        self.assertEqual(base["functional_profile"], adjusted["functional_profile"])
+        self.assertEqual((adjusted["previous_rank"], adjusted["previous_base_rank"]), (1, 3))
+        view["rows"][0]["previous_delivery_rank"] = 3
+        f.write_text(json.dumps(view))
+        with self.assertRaisesRegex(ValueError, "previous delivery rank"):
+            read_reviews(self.root, "r", self.nodes)
 
     def test_history_cannot_be_silently_removed_or_inferred(self):
         self.write(2, self.rows)
