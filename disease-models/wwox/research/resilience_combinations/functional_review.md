@@ -27,4 +27,10 @@ Strategy Lead uses the shared profile to explain the scientific priority, includ
 
 Carry the ID and evidence locator across the paired edition. Mark inherited assessments with their origin and identify gaps without silently treating them as reassessed. When new evidence affects any dimension, review the trade-off and state the consequence for **both** orders. At handoff check ID coverage against both lists, including holds, all five dimensions, timing, comparators and the reason for each substantive change. Preserve the prior editions.
 
+### Checks that prevent misleading changes
+
+- Review all three two-component omissions for a triple. Cross-check actual ingredients and forms against the edition. Name missing comparators and retain ties. The highest-ranked pair need not have the strongest evidence for this endpoint.
+- Check the mechanism decision, additional delivery barrier and final tier separately. A change can be hidden when different combinations of constraints reach the same lowest active tier. Retain the reason even then.
+- Use the evidence label to locate comparisons. A mixture studied against singles for a biochemical readout may still lack any functional comparison. A proposed mixture can support a useful research question while all five direct effects remain unknown.
+
 See the [mechanism order](README.md), [delivery order](delivery/README.md), [Galeno assessment form](../../../../.agents/skills/galeno/assets/assessment.md) and [worked evidence on workload and recovery](../drug_repurposing/galeno_sulfur_20261231/README.md).

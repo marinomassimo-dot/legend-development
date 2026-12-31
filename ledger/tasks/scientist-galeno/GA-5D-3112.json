@@ -53,5 +53,15 @@
         }
       ]
     }
+  },
+  "BASELINE_AUDIT": {
+    "edition": "2026-12-31.18",
+    "ranked": 40,
+    "held": 50,
+    "proposed": 64,
+    "mixture_studied": 11,
+    "compared_with_singles": 15,
+    "triple_comparator_coverage": "Five triples have all three component pairs listed. nam-pyruvate-coq and b2-ubiquinol-creatine have one each. Listing does not imply a direct test.",
+    "tier_saturation": "18 active rows in mechanism_band 2 with delivery_penalty 1, 2 or 3 share tier D. Preserve the separate barrier."
   }
 }
