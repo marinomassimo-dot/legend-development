@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Tissue transfer could remove even the narrower splice clue.",
+  "CURRENT_STATE": "Direct deletion, cell assignment, transfer, necessity.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -636,23 +636,28 @@
       "steps": [
         {
           "step": "Which branch moves in cortex?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
         },
         {
           "step": "Does the technical split recur?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
         },
         {
           "step": "What do marker denominators change?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
         },
         {
           "step": "Is an opposite read-end validation worth doing?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
         }
       ]
     }
@@ -811,6 +816,14 @@
     "decision": "PV target control reduces late signal after baseline filtering.",
     "gap": "Fewer qualifying sweeps and unknown terminal arrival.",
     "next": "Regional signs, technical run shifts, release marks and follow-up.",
+    "release": "Local only"
+  },
+  "WAVE_20_RESULT": {
+    "utc": "2026-12-31T05:03:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md",
+    "decision": "Cortical Gabrg2 transfer fails. Opposed Doc2 paralogs emerge.",
+    "gap": "Tissue, sample labels and junction selection.",
+    "next": "Direct deletion, cell assignment, transfer, necessity.",
     "release": "Local only"
   }
 }
