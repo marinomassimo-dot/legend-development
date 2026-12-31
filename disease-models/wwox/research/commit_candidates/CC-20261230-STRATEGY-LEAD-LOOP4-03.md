@@ -49,3 +49,15 @@ Weaken the shared sulfide mechanism without removing the independent redox ratio
 ### [Cycle 368 · Stable population contrasts need not predict a cell's performance](../protection_activation_recovery/dissociate368.md)
 
 Lower the weight assigned to the two-transcript predictor. Maintain research priorities conditional on function. A gain with a direct opener cannot assign the redox mechanism in another subunit.
+
+### [Cycle 369 · An electrical brake for one cell may support supply for another](../protection_activation_recovery/interface369.md)
+
+Separate neuronal recruitment from vascular supply before changing KATP direction. Preserve the conditional redox comparison. Other disease models and adult reference cells cannot establish WOREE vascular impairment.
+
+### [Cycle 370 · Vascular references and the cost of restoring an input](../protection_activation_recovery/vessel370.md)
+
+Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assign a common channel deficit. A static RNA or permeability estimate cannot distinguish dynamic redistribution from a demand change.
+
+### [Cycle 371 · A wider capillary at rest does not establish additional reserve](../protection_activation_recovery/ambiguity371.md)
+
+Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place. Measurements of caliber after exposure and the separate learning task do not test a compound effect on task performance.

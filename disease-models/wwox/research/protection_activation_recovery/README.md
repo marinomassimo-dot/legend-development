@@ -607,3 +607,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 367 · Which step survives the exposure and function checks?](break367.md) · Weaken the shared sulfide mechanism without removing the independent redox rationale. Withdraw a general receptor-switch inference.
 
 [Cycle 368 · Stable population contrasts need not predict a cell's performance](dissociate368.md) · Lower the weight assigned to the two-transcript predictor. Maintain research priorities conditional on function.
+
+[Cycle 369 · An electrical brake for one cell may support supply for another](interface369.md) · Separate neuronal recruitment from vascular supply before changing KATP direction. Preserve the conditional redox comparison.
+
+[Cycle 370 · Vascular references and the cost of restoring an input](vessel370.md) · Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assign a common channel deficit.
+
+[Cycle 371 · A wider capillary at rest does not establish additional reserve](ambiguity371.md) · Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place.

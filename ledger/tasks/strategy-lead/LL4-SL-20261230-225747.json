@@ -440,18 +440,117 @@
       "steps": [
         {
           "step": "Does a direct sulfur modification of KATP transfer from vascular Kir6.1 to neuronal Kir6.2 with the relevant regulatory partner?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
         },
         {
           "step": "Which neuronal or vascular population could receive the active signal, and can two RNAs be detected there beyond chance?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
         },
         {
           "step": "Does inhibiting a protective conductance rescue recruitment at the expense of the next response, and where does inhibition fail?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
         },
         {
           "step": "Which existing pair distinguishes a local sulfur response from systemic delivery or a vascular effect without assuming that more NAC is better?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.07.json"
+        }
+      ],
+      "finished": "2026-12-31T05:30:30Z"
+    },
+    "OBJ_370": {
+      "order": 370,
+      "started": "2026-12-31T05:30:30Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/interface369.md",
+      "steps": [
+        {
+          "step": "Does a vascular KATP change in Wwox tissue survive a reference built from other pericyte markers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Can stable markers actually distinguish pericyte abundance, smooth muscle and endothelium in held-out source material?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Could an adenosine effect on perfusion work against the neuronal effect of adenosine, and on which time scale?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Which comparison can separate improved supply from weaker demand when testing the ranked compounds?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.08.json"
+        }
+      ],
+      "finished": "2026-12-31T05:34:58Z"
+    },
+    "OBJ_371": {
+      "order": 371,
+      "started": "2026-12-31T05:34:58Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/vessel370.md",
+      "steps": [
+        {
+          "step": "Could a changed balance of mural populations alone reproduce the subunit split, and which reference genes fail in surrounding brain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Can pannexin inhibition alter resting vascular tone enough to reverse an inference drawn from the incremental response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Does extracellular sulfide engage the same vascular gate as glucose deprivation, adenosine or probenecid?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Which active adjunct best separates delivery from a biological interaction, and which measurement would invalidate that distinction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.09.json"
+        }
+      ],
+      "finished": "2026-12-31T06:52:04Z"
+    },
+    "OBJ_372": {
+      "order": 372,
+      "started": "2026-12-31T06:52:04Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md",
+      "steps": [
+        {
+          "step": "Does developmental specification of pericytes change the Kcnj8, Abcc9 and Atp13a5 relationship near the age of the Wwox comparison?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which cell types contribute to the shift in Cspg4 and the inferred vascular denominator?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does direct NAC action on voltage or transmitter input make a sulfide intermediate unnecessary, and what would distinguish these mechanisms?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which public data allow first output, late function and recovery to be compared without selecting only responsive cells?",
           "status": "TODO"
         },
         {
@@ -501,14 +600,24 @@
       "utc": "2026-12-31T04:19:53Z",
       "evidence": "Fresh method reader reported prior thematic familiarity with NAC and inhibition. Explore First 3.5 and checked-in Galeno 2.0 loaded. Packet only, no primary-source claim. Suggested challenging NAC alone against direct opening if the first response improves but matched second output deteriorates. Retain the timing question as an independent alternative to intrinsic loss of function, with an explicit veto if the first response is suppressed. No nomination from the packet alone.",
       "last_update": "2026-12-31T04:20:49Z"
+    },
+    {
+      "id": "SUL-05",
+      "reader": "alternate_369",
+      "brief": "Original scientific objective in public terms, timed vascular, transmitter and recruitment signals. Which direction now?",
+      "method": "Fresh strategic reader via Codex default model, Explore First. Public packet only, no ranking, no contact, no new source retrieval.",
+      "state": "reconciled",
+      "utc": "2026-12-31T06:18:56Z",
+      "evidence": "Independent strategic opinion from packet only. No prior verdict reported. Explore First 3.5 loaded. Converges with ongoing tissue-composition check, not an independent experiment. Adds an excluded mural transcript as a specificity control. Prioritize a matched-load factorial function study over tissue inference if available.",
+      "last_update": "2026-12-31T06:19:32Z"
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Does a direct sulfur modification of KATP transfer from vascular Kir6.1 to neuronal Kir6.2 with the relevant regulatory partner? ",
+  "NEXT_ACTION": "Does developmental specification of pericytes change the Kcnj8, Abcc9 and Atp13a5 relationship near the age of the Wwox comparison? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T05:19:37Z",
-  "LAST_VERIFIED_BASE": "838e3397d95c2d77c11593e4a6f65cb0da71c4e7",
+  "UPDATED_UTC": "2026-12-31T06:52:04Z",
+  "LAST_VERIFIED_BASE": "b7fcb73cfb05c0004435a589c4377afd3fc2832a",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
@@ -527,7 +636,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -736,6 +845,60 @@
       "par-joint368",
       "par-chemical368",
       "par-direct368"
+    ]
+  },
+  "WAVE_369_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/interface369.md#next-four",
+    "review": "2026-12-31.07",
+    "decision": "Separate neuronal recruitment from vascular supply before changing KATP direction. Preserve the conditional redox comparison. Measured dilations and transcript intersections do not establish active drug concentrations at inhibitory terminals.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T05:30:30Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "nac-probenecid"
+    ],
+    "graph": [
+      "par-site369",
+      "par-location369",
+      "par-opposition369",
+      "par-route369"
+    ]
+  },
+  "WAVE_370_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/vessel370.md#next-four",
+    "review": "2026-12-31.08",
+    "decision": "Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assign a common channel deficit. Pericyte-dependent vascular reserve is an alternative to increased neural access. Hold the exposure order.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T05:34:58Z",
+    "reviewed_pairs": [
+      "nac-probenecid",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-marker370",
+      "par-separation370",
+      "par-supply370",
+      "par-increment370"
+    ]
+  },
+  "WAVE_371_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md#next-four",
+    "review": "2026-12-31.09",
+    "decision": "Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place. Unchanged access tier. Drug-associated vascular dilation adds an independent reason to measure exposure and evoked supply together.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T06:52:04Z",
+    "reviewed_pairs": [
+      "nac-probenecid",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-bound371",
+      "par-diameter371",
+      "par-distinct371",
+      "par-delivery371"
     ]
   }
 }

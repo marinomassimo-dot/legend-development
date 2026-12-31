@@ -1,0 +1,30 @@
+{
+  "id": "par-opposition369",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "interface369.md",
+  "line": 9,
+  "topics": [
+    "KATP",
+    "Perfusion",
+    "PVALB",
+    "Neurovascular coupling"
+  ],
+  "related": [
+    "finding:par-location369"
+  ],
+  "context": "WWOX · cycle 369 · public research",
+  "endpoint": "Opposite costs",
+  "finding": "Control of PV excitability and activity-evoked vascular support can impose different requirements on KATP modulation.",
+  "limits": "Mural disruption and PV gain of function were tested in different models. No shared treatment result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.07",
+  "evidence_sets": [
+    "pmid-39630860",
+    "pmid-38748482"
+  ],
+  "show_limits": true,
+  "source_blob": "0ec4fc3592154ada86766939a8a70c684da4a677",
+  "portfolio": "RP-082",
+  "pmid": "39630860"
+}

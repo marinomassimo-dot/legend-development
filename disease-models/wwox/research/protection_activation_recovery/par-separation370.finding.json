@@ -1,0 +1,32 @@
+{
+  "id": "par-separation370",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vessel370.md",
+  "line": 7,
+  "topics": [
+    "KCNJ8",
+    "ABCC9",
+    "CSPG4",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-marker370",
+    "finding:par-location369"
+  ],
+  "context": "WWOX · cycle 370 · public research",
+  "endpoint": "Subunit separation",
+  "finding": "Cortical Kcnj8 remains lower across references. Abcc9 becomes close to parity with a coding reference, and hippocampal raw signs diverge.",
+  "limits": "A small postnatal tissue contrast cannot identify a causal change in surviving pericytes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.08",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "a940761cd6328b282b2dd940aae76c0ba80bf2d6",
+  "portfolio": "RP-082"
+}

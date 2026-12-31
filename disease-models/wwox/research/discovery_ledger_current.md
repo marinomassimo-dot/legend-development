@@ -8443,3 +8443,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** A gain with a direct opener cannot assign the redox mechanism in another subunit.
 - [Cycle 368 · Stable population contrasts need not predict a cell's performance](protection_activation_recovery/dissociate368.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-461 — Could one sulfur signal improve vascular support while constraining inhibitory recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 369 · RP-082.
+- **Causal statement:** A vascular Kir6.1-linked component could facilitate supply during a challenge even when neuronal Kir6.2 activation limits recruitment.
+- **Falsifying experiment / counter:** At matched neural output ask whether selective change in vascular recruitment alters recovery. Preserve the neuronal comparison if it does not.
+- **Transfer limit to WWOX:** Other disease models and adult reference cells cannot establish WOREE vascular impairment.
+- [Cycle 369 · An electrical brake for one cell may support supply for another](protection_activation_recovery/interface369.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-462 — Can a drug alter apparent vascular reserve even without changing its delivery partner?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 370 · RP-082.
+- **Causal statement:** Altering the resting vascular state could affect evoked delivery and mask a direct effect on neural recruitment.
+- **Falsifying experiment / counter:** Compare absolute resting and active supply with matched first output and free compound exposure.
+- **Transfer limit to WWOX:** A static RNA or permeability estimate cannot distinguish dynamic redistribution from a demand change.
+- [Cycle 370 · Vascular references and the cost of restoring an input](protection_activation_recovery/vessel370.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-463 — Could improving a resting supply measure obscure a loss of dynamic reserve?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 371 · RP-082.
+- **Causal statement:** Capillary dilation at rest could reduce the available evoked increment without worsening absolute delivery.
+- **Falsifying experiment / counter:** Compare absolute resting and active supply with matched first activity. A diminished increment at preserved peak does not establish a supply failure.
+- **Transfer limit to WWOX:** Measurements of caliber after exposure and the separate learning task do not test a compound effect on task performance.
+- [Cycle 371 · A wider capillary at rest does not establish additional reserve](protection_activation_recovery/ambiguity371.md) · RP-082
+- **Not medical advice.**

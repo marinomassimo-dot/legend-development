@@ -4,6 +4,24 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 371 · 2026-12-31 06:52:04 UTC
+
+[Paired delivery review](2026-12-31.09.json) · [Evidence and decision](../../protection_activation_recovery/ambiguity371.md)
+
+Unchanged access tier. Drug-associated vascular dilation adds an independent reason to measure exposure and evoked supply together.
+
+### Cycle 370 · 2026-12-31 05:34:58 UTC
+
+[Paired delivery review](2026-12-31.08.json) · [Evidence and decision](../../protection_activation_recovery/vessel370.md)
+
+Pericyte-dependent vascular reserve is an alternative to increased neural access. Hold the exposure order.
+
+### Cycle 369 · 2026-12-31 05:30:30 UTC
+
+[Paired delivery review](2026-12-31.07.json) · [Evidence and decision](../../protection_activation_recovery/interface369.md)
+
+Measured dilations and transcript intersections do not establish active drug concentrations at inhibitory terminals.
+
 ### Cycle 368 · 2026-12-31 05:19:37 UTC
 
 [Paired delivery review](2026-12-31.06.json) · [Evidence and decision](../../protection_activation_recovery/dissociate368.md)
