@@ -12,10 +12,14 @@ alternate="""if(last[k]+wait>time+1e-8){
    if(!r)return;
    k=ready[mix(random^0x2ceb3d4435bfb9c5ULL)%r];
   }"""
-def compute(cases=None,draws=altseeds):
+def compute(cases=None,draws=altseeds,squared=False):
     tmp=p.work/'uniform';tmp.mkdir(exist_ok=True)
     src=(root/'history.cpp').read_text();assert src.count(orig)==1
     text=src.replace(orig,alternate).replace(',first=k;', ';')
+    if squared:
+        term='u.x[a][j]+=x[a][j];'
+        assert text.count(term)==1
+        text=text.replace(term,'u.x[a][j]+=x[a][j]*x[a][j];')
     fn=tmp/'uniform.cpp';fn.write_text(text)
     binary=tmp/'uniform'
     subprocess.run(['g++','-std=c++17','-O3','-I',str(root),str(fn),'-o',str(binary)],check=True)
