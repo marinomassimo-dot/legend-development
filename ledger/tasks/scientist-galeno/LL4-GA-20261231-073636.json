@@ -139,8 +139,10 @@
     {
       "id": "GA-FRESH-2",
       "scope": "Fresh pharmacological direction after paired recruitment finding. Original task plus public workbook observations, no rankings or verdicts.",
-      "status": "Ready to dispatch",
-      "configuration": "Fresh Codex context, inherited model, high requested. One reader."
+      "status": "Returned and reconciled, GA-FRESH-2. Reported Galeno v2.0 at 6b0c7a140 and Explore First 3.5 Experimental. No independent replication.",
+      "configuration": "Fresh Codex context, inherited model, high requested. One reader.",
+      "reply": "Distinguish unstressed vs postanoxic response (12560125, 9878706), acute extracellular vs retained PCr loading, GCL constraint in neuron vs glia, CysGly vs free cysteine and chronic epilepsy transfer.",
+      "action": "G2 section 4 corroborated abstract comparison. G3 must account for peptide cleavage in neuronal cultures. G4 to appraise opposite SFN seizure directions and human context. Overlapping sources counted once. No consensus used as corroboration."
     }
   ],
   "METHOD": "Galeno v2.0 and Explore First 3.5 Experimental. Targeted review and reproducible analysis. Assignment confirmed in conversation. No new registration or inferred L2.",
