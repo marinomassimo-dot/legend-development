@@ -35,6 +35,8 @@ def roster():
     yield row
 if __name__=='__main__':
  a=list(roster())
+ for row in a:
+    if not row['CA1_used']:row['CA1_used']='NA'
  with open(sys.argv[1],'w') as f:
     w=csv.DictWriter(f,fieldnames=list(a[0]),delimiter='\t',lineterminator='\n');w.writeheader();w.writerows(a)
  for flag in ['session','clear','eligible','first']:

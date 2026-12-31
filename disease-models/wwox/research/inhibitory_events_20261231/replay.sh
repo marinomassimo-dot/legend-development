@@ -35,3 +35,4 @@ run plant "$out" collect build
 run burden "$out"
 for s in neighbor_overlap interval sequence return_input diagonal bracket; do run "$s" "$out"; done
 run exception "$out"
+run capture "${NUC:?}" "$out"

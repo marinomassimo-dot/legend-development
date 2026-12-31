@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check the compartmental basis for a transfer to Wwox.",
+  "CURRENT_STATE": "Challenge cell assignment, compositional support and within-pool selectivity.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -800,6 +800,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
         }
       ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "steps": [
+        {
+          "step": "What was already measured?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "How many unselected cells supply each transcript?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "Does co-detection exceed marginal expectation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "Can a threshold or depth shift change the apparent loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1007,6 +1037,14 @@
     "decision": "One shared long trial, estimator-dependent signs and large nearby fluctuations.",
     "gap": "Insufficient independent delay variation.",
     "next": "Check the compartmental basis for a transfer to Wwox.",
+    "release": "Local only"
+  },
+  "WAVE_26_RESULT": {
+    "utc": "2026-12-31T12:29:21+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md",
+    "decision": "Opposite cell-enriched Slc6a1 shifts and no excess joint loss under the anchor.",
+    "gap": "No flux. One matrix per arm and non-neuronal secondary changes.",
+    "next": "Challenge cell assignment, compositional support and within-pool selectivity.",
     "release": "Local only"
   }
 }

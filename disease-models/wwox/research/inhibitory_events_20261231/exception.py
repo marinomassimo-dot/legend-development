@@ -51,11 +51,11 @@ def run(path):
                            flags=sum(cleanflag(v)for v in u),qc=b[10],raw_pA=round(net(),4),early_pA=round(mean(2,5)-mean(-15,-2),4),
                            alternative_pA=round(mean(2,8)-mean(-6,-1),4),sham_pA=round(net(-40),4),sham2_pA=round(net(-60),4),
                            background_pA=round(mean(-15,-2),4),fit_pA=round(b[11]*1e12,4)if finite(b[11])else '',
-                           reconv_pA=round(b[16]*1e12,4)if finite(b[16])else '')
+                           reconv_pA=round(b[16]*1e12,4)if finite(b[16])else 'NA')
 if __name__=='__main__':
     a=list(run(Path(os.environ['A'])/'exception.nwb'));assert len(a)==15
     dump(Path(sys.argv[1])/'exception.tsv',a)
     for k in ('raw_pA','early_pA','alternative_pA','sham_pA','sham2_pA','fit_pA','reconv_pA'):
         for c in (3,4,6):
             z=[r[k]for r in a if r['driver']==c]
-            if z[0]!='':print(k,c,*(round(u,2)for u in [z[0],mean(z[1:]),z[0]-mean(z[1:]),min(z[1:]),max(z[1:])]))
+            if z[0] not in ('','NA'):print(k,c,*(round(u,2)for u in [z[0],mean(z[1:]),z[0]-mean(z[1:]),min(z[1:]),max(z[1:])]))
