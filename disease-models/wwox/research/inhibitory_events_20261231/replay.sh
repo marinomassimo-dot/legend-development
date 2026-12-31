@@ -95,3 +95,4 @@ run kinase "$BULK" "${ADKREF:?}"
 run kinase_test "$BULK"
 run kinase_human "${EARLY:?}" "$ISO"
 run tonic
+run kinase_ref "$BULK"

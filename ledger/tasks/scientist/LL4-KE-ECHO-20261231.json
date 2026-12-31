@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge state-related explanations",
+  "CURRENT_STATE": "Reconcile the remaining functional alternatives with adverse evidence",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2925,6 +2925,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
         }
       ]
+    },
+    "OBJ_96": {
+      "order": 96,
+      "steps": [
+        {
+          "step": "Identify the matched marker denominators",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "Contrast short form with total Adk",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "Check stability to panel and omission",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "State the non-identifiability limit",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3692,6 +3722,14 @@
     "decision": "Verify local graph readback, overlap and reproducible table coverage",
     "gap": "Shared samples and changing upstream references",
     "next": "Challenge state-related explanations",
+    "release": "Local only"
+  },
+  "WAVE_96_RESULT": {
+    "utc": "2026-12-31T14:44:39+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md",
+    "decision": "Check five marker denominators for short start versus total coding Adk",
+    "gap": "Reference panels cannot establish cell of origin",
+    "next": "Reconcile the remaining functional alternatives with adverse evidence",
     "release": "Local only"
   }
 }
