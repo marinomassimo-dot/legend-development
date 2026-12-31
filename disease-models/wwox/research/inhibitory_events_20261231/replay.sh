@@ -60,3 +60,4 @@ run longer "$BULK"
 run locations "$HIP" "$NUC" "$out"
 run inhib "$NUC" "$out"
 run isochronous
+run isotable "$ISO"
