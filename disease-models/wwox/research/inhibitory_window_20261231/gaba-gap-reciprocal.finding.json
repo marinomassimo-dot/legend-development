@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-reciprocal",
+  "source": "n38.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-return",
+    "finding:gaba-gap-empty"
+  ],
+  "context": "Reciprocal mouse cortical recordings outside Wwox loss.",
+  "endpoint": "Initial and next responses in both directions",
+  "finding": "Expected initial polarities in 11/11 reciprocal recordings. At 250 ms both next-minus-first median changes are negative.",
+  "limits": "Separate commands. Only 13/23 eligible files re-extracted in order. Equal voltage limits leave three.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "482bde2cdb97240fad396dcf0ba2d414490550ac",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

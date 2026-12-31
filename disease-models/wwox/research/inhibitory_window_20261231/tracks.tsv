@@ -1,0 +1,10 @@
+track	key	class	start	end	coding_end
+ncbiRefSeqCurated	NM_013681.3	Syn2	115134902	115276563	115274324
+ncbiRefSeqCurated	NM_001111015.1	Syn2	115134902	115282626	115281223
+ncbiRefSeqCurated	NM_001326560.1	Syn2	115238994	115276563	115274324
+wgEncodeGencodePolyaVM25	752839	polyA_site	115276144	115276145	-
+wgEncodeGencodePolyaVM25	752838	polyA_signal	115276536	115276541	-
+wgEncodeGencodePolyaVM25	752840	polyA_site	115276558	115276559	-
+wgEncodeGencodePolyaVM25	752837	polyA_signal	115281972	115281977	-
+wgEncodeGencodePolyaVM25	752836	polyA_site	115281996	115281997	-
+wgEncodeGencodePolyaVM25	752835	polyA_site	115282005	115282006	-

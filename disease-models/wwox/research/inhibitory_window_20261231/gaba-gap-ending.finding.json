@@ -1,0 +1,26 @@
+{
+  "id": "gaba-gap-ending",
+  "source": "n7.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SYN2"
+  ],
+  "related": [
+    "finding:gaba-gap-isoform"
+  ],
+  "context": "NeMO mouse hippocampus outside Wwox.",
+  "endpoint": "Observed Syn2 endpoints",
+  "finding": "None of 8945 extending alignment blocks passes the proposed discriminator. A different endpoint dominates.",
+  "limits": "Eight sample labels. End assignment is model-sensitive. No WWOX perturbation.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "nemo-hippocampus-mouse"
+  ],
+  "source_blob": "b8f1bddbcbf1c301abc42a23659ac9278238b836",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

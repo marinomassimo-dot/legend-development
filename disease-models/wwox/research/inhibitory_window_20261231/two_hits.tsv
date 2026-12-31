@@ -1,0 +1,4 @@
+rule	first	second	reads	mixed	gene_hits	site_hits
+same_site	Actb:5:142903400:142903581:-	Actb:5:142903400:142903581:-	1	0	1	1
+same_gene	Actb:5:142903400:142903581:-	Actb:5:142904782:142905088:-	1	0	1	2
+other_gene	Actb:5:142903400:142903581:-	Aif1:17:35171193:35171414:-	1	1	0	0

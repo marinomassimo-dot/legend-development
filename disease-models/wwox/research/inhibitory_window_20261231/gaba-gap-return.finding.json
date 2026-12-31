@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-return",
+  "source": "n37.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-gate",
+    "finding:gaba-gap-third"
+  ],
+  "context": "Mouse cortical inhibitory outputs with selected QC.",
+  "endpoint": "Recurrent excitation among the same recorded contacts",
+  "finding": "The recipient also supplies a recorded excitatory input to the interneuron in 48/100 experiments, 35 with incoming dynamics QC. Eight cases have a separate input onto PV among target controls.",
+  "limits": "Opportunity only. No qualified third stimulus in the preceding 100 ms. No CCK identity.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "4b9eac080d2cea8f899115457e0ac6595f636e63",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

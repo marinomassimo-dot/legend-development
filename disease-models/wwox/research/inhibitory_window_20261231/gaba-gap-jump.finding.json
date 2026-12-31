@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-jump",
+  "source": "n30.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-calibration",
+    "finding:gaba-gap-clamp"
+  ],
+  "context": "Known synthetic current on measured voltage-clamp backgrounds.",
+  "endpoint": "Cost of searching an onset window",
+  "finding": "At fixed 60 ms, 17/18 aligned shifts and 4/18 blanks cross threshold. Searching 86 lags triggers all 18 blanks.",
+  "limits": "Search threshold deliberately unchanged. No rate estimate for neurons in disease.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "93f9c99a4359b252e263e91aeb3a381a79943378",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

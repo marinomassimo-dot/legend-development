@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-third",
+  "source": "n29.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-gap-recipient",
+    "finding:gaba-gap-voltage"
+  ],
+  "context": "Mouse cortical recording with simultaneous PV and excitatory recipients.",
+  "endpoint": "Matched third driver after 50 Hz input",
+  "finding": "Only 2/11 late absolute gaps shrink on subtracting an input without annotated connections to either target. Matching history as well leaves four experiments.",
+  "limits": "Command order and receiver history differ. Failure to attenuate cannot localize transmitter.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "26c71b311c235846cd02a37058aee8b4f9d8431e",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
