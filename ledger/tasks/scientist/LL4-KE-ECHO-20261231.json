@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Stress-test domain loss against targeting and mobility.",
+  "CURRENT_STATE": "Check whether activation and extended exposure can invert the surface change.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1810,6 +1810,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
         }
       ]
+    },
+    "OBJ_59": {
+      "order": 59,
+      "steps": [
+        {
+          "step": "Which human domain would be removed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Does single-domain loss prevent axonal localization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Does it prevent receptor trapping?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Is transport access more important than ligand binding?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2281,6 +2311,14 @@
     "decision": "Specify linked 41-base tests and verify their masking and boundary controls",
     "gap": "Fresh scan pending and no protein measurement.",
     "next": "Stress-test domain loss against targeting and mobility.",
+    "release": "Local only"
+  },
+  "WAVE_59_RESULT": {
+    "utc": "2026-12-31T13:33:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md",
+    "decision": "Separate axonal arrival from retention after a single sushi-domain deletion",
+    "gap": "Mouse constructs and rat mobility only.",
+    "next": "Check whether activation and extended exposure can invert the surface change.",
     "release": "Local only"
   }
 }

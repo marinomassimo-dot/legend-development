@@ -62,3 +62,4 @@ run inhib "$NUC" "$out"
 run isochronous
 run isotable "$ISO"
 run isoanchors
+run iso_domain "$ISO" "$ASSETS/Q9UBS5.json"
