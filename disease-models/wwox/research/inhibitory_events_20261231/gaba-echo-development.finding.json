@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-development",
+  "source": "n80.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR2",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-subunits",
+    "finding:gaba-echo-split"
+  ],
+  "context": "External cortical spheroid age comparison.",
+  "endpoint": "Maturation alternative",
+  "finding": "GABBR2/GABBR1 rises in all four overlapping line labels, geometric fold 2.439.",
+  "limits": "Protocol and state differ. Lines do not count donors. Cannot assign age imbalance.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse150123"
+  ],
+  "source_blob": "d1f92c7e36884ecc7e800525720e9cbfcd59a200",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

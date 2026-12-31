@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-kinase-human",
+  "source": "n92.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADK"
+  ],
+  "related": [
+    "finding:gaba-echo-kinase",
+    "finding:gaba-echo-split"
+  ],
+  "context": "Human organoid RNA.",
+  "endpoint": "Independent challenge of mouse inference",
+  "finding": "Start ratio 1.283 on exact reads. At Q20 one long-compatible denominator is zero.",
+  "limits": "Complete human transfer unresolved. Multiple products share each join.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "ec06b2c046e85d016ae47319bab51bec7970aa5b",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-sensitivity-a1",
+  "source": "n86.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-pool",
+    "finding:gaba-echo-convergence"
+  ],
+  "context": "External hippocampal physiology.",
+  "endpoint": "Separate presynaptic and postsynaptic A1 effects",
+  "finding": "A presynaptic response can remain detectable despite large loss of postsynaptic current. Partial receptor loss can also alter sensitivity.",
+  "limits": "Different models and time scales. No local Wwox ligand or terminal response.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-12235271",
+    "pmid-11850452",
+    "pmid-19036889"
+  ],
+  "source_blob": "d623303c779a9a66bb5928d5bc848c7c2567bca8",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}
