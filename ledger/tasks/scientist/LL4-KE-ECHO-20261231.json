@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Bound normalization artifacts and distinguish response gain from driving force.",
+  "CURRENT_STATE": "Calibrate overlapping late emissions in the 20 preparations.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -440,6 +440,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
         }
       ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "How much unconditioned gain erases the normalized disadvantage?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "Does optical uncertainty exclude a release explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "What is needed to distinguish driving force from conductance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "Which rank or timing claims survive the counterexample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -551,6 +581,14 @@
     "decision": "Heterosynaptic conditioning ratio 0.87 vs 0.73 under uptake block, no directional resolution of optical probe change.",
     "gap": "Different cell and slice samples and unknown absolute reference.",
     "next": "Bound normalization artifacts and distinguish response gain from driving force.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-31T11:45:52+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md",
+    "decision": "An illustrative 19.2 percent reference increase reverses the relative comparison. Driving force and conductance each suffice algebraically.",
+    "gap": "No paired absolute effect or local reversal assay in this comparison.",
+    "next": "Calibrate overlapping late emissions in the 20 preparations.",
     "release": "Local only"
   }
 }
