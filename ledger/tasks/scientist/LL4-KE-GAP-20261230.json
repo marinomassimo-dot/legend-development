@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Check distinct experiments, voltage history, passive decay and functional meaning.",
+  "CURRENT_STATE": "Additional experiments, disconnected input comparison, same support and response precision.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -42,6 +42,11 @@
       "utc": "2026-12-30T23:12:40+00:00",
       "status": "received",
       "detail": "gap4p at c673e6b4e. Medium requested, Explore First 3.5 Experimental, Galeno 2.0. Abstracts. Kv3 terminal tradeoff PMID 34539351, tonic risk PMID 19966779, no exposure claim. Revisit as a separate question, avoid double counting SynII."
+    },
+    "G10-F": {
+      "utc": "2026-12-31T00:38:00+00:00",
+      "status": "received",
+      "detail": "gap10fresh. Medium requested, Explore First 3.5 Experimental. No previous verdict given. Same-sweep disconnected comparison, forward kernels and injected delayed events. Adopt injection and negative controls. Calibrate to voltage only."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -315,6 +320,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
         }
       ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Does the second block recover the signed effects?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "Can order or target history account for them?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "Does the passive null account for the difference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "What independent readout is needed to interpret the remainder?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -391,6 +426,14 @@
     "decision": "The late amplitude is more sensitive to stability filters than the first response.",
     "gap": "Not a measurement of transmitter, no matched 4 s comparison.",
     "next": "Check distinct experiments, voltage history, passive decay and functional meaning.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-31T00:38:00+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md",
+    "decision": "The early effect repeats. Neither the late magnitude nor the stability response repeats.",
+    "gap": "A passive or history contribution is still live.",
+    "next": "Additional experiments, disconnected input comparison, same support and response precision.",
     "release": "Local only"
   }
 }
