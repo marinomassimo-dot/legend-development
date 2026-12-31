@@ -51,7 +51,7 @@ do
 done
 python3 moments.py "$CACHE" 65536 compute
 python3 moments.py "$CACHE" 65536 analyse
-for stage in synchrony sync_timing heterogeneity frontier separable priority early preserve
+for stage in synchrony sync_timing heterogeneity frontier separable priority early preserve variability preserve_time fixed
 do
   python3 "$stage.py" "$CACHE" 32768
 done
@@ -59,3 +59,5 @@ python3 verify.py
 ~~~
 
 Original outcomes are the exported values in the articles and public source files. Normalized cargo, hypothetical rule fits, interval envelopes and decision thresholds belong to LEGEND. A fulfilled command in the simulation is an available vesicle opportunity. It does not guarantee a spike, adequate calcium, transmitter release or inhibition of a postsynaptic spike.
+
+[Isolated pause change](preserve.md), [variable availability](variability.md) and [held numerical histories](fixed.md) are downstream sensitivity tests. Each temporary runner inserts the specified change into the same clock, writes code and signatures only in CACHE and checks them when recovering. Study IDs and licenses are those of the original providers. The analytical summaries and scenario choices are credited to LEGEND SCI_CODEX.

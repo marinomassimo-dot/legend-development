@@ -1,0 +1,3 @@
+# Held-seed check of two selected cumulative exceptions
+
+Fit the joint OFF-only rule for each of the 48 vs 18 and 64 vs 18 slot comparisons at the original seed 892713. Do not select or refit further on these new streams. Each new stream uses 32,768 simulated histories per setting and input series. Require every original criterion. Report the two margins even if a single failure occurs. Inspect the active readout on the least favorable comparison. Seeds 131019, 192881, 243779, 420211, 704227 and 970441. New numerical histories on the same duration data do not establish clinical or external validity. No earlier window implied.

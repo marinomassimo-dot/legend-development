@@ -12,10 +12,20 @@ alternate="""if(last[k]+wait>time+1e-8){
    if(!r)return;
    k=ready[mix(random^0x2ceb3d4435bfb9c5ULL)%r];
   }"""
-def compute(cases=None,draws=altseeds,squared=False,independent=False,preserve=False):
+def compute(cases=None,draws=altseeds,squared=False,independent=False,preserve=False,spread=False):
     tmp=p.work/'uniform';tmp.mkdir(exist_ok=True)
     src=(root/'history.cpp').read_text();assert src.count(orig)==1
     text=src.replace(orig,alternate).replace(',first=k;', ';')
+    if spread:
+        for before,after in [
+            ('double lag,wait;', 'double lag,wait,hold[64]={};'),
+            ('last[k]+wait','last[k]+1+hold[k]'),
+            ('last[a]+wait','last[a]+1+hold[a]'),
+            ('period-1-lag','period-1-(lag>0?hold[k]:0.)'),
+            ('last[k]=time;', 'last[k]=time;hold[k]=((mix(seed^(U(k+1)<<41)^U(uses[k]+1)^0x3f1acd462791c86dULL)&1)?5.:25.);')
+        ]:
+            assert text.count(before)==1
+            text=text.replace(before,after)
     if preserve:
         marker='(on&&a==1?.7:.6)'
         clock=(root/'paired.cpp').read_text()
