@@ -1,0 +1,9 @@
+unit	period	libraries	groups	total_groups
+line	early	18	5	6
+line	next	20	4	6
+line	late	18	5	6
+line	outside	6	3	6
+composite	early	18	16	39
+composite	next	20	16	39
+composite	late	18	14	39
+composite	outside	6	4	39

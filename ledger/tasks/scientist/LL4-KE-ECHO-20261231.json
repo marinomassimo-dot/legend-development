@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Assess independent developmental transfer while the positional control runs",
+  "CURRENT_STATE": "Use all within-line time directions without counting pairs as replicates",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2446,23 +2446,28 @@
       "steps": [
         {
           "step": "Is there a separate public developmental series with comparable genes?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
         },
         {
           "step": "Does B2 over B1 rise across maturation?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
         },
         {
           "step": "Does ADORA1 decline with it?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
         },
         {
           "step": "Which other developmental ratios would have to move in parallel?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
         }
       ]
     }
@@ -3096,6 +3101,14 @@
     "decision": "Withdraw a simple selective A-like deficit after reading across both flanking joins",
     "gap": "Local markers differ despite 31 bases of overlap",
     "next": "Measure which exact reads and start offsets create discordance at the two markers",
+    "release": "Local only"
+  },
+  "WAVE_80_RESULT": {
+    "utc": "2026-12-31T14:23:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md",
+    "decision": "Find a developmental counterexample to specificity of the organoid subunit signal",
+    "gap": "Averaging by time bin may conceal contrary intervals",
+    "next": "Use all within-line time directions without counting pairs as replicates",
     "release": "Local only"
   }
 }

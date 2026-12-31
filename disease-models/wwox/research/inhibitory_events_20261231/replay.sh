@@ -80,3 +80,5 @@ run decay "$out"
 run adenosine
 run evidence_audit
 run linked "${LINK:?}"
+run portfolio
+run age "${MATURE:?}" "$ISO"
