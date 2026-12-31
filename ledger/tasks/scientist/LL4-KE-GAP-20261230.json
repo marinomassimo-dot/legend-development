@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Retrograde control, class, assay specificity and veto.",
+  "CURRENT_STATE": "Clearance, tonic contrast, chloride and potassium veto.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -780,6 +780,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
         }
       ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "steps": [
+        {
+          "step": "Does conditioning alter release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "Which cells show it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "Can the comparator mimic the readout?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "What would stop this branch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -976,6 +1006,14 @@
     "decision": "Require net timed gain after recruitment.",
     "gap": "Related compound may reduce terminal or upstream drive.",
     "next": "Retrograde control, class, assay specificity and veto.",
+    "release": "Local only"
+  },
+  "WAVE_25_RESULT": {
+    "utc": "2026-12-31T05:09:48+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md",
+    "decision": "Recipient feedback remains plausible. No CB1 blockade promotion.",
+    "gap": "Cell class and GABA receptor effects.",
+    "next": "Clearance, tonic contrast, chloride and potassium veto.",
     "release": "Local only"
   }
 }
