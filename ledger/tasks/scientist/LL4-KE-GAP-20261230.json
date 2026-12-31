@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Endogenous drive, target identity, CB1 dependence and transfer.",
+  "CURRENT_STATE": "Input and output identity, shared targets, order and control overlap.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1115,6 +1115,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
         }
       ]
+    },
+    "OBJ_36": {
+      "order": 36,
+      "steps": [
+        {
+          "step": "Does endogenous glutamate recruit this response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Which terminals are affected?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Does CB1 dependence generalize?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Does this change the comparison for WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1399,6 +1429,14 @@
     "decision": "A change in timing ratio need not imply absolute excess late GABA.",
     "gap": "No next-response outcome in the contrasts.",
     "next": "Endogenous drive, target identity, CB1 dependence and transfer.",
+    "release": "Local only"
+  },
+  "WAVE_36_RESULT": {
+    "utc": "2026-12-31T07:23:13+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md",
+    "decision": "Recent excitatory activity may change inhibition even when recruitment succeeds.",
+    "gap": "No resolved terminal-specific mechanism or WWOX confirmation.",
+    "next": "Input and output identity, shared targets, order and control overlap.",
     "release": "Local only"
   }
 }
