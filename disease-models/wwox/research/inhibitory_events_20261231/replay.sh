@@ -41,3 +41,22 @@ run transfer_bound "$out"
 run subfield "${HIP:?}" "$NUC" "$out"
 run regions "$HIP" "$NUC" "$out"
 run transfer_a1 "${BULK:?}" "${P47:?}" "$out"
+cd "$out"
+run choices "${OLD:?}"
+run amount
+run ordinals "$BULK"
+run mixture_bound
+run mixture_fit
+run variance 1024
+run partners "$BULK" "$P47" "${ISO:?}" "$out"
+run shortgb "$BULK" "${ASSETS:?}/rat.embl"
+run long_forms "$ASSETS/long"
+run termination "$ASSETS/long" "$ASSETS/m17.json" "$BULK"
+run long_units "${JOG:?}"
+run redistribute "$BULK"
+run rel116 "$BULK" "$ASSETS"
+run extension "$BULK" "$ASSETS"
+run longer "$BULK"
+run locations "$HIP" "$NUC" "$out"
+run inhib "$NUC" "$out"
+run isochronous

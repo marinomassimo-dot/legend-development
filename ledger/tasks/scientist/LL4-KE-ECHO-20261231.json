@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Verify direct GIRK selectivity and the asymmetry of receptor convergence.",
+  "CURRENT_STATE": "Audit coding joins in the human runs.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1690,6 +1690,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
         }
       ]
+    },
+    "OBJ_55": {
+      "order": 55,
+      "steps": [
+        {
+          "step": "Which subunits can be read?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Are two agonist responses interchangeable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Can loss of offset occur with normal direct current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Does activation preserve subsequent work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2129,6 +2159,14 @@
     "decision": "No strict comparison varies target stimulation at fixed route and interval.",
     "gap": "The sole other-command contrast carries drift.",
     "next": "Verify direct GIRK selectivity and the asymmetry of receptor convergence.",
+    "release": "Local only"
+  },
+  "WAVE_55_RESULT": {
+    "utc": "2026-12-31T13:25:09+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md",
+    "decision": "Keep a subunit-dependent tool with an explicit functional veto.",
+    "gap": "No work-matched rescue or native WWOX kinetics.",
+    "next": "Audit coding joins in the human runs.",
     "release": "Local only"
   }
 }
