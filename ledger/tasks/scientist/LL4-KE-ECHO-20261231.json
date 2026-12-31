@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test recovery and use across a second set of preparations.",
+  "CURRENT_STATE": "Is a side-lobe resistant criterion more informative?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -498,6 +498,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "steps": [
+        {
+          "step": "Define a shape check that retains local baseline curvature.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Validate at known early responses.",
+          "status": "TODO"
+        },
+        {
+          "step": "Challenge with positive, reversed and overlapping additions.",
+          "status": "TODO"
+        },
+        {
+          "step": "Define a test outside the 20 preparations.",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
