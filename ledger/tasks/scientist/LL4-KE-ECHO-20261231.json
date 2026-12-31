@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Determine which alternative paths survive assay-level constraints and annotate evidence dependencies",
+  "CURRENT_STATE": "Read the linked exon contrasts under the frozen rules",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2355,6 +2355,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
         }
       ]
+    },
+    "OBJ_77": {
+      "order": 77,
+      "steps": [
+        {
+          "step": "Which observations are directly WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "Which paths repeat a public sample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "What rival could explain the organoid-specific pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "Can the lesion and a failed prediction be recovered from Atlas?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2970,6 +3000,14 @@
     "decision": "Separate receptor turnover from a shared postsynaptic signaling limitation",
     "gap": "No functional B2 gain established in WWOX",
     "next": "Determine which alternative paths survive assay-level constraints and annotate evidence dependencies",
+    "release": "Local only"
+  },
+  "WAVE_77_RESULT": {
+    "utc": "2026-12-31T14:14:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md",
+    "decision": "Map primary provenance and reveal repeated evidence before counting routes",
+    "gap": "Different source identifiers can still share samples",
+    "next": "Read the linked exon contrasts under the frozen rules",
     "release": "Local only"
   }
 }

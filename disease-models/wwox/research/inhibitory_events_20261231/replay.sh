@@ -78,3 +78,4 @@ run relaytime "$out"
 run train "$out"
 run decay "$out"
 run adenosine
+run evidence_audit
