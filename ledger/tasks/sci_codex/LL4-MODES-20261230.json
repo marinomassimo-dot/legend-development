@@ -13,8 +13,8 @@
   "base": "a796188370056e4889c885ddde4217c3a13164da",
   "source": "Operator-selected continuation from vesicle_modes precursor VT51, VT53, VT55. Local VM numbering.",
   "scope": "Only this hybrid run. Public preclinical data, temporary readers per Loop 4, no other activation, external publication or clinical advice.",
-  "CURRENT_STATE": "ACTIVE",
-  "MANDATE_STATE": "OPEN",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
   "SESSION_PROFILE": "STANDARD",
   "TASK_ACK": "2026-12-30T22:52:36Z",
   "TASK_CLAIM": "SCI_CODEX Lavoisier, task/sci-ll4-modes",
@@ -4266,11 +4266,12 @@
           "evidence": "vesicle_modes/VM118.md Preserve paired durations, state history, effective GABA and first and late glutamate responses."
         }
       ]
-    }
+    },
+    "MANDATE_STATE": "COMPLETE"
   },
   "CHECKPOINT": {
     "last_verified_result": "Verified decision and replay. No qualification change.",
-    "first_incomplete_work": "Final delivery audit within original authorization. No additional study scheduled."
+    "first_incomplete_work": "None in this run. Future directions inactive."
   },
   "handoffs": {
     "VM1-F": {
@@ -5327,5 +5328,7 @@
   "review_scope": "Explore First 3.5 Experimental applied after free judgment in open discovery. Galeno 2.0 for feasibility. Nine temporary contributions recorded. Exposure and topic familiarity are distinct. No certified blind adjudication. Fixed checks separate.",
   "publication": "Local research branch and integration only. No external publication, push, ongoing activation, qualification or ranking change.",
   "source_checks": "76 targeted local reading receipts covering 57 distinct PMIDs, plus two separate records for non-journal sources. One rejected identifier retained only for traceability outside the active set. No full-read claim.",
-  "next_action": "Resolve conditional mode at re-entry and active persistence in both classes alongside first and repeated excitatory responses. No follow-up scheduled."
+  "next_action": "Resolve conditional mode at re-entry and active persistence in both classes alongside first and repeated excitatory responses. No follow-up scheduled.",
+  "closed_utc": "2026-12-31T07:52:41+00:00",
+  "review": "Completed VM1 through VM118. Matched transmitter and temporal checks preserve a research-only EN6 comparison, with no compound qualification or ranking change. See VM118 and the session evaluation."
 }
