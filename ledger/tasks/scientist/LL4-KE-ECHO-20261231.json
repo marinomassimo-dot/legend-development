@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Optical GABA and postsynaptic responses may decouple.",
+  "CURRENT_STATE": "Bound normalization artifacts and distinguish response gain from driving force.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -42,6 +42,11 @@
       "utc": "2026-12-31T11:06:43+00:00",
       "status": "received",
       "detail": "Independent reader echo6gal proposed a noradrenergic control. Verified second pulse, mixed recruitment, weak stimulation, exposure, held secondary statistic in adrenergic.md. Bat paper numeric not independently replicated."
+    },
+    "E13-G": {
+      "utc": "2026-12-31T11:44:33+00:00",
+      "status": "dispatched",
+      "detail": "echo13gal, high requested with empty context, host default model. Public preclinical evidence on extracellular persistence after bursts. No shared conclusions."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -405,6 +410,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
         }
       ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "How does the optical signal compare to current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "How much is sensor kinetics?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "Can nonsynaptic effects change an independent route?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "What would invalidate extrapolation to Wwox?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -508,6 +543,14 @@
     "decision": "20 primary preparations give a crossed late signal with only one fifth contributed by AX. Sign opposite control similar.",
     "gap": "The probe intercept, controls and alignment leave release identity unresolved.",
     "next": "Optical GABA and postsynaptic responses may decouple.",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-31T11:44:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md",
+    "decision": "Heterosynaptic conditioning ratio 0.87 vs 0.73 under uptake block, no directional resolution of optical probe change.",
+    "gap": "Different cell and slice samples and unknown absolute reference.",
+    "next": "Bound normalization artifacts and distinguish response gain from driving force.",
     "release": "Local only"
   }
 }
