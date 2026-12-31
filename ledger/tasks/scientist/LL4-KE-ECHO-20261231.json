@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Estimate conditional late event sensitivity beyond the original preparations.",
+  "CURRENT_STATE": "Challenge pharmacological normalization with the fresh E13-G contribution.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -566,23 +566,28 @@
       "steps": [
         {
           "step": "What survives added pulses at fixed times?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
         },
         {
           "step": "What changes with shape?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
         },
         {
           "step": "Is the late result stable at fixed detector?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
         },
         {
           "step": "How much apparent specificity is available to controls?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
         }
       ]
     }
@@ -728,6 +733,14 @@
     "decision": "In 36 other recordings the early effect recurs, with no consistent late excess at either window.",
     "gap": "A command is not an arrival. Detector resolution varies with amplitude.",
     "next": "Stress-test power and explore alternatives for conditional benefit.",
+    "release": "Local only"
+  },
+  "WAVE_18_RESULT": {
+    "utc": "2026-12-31T11:53:01+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md",
+    "decision": "The planted contrast works at sufficient amplitude. An active comparator can hide an effect.",
+    "gap": "A standardized sample of real backgrounds does not identify native events.",
+    "next": "Challenge pharmacological normalization with the fresh E13-G contribution.",
     "release": "Local only"
   }
 }
