@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-sv-drug",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "VR16.md",
+  "source_blob": "032867b0125e77d6a696b3fc988d4ada4c6219b0",
+  "line": 6,
+  "topics": [
+    "SV2A",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reuse-sv2a",
+    "finding:vesicle-reuse-sv-transfer",
+    "finding:vesicle-reuse-decision"
+  ],
+  "context": "Rat hippocampal slice studies of SV2A ligands.",
+  "endpoint": "What supports caution about late inhibition?",
+  "finding": "Levetiracetam can reduce late inhibitory responses. Do not infer preserved I from altered E trains.",
+  "limits": "Abstracts only. Different endpoints, no WWOX drug comparison.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-22292611",
+    "pmid-26515103"
+  ],
+  "show_limits": true
+}

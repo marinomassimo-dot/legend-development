@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-restart",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR10.md",
+  "source_blob": "37105c829289cd564704e3d117643df59d021121",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-guard",
+    "finding:vesicle-reuse-criteria",
+    "finding:vesicle-reuse-history",
+    "finding:vesicle-reuse-decision"
+  ],
+  "context": "Constant probabilities, no added lag.",
+  "endpoint": "What separation would the original conditions require?",
+  "finding": "Of 32 modeled comparisons, 27 admit some pair but none one common probability. Smallest gap 49 points.",
+  "limits": "Assumes a full state reset. Solver criteria have no physiological calibration.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

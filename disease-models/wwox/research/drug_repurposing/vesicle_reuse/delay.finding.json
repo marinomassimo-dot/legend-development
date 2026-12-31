@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-delay",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR5.md",
+  "source_blob": "2b6f65bf3e3e24f38e2c15d3f031c7452e7917a6",
+  "line": 7,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-baseline",
+    "finding:vesicle-reuse-guard",
+    "finding:vesicle-reuse-coat-control"
+  ],
+  "context": "Loading postponed past modeled availability.",
+  "endpoint": "Do strict exclusions establish increased excitation?",
+  "finding": "After 5 or 15 extra seconds at low background all ten cases fail strict numerical guards without positive E train point estimates.",
+  "limits": "Late availability and fusion are imposed. A numerical allowance is not a physiological margin.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-reverse",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR34.md",
+  "source_blob": "fab631437dbc1f40c7fc9bad0fdd6c06eb7d7ccb",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-matched",
+    "finding:vesicle-reuse-preserved-time",
+    "finding:vesicle-reuse-decision"
+  ],
+  "context": "Post hoc policy transfer at a fixed 40% OFF cut.",
+  "endpoint": "Does selecting for intact ON predetermine the response?",
+  "finding": "At 64 vs 18 a rule optimized at 70% works for intact ON too. At 48 vs 18 optimized rules can fail in each other’s condition.",
+  "limits": "Six shared streams per pair. Neither actual policy nor switching time measured in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

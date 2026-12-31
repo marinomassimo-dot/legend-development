@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
+<title id="title">Does active lifetime matter when the pause is 40% shorter?</title>
+<desc id="desc">The dots are the mean of six simulated worst-window gains. Horizontal marks span the individual numerical streams. Half weight is a hypothetical timing test. No measured treatment effect.</desc>
+<rect width="1000" height="510" fill="#fafafa"/>
+<g fill="#183147" font-family="Arial, sans-serif">
+<text x="32" y="40" text-anchor="start" font-size="25" fill="#183147" font-weight="700">Does active lifetime matter when the pause is 40% shorter?</text>
+<text x="32" y="70" text-anchor="start" font-size="16" fill="#183147" font-weight="400">Modeled cargo change in percentage points at half timing weight. Same histories and fixed rules within rows.</text>
+<text x="32" y="116" text-anchor="start" font-size="15" fill="#183147" font-weight="700">Slots I / E</text>
+<text x="146" y="116" text-anchor="start" font-size="15" fill="#183147" font-weight="700">ON time</text>
+<text x="245" y="116" text-anchor="start" font-size="17" fill="#006c62" font-weight="700">Minimum I gain</text>
+<line x1="245.0" x2="245.0" y1="136" y2="390" stroke="#d8dfe3" stroke-width="1"/>
+<line x1="347.07" x2="347.07" y1="136" y2="390" stroke="#698394" stroke-width="2"/>
+<text x="347.07" y="411" text-anchor="middle" font-size="14" fill="#183147" font-weight="700">≥ 2.00</text>
+<text x="32" y="162" text-anchor="start" font-size="16" fill="#183147" font-weight="700">48 / 18</text>
+<text x="146" y="162" text-anchor="start" font-size="15" fill="#183147" font-weight="400">Intact</text>
+<line x1="245.0" x2="505.0" y1="158" y2="158" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="453.21" x2="456.46" y1="158" y2="158" stroke="#006c62" stroke-width="4"/>
+<circle cx="455.05" cy="158" r="5" fill="#006c62"/>
+<text x="570" y="163" text-anchor="end" font-size="15" fill="#006c62" font-weight="700">+4.116</text>
+<text x="146" y="204" text-anchor="start" font-size="15" fill="#183147" font-weight="400">70%</text>
+<line x1="245.0" x2="505.0" y1="200" y2="200" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="354.86" x2="358.83" y1="200" y2="200" stroke="#006c62" stroke-width="4"/>
+<circle cx="357.01" cy="200" r="5" fill="#006c62"/>
+<text x="570" y="205" text-anchor="end" font-size="15" fill="#006c62" font-weight="700">+2.195</text>
+<text x="146" y="246" text-anchor="start" font-size="15" fill="#183147" font-weight="400">60%</text>
+<line x1="245.0" x2="505.0" y1="242" y2="242" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="305.14" x2="308.94" y1="242" y2="242" stroke="#006c62" stroke-width="4"/>
+<circle cx="307.26" cy="242" r="5" fill="#006c62"/>
+<text x="570" y="247" text-anchor="end" font-size="15" fill="#006c62" font-weight="700">+1.220</text>
+<text x="32" y="290" text-anchor="start" font-size="16" fill="#183147" font-weight="700">64 / 18</text>
+<text x="146" y="290" text-anchor="start" font-size="15" fill="#183147" font-weight="400">Intact</text>
+<line x1="245.0" x2="505.0" y1="286" y2="286" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="495.69" x2="499.9" y1="286" y2="286" stroke="#006c62" stroke-width="4"/>
+<circle cx="497.89" cy="286" r="5" fill="#006c62"/>
+<text x="570" y="291" text-anchor="end" font-size="15" fill="#006c62" font-weight="700">+4.955</text>
+<text x="146" y="332" text-anchor="start" font-size="15" fill="#183147" font-weight="400">70%</text>
+<line x1="245.0" x2="505.0" y1="328" y2="328" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="358.93" x2="363.42" y1="328" y2="328" stroke="#006c62" stroke-width="4"/>
+<circle cx="361.57" cy="328" r="5" fill="#006c62"/>
+<text x="570" y="333" text-anchor="end" font-size="15" fill="#006c62" font-weight="700">+2.284</text>
+<text x="146" y="374" text-anchor="start" font-size="15" fill="#183147" font-weight="400">60%</text>
+<line x1="245.0" x2="505.0" y1="370" y2="370" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="290.81" x2="296.05" y1="370" y2="370" stroke="#006c62" stroke-width="4"/>
+<circle cx="293.67" cy="370" r="5" fill="#006c62"/>
+<text x="570" y="375" text-anchor="end" font-size="15" fill="#006c62" font-weight="700">+0.954</text>
+<text x="632" y="116" text-anchor="start" font-size="17" fill="#8e4230" font-weight="700">Maximum E gain</text>
+<line x1="665.51" x2="665.51" y1="136" y2="390" stroke="#d8dfe3" stroke-width="1"/>
+<line x1="833.28" x2="833.28" y1="136" y2="390" stroke="#698394" stroke-width="2"/>
+<text x="833.28" y="411" text-anchor="middle" font-size="14" fill="#183147" font-weight="700">≤ 0.50</text>
+<line x1="632.0" x2="892.0" y1="158" y2="158" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="769.37" x2="770.53" y1="158" y2="158" stroke="#8e4230" stroke-width="4"/>
+<circle cx="769.82" cy="158" r="5" fill="#8e4230"/>
+<text x="957" y="163" text-anchor="end" font-size="15" fill="#8e4230" font-weight="700">+0.311</text>
+<line x1="632.0" x2="892.0" y1="200" y2="200" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="679.04" x2="680.64" y1="200" y2="200" stroke="#8e4230" stroke-width="4"/>
+<circle cx="679.96" cy="200" r="5" fill="#8e4230"/>
+<text x="957" y="205" text-anchor="end" font-size="15" fill="#8e4230" font-weight="700">+0.043</text>
+<line x1="632.0" x2="892.0" y1="242" y2="242" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="665.59" x2="665.62" y1="242" y2="242" stroke="#8e4230" stroke-width="4"/>
+<circle cx="665.6" cy="242" r="5" fill="#8e4230"/>
+<text x="957" y="247" text-anchor="end" font-size="15" fill="#8e4230" font-weight="700">+0.000</text>
+<line x1="632.0" x2="892.0" y1="286" y2="286" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="698.19" x2="698.95" y1="286" y2="286" stroke="#8e4230" stroke-width="4"/>
+<circle cx="698.66" cy="286" r="5" fill="#8e4230"/>
+<text x="957" y="291" text-anchor="end" font-size="15" fill="#8e4230" font-weight="700">+0.099</text>
+<line x1="632.0" x2="892.0" y1="328" y2="328" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="665.55" x2="665.57" y1="328" y2="328" stroke="#8e4230" stroke-width="4"/>
+<circle cx="665.56" cy="328" r="5" fill="#8e4230"/>
+<text x="957" y="333" text-anchor="end" font-size="15" fill="#8e4230" font-weight="700">+0.000</text>
+<line x1="632.0" x2="892.0" y1="370" y2="370" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="665.55" x2="665.57" y1="370" y2="370" stroke="#8e4230" stroke-width="4"/>
+<circle cx="665.56" cy="370" r="5" fill="#8e4230"/>
+<text x="957" y="375" text-anchor="end" font-size="15" fill="#8e4230" font-weight="700">+0.000</text>
+<line x1="32" x2="967" y1="266" y2="266" stroke="#d8dfe3" stroke-width="1"/>
+<text x="32" y="451" text-anchor="start" font-size="15" fill="#183147" font-weight="400">Dots show means of six simulation streams. Short bars show their range. Vertical lines mark illustrative cutoffs.</text>
+<text x="32" y="478" text-anchor="start" font-size="15" fill="#183147" font-weight="400">I = inhibitory. E = excitatory. Active time and reserve are model inputs. No WWOX drug effect was measured.</text>
+</g></svg>

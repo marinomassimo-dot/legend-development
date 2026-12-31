@@ -1,0 +1,3 @@
+# Is OFF alone better?
+
+A compound that preserves active bursts could be more effective than a shared acceleration that cuts both ON and OFF. Conversely a loss of ON time could be exactly what restrained E in the previously selected exceptions. Change OFF duration alone by factors 0.8 and 0.6. Test separately as well as jointly. Compare the same 10 s gap, five capacities, uniform sampling, ordinary first-moment output and matched seeds. Include immediate and 15 s coupled delay. Require equal activity and retain original thresholds. Test split policies before interpreting absence of a common policy. Look for an unavoidable change on E under an optimistic search. No real drug is assigned these changes.

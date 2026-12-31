@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-split-delay",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR24.md",
+  "source_blob": "f8294a32cfe4435093ea519a75b8fcf32997b1b5",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-mixture",
+    "finding:vesicle-reuse-blockade",
+    "finding:vesicle-reuse-simultaneous",
+    "finding:vesicle-reuse-spread"
+  ],
+  "context": "Independent clocks for availability and loading in synchronous scenarios.",
+  "endpoint": "Is the delay to loading required?",
+  "finding": "Two full-window solutions remain with prompt loading and a 15 s extra exclusion. Neither survives immediate availability with delayed loading.",
+  "limits": "Fusion before loading is an assumption. No measured WWOX waiting time.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

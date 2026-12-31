@@ -1,0 +1,3 @@
+# Same expected waiting time, variable exclusion
+
+Challenge the fixed 15 s exclusion in VR24. Use one draw per slot per use, equal probability of an extra 5 or 25 s. This is a bounded two-point stress test with the same expectation at reset, not the distribution of successful observations. Either begin loading immediately after the 1 s retrieval or begin at the end of the extra exclusion. Retain the uniform choice among available slots, the original synchronous timing settings, seeds, working floors and early weights. Do not equate elapsed time since last use with time spent loading. Check actual fulfilled commands, since an unavailable slot could remove a request. Interpret outcomes separately from chemical action.

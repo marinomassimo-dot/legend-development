@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-local",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VR17.md",
+  "source_blob": "dcd28c559018fda09db1dc6800525eb1da890d42",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "SV2A",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:vesicle-reuse-sv2a",
+    "finding:vesicle-reuse-sv-transfer"
+  ],
+  "context": "Same mouse mosaic and guide assignments.",
+  "endpoint": "Which subgroup contributes?",
+  "finding": "CA1/ProS label has Sv2a ratio 0.47 on matched mass 14. Removing it moves the regional ratio from 0.85 to 0.94.",
+  "limits": "Selected after observing the aggregate. Six litters, substantial imbalance.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

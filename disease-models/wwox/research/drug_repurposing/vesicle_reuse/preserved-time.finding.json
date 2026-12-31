@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-preserved-time",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR31.md",
+  "source_blob": "47e42d94ba353c08d0408ab24ea3fb528621932b",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-preserve",
+    "finding:vesicle-reuse-matched",
+    "finding:vesicle-reuse-window"
+  ],
+  "context": "Unchanged active duration, 15 s coupled delay, intermediate timing penalty.",
+  "endpoint": "Does the early timing challenge always remove the selective example?",
+  "finding": "One of 25 passes with a common policy under both pure OFF changes, at 64 I vs 18 E.",
+  "limits": "Conditional contrast with an unmeasured reserve gap. No compound assigned.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

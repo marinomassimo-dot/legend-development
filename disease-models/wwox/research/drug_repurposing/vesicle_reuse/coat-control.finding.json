@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-reuse-coat-control",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VR4.md",
+  "source_blob": "07bc2a69f5d661e8faca5f9cbafb0e2707b47181",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "AP2",
+    "PV"
+  ],
+  "related": [
+    "finding:vesicle-reuse-adaptor",
+    "finding:vesicle-reuse-sv2a",
+    "finding:vesicle-reuse-delay",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Mouse cortical PV assignments in the public mosaic.",
+  "endpoint": "Does Wwox targeting deplete the AP2 transcript set?",
+  "finding": "Ratios 1.024 and 1.019 at overlap mass 95 despite reduced Wwox RNA. Direct Ap2m1 guides lower their own target.",
+  "limits": "Separate comparisons share controls. No protein or trafficking measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}
