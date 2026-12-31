@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test transcript structures with independent normal long reads.",
+  "CURRENT_STATE": "Test terminal priming and isoform allocation warnings.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1320,6 +1320,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
         }
       ]
+    },
+    "OBJ_43": {
+      "order": 43,
+      "steps": [
+        {
+          "step": "Is the extended short end actually reached?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "Is the fully spliced A path distinguishable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "What changes by insisting on both termini?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "Does relative recovery agree with short-read estimates?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1663,6 +1693,14 @@
     "decision": "J-like/A changes do not imply greater absolute competitor. Hypothesize impaired GABA regulation of incoming glutamate.",
     "gap": "Functional endogenous J remains unmeasured.",
     "next": "Test transcript structures with independent normal long reads.",
+    "release": "Local only"
+  },
+  "WAVE_43_RESULT": {
+    "utc": "2026-12-31T13:05:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md",
+    "decision": "The short RNA structure exists in normal hippocampal alignments. Long products are severely under-recovered.",
+    "gap": "Internal priming and projection onto short annotations.",
+    "next": "Test terminal priming and isoform allocation warnings.",
     "release": "Local only"
   }
 }
