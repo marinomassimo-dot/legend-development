@@ -655,3 +655,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 388 · Fewer contacts or less inhibition per surviving contact?](contact388.md) · C3ar1 merits a regional question. Neither excess inhibitory contact removal nor the direction of a complement intervention is established.
 
 [Cycle 389 · A receptor increase also seen after seizures](select389.md) · Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ.
+
+[Cycle 390 · A direct return onto another inhibitory cell](recipient390.md) · PV cells receive inhibition too. Assess output onto principal and inhibitory targets separately before assigning functional benefit.
+
+[Cycle 391 · Kv2 contacts and vesicles available for use](contact391.md) · Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection.

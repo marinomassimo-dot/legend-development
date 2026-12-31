@@ -10,6 +10,18 @@ From cycle 55 onwards, the shared time in delivery method field `updated_at` rec
 
 Three tier gains and five tier declines follow changes in scientific priority. Each ID retains its own exposure constraint. The revised explanation separates oral ALA availability from unverified common exposure with ALCAR. Neither top-tier pairing has verified joint brain availability.
 
+### Cycle 391 · 2026-12-31 14:27:12 UTC
+
+[Paired delivery review](2026-12-31.30.json) · [Evidence and decision](../../protection_activation_recovery/contact391.md)
+
+No delivery promotion. Channel localization RNA and acute ischemia do not show terminal exposure in WOREE.
+
+### Cycle 390 · 2026-12-31 14:18:31 UTC
+
+[Paired delivery review](2026-12-31.29.json) · [Evidence and decision](../../protection_activation_recovery/recipient390.md)
+
+No transferability upgrade. A change in one recipient cannot settle joint drug exposure.
+
 ### Cycle 389 · 2026-12-31 14:09:06 UTC
 
 [Paired delivery review](2026-12-31.28.json) · [Evidence and decision](../../protection_activation_recovery/select389.md)

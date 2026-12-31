@@ -1,0 +1,28 @@
+{
+  "id": "par-conduct391",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "contact391.md",
+  "line": 9,
+  "topics": [
+    "KCNB1",
+    "VAPA"
+  ],
+  "related": [
+    "finding:par-reserve391"
+  ],
+  "context": "WWOX · cycle 391 · public research",
+  "endpoint": "Conduction",
+  "finding": "Kv2.1 depletion reduces evoked exocytosis. Acute block is an imperfect comparison.",
+  "limits": "Human presynaptic localization does not establish a PV contact phenotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.30",
+  "evidence_sets": [
+    "pmid-35862456",
+    "pmid-39880095"
+  ],
+  "show_limits": true,
+  "source_blob": "75fbd0023c8d82f32f4ce33a98f1e1cea07b6bb0",
+  "portfolio": "RP-082",
+  "pmid": "35862456"
+}

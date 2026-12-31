@@ -8702,3 +8702,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Different ages, regions and models. A cell label or precursor transcript does not identify a released peptide.
 - [Cycle 389 · A receptor increase also seen after seizures](protection_activation_recovery/select389.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-484 — Can stronger recruitment also strengthen a restraint on PV cells?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 390 · RP-082.
+- **Causal statement:** Greater recurrent inhibition might change the timing or number of subsequent PV spikes even if inhibitory output initially increases.
+- **Falsifying experiment / counter:** Preserved PV timing and renewed recruitment with isolated principal-cell failure favor a downstream limitation.
+- **Transfer limit to WWOX:** Mouse structural and miniature measures in separate preparations. Neither measured WWOX treatment.
+- [Cycle 390 · A direct return onto another inhibitory cell](protection_activation_recovery/recipient390.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-485 — Could a Kv2 contact determine how much of a vesicle pool can actually participate?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 391 · RP-082.
+- **Causal statement:** A change in membrane contact organization could impair access to reserve vesicles even when recruitment and potassium conduction look adequate.
+- **Falsifying experiment / counter:** Normal mobilization and timely inhibitory followers with verified contact disruption would weaken the bridge.
+- **Transfer limit to WWOX:** The reporter measures predominantly glutamatergic output. No WWOX terminal result or probe combination established.
+- [Cycle 391 · Kv2 contacts and vesicles available for use](protection_activation_recovery/contact391.md) · RP-082
+- **Not medical advice.**

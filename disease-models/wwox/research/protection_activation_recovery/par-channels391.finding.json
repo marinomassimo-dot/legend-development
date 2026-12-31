@@ -1,0 +1,30 @@
+{
+  "id": "par-channels391",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "contact391.md",
+  "line": 11,
+  "topics": [
+    "KCNB1",
+    "KCNB2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-conduct391"
+  ],
+  "context": "WWOX · cycle 391 · public research",
+  "endpoint": "Deletion",
+  "finding": "Both channel ratios stay below one in Syn deletion hippocampus and cortex using either coding TPM or deposited normalized counts.",
+  "limits": "VAP and other deletion results depend on scale or model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.30",
+  "evidence_sets": [
+    "pmid-33914858",
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "75fbd0023c8d82f32f4ce33a98f1e1cea07b6bb0",
+  "portfolio": "RP-082",
+  "pmid": "33914858"
+}

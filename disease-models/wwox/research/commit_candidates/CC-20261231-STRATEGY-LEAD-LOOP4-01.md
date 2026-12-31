@@ -37,3 +37,11 @@ C3ar1 merits a regional question. Neither excess inhibitory contact removal nor 
 ### [Cycle 389 · A receptor increase also seen after seizures](../protection_activation_recovery/select389.md)
 
 Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ. Different ages, regions and models. A cell label or precursor transcript does not identify a released peptide.
+
+### [Cycle 390 · A direct return onto another inhibitory cell](../protection_activation_recovery/recipient390.md)
+
+PV cells receive inhibition too. Assess output onto principal and inhibitory targets separately before assigning functional benefit. Mouse structural and miniature measures in separate preparations. Neither measured WWOX treatment.
+
+### [Cycle 391 · Kv2 contacts and vesicles available for use](../protection_activation_recovery/contact391.md)
+
+Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection. The reporter measures predominantly glutamatergic output. No WWOX terminal result or probe combination established.

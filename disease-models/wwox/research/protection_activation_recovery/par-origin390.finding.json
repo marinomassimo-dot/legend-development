@@ -1,0 +1,28 @@
+{
+  "id": "par-origin390",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recipient390.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "VGF",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-trap390"
+  ],
+  "context": "WWOX · cycle 390 · public research",
+  "endpoint": "Source ambiguity",
+  "finding": "In a P17 control pool most detected Vgf UMIs were in the excitatory gate.",
+  "limits": "Does not identify the source in P47T.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.29",
+  "evidence_sets": [
+    "gse158684",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "4d67f7733ab9340bb1284c32884b5508c03dc3f4",
+  "portfolio": "RP-082"
+}

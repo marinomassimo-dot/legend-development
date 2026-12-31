@@ -1,0 +1,27 @@
+{
+  "id": "par-branch391",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact391.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-driver390",
+    "finding:par-followers387"
+  ],
+  "context": "WWOX · cycle 391 · public research",
+  "endpoint": "Same driver",
+  "finding": "An additional 0.239 mV of recovery on PV recipients falls to 0.024 mV on followers.",
+  "limits": "Six slices and unequal pre-rest readouts. No target firing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.30",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "75fbd0023c8d82f32f4ce33a98f1e1cea07b6bb0",
+  "portfolio": "RP-082"
+}
