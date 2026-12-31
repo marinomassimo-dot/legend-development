@@ -94,6 +94,14 @@ def check():
     for k in ['48','64']:
         assert len({x['seed']for x in active('matched',i=k)})==6
     print('Frozen matched histories OK')
+    a=read('reverse')
+    assert len(a)==2*6*4*3
+    for i,x in [(48,0),(64,30)]:
+        assert sum(int(t['passOnOther'])for t in active('reverse',i=i,fitOn=0.7,target=1))==x
+        assert max(float(t['margin'])for t in active('reverse',i=i,fitOn=0.6))<0
+    assert len(list(home.glob('*.tsv')))==77
+    assert len(list(home.glob('VR*.md')))==34
+    print('Reverse fits and export coverage OK')
 def graph():
     rows=[json.loads(p.read_text())for p in home.glob('*.finding.json')]
     assert len(rows)==len(set(t['id']for t in rows))==40
