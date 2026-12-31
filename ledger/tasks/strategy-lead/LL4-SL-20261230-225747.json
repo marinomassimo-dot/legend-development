@@ -539,18 +539,117 @@
       "steps": [
         {
           "step": "Does developmental specification of pericytes change the Kcnj8, Abcc9 and Atp13a5 relationship near the age of the Wwox comparison?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
         },
         {
           "step": "Which cell types contribute to the shift in Cspg4 and the inferred vascular denominator?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
         },
         {
           "step": "Does direct NAC action on voltage or transmitter input make a sulfide intermediate unnecessary, and what would distinguish these mechanisms?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
         },
         {
           "step": "Which public data allow first output, late function and recovery to be compared without selecting only responsive cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.10.json"
+        }
+      ],
+      "finished": "2026-12-31T06:58:46Z"
+    },
+    "OBJ_373": {
+      "order": 373,
+      "started": "2026-12-31T06:58:46Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/sources372.md",
+      "steps": [
+        {
+          "step": "Does stronger drive recruit formerly silent Pvalb cells and preserve firing at the end of the command in the same cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "At equal initial spike count, do differences across Pvalb, Sst and excitatory IT cells persist, or does the available overlap change the conclusion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "Is a fall in late activity at high load attributable to the detector, the order of steps or loss of electrical output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "Which published manipulation changes useful late inhibition while sparing recruitment, and what would rule out a Kv7 partner?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.11.json"
+        }
+      ],
+      "finished": "2026-12-31T07:04:54Z"
+    },
+    "OBJ_374": {
+      "order": 374,
+      "started": "2026-12-31T07:04:55Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/drive373.md",
+      "steps": [
+        {
+          "step": "Across all eligible Pvalb cells rather than selected losses, how often does a stable voltage criterion overcall late failure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Can the same cell be easy to recruit at weak drive yet lose spike quality at high drive, and what happens after accounting for passive electrical properties?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Which residual waveforms predict preserved axonal or synaptic output in independent primary evidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Which readouts would justify Kv3 modulation with a chloride partner versus a redox partner if waveform quality falls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.12.json"
+        }
+      ],
+      "finished": "2026-12-31T07:12:56Z"
+    },
+    "OBJ_375": {
+      "order": 375,
+      "started": "2026-12-31T07:12:56Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/quality374.md",
+      "steps": [
+        {
+          "step": "Does a transcript add a reproducible prediction of strong-drive late function after passive controls, measured under multiple event definitions?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do the redox, sulfur and potassium candidates perform better than unrelated genes matched for detection and abundance?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the measured Kv3 membrane change separable from a stressed reference protein or a change in current gating?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which independent evidence could move AUT00206 plus NAC above either single agent, or keep it behind a chloride partner?",
           "status": "TODO"
         },
         {
@@ -613,11 +712,11 @@
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Does developmental specification of pericytes change the Kcnj8, Abcc9 and Atp13a5 relationship near the age of the Wwox comparison? ",
+  "NEXT_ACTION": "Does a transcript add a reproducible prediction of strong-drive late function after passive controls, measured under multiple event definitions? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T06:52:04Z",
-  "LAST_VERIFIED_BASE": "b7fcb73cfb05c0004435a589c4377afd3fc2832a",
+  "UPDATED_UTC": "2026-12-31T07:12:56Z",
+  "LAST_VERIFIED_BASE": "06747538212518697b63adbc407ca0ed17bb41c9",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
@@ -636,7 +735,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/quality374.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -899,6 +998,60 @@
       "par-diameter371",
       "par-distinct371",
       "par-delivery371"
+    ]
+  },
+  "WAVE_372_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/sources372.md#next-four",
+    "review": "2026-12-31.10",
+    "decision": "Reject an age correction based on these cell selections. Compare the same neurons across a change in drive. Keep NADPH plus NAC on hold. Separate retinal response from neuronal availability.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T06:58:46Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "nadph-nac"
+    ],
+    "graph": [
+      "par-age372",
+      "par-mixed372",
+      "par-input372",
+      "par-clock372"
+    ]
+  },
+  "WAVE_373_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/drive373.md#next-four",
+    "review": "2026-12-31.11",
+    "decision": "Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition. No joint exposure change. Keep the two channel comparisons conditional.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:04:54Z",
+    "reviewed_pairs": [
+      "retigabine-bhb",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-gain373",
+      "par-match373",
+      "par-wave373",
+      "par-price373"
+    ]
+  },
+  "WAVE_374_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/quality374.md#next-four",
+    "review": "2026-12-31.12",
+    "decision": "Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism. New pair on hold. Human exposure observations for different components cannot supply a joint neuronal concentration.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:12:56Z",
+    "reviewed_pairs": [
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-peaks374",
+      "par-scale374",
+      "par-arrival374",
+      "par-surface374"
     ]
   }
 }

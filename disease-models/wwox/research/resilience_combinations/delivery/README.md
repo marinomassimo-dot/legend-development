@@ -4,6 +4,24 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 374 · 2026-12-31 07:12:56 UTC
+
+[Paired delivery review](2026-12-31.12.json) · [Evidence and decision](../../protection_activation_recovery/quality374.md)
+
+New pair on hold. Human exposure observations for different components cannot supply a joint neuronal concentration.
+
+### Cycle 373 · 2026-12-31 07:04:54 UTC
+
+[Paired delivery review](2026-12-31.11.json) · [Evidence and decision](../../protection_activation_recovery/drive373.md)
+
+No joint exposure change. Keep the two channel comparisons conditional.
+
+### Cycle 372 · 2026-12-31 06:58:46 UTC
+
+[Paired delivery review](2026-12-31.10.json) · [Evidence and decision](../../protection_activation_recovery/sources372.md)
+
+Keep NADPH plus NAC on hold. Separate retinal response from neuronal availability.
+
 ### Cycle 371 · 2026-12-31 06:52:04 UTC
 
 [Paired delivery review](2026-12-31.09.json) · [Evidence and decision](../../protection_activation_recovery/ambiguity371.md)

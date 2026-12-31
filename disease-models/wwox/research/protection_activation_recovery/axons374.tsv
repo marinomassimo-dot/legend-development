@@ -1,0 +1,2 @@
+n	control_mean	exposed_mean	exposed_median	below1	below95	below75	below50	top_two_share	top_three_share	loo_min	loo_max
+12	1	0.809808	0.98035	7	5	4	2	0.671998	0.837532	0.792518	0.873209

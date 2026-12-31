@@ -1,0 +1,29 @@
+{
+  "id": "par-scale374",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "quality374.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "Recruitment",
+    "Membrane resistance"
+  ],
+  "related": [
+    "finding:par-peaks374",
+    "finding:par-match373"
+  ],
+  "context": "WWOX · cycle 374 · public research",
+  "endpoint": "Electrical gain",
+  "finding": "A late difference of −36.56 points between early responders and quiet cells becomes −3.23 after adjusting for log resistance at fixed drive. Other currents retain a difference.",
+  "limits": "Resistance is an electrical proxy, not a causal instrument or a measurement of voltage during repetitive depolarization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.12",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "1c5588859d72d8a02d238111318c61499632e381",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

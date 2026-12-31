@@ -2262,3 +2262,21 @@ Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assig
 [Cycle 371 · A wider capillary at rest does not establish additional reserve](../protection_activation_recovery/ambiguity371.md) · [Paired review](2026-12-31.09.json)
 
 Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place.
+
+### Cycle 372 · 2026-12-31 06:58:46 UTC
+
+[Cycle 372 · What changes with age, measurement and transmitter input?](../protection_activation_recovery/sources372.md) · [Paired review](2026-12-31.10.json)
+
+Reject an age correction based on these cell selections. Compare the same neurons across a change in drive.
+
+### Cycle 373 · 2026-12-31 07:04:54 UTC
+
+[Cycle 373 · More current can recruit a cell without preserving its response](../protection_activation_recovery/drive373.md) · [Paired review](2026-12-31.11.json)
+
+Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition.
+
+### Cycle 374 · 2026-12-31 07:12:56 UTC
+
+[Cycle 374 · Recruitment, attenuation and the availability of Kv3](../protection_activation_recovery/quality374.md) · [Paired review](2026-12-31.12.json)
+
+Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism.

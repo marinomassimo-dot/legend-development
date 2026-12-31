@@ -1,0 +1,31 @@
+{
+  "id": "par-age372",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sources372.md",
+  "line": 5,
+  "topics": [
+    "KCNJ8",
+    "ABCC9",
+    "Pericytes",
+    "ATP13A5"
+  ],
+  "related": [
+    "finding:par-bound371"
+  ],
+  "context": "WWOX · cycle 372 · public research",
+  "endpoint": "Age check",
+  "finding": "The P18 to P23 shift in the ratio of summed channel counts changes direction with cell selection. The primary signature misses all nine Abcc9 counts in the smaller pericyte annotation.",
+  "limits": "One developmental project. Small strata and overlapping identities preclude age correction of the Wwox RNA comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.10",
+  "evidence_sets": [
+    "pmid-29335606",
+    "gse104323",
+    "gse95315"
+  ],
+  "show_limits": true,
+  "source_blob": "0be90cfc76a647dbed8947b4d66f8e2f2bccd69a",
+  "portfolio": "RP-082",
+  "pmid": "29335606"
+}

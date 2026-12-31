@@ -8476,3 +8476,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Measurements of caliber after exposure and the separate learning task do not test a compound effect on task performance.
 - [Cycle 371 · A wider capillary at rest does not establish additional reserve](protection_activation_recovery/ambiguity371.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-464 — Can a redox intervention restore afferent recruitment without changing neuronal conductance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 372 · RP-082.
+- **Causal statement:** Altered input could preserve an intrinsic response yet change recruitment and network rhythm.
+- **Falsifying experiment / counter:** Compare evoked inputs with matched current responses in the same class. An isolated intrinsic effect challenges the input-only account.
+- **Transfer limit to WWOX:** Restored PV expression, oscillation and behavioral scores in a stress model cannot establish correction in WOREE.
+- [Cycle 372 · What changes with age, measurement and transmitter input?](protection_activation_recovery/sources372.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-465 — Can a synaptic rescue be limited by a fall in the quality of late electrical output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 373 · RP-082.
+- **Causal statement:** A cell may retain small repeated voltage excursions while losing the ability to drive release.
+- **Falsifying experiment / counter:** Matched axonal arrivals and preserved inhibitory effect despite changed somatic waveforms would weaken the explanation.
+- **Transfer limit to WWOX:** Healthy somatic recordings provide neither WWOX effects nor synaptic transmission.
+- [Cycle 373 · More current can recruit a cell without preserving its response](protection_activation_recovery/drive373.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-466 — Could improving channel availability change the value of modulating the channels already present?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 374 · RP-082.
+- **Causal statement:** Restoration of a redox-sensitive surface pool could increase the gain of Kv3 modulation or remove the need for it.
+- **Falsifying experiment / counter:** Check usable current and inhibitory benefit beyond both single agents. A GSH gain without additional current or inhibition fails the pair rationale.
+- **Transfer limit to WWOX:** The reported surface observation is in a cellular stress model using another antioxidant. No WWOX efficacy or direct Baylor identity.
+- [Cycle 374 · Recruitment, attenuation and the availability of Kv3](protection_activation_recovery/quality374.md) · RP-082
+- **Not medical advice.**

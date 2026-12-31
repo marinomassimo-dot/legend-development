@@ -613,3 +613,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 370 · Vascular references and the cost of restoring an input](vessel370.md) · Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assign a common channel deficit.
 
 [Cycle 371 · A wider capillary at rest does not establish additional reserve](ambiguity371.md) · Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place.
+
+[Cycle 372 · What changes with age, measurement and transmitter input?](sources372.md) · Reject an age correction based on these cell selections. Compare the same neurons across a change in drive.
+
+[Cycle 373 · More current can recruit a cell without preserving its response](drive373.md) · Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition.
+
+[Cycle 374 · Recruitment, attenuation and the availability of Kv3](quality374.md) · Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism.

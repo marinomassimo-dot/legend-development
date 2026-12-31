@@ -1,0 +1,5 @@
+# Age near the tissue comparison
+
+Before evaluating the cell counts, expect Cspg4 to be an unreliable global mural denominator. Assess whether the direction of the Kcnj8 to Abcc9 ratio alone can be reproduced by age within CD-1 dentate profiles. Require adequate independent biological replication for any developmental interpretation. Pooled animals, distinct strains and ages cannot substitute for one another. Keep age strata visible even when small. Zero detections give no biological exclusion.
+
+Use the 24,185-cell series referenced by PMID 39261008 and a 5,454-cell series with a deposited pericyte class in the same project. Do not select on either channel or Atp13a5 or Cspg4. The primary signature requires at least two of Pdgfrb, Rgs5, Anpep, Vtn and Mcam, excluding overlapping endothelial, oligodendroglial or neuronal profiles positive for at least two respective markers. Test more inclusive and stricter rules. Check against the provided label where available. Report all four target counts also by original annotation without selection. Any profile resembling a known Wwox shift is a plausibility check only.

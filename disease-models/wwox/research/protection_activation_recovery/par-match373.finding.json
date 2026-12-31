@@ -1,0 +1,28 @@
+{
+  "id": "par-match373",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "drive373.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "SST",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-gain373"
+  ],
+  "context": "WWOX · cycle 373 · public research",
+  "endpoint": "Matched gain",
+  "finding": "Active Pvalb versus IT gain in late counts is positive. Matching both initial counts leaves 11 pairs. The late probability comparison is uncertain.",
+  "limits": "Resampling by mouse addresses clustering but not mediator conditioning or limited overlap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "3d82712f956efa6617f919af40acc8d066ed0cd1",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

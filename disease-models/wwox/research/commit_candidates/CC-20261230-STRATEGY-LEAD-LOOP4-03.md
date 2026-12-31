@@ -61,3 +61,15 @@ Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assig
 ### [Cycle 371 · A wider capillary at rest does not establish additional reserve](../protection_activation_recovery/ambiguity371.md)
 
 Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place. Measurements of caliber after exposure and the separate learning task do not test a compound effect on task performance.
+
+### [Cycle 372 · What changes with age, measurement and transmitter input?](../protection_activation_recovery/sources372.md)
+
+Reject an age correction based on these cell selections. Compare the same neurons across a change in drive. Restored PV expression, oscillation and behavioral scores in a stress model cannot establish correction in WOREE.
+
+### [Cycle 373 · More current can recruit a cell without preserving its response](../protection_activation_recovery/drive373.md)
+
+Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition. Healthy somatic recordings provide neither WWOX effects nor synaptic transmission.
+
+### [Cycle 374 · Recruitment, attenuation and the availability of Kv3](../protection_activation_recovery/quality374.md)
+
+Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism. The reported surface observation is in a cellular stress model using another antioxidant. No WWOX efficacy or direct Baylor identity.
