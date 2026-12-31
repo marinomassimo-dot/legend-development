@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-sv-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VR18.md",
+  "source_blob": "b3297808d43abcaa5577e395a092ea8a91505f30",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "SV2A",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:vesicle-reuse-local",
+    "finding:vesicle-reuse-sv-drug",
+    "finding:vesicle-reuse-sensor"
+  ],
+  "context": "P17 Wfs1-positive projection without Prox1 or Grik4 detection.",
+  "endpoint": "Is a large ratio change robust in juvenile data?",
+  "finding": "Sv2a relative to three vesicle genes ranges from 0.88 to 0.71 across matching schemes.",
+  "limits": "One pool per genotype. Marker-positive cells cannot establish CA1 identity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse158684"
+  ],
+  "show_limits": true
+}

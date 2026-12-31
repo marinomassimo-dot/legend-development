@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reuse-spread",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR30.md",
+  "source_blob": "074cc7541b2885c95234766ca17983cd7d4f3ae0",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-split-delay",
+    "finding:vesicle-reuse-simultaneous"
+  ],
+  "context": "Varying exclusion by vesicle with the same expected wait.",
+  "endpoint": "Does the fixed delay alone produce the full-window result?",
+  "finding": "The same two reserve contrasts pass with a 5 or 25 s extra exclusion, with or without delayed filling.",
+  "limits": "Two-point model only. Same commands. Neither survives the added early requirement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

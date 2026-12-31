@@ -476,6 +476,8 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 ## Linked analysis · when does an inhibitory response return?
 
+[Which vesicles deliver transmitter on reuse?](../drug_repurposing/vesicle_reuse/README.md) · Compare the first excitatory reuse with the late inhibitory response and the next request. Separate total cargo from early delivery.
+
 [Which pumps return to activity?](../drug_repurposing/vesicle_modes/README.md) · Separate the residual wait of a known inactive particle, lifetime after return and extra first-use glutamate output. Both transmitter classes and repeated reuse matter.
 
 [Which vesicles begin pumping in time?](../drug_repurposing/vesicle_thiol/README.md) · Distinguish the assembled fraction, early participation, the gradient among responders, released GABA per fusion and the physiological effect under matched work. ATP alone cannot separate these variables.

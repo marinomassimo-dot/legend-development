@@ -1,0 +1,42 @@
+{
+  "id": "vesicle-reuse-decision",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR19.md",
+  "source_blob": "79929a444947bc7e5171b922fb06efae2a7e0baa",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-first",
+    "finding:vesicle-reuse-restart",
+    "finding:vesicle-reuse-history",
+    "finding:vesicle-reuse-adaptor",
+    "finding:vesicle-reuse-sv2a",
+    "finding:vesicle-reuse-timing",
+    "finding:vesicle-reuse-probe",
+    "finding:vesicle-reuse-portfolio",
+    "finding:vesicle-reuse-receiver",
+    "finding:vesicle-reuse-priority",
+    "finding:vesicle-reuse-preserve",
+    "finding:vesicle-reuse-matched",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Public WWOX RNA and separate vesicle preparations.",
+  "endpoint": "Which chemical comparison can discriminate selective restart?",
+  "finding": "EN6 and schisandrol A remain probes. Require actual OFF shortening, preserved ON and timely output in both terminal types.",
+  "limits": "No measured joint WWOX pump response, free terminal exposure or compound qualification.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968",
+    "pmid-35014951",
+    "pmid-40267188",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

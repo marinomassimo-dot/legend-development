@@ -35,6 +35,8 @@ The chart uses [human RNA](VM56.md) on the left. On the right [a conditional mod
 5. **Cost and translation.** [Inventory](VM103.md) and [common expenditure](VM104.md) can change the sign of a modeled cost ratio. Preserve ATP per actual fusion, GABA liberated per fusion, ATP per amount released and ATP per useful inhibition. [Synthesis during rest](VM112.md) can improve currents and [receptor saturation](VM113.md) can mask larger excitatory cargo. Neither establishes a changed OFF interval.
 6. **Adversarial controls.** [Simultaneous release](VM115.md) can hide an excitatory cargo increase even with continuous response curves. In [one inhibitor series](VM116.md), using OFF alone suggests late improvement in 117 settings, whereas inserting both measured duration distributions predicts loss in all 347. [Acquisition length](VM117.md) changes several small effects.
 
+[Follow-up on all four questions](../vesicle_reuse/README.md) · first actual reuse, elapsed history, subgroup mixing and the early release window.
+
 ## The next four questions
 
 1. Is residual OFF longer at the same time since retrieval, with coat removed, comparable ATP, pump count and work? Include non-returning slots and compare ON duration separately.

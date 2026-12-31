@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-reuse-receiver",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR27.md",
+  "source_blob": "ebdd483fcd3b7e202a9a6eafaea18f0be80d1dde",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "GABA",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:vesicle-reuse-priority",
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-sv2a"
+  ],
+  "context": "Juvenile Wwox mouse neocortex versus separate visual-circuit data.",
+  "endpoint": "Which receiver determines the sign of extra E output?",
+  "finding": "WWOX currents measured on pyramidal cells do not identify drive onto interneurons. A different circuit shows distinct depression by target.",
+  "limits": "No direct WWOX target-by-time test. The excitatory ceiling is a selectivity guard.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-25392512"
+  ],
+  "show_limits": true
+}

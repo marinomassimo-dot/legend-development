@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-portfolio",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR19.md",
+  "source_blob": "79929a444947bc7e5171b922fb06efae2a7e0baa",
+  "line": 6,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-probe"
+  ],
+  "context": "Round 314 and 2026-12-31.19 combination orders.",
+  "endpoint": "Incremental change from the reuse comparison.",
+  "finding": "No new qualifications for either goal. Ninety combination profiles retained, including 50 holds.",
+  "limits": "Incremental audit only, no individual rescoring of unrelated mechanisms.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

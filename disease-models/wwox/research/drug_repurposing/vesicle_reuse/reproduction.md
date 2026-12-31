@@ -51,10 +51,11 @@ do
 done
 python3 moments.py "$CACHE" 65536 compute
 python3 moments.py "$CACHE" 65536 analyse
-for stage in synchrony sync_timing heterogeneity frontier separable priority early preserve variability preserve_time fixed
+for stage in synchrony sync_timing heterogeneity frontier separable priority early preserve variability preserve_time fixed matched
 do
   python3 "$stage.py" "$CACHE" 32768
 done
+python3 display.py
 python3 verify.py
 ~~~
 
