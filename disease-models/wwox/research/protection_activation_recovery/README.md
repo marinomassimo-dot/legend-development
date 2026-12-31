@@ -4,6 +4,10 @@ WWOX research · 27 December 2026 · Opening review · Public sources only · Pr
 
 **Decision.** Test the duration of accurate performance after activation ends. A faster first response, a longer waking interval and accurate performance late in that interval can move independently. No treatment sequence or ranking change follows from these studies.
 
+## Pharmacology follow-up, 31 December 2026
+
+[Galeno, G1–G8](../drug_repurposing/galeno_sulfur_20261231/README.md) separates weak recruitment, sustained output and the cost of restoring the redox pool. Acute creatine, SFN-associated flow and direct fetal exposure concern different systems. No paired WOREE effect was established.
+
 ## What connects the circuits?
 
 **Baylor.** [Nappi et al., NIH poster 014, p. 56](https://mregs.nih.gov/FileStorage/NINDS/P3EP-A243/Curing%20the%20Epilepsies%20%202026%20Conference%20Program%20Ebook.pdf#page=56) discuss cortical parvalbumin (PV) interneurons as a rationale. [AES 2026 abstract 1.019, Results](https://aesnet.org/abstractslisting/cellular-and-circuit-dysfunction-driving-targeted-therapy-in-wwox-epilepsy) reports that inhibitory Wwox deletion sufficed for spontaneous seizures in mice. Cortical inhibitory recruitment was altered. Treatment improved firing ex vivo and reduced seizure burden in vivo. Count the presentations as one programme. Neither abstract establishes the drug identity, a selective PV or Kv3 rescue, or a change in sustained performance. The [existing comparison](../axonal_reserve_20261225/coupling.md#1-baylor-pvalb-and-a-problem-of-timing) includes the smaller mixed-interneuron sample with no detected spike count difference on current injection.
