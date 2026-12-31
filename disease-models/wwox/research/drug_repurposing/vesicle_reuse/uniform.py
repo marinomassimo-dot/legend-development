@@ -12,10 +12,13 @@ alternate="""if(last[k]+wait>time+1e-8){
    if(!r)return;
    k=ready[mix(random^0x2ceb3d4435bfb9c5ULL)%r];
   }"""
-def compute(cases=None,draws=altseeds,squared=False):
+def compute(cases=None,draws=altseeds,squared=False,independent=False):
     tmp=p.work/'uniform';tmp.mkdir(exist_ok=True)
     src=(root/'history.cpp').read_text();assert src.count(orig)==1
     text=src.replace(orig,alternate).replace(',first=k;', ';')
+    if independent:
+        assert text.count('bool block')==1 and text.count('(block?l:0)')==1
+        text=text.replace('bool block','int block').replace('(block?l:0)','block')
     if squared:
         term='u.x[a][j]+=x[a][j];'
         assert text.count(term)==1

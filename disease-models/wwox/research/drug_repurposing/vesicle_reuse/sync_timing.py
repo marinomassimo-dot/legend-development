@@ -19,6 +19,8 @@ def run(work):
         assert np.array_equal(f,w)
         assert np.all(z[:,:12]<=x[:,:12]+1e-8)
         return z,f
+    save('sync_timing.tsv',evaluate(cases,draws,sq))
+def evaluate(cases,draws,sq):
     out=[]
     for k,e in itertools.product(cases,repeat=2):
         (a,w),(b,t)=[matrix(k,e,s,0,0,0,u.fresh)for s in draws]
@@ -40,5 +42,5 @@ def run(work):
                 if tag=='refit':assert abs(fit+sol.fun)<1e-7
                 base,gain,cost=score(right,policy)
                 out.append(dict(i=k[0],e=e[0],weight=weight,rule=tag,work=min(w,t),fit=fit,replay=test,earlyBase=base,earlyI=gain,earlyE=cost,ok=int(min(w,t)>=.98 and min(fit,test)>=0)))
-    save('sync_timing.tsv',out)
+    return out
 if __name__=='__main__':p.trials=int(sys.argv[2]);run(Path(sys.argv[1]))
