@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-recipient",
+  "source": "n17.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-negative",
+    "finding:gaba-gap-relay"
+  ],
+  "context": "Simultaneous PV and excitatory recipients of one mouse PV driver.",
+  "endpoint": "Late voltage concordance",
+  "finding": "Both recipient means hyperpolarize in 10/15 experiments initially and 3/15 late. Eight show the late sign only in the excitatory recipient.",
+  "limits": "Recipient impedance, history and contacts differ. No established connection between the two recipients.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "427063f4dae630b8881165d48129aaed796ff410",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

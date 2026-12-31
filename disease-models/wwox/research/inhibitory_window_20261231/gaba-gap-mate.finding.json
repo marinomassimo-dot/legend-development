@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-mate",
+  "source": "n14.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ATP2B2",
+    "P47T"
+  ],
+  "related": [
+    "finding:timing-split",
+    "finding:gaba-gap-cortex"
+  ],
+  "context": "P47T adult hippocampal RNA, paired-end check.",
+  "endpoint": "Technical order and Atp2b2 exon share",
+  "finding": "After two selected labels are removed, the group difference changes across runs by 11.54 points on R1 but 0.038 on R2.",
+  "limits": "Same fragments. No inference of PMCA2 function. One WT label has both RNA tags.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "f643d960c500e7e670e80c049f14933bc78e147f",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Technical validation, component shares, timing signature and flag removal.",
+  "CURRENT_STATE": "Cortical second-end aggregate in progress in temporary memory, technical test only. Source data will be preserved as digest and counts.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -57,6 +57,11 @@
       "utc": "2026-12-31T04:50:53+00:00",
       "status": "received",
       "detail": "gap18p. Medium requested. Empty fork requested but delegate reports exposure, no blindness claim. Galeno 2.0 and Explore First 3.5 Experimental, abstracts and metadata only. Recipient conditioning and CB1 versus chloride, AM251 GABA-A confound and K load. Check both."
+    },
+    "G28-F": {
+      "utc": "2026-12-31T06:19:15+00:00",
+      "status": "received",
+      "detail": "gap28fresh, medium requested, Explore First 3.5. Independent supplied-facts review. Endorses prior-adjusted contrast, proposes sham-trigger comparison matched by history and slope. Short prehistory limits matching. Check eligible nonstimulated probes explicitly."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -868,6 +873,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        }
+      ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "steps": [
+        {
+          "step": "Does cortical RNA preserve the forecast on R2?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does run order still reverse the pump?",
+          "status": "TODO"
+        },
+        {
+          "step": "Do marker directions persist?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which biological claim survives?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }

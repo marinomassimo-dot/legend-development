@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-relay",
+  "source": "n19.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-gap-negative",
+    "finding:gaba-gap-feedback"
+  ],
+  "context": "Separate mouse experiment labels. PV to PV and PV controls.",
+  "endpoint": "Hyperpolarization in an inhibitory recipient",
+  "finding": "Pulse one positive 25/33, late positive 22/33 and 15/31 with stable baselines.",
+  "limits": "A changing subset and limited annotation prevent causal attribution. Same collection.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "ca589876c1e50bb127c7acb68562b5fcfbfa6ac4",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
