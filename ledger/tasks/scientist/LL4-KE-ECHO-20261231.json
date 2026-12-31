@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Stress-test assignment and test whether a mixed excitatory shift suffices.",
+  "CURRENT_STATE": "Test cross-model direction and ask independently where to invest.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -950,6 +950,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
         }
       ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "steps": [
+        {
+          "step": "How many labels survive independent split panels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Do divergent labels account for the major decrease?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Do matched neuronal backgrounds show a similar change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Does an axon-specific claim survive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1197,6 +1227,14 @@
     "decision": "An Adora1 decrease is not restricted to the inferred Schaffer sender.",
     "gap": "Weak source validation, opposite mosaic and no direct terminal measurement.",
     "next": "Stress-test assignment and test whether a mixed excitatory shift suffices.",
+    "release": "Local only"
+  },
+  "WAVE_31_RESULT": {
+    "utc": "2026-12-31T12:38:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md",
+    "decision": "Strong pooled excitatory Adora1 shift, no robust anatomical priority.",
+    "gap": "Missing membrane sensitivity and biological replication.",
+    "next": "Test cross-model direction and ask independently where to invest.",
     "release": "Local only"
   }
 }

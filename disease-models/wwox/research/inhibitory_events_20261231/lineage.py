@@ -52,7 +52,7 @@ def decomposition(d,X,L,g):
                     mix=mix,within=within,total=b*y-a*x,wtmix=(b-a)*x,komix=(b-a)*y))
             for col in ('wt_share','ko_share'):assert abs(sum(o[col]for o in obs)-1)<1e-9
             yield from obs
-def controls(genes,z,g,d,w,ref):
+def controls(genes,z,g,d,w,ref,queries=('SLC6A1','SLC6A11','GJA1')):
     excluded=set(' '.join([*A.values(),*B.values(),extended,*targets,extras]).upper().split())
     mean=[];freq=[];cv=[]
     for b in (0,1):
@@ -60,7 +60,7 @@ def controls(genes,z,g,d,w,ref):
         rate=v@(wt*1e6/d[m]);hit=(v>0)@wt
         rms=np.sqrt(v.multiply(v)@(wt*(1e6/d[m])**2))
         mean.append(rate);freq.append(hit);cv.append(np.sqrt(np.maximum(0,(rms/np.maximum(rate,1e-12))**2-1)))
-    for u in ['SLC6A1','SLC6A11','GJA1']:
+    for u in queries:
         i=genes.index(u)
         for tag in ('pooled','control'):
             avg=lambda q: q[0] if tag=='control'else (q[0]+q[1])/2
