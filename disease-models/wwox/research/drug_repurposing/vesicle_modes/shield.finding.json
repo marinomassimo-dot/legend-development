@@ -1,0 +1,31 @@
+{
+  "id": "vesicle-modes-shield",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM45.md",
+  "source_blob": "3ae80b6d16f8545426171e78680097ce9c08ba51",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Schisandrol A"
+  ],
+  "related": [
+    "finding:vesicle-modes-sola",
+    "finding:vesicle-modes-geometry"
+  ],
+  "context": "Static coordinate sensitivity in assembled pumps.",
+  "endpoint": "Is the proposed sulfur exposed?",
+  "finding": "A 2 angstrom probe has little access to the modeled C335 in assembled coordinate sets.",
+  "limits": "No conformational dynamics, ligand scoring or target engagement. C277 is a counterexample to exclusion by geometry.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pdb-6wm2",
+    "pdb-6wm3",
+    "pdb-6wm4",
+    "pdb-9brt",
+    "pdb-9bra",
+    "pdb-9brq"
+  ],
+  "show_limits": true
+}

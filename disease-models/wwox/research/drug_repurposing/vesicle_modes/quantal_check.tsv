@@ -1,0 +1,3 @@
+uncertainty	n_per_group	control_pA	test_pA	error_ctrl	error_test	abs_ratio	t	df	two_sided
+SEM	15	9.03	6.88	1.23	0.69	0.7619047619	1.524477673	28	0.1386059737
+SD	15	9.03	6.88	1.23	0.69	0.7619047619	5.904276641	28	2.368380522e-06

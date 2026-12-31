@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-visible",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM117.md",
+  "source_blob": "904ffa1d1ed43538aac5bac3a088a7e4a32b18b0",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Concanamycin",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-modes-counterexample",
+    "finding:vesicle-modes-opportunity"
+  ],
+  "context": "Empirical duration lists in a finite-window simulation.",
+  "endpoint": "Can a favorable early sign be misleading?",
+  "finding": "In 108 settings early gains coexist with total loss. The largest early gain across the complete grid is under 0.03 points.",
+  "limits": "Numerical sensitivity, unknown censoring and pairing. No claim of actual improvement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

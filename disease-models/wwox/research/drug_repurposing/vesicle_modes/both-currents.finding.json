@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-modes-both-currents",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM1.md",
+  "source_blob": "315792e01be20ee9d19e2e419a5cb69331711cda",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-modes-first-response",
+    "finding:vesicle-modes-question"
+  ],
+  "context": "Separate neuronal autapses, endogenous pump blockade, Fig. 8.",
+  "endpoint": "Can extra proton pumping restore both responses?",
+  "finding": "GABAergic currents 0.94 to 9.77 nA and glutamatergic 0.09 to 5.93 nA.",
+  "limits": "Different cultures, 14 and 11 cells. Optical transfer only, no WWOX or ligand.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-30559659"
+  ],
+  "show_limits": true
+}

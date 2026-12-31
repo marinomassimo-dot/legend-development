@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-held",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM43.md",
+  "source_blob": "50811005120d947308cf79ad69c9a065f4ac3a47",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:vesicle-modes-pv",
+    "finding:vesicle-modes-labels"
+  ],
+  "context": "Additional 78 transcripts in the same mouse resource.",
+  "endpoint": "Does a pump-specific resemblance transfer?",
+  "finding": "Three pump modules give mixed signs. Added V1 genes 0.982 and 1.024 versus the two controls.",
+  "limits": "Weak self-agreement and few features. Related profiles, no separate biological validation.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

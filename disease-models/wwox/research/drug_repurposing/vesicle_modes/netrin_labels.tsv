@@ -1,0 +1,5 @@
+file	id	symbol
+GSE158684_ctrl_filtered_features.tsv.gz	ENSMUSG00000036473	Tbc1d24
+GSE158684_ko_filtered_features.tsv.gz	ENSMUSG00000036473	Tbc1d24
+GSE215425_processed_data.csv.gz	ENSMUSG00000036473.16	Tbc1d24
+GSE215425_processed_data.csv.gz	ENSMUSG00000117406.1	Ntn3

@@ -1,0 +1,31 @@
+{
+  "id": "vesicle-modes-overlap",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM94.md",
+  "source_blob": "5a3f5d797c86304f799f6be0927bf2b5206ac3a7",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-knock",
+    "finding:vesicle-modes-human",
+    "finding:vesicle-modes-support",
+    "finding:vesicle-modes-human-match",
+    "finding:vesicle-modes-transfer"
+  ],
+  "context": "Two human differentiation and guide contexts.",
+  "endpoint": "Do both WWOX guides resemble direct V1A knockdown?",
+  "finding": "The standardized contrasts are minus 0.035 and plus 1.888 on an excluded-target signature.",
+  "limits": "Post-treatment states could mediate an effect. Content, timing and selective rescue remain unknown.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988",
+    "gse128367"
+  ],
+  "show_limits": true
+}

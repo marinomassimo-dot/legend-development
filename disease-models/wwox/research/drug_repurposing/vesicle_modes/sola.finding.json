@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-sola",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM44.md",
+  "source_blob": "b6b6b28cfb6d186cc5d409402629f0bb330e461c",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Schisandrol A"
+  ],
+  "related": [
+    "finding:vesicle-modes-shield",
+    "finding:vesicle-modes-adduct",
+    "finding:vesicle-modes-mechanism"
+  ],
+  "context": "Recombinant ATP6V0D1, lysates and lysosomes.",
+  "endpoint": "What does schisandrol A bind?",
+  "finding": "Reported site-related affinity estimates 2.0 and 5.8 micromolar.",
+  "limits": "Separate methods and biological contexts. Neither available free terminal exposure nor effect on OFF is established.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-36213534"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-modes-counterexample",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM116.md",
+  "source_blob": "16df2d1ab4c379cc9d562affb0ae34c70831a861",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Bafilomycin",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-modes-transition",
+    "finding:vesicle-modes-pulse",
+    "finding:vesicle-modes-visible",
+    "finding:vesicle-modes-selectivity"
+  ],
+  "context": "Pre and exposure marginal intervals from S15 mapped onto simulated work.",
+  "endpoint": "Does an apparent OFF advantage survive the measured ON change?",
+  "finding": "OFF replacement alone increases the late inhibitory proxy in 117 of 347 settings. Replacing both intervals reduces it in all 347.",
+  "limits": "Inhibitor-associated event lists, no measured transmitter identity or terminal response. No inference of reverse pharmacology.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

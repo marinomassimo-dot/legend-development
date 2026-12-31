@@ -1,0 +1,4 @@
+old	current	ensembl	HGNC	url
+ATP5C1	ATP5F1C	ENSG00000165629	833	https://rest.genenames.org/fetch/symbol/ATP5F1C
+ATP5H	ATP5PD	ENSG00000167863	845	https://rest.genenames.org/fetch/symbol/ATP5PD
+TMEM55A	PIP4P2	ENSG00000155099	25452	https://rest.genenames.org/fetch/symbol/PIP4P2

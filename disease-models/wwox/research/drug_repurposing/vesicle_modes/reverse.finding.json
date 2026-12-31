@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-modes-reverse",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM50.md",
+  "source_blob": "1f54f12a0b823567a68a755f83e7a4afa37cc873",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-labels",
+    "finding:vesicle-modes-knock"
+  ],
+  "context": "Cortical mouse perturbation labels, retrospective selection.",
+  "endpoint": "Which direction generated the Wwox signal?",
+  "finding": "Lower Wwox RNA in PV profiles after Atp6v0c assignment is a reverse contrast.",
+  "limits": "Not proof that loss of WWOX reduces pump activity. Cross-guide selection and regional sensitivity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

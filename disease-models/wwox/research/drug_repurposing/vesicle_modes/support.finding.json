@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-support",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM96.md",
+  "source_blob": "a7a7b40738d519d8ed4f4002adcc28fc05ecaf4d",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-overlap",
+    "finding:vesicle-modes-human-match"
+  ],
+  "context": "Matched profiles in the same human perturbation study.",
+  "endpoint": "What happens on identical common support?",
+  "finding": "The signature moves from 0.02035 to 0.00440 after balancing selected profiles by state.",
+  "limits": "This cannot separate confounding from mediation. Only 24 and 29 targeted profiles remain.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988",
+    "gse128367"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-modes-routing",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM7.md",
+  "source_blob": "8b1fe0dc450ddf89a547a391c2e4185e7b3dd106",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Chloride",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-coupling",
+    "finding:vesicle-modes-cargo"
+  ],
+  "context": "Mouse and human bulk WWOX models.",
+  "endpoint": "Is an endosomal routing motif selectively depleted?",
+  "finding": "No robust loss of the motif-bearing Clcn3 share across bulk tissues.",
+  "limits": "Only transcript compatibility. Motif and location of functional protein are not interchangeable.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243"
+  ],
+  "show_limits": true
+}

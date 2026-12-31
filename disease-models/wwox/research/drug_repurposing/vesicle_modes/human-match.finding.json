@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-modes-human-match",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM97.md",
+  "source_blob": "eeddb1bf0112d8ac23f1f9b2ee68fcb3662a34b7",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-family",
+    "finding:vesicle-modes-overlap"
+  ],
+  "context": "Expression, dispersion and absolute change matched transcripts.",
+  "endpoint": "Is the apparent transfer exceptional?",
+  "finding": "Of 20000 draws 65 were as high in pooled neurons, yet 9127 for one guide and 8474 in organoids.",
+  "limits": "Overlapping gene sets, correlated programs and post-selection. Not a biological probability.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988",
+    "gse128367",
+    "gse156243"
+  ],
+  "show_limits": true
+}

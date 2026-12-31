@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-modes-joint",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM91.md",
+  "source_blob": "7f6d06269f03754ed3cf41358cacff7d49d54919",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-modes-coupling",
+    "finding:vesicle-modes-pulse",
+    "finding:vesicle-modes-cost",
+    "finding:vesicle-modes-selectivity"
+  ],
+  "context": "Matched opportunities and four control interval series.",
+  "endpoint": "What if active durations shorten as well?",
+  "finding": "The late inhibitory cargo criterion survives in 166, 91, 56 and 16 of 347 settings as active duration falls.",
+  "limits": "Synthetic perturbations. No ATP cost assigned, no independent replications across the grid.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

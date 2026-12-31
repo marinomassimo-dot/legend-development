@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-energetic",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM48.md",
+  "source_blob": "a368e3a351ea4c30b8ccf973db6c3a84d3333b9c",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "ATP",
+    "VGLUT"
+  ],
+  "related": [
+    "finding:vesicle-modes-cost",
+    "finding:vesicle-modes-stock",
+    "finding:vesicle-modes-released"
+  ],
+  "context": "Rat hippocampal boutons under metabolic challenge.",
+  "endpoint": "Does energy saving establish transmitter recovery?",
+  "finding": "VGLUT1 suppression lowered the resting ATP consumption proxy and extended retrieval during glucose withdrawal.",
+  "limits": "The cargo pathway changed. No GABA or pump pause measurement.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-34860552"
+  ],
+  "show_limits": true
+}

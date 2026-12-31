@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-transfer",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM95.md",
+  "source_blob": "cb43b8d441f9b356f2ebc05c65f9d38705029010",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-overlap",
+    "finding:vesicle-modes-human-match"
+  ],
+  "context": "Two control and four WWOX knockout cerebral organoid libraries.",
+  "endpoint": "How stable is resemblance to V1A perturbation?",
+  "finding": "Strongest 25 genes per side give a positive 0.152 log contrast, expanding to 250 changes it to negative 0.056.",
+  "limits": "Shared line, mixed cells and sensitivity to feature choice. No induction rationale from this alone.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse156243",
+    "gse128367"
+  ],
+  "show_limits": true
+}
