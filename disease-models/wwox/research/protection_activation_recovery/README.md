@@ -595,3 +595,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 361 · Compare neurons at the same input](common361.md) · Count both missed early responses and failures to sustain firing at a fixed input.
 
 [Cycle 362 · How much do markers add at the same input?](select362.md) · Predict recruitment and output separately and preserve input-specific explanations for an NAC effect.
+
+[Cycle 363 · A prediction from SUR1 depends on the electrical comparison](channel363.md) · Keep SUR1 conditional on electrical state and open a separate developmental sulfate question.
+
+[Cycle 364 · Sulfate supply fails to explain the entire signature](partner364.md) · Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect.
+
+[Cycle 365 · An unusual prediction can still be conditional](direction365.md) · Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models.

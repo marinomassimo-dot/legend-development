@@ -4,6 +4,24 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 365 · 2026-12-31 02:06:47 UTC
+
+[Paired delivery review](2026-12-31.03.json) · [Evidence and decision](../../protection_activation_recovery/direction365.md)
+
+No delivery promotion from preparation-dependent or compartment-dependent signals.
+
+### Cycle 364 · 2026-12-31 00:30:56 UTC
+
+[Paired delivery review](2026-12-31.02.json) · [Evidence and decision](../../protection_activation_recovery/partner364.md)
+
+Developmental rescue in a different mouse model establishes no new WWOX pair exposure.
+
+### Cycle 363 · 2026-12-31 00:24:35 UTC
+
+[Paired delivery review](2026-12-31.json) · [Evidence and decision](../../protection_activation_recovery/channel363.md)
+
+Neither initial firing predictions nor matrix markers identify effective delivery of either combination.
+
 ### Cycle 362 · 2026-12-30 23:43:56 UTC
 
 [Paired delivery review](2026-12-30.85.json) · [Evidence and decision](../../protection_activation_recovery/select362.md)

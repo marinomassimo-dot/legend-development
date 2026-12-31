@@ -1,0 +1,31 @@
+{
+  "id": "par-pattern364",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "partner364.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "ACAN",
+    "PVALB",
+    "CHST3"
+  ],
+  "related": [
+    "finding:par-net364",
+    "finding:par-window364"
+  ],
+  "context": "WWOX · cycle 364 · public research",
+  "endpoint": "Species of sulfur",
+  "finding": "Restoring total sulfate could fail to restore site-specific matrix sulfation and PV maturation.",
+  "limits": "Cysteine tracer in cartilage. Cortical sulfation perturbation is independent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.02",
+  "evidence_sets": [
+    "pmid-16719839",
+    "pmid-22246436"
+  ],
+  "show_limits": true,
+  "source_blob": "b962885e3ee64f0105ed6632146fdf43a9a28d3b",
+  "portfolio": "RP-082",
+  "pmid": "16719839"
+}

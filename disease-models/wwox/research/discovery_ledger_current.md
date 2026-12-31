@@ -8377,3 +8377,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No treatment in the prediction cohort. No rat cluster identifiers in the supporting workbook.
 - [Cycle 362 · How much do markers add at the same input?](protection_activation_recovery/select362.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-455 — Could channel partner or membrane area explain an apparent recruitment association?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 363 · RP-082.
+- **Causal statement:** A cell with lower resistance and a different membrane area could show an Abcc8 signal without a causal KATP current.
+- **Falsifying experiment / counter:** Contrast capacitance and specific partners with separate conductance and response outcomes.
+- **Transfer limit to WWOX:** No WWOX channel test or direct restoration of PV input by NAC.
+- [Cycle 363 · A prediction from SUR1 depends on the electrical comparison](protection_activation_recovery/channel363.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-456 — Could lower SUR1 reflect reduced depolarizing gain rather than loss of a potassium brake?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 364 · RP-082.
+- **Causal statement:** The net effect of lower SUR1 may depend on its functional partner and on the recruited cell.
+- **Falsifying experiment / counter:** Look for dissociation of Kir6.2 and TRPM4 responses, class-specific currents and output under repeated demand.
+- **Transfer limit to WWOX:** No assignment from RNA or glyburide alone. No equivalence from a small negative comparison.
+- [Cycle 364 · Sulfate supply fails to explain the entire signature](protection_activation_recovery/partner364.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-457 — Can preservation of baseline firing conceal an impairment in learning-related induction?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 365 · RP-082.
+- **Causal statement:** An intervention may reduce pathological recurrence but compromise evoked induction.
+- **Falsifying experiment / counter:** Separate first response, repeated recruitment, pathological recurrence and induction of plasticity.
+- **Transfer limit to WWOX:** An effect after a provoked seizure or a developmental deletion does not predict recovery in WWOX.
+- [Cycle 365 · An unusual prediction can still be conditional](protection_activation_recovery/direction365.md) · RP-082
+- **Not medical advice.**

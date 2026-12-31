@@ -242,18 +242,117 @@
       "steps": [
         {
           "step": "Could conditioning on passive properties remove a KATP or Kv7 signal that acts through initial state?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
         },
         {
           "step": "Which subunit, dose of electrical input or cell class explains a reproducible increment, if any?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
         },
         {
           "step": "Does the Kcnq5 shift persist under a development-related marker comparison built only from control profiles?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
         },
         {
           "step": "Is there direct evidence that a precursor changes transmission onto an inhibitory cell independently of an intrinsic current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.json"
+        }
+      ],
+      "finished": "2026-12-31T00:24:35Z"
+    },
+    "OBJ_364": {
+      "order": 364,
+      "started": "2026-12-31T00:24:35Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/channel363.md",
+      "steps": [
+        {
+          "step": "Does developmental sulfate supply reproduce an NAC effect, and does the timing distinguish it from rapid sulfur signaling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Do sulfate activation, matrix sulfation and PV markers behave similarly after Wwox loss and reduced sulfate transport?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Could Abcc8 track a passive size difference or a channel partner other than Kir6.2?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Which functional or tracing result would distinguish a change of matrix substrate supply from an acute intrinsic effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.02.json"
+        }
+      ],
+      "finished": "2026-12-31T00:30:56Z"
+    },
+    "OBJ_365": {
+      "order": 365,
+      "started": "2026-12-31T00:30:56Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/partner364.md",
+      "steps": [
+        {
+          "step": "Can choroid plexus markers explain the Slc13a4 signal in Wwox models relative to transporter heterozygosity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Do Wwox-tagged neurons with lower Abcc8 change Trpm4 and Kcnj11 differently under matched conditions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Is the predictive information of Abcc8 exceptional relative to similarly expressed transcripts in the same cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Which direct sulfide, Kv7 or TRPM4 result could distinguish a protective brake from reduced useful inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.03.json"
+        }
+      ],
+      "finished": "2026-12-31T02:06:47Z"
+    },
+    "OBJ_366": {
+      "order": 366,
+      "started": "2026-12-31T02:06:48Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/direction365.md",
+      "steps": [
+        {
+          "step": "Does the post-selection Abcc8 gain at stronger input survive nonlinear passive adjustment, mouse omission and a shift in preparation?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which cell states and other guide targets can account for the difference between the hippocampal subunit contrast and cortical PV Kcnq5?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can the damaging consequences of TRPM4 activity be separated pharmacologically from physiological induction of plasticity?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is there a fair pharmacological comparison with Kv7 and with NAC-derived signaling that protects useful recruitment?",
           "status": "TODO"
         },
         {
@@ -273,14 +372,24 @@
       "utc": "2026-12-30T23:32:01Z",
       "evidence": "Fresh public reader, Explore First 3.5 accessed, reported general familiarity and no prior verdict on this comparison. Proposed a maturity and subtype sensitivity on Pvalb Kcnq5 and keeping recruitment costs visible before matching voltage or successful spikes. Retain the latter independently of the already selected fixed-input analysis. Check maturity on a reference learned in controls to avoid recycling 248/249. The alternative of excitation onto inhibitory neurons remains live. This is strategy, no independent replication.",
       "last_update": "2026-12-30T23:32:39Z"
+    },
+    {
+      "id": "SUL-02",
+      "reader": "public_disposition",
+      "brief": "What is the next scientific or pharmacological investment from discordant susceptibility and plasticity endpoints under the public evidence packet?",
+      "method": "Fresh context. Public packet only, independent attribution. Explore First 3.5 and checked-in Galeno 2.0. Codex default model, requested Sonnet unavailable.",
+      "state": "reconciled",
+      "utc": "2026-12-31T00:36:29Z",
+      "evidence": "Fresh independent method reader with general WWOX familiarity. Verified Explore First 3.5 Experimental and Galeno 2.0 references loaded, public packet only, no primary-source or exposure verification. Agrees with the pre-existing plasticity concern. New suggestion is to challenge an acute TRPM4 comparator head to head with Kv7 and preserve both absolute second response and plasticity. Retain the challenge, no paired selection or independent efficacy evidence.",
+      "last_update": "2026-12-31T00:37:02Z"
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Could conditioning on passive properties remove a KATP or Kv7 signal that acts through initial state? ",
+  "NEXT_ACTION": "Does the post-selection Abcc8 gain at stronger input survive nonlinear passive adjustment, mouse omission and a shift in preparation? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-30T23:43:57Z",
-  "LAST_VERIFIED_BASE": "a796188370056e4889c885ddde4217c3a13164da",
+  "UPDATED_UTC": "2026-12-31T02:06:48Z",
+  "LAST_VERIFIED_BASE": "a6d721dde48f7448581ebe4a0956d5fefae25bd0",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
@@ -299,7 +408,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/select362.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/direction365.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -389,6 +498,62 @@
       "par-increment362",
       "par-entry362",
       "par-synapse362"
+    ]
+  },
+  "WAVE_363_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/channel363.md#next-four",
+    "review": "2026-12-31",
+    "decision": "Keep SUR1 conditional on electrical state and open a separate developmental sulfate question. Neither initial firing predictions nor matrix markers identify effective delivery of either combination.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T00:24:35Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-passive363",
+      "par-sur363",
+      "par-stage363",
+      "par-sulfate363"
+    ]
+  },
+  "WAVE_364_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/partner364.md#next-four",
+    "review": "2026-12-31.02",
+    "decision": "Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect. Developmental rescue in a different mouse model establishes no new WWOX pair exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T00:30:56Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "nac-sb3ct",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-window364",
+      "par-net364",
+      "par-complex364",
+      "par-pattern364"
+    ]
+  },
+  "WAVE_365_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/direction365.md#next-four",
+    "review": "2026-12-31.03",
+    "decision": "Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models. No delivery promotion from preparation-dependent or compartment-dependent signals.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T02:06:47Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-interface365",
+      "par-opposition365",
+      "par-specificity365",
+      "par-veto365"
     ]
   }
 }

@@ -1,0 +1,29 @@
+{
+  "id": "par-stage363",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "channel363.md",
+  "line": 9,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-sur363",
+    "finding:par-zero359"
+  ],
+  "context": "WWOX · cycle 363 · public research",
+  "endpoint": "State",
+  "finding": "Kcnq5 and Gpx1 point estimates keep opposite directions across 90 maturation proxy specifications.",
+  "limits": "Selected marker and correlated specifications. A litter omission crosses one for Kcnq5.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "b86b7e34ca3aedb086e1655c1c50bda380d94d71",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

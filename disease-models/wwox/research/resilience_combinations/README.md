@@ -2208,3 +2208,21 @@ Count both missed early responses and failures to sustain firing at a fixed inpu
 [Cycle 362 · How much do markers add at the same input?](../protection_activation_recovery/select362.md) · [Paired review](2026-12-30.85.json)
 
 Predict recruitment and output separately and preserve input-specific explanations for an NAC effect.
+
+### Cycle 363 · 2026-12-31 00:24:35 UTC
+
+[Cycle 363 · A prediction from SUR1 depends on the electrical comparison](../protection_activation_recovery/channel363.md) · [Paired review](2026-12-31.json)
+
+Keep SUR1 conditional on electrical state and open a separate developmental sulfate question.
+
+### Cycle 364 · 2026-12-31 00:30:56 UTC
+
+[Cycle 364 · Sulfate supply fails to explain the entire signature](../protection_activation_recovery/partner364.md) · [Paired review](2026-12-31.02.json)
+
+Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect.
+
+### Cycle 365 · 2026-12-31 02:06:47 UTC
+
+[Cycle 365 · An unusual prediction can still be conditional](../protection_activation_recovery/direction365.md) · [Paired review](2026-12-31.03.json)
+
+Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models.

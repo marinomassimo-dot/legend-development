@@ -25,3 +25,15 @@ Count both missed early responses and failures to sustain firing at a fixed inpu
 ### [Cycle 362 · How much do markers add at the same input?](../protection_activation_recovery/select362.md)
 
 Predict recruitment and output separately and preserve input-specific explanations for an NAC effect. No treatment in the prediction cohort. No rat cluster identifiers in the supporting workbook.
+
+### [Cycle 363 · A prediction from SUR1 depends on the electrical comparison](../protection_activation_recovery/channel363.md)
+
+Keep SUR1 conditional on electrical state and open a separate developmental sulfate question. No WWOX channel test or direct restoration of PV input by NAC.
+
+### [Cycle 364 · Sulfate supply fails to explain the entire signature](../protection_activation_recovery/partner364.md)
+
+Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect. No assignment from RNA or glyburide alone. No equivalence from a small negative comparison.
+
+### [Cycle 365 · An unusual prediction can still be conditional](../protection_activation_recovery/direction365.md)
+
+Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models. An effect after a provoked seizure or a developmental deletion does not predict recovery in WWOX.
