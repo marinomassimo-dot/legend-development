@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge inferred coupling with other releases and empirical ends.",
+  "CURRENT_STATE": "Quantify a technical counterexample without attributing it to the published quantifier.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -57,6 +57,11 @@
       "utc": "2026-12-31T12:41:10+00:00",
       "status": "received",
       "detail": "echo32gal Explore First 3.5 Experimental, Galeno 2.0. Prior general history. Check feedback-timed A1 agonist target suppression vs useful work, CPT and paired study. Targeted results to verify, no independent repeat count."
+    },
+    "E47-G": {
+      "utc": "2026-12-31T13:11:48+00:00",
+      "status": "dispatched",
+      "detail": "One high-effort background Galeno method reader echo47gal, fork_turns none. Scope public GABA-B selectivity, suppression or return. Deadline 13:27 UTC."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -1440,6 +1445,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
         }
       ]
+    },
+    "OBJ_47": {
+      "order": 47,
+      "steps": [
+        {
+          "step": "What do newer transcript models link?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Do they preserve coding structure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Do distal extensions map only to A?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Which expression finding is invalidated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1815,6 +1850,14 @@
     "decision": "B to A reassignment of 3.12 percent of B exposure proxy erases the Syn hippocampus A/B change.",
     "gap": "Unknown actual allocation and start/end coupling.",
     "next": "Challenge inferred coupling with other releases and empirical ends.",
+    "release": "Local only"
+  },
+  "WAVE_47_RESULT": {
+    "utc": "2026-12-31T13:12:09+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md",
+    "decision": "763 old A-exclusive positions fit B as well. Keep coding distinction conditional.",
+    "gap": "P17 terminal coverage unavailable.",
+    "next": "Quantify a technical counterexample without attributing it to the published quantifier.",
     "release": "Local only"
   }
 }
