@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Ascertain adjacent inhibitory pathways in public mouse tissue.",
+  "CURRENT_STATE": "Count direct intervening stimulation and its relation to recovery.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -656,23 +656,28 @@
       "steps": [
         {
           "step": "Which target classes are defined without evoked responses?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
         },
         {
           "step": "What drives the actual time gap?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
         },
         {
           "step": "Can a prior route be isolated?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
         },
         {
           "step": "Which contrast survives timing support?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
         }
       ]
     }
@@ -842,6 +847,14 @@
     "decision": "One matched history effect at either point anchor is too small.",
     "gap": "Exposure, duration, susceptibility and conditioning bursts are unidentified.",
     "next": "Inspect accessible crossed stimulation timing.",
+    "release": "Local only"
+  },
+  "WAVE_21_RESULT": {
+    "utc": "2026-12-31T12:11:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md",
+    "decision": "No usable within-route timing difference across intact adjacent trains.",
+    "gap": "Blocked timing support before fitting.",
+    "next": "Count direct intervening stimulation and its relation to recovery.",
     "release": "Local only"
   }
 }
