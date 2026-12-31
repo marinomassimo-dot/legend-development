@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Calibrate overlapping late emissions in the 20 preparations.",
+  "CURRENT_STATE": "Test recovery and use across a second set of preparations.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -470,6 +470,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
         }
       ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Which amplitudes are actually recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "Can two events be separated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "Does variable shape or decay change the sign control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "When is a null event estimate uninformative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -589,6 +619,14 @@
     "decision": "An illustrative 19.2 percent reference increase reverses the relative comparison. Driving force and conductance each suffice algebraically.",
     "gap": "No paired absolute effect or local reversal assay in this comparison.",
     "next": "Calibrate overlapping late emissions in the 20 preparations.",
+    "release": "Local only"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-31T11:47:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md",
+    "decision": "Paired positive additions can generate a mirror negative call. Withdraw polarity symmetry as a sufficient noise test.",
+    "gap": "Close arrivals merge and a current candidate is not an exocytosis event.",
+    "next": "Test recovery and use across a second set of preparations.",
     "release": "Local only"
   }
 }
