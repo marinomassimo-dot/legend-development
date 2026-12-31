@@ -8313,7 +8313,23 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 356 · One precursor, separable sulfur pools](protection_activation_recovery/branch356.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-449 — Can a transient sulfide signal change firing independently of resting voltage?
+## Run 2026-12-31 — leads appended by the validated writer (discovery_lead.py)
+
+### DL-MECH-449 — Recent excitation could change the inhibitory output of a recruited interneuron
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Kepler LL4-KE-GAP-20261230 H-GAP-01. Wwox recruitment clue from AES 1.019. External comparisons PMID 10449797 Figs. 1–4, 20720128 Figs. 3 and 5, 20081851 abstract. Public Allen Synaptic Physiology r2.1 mouse comparison. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/gaba-gap-history.json`.
+- **Causal statement:** In neuronal Wwox loss, recent excitatory input could condition timely inhibitory output even after successful recruitment. Its sign could differ by contact class. A late relative excess could arise from loss of the prompt component without absolute delayed gain.
+- **Falsifying experiment / counter:** Drop this account if timing and ligand per verified arrival are invariant across matched excitatory histories and identified inputs with sufficient sensitivity. If only recruitment changes, retain the input or propagation branch. If timely ligand is normal and suppression still fails, move to native target action.
+- **Transfer limit to WWOX:** The conditioned responses come from other preparations. No direct Wwox timing, endogenous CB1 dependence, or change in uptake established. A post-train drift can also mimic a lost next response.
+- [Recipient contrast](inhibitory_window_20261231/n33.md)
+- [Pharmacological dissociation](inhibitory_window_20261231/n35.md)
+- [Conditioning and identity](inhibitory_window_20261231/n36.md)
+- [Reciprocal opportunities](inhibitory_window_20261231/n37.md)
+- **Not medical advice.**
+
+### DL-MECH-450 — Can a transient sulfide signal change firing independently of resting voltage?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8324,7 +8340,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 357 · The direction changes with the current being measured](protection_activation_recovery/switch357.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-450 — Could lower disposal mask reduced synthesis of sulfide?
+### DL-MECH-451 — Could lower disposal mask reduced synthesis of sulfide?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8335,7 +8351,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 358 · Supply and disposal can move together](protection_activation_recovery/turnover358.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-451 — Could high membrane antioxidant availability coexist with slow mitochondrial electron acceptance?
+### DL-MECH-452 — Could high membrane antioxidant availability coexist with slow mitochondrial electron acceptance?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8346,7 +8362,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](protection_activation_recovery/acceptor359.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-452 — Does the same interneuron couple sulfur handling to Kv7.5?
+### DL-MECH-453 — Does the same interneuron couple sulfur handling to Kv7.5?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8357,7 +8373,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 360 · Two marginal changes do not identify a shared response](protection_activation_recovery/parallel360.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-453 — Could improving one phase of the response obscure impairment in another?
+### DL-MECH-454 — Could improving one phase of the response obscure impairment in another?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8368,7 +8384,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 361 · Compare neurons at the same input](protection_activation_recovery/common361.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-454 — Does an initial electrical state hide a channel contribution to later inhibition?
+### DL-MECH-455 — Does an initial electrical state hide a channel contribution to later inhibition?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8379,7 +8395,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 362 · How much do markers add at the same input?](protection_activation_recovery/select362.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-455 — Could channel partner or membrane area explain an apparent recruitment association?
+### DL-MECH-456 — Could channel partner or membrane area explain an apparent recruitment association?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8390,7 +8406,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 363 · A prediction from SUR1 depends on the electrical comparison](protection_activation_recovery/channel363.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-456 — Could lower SUR1 reflect reduced depolarizing gain rather than loss of a potassium brake?
+### DL-MECH-457 — Could lower SUR1 reflect reduced depolarizing gain rather than loss of a potassium brake?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8401,7 +8417,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 364 · Sulfate supply fails to explain the entire signature](protection_activation_recovery/partner364.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-457 — Can preservation of baseline firing conceal an impairment in learning-related induction?
+### DL-MECH-458 — Can preservation of baseline firing conceal an impairment in learning-related induction?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8412,7 +8428,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 365 · An unusual prediction can still be conditional](protection_activation_recovery/direction365.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-458 — Can a redox imbalance change the ability to recruit inhibition without changing the hazard of an initial event?
+### DL-MECH-459 — Can a redox imbalance change the ability to recruit inhibition without changing the hazard of an initial event?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8423,7 +8439,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 366 · A pooled effect can belong to different cells](protection_activation_recovery/split366.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-459 — Can reactive sulfur change recruitment through a context-dependent receptor signal without changing a potassium current?
+### DL-MECH-460 — Can reactive sulfur change recruitment through a context-dependent receptor signal without changing a potassium current?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8434,7 +8450,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 367 · Which step survives the exposure and function checks?](protection_activation_recovery/break367.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-460 — Could improving antioxidant capacity alter the electrical response to the next load?
+### DL-MECH-461 — Could improving antioxidant capacity alter the electrical response to the next load?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8445,7 +8461,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 368 · Stable population contrasts need not predict a cell's performance](protection_activation_recovery/dissociate368.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-461 — Could one sulfur signal improve vascular support while constraining inhibitory recruitment?
+### DL-MECH-462 — Could one sulfur signal improve vascular support while constraining inhibitory recruitment?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8456,7 +8472,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 369 · An electrical brake for one cell may support supply for another](protection_activation_recovery/interface369.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-462 — Can a drug alter apparent vascular reserve even without changing its delivery partner?
+### DL-MECH-463 — Can a drug alter apparent vascular reserve even without changing its delivery partner?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8467,7 +8483,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 370 · Vascular references and the cost of restoring an input](protection_activation_recovery/vessel370.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-463 — Could improving a resting supply measure obscure a loss of dynamic reserve?
+### DL-MECH-464 — Could improving a resting supply measure obscure a loss of dynamic reserve?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8478,7 +8494,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 371 · A wider capillary at rest does not establish additional reserve](protection_activation_recovery/ambiguity371.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-464 — Can a redox intervention restore afferent recruitment without changing neuronal conductance?
+### DL-MECH-465 — Can a redox intervention restore afferent recruitment without changing neuronal conductance?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8489,7 +8505,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 372 · What changes with age, measurement and transmitter input?](protection_activation_recovery/sources372.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-465 — Can a synaptic rescue be limited by a fall in the quality of late electrical output?
+### DL-MECH-466 — Can a synaptic rescue be limited by a fall in the quality of late electrical output?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8500,7 +8516,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 373 · More current can recruit a cell without preserving its response](protection_activation_recovery/drive373.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-466 — Could improving channel availability change the value of modulating the channels already present?
+### DL-MECH-467 — Could improving channel availability change the value of modulating the channels already present?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8511,7 +8527,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 374 · Recruitment, attenuation and the availability of Kv3](protection_activation_recovery/quality374.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-467 — Could an alteration of the long channel form selectively narrow the usable range of firing rates?
+### DL-MECH-468 — Could an alteration of the long channel form selectively narrow the usable range of firing rates?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8522,7 +8538,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 375 · The channel form and the useful firing range](protection_activation_recovery/window375.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-468 — Does the channel ratio identify a regional developmental state instead of a common gating deficit?
+### DL-MECH-469 — Does the channel ratio identify a regional developmental state instead of a common gating deficit?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8533,7 +8549,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 376 · A regional connection between Pvalb and a long channel form](protection_activation_recovery/state376.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-469 — Can a redox intervention restore frequency while leaving inhibitory effect impaired?
+### DL-MECH-470 — Can a redox intervention restore frequency while leaving inhibitory effect impaired?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8544,7 +8560,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 377 · A narrow input window and the remaining inhibitory deficit](protection_activation_recovery/demand377.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-470 — Can a redox marker and a matrix marker define distinct limits in the same response window?
+### DL-MECH-471 — Can a redox marker and a matrix marker define distinct limits in the same response window?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8555,7 +8571,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 378 · Where the two predictors cease to help](protection_activation_recovery/joint378.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-471 — Is an apparent increase in output explained by more attempted inputs?
+### DL-MECH-472 — Is an apparent increase in output explained by more attempted inputs?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8566,7 +8582,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 379 · Match elapsed time and work separately](protection_activation_recovery/range379.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-472 — Can a redox gain be offset by loss or delay of inhibitory transmission?
+### DL-MECH-473 — Can a redox gain be offset by loss or delay of inhibitory transmission?
 
 - **Tag:** IPOTESI
 - **Status:** open
