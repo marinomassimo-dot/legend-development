@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge pharmacological normalization with the fresh E13-G contribution.",
+  "CURRENT_STATE": "Audit the strongest direct Wwox transfer and new discriminating measurements.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -590,6 +590,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
         }
       ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "steps": [
+        {
+          "step": "Does competition improve a normalized response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "What first-response cost would cancel the gain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "Is the apparent preference stable across agonist contexts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "Which controls or transfers fail?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -741,6 +771,14 @@
     "decision": "The planted contrast works at sufficient amplitude. An active comparator can hide an effect.",
     "gap": "A standardized sample of real backgrounds does not identify native events.",
     "next": "Challenge pharmacological normalization with the fresh E13-G contribution.",
+    "release": "Local only"
+  },
+  "WAVE_19_RESULT": {
+    "utc": "2026-12-31T11:54:16+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md",
+    "decision": "Competitive probe only. Initial cost and different timing preclude transfer. Keep all absolute references.",
+    "gap": "Partial targeted access. Method reader reported context exposure and no blind credit.",
+    "next": "Audit the strongest direct Wwox transfer and new discriminating measurements.",
     "release": "Local only"
   }
 }
