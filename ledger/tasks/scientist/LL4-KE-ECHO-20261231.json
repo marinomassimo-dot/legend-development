@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test whether any current compound comparison already answers the question",
+  "CURRENT_STATE": "Verify source overlap and independent replay",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2865,6 +2865,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
         }
       ]
+    },
+    "OBJ_94": {
+      "order": 94,
+      "steps": [
+        {
+          "step": "Verify both orders and timing",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "Identify recovery gaps",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "Challenge frequent compound alternatives",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "State the decision boundary without reranking",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3616,6 +3646,14 @@
     "decision": "Make receptor sensitivity versus background tone a falsifiable alternative",
     "gap": "Local ligand and endogenous sensitivity have not been measured together",
     "next": "Test whether any current compound comparison already answers the question",
+    "release": "Local only"
+  },
+  "WAVE_94_RESULT": {
+    "utc": "2026-12-31T14:41:58+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md",
+    "decision": "Retain the existing functional comparison holds and require absolute recovery",
+    "gap": "No joint direct test of the two inferred defects",
+    "next": "Verify source overlap and independent replay",
     "release": "Local only"
   }
 }
