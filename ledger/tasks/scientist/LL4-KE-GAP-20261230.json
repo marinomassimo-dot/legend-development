@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Synapse class, asynchronous route, recovery and conflicting evidence.",
+  "CURRENT_STATE": "Kv3 recruitment, individual release, counterexample and added benefit.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -720,6 +720,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
         }
       ]
+    },
+    "OBJ_23": {
+      "order": 23,
+      "steps": [
+        {
+          "step": "Which synapses depend on Doc2a?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "Does Doc2b loss change evoked delivery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "Can Syt7 or stimulus conditions reverse attribution?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "What would overturn upstream prioritization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -900,6 +930,14 @@
     "decision": "Doc2 balance attenuates and can reverse under marker gates.",
     "gap": "One pool per group, direction common among other genes.",
     "next": "Synapse class, asynchronous route, recovery and conflicting evidence.",
+    "release": "Local only"
+  },
+  "WAVE_23_RESULT": {
+    "utc": "2026-12-31T05:07:54+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md",
+    "decision": "Same tonic charge loss accompanies opposite normalized sustained peaks.",
+    "gap": "Glutamatergic comparison, panel denominators differ.",
+    "next": "Kv3 recruitment, individual release, counterexample and added benefit.",
     "release": "Local only"
   }
 }
