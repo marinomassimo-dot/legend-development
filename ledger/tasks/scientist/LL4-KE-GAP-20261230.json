@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Driver overlap, interval balance, voltage reference and supported claims.",
+  "CURRENT_STATE": "Doc2 family membership, omission, denominator and transfer.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1205,6 +1205,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
         }
       ]
+    },
+    "OBJ_39": {
+      "order": 39,
+      "steps": [
+        {
+          "step": "Are controls shared?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "Does interval choice matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "Does reference choice matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "How many labels retain support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1513,6 +1543,14 @@
     "decision": "The input and output can both show reduced increments at 250 ms.",
     "gap": "Different baselines and some unacquired records.",
     "next": "Driver overlap, interval balance, voltage reference and supported claims.",
+    "release": "Local only"
+  },
+  "WAVE_39_RESULT": {
+    "utc": "2026-12-31T07:48:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md",
+    "decision": "Matched controls preserve the sensitivity of the input result.",
+    "gap": "The apparent asymmetry depends on interval and reference.",
+    "next": "Doc2 family membership, omission, denominator and transfer.",
     "release": "Local only"
   }
 }
