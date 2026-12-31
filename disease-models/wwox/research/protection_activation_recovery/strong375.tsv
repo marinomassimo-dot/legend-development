@@ -1,0 +1,4 @@
+endpoint	n	mice	observed	brier
+cross	231	95	113	0.190209
+local20	231	95	137	0.17787
+local40	231	95	100	0.157986

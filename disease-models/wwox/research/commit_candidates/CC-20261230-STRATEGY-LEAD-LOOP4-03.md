@@ -73,3 +73,11 @@ Retire a binary silence criterion for strong input. Keep separate onset, wavefor
 ### [Cycle 374 · Recruitment, attenuation and the availability of Kv3](../protection_activation_recovery/quality374.md)
 
 Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism. The reported surface observation is in a cellular stress model using another antioxidant. No WWOX efficacy or direct Baylor identity.
+
+### [Cycle 375 · The channel form and the useful firing range](../protection_activation_recovery/window375.md)
+
+Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates. No direct WWOX measurement linking the long form to surface current or to drug response.
+
+### [Cycle 376 · A regional connection between Pvalb and a long channel form](../protection_activation_recovery/state376.md)
+
+Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold. No age-specific causal comparison or WWOX pharmacological sensitivity.

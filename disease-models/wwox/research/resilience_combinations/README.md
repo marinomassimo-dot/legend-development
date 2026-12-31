@@ -2280,3 +2280,15 @@ Retire a binary silence criterion for strong input. Keep separate onset, wavefor
 [Cycle 374 · Recruitment, attenuation and the availability of Kv3](../protection_activation_recovery/quality374.md) · [Paired review](2026-12-31.12.json)
 
 Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism.
+
+### Cycle 375 · 2026-12-31 07:42:58 UTC
+
+[Cycle 375 · The channel form and the useful firing range](../protection_activation_recovery/window375.md) · [Paired review](2026-12-31.13.json)
+
+Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates.
+
+### Cycle 376 · 2026-12-31 07:43:46 UTC
+
+[Cycle 376 · A regional connection between Pvalb and a long channel form](../protection_activation_recovery/state376.md) · [Paired review](2026-12-31.14.json)
+
+Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold.

@@ -619,3 +619,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 373 · More current can recruit a cell without preserving its response](drive373.md) · Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition.
 
 [Cycle 374 · Recruitment, attenuation and the availability of Kv3](quality374.md) · Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism.
+
+[Cycle 375 · The channel form and the useful firing range](window375.md) · Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates.
+
+[Cycle 376 · A regional connection between Pvalb and a long channel form](state376.md) · Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold.

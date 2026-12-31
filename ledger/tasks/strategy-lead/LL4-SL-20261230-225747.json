@@ -638,18 +638,84 @@
       "steps": [
         {
           "step": "Does a transcript add a reproducible prediction of strong-drive late function after passive controls, measured under multiple event definitions?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
         },
         {
           "step": "Do the redox, sulfur and potassium candidates perform better than unrelated genes matched for detection and abundance?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
         },
         {
           "step": "Is the measured Kv3 membrane change separable from a stressed reference protein or a change in current gating?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
         },
         {
           "step": "Which independent evidence could move AUT00206 plus NAC above either single agent, or keep it behind a chloride partner?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.13.json"
+        }
+      ],
+      "finished": "2026-12-31T07:42:58Z"
+    },
+    "OBJ_376": {
+      "order": 376,
+      "started": "2026-12-31T07:42:59Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/window375.md",
+      "steps": [
+        {
+          "step": "Is the long-to-short decrease more unusual than comparable changes across other two-product genes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Can a Pvalb-linked mixture predict long Kcnc1 without dividing both measurements by the same denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Does healthy long-read evidence isolate the developmental direction in identified interneurons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Which alternative explains a strong held-out marker when selecting markers anew fails to transfer, and what does that change for the drug comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.14.json"
+        }
+      ],
+      "finished": "2026-12-31T07:43:46Z"
+    },
+    "OBJ_377": {
+      "order": 377,
+      "started": "2026-12-31T07:43:46Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/state376.md",
+      "steps": [
+        {
+          "step": "Does a focal marker from the strong-drive study retain predictive gain at other currents, at fixed cell composition?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can Kcnc1, Kcnb1 or Kcnq5 describe opposite effects at moderate and strong drive even if an average effect is small?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can the Pvalb signal be separated from a broad maturation signature using an independent Wwox perturbation?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which residual function after NAC would favor a partner for inhibition rather than one for antioxidant supply?",
           "status": "TODO"
         },
         {
@@ -712,11 +778,11 @@
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Does a transcript add a reproducible prediction of strong-drive late function after passive controls, measured under multiple event definitions? ",
+  "NEXT_ACTION": "Does a focal marker from the strong-drive study retain predictive gain at other currents, at fixed cell composition? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T07:12:56Z",
-  "LAST_VERIFIED_BASE": "06747538212518697b63adbc407ca0ed17bb41c9",
+  "UPDATED_UTC": "2026-12-31T07:43:46Z",
+  "LAST_VERIFIED_BASE": "4437d72471f26921e7c621e219e9b9875ddfefb1",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
@@ -735,7 +801,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/quality374.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/state376.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -1052,6 +1118,42 @@
       "par-scale374",
       "par-arrival374",
       "par-surface374"
+    ]
+  },
+  "WAVE_375_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/window375.md#next-four",
+    "review": "2026-12-31.13",
+    "decision": "Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates. Both on hold. An assay of a different isoform does not close the gap between central exposure and appropriate terminal action.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:42:58Z",
+    "reviewed_pairs": [
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-pulse375",
+      "par-added375",
+      "par-long375",
+      "par-partner375"
+    ]
+  },
+  "WAVE_376_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/state376.md#next-four",
+    "review": "2026-12-31.14",
+    "decision": "Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold. No change to the exposure assessment for either pair.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:43:46Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "aut00206-nac"
+    ],
+    "graph": [
+      "par-peers376",
+      "par-regional376",
+      "par-age376",
+      "par-marker376"
     ]
   }
 }

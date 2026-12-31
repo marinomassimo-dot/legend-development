@@ -1,0 +1,31 @@
+{
+  "id": "par-added375",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "window375.md",
+  "line": 7,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "KCNB1",
+    "KATP",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-pulse375",
+    "finding:par-surface374"
+  ],
+  "context": "WWOX · cycle 375 · public research",
+  "endpoint": "Marker challenge",
+  "finding": "4 of 38 eligible focal markers improve prediction under six definitions versus 765 of 15391 screened markers. A Kcnb1 association depends on event definition.",
+  "limits": "These predictions reuse the same data. Positive gain alone is not evidence of drug responsiveness.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.13",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "c47752fbf90fdf39a15193d0a9ef124c091605d1",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

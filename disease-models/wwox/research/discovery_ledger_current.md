@@ -8509,3 +8509,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The reported surface observation is in a cellular stress model using another antioxidant. No WWOX efficacy or direct Baylor identity.
 - [Cycle 374 · Recruitment, attenuation and the availability of Kv3](protection_activation_recovery/quality374.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-467 — Could an alteration of the long channel form selectively narrow the usable range of firing rates?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 375 · RP-082.
+- **Causal statement:** A missing or mistimed component of Kv3.1b may impair rapid spiking while sparing recruitment at lower rates.
+- **Falsifying experiment / counter:** Identify the product in appropriate cells. Check intermediate and high-rate timing alongside actual inhibitory efficacy. A simple change in composition weakens an intrinsic mechanism.
+- **Transfer limit to WWOX:** No direct WWOX measurement linking the long form to surface current or to drug response.
+- [Cycle 375 · The channel form and the useful firing range](protection_activation_recovery/window375.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-468 — Does the channel ratio identify a regional developmental state instead of a common gating deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 376 · RP-082.
+- **Causal statement:** The whole-region ratio may be sensitive to contributions from different cell states with preserved within-state current.
+- **Falsifying experiment / counter:** Check long-form assignment and current within a defined stage and independently measured cell type. A persistent cell-intrinsic deficit would challenge a pure composition explanation.
+- **Transfer limit to WWOX:** No age-specific causal comparison or WWOX pharmacological sensitivity.
+- [Cycle 376 · A regional connection between Pvalb and a long channel form](protection_activation_recovery/state376.md) · RP-082
+- **Not medical advice.**

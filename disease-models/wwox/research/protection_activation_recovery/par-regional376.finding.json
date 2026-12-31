@@ -1,0 +1,29 @@
+{
+  "id": "par-regional376",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "state376.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "KCNC1",
+    "Hippocampus",
+    "Cortex"
+  ],
+  "related": [
+    "finding:par-peers376"
+  ],
+  "context": "WWOX · cycle 376 · public research",
+  "endpoint": "Shared denominator",
+  "finding": "Pvalb lowers the held-out model error for hippocampal long Kcnc1 from 3.091 to 0.860 TPM when added to short. Cortical single-library error increases.",
+  "limits": "Predictive marker, cell state or composition. No proof of a cell-intrinsic change.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.14",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "f08646eac786e27c590f80e2631c30f6c93dfbda",
+  "portfolio": "RP-082"
+}

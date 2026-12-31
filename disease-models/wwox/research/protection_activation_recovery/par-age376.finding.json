@@ -1,0 +1,29 @@
+{
+  "id": "par-age376",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "state376.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "KCNC1",
+    "Maturation"
+  ],
+  "related": [
+    "finding:par-regional376",
+    "finding:par-long375"
+  ],
+  "context": "WWOX · cycle 376 · public research",
+  "endpoint": "Age and population",
+  "finding": "Only nine coding assignments in the public hippocampal inhibitory class at P14 and P21. Whole-region shares cannot resolve a PV developmental trajectory.",
+  "limits": "Two healthy samples per age. Fractional assignments and possible misclassification. No WWOX perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.14",
+  "evidence_sets": [
+    "pmid-38594596"
+  ],
+  "show_limits": true,
+  "source_blob": "f08646eac786e27c590f80e2631c30f6c93dfbda",
+  "portfolio": "RP-082",
+  "pmid": "38594596"
+}
