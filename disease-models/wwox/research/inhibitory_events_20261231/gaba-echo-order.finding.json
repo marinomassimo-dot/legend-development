@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-order",
+  "source": "n64.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-voltage",
+    "finding:gaba-echo-train"
+  ],
+  "context": "Mouse multipatch timing.",
+  "endpoint": "Acquisition order",
+  "finding": "The direction of acquisition order depends on the shorter delay. Bracketing changes the contrast and algorithms differ.",
+  "limits": "Same recordings reused. Cannot infer a time constant.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "24be57d01ddfa0df34bddaf85a8f014bdeda1831",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

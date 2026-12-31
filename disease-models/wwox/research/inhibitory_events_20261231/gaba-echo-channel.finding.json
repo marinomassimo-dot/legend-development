@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-channel",
+  "source": "n51.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR2",
+    "KCNJ3",
+    "KCNJ6"
+  ],
+  "related": [
+    "finding:gaba-echo-effector",
+    "finding:gaba-echo-convergence"
+  ],
+  "context": "P17 mouse hippocampal nuclei.",
+  "endpoint": "Downstream partners of two receptor systems",
+  "finding": "Kcnj3 and Kcnj6 do not show the same shift in excitatory nuclei. Co-detection depends on marginal signal.",
+  "limits": "No assembled channels or cell-autonomous defect measured. One pool each.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684"
+  ],
+  "source_blob": "6d67b2576f1276bbd234e428aa88c34572d25ec6",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

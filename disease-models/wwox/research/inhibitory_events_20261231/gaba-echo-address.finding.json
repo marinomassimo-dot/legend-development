@@ -1,0 +1,30 @@
+{
+  "id": "gaba-echo-address",
+  "source": "n42.md",
+  "classification": "HYPOTHESIS",
+  "topics": [
+    "WWOX",
+    "GABBR1",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:gaba-echo-location",
+    "finding:gaba-echo-paths"
+  ],
+  "context": "P17 mouse tissue estimates and a transferred protein-fragment comparison.",
+  "endpoint": "H-ECHO-03 \u00b7 Contact-specific loss of a brake on glutamate",
+  "finding": "A loss of effective 1a-like signaling could impair suppression of a second excitatory input while sparing other responses.",
+  "limits": "RNA allocation is ambiguous. A shorter competing product is unconfirmed in this model.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682",
+    "pmid-18765663"
+  ],
+  "source_blob": "f31e05a1ba806b2f6e7506fadc4b852b825d8c7c",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

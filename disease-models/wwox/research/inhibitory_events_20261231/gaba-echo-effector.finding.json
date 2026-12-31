@@ -1,0 +1,30 @@
+{
+  "id": "gaba-echo-effector",
+  "source": "n55.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ML297",
+    "KCNJ3"
+  ],
+  "related": [
+    "finding:gaba-echo-channel",
+    "finding:gaba-echo-convergence"
+  ],
+  "context": "Hippocampal slices and neuronal cultures.",
+  "endpoint": "Direct GIRK engagement and functional cost",
+  "finding": "A direct channel probe reduces basal field responses and can compromise potentiation.",
+  "limits": "External perturbations. Neither compound transfer nor preserved awake responses shown.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-34261700",
+    "pmid-39542413",
+    "pmid-25002517"
+  ],
+  "source_blob": "493066b4fb7cd5a245e8dadc5676d70fded2dbde",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

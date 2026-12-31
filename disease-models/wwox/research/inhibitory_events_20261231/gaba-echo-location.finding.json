@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-location",
+  "source": "n40.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-address",
+    "finding:gaba-echo-glia"
+  ],
+  "context": "Mouse hippocampal inputs outside Wwox.",
+  "endpoint": "Suppression across inputs",
+  "finding": "Conditioned inhibition of the other excitatory input was weak in 1a-deficient tissue under A1 blockade.",
+  "limits": "Mossy-fibre field responses. Does not imply the same dependence of inhibitory terminals.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-19193888",
+    "pmid-16701209"
+  ],
+  "source_blob": "97a5d563c25d81e67dd7ee930da010b16532a927",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

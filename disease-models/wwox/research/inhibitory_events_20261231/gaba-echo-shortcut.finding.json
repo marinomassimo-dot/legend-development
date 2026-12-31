@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-shortcut",
+  "source": "n69.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-relay",
+    "finding:gaba-echo-pulse"
+  ],
+  "context": "Larger mouse multipatch inventory.",
+  "endpoint": "Competing direct path",
+  "finding": "Ten of twelve candidate relay paths also have a direct inhibitory shortcut. No scheduled middle command in the first 10\u2013100 ms after return.",
+  "limits": "One separate ambiguous path. Structural overlap cannot quantify competing effects.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "90342235d5384c7949d52e6adb64497c1b9a1001",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

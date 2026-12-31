@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-tail",
+  "source": "n47.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-alias",
+    "finding:gaba-echo-paths"
+  ],
+  "context": "Mouse Gabbr1 cDNA annotation sensitivity.",
+  "endpoint": "Positions reclassified after transcript extension",
+  "finding": "763 of 890 historical A-specific 75-base positions also fit a longer B annotation.",
+  "limits": "The exact legacy index and its error model have not been verified.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "5848d38a6e7bf2443c83bd4e1ab114e250c5f5a0",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

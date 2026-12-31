@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-overlap",
+  "source": "n54.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-schedule",
+    "finding:gaba-echo-train"
+  ],
+  "context": "Mouse multipatch subset.",
+  "endpoint": "What varies at fixed connection and delay?",
+  "finding": "No strict within-group contrast for intervening target command in 253 excitatory and 903 inhibitory route, delay and clamp combinations.",
+  "limits": "Aggregate overlap hides different routes. No causal estimate.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "db7fb4d24dac561872a06a089aa59dac98463ce8",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

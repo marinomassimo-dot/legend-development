@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-decode",
+  "source": "n10.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-blank",
+    "finding:gaba-echo-weak"
+  ],
+  "context": "Same visual sequences, mouse.",
+  "endpoint": "Signal count and identity",
+  "finding": "The gain in a history-specific decoder is sensitive to balancing spike counts.",
+  "limits": "A count adjustment can remove a genuine rate code. No behavioral benefit established.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-visual-behavior-neuropixels-050"
+  ],
+  "source_blob": "980d16b677722089d7d48b9ed4f8ba34032b647a",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
