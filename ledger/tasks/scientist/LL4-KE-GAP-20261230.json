@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Decision branches, energetic cost, compound vetoes and verified replay.",
+  "CURRENT_STATE": "Retain conditional recruitment first. Distinct signs on two recipients and possible upstream costs could reverse the best comparison.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1293,6 +1293,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        }
+      ]
+    },
+    "OBJ_42": {
+      "order": 42,
+      "steps": [
+        {
+          "step": "What discriminates a timing loss?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What happens after vesicle reuse?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which compound would earn a comparison?",
+          "status": "TODO"
+        },
+        {
+          "step": "What can be independently verified and what remains open?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
