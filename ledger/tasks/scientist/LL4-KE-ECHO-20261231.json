@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Define the functional fork",
+  "CURRENT_STATE": "Test whether any current compound comparison already answers the question",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2835,6 +2835,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
         }
       ]
+    },
+    "OBJ_93": {
+      "order": 93,
+      "steps": [
+        {
+          "step": "State the discriminating cellular signal",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Bound the baseline denominator error",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Separate timing from receptor sensitivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Falsify the missing branch against alternatives",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3578,6 +3608,14 @@
     "decision": "Withhold transfer of the conditional kinase ratio after checking human starts",
     "gap": "Sparse denominator and mixed human samples",
     "next": "Define the functional fork",
+    "release": "Local only"
+  },
+  "WAVE_93_RESULT": {
+    "utc": "2026-12-31T14:41:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md",
+    "decision": "Make receptor sensitivity versus background tone a falsifiable alternative",
+    "gap": "Local ligand and endogenous sensitivity have not been measured together",
+    "next": "Test whether any current compound comparison already answers the question",
     "release": "Local only"
   }
 }

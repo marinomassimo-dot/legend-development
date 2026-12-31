@@ -94,3 +94,4 @@ run availability_zone "$HIP" "$NUC"
 run kinase "$BULK" "${ADKREF:?}"
 run kinase_test "$BULK"
 run kinase_human "${EARLY:?}" "$ISO"
+run tonic
