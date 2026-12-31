@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Audit the receptor-retention probe and its adverse comparator while the new streams complete.",
+  "CURRENT_STATE": "Localize initiation changes before assigning receptor availability",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2025,6 +2025,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
         }
       ]
+    },
+    "OBJ_66": {
+      "order": 66,
+      "steps": [
+        {
+          "step": "Does R1-Pep preserve a baclofen response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Is the interval identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Does subsequent electrical work improve?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Is there a selective delivery or rescue claim available?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2552,6 +2582,14 @@
     "decision": "Withhold promoter replication after strand-specific recount and chromosome coverage audit",
     "gap": "Single H9 libraries with different assays and no usable raw precursor control.",
     "next": "Audit the receptor-retention probe and its adverse comparator while the new streams complete.",
+    "release": "Local only"
+  },
+  "WAVE_66_RESULT": {
+    "utc": "2026-12-31T13:59:50+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md",
+    "decision": "Separate restoration of cortical agonist current from preservation of weak input",
+    "gap": "Exposure and usable output unknown",
+    "next": "Localize initiation changes before assigning receptor availability",
     "release": "Local only"
   }
 }
