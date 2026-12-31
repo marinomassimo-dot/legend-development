@@ -47,6 +47,11 @@
       "utc": "2026-12-31T00:38:00+00:00",
       "status": "received",
       "detail": "gap10fresh. Medium requested, Explore First 3.5 Experimental. No previous verdict given. Same-sweep disconnected comparison, forward kernels and injected delayed events. Adopt injection and negative controls. Calibrate to voltage only."
+    },
+    "G12-F": {
+      "utc": "2026-12-31T02:34:26+00:00",
+      "status": "dispatching",
+      "detail": "Fresh empty context independent prioritization, background reader. Public preclinical evidence only."
     }
   },
   "AUTHORISED_QUEUE": {
