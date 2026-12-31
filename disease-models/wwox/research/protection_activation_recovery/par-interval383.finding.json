@@ -1,0 +1,29 @@
+{
+  "id": "par-interval383",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 29,
+  "topics": [
+    "PVALB",
+    "KCNB1",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-current382",
+    "finding:par-presoma383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Initial timing",
+  "finding": "First latency added predictive value at 500 and 600 pA across detectors. At 800 pA the direction varied.",
+  "limits": "Motor cortex soma only, in the same animals as the previous fit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "44592df27dc2c3e70fdcb889f73d0f43ed9082e5",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

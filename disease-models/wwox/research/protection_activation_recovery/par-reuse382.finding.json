@@ -1,0 +1,30 @@
+{
+  "id": "par-reuse382",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "meaning382.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "DNM1"
+  ],
+  "related": [
+    "finding:par-carrier382",
+    "finding:par-reuse381"
+  ],
+  "context": "WWOX · cycle 382 · public research",
+  "endpoint": "Reuse criterion",
+  "finding": "Spontaneous currents can persist when evoked inhibition fails. Test whether a recycled cohort responds to the next command.",
+  "limits": "Distinct release responses need not identify separate pools.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.21",
+  "evidence_sets": [
+    "pmid-20107062",
+    "pmid-30093538",
+    "pmid-17220885"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2eb6cef3b624d3ca48e1983dee349555054a24",
+  "portfolio": "RP-082",
+  "pmid": "20107062"
+}

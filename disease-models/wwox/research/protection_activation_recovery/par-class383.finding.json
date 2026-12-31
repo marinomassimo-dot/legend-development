@@ -1,0 +1,28 @@
+{
+  "id": "par-class383",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 19,
+  "topics": [
+    "MPC2",
+    "MPC1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-sugar383",
+    "finding:par-fuel383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Matched sources",
+  "finding": "Relative Mpc2 contrasts against other inhibitory cells of 0.745 and 0.759 weaken markedly against excitatory neurons.",
+  "limits": "Sparse shared animals under a mosaic design. Cell type assignment and weights can drive the comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "44592df27dc2c3e70fdcb889f73d0f43ed9082e5",
+  "portfolio": "RP-082"
+}

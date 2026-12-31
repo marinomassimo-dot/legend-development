@@ -10,6 +10,30 @@ From cycle 55 onwards, the shared time in delivery method field `updated_at` rec
 
 Three tier gains and five tier declines follow changes in scientific priority. Each ID retains its own exposure constraint. The revised explanation separates oral ALA availability from unverified common exposure with ALCAR. Neither top-tier pairing has verified joint brain availability.
 
+### Cycle 384 · 2026-12-31 12:50:09 UTC
+
+[Paired delivery review](2026-12-31.23.json) · [Evidence and decision](../../protection_activation_recovery/spend384.md)
+
+Maintain the existing pairs. More GABA or a wider vascular response does not demonstrate that both agents reach a useful site together.
+
+### Cycle 383 · 2026-12-31 12:28:19 UTC
+
+[Paired delivery review](2026-12-31.22.json) · [Evidence and decision](../../protection_activation_recovery/clue383.md)
+
+Keep both pyruvate partnerships conditional. A matched RNA contrast is insufficient to infer pyruvate transport or pediatric co-exposure.
+
+### Cycle 382 · 2026-12-31 11:34:19 UTC
+
+[Paired delivery review](2026-12-31.21.json) · [Evidence and decision](../../protection_activation_recovery/meaning382.md)
+
+No transfer change. Glutamate-terminal MPC blockade and separate sodium channel physiology establish no joint exposure.
+
+### Cycle 381 · 2026-12-31 11:04:56 UTC
+
+[Paired delivery review](2026-12-31.20.json) · [Evidence and decision](../../protection_activation_recovery/response381.md)
+
+Keep SFN plus creatine in B, glutamine plus pyruvate in C, pyruvate plus NAC in D. No joint neuronal window established.
+
 ### Cycle 380 · 2026-12-31 07:56:00 UTC
 
 [Paired delivery review](2026-12-31.18.json) · [Evidence and decision](../../protection_activation_recovery/synthesis380.md)

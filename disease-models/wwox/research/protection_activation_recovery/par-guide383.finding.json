@@ -1,0 +1,28 @@
+{
+  "id": "par-guide383",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 21,
+  "topics": [
+    "MPC2",
+    "SST",
+    "PVALB",
+    "LAMP5"
+  ],
+  "related": [
+    "finding:par-class383"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Subclass challenge",
+  "finding": "Opposition is stronger with Sst than Lamp5 comparators. Randomized ten-gene maxima often reach the pooled contrast.",
+  "limits": "Overlapping samples. Only 28 tagged Sst nuclei in that comparison and the labels may not be exchangeable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "44592df27dc2c3e70fdcb889f73d0f43ed9082e5",
+  "portfolio": "RP-082"
+}

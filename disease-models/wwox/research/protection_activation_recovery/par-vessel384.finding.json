@@ -1,0 +1,27 @@
+{
+  "id": "par-vessel384",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "spend384.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-spatial384"
+  ],
+  "context": "WWOX · cycle 384 · public research",
+  "endpoint": "Later dilation",
+  "finding": "All seven vessel rows rose between early and later windows after a 4 s 40 Hz command.",
+  "limits": "Six mice. Sign reversal is timing-sensitive. Blood flow cannot specify terminal supply.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.23",
+  "evidence_sets": [
+    "pmid-41362612"
+  ],
+  "show_limits": true,
+  "source_blob": "86c69f0055f076c5fd2676e78a526d73d003716f",
+  "portfolio": "RP-082",
+  "pmid": "41362612"
+}

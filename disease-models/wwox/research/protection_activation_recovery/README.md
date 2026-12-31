@@ -637,3 +637,11 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 379 · Match elapsed time and work separately](range379.md) · Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.
 
 [Cycle 380 · When less oxidation can coincide with less transmitter output](synthesis380.md) · Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response.
+
+[Cycle 381 · A better difference can conceal fewer responses](response381.md) · Separate correct responses from the background. Retain the timing and vesicle comparison.
+
+[Cycle 382 · What survives to the next image?](meaning382.md) · Keep direct and circuit recruitment separate. An improvement after a gap does not establish efficiency per spike.
+
+[Cycle 383 · Which clock and which reserve?](clue383.md) · Prioritize the cost of recruitment and early voltage timing at matched input. A fixed offset reproduced most of the apparent gain.
+
+[Cycle 384 · Can a larger release spend the next response?](spend384.md) · Keep early timing and total expenditure separate. Test whether the same input buys enough prompt control after a first use.

@@ -1,0 +1,29 @@
+{
+  "id": "par-onset384",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "spend384.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "KCNC1",
+    "KCNB1"
+  ],
+  "related": [
+    "finding:par-spatial384",
+    "finding:par-interval383"
+  ],
+  "context": "WWOX · cycle 384 · public research",
+  "endpoint": "Latency selection",
+  "finding": "At equal initial counts the earlier responder is often less likely to meet a late spike criterion.",
+  "limits": "Timing association after matching a downstream quantity. No channel mechanism established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.23",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "86c69f0055f076c5fd2676e78a526d73d003716f",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

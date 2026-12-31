@@ -1,0 +1,29 @@
+{
+  "id": "par-ready384",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "spend384.md",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "STXBP1",
+    "UNC13A"
+  ],
+  "related": [
+    "finding:par-asynchrony384",
+    "finding:par-reuse382"
+  ],
+  "context": "WWOX · cycle 384 · public research",
+  "endpoint": "Readiness",
+  "finding": "Mouse partial Munc18-1 loss increased inhibitory depression. Recovery can differ with the mode of depletion.",
+  "limits": "The numerical 1.8 versus 2.9 s comparison is excitatory.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.23",
+  "evidence_sets": [
+    "pmid-17110441"
+  ],
+  "show_limits": true,
+  "source_blob": "86c69f0055f076c5fd2676e78a526d73d003716f",
+  "portfolio": "RP-082",
+  "pmid": "17110441"
+}

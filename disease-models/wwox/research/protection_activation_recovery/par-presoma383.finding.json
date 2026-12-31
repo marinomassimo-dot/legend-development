@@ -1,0 +1,27 @@
+{
+  "id": "par-presoma383",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "clue383.md",
+  "line": 5,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-probe381",
+    "finding:par-compete382"
+  ],
+  "context": "WWOX · cycle 383 · public research",
+  "endpoint": "Two clocks",
+  "finding": "At 125 ms the mean early difference changed from 0.147 to 0.270 mV with the clock anchored on the recorded presynaptic spike.",
+  "limits": "Voltage at successful trains, no observation of terminal arrival or ensuing target spiking.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.22",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "44592df27dc2c3e70fdcb889f73d0f43ed9082e5",
+  "portfolio": "RP-082"
+}

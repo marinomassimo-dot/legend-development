@@ -8603,3 +8603,47 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Mouse cortical pyramidal current steps, juvenile rat circulation and fetal sheep background EEG do not measure inhibitory recruitment in WOREE. No oral pediatric coexposure is established.
 - RP-082. See disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/README.md and findings galeno-sulfur-weak, galeno-sulfur-flow and galeno-sulfur-overlap.
 - **Not medical advice.**
+
+### DL-MECH-475 — Can a stronger real minus control difference conceal fewer useful events?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 381 · RP-082.
+- **Causal statement:** A quieter baseline during a sustained response could inflate the apparent selectivity of a probe.
+- **Falsifying experiment / counter:** Consistent gains in absolute evoked output while both baselines are stable would weaken this explanation.
+- **Transfer limit to WWOX:** Mouse voltage thresholds, healthy RNA and separate pharmacology studies cannot demonstrate WWOX rescue.
+- [Cycle 381 · A better difference can conceal fewer responses](protection_activation_recovery/response381.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-476 — Does an apparent gain in sustained inhibition depend on equalizing the first response?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 382 · RP-082.
+- **Causal statement:** Lower utilization or different recruitment might preserve late voltage despite a deficit at fixed input.
+- **Falsifying experiment / counter:** Command-matched recovery and a stable early transfer function with equal spike arrivals would argue against this.
+- **Transfer limit to WWOX:** Healthy mouse visual and motor readouts, Scn1a circuitry and separate hippocampal cultures cannot localize WWOX dysfunction.
+- [Cycle 382 · What survives to the next image?](protection_activation_recovery/meaning382.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-477 — Is a larger early event after re-alignment mostly a fixed delay or trial-specific variability?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 383 · RP-082.
+- **Causal statement:** Somatic timing could account for early voltage change independently of reserve.
+- **Falsifying experiment / counter:** An equivalent gain after a fixed offset weakens a trial-specific account. Compare absolute response after matching arrival.
+- **Transfer limit to WWOX:** The analog clock is somatic. Direct vesicle timing and recipient control are unobserved, with no replicated WWOX metabolic effect.
+- [Cycle 383 · Which clock and which reserve?](protection_activation_recovery/clue383.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-478 — Does additional GABA simply spread release in time and raise first expenditure?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 384 · RP-082.
+- **Causal statement:** Demand after an apparently normal first peak depends on total release, onset and active-zone availability.
+- **Falsifying experiment / counter:** Compare two separate matches for early useful inhibition and total first cost. Faster depression alone is inconclusive if absolute late action improves.
+- **Transfer limit to WWOX:** Synapsin rescue culture, adult mouse vessels, healthy motor cortex and mosaic RNA are distinct settings. No functional WWOX comparison of the pairs.
+- [Cycle 384 · Can a larger release spend the next response?](protection_activation_recovery/spend384.md) · RP-082
+- **Not medical advice.**

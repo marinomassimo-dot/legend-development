@@ -1,0 +1,29 @@
+{
+  "id": "par-reference384",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "spend384.md",
+  "line": 13,
+  "topics": [
+    "MPC2",
+    "MPC1",
+    "PVALB",
+    "SST"
+  ],
+  "related": [
+    "finding:par-class383",
+    "finding:par-guide383"
+  ],
+  "context": "WWOX · cycle 384 · public research",
+  "endpoint": "Matched subclasses",
+  "finding": "Within close-depth common mouse overlap the relative PV to Sst Mpc2 change was 1.01 or 0.675 depending on control.",
+  "limits": "Small changing subset of public mosaic nuclei. No activity or preferential uptake inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.23",
+  "evidence_sets": [
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "86c69f0055f076c5fd2676e78a526d73d003716f",
+  "portfolio": "RP-082"
+}

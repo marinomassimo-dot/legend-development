@@ -1,0 +1,29 @@
+{
+  "id": "par-current382",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "meaning382.md",
+  "line": 19,
+  "topics": [
+    "KCNB1",
+    "KCNC1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-drive381",
+    "finding:par-compete382"
+  ],
+  "context": "WWOX · cycle 382 · public research",
+  "endpoint": "Common cells",
+  "finding": "The initial count improved point prediction of late firing across all nine current and detection choices. Kcnb1 did not.",
+  "limits": "Same healthy mouse motor cortex cells. Not a vascular or transmitter assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.21",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "7e2eb6cef3b624d3ca48e1983dee349555054a24",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

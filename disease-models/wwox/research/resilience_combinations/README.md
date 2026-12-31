@@ -2322,3 +2322,27 @@ Retain the redox comparison with explicit functional counterevidence. Compare ti
 [Research review](2026-12-31.19.json) · [Shared functional method](functional_review.md) · [All decisions and sensitivities](functional_reassessment_20261231.md)
 
 All 90 comparisons reassessed, including 50 holds and seven triples. Four research cases strengthened and eleven weakened. Only time-resolved evidence at comparable work can distinguish useful function from lower activity. Earlier positions are preserved in the previous editions.
+
+### Cycle 381 · 2026-12-31 11:04:56 UTC
+
+[Cycle 381 · A better difference can conceal fewer responses](../protection_activation_recovery/response381.md) · [Paired review](2026-12-31.20.json)
+
+Separate correct responses from the background. Retain the timing and vesicle comparison.
+
+### Cycle 382 · 2026-12-31 11:34:19 UTC
+
+[Cycle 382 · What survives to the next image?](../protection_activation_recovery/meaning382.md) · [Paired review](2026-12-31.21.json)
+
+Keep direct and circuit recruitment separate. An improvement after a gap does not establish efficiency per spike.
+
+### Cycle 383 · 2026-12-31 12:28:19 UTC
+
+[Cycle 383 · Which clock and which reserve?](../protection_activation_recovery/clue383.md) · [Paired review](2026-12-31.22.json)
+
+Prioritize the cost of recruitment and early voltage timing at matched input. A fixed offset reproduced most of the apparent gain.
+
+### Cycle 384 · 2026-12-31 12:50:09 UTC
+
+[Cycle 384 · Can a larger release spend the next response?](../protection_activation_recovery/spend384.md) · [Paired review](2026-12-31.23.json)
+
+Keep early timing and total expenditure separate. Test whether the same input buys enough prompt control after a first use.
