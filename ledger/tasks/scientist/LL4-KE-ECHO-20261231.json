@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Crossed physiological currents with measured detection records.",
+  "CURRENT_STATE": "Separate 20 primary and 18 detection-supported preparations.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -345,6 +345,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
         }
       ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Can electrode, clock and sample records be joined reliably?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "Do zero or multiple detections cluster?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "How does the source quality criterion treat repeated detections?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "What support remains with both drivers and strict identity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -432,6 +462,14 @@
     "decision": "A matched reader improves after a gap. It loses the average gain after thinning on both panels.",
     "gap": "The matched spike count is downstream and does not identify energy demand or benefit in Wwox.",
     "next": "Crossed physiological currents with measured detection records.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-31T11:40:58+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md",
+    "decision": "550 drivers linked to all nine recorded commands. Counts reveal accepted double flags.",
+    "gap": "Presynaptic escape quality cannot prove propagation. Timing fixed within slice.",
+    "next": "Separate 20 primary and 18 detection-supported preparations.",
     "release": "Local only"
   }
 }
