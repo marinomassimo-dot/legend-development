@@ -50,3 +50,16 @@ for card in cards:
     assert hashlib.sha1(f'blob {len(b)}\0'.encode()+b).hexdigest()==card['source_blob']
     assert b.splitlines()[card['line']-1] and card['limits'] and card['show_limits']
 print(len(cards),'source anchors valid. Train, relay and inventory cross-checks passed.')
+a=[r for r in selected('local_overlap',quality='exact')if {r['observed'],r['check']}=={'spliceA','spliceAout'}]
+assert len(a)==12 and sum(int(r['n'])-int(r['both'])for r in a)==105 and sum(int(r['outside'])for r in a)==99
+for m in ['hip_S','hip_N','hip_global','ctx_S']:
+    a=selected('kinase_tpm',model=m)
+    def center(v):
+        return st.geometric_mean(float(r['S'])/float(r['L']) for r in a if ('KO'in r['library'])==v)
+    check(center(True)/center(False),one('kinase_balance',model=m,variable='S_L')['fold'])
+r=selected('kinase_human',quality='Q20')
+assert len(r)==6 and sum(int(v['L_join'])==0 for v in r)==1 and all(v['S_L_fold']=='NA' for v in r)
+for v in read('tonic'):
+    check(float(v['next'])/float(v['first']),v['ratio'])
+assert len(read('evidence_overlap'))==2*len(cards)-1
+print('Adjacent junction support, Adk denominators, response geometry and internal links verified.')

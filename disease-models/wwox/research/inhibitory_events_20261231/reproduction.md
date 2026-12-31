@@ -36,3 +36,23 @@ for i in "$F"/*.tsv; do cmp "$i" "$OUT/${i##*/}" || exit 1; done
 ```
 
 [Replay order](replay.sh) includes the fixed selection and seeded computations. In a fresh A leave out derived temporal, thinning and amplitude-plant caches if a full rebuild of those stages is desired. Reusing these stage caches only checks the corresponding aggregation and reporting. Bytes may vary across numerical libraries. Do not ignore a disagreement before checking denominators, missing rows, labels, solver diagnostics and individual terms. Use the same versioned ancestor scripts, not a separately edited copy. The comparison is exploratory and no source cohort was sampled again.
+
+## Additional inputs used by the late checks
+
+Before executing the replay above, also prepare and export the following directories. The scripts use the paths as directories, including EARLY and GROUPCACHE.
+
+* Run [relayraw.py](relayraw.py) with the environment above and the same recording cache as quietraw. Selection uses the archived [latepath.tsv](latepath.tsv). Record 212167 lacks the required timestamp. No inferred time is substituted.
+* **CTSS**. [GSE126075](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126075) processed GSM files listed in [the archived checksum list](../drug_repurposing/ethosuximide_20261123/results/raw_inputs.sha256). Also place the GSE126075_TPM gzipped table in ASSETS. [H9 check](n65.md) explains the incomplete control.
+* **MATURE**. [GSE150123](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150123) series matrix as 150123.gz and GSE150123_RAW.tar with processed counts. Checksums in [age.py](age.py).
+* **ADKREF**. Save [P55264-1.fasta](https://rest.uniprot.org/uniprotkb/P55264-1.fasta) and [P55264-2.fasta](https://rest.uniprot.org/uniprotkb/P55264-2.fasta) by those filenames. Compare protein hashes to [kinase_id.tsv](kinase_id.tsv). [UniProt](https://www.uniprot.org/uniprotkb/P55264/entry), CC BY 4.0, used for reference verification.
+* **EARLY**. The six SRR*.accepted.counts from the distinct [December 29 junction panel](../evoked_recovery_20261229/README.md), checked against ADK totals. OLD and EARLY use different panels on the same samples.
+* **GROUPCACHE**. Start with an empty directory. Use the existing LINK panel. The grouped scan consumes the same verified public six inputs as the linked analysis. Use available verified local copies to avoid duplicate traffic.
+
+```bash
+cp "$LINK/accepted.tsv" "$GROUPCACHE/"
+g++ -O3 -std=c++17 "$F/linked_groups.cpp" -lz -o "$GROUPCACHE/scan"
+python3 -B "$F/test_groups.py" "$GROUPCACHE"
+python3 -B "$P/inhibitory_charge_20261230/stream.py" "$GROUPCACHE"
+```
+
+Replaying the tables includes re-aggregation from verified caches. It does not retrieve every recording or resequence the libraries. The [offline validator](portable.py) needs standard Python only.

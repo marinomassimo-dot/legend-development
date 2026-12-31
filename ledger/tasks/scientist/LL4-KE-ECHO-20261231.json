@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Verify source overlap and independent replay",
+  "CURRENT_STATE": "Challenge state-related explanations",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2895,6 +2895,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
         }
       ]
+    },
+    "OBJ_95": {
+      "order": 95,
+      "steps": [
+        {
+          "step": "Validate the graph projection",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Reconcile regenerated blocks",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Add independent denominator tests",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Check external dependencies",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3654,6 +3684,14 @@
     "decision": "Retain the existing functional comparison holds and require absolute recovery",
     "gap": "No joint direct test of the two inferred defects",
     "next": "Verify source overlap and independent replay",
+    "release": "Local only"
+  },
+  "WAVE_95_RESULT": {
+    "utc": "2026-12-31T14:43:50+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md",
+    "decision": "Verify local graph readback, overlap and reproducible table coverage",
+    "gap": "Shared samples and changing upstream references",
+    "next": "Challenge state-related explanations",
     "release": "Local only"
   }
 }
