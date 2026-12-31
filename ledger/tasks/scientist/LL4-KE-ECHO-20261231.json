@@ -39,9 +39,9 @@
       "detail": "echo1fresh proposed mouse SynPhys 114916 plus three controls, decay subtraction, background injections, and rebound. Verified metadata and reused prior N12 and N36. Recheck target identity and clamp. No formal blind claim."
     },
     "E6-G": {
-      "utc": "2026-12-31T11:00:49+00:00",
-      "status": "dispatched",
-      "detail": "Galeno 2.0 background reader, fresh independent choice on weak signal vs background. Requested high, runtime inherited."
+      "utc": "2026-12-31T11:06:43+00:00",
+      "status": "received",
+      "detail": "Independent reader echo6gal proposed a noradrenergic control. Verified second pulse, mixed recruitment, weak stimulation, exposure, held secondary statistic in adrenergic.md. Bat paper numeric not independently replicated."
     }
   },
   "AUTHORISED_QUEUE": {
