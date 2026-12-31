@@ -38,3 +38,4 @@ if [[ -f $F/ctxr2qc.tsv ]];then
  run markers "$o" ctxr2
 fi
 run allstarts "$B/mates" "$o"
+run sham_test "$A" "$o"

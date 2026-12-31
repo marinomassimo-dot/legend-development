@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Shared input coverage, signed change, baseline and same-type controls.",
+  "CURRENT_STATE": "Known onset, unknown latency, slow decay and dispersed arrival.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -905,6 +905,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
         }
       ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "steps": [
+        {
+          "step": "Can both targets see the same negative command?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "Does the signed gap attenuate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "What happens under prehistory controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "Does a like-type contrast also shrink?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1133,6 +1163,14 @@
     "decision": "Nptn entry persists, the cortical Gabrg2 and pump forecasts fail.",
     "gap": "Paired reads and a mixed allele label.",
     "next": "Shared input coverage, signed change, baseline and same-type controls.",
+    "release": "Local only"
+  },
+  "WAVE_29_RESULT": {
+    "utc": "2026-12-31T07:15:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md",
+    "decision": "The control does not generally attenuate the gap.",
+    "gap": "Full history matching leaves four experiments.",
+    "next": "Known onset, unknown latency, slow decay and dispersed arrival.",
     "release": "Local only"
   }
 }
