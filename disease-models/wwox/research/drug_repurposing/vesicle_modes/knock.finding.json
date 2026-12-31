@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-knock",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VM93.md",
+  "source_blob": "f966386a9f6892085a613bee1d7b9ef5bc44165c",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "ATP6V1A",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-overlap",
+    "finding:vesicle-modes-reverse"
+  ],
+  "context": "Human induced neurons, five differentiations per group.",
+  "endpoint": "Does direct knockdown of V1A decrease WWOX RNA?",
+  "finding": "ATP6V1A ratios 0.118 and 0.103. WWOX 0.971 and 1.019.",
+  "limits": "Unchallenged and challenged arms in one study. No drug intervention in these libraries.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse128367"
+  ],
+  "show_limits": true
+}

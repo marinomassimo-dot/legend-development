@@ -1,0 +1,30 @@
+{
+  "id": "par-zero359",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "acceptor359.md",
+  "line": 9,
+  "topics": [
+    "SQOR",
+    "ETHE1",
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-disposal358",
+    "finding:par-specific359"
+  ],
+  "context": "WWOX · cycle 359 · public research",
+  "endpoint": "Detectability",
+  "finding": "Zero Sqor detections in the tagged cortical Pvalb group is expected often under stratum exchangeability.",
+  "limits": "Positive marginal shifts in other genes cannot demonstrate coupling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.82",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "4a7dab05949abc19fa372779bda3dc5c4debcaa5",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

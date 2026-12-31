@@ -1,0 +1,29 @@
+{
+  "id": "par-sur363",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "channel363.md",
+  "line": 7,
+  "topics": [
+    "ABCC8",
+    "KCNJ11",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-passive363",
+    "finding:par-absolute361"
+  ],
+  "context": "WWOX · cycle 363 · public research",
+  "endpoint": "Subunit and transfer",
+  "finding": "An Abcc8 gain in both RNA definitions occurs in 819 of 1000 mouse resamples against identity and 468 with passive features.",
+  "limits": "Prediction in untreated cortex does not identify a channel partner.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "b86b7e34ca3aedb086e1655c1c50bda380d94d71",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-anion",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM114.md",
+  "source_blob": "497c654c2f71760de5e952169daf6670500771be",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Chloride",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-modes-coupling",
+    "finding:vesicle-modes-routing",
+    "finding:vesicle-modes-state"
+  ],
+  "context": "Rat brain vesicle fractions, Fig. 6.",
+  "endpoint": "Is acidification evidence for a distinct starting state?",
+  "finding": "Chloride supported acidification in both isolates while the glutamate effect was absent in the VGAT fraction.",
+  "limits": "Unequal pump recovery and signal amplification. The mixed fraction does not isolate glutamatergic vesicles.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-10864948"
+  ],
+  "show_limits": true
+}

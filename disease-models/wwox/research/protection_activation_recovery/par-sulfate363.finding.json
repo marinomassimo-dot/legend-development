@@ -1,0 +1,30 @@
+{
+  "id": "par-sulfate363",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "channel363.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Sulfate",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-stage363",
+    "finding:par-synapse362"
+  ],
+  "context": "WWOX · cycle 363 · public research",
+  "endpoint": "Alternative route",
+  "finding": "Sulfate availability to developing perineuronal nets could change recruitment independently of acute current effects.",
+  "limits": "A net or puncta result cannot establish an evoked synaptic benefit in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-31780643",
+    "pmid-33945789"
+  ],
+  "show_limits": true,
+  "source_blob": "b86b7e34ca3aedb086e1655c1c50bda380d94d71",
+  "portfolio": "RP-082",
+  "pmid": "31780643"
+}

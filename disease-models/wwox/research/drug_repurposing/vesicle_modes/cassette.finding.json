@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-cassette",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM12.md",
+  "source_blob": "5f1139398f011e0deadbce265d1d8fe875791436",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "TBC1D24"
+  ],
+  "related": [
+    "finding:vesicle-modes-annotation",
+    "finding:vesicle-modes-routing"
+  ],
+  "context": "Cell-line cerebral organoids, two control and four knockout libraries.",
+  "endpoint": "Is TBC1D24 splice direction resolved?",
+  "finding": "No included junction hits among the two controls with four and seven bypass hits. Low counts can explain the apparent difference.",
+  "limits": "Opposite junctions can share reads. No assignment of a functional protein or vesicular change.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse156243"
+  ],
+  "show_limits": true
+}

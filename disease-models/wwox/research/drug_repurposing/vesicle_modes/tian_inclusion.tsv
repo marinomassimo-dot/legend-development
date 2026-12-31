@@ -1,0 +1,5 @@
+group	WWOX_rows	indices
+survival_pooled_validation_sgRN	3	6155,6156,6157
+redox_pooled_validation_sgRNA_s	0	NA
+CRISPRi_CROP-seq	2	362,363
+CRISPRa_CROP-seq	0	NA

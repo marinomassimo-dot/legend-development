@@ -1,0 +1,36 @@
+{
+  "id": "par-short367",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "break367.md",
+  "line": 9,
+  "topics": [
+    "GRIN2A",
+    "GRIN2B",
+    "TRPM4",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-receptor367",
+    "finding:par-msm2",
+    "finding:par-gr180"
+  ],
+  "context": "WWOX · cycle 367 · public research",
+  "endpoint": "One short transcript",
+  "finding": "One processed transcript reverses the hippocampal all-transcript ratio comparison. The apparent shared change with organoids cannot be used to assign a receptor shift.",
+  "limits": "Different assays and cell samples. Gene counts in organoids do not resolve coding variants.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.05",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158681",
+    "gse158682",
+    "gse158684",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "402099c9f433a3d9608efdbd6acff6f7c35c0ccc",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

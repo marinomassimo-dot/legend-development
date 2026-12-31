@@ -1,0 +1,27 @@
+{
+  "id": "gaba-gap-calibration",
+  "source": "n13.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-gap-clamp",
+    "finding:gaba-gap-negative"
+  ],
+  "context": "Known equal-area redistribution on recorded mouse control backgrounds.",
+  "endpoint": "Direction error in timing assignment",
+  "finding": "A two-window template choice recognized 5/18 imposed delays and classified 9/18 as low amount. Nine windows recognized 9/18.",
+  "limits": "Synthetic perturbations and reused backgrounds. Template and scale specific. No diagnostic accuracy in WWOX.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "a794c20d2f3f5d199a4df7d1dc423811bff6a93e",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

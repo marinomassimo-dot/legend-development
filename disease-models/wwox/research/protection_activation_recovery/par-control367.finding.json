@@ -1,0 +1,33 @@
+{
+  "id": "par-control367",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "break367.md",
+  "line": 11,
+  "topics": [
+    "Probenecid",
+    "NAC",
+    "Pharmacokinetics"
+  ],
+  "related": [
+    "finding:par-availability367",
+    "finding:par-pair366"
+  ],
+  "context": "WWOX · cycle 367 · public research",
+  "endpoint": "Exposure versus action",
+  "finding": "A partner affecting total NAC exposure also acts on events alone in another rat model. Keep a concentration-matched control.",
+  "limits": "Different species, models, collection windows and disease processes. No joint benefit established in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.05",
+  "evidence_sets": [
+    "pmid-27278858",
+    "pmid-42032841",
+    "pmid-26830358",
+    "pmid-29742587",
+    "pmid-28686657"
+  ],
+  "show_limits": true,
+  "source_blob": "402099c9f433a3d9608efdbd6acff6f7c35c0ccc",
+  "portfolio": "RP-082",
+  "pmid": "27278858"
+}

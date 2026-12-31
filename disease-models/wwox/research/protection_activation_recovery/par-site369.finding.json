@@ -1,0 +1,31 @@
+{
+  "id": "par-site369",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "interface369.md",
+  "line": 5,
+  "topics": [
+    "KATP",
+    "KCNJ8",
+    "ABCC9",
+    "Hydrogen sulfide"
+  ],
+  "related": [
+    "finding:par-direct368"
+  ],
+  "context": "WWOX · cycle 369 · public research",
+  "endpoint": "Molecular identity",
+  "finding": "Kir6.1 and SUR2B modification assignments differ by preparation. Direct transfer to a neuronal complex is unresolved.",
+  "limits": "Mutations and functional signals are specific to their systems.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.07",
+  "evidence_sets": [
+    "pmid-21980127",
+    "pmid-25552582",
+    "pmid-23115325"
+  ],
+  "show_limits": true,
+  "source_blob": "0ec4fc3592154ada86766939a8a70c684da4a677",
+  "portfolio": "RP-082",
+  "pmid": "21980127"
+}

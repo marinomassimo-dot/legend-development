@@ -1,0 +1,34 @@
+{
+  "id": "par-route369",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "interface369.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Neurovascular coupling",
+    "KATP"
+  ],
+  "related": [
+    "finding:par-opposition369",
+    "finding:par-site369",
+    "finding:par-chemical368"
+  ],
+  "context": "WWOX · cycle 369 · public research",
+  "endpoint": "Sulfur challenge",
+  "finding": "A sulfur response could act via vessels or inflammatory signaling while sparing a neural KATP mechanism.",
+  "limits": "Donor exposures and disease models differ. Neither necessary route nor paired benefit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.07",
+  "evidence_sets": [
+    "pmid-37442198",
+    "pmid-22360462",
+    "pmid-21421823",
+    "pmid-31594422"
+  ],
+  "show_limits": true,
+  "source_blob": "0ec4fc3592154ada86766939a8a70c684da4a677",
+  "portfolio": "RP-082",
+  "pmid": "37442198"
+}

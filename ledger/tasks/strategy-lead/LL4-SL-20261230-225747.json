@@ -1,0 +1,1366 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "strategy-lead",
+  "PRIORITY": "Operator",
+  "ACCEPTANCE_CRITERIA": "Four linked decisions and next questions per cycle, local registries, graph, paired timestamped rankings, report, self-evaluation.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent reader when consequential. No clinical claims.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "staging conflict"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Plan before each new analysis",
+    "Link four answers and remaining uncertainty",
+    "Validate derived views and paired decisions",
+    "Close window and report"
+  ],
+  "TASK_ID": "LL4-SL-20261230-225747",
+  "OBJECTIVE": "LEGEND Loop 4. Nine hours of public research on NAC, sulfide, neuronal potassium conductance, matrix and evidence for the incremental value of redox combinations. Develop all four questions and follow their successors.",
+  "SCOPE": "Public disease-level inputs only. No individual information. No remote publication, clinical recommendation, change of laboratory state or recurring program.",
+  "START_UTC": "2026-12-30T22:57:47Z",
+  "DEADLINE_UTC": "2026-12-31T07:57:47Z",
+  "BASE": "a796188370056e4889c885ddde4217c3a13164da",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/protection_activation_recovery/branch356.md",
+    "disease-models/wwox/research/protection_activation_recovery/sulfur355.md"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/protection_activation_recovery on task/sl-loop4-357",
+  "INTERNAL_EDGES": [
+    "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_357": {
+      "order": 357,
+      "started": "2026-12-30T22:58:27Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/branch356.md",
+      "steps": [
+        {
+          "step": "Which public neuronal perturbations distinguish sulfur turnover from de novo GSH at comparable oxidative load?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md"
+        },
+        {
+          "step": "Can KATP and Kv7 be separated during recovery by the timing of the current in identified neurons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md"
+        },
+        {
+          "step": "Can extracellular matrix organization predict errors after the first correct spike independently of cell maturity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md"
+        },
+        {
+          "step": "Which independent data include component exposure, repeated output and cell-specific oxidative measures in the same preparation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.80.json"
+        }
+      ],
+      "finished": "2026-12-30T23:03:10Z"
+    },
+    "OBJ_358": {
+      "order": 358,
+      "started": "2026-12-30T23:03:20Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
+      "steps": [
+        {
+          "step": "Can the C73 site couple protection from irreversible injury to an opposite change in excitability?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md"
+        },
+        {
+          "step": "Which sulfide handling genes are detectably altered in public WWOX tissue, with appropriate denominators?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md"
+        },
+        {
+          "step": "Is the late-response marker gain robust to resampling the mice and refitting the models?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md"
+        },
+        {
+          "step": "Is pyruvate actually interfering with NAC-derived neuronal sulfur, or only changing a redox reporter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.81.json"
+        }
+      ],
+      "finished": "2026-12-30T23:12:21Z"
+    },
+    "OBJ_359": {
+      "order": 359,
+      "started": "2026-12-30T23:12:21Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
+      "steps": [
+        {
+          "step": "Does the SQOR direction survive comparison within Xist and Y marker profiles?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md"
+        },
+        {
+          "step": "Do sulfur genes differ relative to one another and to a mitochondrial reference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md"
+        },
+        {
+          "step": "Which measurements exist within cell classes in public postnatal mosaic tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md"
+        },
+        {
+          "step": "Is there a direct link between CoQ availability and direction of sulfide disposal, independent of NAC?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.82.json"
+        }
+      ],
+      "finished": "2026-12-30T23:15:27Z"
+    },
+    "OBJ_360": {
+      "order": 360,
+      "started": "2026-12-30T23:15:28Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md",
+      "steps": [
+        {
+          "step": "Can the excitatory Mpst increase be distinguished from mitochondrial abundance, technical dispersion and an anomalous litter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel360.md"
+        },
+        {
+          "step": "Is Ethe1 linked to Kcnq5 within Pvalb profiles after depth and source controls, or do the marginal shifts occur in different cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel360.md"
+        },
+        {
+          "step": "Is there direct brain evidence for reverse complex II at relevant oxygen levels, with a consequence for sulfur disposal?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel360.md"
+        },
+        {
+          "step": "Which functional comparison can distinguish higher acceptor turnover from more antioxidant protection and apparent channel normalization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel360.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.83.json"
+        }
+      ],
+      "finished": "2026-12-30T23:19:12Z"
+    },
+    "OBJ_361": {
+      "order": 361,
+      "started": "2026-12-30T23:19:12Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/parallel360.md",
+      "steps": [
+        {
+          "step": "Which sulfur and redox markers can be measured in identified healthy mouse neurons with same-cell response data?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/common361.md"
+        },
+        {
+          "step": "Can intrinsic early recruitment, late persistence and spontaneous firing be separated without choosing a channel in advance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/common361.md"
+        },
+        {
+          "step": "Is there direct evidence linking a specific quinone to SQOR and fumarate in neural tissue or only two parallel observations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/common361.md"
+        },
+        {
+          "step": "Which model or endpoint would veto a choice between a redox pair and a channel-directed comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/common361.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.84.json"
+        }
+      ],
+      "finished": "2026-12-30T23:21:26Z"
+    },
+    "OBJ_362": {
+      "order": 362,
+      "started": "2026-12-30T23:21:26Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/common361.md",
+      "steps": [
+        {
+          "step": "Can a competing family of channel markers improve fixed-input prediction after passive controls in unseen mice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/select362.md"
+        },
+        {
+          "step": "Can sulfur or GSH markers add information beyond the strongest non-sulfur alternative, without selecting on held-out outcomes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/select362.md"
+        },
+        {
+          "step": "Does early performance already account for any predictive gain for late recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/select362.md"
+        },
+        {
+          "step": "Which direct human or neuronal evidence would overturn the passive explanation or change the value of NAC combinations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/select362.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-30.85.json"
+        }
+      ],
+      "finished": "2026-12-30T23:43:56Z"
+    },
+    "OBJ_363": {
+      "order": 363,
+      "started": "2026-12-30T23:43:57Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/select362.md",
+      "steps": [
+        {
+          "step": "Could conditioning on passive properties remove a KATP or Kv7 signal that acts through initial state?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
+        },
+        {
+          "step": "Which subunit, dose of electrical input or cell class explains a reproducible increment, if any?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
+        },
+        {
+          "step": "Does the Kcnq5 shift persist under a development-related marker comparison built only from control profiles?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
+        },
+        {
+          "step": "Is there direct evidence that a precursor changes transmission onto an inhibitory cell independently of an intrinsic current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.json"
+        }
+      ],
+      "finished": "2026-12-31T00:24:35Z"
+    },
+    "OBJ_364": {
+      "order": 364,
+      "started": "2026-12-31T00:24:35Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/channel363.md",
+      "steps": [
+        {
+          "step": "Does developmental sulfate supply reproduce an NAC effect, and does the timing distinguish it from rapid sulfur signaling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Do sulfate activation, matrix sulfation and PV markers behave similarly after Wwox loss and reduced sulfate transport?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Could Abcc8 track a passive size difference or a channel partner other than Kir6.2?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Which functional or tracing result would distinguish a change of matrix substrate supply from an acute intrinsic effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.02.json"
+        }
+      ],
+      "finished": "2026-12-31T00:30:56Z"
+    },
+    "OBJ_365": {
+      "order": 365,
+      "started": "2026-12-31T00:30:56Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/partner364.md",
+      "steps": [
+        {
+          "step": "Can choroid plexus markers explain the Slc13a4 signal in Wwox models relative to transporter heterozygosity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Do Wwox-tagged neurons with lower Abcc8 change Trpm4 and Kcnj11 differently under matched conditions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Is the predictive information of Abcc8 exceptional relative to similarly expressed transcripts in the same cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Which direct sulfide, Kv7 or TRPM4 result could distinguish a protective brake from reduced useful inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.03.json"
+        }
+      ],
+      "finished": "2026-12-31T02:06:47Z"
+    },
+    "OBJ_366": {
+      "order": 366,
+      "started": "2026-12-31T02:06:48Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/direction365.md",
+      "steps": [
+        {
+          "step": "Does the post-selection Abcc8 gain at stronger input survive nonlinear passive adjustment, mouse omission and a shift in preparation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
+        },
+        {
+          "step": "Which cell states and other guide targets can account for the difference between the hippocampal subunit contrast and cortical PV Kcnq5?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
+        },
+        {
+          "step": "Can the damaging consequences of TRPM4 activity be separated pharmacologically from physiological induction of plasticity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
+        },
+        {
+          "step": "Is there a fair pharmacological comparison with Kv7 and with NAC-derived signaling that protects useful recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.04.json"
+        }
+      ],
+      "finished": "2026-12-31T02:29:08Z"
+    },
+    "OBJ_367": {
+      "order": 367,
+      "started": "2026-12-31T02:29:08Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/split366.md",
+      "steps": [
+        {
+          "step": "Does neuronal NAC exposure yield measured reactive sulfur in the same window and compartment as channel responses?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/break367.md"
+        },
+        {
+          "step": "Can developmental NMDA receptor context reverse a sulfide effect and is a coherent subunit shift evident in public WWOX models?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/break367.md"
+        },
+        {
+          "step": "Is the reported paired result distinguishable from simpler modulation including probenecid, and how should that affect NAC combinations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/break367.md"
+        },
+        {
+          "step": "Which markers predict the late response at fixed input above the information in initial output across the two RNA definitions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/break367.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.05.json"
+        }
+      ],
+      "finished": "2026-12-31T04:15:23Z"
+    },
+    "OBJ_368": {
+      "order": 368,
+      "started": "2026-12-31T04:15:23Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/break367.md",
+      "steps": [
+        {
+          "step": "Does the cortical Kcnq5 and Gpx1 separation recur in disjoint litter subsets, even if other perturbations select the most favorable pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md"
+        },
+        {
+          "step": "Can a joint redox and voltage signal recover information missed by single transcripts, or does it mostly predict entry?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md"
+        },
+        {
+          "step": "Can the product of NAC and sulforaphane chemistry be active in its own right, and does it preserve or oppose the redox mechanism?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md"
+        },
+        {
+          "step": "Which functional data separate a direct Kv7 redox effect from loss of presynaptic drive under repeated work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.06.json"
+        }
+      ],
+      "finished": "2026-12-31T05:19:37Z"
+    },
+    "OBJ_369": {
+      "order": 369,
+      "started": "2026-12-31T05:19:37Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md",
+      "steps": [
+        {
+          "step": "Does a direct sulfur modification of KATP transfer from vascular Kir6.1 to neuronal Kir6.2 with the relevant regulatory partner?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
+        },
+        {
+          "step": "Which neuronal or vascular population could receive the active signal, and can two RNAs be detected there beyond chance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
+        },
+        {
+          "step": "Does inhibiting a protective conductance rescue recruitment at the expense of the next response, and where does inhibition fail?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
+        },
+        {
+          "step": "Which existing pair distinguishes a local sulfur response from systemic delivery or a vascular effect without assuming that more NAC is better?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.07.json"
+        }
+      ],
+      "finished": "2026-12-31T05:30:30Z"
+    },
+    "OBJ_370": {
+      "order": 370,
+      "started": "2026-12-31T05:30:30Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/interface369.md",
+      "steps": [
+        {
+          "step": "Does a vascular KATP change in Wwox tissue survive a reference built from other pericyte markers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Can stable markers actually distinguish pericyte abundance, smooth muscle and endothelium in held-out source material?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Could an adenosine effect on perfusion work against the neuronal effect of adenosine, and on which time scale?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Which comparison can separate improved supply from weaker demand when testing the ranked compounds?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.08.json"
+        }
+      ],
+      "finished": "2026-12-31T05:34:58Z"
+    },
+    "OBJ_371": {
+      "order": 371,
+      "started": "2026-12-31T05:34:58Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/vessel370.md",
+      "steps": [
+        {
+          "step": "Could a changed balance of mural populations alone reproduce the subunit split, and which reference genes fail in surrounding brain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Can pannexin inhibition alter resting vascular tone enough to reverse an inference drawn from the incremental response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Does extracellular sulfide engage the same vascular gate as glucose deprivation, adenosine or probenecid?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Which active adjunct best separates delivery from a biological interaction, and which measurement would invalidate that distinction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.09.json"
+        }
+      ],
+      "finished": "2026-12-31T06:52:04Z"
+    },
+    "OBJ_372": {
+      "order": 372,
+      "started": "2026-12-31T06:52:04Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md",
+      "steps": [
+        {
+          "step": "Does developmental specification of pericytes change the Kcnj8, Abcc9 and Atp13a5 relationship near the age of the Wwox comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
+        },
+        {
+          "step": "Which cell types contribute to the shift in Cspg4 and the inferred vascular denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
+        },
+        {
+          "step": "Does direct NAC action on voltage or transmitter input make a sulfide intermediate unnecessary, and what would distinguish these mechanisms?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
+        },
+        {
+          "step": "Which public data allow first output, late function and recovery to be compared without selecting only responsive cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.10.json"
+        }
+      ],
+      "finished": "2026-12-31T06:58:46Z"
+    },
+    "OBJ_373": {
+      "order": 373,
+      "started": "2026-12-31T06:58:46Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/sources372.md",
+      "steps": [
+        {
+          "step": "Does stronger drive recruit formerly silent Pvalb cells and preserve firing at the end of the command in the same cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "At equal initial spike count, do differences across Pvalb, Sst and excitatory IT cells persist, or does the available overlap change the conclusion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "Is a fall in late activity at high load attributable to the detector, the order of steps or loss of electrical output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "Which published manipulation changes useful late inhibition while sparing recruitment, and what would rule out a Kv7 partner?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.11.json"
+        }
+      ],
+      "finished": "2026-12-31T07:04:54Z"
+    },
+    "OBJ_374": {
+      "order": 374,
+      "started": "2026-12-31T07:04:55Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/drive373.md",
+      "steps": [
+        {
+          "step": "Across all eligible Pvalb cells rather than selected losses, how often does a stable voltage criterion overcall late failure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Can the same cell be easy to recruit at weak drive yet lose spike quality at high drive, and what happens after accounting for passive electrical properties?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Which residual waveforms predict preserved axonal or synaptic output in independent primary evidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Which readouts would justify Kv3 modulation with a chloride partner versus a redox partner if waveform quality falls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.12.json"
+        }
+      ],
+      "finished": "2026-12-31T07:12:56Z"
+    },
+    "OBJ_375": {
+      "order": 375,
+      "started": "2026-12-31T07:12:56Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/quality374.md",
+      "steps": [
+        {
+          "step": "Does a transcript add a reproducible prediction of strong-drive late function after passive controls, measured under multiple event definitions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
+        },
+        {
+          "step": "Do the redox, sulfur and potassium candidates perform better than unrelated genes matched for detection and abundance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
+        },
+        {
+          "step": "Is the measured Kv3 membrane change separable from a stressed reference protein or a change in current gating?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
+        },
+        {
+          "step": "Which independent evidence could move AUT00206 plus NAC above either single agent, or keep it behind a chloride partner?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.13.json"
+        }
+      ],
+      "finished": "2026-12-31T07:42:58Z"
+    },
+    "OBJ_376": {
+      "order": 376,
+      "started": "2026-12-31T07:42:59Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/window375.md",
+      "steps": [
+        {
+          "step": "Is the long-to-short decrease more unusual than comparable changes across other two-product genes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Can a Pvalb-linked mixture predict long Kcnc1 without dividing both measurements by the same denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Does healthy long-read evidence isolate the developmental direction in identified interneurons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Which alternative explains a strong held-out marker when selecting markers anew fails to transfer, and what does that change for the drug comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.14.json"
+        }
+      ],
+      "finished": "2026-12-31T07:43:46Z"
+    },
+    "OBJ_377": {
+      "order": 377,
+      "started": "2026-12-31T07:43:46Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/state376.md",
+      "steps": [
+        {
+          "step": "Does a focal marker from the strong-drive study retain predictive gain at other currents, at fixed cell composition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
+        },
+        {
+          "step": "Can Kcnc1, Kcnb1 or Kcnq5 describe opposite effects at moderate and strong drive even if an average effect is small?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
+        },
+        {
+          "step": "Can the Pvalb signal be separated from a broad maturation signature using an independent Wwox perturbation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
+        },
+        {
+          "step": "Which residual function after NAC would favor a partner for inhibition rather than one for antioxidant supply?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.15.json"
+        }
+      ],
+      "finished": "2026-12-31T07:47:51Z"
+    },
+    "OBJ_378": {
+      "order": 378,
+      "started": "2026-12-31T07:47:51Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/demand377.md",
+      "steps": [
+        {
+          "step": "Do Ethe1 and Acan predict independently at 700 pA or depend on the same few animals?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Can Abcc8 distinguish failure at high drive after verified initial recruitment, and how sensitive is the comparison to a change in response scale?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Does the apparent Ethe1 shift survive consideration of other perturbations and co-detection with Acan in Wwox-targeted cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Which sign of a functional effect could be missed by pooling release frequency and postsynaptic response when judging the NAC pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.16.json"
+        }
+      ],
+      "finished": "2026-12-31T07:51:06Z"
+    },
+    "OBJ_379": {
+      "order": 379,
+      "started": "2026-12-31T07:51:08Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/joint378.md",
+      "steps": [
+        {
+          "step": "Does a higher stimulation rate cause loss of late inhibitory current within the same pair at fixed pulse number or only at a fixed elapsed time?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Do signs agree when comparing the absolute last response, the sum of sampled peaks and normalization by the first?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Which age and connection selection differences most threaten the comparison in a Kv3 model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Which readout could still distinguish NAC-related changes in initial recruitment from a KATP, Kv7 or Kv2 effect during sustained work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.17.json"
+        }
+      ],
+      "finished": "2026-12-31T07:52:37Z"
+    },
+    "OBJ_380": {
+      "order": 380,
+      "started": "2026-12-31T07:52:37Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/range379.md",
+      "steps": [
+        {
+          "step": "Does the 200 ms contrast in connected pairs extend to 40 and 120 Hz, and is it stable if the exact same columns are required across rates?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
+        },
+        {
+          "step": "Which of the sulfur, matrix and voltage marker conclusions survives removing each study family?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
+        },
+        {
+          "step": "Does agreement between biological and delivery rank identify a stronger mechanism or just a more feasible comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
+        },
+        {
+          "step": "Which public observation would reorder the leading NAC comparisons after accounting for the difference between recruitment and maintained inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.18.json"
+        }
+      ],
+      "finished": "2026-12-31T07:56:00Z"
+    }
+  },
+  "HANDOFFS": [
+    {
+      "id": "SUL-01",
+      "reader": "independent-strategy",
+      "brief": "Choose the next public comparison in a fresh context. New direction after contrasting brain and culture and differences between synaptic inputs and intrinsic output.",
+      "method": "Codex fresh context, model inherited because requested Sonnet unavailable, medium effort. Public packet only and Explore First 3.5. No prior judgment or scores.",
+      "state": "reconciled",
+      "utc": "2026-12-30T23:32:01Z",
+      "evidence": "Fresh public reader, Explore First 3.5 accessed, reported general familiarity and no prior verdict on this comparison. Proposed a maturity and subtype sensitivity on Pvalb Kcnq5 and keeping recruitment costs visible before matching voltage or successful spikes. Retain the latter independently of the already selected fixed-input analysis. Check maturity on a reference learned in controls to avoid recycling 248/249. The alternative of excitation onto inhibitory neurons remains live. This is strategy, no independent replication.",
+      "last_update": "2026-12-30T23:32:39Z"
+    },
+    {
+      "id": "SUL-02",
+      "reader": "public_disposition",
+      "brief": "What is the next scientific or pharmacological investment from discordant susceptibility and plasticity endpoints under the public evidence packet?",
+      "method": "Fresh context. Public packet only, independent attribution. Explore First 3.5 and checked-in Galeno 2.0. Codex default model, requested Sonnet unavailable.",
+      "state": "reconciled",
+      "utc": "2026-12-31T00:36:29Z",
+      "evidence": "Fresh independent method reader with general WWOX familiarity. Verified Explore First 3.5 Experimental and Galeno 2.0 references loaded, public packet only, no primary-source or exposure verification. Agrees with the pre-existing plasticity concern. New suggestion is to challenge an acute TRPM4 comparator head to head with Kv7 and preserve both absolute second response and plasticity. Retain the challenge, no paired selection or independent efficacy evidence.",
+      "last_update": "2026-12-31T00:37:02Z"
+    },
+    {
+      "id": "SUL-03",
+      "reader": "fresh_circuit",
+      "brief": "What should one investigate in the next two hours given mixed press and release of recruitment, public-guide marker contrasts and limits of the assay?",
+      "method": "Fresh, independent method reader with public packet only, no ranking or history, default Codex model, Explore First 3.5. No claims of independent validation.",
+      "state": "reconciled",
+      "utc": "2026-12-31T02:21:35Z",
+      "evidence": "Fresh context reader reported general topic familiarity but no exposure to the verdict and read Explore First 3.5. Emphasized exposure overlap during repeated activity. Give that question precedence over further channel attribution. Keep function at equal first output alongside absolute responses. The initial suppression denominator and buffered ATP concerns were already known.",
+      "last_update": "2026-12-31T02:26:17Z"
+    },
+    {
+      "id": "SUL-04",
+      "reader": "pulse_options",
+      "brief": "New direction from public redox, channel, partner and function data, shared evidence and time limit.",
+      "method": "Separate fresh method opinion. Codex default model, Explore First and Galeno. Public evidence packet and role skills only.",
+      "state": "reconciled",
+      "utc": "2026-12-31T04:19:53Z",
+      "evidence": "Fresh method reader reported prior thematic familiarity with NAC and inhibition. Explore First 3.5 and checked-in Galeno 2.0 loaded. Packet only, no primary-source claim. Suggested challenging NAC alone against direct opening if the first response improves but matched second output deteriorates. Retain the timing question as an independent alternative to intrinsic loss of function, with an explicit veto if the first response is suppressed. No nomination from the packet alone.",
+      "last_update": "2026-12-31T04:20:49Z"
+    },
+    {
+      "id": "SUL-05",
+      "reader": "alternate_369",
+      "brief": "Original scientific objective in public terms, timed vascular, transmitter and recruitment signals. Which direction now?",
+      "method": "Fresh strategic reader via Codex default model, Explore First. Public packet only, no ranking, no contact, no new source retrieval.",
+      "state": "reconciled",
+      "utc": "2026-12-31T06:18:56Z",
+      "evidence": "Independent strategic opinion from packet only. No prior verdict reported. Explore First 3.5 loaded. Converges with ongoing tissue-composition check, not an independent experiment. Adds an excluded mural transcript as a specificity control. Prioritize a matched-load factorial function study over tissue inference if available.",
+      "last_update": "2026-12-31T06:19:32Z"
+    }
+  ],
+  "RELEASE_STATUS": "Local research changes only. Check local landing separately. No remote publication.",
+  "NEXT_ACTION": "Timed window closed. Four questions held in synthesis380.md. No restart.",
+  "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
+  "CURRENT_STATE": "COMPLETE",
+  "UPDATED_UTC": "2026-12-31T07:57:59Z",
+  "LAST_VERIFIED_BASE": "89dbdf1d3b38630f04a88facf2b3d59533cb2eb5",
+  "WAVE_357_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
+    "review": "2026-12-30.80",
+    "decision": "Separate strong-input Kv2.1 recruitment from resting KATP and M-current effects. No transfer from a sulfide salt to precursor availability.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T23:03:10Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "pyruvate-nac"
+    ],
+    "graph": [
+      "par-routing357",
+      "par-balance357",
+      "par-late357",
+      "par-joint357"
+    ]
+  },
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#next-four",
+  "WAVE_358_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
+    "review": "2026-12-30.81",
+    "decision": "Resolve sulfide turnover before inferring the sign of a precursor effect. An enzyme assay does not establish a neuronal exposure margin.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T23:12:21Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "pyruvate-nac"
+    ],
+    "graph": [
+      "par-site358",
+      "par-disposal358",
+      "par-oxygen358",
+      "par-resample358",
+      "par-enzyme358"
+    ]
+  },
+  "WAVE_359_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/acceptor359.md#next-four",
+    "review": "2026-12-30.82",
+    "decision": "Preserve oxidized acceptor turnover as a rival explanation for a CoQ effect. Maintain the delivery assessment. The formulation, neuronal pool and redox turnover remain unresolved.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T23:15:27Z",
+    "reviewed_pairs": [
+      "b2-ubiquinol",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-profile359",
+      "par-specific359",
+      "par-zero359",
+      "par-accept359"
+    ]
+  },
+  "WAVE_360_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/parallel360.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/parallel360.md#next-four",
+    "review": "2026-12-30.83",
+    "decision": "Do not count matching class means as cellular coupling. Check tissue-to-culture transfer of quinones. Brain quinone measurements do not resolve oral delivery.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T23:19:12Z",
+    "reviewed_pairs": [
+      "b2-ubiquinol",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-search360",
+      "par-overlap360",
+      "par-carriers360",
+      "par-joint360"
+    ]
+  },
+  "WAVE_361_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/common361.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/common361.md#next-four",
+    "review": "2026-12-30.84",
+    "decision": "Count both missed early responses and failures to sustain firing at a fixed input. No route from isolated channel sensitivity to a feasible paired exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T23:21:26Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-availability361",
+      "par-absolute361",
+      "par-nematode361",
+      "par-state361"
+    ]
+  },
+  "WAVE_362_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/select362.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/select362.md#next-four",
+    "review": "2026-12-30.85",
+    "decision": "Predict recruitment and output separately and preserve input-specific explanations for an NAC effect. An evoked human signal cannot resolve effective exposure to both components.",
+    "status": "Local on research branch",
+    "utc": "2026-12-30T23:43:56Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-family362",
+      "par-increment362",
+      "par-entry362",
+      "par-synapse362"
+    ]
+  },
+  "WAVE_363_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/channel363.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/channel363.md#next-four",
+    "review": "2026-12-31",
+    "decision": "Keep SUR1 conditional on electrical state and open a separate developmental sulfate question. Neither initial firing predictions nor matrix markers identify effective delivery of either combination.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T00:24:35Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-passive363",
+      "par-sur363",
+      "par-stage363",
+      "par-sulfate363"
+    ]
+  },
+  "WAVE_364_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/partner364.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/partner364.md#next-four",
+    "review": "2026-12-31.02",
+    "decision": "Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect. Developmental rescue in a different mouse model establishes no new WWOX pair exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T00:30:56Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "nac-sb3ct",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-window364",
+      "par-net364",
+      "par-complex364",
+      "par-pattern364"
+    ]
+  },
+  "WAVE_365_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/direction365.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/direction365.md#next-four",
+    "review": "2026-12-31.03",
+    "decision": "Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models. No delivery promotion from preparation-dependent or compartment-dependent signals.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T02:06:47Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-interface365",
+      "par-opposition365",
+      "par-specificity365",
+      "par-veto365"
+    ]
+  },
+  "WAVE_366_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/split366.md#next-four",
+    "review": "2026-12-31.04",
+    "decision": "Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests. The new mixture is restricted. Simultaneous free exposure remains unverified.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T02:29:08Z",
+    "reviewed_pairs": [
+      "memantine-fp802",
+      "retigabine-bhb",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-pulse366",
+      "par-contrast366",
+      "par-pair366",
+      "par-episode366"
+    ]
+  },
+  "WAVE_367_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/break367.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/break367.md#next-four",
+    "review": "2026-12-31.05",
+    "decision": "Weaken the shared sulfide mechanism without removing the independent redox rationale. Withdraw a general receptor-switch inference. Revise the apparent clearance estimate for probenecid plus NAC. No new evidence of free neuronal exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T04:15:23Z",
+    "reviewed_pairs": [
+      "memantine-fp802",
+      "nac-sfn",
+      "nac-probenecid",
+      "retigabine-bhb"
+    ],
+    "graph": [
+      "par-availability367",
+      "par-receptor367",
+      "par-short367",
+      "par-control367",
+      "par-hold367"
+    ],
+    "correction": {
+      "utc": "2026-12-31T05:18:46Z",
+      "details": "Corrected repeated transformation of early spike count, refitted all affected models. No change in focal prediction decision. See break367.md."
+    }
+  },
+  "WAVE_368_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/dissociate368.md#next-four",
+    "review": "2026-12-31.06",
+    "decision": "Lower the weight assigned to the two-transcript predictor. Maintain research priorities conditional on function. The same conjugate can be measured after one component. No new evidence of target exposure for the pair.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T05:19:37Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "retigabine-bhb",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-partition368",
+      "par-joint368",
+      "par-chemical368",
+      "par-direct368"
+    ]
+  },
+  "WAVE_369_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/interface369.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/interface369.md#next-four",
+    "review": "2026-12-31.07",
+    "decision": "Separate neuronal recruitment from vascular supply before changing KATP direction. Preserve the conditional redox comparison. Measured dilations and transcript intersections do not establish active drug concentrations at inhibitory terminals.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T05:30:30Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "nac-probenecid"
+    ],
+    "graph": [
+      "par-site369",
+      "par-location369",
+      "par-opposition369",
+      "par-route369"
+    ]
+  },
+  "WAVE_370_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/vessel370.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/vessel370.md#next-four",
+    "review": "2026-12-31.08",
+    "decision": "Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assign a common channel deficit. Pericyte-dependent vascular reserve is an alternative to increased neural access. Hold the exposure order.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T05:34:58Z",
+    "reviewed_pairs": [
+      "nac-probenecid",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-marker370",
+      "par-separation370",
+      "par-supply370",
+      "par-increment370"
+    ]
+  },
+  "WAVE_371_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/ambiguity371.md#next-four",
+    "review": "2026-12-31.09",
+    "decision": "Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place. Unchanged access tier. Drug-associated vascular dilation adds an independent reason to measure exposure and evoked supply together.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T06:52:04Z",
+    "reviewed_pairs": [
+      "nac-probenecid",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-bound371",
+      "par-diameter371",
+      "par-distinct371",
+      "par-delivery371"
+    ]
+  },
+  "WAVE_372_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/sources372.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/sources372.md#next-four",
+    "review": "2026-12-31.10",
+    "decision": "Reject an age correction based on these cell selections. Compare the same neurons across a change in drive. Keep NADPH plus NAC on hold. Separate retinal response from neuronal availability.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T06:58:46Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "nadph-nac"
+    ],
+    "graph": [
+      "par-age372",
+      "par-mixed372",
+      "par-input372",
+      "par-clock372"
+    ]
+  },
+  "WAVE_373_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/drive373.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/drive373.md#next-four",
+    "review": "2026-12-31.11",
+    "decision": "Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition. No joint exposure change. Keep the two channel comparisons conditional.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:04:54Z",
+    "reviewed_pairs": [
+      "retigabine-bhb",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-gain373",
+      "par-match373",
+      "par-wave373",
+      "par-price373"
+    ]
+  },
+  "WAVE_374_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/quality374.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/quality374.md#next-four",
+    "review": "2026-12-31.12",
+    "decision": "Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism. New pair on hold. Human exposure observations for different components cannot supply a joint neuronal concentration.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:12:56Z",
+    "reviewed_pairs": [
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-peaks374",
+      "par-scale374",
+      "par-arrival374",
+      "par-surface374"
+    ]
+  },
+  "WAVE_375_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/window375.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/window375.md#next-four",
+    "review": "2026-12-31.13",
+    "decision": "Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates. Both on hold. An assay of a different isoform does not close the gap between central exposure and appropriate terminal action.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:42:58Z",
+    "reviewed_pairs": [
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-pulse375",
+      "par-added375",
+      "par-long375",
+      "par-partner375"
+    ]
+  },
+  "WAVE_376_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/state376.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/state376.md#next-four",
+    "review": "2026-12-31.14",
+    "decision": "Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold. No change to the exposure assessment for either pair.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:43:46Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "aut00206-nac"
+    ],
+    "graph": [
+      "par-peers376",
+      "par-regional376",
+      "par-age376",
+      "par-marker376"
+    ]
+  },
+  "WAVE_377_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/demand377.md#next-four",
+    "review": "2026-12-31.15",
+    "decision": "Preserve the mechanistic redox comparison. Test for residual loss of effective inhibition separately from event frequency. No upward transfer from spontaneous event recovery to pair exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:47:51Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-band377",
+      "par-sign377",
+      "par-mosaic377",
+      "par-residual377"
+    ]
+  },
+  "WAVE_378_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/joint378.md#next-four",
+    "review": "2026-12-31.16",
+    "decision": "Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone. No exposure revision from an RNA predictor.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:51:06Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "aut00206-nac"
+    ],
+    "graph": [
+      "par-overlap378",
+      "par-entry378",
+      "par-joint378",
+      "par-area378"
+    ]
+  },
+  "WAVE_379_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/range379.md#next-four",
+    "review": "2026-12-31.17",
+    "decision": "Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons. Unchanged. Paired waveform analysis cannot establish a route to joint exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:52:37Z",
+    "reviewed_pairs": [
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-time379",
+      "par-sum379",
+      "par-scope379",
+      "par-return379"
+    ]
+  },
+  "WAVE_380_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#next-four",
+    "review": "2026-12-31.18",
+    "decision": "Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response. The same 40 of 90 research combinations remain ranked. No transfer from correlated priorities to exposure or efficacy.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:56:00Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "pyruvate-nac",
+      "b2-ubiquinol"
+    ],
+    "graph": [
+      "par-fixed380",
+      "par-family380",
+      "par-ranks380",
+      "par-timely380"
+    ]
+  },
+  "SINAPSI": {
+    "edition": "2026-12-31",
+    "cutoff": "07:00 CET",
+    "round": 380,
+    "source": "sections 3.1 and 3.4, VT16",
+    "before": "Already separated spontaneous frequency, peak magnitude and axonal arrival.",
+    "after": "Determine timely suppression in a window defined independently and preservation of the next weak response. Compare the gain over either component.",
+    "rival": "Tracer uptake and detection can mimic release loss.",
+    "reverse": "Retain a partner if matched arrivals, timely inhibition and the next useful response improve beyond either single agent.",
+    "avoided": "Reused VT16 lead, checked PMID 22864357 abstract. Shared PMID 28819639 counted once.",
+    "applied": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#counterexample"
+  },
+  "FINISHED_UTC": "2026-12-31T07:57:59Z",
+  "SELF_EVALUATION": {
+    "method": "Free assessment and Explore First 3.5 Experimental with Galeno 2.0 delivery filter and five isolated strategic handoffs. A held-out marker changed the specificity assessment.",
+    "correction": "A double log on an already transformed feature was corrected before release. The background count is 499 rather than 498. A single short transcript reversed a subunit contrast.",
+    "limitation": "The 98 findings share study families. Summary replay is not a second run of all raw fits. No direct WWOX combination exposure or paired functional benefit.",
+    "next": "Require timely inhibition at matched arrival, controlled detectability and preservation of the next weak response. Separate vascular from neuronal action."
+  },
+  "CLOSURE": {
+    "cycles": 24,
+    "findings": 98,
+    "related_links": 188,
+    "consultations": 5,
+    "editions": 24,
+    "replayed_tables": 108,
+    "active_research": false
+  }
+}

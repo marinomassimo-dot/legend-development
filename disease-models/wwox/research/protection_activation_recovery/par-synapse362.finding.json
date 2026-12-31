@@ -1,0 +1,31 @@
+{
+  "id": "par-synapse362",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "select362.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Glutamate",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-entry362",
+    "finding:par-increment362",
+    "finding:par-state361"
+  ],
+  "context": "WWOX · cycle 362 · public research",
+  "endpoint": "Synaptic alternative",
+  "finding": "The NAC amplitude contrast differs between two rat striatal cell classes while intrinsic effects remain unresolved.",
+  "limits": "No rat mapping for the per-cell data. Different preparations from WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.85",
+  "evidence_sets": [
+    "pmid-36345724",
+    "pmid-22036036"
+  ],
+  "show_limits": true,
+  "source_blob": "e60d059a0327cecd2d331e4d0d82a85be7091bbd",
+  "portfolio": "RP-082",
+  "pmid": "36345724"
+}

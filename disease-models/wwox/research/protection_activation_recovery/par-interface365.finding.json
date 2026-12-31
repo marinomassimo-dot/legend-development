@@ -1,0 +1,32 @@
+{
+  "id": "par-interface365",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "direction365.md",
+  "line": 5,
+  "topics": [
+    "SLC13A4",
+    "Sulfate",
+    "TTR"
+  ],
+  "related": [
+    "finding:par-net364"
+  ],
+  "context": "WWOX · cycle 365 · public research",
+  "endpoint": "Interface",
+  "finding": "The lower Slc13a4 estimate in neuronal deletion cortex depends on interface references. The transporter heterozygote contrast is more stable.",
+  "limits": "Marker ratios do not measure transport or correct for cell counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.03",
+  "evidence_sets": [
+    "pmid-34256843",
+    "gse171765",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "06ac63675bf77a40db8049341d08909b0585c0cd",
+  "portfolio": "RP-082",
+  "pmid": "34256843"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "par-diameter371",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ambiguity371.md",
+  "line": 7,
+  "topics": [
+    "PANX1",
+    "Pericytes",
+    "Probenecid"
+  ],
+  "related": [
+    "finding:par-increment370"
+  ],
+  "context": "WWOX · cycle 371 · public research",
+  "endpoint": "Rest versus recruitment",
+  "finding": "The drug-associated increment in hippocampal capillary diameter differs between WT and conditional deletion by 0.672 micrometers. The task was studied separately.",
+  "limits": "No combined challenge, no direct flow measurement and repeated values across source panels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.09",
+  "evidence_sets": [
+    "pmid-40610448"
+  ],
+  "show_limits": true,
+  "source_blob": "cfc0d8fad8e221fb8e828d28dd76e977e2afc482",
+  "portfolio": "RP-082",
+  "pmid": "40610448"
+}

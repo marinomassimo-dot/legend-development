@@ -1,0 +1,29 @@
+{
+  "id": "par-specificity365",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "direction365.md",
+  "line": 9,
+  "topics": [
+    "ABCC8",
+    "PVALB",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-sur363",
+    "finding:par-opposition365"
+  ],
+  "context": "WWOX · cycle 365 · public research",
+  "endpoint": "Prediction specificity",
+  "finding": "At 100 pA 70 of 15407 alternatives equal or exceed the Abcc8 gain before resistance adjustment and 2405 do so afterwards.",
+  "limits": "Reused healthy data and selected marker. Transcript benchmark is not an intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.03",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "06ac63675bf77a40db8049341d08909b0585c0cd",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

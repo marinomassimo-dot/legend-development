@@ -1,0 +1,29 @@
+{
+  "id": "par-family362",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select362.md",
+  "line": 5,
+  "topics": [
+    "KATP",
+    "Kv7",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-absolute361",
+    "finding:par-availability361"
+  ],
+  "context": "WWOX · cycle 362 · public research",
+  "endpoint": "Channel families",
+  "finding": "The KATP marker gain for early recruitment at fixed input is small and inconsistent under mouse resampling despite frequent selection.",
+  "limits": "Initial voltage and resistance could mediate an effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.85",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "e60d059a0327cecd2d331e4d0d82a85be7091bbd",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

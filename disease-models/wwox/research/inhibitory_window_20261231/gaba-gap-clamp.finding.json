@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-clamp",
+  "source": "n12.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-gap-voltage",
+    "finding:gaba-gap-calibration"
+  ],
+  "context": "Public cortical comparator. Same collection, 20 Hz voltage commands.",
+  "endpoint": "Early versus late holding dependence",
+  "finding": "Early differences positive in 18/20 and 25/29 experiment means. Late 10/20 and 20/29.",
+  "limits": "Both holding levels can move. A command does not establish a presynaptic spike or isolate ligand.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "6ba8410a99a2eabb99cbbe2674e339f282c8c01a",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-arrival",
+  "source": "n16.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SCN1A",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-recipient",
+    "finding:gaba-gap-recruitment"
+  ],
+  "context": "Scn1a comparison and demyelination evidence outside Wwox.",
+  "endpoint": "Transmission conditional on a generated spike",
+  "finding": "Higher failures at the tenth command can coexist with somatic spikes. In demyelination preserved timing of successful events also coexists with lost contacts.",
+  "limits": "No direct WWOX bouton measurement. Distinct perturbations, stimulus sites and recording conditions.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-35354025",
+    "pmid-35001871"
+  ],
+  "source_blob": "cc1c5c3223c69f7b302a175be01a0f77bc02a700",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

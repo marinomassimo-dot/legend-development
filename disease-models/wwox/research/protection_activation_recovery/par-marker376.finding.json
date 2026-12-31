@@ -1,0 +1,31 @@
+{
+  "id": "par-marker376",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "state376.md",
+  "line": 13,
+  "topics": [
+    "KCNC1",
+    "PVALB",
+    "RASD1",
+    "AUT00206"
+  ],
+  "related": [
+    "finding:par-regional376",
+    "finding:par-age376",
+    "finding:par-partner375"
+  ],
+  "context": "WWOX · cycle 376 · public research",
+  "endpoint": "Selection check",
+  "finding": "Only five of 9,748 other markers perform better than Pvalb across withheld hippocampal models. Repeating selection on training models changes the marker each time.",
+  "limits": "Post hoc challenge. The top marker does not establish a target, mechanism or sensitivity to a drug.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.14",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "f08646eac786e27c590f80e2631c30f6c93dfbda",
+  "portfolio": "RP-082"
+}

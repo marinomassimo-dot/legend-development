@@ -1,0 +1,2 @@
+no_cl_n	with_cl_n	no_cl_mean	with_cl_mean	no_cl_median	with_cl_median	u_lt	tail	allocations	exact
+8	5	63.6074872	60.20251532	63.58001176	56.41664704	16	800	1287	0.6216006216

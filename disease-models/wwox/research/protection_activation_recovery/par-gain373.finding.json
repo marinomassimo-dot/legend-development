@@ -1,0 +1,28 @@
+{
+  "id": "par-gain373",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "drive373.md",
+  "line": 5,
+  "topics": [
+    "PVALB",
+    "Recruitment",
+    "Firing"
+  ],
+  "related": [
+    "finding:par-clock372"
+  ],
+  "context": "WWOX · cycle 373 · public research",
+  "endpoint": "Recruitment",
+  "finding": "Of 115 silent cells at 100 pA, 60 fired somewhere and only 33 fired both early and late at 140 pA.",
+  "limits": "Healthy mouse M1. Ordered steps and no between-trial clock.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "3d82712f956efa6617f919af40acc8d066ed0cd1",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-isoform",
+  "source": "n6.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SYN2",
+    "CPLX2"
+  ],
+  "related": [
+    "finding:gaba-gap-sources",
+    "finding:gaba-gap-ending"
+  ],
+  "context": "Synapsin-driven deletion of Wwox in mouse hippocampus.",
+  "endpoint": "Syn2 expression model sensitivity",
+  "finding": "The apparent loss of Syn2 relative to Cplx2 largely disappears when the transcript model set is expanded.",
+  "limits": "Overlapping transcript sequences cannot establish protein loss. Same study across processing choices.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "pmid-33914858"
+  ],
+  "source_blob": "1399f5e2e4f81ce755f730fbdbc8ee03fedc124f",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

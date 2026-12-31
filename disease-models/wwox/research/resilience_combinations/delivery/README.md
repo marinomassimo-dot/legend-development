@@ -4,6 +4,150 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 380 · 2026-12-31 07:56:00 UTC
+
+[Paired delivery review](2026-12-31.18.json) · [Evidence and decision](../../protection_activation_recovery/synthesis380.md)
+
+The same 40 of 90 research combinations remain ranked. No transfer from correlated priorities to exposure or efficacy.
+
+### Cycle 379 · 2026-12-31 07:52:37 UTC
+
+[Paired delivery review](2026-12-31.17.json) · [Evidence and decision](../../protection_activation_recovery/range379.md)
+
+Unchanged. Paired waveform analysis cannot establish a route to joint exposure.
+
+### Cycle 378 · 2026-12-31 07:51:06 UTC
+
+[Paired delivery review](2026-12-31.16.json) · [Evidence and decision](../../protection_activation_recovery/joint378.md)
+
+No exposure revision from an RNA predictor.
+
+### Cycle 377 · 2026-12-31 07:47:51 UTC
+
+[Paired delivery review](2026-12-31.15.json) · [Evidence and decision](../../protection_activation_recovery/demand377.md)
+
+No upward transfer from spontaneous event recovery to pair exposure.
+
+### Cycle 376 · 2026-12-31 07:43:46 UTC
+
+[Paired delivery review](2026-12-31.14.json) · [Evidence and decision](../../protection_activation_recovery/state376.md)
+
+No change to the exposure assessment for either pair.
+
+### Cycle 375 · 2026-12-31 07:42:58 UTC
+
+[Paired delivery review](2026-12-31.13.json) · [Evidence and decision](../../protection_activation_recovery/window375.md)
+
+Both on hold. An assay of a different isoform does not close the gap between central exposure and appropriate terminal action.
+
+### Cycle 374 · 2026-12-31 07:12:56 UTC
+
+[Paired delivery review](2026-12-31.12.json) · [Evidence and decision](../../protection_activation_recovery/quality374.md)
+
+New pair on hold. Human exposure observations for different components cannot supply a joint neuronal concentration.
+
+### Cycle 373 · 2026-12-31 07:04:54 UTC
+
+[Paired delivery review](2026-12-31.11.json) · [Evidence and decision](../../protection_activation_recovery/drive373.md)
+
+No joint exposure change. Keep the two channel comparisons conditional.
+
+### Cycle 372 · 2026-12-31 06:58:46 UTC
+
+[Paired delivery review](2026-12-31.10.json) · [Evidence and decision](../../protection_activation_recovery/sources372.md)
+
+Keep NADPH plus NAC on hold. Separate retinal response from neuronal availability.
+
+### Cycle 371 · 2026-12-31 06:52:04 UTC
+
+[Paired delivery review](2026-12-31.09.json) · [Evidence and decision](../../protection_activation_recovery/ambiguity371.md)
+
+Unchanged access tier. Drug-associated vascular dilation adds an independent reason to measure exposure and evoked supply together.
+
+### Cycle 370 · 2026-12-31 05:34:58 UTC
+
+[Paired delivery review](2026-12-31.08.json) · [Evidence and decision](../../protection_activation_recovery/vessel370.md)
+
+Pericyte-dependent vascular reserve is an alternative to increased neural access. Hold the exposure order.
+
+### Cycle 369 · 2026-12-31 05:30:30 UTC
+
+[Paired delivery review](2026-12-31.07.json) · [Evidence and decision](../../protection_activation_recovery/interface369.md)
+
+Measured dilations and transcript intersections do not establish active drug concentrations at inhibitory terminals.
+
+### Cycle 368 · 2026-12-31 05:19:37 UTC
+
+[Paired delivery review](2026-12-31.06.json) · [Evidence and decision](../../protection_activation_recovery/dissociate368.md)
+
+The same conjugate can be measured after one component. No new evidence of target exposure for the pair.
+
+### Cycle 367 · 2026-12-31 04:15:23 UTC
+
+[Paired delivery review](2026-12-31.05.json) · [Evidence and decision](../../protection_activation_recovery/break367.md)
+
+Revise the apparent clearance estimate for probenecid plus NAC. No new evidence of free neuronal exposure.
+
+### Cycle 366 · 2026-12-31 02:29:08 UTC
+
+[Paired delivery review](2026-12-31.04.json) · [Evidence and decision](../../protection_activation_recovery/split366.md)
+
+The new mixture is restricted. Simultaneous free exposure remains unverified.
+
+### Cycle 365 · 2026-12-31 02:06:47 UTC
+
+[Paired delivery review](2026-12-31.03.json) · [Evidence and decision](../../protection_activation_recovery/direction365.md)
+
+No delivery promotion from preparation-dependent or compartment-dependent signals.
+
+### Cycle 364 · 2026-12-31 00:30:56 UTC
+
+[Paired delivery review](2026-12-31.02.json) · [Evidence and decision](../../protection_activation_recovery/partner364.md)
+
+Developmental rescue in a different mouse model establishes no new WWOX pair exposure.
+
+### Cycle 363 · 2026-12-31 00:24:35 UTC
+
+[Paired delivery review](2026-12-31.json) · [Evidence and decision](../../protection_activation_recovery/channel363.md)
+
+Neither initial firing predictions nor matrix markers identify effective delivery of either combination.
+
+### Cycle 362 · 2026-12-30 23:43:56 UTC
+
+[Paired delivery review](2026-12-30.85.json) · [Evidence and decision](../../protection_activation_recovery/select362.md)
+
+An evoked human signal cannot resolve effective exposure to both components.
+
+### Cycle 361 · 2026-12-30 23:21:26 UTC
+
+[Paired delivery review](2026-12-30.84.json) · [Evidence and decision](../../protection_activation_recovery/common361.md)
+
+No route from isolated channel sensitivity to a feasible paired exposure.
+
+### Cycle 360 · 2026-12-30 23:19:12 UTC
+
+[Paired delivery review](2026-12-30.83.json) · [Evidence and decision](../../protection_activation_recovery/parallel360.md)
+
+Brain quinone measurements do not resolve oral delivery.
+
+### Cycle 359 · 2026-12-30 23:15:27 UTC
+
+[Paired delivery review](2026-12-30.82.json) · [Evidence and decision](../../protection_activation_recovery/acceptor359.md)
+
+Maintain the delivery assessment. The formulation, neuronal pool and redox turnover remain unresolved.
+
+### Cycle 358 · 2026-12-30 23:12:21 UTC
+
+[Paired delivery review](2026-12-30.81.json) · [Evidence and decision](../../protection_activation_recovery/turnover358.md)
+
+An enzyme assay does not establish a neuronal exposure margin.
+
+### Cycle 357 · 2026-12-30 23:03:10 UTC
+
+[Paired delivery review](2026-12-30.80.json) · [Evidence and decision](../../protection_activation_recovery/switch357.md)
+
+No transfer from a sulfide salt to precursor availability.
+
 ### Cycle 356 · 2026-12-30 22:47:09 UTC
 
 [Paired delivery review](2026-12-30.79.json) · [Evidence and decision](../../protection_activation_recovery/branch356.md)

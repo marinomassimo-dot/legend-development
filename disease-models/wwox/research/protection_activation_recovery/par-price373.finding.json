@@ -1,0 +1,33 @@
+{
+  "id": "par-price373",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "drive373.md",
+  "line": 11,
+  "topics": [
+    "Kv7",
+    "KCNQ2",
+    "PVALB",
+    "Retigabine"
+  ],
+  "related": [
+    "finding:par-wave373",
+    "finding:par-input372"
+  ],
+  "context": "WWOX · cycle 373 · public research",
+  "endpoint": "Opener objection",
+  "finding": "Preventing both an initial burst and a later decline cannot establish restored inhibitory output.",
+  "limits": "Muscarinic drive, Kcnq2 and Scn8a are separate experimental comparisons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.11",
+  "evidence_sets": [
+    "pmid-25495999",
+    "pmid-23840662",
+    "pmid-35691372",
+    "pmid-39435659"
+  ],
+  "show_limits": true,
+  "source_blob": "3d82712f956efa6617f919af40acc8d066ed0cd1",
+  "portfolio": "RP-082",
+  "pmid": "25495999"
+}

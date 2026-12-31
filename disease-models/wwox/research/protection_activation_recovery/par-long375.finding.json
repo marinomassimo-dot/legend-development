@@ -1,0 +1,30 @@
+{
+  "id": "par-long375",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "window375.md",
+  "line": 9,
+  "topics": [
+    "KCNC1",
+    "PVALB",
+    "Alternative splicing",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-added375",
+    "finding:par-surface374"
+  ],
+  "context": "WWOX · cycle 375 · public research",
+  "endpoint": "Two forms",
+  "finding": "Long/short Kcnc1 ratio in loss relative to control is 0.534 in neuronal Wwox hippocampus and 0.778 in cortex. Long/Pvalb instead yields 1.362 and 0.823.",
+  "limits": "TPM assignments from one public study. A cell mixture, age or cell state can generate this observation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.13",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "c47752fbf90fdf39a15193d0a9ef124c091605d1",
+  "portfolio": "RP-082"
+}

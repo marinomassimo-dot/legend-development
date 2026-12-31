@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-c381",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM42.md",
+  "source_blob": "4f6139dad859e610d2219897abca875ccd0c72f1",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "C381",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-decision",
+    "finding:vesicle-modes-mechanism"
+  ],
+  "context": "K562 CRISPRi survival challenge, Dataset S1.",
+  "endpoint": "Was a WWOX interaction measured?",
+  "finding": "Two replicate effects 0 and minus 1.1. Not resolved after multiplicity control.",
+  "limits": "Selection under cytotoxic exposure. No terminal phenotype or evidence of neural rescue.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-35259016"
+  ],
+  "show_limits": true
+}

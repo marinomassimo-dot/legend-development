@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-energy",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM2.md",
+  "source_blob": "4f18a04a039bc6e38540899d0db9e0cd616f3afd",
+  "line": 7,
+  "topics": [
+    "V-ATPase",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-modes-coupling",
+    "finding:vesicle-modes-cost",
+    "finding:vesicle-thiol-duty"
+  ],
+  "context": "Rat single-particle series, Fig. 4 and S6.",
+  "endpoint": "Is OFF monotonically shorter with more ATP?",
+  "finding": "OFF estimates 237, 189, 312 and 122 seconds at 10, 30, 100 and 1000 micromolar ATP.",
+  "limits": "Descriptive fits, discrepancies in aggregate statistical checks. No cellular energy intervention.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-36418452"
+  ],
+  "show_limits": true
+}

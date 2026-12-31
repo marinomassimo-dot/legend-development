@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-modes-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VM56.md",
+  "source_blob": "3845616adc7d72bc2c749482ea2b4d1403723175",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-human-power",
+    "finding:vesicle-modes-hguide",
+    "finding:vesicle-modes-overlap",
+    "finding:vesicle-modes-knock"
+  ],
+  "context": "Day ten human induced neurons with WWOX-targeting labels.",
+  "endpoint": "Does one pump sector show broad depletion?",
+  "finding": "V1 summed RNA ratios 0.99 and 0.97, V0 ratios 1.10 and 0.95.",
+  "limits": "Few V0c counts, excitatory-skewed population. No direct OFF estimate.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988"
+  ],
+  "show_limits": true
+}

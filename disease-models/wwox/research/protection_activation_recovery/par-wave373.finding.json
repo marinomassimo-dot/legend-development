@@ -1,0 +1,29 @@
+{
+  "id": "par-wave373",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "drive373.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "Axon",
+    "Depolarization block"
+  ],
+  "related": [
+    "finding:par-gain373",
+    "finding:par-match373"
+  ],
+  "context": "WWOX · cycle 373 · public research",
+  "endpoint": "Waveform challenge",
+  "finding": "A local waveform rule retains repeated excursions in 17 of 30 apparent late losses with stronger drive.",
+  "limits": "Outcome-selected raw audit. Excursions may not propagate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.11",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "3d82712f956efa6617f919af40acc8d066ed0cd1",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

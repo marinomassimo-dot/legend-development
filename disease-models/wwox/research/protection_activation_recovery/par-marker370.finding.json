@@ -1,0 +1,31 @@
+{
+  "id": "par-marker370",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vessel370.md",
+  "line": 5,
+  "topics": [
+    "Pericytes",
+    "KCNJ8",
+    "ABCC9",
+    "PDGFRB"
+  ],
+  "related": [
+    "finding:par-location369"
+  ],
+  "context": "WWOX · cycle 370 · public research",
+  "endpoint": "Reference challenge",
+  "finding": "Pericyte markers that recur across vascular sources give different results during pericyte loss. Both channel markers fall relative to them.",
+  "limits": "Inflammatory and vascular state, cell loss and channel regulation may all contribute.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.08",
+  "evidence_sets": [
+    "pmid-20944627",
+    "gse98816",
+    "gse15892"
+  ],
+  "show_limits": true,
+  "source_blob": "a940761cd6328b282b2dd940aae76c0ba80bf2d6",
+  "portfolio": "RP-082",
+  "pmid": "20944627"
+}

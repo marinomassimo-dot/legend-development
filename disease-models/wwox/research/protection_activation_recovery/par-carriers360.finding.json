@@ -1,0 +1,31 @@
+{
+  "id": "par-carriers360",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "parallel360.md",
+  "line": 9,
+  "topics": [
+    "Rhodoquinone",
+    "CoQ",
+    "SDH",
+    "SQOR"
+  ],
+  "related": [
+    "finding:par-accept359",
+    "finding:par-search360"
+  ],
+  "context": "WWOX · cycle 360 · public research",
+  "endpoint": "Electron route",
+  "finding": "Brain tissue can reduce fumarate and contains rhodoquinone. A coupled neuronal sulfur clearance mechanism remains untested.",
+  "limits": "Cell culture can differ and the carrier for neural sulfide disposal is not identified here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.83",
+  "evidence_sets": [
+    "pmid-34855504",
+    "pmid-39909039"
+  ],
+  "show_limits": true,
+  "source_blob": "2763bebd202ab91b90afe16cd91343d5762b9baa",
+  "portfolio": "RP-082",
+  "pmid": "34855504"
+}

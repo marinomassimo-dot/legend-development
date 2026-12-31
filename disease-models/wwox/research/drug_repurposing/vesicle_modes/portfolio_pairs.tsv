@@ -1,0 +1,89 @@
+id	mechanism	delivery	tier	mechanism_shift	delivery_shift	assessment
+nam-creatine	6	1	A	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+ascorbate-tocopherol	6	1	A	0	0	No incremental qualification evidence from this branch.
+nac-sfn	1	3	B	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+b2-ubiquinol	3	3	B	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+creatine-coq	6	3	B	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nac-probenecid	6	3	B	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+nac-creatine	14	3	B	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+bhb-creatine	14	3	B	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nam-pyruvate	1	9	C	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+creatine-pyruvate	3	9	C	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-nac	3	9	C	0	0	Separate local ATP and assembly protection from residual OFF and ON duration. Require post-demand benefit over each single, VM2 and VM100.
+nr-creatine	14	9	C	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+alcar-creatine	14	9	C	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nam-nac	24	9	C	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+nac-ascorbate	24	9	C	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+alcar-ala	6	9	C	0	0	No incremental qualification evidence from this branch.
+b2-naca	6	17	D	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+omaveloxolone-aebsf	6	17	D	0	0	No incremental qualification evidence from this branch.
+pyruvate-dca	6	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nr-pyruvate	14	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-sfn	14	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+thiamine-pyruvate	14	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nam-pyruvate-coq	21	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+b2-ubiquinol-creatine	21	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+creatine-pyruvate-nac	21	17	D	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+lactate-pyruvate	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-ag1	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nam-my9b	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-az67	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-s1qel	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+creatine-lactate	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+ag1-gsk2795039	24	17	D	0	0	No incremental qualification evidence from this branch.
+tic-nac	24	17	D	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+sfn-creatine	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+gln-pyruvate	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+creatine-lactate-pyruvate	39	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+c7-bhb	39	17	D	0	0	No incremental qualification evidence from this branch.
+cpr1b-creatine	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+mim111-creatine	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nb6-pyruvate	24	17	D	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+b2-ascorbate	NA	NA	H	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+b2-coq	NA	NA	H	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+b2-idebenone	NA	NA	H	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+b2-vatiquinone	NA	NA	H	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+nac-ceftriaxone	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+thiamine-biotin	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+nadph-nac	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+nam-sfn	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nam-pyruvate-sfn	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-nb4746	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+aut00206-pyruvate	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+aut00206-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+aut00206-pyruvate-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+perampanel-ubiquinol	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+ov350-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nac-sfn-creatine	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+selenite-nac	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+selenite-tocopherol	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+nac-sb3ct	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+gln-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+gln-perampanel	NA	NA	H	0	0	Recruitment, synthesis, unloading and postsynaptic gain can change with unaltered OFF. VM1, VM82 and VM85.
+creatine-ala	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+nv354-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+tatbck-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+ggc-sfn	NA	NA	H	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+nac-dmf	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+sfn-selenite	NA	NA	H	0	0	No direct evidence for changing an ongoing pause under adequate local ATP. VM43 and VM100.
+nac-jnj54175446	NA	NA	H	0	0	Separate preventive protection and reversible failure after demand. Neither transmission class has a measured restart response, VM1 and VM100.
+bbp671-bhb	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+retigabine-bhb	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+b5-pz2891	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+c10-perampanel	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+c8-c10	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+ganaxolone-tiagabine	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+pyruvate-s3qel2	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-gpt	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pyruvate-ddl920	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+eu1180453-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+zln005-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+8015p2-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pw1028-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+pw0204-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+relutrigine-creatine	NA	NA	H	0	0	An actual ATP deficit could matter. A shorter OFF is not guaranteed by ATP availability, and time active is not ATP expenditure. VM2 and VM92.
+roscovitine-egta-am	NA	NA	H	0	0	No incremental qualification evidence from this branch.
+aut00206-ov350	NA	NA	H	0	0	Recruitment, synthesis, unloading and postsynaptic gain can change with unaltered OFF. VM1, VM82 and VM85.
+aut00206-ov4071	NA	NA	H	0	0	Recruitment, synthesis, unloading and postsynaptic gain can change with unaltered OFF. VM1, VM82 and VM85.
+ganaxolone-ov350	NA	NA	H	0	0	Recruitment, synthesis, unloading and postsynaptic gain can change with unaltered OFF. VM1, VM82 and VM85.
+azd7325-ov350	NA	NA	H	0	0	Recruitment, synthesis, unloading and postsynaptic gain can change with unaltered OFF. VM1, VM82 and VM85.

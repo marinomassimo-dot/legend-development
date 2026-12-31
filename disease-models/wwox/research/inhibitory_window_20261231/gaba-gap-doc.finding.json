@@ -1,0 +1,32 @@
+{
+  "id": "gaba-gap-doc",
+  "source": "n21.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "DOC2A",
+    "DOC2B"
+  ],
+  "related": [
+    "finding:gaba-gap-filter",
+    "finding:gaba-gap-input"
+  ],
+  "context": "Postnatal Wwox deletion and human knockout organoid RNA.",
+  "endpoint": "Relative abundance of Doc2 paralogs",
+  "finding": "Doc2a relative to Doc2b rises in five tissue or organoid comparisons. Lower relative Doc2b is more consistent than an isolated increase in Doc2a.",
+  "limits": "Small samples. Same RNA contributes across summaries. Inhibitory marker counts are sparse.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682",
+    "geo-gse158684",
+    "geo-gse156243",
+    "pmid-33914858"
+  ],
+  "source_blob": "dd60ef0540a73ad8015bb88bc0c13fe426c2a188",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "par-clock372",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sources372.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "NADPH",
+    "NAC",
+    "Kv7"
+  ],
+  "related": [
+    "finding:par-input372",
+    "finding:par-time277"
+  ],
+  "context": "WWOX · cycle 372 · public research",
+  "endpoint": "Time and function",
+  "finding": "Within-command gain with silent cells retained is measurable. A post-train recovery constant cannot be derived from these onset fields.",
+  "limits": "Retinal physiology in another model does not resolve cortical transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.10",
+  "evidence_sets": [
+    "pmid-33184512",
+    "pmid-38735082"
+  ],
+  "show_limits": true,
+  "source_blob": "0be90cfc76a647dbed8947b4d66f8e2f2bccd69a",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "par-availability361",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "common361.md",
+  "line": 5,
+  "topics": [
+    "MPST",
+    "KCNQ5",
+    "KCNJ11",
+    "SQOR"
+  ],
+  "related": [
+    "finding:par-zero359",
+    "finding:par-overlap360"
+  ],
+  "context": "WWOX · cycle 361 · public research",
+  "endpoint": "Coverage",
+  "finding": "Only 15 of 235 healthy Pvalb recordings had detectable exonic Sqor in the fixed comparison.",
+  "limits": "Different genes have different detection limits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.84",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "8f6043eb93584bb29a838b51d426bc9212d8e809",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

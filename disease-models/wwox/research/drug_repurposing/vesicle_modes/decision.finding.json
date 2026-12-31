@@ -1,0 +1,41 @@
+{
+  "id": "vesicle-modes-decision",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM108.md",
+  "source_blob": "ce2b2d0e53edc5a8e099fd4fff3cb6aff432b67a",
+  "line": 6,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:vesicle-modes-question",
+    "finding:vesicle-modes-geometry",
+    "finding:vesicle-modes-labels",
+    "finding:vesicle-modes-energetic",
+    "finding:vesicle-modes-released",
+    "finding:vesicle-modes-pulse",
+    "finding:vesicle-modes-selectivity",
+    "finding:vesicle-modes-mechanism",
+    "finding:vesicle-modes-convergence",
+    "finding:vesicle-modes-retention",
+    "finding:vesicle-modes-synthesis",
+    "finding:vesicle-modes-anion",
+    "finding:vesicle-thiol-decision"
+  ],
+  "context": "Public WWOX perturbations and independent pump studies.",
+  "endpoint": "Which compound shortens residual pauses while sparing excitation?",
+  "finding": "No candidate clears both tests. EN6 can benchmark pump output. Measure both mode lifetimes and transmitter-specific responses at matched opportunity.",
+  "limits": "No direct WWOX terminal dwell or paired drug response. No qualification change.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968",
+    "shi-2026-whole-brain-perturb",
+    "gse152988",
+    "pmid-26551543"
+  ],
+  "show_limits": true
+}

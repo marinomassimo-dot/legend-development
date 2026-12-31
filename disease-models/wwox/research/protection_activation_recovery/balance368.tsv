@@ -1,0 +1,7 @@
+control	factor	peers	complete	fixed_worst	best_up	best_down	selected_worst	fixed_signed	any_signed	fixed_as_good	any_vs_fixed	any_vs_best
+avg	1.5	1531	1528	0.06066	Kcnq5	Gpx1	0.06066	0	52	0	13	13
+avg	2	1826	1809	0.06066	Kcnq5	Gpx1	0.06066	1	63	0	17	17
+N	1.5	1531	1528	-0.0546201	Kcnq5	Gpx1	-0.0546201	0	60	4	202	202
+N	2	1826	1809	-0.0546201	Kcnq5	Gpx1	-0.0546201	0	73	4	236	236
+S	1.5	1531	1528	0.1101013	Kcnq5	Gpx1	0.1101013	1	48	0	4	4
+S	2	1826	1809	0.1101013	Kcnq5	Gpx1	0.1101013	2	56	0	6	6

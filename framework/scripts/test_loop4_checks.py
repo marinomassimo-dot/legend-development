@@ -1,6 +1,7 @@
 """Small synthetic replays. No scientific data or remote services."""
 import hashlib
 import json
+import math
 from pathlib import Path
 import subprocess
 import tempfile
@@ -19,6 +20,16 @@ class Checks(unittest.TestCase):
                        dict(observed=2.35), dict(observed=float("nan"))):
             with self.assertRaises(ValueError):
                 checks.baseline("second", **(ref | change))
+
+    def test_feature_scale_rejects_repeated_transform_before_thresholding(self):
+        raw = {"a": 0, "b": 3, "c": 15}
+        once = {k: math.log1p(v) for k, v in raw.items()}
+        twice = {k: math.log1p(v) for k, v in once.items()}
+        self.assertEqual([sum(v > 1 for v in m.values()) for m in (once, twice)], [2, 1])
+        self.assertEqual(checks.feature_scale(raw, once, transform=math.log1p, atol=0), 3)
+        for wrong in (twice, {"b": once["b"]}, once | {"c": math.nan}):
+            with self.assertRaises(ValueError):
+                checks.feature_scale(raw, wrong, transform=math.log1p, atol=0)
 
     def test_same_group_label_can_hide_different_weighting(self):
         # Same group and row IDs, but pooling gives the larger unit more weight.
@@ -98,6 +109,28 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.replay_blocks(expected, invalid)
 
+    def test_byte_matches_are_not_populated_counts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = {"data": b"id\tvalue\n1\t0\n", "audit": b"id\tvalue\n\n\t\n",
+                    "quoted": b'"two\nlines"\tvalue\n', "empty": b""}
+            paths = {key: Path(tmp, key) for key in data}
+            expected = {key: hashlib.sha256(raw).hexdigest() for key, raw in data.items()}
+            for key, path in paths.items():
+                path.write_bytes(data[key])
+            result = checks.replay_tables(expected, paths)
+            self.assertEqual(result["byte_check"]["status"], "complete")
+            self.assertEqual(result["populated"], ["data"])
+            self.assertEqual(result["header_only"], ["audit", "quoted"])
+            self.assertEqual(result["empty"], ["empty"])
+            paths["audit"].write_bytes(b"id\tvalue\r\n")
+            paths["empty"] = Path(tmp, "absent")
+            result = checks.replay_tables(expected, paths)
+            self.assertEqual(result["byte_check"], dict(status="mismatch",
+                             changed=["audit"], missing=["empty"]))
+            self.assertEqual(result["header_only"], ["quoted"])
+            with self.assertRaises(ValueError):
+                checks.replay_tables(expected, paths | {"new": paths["data"]})
+
     def test_coverage_per_table(self):
         def replay(keys, columns):
             return checks.coverage("summary", range(196), keys,
@@ -126,6 +159,21 @@ class Checks(unittest.TestCase):
         fresh.update(outputs)
         with self.assertRaises(ValueError):
             replay()
+
+    def test_finding_ids_before_creation_and_after_collection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old, a, b = [Path(tmp, name + ".finding.json") for name in ("old", "a", "b")]
+            old.write_text(json.dumps(dict(id="prior", withdrawn=True)))
+            self.assertEqual(checks.check_new_findings([(a, "left"), (b, "right")], [old]), 2)
+            for batch in ([(a, " prior ")], [(a, "left"), (b, "left")],
+                          [(a, "left"), (a, "right")], [(old, "new")]):
+                with self.assertRaises(ValueError):
+                    checks.check_new_findings(batch, [old])
+            self.assertFalse(a.exists() or b.exists())
+            self.assertEqual(checks.check_findings([old]), 0)
+            a.write_text(json.dumps(dict(id=" prior ", superseded_by="other")))
+            with self.assertRaisesRegex(ValueError, "duplicate finding ID"):
+                checks.check_findings([old, a])
 
     def test_preflight_before_git_add(self):
         with tempfile.TemporaryDirectory() as tmp:

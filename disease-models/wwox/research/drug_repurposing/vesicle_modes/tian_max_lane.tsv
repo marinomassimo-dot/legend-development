@@ -1,0 +1,2 @@
+mode	bins	i3	i4	control	features	draws	above_zero	both05	pooled05	best_both	best_pool	floor_both	floor_pool	q95_both	q95_pooled
+lane	4	30	63	437	12045	262144	6550	0	0	CENPH	CENPH	0.07853668771	0.6237731027	3.335287215	4.903222904

@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-filter",
+  "source": "n22.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "DOC2B",
+    "DOC2A"
+  ],
+  "related": [
+    "finding:gaba-gap-doc",
+    "finding:gaba-gap-marker"
+  ],
+  "context": "Excitatory-enriched mouse nuclei in P17 Wwox neuronal deletion.",
+  "endpoint": "Specificity of relative Doc2b",
+  "finding": "Ratio 0.751 before balancing, 0.883 after marker conditioning. 521/1147 comparison genes have ratios at least as low.",
+  "limits": "One pool each. Sensitivity to selection, no inferential test or direct inhibitory release readout.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684"
+  ],
+  "source_blob": "fd83f0964b5c164c9652972e34274a7dd09abc4f",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

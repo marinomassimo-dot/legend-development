@@ -1,0 +1,36 @@
+{
+  "id": "par-bound371",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ambiguity371.md",
+  "line": 5,
+  "topics": [
+    "Pericytes",
+    "KCNJ8",
+    "ABCC9",
+    "ATP13A5"
+  ],
+  "related": [
+    "finding:par-separation370",
+    "finding:par-marker370"
+  ],
+  "context": "WWOX · cycle 371 · public research",
+  "endpoint": "Composition bounds",
+  "finding": "The coding cortical profile can be approximated by mural mixtures more closely than the hippocampal one. Seven of twenty selected cortical peers decline at least as far as Kcnj8.",
+  "limits": "Adult references, conditional bounds and few libraries. Neither true fractions nor exclusive localization recovered.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.09",
+  "evidence_sets": [
+    "pmid-39261008",
+    "gse158681",
+    "gse158682",
+    "gse98816",
+    "gse215425",
+    "gse15892",
+    "gse52564"
+  ],
+  "show_limits": true,
+  "source_blob": "cfc0d8fad8e221fb8e828d28dd76e977e2afc482",
+  "portfolio": "RP-082",
+  "pmid": "39261008"
+}

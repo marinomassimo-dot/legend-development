@@ -1,0 +1,37 @@
+{
+  "id": "par-direct368",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "dissociate368.md",
+  "line": 21,
+  "topics": [
+    "Kv7",
+    "Calmodulin",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-joint368",
+    "finding:par-chemical368",
+    "finding:par-receptor367"
+  ],
+  "context": "WWOX · cycle 368 · public research",
+  "endpoint": "Electrical alternative",
+  "finding": "Direct opener and peroxide sensitivity can separate. Terminal release can fall for both excitatory and inhibitory markers.",
+  "limits": "Different subunits and systems. No direct recovery comparison in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.06",
+  "evidence_sets": [
+    "pmid-36803414",
+    "pmid-36549648",
+    "pmid-28716904",
+    "pmid-14736843",
+    "pmid-24327204",
+    "pmid-12576170",
+    "pmid-25796298"
+  ],
+  "show_limits": true,
+  "source_blob": "85ac77863dbc9f17c452068756d8ef15fbe3f692",
+  "portfolio": "RP-082",
+  "pmid": "36803414"
+}

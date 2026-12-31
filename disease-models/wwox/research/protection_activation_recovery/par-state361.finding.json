@@ -1,0 +1,32 @@
+{
+  "id": "par-state361",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "common361.md",
+  "line": 11,
+  "topics": [
+    "KATP",
+    "KCNMA1",
+    "H2S"
+  ],
+  "related": [
+    "finding:par-absolute361",
+    "finding:par-balance357",
+    "finding:par-nematode361"
+  ],
+  "context": "WWOX · cycle 361 · public research",
+  "endpoint": "Veto",
+  "finding": "Removing an outward current could attenuate stress protection. A different potassium response depends on prior channel inhibition.",
+  "limits": "Cell survival, isolated channel and network measurements differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.84",
+  "evidence_sets": [
+    "pmid-20149843",
+    "pmid-35184043",
+    "pmid-27984177"
+  ],
+  "show_limits": true,
+  "source_blob": "8f6043eb93584bb29a838b51d426bc9212d8e809",
+  "portfolio": "RP-082",
+  "pmid": "20149843"
+}

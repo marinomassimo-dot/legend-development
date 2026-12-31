@@ -1,0 +1,7 @@
+method	boundary	control_den	loss_den	loss_hits	p_zero_ctrl_fixed	p95_upper_ctrl_binom
+reads	entry	11	45	4	0.4056603774	0.2384041904
+reads	exit	11	47	6	0.2652866715	0.2384041904
+Q20	entry	9	34	2	0.6212624585	0.2831288356
+Q20	exit	9	36	4	0.3953488372	0.2831288356
+five_words	entry	11	44	4	0.3980325754	0.2384041904
+five_words	exit	11	45	5	0.3198476052	0.2384041904

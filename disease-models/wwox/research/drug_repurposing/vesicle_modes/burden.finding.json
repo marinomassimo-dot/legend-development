@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-modes-burden",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM104.md",
+  "source_blob": "69a6b515e7c785ffc15ab0bc23e1895cf600dea1",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-modes-stock",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Same model with a common burden per request.",
+  "endpoint": "Can a ratio improve while absolute expenditure increases?",
+  "finding": "In 166 simulated late gains the median break-even burden for net supply is 0.129 of baseline active time.",
+  "limits": "The common cost is unknown, with no calibration to terminals.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

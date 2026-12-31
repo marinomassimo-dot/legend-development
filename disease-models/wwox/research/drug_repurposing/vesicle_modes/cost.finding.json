@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-cost",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM92.md",
+  "source_blob": "a931a4f5ae13fcbad2cc745d6cf956515d02e97c",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-modes-stock",
+    "finding:vesicle-modes-energetic",
+    "finding:vesicle-modes-joint"
+  ],
+  "context": "Simulated active time per unit of total cargo over four bouts.",
+  "endpoint": "Is time per released unit increased?",
+  "finding": "All 347 eligible reference settings increase this ratio with shorter OFF alone.",
+  "limits": "Assumes a full starting pool, no prior expenditure and constant cost per active second. No measured ATP.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

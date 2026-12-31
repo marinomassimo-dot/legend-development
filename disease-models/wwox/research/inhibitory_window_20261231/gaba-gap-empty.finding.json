@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-empty",
+  "source": "n32.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-next",
+    "finding:gaba-gap-third"
+  ],
+  "context": "Same cortical mouse recordings at different probe times.",
+  "endpoint": "Response decrement in the absence of a command",
+  "finding": "At a nominal 125 ms landmark the local decrement is \u22120.138 mV with a probe and \u22120.161 in its absence. Real pulse excess across all trials +0.300 mV.",
+  "limits": "Medians across 26 common experiment labels. Another interval changes the sign of the paired interaction. No randomized omission.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "7062eeeadf76b9c9c003b796e57d9d9bf194ba97",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-comparator",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM9.md",
+  "source_blob": "621e98e8e7a69eaad5684ddbf7e8ddf6825d869f",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Acetoacetate",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-cargo",
+    "finding:vesicle-modes-first-response"
+  ],
+  "context": "Published mouse CA1 miniature response comparison.",
+  "endpoint": "Can acetoacetate prove selective excitation restraint?",
+  "finding": "From reported errors and unpaired test the two-sided tail is about 0.139 versus the printed mark below 0.01.",
+  "limits": "Unresolved discrepancy in the statistical summary. No direct OFF or WWOX test.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-20920794"
+  ],
+  "show_limits": true
+}

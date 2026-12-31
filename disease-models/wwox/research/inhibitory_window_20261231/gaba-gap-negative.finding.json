@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-negative",
+  "source": "n18.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-recipient",
+    "finding:gaba-gap-voltage"
+  ],
+  "context": "Same paired targets in the mouse comparator.",
+  "endpoint": "Negative time contrast",
+  "finding": "Pre-train contrast \u22120.127 mV is close to the observed late gap \u22120.149 mV. Median paired residual \u22120.050 mV.",
+  "limits": "Sensitivity to baseline history. A pre-period cannot reproduce all conditions after a train.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "b0e46d421390294c6ff72bcd510ef036d6d3afdb",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

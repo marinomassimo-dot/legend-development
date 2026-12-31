@@ -1,0 +1,31 @@
+{
+  "id": "par-site358",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "turnover358.md",
+  "line": 5,
+  "topics": [
+    "KCNB1",
+    "H2S",
+    "Redox"
+  ],
+  "related": [
+    "finding:par-balance357"
+  ],
+  "context": "WWOX · cycle 358 · public research",
+  "endpoint": "Shared residue",
+  "finding": "Resistance to oxidation and loss of donor sensitivity map to the same residue in separate assays.",
+  "limits": "A common perturbation cannot resolve which response explains an outcome.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.81",
+  "evidence_sets": [
+    "pmid-23275378",
+    "pmid-22442077",
+    "pmid-33854181",
+    "pmid-31682765"
+  ],
+  "show_limits": true,
+  "source_blob": "25a51af20ecbdae9b8bc0d6401996381d5e56738",
+  "portfolio": "RP-082",
+  "pmid": "23275378"
+}

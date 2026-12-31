@@ -1,0 +1,32 @@
+{
+  "id": "par-timely380",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "synthesis380.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "GABA",
+    "Sulforaphane",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:par-residual377",
+    "finding:par-return379",
+    "finding:par-ranks380"
+  ],
+  "context": "WWOX · cycle 380 · public research",
+  "endpoint": "Counterexample",
+  "finding": "Less oxidant signal with NAC can accompany lower agonist-evoked labelled GABA release. Preserve timely suppression and the next response before favoring the pair.",
+  "limits": "Isolated rat terminals and a separate mouse comparison. No WWOX pair evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.18",
+  "evidence_sets": [
+    "pmid-22864357",
+    "pmid-28819639"
+  ],
+  "show_limits": true,
+  "source_blob": "2459827e4af0f17a0530ac18591325f5382ff883",
+  "portfolio": "RP-082",
+  "pmid": "22864357"
+}

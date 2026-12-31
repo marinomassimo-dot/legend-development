@@ -1,0 +1,38 @@
+{
+  "id": "par-partner375",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "window375.md",
+  "line": 11,
+  "topics": [
+    "AUT00206",
+    "NAC",
+    "OV350",
+    "GABA",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-long375",
+    "finding:par-arrival374",
+    "finding:par-pulse375"
+  ],
+  "context": "WWOX · cycle 375 · public research",
+  "endpoint": "Partner choice",
+  "finding": "Weaken the short-to-long transfer. After a successful gating effect, distinguish surface availability from reduced release and altered chloride efficacy.",
+  "limits": "Other genetic models and cortical or auditory preparations. No WWOX cotreatment or verified joint terminal exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.13",
+  "evidence_sets": [
+    "pmid-41705663",
+    "pmid-34321594",
+    "pmid-12598601",
+    "pmid-16136041",
+    "pmid-38725150",
+    "pmid-22105078",
+    "pmid-41818146"
+  ],
+  "show_limits": true,
+  "source_blob": "c47752fbf90fdf39a15193d0a9ef124c091605d1",
+  "portfolio": "RP-082",
+  "pmid": "41705663"
+}

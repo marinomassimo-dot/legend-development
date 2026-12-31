@@ -1,0 +1,32 @@
+{
+  "id": "par-supply370",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "vessel370.md",
+  "line": 9,
+  "topics": [
+    "Adenosine",
+    "ADORA2A",
+    "KATP",
+    "Pericytes"
+  ],
+  "related": [
+    "finding:par-separation370",
+    "finding:par-opposition369"
+  ],
+  "context": "WWOX · cycle 370 · public research",
+  "endpoint": "Parallel adenosine effects",
+  "finding": "Capillary hyperpolarization, increased flow and input reliability to interneurons depend on different compartments and challenges.",
+  "limits": "Steady flow and evoked synaptic responses use different clocks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.08",
+  "evidence_sets": [
+    "pmid-35349300",
+    "pmid-36577387",
+    "pmid-9120580"
+  ],
+  "show_limits": true,
+  "source_blob": "a940761cd6328b282b2dd940aae76c0ba80bf2d6",
+  "portfolio": "RP-082",
+  "pmid": "35349300"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-age",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM110.md",
+  "source_blob": "45c608e13b818563b481f86e9fcff71de914b2b2",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-state",
+    "finding:vesicle-modes-tolerance",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Single retrieved slot, deterministic expectation on empirical interval lists.",
+  "endpoint": "Can the direction change with elapsed time?",
+  "finding": "With fully separated starts in one example the excitatory upper change shifts from minus 1.07 points at 30 seconds to plus 1.72 at 120 seconds.",
+  "limits": "Conditional calculation only. No observation of transmitter-specific starts, drug effects or timing in WWOX.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

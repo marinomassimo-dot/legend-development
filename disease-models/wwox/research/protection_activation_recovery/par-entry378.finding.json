@@ -1,0 +1,29 @@
+{
+  "id": "par-entry378",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "joint378.md",
+  "line": 7,
+  "topics": [
+    "ABCC8",
+    "KATP",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-sign377",
+    "finding:par-overlap378"
+  ],
+  "context": "WWOX · cycle 378 · public research",
+  "endpoint": "Starting conditions",
+  "finding": "All 223 cells have early events at both current levels. Abcc8 associations at moderate drive depend on whether late counts or a threshold are used.",
+  "limits": "No evidence of active KATP from a marker.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.16",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "bce1e1a771ce8127a32cfb2614b673883fd1f8b8",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

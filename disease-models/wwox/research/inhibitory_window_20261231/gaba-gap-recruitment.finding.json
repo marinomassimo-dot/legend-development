@@ -1,0 +1,30 @@
+{
+  "id": "gaba-gap-recruitment",
+  "source": "n24.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "AUT00206",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:gaba-gap-arrival",
+    "finding:gaba-gap-gradient"
+  ],
+  "context": "Conditional recruitment rescue, comparator only.",
+  "endpoint": "Break-even for a gain of spikes",
+  "finding": "An illustrative 25% recruitment gain can be offset by a 20% fall in timely ligand per arrival at fixed transmission.",
+  "limits": "No evidence that AUT00206 causes this trade in WWOX. Analog and preparation differ.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-34539351",
+    "pmid-15917463"
+  ],
+  "source_blob": "ec962a4716e983c03ab0cc345c28efb656dd2694",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

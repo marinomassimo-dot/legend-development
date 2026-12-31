@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-modes-human-power",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM88.md",
+  "source_blob": "1346d58967849b1becb0b92715f9f4cf04f945e1",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-human",
+    "finding:vesicle-modes-hguide"
+  ],
+  "context": "Conditional thinning of control profiles at the same group sizes.",
+  "endpoint": "Would a 20 percent fall be visible?",
+  "finding": "Detection 95.9 percent for the V1 set versus 25.5 percent for V0 in the pooled simulation.",
+  "limits": "Injected count loss with fixed library offsets. Does not establish preserved biological capacity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988"
+  ],
+  "show_limits": true
+}

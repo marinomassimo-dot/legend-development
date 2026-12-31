@@ -1,0 +1,31 @@
+{
+  "id": "par-hold367",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "break367.md",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "ABCC8",
+    "KCNQ5",
+    "GPX1"
+  ],
+  "related": [
+    "finding:par-pulse366",
+    "finding:par-specificity365",
+    "finding:par-availability367"
+  ],
+  "context": "WWOX · cycle 367 · public research",
+  "endpoint": "Prediction after activation",
+  "finding": "None of 28 examined marker additions improves prediction of late firing consistently across both main currents and RNA definitions after early output.",
+  "limits": "Within-pulse persistence in healthy cells with buffered ATP. Early adjustment may remove mediated effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.05",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "402099c9f433a3d9608efdbd6acff6f7c35c0ccc",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

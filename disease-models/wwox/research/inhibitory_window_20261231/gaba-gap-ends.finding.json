@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-ends",
+  "source": "n41.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "DOC2A",
+    "DOC2B"
+  ],
+  "related": [
+    "finding:gaba-gap-short",
+    "finding:gaba-gap-gate"
+  ],
+  "context": "Neuronal hippocampal Wwox deletion, versioned tissue TPM.",
+  "endpoint": "Doc2 balance with two annotated coding ends",
+  "finding": "The ratio is 2.421 even though Doc2a is at 0.917 and Doc2b at 0.379. In the Nestin comparison the corresponding ratio is 0.990.",
+  "limits": "Two and three libraries in the neuronal comparison. Coding annotation does not measure terminal abundance or timing.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "41f17c4eec135857cc88682ba66235c41a0a1e75",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

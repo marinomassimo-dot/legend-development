@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-released",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM85.md",
+  "source_blob": "dc55326beb5a6847539e24567b2eacfb3419cfb1",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:vesicle-modes-energetic",
+    "finding:vesicle-modes-selectivity",
+    "finding:vesicle-modes-first-response"
+  ],
+  "context": "CCK interneurons to CA1 under blockade of GABA synthesis.",
+  "endpoint": "Does inhibitory identity preclude a glutamate output?",
+  "finding": "Larger glutamate than GABA conductance in zero of 22 control and 23 of 23 challenged cells, four mice per group.",
+  "limits": "Conductances at different holding potentials. No signed spike prediction, vesicle co-occupancy or WWOX transfer.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-32053107"
+  ],
+  "show_limits": true
+}
