@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Measure the alternative start and locally linked coding routes.",
+  "CURRENT_STATE": "Stress-test domain loss against targeting and mobility.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1780,6 +1780,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
         }
       ]
+    },
+    "OBJ_58": {
+      "order": 58,
+      "steps": [
+        {
+          "step": "Can reads traverse the short shared exon?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "Can the continuous alternative be marked independently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "Are intergenic or intronic matches excluded?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "What would falsify an upstream coding-path change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2243,6 +2273,14 @@
     "decision": "Check GABBR2 over GABBR1 and directional consistency across 19 covered junctions",
     "gap": "No localization, stoichiometry or B-specific junction.",
     "next": "Measure the alternative start and locally linked coding routes.",
+    "release": "Local only"
+  },
+  "WAVE_58_RESULT": {
+    "utc": "2026-12-31T13:32:22+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md",
+    "decision": "Specify linked 41-base tests and verify their masking and boundary controls",
+    "gap": "Fresh scan pending and no protein measurement.",
+    "next": "Stress-test domain loss against targeting and mobility.",
     "release": "Local only"
   }
 }
