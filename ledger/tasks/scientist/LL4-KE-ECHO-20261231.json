@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Can fresh signals encode the stimulus?",
+  "CURRENT_STATE": "Assess temporal transfer and spike budgets.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -291,23 +291,28 @@
       "steps": [
         {
           "step": "Can repeats identify which image in held periods?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
         },
         {
           "step": "Is identity present before reappearance?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
         },
         {
           "step": "Can the population count alone suffice?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
         },
         {
           "step": "Does gain survive testing in other cells?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
         }
       ]
     }
@@ -381,6 +386,14 @@
     "decision": "Keep intensity and zero contrast separate, classify the narrow predecessor contrast as unsupported.",
     "gap": "Only four mice initially for VISp, eight with changed selection.",
     "next": "Test image identity, withhold training neighbors and separate ordered state blocks.",
+    "release": "Local only"
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-31T11:38:15+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md",
+    "decision": "The extra cells recover a larger firing response in 40/43 first sessions. Only 22 of those 40 improve on the ordinary reader.",
+    "gap": "Previous input is repeated and raising firing need not preserve an identity code.",
+    "next": "Assess temporal transfer and spike budgets.",
     "release": "Local only"
   }
 }
