@@ -2,7 +2,7 @@
 from sync_timing import *
 draws=(553709,810392)
 grid=list(contexts())[:5]
-def generate(root,intensity):
+def generate(root,intensity,squared=False):
     p.work=root/('recent'+str(intensity))
     p.work.mkdir(exist_ok=True)
     shutil.copytree(root/'inputs',p.work/'inputs',dirs_exist_ok=True)
@@ -13,7 +13,7 @@ def generate(root,intensity):
       for(int a=0;a<n;a++)if(last[a]+wait<=time+1e-8 && last[a]>last[k])k=a;
    }
    """.replace('INTENSITY',str(intensity))
-    try:u.compute(grid,draws)
+    try:u.compute(grid,draws,squared)
     finally:u.alternate=original
     d={(k,s):u.fresh(k,s)for k in grid for s in draws}
     return lambda k,s:d[k,s]
