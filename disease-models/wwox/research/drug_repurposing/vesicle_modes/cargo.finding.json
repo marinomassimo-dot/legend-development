@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-cargo",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM9.md",
+  "source_blob": "621e98e8e7a69eaad5684ddbf7e8ddf6825d869f",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "VGLUT",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-routing",
+    "finding:vesicle-modes-comparator"
+  ],
+  "context": "Glutamatergic boutons with impaired chloride and glutamate transport.",
+  "endpoint": "Can rapid acidification accompany failed loading?",
+  "finding": "Loss of counterion and transmitter transport can accelerate observed acidification.",
+  "limits": "Neither faster restart nor an inhibitory rescue. A different vesicle gradient carries the transport work.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-29273736"
+  ],
+  "show_limits": true
+}

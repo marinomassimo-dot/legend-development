@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-observation",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM61.md",
+  "source_blob": "092db6b626bd883a254b69b1a238f3a8e5f7ad22",
+  "line": 6,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-modes-mimics",
+    "finding:vesicle-modes-calibration"
+  ],
+  "context": "One representative rat field before and during inhibitor exposure.",
+  "endpoint": "Can return be measured on both sides?",
+  "finding": "Only ten of 475 candidate sites enter the paired first-decline comparison with 60 seconds of follow-up.",
+  "limits": "Optical recrossing, selection and drift. One field is not a treatment comparison or an independent replication of the article.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968",
+    "figshare-33154970-v1"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-opportunity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM3.md",
+  "source_blob": "503728b0ab4e3127ac8c39fa4fdf84f7cae5fb60",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-modes-transition",
+    "finding:vesicle-modes-censor",
+    "finding:vesicle-modes-calibration"
+  ],
+  "context": "Isolated rat synaptic vesicles, S15.",
+  "endpoint": "What does a listed interval represent?",
+  "finding": "All sixteen reported mean durations can be reconstructed from completed event lists.",
+  "limits": "Censored tails and pairing by particle are unavailable. Events can repeat. No absolute pause estimate in disease.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

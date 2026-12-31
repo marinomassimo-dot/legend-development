@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-hguide",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VM56.md",
+  "source_blob": "3845616adc7d72bc2c749482ea2b4d1403723175",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-human",
+    "finding:vesicle-modes-human-power",
+    "finding:vesicle-modes-labels"
+  ],
+  "context": "Human induced neurons, two WWOX guides, 30 and 63 profiles, 437 controls.",
+  "endpoint": "Is the target depleted?",
+  "finding": "Pooled UMI-normalized WWOX ratios 0.302 and 0.386.",
+  "limits": "Only eight targeted WWOX counts. Surviving profiles in a shared screen. Not protein or mature inhibitory evidence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988"
+  ],
+  "show_limits": true
+}

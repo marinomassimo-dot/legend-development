@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-annotation",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM22.md",
+  "source_blob": "fb8c370c844b5cdc64aaaaac5901a1c5185032cd",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "TBC1D24"
+  ],
+  "related": [
+    "finding:vesicle-modes-cassette",
+    "finding:vesicle-modes-labels"
+  ],
+  "context": "Mouse release 92 transcript assignment.",
+  "endpoint": "Can a short model alter the gene interpretation?",
+  "finding": "Separating nested annotation changes the cortical estimate and the apparent long-form interpretation.",
+  "limits": "Model-dependent allocation. Avoid asserting loss of a full-length protein.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true
+}

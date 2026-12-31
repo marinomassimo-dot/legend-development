@@ -472,6 +472,8 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 
 ## Linked analysis · when does an inhibitory response return?
 
+[Which pumps return to activity?](../drug_repurposing/vesicle_modes/README.md) · Separate the residual wait of a known inactive particle, lifetime after return and extra first-use glutamate output. Both transmitter classes and repeated reuse matter.
+
 [Which vesicles begin pumping in time?](../drug_repurposing/vesicle_thiol/README.md) · Distinguish the assembled fraction, early participation, the gradient among responders, released GABA per fusion and the physiological effect under matched work. ATP alone cannot separate these variables.
 
 [Coat departure and conditional pumping](../drug_repurposing/vesicle_reacidification/README.md) · A regional Atp6v0a1 RNA change survives in mouse hippocampus. Two methods using the same human sequencing reads disagree. Confirm the early gradient on age-matched uncoated vesicles before selecting a comparator.

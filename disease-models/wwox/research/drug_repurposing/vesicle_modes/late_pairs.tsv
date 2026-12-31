@@ -1,0 +1,17 @@
+region	proxy	n	higher	higher_relative	within_010	higher_near
+HPC	inh	12	10	2	0	0
+HPC	ves	12	10	12	4	4
+HPC	gliosis	12	10	3	0	0
+HPC	neurons	12	10	10	1	1
+PFC	inh	12	11	6	2	2
+PFC	ves	12	11	10	7	6
+PFC	gliosis	12	11	3	0	0
+PFC	neurons	12	11	11	5	4
+CTX	inh	12	11	9	0	0
+CTX	ves	12	11	9	5	4
+CTX	gliosis	12	11	7	0	0
+CTX	neurons	12	11	10	6	5
+joint	inh	12	12	5	0	0
+joint	ves	12	12	11	7	7
+joint	gliosis	12	12	3	0	0
+joint	neurons	12	12	10	6	6

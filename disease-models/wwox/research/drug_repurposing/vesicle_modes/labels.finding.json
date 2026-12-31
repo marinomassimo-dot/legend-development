@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-labels",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VM39.md",
+  "source_blob": "d408c337bdb52ef28c7c2336353037d363330229",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-pv",
+    "finding:vesicle-modes-hguide",
+    "finding:vesicle-modes-reverse",
+    "finding:vesicle-thiol-target-check"
+  ],
+  "context": "Matched cortical mouse mosaic guide assignments.",
+  "endpoint": "Is depletion of Wwox RNA comparable by class?",
+  "finding": "PV ratios 0.781 and 0.755 versus two reference sets. Glutamatergic 1.026 and 1.048.",
+  "limits": "Shared profiles and litters. RNA depletion is not protein loss. No reliable equally perturbed excitatory arm.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

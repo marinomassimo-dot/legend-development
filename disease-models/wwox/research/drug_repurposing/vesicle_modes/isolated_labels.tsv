@@ -1,0 +1,5 @@
+arm	summaryN	summaryROI	listedN	withROI	sumROI	movies	traceGroups	traces
+500 uM Calcium	62	25237	62	62	25773	63	62	25773
+250 uM Calcium	28	11849	27	27	11372	27	27	9769
+50 uM Calcium	13	3537	14	13	3537	14	14	3847
+500 uM Magnesium	27	12951	25	25	12951	25	25	12630

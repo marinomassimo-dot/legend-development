@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-stock",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM103.md",
+  "source_blob": "b914f71e0ad1c861976825ed13e7455d744bc092",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "ATP"
+  ],
+  "related": [
+    "finding:vesicle-modes-cost",
+    "finding:vesicle-modes-burden",
+    "finding:vesicle-modes-energetic"
+  ],
+  "context": "Same simulation accounting for initial and final reserves.",
+  "endpoint": "Does a uniform penalty survive?",
+  "finding": "Time per retained or released new unit decreases for 76 and increases for 219 of 347 settings in all series.",
+  "limits": "Accounts for new retained cargo, omitting prior losses. No conversion to energy units.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

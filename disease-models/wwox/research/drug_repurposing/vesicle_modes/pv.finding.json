@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-modes-pv",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM41.md",
+  "source_blob": "421a4f4b2f2e8fbbb8e62b5d2e169ce61cc454bb",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX"
+  ],
+  "related": [
+    "finding:vesicle-modes-labels",
+    "finding:vesicle-modes-held"
+  ],
+  "context": "Overlapping mouse PV reassignments.",
+  "endpoint": "Is the selected pump perturbation exceptional?",
+  "finding": "Atp6v0c comparison 801 of 50000 as high. Searching across 15 references yields 7739 of 50000.",
+  "limits": "Matched exchangeability is hypothetical. No mediation or clinical inference.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true
+}

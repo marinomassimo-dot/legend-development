@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-calibration",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM90.md",
+  "source_blob": "028f996f6bfc87fec4e8c9d6cd1c96b811fd467f",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-modes-observation",
+    "finding:vesicle-modes-mimics",
+    "finding:vesicle-modes-pulse"
+  ],
+  "context": "Held-out simulated particle ensembles.",
+  "endpoint": "How much does the start condition matter?",
+  "finding": "Same-origin local reference yields roughly five percent false calls. Interchanging origins gives 22.51 or 0.48 percent.",
+  "limits": "Model-dependent error. Weak sensitivity to rare responders. Does not classify a WWOX exposure.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968",
+    "figshare-33154970-v1"
+  ],
+  "show_limits": true
+}
