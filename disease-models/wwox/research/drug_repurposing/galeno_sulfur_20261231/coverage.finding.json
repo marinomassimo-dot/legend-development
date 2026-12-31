@@ -1,0 +1,30 @@
+{
+  "id": "galeno-sulfur-coverage",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "G5.md",
+  "topics": [
+    "Creatine",
+    "Glutathione",
+    "Energy"
+  ],
+  "related": [
+    "compound:creatine",
+    "compound:sulforaphane",
+    "finding:galeno-sulfur-reset",
+    "RP-082"
+  ],
+  "context": "PXD006279, processed competition groups and supplementary tables, two breast cancer cell lines.",
+  "endpoint": "Assay coverage of CKB versus KEAP1 in SFN competition",
+  "finding": "CKB peptides occur in labeling checks but neither competition archive includes a CKB group. Six KEAP1 scores match within 0.005 log2.",
+  "limits": "No conclusion on compatibility or functional inhibition. Enrichment and competition have different coverage. No neuronal exposures.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-28439590"
+  ],
+  "show_limits": true,
+  "source_blob": "b9a4005e3e42e6722fc480b6f121a0e0653c9bd8",
+  "line": 9,
+  "pmid": "28439590"
+}

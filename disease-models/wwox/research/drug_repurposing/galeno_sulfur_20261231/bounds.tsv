@@ -1,0 +1,4 @@
+outcomes	Cr_tables	Sal_tables	Cr_min	Cr_max	Sal_min	Sal_max	diff_min	diff_max	fisher_min	fisher_max	worst_one_adverse_recode
+2	2	2	4	5	0	1	3	5	0.020979	0.265734	2
+3	6	13	3	5	0	1	2	5	0.020979	0.559441	1
+4	41	54	0	4	0	1	-1	4	0.06993	1.0	-1

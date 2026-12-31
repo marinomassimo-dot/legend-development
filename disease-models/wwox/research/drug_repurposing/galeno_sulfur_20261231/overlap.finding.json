@@ -1,0 +1,29 @@
+{
+  "id": "galeno-sulfur-overlap",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "G6.md",
+  "topics": [
+    "Creatine",
+    "Epilepsy",
+    "Energy"
+  ],
+  "related": [
+    "compound:creatine",
+    "finding:galeno-sulfur-weak",
+    "RP-082"
+  ],
+  "context": "Post-asphyxia fetal sheep with direct infusion, seven per occlusion arm. Published Figure 5 and 6 margins, linkage unknown.",
+  "endpoint": "Overlap of normal background EEG at 72 hours and no recorded seizure over that period",
+  "finding": "At least four of seven with creatine versus at most one of seven controls must have had both outcomes if denominators coincide.",
+  "limits": "Descriptive bounds only. Early state organization can erase the guaranteed direction. No test of commanded response, oral delivery, SFN or WOREE.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-39644170"
+  ],
+  "show_limits": true,
+  "source_blob": "976d6fb47f14613200675f4ef9485b2412cc9336",
+  "line": 29,
+  "pmid": "39644170"
+}

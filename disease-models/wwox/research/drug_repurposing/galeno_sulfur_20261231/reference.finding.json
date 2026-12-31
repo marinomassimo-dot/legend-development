@@ -1,0 +1,28 @@
+{
+  "id": "galeno-sulfur-reference",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "G8.md",
+  "topics": [
+    "Glutathione",
+    "Creatine"
+  ],
+  "related": [
+    "compound:sulforaphane",
+    "finding:galeno-sulfur-coverage",
+    "RP-082"
+  ],
+  "context": "Human SFN pilot, supplementary legend Figure 2D and water reference in the Methods.",
+  "endpoint": "Count in the hippocampal spectroscopy panel",
+  "finding": "The supplemental figure identifies six participants in the hippocampal comparison. The reference was unsuppressed water.",
+  "limits": "Uncontrolled adult study. Individual metabolite inclusions cannot be confirmed from bars. No joint, neuronal or pediatric inference.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-29888232"
+  ],
+  "show_limits": true,
+  "source_blob": "3deac27328a7e0300ee83ca484d0bcc20561f5af",
+  "line": 7,
+  "pmid": "29888232"
+}
