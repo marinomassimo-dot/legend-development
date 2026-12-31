@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge late amplitude with time and scale controls",
+  "CURRENT_STATE": "Use all eight conditioning responses as a prior-work sensitivity",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2205,6 +2205,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
         }
       ]
+    },
+    "OBJ_72": {
+      "order": 72,
+      "steps": [
+        {
+          "step": "Does the voltage reach its maximum after the fixed window?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "Does baseline subtraction explain the large fitted scale?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "How does the relation vary with latency?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "Is the direct bypass measurable in the same trials?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2780,6 +2810,14 @@
     "decision": "Recover both downstream records and withdraw the apparent common inverse pattern",
     "gap": "Late kinetics and pre-event variation remain",
     "next": "Challenge late amplitude with time and scale controls",
+    "release": "Local only"
+  },
+  "WAVE_72_RESULT": {
+    "utc": "2026-12-31T14:08:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md",
+    "decision": "Measure the late output against both displaced activity and the stored background fit",
+    "gap": "No common sign across two circuits",
+    "next": "Use all eight conditioning responses as a prior-work sensitivity",
     "release": "Local only"
   }
 }
