@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Retrieve unfit voltages on both relay paths",
+  "CURRENT_STATE": "Challenge late amplitude with time and scale controls",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2175,6 +2175,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
         }
       ]
+    },
+    "OBJ_71": {
+      "order": 71,
+      "steps": [
+        {
+          "step": "Can we recover both recordings?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Are the command and measured spikes correctly aligned?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Do the two routes have a direct bypass signal?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Does downstream output reproduce the inverse relationship?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2742,6 +2772,14 @@
     "decision": "Distinguish first versus ninth driven relay spikes before interpreting the late output",
     "gap": "Second pathway lacks current clamp fits despite recorded responses",
     "next": "Retrieve unfit voltages on both relay paths",
+    "release": "Local only"
+  },
+  "WAVE_71_RESULT": {
+    "utc": "2026-12-31T14:08:01+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md",
+    "decision": "Recover both downstream records and withdraw the apparent common inverse pattern",
+    "gap": "Late kinetics and pre-event variation remain",
+    "next": "Challenge late amplitude with time and scale controls",
     "release": "Local only"
   }
 }
