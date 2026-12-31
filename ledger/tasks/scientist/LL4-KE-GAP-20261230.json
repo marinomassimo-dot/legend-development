@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Known onset, unknown latency, slow decay and dispersed arrival.",
+  "CURRENT_STATE": "Within-contact response, voltage reference, temporal specificity, control drives.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -935,6 +935,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
         }
       ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "steps": [
+        {
+          "step": "Does local onset detection improve?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "What does searching latency cost?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "Which controls mimic it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "Can dispersed input be excluded?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1171,6 +1201,14 @@
     "decision": "The control does not generally attenuate the gap.",
     "gap": "Full history matching leaves four experiments.",
     "next": "Known onset, unknown latency, slow decay and dispersed arrival.",
+    "release": "Local only"
+  },
+  "WAVE_30_RESULT": {
+    "utc": "2026-12-31T07:16:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md",
+    "decision": "A sharp onset benefits from knowing the time. Uncalibrated search fails.",
+    "gap": "Dispersed input can remain hidden.",
+    "next": "Within-contact response, voltage reference, temporal specificity, control drives.",
     "release": "Local only"
   }
 }

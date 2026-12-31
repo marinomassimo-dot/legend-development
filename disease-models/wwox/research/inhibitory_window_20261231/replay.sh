@@ -39,3 +39,4 @@ if [[ -f $F/ctxr2qc.tsv ]];then
 fi
 run allstarts "$B/mates" "$o"
 run sham_test "$A" "$o"
+run onset "$A" "$o"
