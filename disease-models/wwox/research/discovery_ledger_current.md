@@ -8312,3 +8312,19 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No verified paired WWOX exposure or functional comparison.
 - [Cycle 356 · One precursor, separable sulfur pools](protection_activation_recovery/branch356.md) · RP-082
 - **Not medical advice.**
+
+## Run 2026-12-31 — leads appended by the validated writer (discovery_lead.py)
+
+### DL-MECH-449 — Recent excitation could change the inhibitory output of a recruited interneuron
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Kepler LL4-KE-GAP-20261230 H-GAP-01. Wwox recruitment clue from AES 1.019. External comparisons PMID 10449797 Figs. 1–4, 20720128 Figs. 3 and 5, 20081851 abstract. Public Allen Synaptic Physiology r2.1 mouse comparison. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/gaba-gap-history.json`.
+- **Causal statement:** In neuronal Wwox loss, recent excitatory input could condition timely inhibitory output even after successful recruitment. Its sign could differ by contact class. A late relative excess could arise from loss of the prompt component without absolute delayed gain.
+- **Falsifying experiment / counter:** Drop this account if timing and ligand per verified arrival are invariant across matched excitatory histories and identified inputs with sufficient sensitivity. If only recruitment changes, retain the input or propagation branch. If timely ligand is normal and suppression still fails, move to native target action.
+- **Transfer limit to WWOX:** The conditioned responses come from other preparations. No direct Wwox timing, endogenous CB1 dependence, or change in uptake established. A post-train drift can also mimic a lost next response.
+- [Recipient contrast](inhibitory_window_20261231/n33.md)
+- [Pharmacological dissociation](inhibitory_window_20261231/n35.md)
+- [Conditioning and identity](inhibitory_window_20261231/n36.md)
+- [Reciprocal opportunities](inhibitory_window_20261231/n37.md)
+- **Not medical advice.**
