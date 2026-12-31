@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check active A1 intervention against correct recruitment, while obtaining orthogonal window data.",
+  "CURRENT_STATE": "Check whether absolute distal counts rise under competing denominators.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1050,6 +1050,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
         }
       ]
+    },
+    "OBJ_34": {
+      "order": 34,
+      "steps": [
+        {
+          "step": "When does antagonism improve return?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "What is the control target?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "Are both pulse measures restored?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "Does the time constant fit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1321,6 +1351,14 @@
     "decision": "Cannot sign a long A1 receptor loss. Distal SNAP25 fraction increases at both edges.",
     "gap": "Coding product and cellular source unknown.",
     "next": "Check active A1 intervention against correct recruitment, while obtaining orthogonal window data.",
+    "release": "Local only"
+  },
+  "WAVE_34_RESULT": {
+    "utc": "2026-12-31T12:48:39+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md",
+    "decision": "Do not optimize low second spikes. A1 blockade also confounds prior work.",
+    "gap": "Rapid offset and free active exposure unknown.",
+    "next": "Check whether absolute distal counts rise under competing denominators.",
     "release": "Local only"
   }
 }
