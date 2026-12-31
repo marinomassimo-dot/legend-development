@@ -175,6 +175,27 @@ class Checks(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "duplicate finding ID"):
                 checks.check_findings([old, a])
 
+    def test_preflight_requires_declared_pmid_anywhere_in_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp, "summary.md")
+            path = src.with_suffix(".finding.json")
+
+            def check(citation, pmid="12345678"):
+                src.write_text("result\n" + citation, encoding="utf-8")
+                blob = subprocess.check_output(["git", "hash-object", src.name], cwd=tmp, text=True)
+                row = dict(id="test", source=src.name, source_blob=blob.strip(), line=1, pmid=pmid)
+                path.write_text(json.dumps(row), encoding="utf-8")
+                return checks.check_findings([path])
+
+            self.assertEqual(check("PMID 99999999, pmid# 12345678"), 1)
+            self.assertEqual(check("PMID: 12345678", " 12345678 "), 1)
+            for citation in ("DOI: 10.0000/12345678", "12345678", "PMID 99999999", "PMID 123456789"):
+                with self.subTest(citation=citation), self.assertRaisesRegex(ValueError, "PMID"):
+                    check(citation)
+            for invalid in (None, 12345678, ""):
+                with self.assertRaisesRegex(ValueError, "PMID"):
+                    check("PMID 12345678", invalid)
+
     def test_preflight_before_git_add(self):
         with tempfile.TemporaryDirectory() as tmp:
             src = Path(tmp, "summary.md")
