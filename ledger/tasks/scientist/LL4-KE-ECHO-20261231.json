@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Calibrate Adora1 relative to other genes at comparable nuclear capture",
+  "CURRENT_STATE": "Compare architecture and anatomy alongside abundance",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2560,6 +2560,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
         }
       ]
+    },
+    "OBJ_84": {
+      "order": 84,
+      "steps": [
+        {
+          "step": "How many genes are measurable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Where is the target relative to matched controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Does choice of reference arm dominate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Can dividing the controls reduce selection bias?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3223,6 +3253,14 @@
     "decision": "Show the different components of receptor balance across Wwox models",
     "gap": "Tissue and nuclear capture differ and P47T counters a uniform effect",
     "next": "Calibrate Adora1 relative to other genes at comparable nuclear capture",
+    "release": "Local only"
+  },
+  "WAVE_84_RESULT": {
+    "utc": "2026-12-31T14:27:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md",
+    "decision": "Calibrate Adora1 against comparable detection rates and held-out nuclei",
+    "gap": "Transcript span and common cellular origin remain confounded",
+    "next": "Compare architecture and anatomy alongside abundance",
     "release": "Local only"
   }
 }
