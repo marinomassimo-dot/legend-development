@@ -56,3 +56,7 @@ python3 -B "$P/inhibitory_charge_20261230/stream.py" "$GROUPCACHE"
 ```
 
 Replaying the tables includes re-aggregation from verified caches. It does not retrieve every recording or resequence the libraries. The [offline validator](portable.py) needs standard Python only.
+
+## Closing audit
+
+242 derived tables, 231,281 data rows. The sole nonfinite field is the deliberate value inf for an unrestricted pairing-time cap in 230 rows across the voltage and quiet-window sensitivity files. The alternative imposes a 60-second cap. These labels identify the matching rule. They are never measured voltages or times. The independent [offline checks](portable.py) also verify column counts and nonempty tables.

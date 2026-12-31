@@ -63,3 +63,20 @@ for v in read('tonic'):
     check(float(v['next'])/float(v['first']),v['ratio'])
 assert len(read('evidence_overlap'))==2*len(cards)-1
 print('Adjacent junction support, Adk denominators, response geometry and internal links verified.')
+total=uncapped=0
+for table in p.glob('*.tsv'):
+    with table.open()as f:
+        q=csv.reader(f,delimiter='\t')
+        h=next(q)
+        assert len(h)==len(set(h))
+        n=0
+        for line in q:
+            assert len(line)==len(h)
+            if set(line).intersection({'NaN','nan','inf','-inf'}):
+                assert [(k,x)for k,x in zip(h,line)if x in ('NaN','nan','inf','-inf')]==[('cap','inf')]
+                uncapped+=1
+            n+=1
+        assert n>0
+        total+=n
+assert total==231281 and uncapped==230
+print(total,'data rows checked. Unbounded pairing windows:',uncapped)

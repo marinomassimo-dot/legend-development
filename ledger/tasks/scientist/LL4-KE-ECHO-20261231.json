@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Reconcile the remaining functional alternatives with adverse evidence",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -75,7 +75,7 @@
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_1": {
       "order": 1,
       "steps": [
@@ -2955,6 +2955,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
         }
       ]
+    },
+    "OBJ_97": {
+      "order": 97,
+      "steps": [
+        {
+          "step": "Which event denominator survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Which sign can flip in a relay?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Does transcription identify a unique cause?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Which compound claim fails first?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2970,7 +3000,16 @@
     "decision": "Require both empty time and expected omission. Measure spikes separately.",
     "gap": "No single retrieved source measures release and response in Wwox.",
     "next": "Check independent support for real events.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No single retrieved source measures release and response in Wwox.",
+        "default_taken": "Require both empty time and expected omission. Measure spikes separately.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n1.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Check independent support for real events."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T10:54:14+00:00",
@@ -2978,7 +3017,9 @@
     "decision": "Use exact preceding counts and a second blank.",
     "gap": "State confounded with order.",
     "next": "Test the crossed SynPhys arm and independent identity.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_3_RESULT": {
     "utc": "2026-12-31T10:55:56+00:00",
@@ -2986,7 +3027,16 @@
     "decision": "Independent identity excludes pilot. Keep route comparison.",
     "gap": "11 sweeps, fixed order and drift.",
     "next": "Separate new deflections from the baseline.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "11 sweeps, fixed order and drift.",
+        "default_taken": "Independent identity excludes pilot. Keep route comparison.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n3.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Separate new deflections from the baseline."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_4_RESULT": {
     "utc": "2026-12-31T10:58:04+00:00",
@@ -2994,7 +3044,9 @@
     "decision": "An empty late window does not exclude small events.",
     "gap": "Calibrated in one pilot, no native event amplitude prior.",
     "next": "Test the control logic on actual spikes.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_5_RESULT": {
     "utc": "2026-12-31T11:00:16+00:00",
@@ -3002,7 +3054,9 @@
     "decision": "Preserve both absolute responses and discrimination.",
     "gap": "Unit-level comparison outside Wwox, raw data by request.",
     "next": "Check whether omission itself is active.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_6_RESULT": {
     "utc": "2026-12-31T11:14:35+00:00",
@@ -3010,7 +3064,16 @@
     "decision": "Keep the two absolute probabilities as co-outcomes.",
     "gap": "State confounded with time. Same archive as the omission study.",
     "next": "Test a recovery branch after an omitted opportunity.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "State confounded with time. Same archive as the omission study.",
+        "default_taken": "Keep the two absolute probabilities as co-outcomes.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n6.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test a recovery branch after an omitted opportunity."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_7_RESULT": {
     "utc": "2026-12-31T11:16:16+00:00",
@@ -3018,7 +3081,9 @@
     "decision": "Raw gain persists in previously quiet cells, despite a near-zero simple difference after background subtraction.",
     "gap": "Absence of double omission prevents direct assignment to evoked gain.",
     "next": "Check genuinely weak inputs in a different study.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_8_RESULT": {
     "utc": "2026-12-31T11:18:03+00:00",
@@ -3026,7 +3091,9 @@
     "decision": "Keep intensity and zero contrast separate, classify the narrow predecessor contrast as unsupported.",
     "gap": "Only four mice initially for VISp, eight with changed selection.",
     "next": "Test image identity, withhold training neighbors and separate ordered state blocks.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_9_RESULT": {
     "utc": "2026-12-31T11:38:15+00:00",
@@ -3034,7 +3101,16 @@
     "decision": "The extra cells recover a larger firing response in 40/43 first sessions. Only 22 of those 40 improve on the ordinary reader.",
     "gap": "Previous input is repeated and raising firing need not preserve an identity code.",
     "next": "Assess temporal transfer and spike budgets.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Previous input is repeated and raising firing need not preserve an identity code.",
+        "default_taken": "The extra cells recover a larger firing response in 40/43 first sessions. Only 22 of those 40 improve on the ordinary reader.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n9.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Assess temporal transfer and spike budgets."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_10_RESULT": {
     "utc": "2026-12-31T11:39:38+00:00",
@@ -3042,7 +3118,16 @@
     "decision": "A matched reader improves after a gap. It loses the average gain after thinning on both panels.",
     "gap": "The matched spike count is downstream and does not identify energy demand or benefit in Wwox.",
     "next": "Crossed physiological currents with measured detection records.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The matched spike count is downstream and does not identify energy demand or benefit in Wwox.",
+        "default_taken": "A matched reader improves after a gap. It loses the average gain after thinning on both panels.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n10.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Crossed physiological currents with measured detection records."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_11_RESULT": {
     "utc": "2026-12-31T11:40:58+00:00",
@@ -3050,7 +3135,9 @@
     "decision": "550 drivers linked to all nine recorded commands. Counts reveal accepted double flags.",
     "gap": "Presynaptic escape quality cannot prove propagation. Timing fixed within slice.",
     "next": "Separate 20 primary and 18 detection-supported preparations.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_12_RESULT": {
     "utc": "2026-12-31T11:42:38+00:00",
@@ -3058,7 +3145,9 @@
     "decision": "20 primary preparations give a crossed late signal with only one fifth contributed by AX. Sign opposite control similar.",
     "gap": "The probe intercept, controls and alignment leave release identity unresolved.",
     "next": "Optical GABA and postsynaptic responses may decouple.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_13_RESULT": {
     "utc": "2026-12-31T11:44:34+00:00",
@@ -3066,7 +3155,16 @@
     "decision": "Heterosynaptic conditioning ratio 0.87 vs 0.73 under uptake block, no directional resolution of optical probe change.",
     "gap": "Different cell and slice samples and unknown absolute reference.",
     "next": "Bound normalization artifacts and distinguish response gain from driving force.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Different cell and slice samples and unknown absolute reference.",
+        "default_taken": "Heterosynaptic conditioning ratio 0.87 vs 0.73 under uptake block, no directional resolution of optical probe change.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n13.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Bound normalization artifacts and distinguish response gain from driving force."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_14_RESULT": {
     "utc": "2026-12-31T11:45:52+00:00",
@@ -3074,7 +3172,9 @@
     "decision": "An illustrative 19.2 percent reference increase reverses the relative comparison. Driving force and conductance each suffice algebraically.",
     "gap": "No paired absolute effect or local reversal assay in this comparison.",
     "next": "Calibrate overlapping late emissions in the 20 preparations.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_15_RESULT": {
     "utc": "2026-12-31T11:47:37+00:00",
@@ -3082,7 +3182,9 @@
     "decision": "Paired positive additions can generate a mirror negative call. Withdraw polarity symmetry as a sufficient noise test.",
     "gap": "Close arrivals merge and a current candidate is not an exocytosis event.",
     "next": "Test recovery and use across a second set of preparations.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_16_RESULT": {
     "utc": "2026-12-31T11:50:03+00:00",
@@ -3090,7 +3192,16 @@
     "decision": "Signed subtraction reduces matched-template mirror alarms without establishing specificity of a late origin.",
     "gap": "Kinetic mismatch leaves opposite calls. No intrinsic waveform identity.",
     "next": "Assess generalization outside every crossed slice.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Kinetic mismatch leaves opposite calls. No intrinsic waveform identity.",
+        "default_taken": "Signed subtraction reduces matched-template mirror alarms without establishing specificity of a late origin.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n16.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Assess generalization outside every crossed slice."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_17_RESULT": {
     "utc": "2026-12-31T11:51:11+00:00",
@@ -3098,7 +3209,9 @@
     "decision": "In 36 other recordings the early effect recurs, with no consistent late excess at either window.",
     "gap": "A command is not an arrival. Detector resolution varies with amplitude.",
     "next": "Stress-test power and explore alternatives for conditional benefit.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_18_RESULT": {
     "utc": "2026-12-31T11:53:01+00:00",
@@ -3106,7 +3219,16 @@
     "decision": "The planted contrast works at sufficient amplitude. An active comparator can hide an effect.",
     "gap": "A standardized sample of real backgrounds does not identify native events.",
     "next": "Challenge pharmacological normalization with the fresh E13-G contribution.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A standardized sample of real backgrounds does not identify native events.",
+        "default_taken": "The planted contrast works at sufficient amplitude. An active comparator can hide an effect.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n18.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Challenge pharmacological normalization with the fresh E13-G contribution."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_19_RESULT": {
     "utc": "2026-12-31T11:54:16+00:00",
@@ -3114,7 +3236,9 @@
     "decision": "Competitive probe only. Initial cost and different timing preclude transfer. Keep all absolute references.",
     "gap": "Partial targeted access. Method reader reported context exposure and no blind credit.",
     "next": "Audit the strongest direct Wwox transfer and new discriminating measurements.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_20_RESULT": {
     "utc": "2026-12-31T11:59:36+00:00",
@@ -3122,7 +3246,16 @@
     "decision": "One matched history effect at either point anchor is too small.",
     "gap": "Exposure, duration, susceptibility and conditioning bursts are unidentified.",
     "next": "Inspect accessible crossed stimulation timing.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Exposure, duration, susceptibility and conditioning bursts are unidentified.",
+        "default_taken": "One matched history effect at either point anchor is too small.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n20.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Inspect accessible crossed stimulation timing."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_21_RESULT": {
     "utc": "2026-12-31T12:11:03+00:00",
@@ -3130,7 +3263,9 @@
     "decision": "No usable within-route timing difference across intact adjacent trains.",
     "gap": "Blocked timing support before fitting.",
     "next": "Count direct intervening stimulation and its relation to recovery.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_22_RESULT": {
     "utc": "2026-12-31T12:11:41+00:00",
@@ -3138,7 +3273,9 @@
     "decision": "Nominal four-second gaps contain direct stimulation of the recipient.",
     "gap": "Firing, native chloride and the spontaneous background remain unresolved.",
     "next": "Hold the final interval similar and vary earlier work.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_23_RESULT": {
     "utc": "2026-12-31T12:12:36+00:00",
@@ -3146,7 +3283,9 @@
     "decision": "Different burst histories at a similar last interval do not give a stable sign.",
     "gap": "One slice remains with same-gap flanking reference timing.",
     "next": "Test class transfer with retained partial-support warning.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_24_RESULT": {
     "utc": "2026-12-31T12:25:23+00:00",
@@ -3154,7 +3293,16 @@
     "decision": "Long intervals contain recipient stimulation in both cohorts. Two voltage-clamp exceptions share a sweep.",
     "gap": "No verified monosynaptic timing attribution.",
     "next": "Inspect the raw exception before pooling.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No verified monosynaptic timing attribution.",
+        "default_taken": "Long intervals contain recipient stimulation in both cohorts. Two voltage-clamp exceptions share a sweep.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n24.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Inspect the raw exception before pooling."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_25_RESULT": {
     "utc": "2026-12-31T12:26:51+00:00",
@@ -3162,7 +3310,9 @@
     "decision": "One shared long trial, estimator-dependent signs and large nearby fluctuations.",
     "gap": "Insufficient independent delay variation.",
     "next": "Check the compartmental basis for a transfer to Wwox.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_26_RESULT": {
     "utc": "2026-12-31T12:29:21+00:00",
@@ -3170,7 +3320,9 @@
     "decision": "Opposite cell-enriched Slc6a1 shifts and no excess joint loss under the anchor.",
     "gap": "No flux. One matrix per arm and non-neuronal secondary changes.",
     "next": "Challenge cell assignment, compositional support and within-pool selectivity.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_27_RESULT": {
     "utc": "2026-12-31T12:31:27+00:00",
@@ -3178,7 +3330,9 @@
     "decision": "Compartment-specific contrast withstands some exclusions, with severe support loss.",
     "gap": "Tiny subtype and strict lineage coverage.",
     "next": "Check whether transporter location and function permit compensation.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_28_RESULT": {
     "utc": "2026-12-31T12:32:51+00:00",
@@ -3186,7 +3340,9 @@
     "decision": "Conditional compensation requires a large glial GAT1 share, with no established flux weights.",
     "gap": "Cell location and substrate access are unresolved.",
     "next": "Test whether GAT3 is uniformly protective across hippocampal circuits.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_29_RESULT": {
     "utc": "2026-12-31T12:33:46+00:00",
@@ -3194,7 +3350,16 @@
     "decision": "Activity-linked changes in excitation may be mechanistically separate from the direct inhibitory current.",
     "gap": "Region and receptor blockade differ.",
     "next": "Test the receiving and sending signatures of the two proposed downstream branches.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Region and receptor blockade differ.",
+        "default_taken": "Activity-linked changes in excitation may be mechanistically separate from the direct inhibitory current.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n29.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test the receiving and sending signatures of the two proposed downstream branches."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_30_RESULT": {
     "utc": "2026-12-31T12:36:18+00:00",
@@ -3202,7 +3367,16 @@
     "decision": "An Adora1 decrease is not restricted to the inferred Schaffer sender.",
     "gap": "Weak source validation, opposite mosaic and no direct terminal measurement.",
     "next": "Stress-test assignment and test whether a mixed excitatory shift suffices.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Weak source validation, opposite mosaic and no direct terminal measurement.",
+        "default_taken": "An Adora1 decrease is not restricted to the inferred Schaffer sender.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n30.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Stress-test assignment and test whether a mixed excitatory shift suffices."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_31_RESULT": {
     "utc": "2026-12-31T12:38:03+00:00",
@@ -3210,7 +3384,9 @@
     "decision": "Strong pooled excitatory Adora1 shift, no robust anatomical priority.",
     "gap": "Missing membrane sensitivity and biological replication.",
     "next": "Test cross-model direction and ask independently where to invest.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_32_RESULT": {
     "utc": "2026-12-31T12:40:21+00:00",
@@ -3218,7 +3394,16 @@
     "decision": "A1 direction varies with region and reference. Whole organoid signal nearly tracks presynaptic markers.",
     "gap": "No terminal engagement.",
     "next": "Separate molecular composition from mature synaptic machinery.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No terminal engagement.",
+        "default_taken": "A1 direction varies with region and reference. Whole organoid signal nearly tracks presynaptic markers.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n32.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Separate molecular composition from mature synaptic machinery."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_33_RESULT": {
     "utc": "2026-12-31T12:47:17+00:00",
@@ -3226,7 +3411,9 @@
     "decision": "Cannot sign a long A1 receptor loss. Distal SNAP25 fraction increases at both edges.",
     "gap": "Coding product and cellular source unknown.",
     "next": "Check active A1 intervention against correct recruitment, while obtaining orthogonal window data.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_34_RESULT": {
     "utc": "2026-12-31T12:48:39+00:00",
@@ -3234,7 +3421,9 @@
     "decision": "Do not optimize low second spikes. A1 blockade also confounds prior work.",
     "gap": "Rapid offset and free active exposure unknown.",
     "next": "Check whether absolute distal counts rise under competing denominators.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_35_RESULT": {
     "utc": "2026-12-31T12:49:55+00:00",
@@ -3242,7 +3431,9 @@
     "decision": "Distal fraction changes alongside fewer proximal reads. Distal level more fragile.",
     "gap": "Subtypes and excluded controls.",
     "next": "Challenge a common developmental clock.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_36_RESULT": {
     "utc": "2026-12-31T12:50:59+00:00",
@@ -3250,7 +3441,9 @@
     "decision": "Multiple candidate contexts give comparable co-order, no unique molecular clock.",
     "gap": "Small numbers and related proxies.",
     "next": "Test a marker-scaled two-source composition bound.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_37_RESULT": {
     "utc": "2026-12-31T12:51:49+00:00",
@@ -3258,7 +3451,9 @@
     "decision": "Ranking alone overstates a two-source explanation. An inhibitory proxy survives read uncertainty.",
     "gap": "Necessary bounds are insufficient.",
     "next": "Search jointly for fixed sources and constant end efficiency.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_38_RESULT": {
     "utc": "2026-12-31T12:52:47+00:00",
@@ -3266,7 +3461,9 @@
     "decision": "Two-source mathematical witness exists at expanded intervals, not a measured explanation.",
     "gap": "Joint fit may rely on several extremes.",
     "next": "Stress technical read variance with actual totals and no new biological units.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_39_RESULT": {
     "utc": "2026-12-31T12:59:58+00:00",
@@ -3274,7 +3471,9 @@
     "decision": "Technical read assumptions can reverse the weight attached to a simple mixture.",
     "gap": "No independent same-cell estimate of exon use.",
     "next": "Check whether GABBR1 path identity would change what GABBR2 suggests.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_40_RESULT": {
     "utc": "2026-12-31T13:01:30+00:00",
@@ -3282,7 +3481,9 @@
     "decision": "GABA-B1a discriminates glutamate regulation better than loss of GABA autoregulation in these models.",
     "gap": "Blocker background and connection.",
     "next": "Inspect Wwox annotated paths and partner folds.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_41_RESULT": {
     "utc": "2026-12-31T13:03:05+00:00",
@@ -3290,7 +3491,16 @@
     "decision": "Bulk B2/B1 increase is not common. Smaller A-like receptor allocation falls in four related settings.",
     "gap": "Three-tenths of coding RNA assigned to alternatives.",
     "next": "Audit 229 residue competitor identity and relative abundance.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Three-tenths of coding RNA assigned to alternatives.",
+        "default_taken": "Bulk B2/B1 increase is not common. Smaller A-like receptor allocation falls in four related settings.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n41.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Audit 229 residue competitor identity and relative abundance."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_42_RESULT": {
     "utc": "2026-12-31T13:04:44+00:00",
@@ -3298,7 +3508,16 @@
     "decision": "J-like/A changes do not imply greater absolute competitor. Hypothesize impaired GABA regulation of incoming glutamate.",
     "gap": "Functional endogenous J remains unmeasured.",
     "next": "Test transcript structures with independent normal long reads.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Functional endogenous J remains unmeasured.",
+        "default_taken": "J-like/A changes do not imply greater absolute competitor. Hypothesize impaired GABA regulation of incoming glutamate.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n42.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test transcript structures with independent normal long reads."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_43_RESULT": {
     "utc": "2026-12-31T13:05:59+00:00",
@@ -3306,7 +3525,9 @@
     "decision": "The short RNA structure exists in normal hippocampal alignments. Long products are severely under-recovered.",
     "gap": "Internal priming and projection onto short annotations.",
     "next": "Test terminal priming and isoform allocation warnings.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_44_RESULT": {
     "utc": "2026-12-31T13:07:05+00:00",
@@ -3314,7 +3535,9 @@
     "decision": "Upstream splice common in normal long alignments yet rare in P17 allocation.",
     "gap": "Unpaired studies and capture.",
     "next": "Test the normal study against its own annotations.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_45_RESULT": {
     "utc": "2026-12-31T13:08:33+00:00",
@@ -3322,7 +3545,9 @@
     "decision": "Two normal summaries support the upstream short start, four of eight labels cannot estimate J/A.",
     "gap": "Long path capture fragile.",
     "next": "Bound allocation and opportunity for technical artifacts.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_46_RESULT": {
     "utc": "2026-12-31T13:09:43+00:00",
@@ -3330,7 +3555,9 @@
     "decision": "B to A reassignment of 3.12 percent of B exposure proxy erases the Syn hippocampus A/B change.",
     "gap": "Unknown actual allocation and start/end coupling.",
     "next": "Challenge inferred coupling with other releases and empirical ends.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_47_RESULT": {
     "utc": "2026-12-31T13:12:09+00:00",
@@ -3338,7 +3565,16 @@
     "decision": "763 old A-exclusive positions fit B as well. Keep coding distinction conditional.",
     "gap": "P17 terminal coverage unavailable.",
     "next": "Quantify a technical counterexample without attributing it to the published quantifier.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "P17 terminal coverage unavailable.",
+        "default_taken": "763 old A-exclusive positions fit B as well. Keep coding distinction conditional.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n47.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Quantify a technical counterexample without attributing it to the published quantifier."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_48_RESULT": {
     "utc": "2026-12-31T13:13:53+00:00",
@@ -3346,7 +3582,9 @@
     "decision": "A fixed coding ratio permits the observed Syn hippocampal apparent drop with 3.58 percent extra B extension under one idealization.",
     "gap": "Actual usage unknown and J/A fit incomplete.",
     "next": "Review pharmacological counterexamples, then test abundance-matched alternatives.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_49_RESULT": {
     "utc": "2026-12-31T13:14:39+00:00",
@@ -3354,7 +3592,9 @@
     "decision": "Retain antagonist probe only. Paired p-value and reported error combination inconsistent on raw scale.",
     "gap": "Conditioning differs between tests.",
     "next": "Check whether a similarly long, rare RNA assignment generally falls.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_50_RESULT": {
     "utc": "2026-12-31T13:16:04+00:00",
@@ -3362,7 +3602,9 @@
     "decision": "8/90 control pairs reach all four folds. Exact long-tail matching unsupported.",
     "gap": "Cannot assign the cause of the broader RNA shift.",
     "next": "Separate cell labeling and receptor partners in P17.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_51_RESULT": {
     "utc": "2026-12-31T13:17:24+00:00",
@@ -3370,7 +3612,16 @@
     "decision": "B2 and B1 joint counts largely follow marginals. Kcnj3 decline may qualify a shared postsynaptic control.",
     "gap": "GIRK composition and kinetics unresolved.",
     "next": "Check pathway specificity, auxiliary subunits and adverse channel effects.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "GIRK composition and kinetics unresolved.",
+        "default_taken": "B2 and B1 joint counts largely follow marginals. Kcnj3 decline may qualify a shared postsynaptic control.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n51.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Check pathway specificity, auxiliary subunits and adverse channel effects."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_52_RESULT": {
     "utc": "2026-12-31T13:18:25+00:00",
@@ -3378,7 +3629,9 @@
     "decision": "Brief current peak, offset and sustained desensitization can move separately.",
     "gap": "No direction in Wwox.",
     "next": "Look at putative inhibitory subtypes and the joint GIRK signal.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_53_RESULT": {
     "utc": "2026-12-31T13:19:43+00:00",
@@ -3386,7 +3639,9 @@
     "decision": "Kcnj3/Kcnj6 co-detection tracks marginal opportunity, subtype comparison underpowered.",
     "gap": "No synaptic localization.",
     "next": "Test identical-delay work overlap from simultaneous commands.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_54_RESULT": {
     "utc": "2026-12-31T13:20:44+00:00",
@@ -3394,7 +3649,16 @@
     "decision": "No strict comparison varies target stimulation at fixed route and interval.",
     "gap": "The sole other-command contrast carries drift.",
     "next": "Verify direct GIRK selectivity and the asymmetry of receptor convergence.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The sole other-command contrast carries drift.",
+        "default_taken": "No strict comparison varies target stimulation at fixed route and interval.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n54.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Verify direct GIRK selectivity and the asymmetry of receptor convergence."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_55_RESULT": {
     "utc": "2026-12-31T13:25:09+00:00",
@@ -3402,7 +3666,9 @@
     "decision": "Keep a subunit-dependent tool with an explicit functional veto.",
     "gap": "No work-matched rescue or native WWOX kinetics.",
     "next": "Audit coding joins in the human runs.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_56_RESULT": {
     "utc": "2026-12-31T13:26:34+00:00",
@@ -3410,7 +3676,9 @@
     "decision": "Reconcile six public organoid libraries across exact junction and region panels",
     "gap": "One background and no donor replication.",
     "next": "Evaluate human coding joins relative to their positional controls.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_57_RESULT": {
     "utc": "2026-12-31T13:28:45+00:00",
@@ -3418,7 +3686,16 @@
     "decision": "Check GABBR2 over GABBR1 and directional consistency across 19 covered junctions",
     "gap": "No localization, stoichiometry or B-specific junction.",
     "next": "Measure the alternative start and locally linked coding routes.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No localization, stoichiometry or B-specific junction.",
+        "default_taken": "Check GABBR2 over GABBR1 and directional consistency across 19 covered junctions",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n57.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Measure the alternative start and locally linked coding routes."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_58_RESULT": {
     "utc": "2026-12-31T13:32:22+00:00",
@@ -3426,7 +3703,9 @@
     "decision": "Specify linked 41-base tests and verify their masking and boundary controls",
     "gap": "Fresh scan pending and no protein measurement.",
     "next": "Stress-test domain loss against targeting and mobility.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_59_RESULT": {
     "utc": "2026-12-31T13:33:44+00:00",
@@ -3434,7 +3713,9 @@
     "decision": "Separate axonal arrival from retention after a single sushi-domain deletion",
     "gap": "Mouse constructs and rat mobility only.",
     "next": "Check whether activation and extended exposure can invert the surface change.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_60_RESULT": {
     "utc": "2026-12-31T13:35:06+00:00",
@@ -3442,7 +3723,9 @@
     "decision": "Constrain the proposed receptor stabilization pathway by compartment and time scale",
     "gap": "No neural WWOX phosphosite evidence in checked material.",
     "next": "Test the delay comparison without recorded intervening commands.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_61_RESULT": {
     "utc": "2026-12-31T13:36:27+00:00",
@@ -3450,7 +3733,9 @@
     "decision": "Challenge later return amplitudes by matching time and subtracting first responses",
     "gap": "Only one pair at 30 seconds and methods disagree.",
     "next": "Audit original voltages and matched pre-stimulus controls in 14 mouse slices.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_62_RESULT": {
     "utc": "2026-12-31T13:48:36+00:00",
@@ -3458,7 +3743,9 @@
     "decision": "Align 1404 pulse opportunities with original sender and recipient voltage traces",
     "gap": "Shared mouse sweeps and no terminal or native chloride measurements.",
     "next": "Test the timing of the change and its dependence on the first pulse and recipient.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_63_RESULT": {
     "utc": "2026-12-31T13:49:36+00:00",
@@ -3466,7 +3753,9 @@
     "decision": "Compare pulse-aligned recovery with the entire available earlier voltage profile",
     "gap": "Overlapping shifts and arm order entangled with the reference delay.",
     "next": "Interpolate same-gap controls on each side of the long trial.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_64_RESULT": {
     "utc": "2026-12-31T13:50:31+00:00",
@@ -3474,7 +3763,9 @@
     "decision": "Bracket both trial orders with the same short delay and test the sending spike",
     "gap": "Periodic confounding, peak estimator and downstream response unresolved.",
     "next": "Seek alternative promoter evidence independent of the organoid splice reads.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_65_RESULT": {
     "utc": "2026-12-31T13:55:51+00:00",
@@ -3482,7 +3773,16 @@
     "decision": "Withhold promoter replication after strand-specific recount and chromosome coverage audit",
     "gap": "Single H9 libraries with different assays and no usable raw precursor control.",
     "next": "Audit the receptor-retention probe and its adverse comparator while the new streams complete.",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Single H9 libraries with different assays and no usable raw precursor control.",
+        "default_taken": "Withhold promoter replication after strand-specific recount and chromosome coverage audit",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n65.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Audit the receptor-retention probe and its adverse comparator while the new streams complete."
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_66_RESULT": {
     "utc": "2026-12-31T13:59:50+00:00",
@@ -3490,7 +3790,9 @@
     "decision": "Separate restoration of cortical agonist current from preservation of weak input",
     "gap": "Exposure and usable output unknown",
     "next": "Localize initiation changes before assigning receptor availability",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_67_RESULT": {
     "utc": "2026-12-31T14:02:09+00:00",
@@ -3498,7 +3800,9 @@
     "decision": "Attribute start-window sensitivity to two sites and partial coding annotations",
     "gap": "Four control starts can include the canonical initiation codon",
     "next": "Ask whether strengthened inhibition can disinhibit a third cell in the same record",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_68_RESULT": {
     "utc": "2026-12-31T14:02:53+00:00",
@@ -3506,7 +3810,16 @@
     "decision": "Follow the recovered inhibitory response one synapse further before assigning its circuit sign",
     "gap": "No observed matching downstream excitatory contact",
     "next": "Check whether selection excluded available relay observations",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No observed matching downstream excitatory contact",
+        "default_taken": "Follow the recovered inhibitory response one synapse further before assigning its circuit sign",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n68.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Check whether selection excluded available relay observations"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_69_RESULT": {
     "utc": "2026-12-31T14:03:59+00:00",
@@ -3514,7 +3827,9 @@
     "decision": "Locate convergent direct inhibition in ten of twelve candidate disinhibition paths",
     "gap": "No relay probe within the first hundred milliseconds",
     "next": "Link late commands and their actual downstream responses",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_70_RESULT": {
     "utc": "2026-12-31T14:04:52+00:00",
@@ -3522,7 +3837,9 @@
     "decision": "Distinguish first versus ninth driven relay spikes before interpreting the late output",
     "gap": "Second pathway lacks current clamp fits despite recorded responses",
     "next": "Retrieve unfit voltages on both relay paths",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_71_RESULT": {
     "utc": "2026-12-31T14:08:01+00:00",
@@ -3530,7 +3847,16 @@
     "decision": "Recover both downstream records and withdraw the apparent common inverse pattern",
     "gap": "Late kinetics and pre-event variation remain",
     "next": "Challenge late amplitude with time and scale controls",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Late kinetics and pre-event variation remain",
+        "default_taken": "Recover both downstream records and withdraw the apparent common inverse pattern",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n71.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Challenge late amplitude with time and scale controls"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_72_RESULT": {
     "utc": "2026-12-31T14:08:46+00:00",
@@ -3538,7 +3864,9 @@
     "decision": "Measure the late output against both displaced activity and the stored background fit",
     "gap": "No common sign across two circuits",
     "next": "Use all eight conditioning responses as a prior-work sensitivity",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_73_RESULT": {
     "utc": "2026-12-31T14:09:27+00:00",
@@ -3546,7 +3874,16 @@
     "decision": "Use all eight conditioning responses to challenge apparent voltage recovery",
     "gap": "Summation, baseline curvature and class coverage",
     "next": "Model the voltage trend immediately before the recovery probe",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Summation, baseline curvature and class coverage",
+        "default_taken": "Use all eight conditioning responses to challenge apparent voltage recovery",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n73.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Model the voltage trend immediately before the recovery probe"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_74_RESULT": {
     "utc": "2026-12-31T14:10:08+00:00",
@@ -3554,7 +3891,9 @@
     "decision": "Test the measured baseline trend against the slope needed to mimic recovery",
     "gap": "Voltage cannot distinguish conductance from driving force",
     "next": "Reassess the independent adenosine route with within-gene coverage controls",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_75_RESULT": {
     "utc": "2026-12-31T14:10:46+00:00",
@@ -3562,7 +3901,9 @@
     "decision": "Distinguish broadly lower ADORA1 coverage from a selective short-form shift",
     "gap": "Per-synapse scaling and productive transcript remain unresolved",
     "next": "Check whether raising GABA-B2 alone can change the functional response",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_76_RESULT": {
     "utc": "2026-12-31T14:11:48+00:00",
@@ -3570,7 +3911,16 @@
     "decision": "Separate receptor turnover from a shared postsynaptic signaling limitation",
     "gap": "No functional B2 gain established in WWOX",
     "next": "Determine which alternative paths survive assay-level constraints and annotate evidence dependencies",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No functional B2 gain established in WWOX",
+        "default_taken": "Separate receptor turnover from a shared postsynaptic signaling limitation",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n76.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Determine which alternative paths survive assay-level constraints and annotate evidence dependencies"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_77_RESULT": {
     "utc": "2026-12-31T14:14:59+00:00",
@@ -3578,7 +3928,9 @@
     "decision": "Map primary provenance and reveal repeated evidence before counting routes",
     "gap": "Different source identifiers can still share samples",
     "next": "Read the linked exon contrasts under the frozen rules",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_78_RESULT": {
     "utc": "2026-12-31T14:15:55+00:00",
@@ -3586,7 +3938,9 @@
     "decision": "Withdraw a simple selective A-like deficit after reading across both flanking joins",
     "gap": "Local markers differ despite 31 bases of overlap",
     "next": "Measure which exact reads and start offsets create discordance at the two markers",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_80_RESULT": {
     "utc": "2026-12-31T14:23:36+00:00",
@@ -3594,7 +3948,16 @@
     "decision": "Find a developmental counterexample to specificity of the organoid subunit signal",
     "gap": "Averaging by time bin may conceal contrary intervals",
     "next": "Use all within-line time directions without counting pairs as replicates",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Averaging by time bin may conceal contrary intervals",
+        "default_taken": "Find a developmental counterexample to specificity of the organoid subunit signal",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n80.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Use all within-line time directions without counting pairs as replicates"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_81_RESULT": {
     "utc": "2026-12-31T14:24:32+00:00",
@@ -3602,7 +3965,9 @@
     "decision": "Find exceptions to the binned developmental contrast and expose their denominator dependence",
     "gap": "Overlapping dates and unrelated protocols",
     "next": "Test a within-library comparison of receptor routes that cancels total read depth",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_82_RESULT": {
     "utc": "2026-12-31T14:25:33+00:00",
@@ -3610,7 +3975,9 @@
     "decision": "Decompose receptor balance before evaluating a developmental exception",
     "gap": "A comparable change can occur in unperturbed trajectories",
     "next": "Challenge the two RNA components separately in mouse Wwox material",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_83_RESULT": {
     "utc": "2026-12-31T14:26:19+00:00",
@@ -3618,7 +3985,9 @@
     "decision": "Show the different components of receptor balance across Wwox models",
     "gap": "Tissue and nuclear capture differ and P47T counters a uniform effect",
     "next": "Calibrate Adora1 relative to other genes at comparable nuclear capture",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_84_RESULT": {
     "utc": "2026-12-31T14:27:34+00:00",
@@ -3626,7 +3995,9 @@
     "decision": "Calibrate Adora1 against comparable detection rates and held-out nuclei",
     "gap": "Transcript span and common cellular origin remain confounded",
     "next": "Compare architecture and anatomy alongside abundance",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_85_RESULT": {
     "utc": "2026-12-31T14:28:32+00:00",
@@ -3634,7 +4005,16 @@
     "decision": "Compare receptor shifts with genes matched for span and normal regional profile",
     "gap": "Expression rarity does not quantify receptor reserve",
     "next": "Use a partial receptor loss to test the transfer to endogenous braking",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Expression rarity does not quantify receptor reserve",
+        "default_taken": "Compare receptor shifts with genes matched for span and normal regional profile",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n85.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Use a partial receptor loss to test the transfer to endogenous braking"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_79_RESULT": {
     "utc": "2026-12-31T14:32:49+00:00",
@@ -3642,7 +4022,16 @@
     "decision": "Resolve adjacent marker disagreement using actual fragment support",
     "gap": "Six libraries and limited position diversity",
     "next": "Test independent receptor routes",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Six libraries and limited position diversity",
+        "default_taken": "Resolve adjacent marker disagreement using actual fragment support",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n79.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test independent receptor routes"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_86_RESULT": {
     "utc": "2026-12-31T14:33:40+00:00",
@@ -3650,7 +4039,9 @@
     "decision": "Separate A1 binding and response shifts from compartment-specific loss",
     "gap": "Endogenous time course and ligand unknown",
     "next": "Challenge curve transfer",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_87_RESULT": {
     "utc": "2026-12-31T14:34:24+00:00",
@@ -3658,7 +4049,16 @@
     "decision": "Bound the functional ambiguity of an externally shifted A1 midpoint",
     "gap": "Hypothetical curves lack local ligand and capacity measurements",
     "next": "Assess source and handling of adenosine",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Hypothetical curves lack local ligand and capacity measurements",
+        "default_taken": "Bound the functional ambiguity of an externally shifted A1 midpoint",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n87.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Assess source and handling of adenosine"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_88_RESULT": {
     "utc": "2026-12-31T14:36:04+00:00",
@@ -3666,7 +4066,16 @@
     "decision": "Separate adenosine tone and evoked availability under a competing flux route",
     "gap": "No direction of transport or local free ligand in Wwox",
     "next": "Examine Adk in the putative signaling compartments",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No direction of transport or local free ligand in Wwox",
+        "default_taken": "Separate adenosine tone and evoked availability under a competing flux route",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n88.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Examine Adk in the putative signaling compartments"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_89_RESULT": {
     "utc": "2026-12-31T14:36:56+00:00",
@@ -3674,7 +4083,9 @@
     "decision": "Contrast different putative origins of the largest Adk and Adora1 differences",
     "gap": "Transcript does not identify active enzyme",
     "next": "Resolve predicted Adk starts",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_90_RESULT": {
     "utc": "2026-12-31T14:38:38+00:00",
@@ -3682,7 +4093,9 @@
     "decision": "Resolve the long and short mouse Adk coding assignments and preserve the global counterexample",
     "gap": "Whole tissue TPM with shared coding sequence",
     "next": "Test alternative assignments and control baselines",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_91_RESULT": {
     "utc": "2026-12-31T14:39:51+00:00",
@@ -3690,7 +4103,16 @@
     "decision": "Expose unequal Adk start identifiability and the influence of control background",
     "gap": "Ambiguous short reads and alternative products",
     "next": "Compare human start support",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Ambiguous short reads and alternative products",
+        "default_taken": "Expose unequal Adk start identifiability and the influence of control background",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n91.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Compare human start support"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_92_RESULT": {
     "utc": "2026-12-31T14:40:37+00:00",
@@ -3698,7 +4120,16 @@
     "decision": "Withhold transfer of the conditional kinase ratio after checking human starts",
     "gap": "Sparse denominator and mixed human samples",
     "next": "Define the functional fork",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Sparse denominator and mixed human samples",
+        "default_taken": "Withhold transfer of the conditional kinase ratio after checking human starts",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n92.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Define the functional fork"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_93_RESULT": {
     "utc": "2026-12-31T14:41:04+00:00",
@@ -3706,7 +4137,16 @@
     "decision": "Make receptor sensitivity versus background tone a falsifiable alternative",
     "gap": "Local ligand and endogenous sensitivity have not been measured together",
     "next": "Test whether any current compound comparison already answers the question",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Local ligand and endogenous sensitivity have not been measured together",
+        "default_taken": "Make receptor sensitivity versus background tone a falsifiable alternative",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n93.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test whether any current compound comparison already answers the question"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_94_RESULT": {
     "utc": "2026-12-31T14:41:58+00:00",
@@ -3714,7 +4154,16 @@
     "decision": "Retain the existing functional comparison holds and require absolute recovery",
     "gap": "No joint direct test of the two inferred defects",
     "next": "Verify source overlap and independent replay",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No joint direct test of the two inferred defects",
+        "default_taken": "Retain the existing functional comparison holds and require absolute recovery",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n94.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Verify source overlap and independent replay"
+      }
+    ],
+    "STOP_LOG": []
   },
   "WAVE_95_RESULT": {
     "utc": "2026-12-31T14:43:50+00:00",
@@ -3722,7 +4171,9 @@
     "decision": "Verify local graph readback, overlap and reproducible table coverage",
     "gap": "Shared samples and changing upstream references",
     "next": "Challenge state-related explanations",
-    "release": "Local only"
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
   },
   "WAVE_96_RESULT": {
     "utc": "2026-12-31T14:44:39+00:00",
@@ -3730,6 +4181,38 @@
     "decision": "Check five marker denominators for short start versus total coding Adk",
     "gap": "Reference panels cannot establish cell of origin",
     "next": "Reconcile the remaining functional alternatives with adverse evidence",
-    "release": "Local only"
-  }
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Reference panels cannot establish cell of origin",
+        "default_taken": "Check five marker denominators for short start versus total coding Adk",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n96.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Reconcile the remaining functional alternatives with adverse evidence"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_97_RESULT": {
+    "utc": "2026-12-31T14:47:01+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md",
+    "decision": "Prioritize absolute response, arrival, ligand timing and target identity before pharmacological inference",
+    "gap": "No joint Wwox functional verification or reliable human kinase-start transfer",
+    "next": "Four unassigned discriminators in N97. No automatic continuation.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No joint Wwox functional verification or reliable human kinase-start transfer",
+        "default_taken": "Prioritize absolute response, arrival, ligand timing and target identity before pharmacological inference",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n97.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Four unassigned discriminators in N97. No automatic continuation."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "CLOSE": {
+    "at": "2026-12-31T14:47:01+00:00",
+    "scope": "Four hours. 97 cycles. Local public-data analysis. 52 graph findings, 104 inquiry links and 242 derived tables checked. No standing activity.",
+    "handoff": "disease-models/wwox/research/inhibitory_events_20261231/README.md"
+  },
+  "DAILY_REVIEW": "SINAPSI 31 Dec 2026 R1. Separate omitted opportunities, pre-event background and useful weak responses. N1, N9\u201310, N18, N54 and N97. No repeat of prior N33."
 }

@@ -96,3 +96,4 @@ run kinase_test "$BULK"
 run kinase_human "${EARLY:?}" "$ISO"
 run tonic
 run kinase_ref "$BULK"
+run decision_test
