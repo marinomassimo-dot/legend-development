@@ -91,3 +91,4 @@ run local_overlap "${GROUPCACHE:?}"
 run response_shape
 run availability "$NUC"
 run availability_zone "$HIP" "$NUC"
+run kinase "$BULK" "${ADKREF:?}"
