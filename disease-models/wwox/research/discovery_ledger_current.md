@@ -8564,3 +8564,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Another disorder under imposed chloride. No measured WWOX drug effect.
 - [Cycle 379 · Match elapsed time and work separately](protection_activation_recovery/range379.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-472 — Can a redox gain be offset by loss or delay of inhibitory transmission?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 380 · RP-082.
+- **Causal statement:** Reducing oxidation can affect signaling relevant to transmitter output. Delayed inhibition could also obstruct the next useful response.
+- **Falsifying experiment / counter:** At matched recruitment compare timely transmitter availability, target suppression and recovery of weak responses. Retain the single agent if a partner adds no useful effect.
+- **Transfer limit to WWOX:** Extracellular measurements and cross-model reports cannot establish a WWOX drug interaction.
+- [Cycle 380 · When less oxidation can coincide with less transmitter output](protection_activation_recovery/synthesis380.md) · RP-082
+- **Not medical advice.**

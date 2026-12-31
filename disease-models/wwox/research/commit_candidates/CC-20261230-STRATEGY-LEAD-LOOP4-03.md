@@ -93,3 +93,7 @@ Keep matrix and sulfur signals separate. Require useful late inhibition, not fre
 ### [Cycle 379 · Match elapsed time and work separately](../protection_activation_recovery/range379.md)
 
 Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons. Another disorder under imposed chloride. No measured WWOX drug effect.
+
+### [Cycle 380 · When less oxidation can coincide with less transmitter output](../protection_activation_recovery/synthesis380.md)
+
+Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response. Extracellular measurements and cross-model reports cannot establish a WWOX drug interaction.

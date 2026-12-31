@@ -1,0 +1,29 @@
+{
+  "id": "par-fixed380",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "synthesis380.md",
+  "line": 5,
+  "topics": [
+    "KCNC1",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-time379",
+    "finding:par-scope379"
+  ],
+  "context": "WWOX · cycle 380 · public research",
+  "endpoint": "Fixed recording set",
+  "finding": "Only 10 of 32 complete columns show progressively smaller peak responses at 200 ms across all four input rates.",
+  "limits": "One separate genetic disorder. Column is not a mouse or a direct measure of inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.18",
+  "evidence_sets": [
+    "pmid-41705663"
+  ],
+  "show_limits": true,
+  "source_blob": "2459827e4af0f17a0530ac18591325f5382ff883",
+  "portfolio": "RP-082",
+  "pmid": "41705663"
+}

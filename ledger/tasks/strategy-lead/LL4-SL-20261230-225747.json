@@ -803,25 +803,31 @@
       "steps": [
         {
           "step": "Does the 200 ms contrast in connected pairs extend to 40 and 120 Hz, and is it stable if the exact same columns are required across rates?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
         },
         {
           "step": "Which of the sulfur, matrix and voltage marker conclusions survives removing each study family?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
         },
         {
           "step": "Does agreement between biological and delivery rank identify a stronger mechanism or just a more feasible comparison?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
         },
         {
           "step": "Which public observation would reorder the leading NAC comparisons after accounting for the difference between recruitment and maintained inhibition?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md"
         },
         {
           "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.18.json"
         }
-      ]
+      ],
+      "finished": "2026-12-31T07:56:00Z"
     }
   },
   "HANDOFFS": [
@@ -877,10 +883,10 @@
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Does the 200 ms contrast in connected pairs extend to 40 and 120 Hz, and is it stable if the exact same columns are required across rates? ",
+  "NEXT_ACTION": "Can available recordings distinguish a delayed inhibitory response from reduced release after controlling for event detectability? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T07:52:37Z",
+  "UPDATED_UTC": "2026-12-31T07:56:00Z",
   "LAST_VERIFIED_BASE": "89dbdf1d3b38630f04a88facf2b3d59533cb2eb5",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
@@ -900,7 +906,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/range379.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -1309,5 +1315,36 @@
       "par-scope379",
       "par-return379"
     ]
+  },
+  "WAVE_380_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#next-four",
+    "review": "2026-12-31.18",
+    "decision": "Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response. The same 40 of 90 research combinations remain ranked. No transfer from correlated priorities to exposure or efficacy.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:56:00Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "pyruvate-nac",
+      "b2-ubiquinol"
+    ],
+    "graph": [
+      "par-fixed380",
+      "par-family380",
+      "par-ranks380",
+      "par-timely380"
+    ]
+  },
+  "SINAPSI": {
+    "edition": "2026-12-31",
+    "cutoff": "07:00 CET",
+    "round": 380,
+    "source": "sections 3.1 and 3.4, VT16",
+    "before": "Already separated spontaneous frequency, peak magnitude and axonal arrival.",
+    "after": "Determine timely suppression in a window defined independently and preservation of the next weak response. Compare the gain over either component.",
+    "rival": "Tracer uptake and detection can mimic release loss.",
+    "reverse": "Retain a partner if matched arrivals, timely inhibition and the next useful response improve beyond either single agent.",
+    "avoided": "Reused VT16 lead, checked PMID 22864357 abstract. Shared PMID 28819639 counted once.",
+    "applied": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#counterexample"
   }
 }

@@ -2310,3 +2310,9 @@ Keep matrix and sulfur signals separate. Require useful late inhibition, not fre
 [Cycle 379 · Match elapsed time and work separately](../protection_activation_recovery/range379.md) · [Paired review](2026-12-31.17.json)
 
 Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.
+
+### Cycle 380 · 2026-12-31 07:56:00 UTC
+
+[Cycle 380 · When less oxidation can coincide with less transmitter output](../protection_activation_recovery/synthesis380.md) · [Paired review](2026-12-31.18.json)
+
+Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response.

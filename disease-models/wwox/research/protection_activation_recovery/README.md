@@ -629,3 +629,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 378 · Where the two predictors cease to help](joint378.md) · Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone.
 
 [Cycle 379 · Match elapsed time and work separately](range379.md) · Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.
+
+[Cycle 380 · When less oxidation can coincide with less transmitter output](synthesis380.md) · Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response.
