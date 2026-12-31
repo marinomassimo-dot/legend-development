@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-modes-selectivity",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM91.md",
+  "source_blob": "7f6d06269f03754ed3cf41358cacff7d49d54919",
+  "line": 6,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-joint",
+    "finding:vesicle-modes-stress",
+    "finding:vesicle-modes-state",
+    "finding:vesicle-modes-tolerance",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Simulation with common starting rule and matched request histories.",
+  "endpoint": "Does a shared restart preserve excitatory cargo?",
+  "finding": "Zero of 347 eligible settings meets both margins with a 40 percent OFF reduction at any tested ON multiplier.",
+  "limits": "Proxy release under assumed clocks. Margins do not imply safety. The state rules may differ between transmitters.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

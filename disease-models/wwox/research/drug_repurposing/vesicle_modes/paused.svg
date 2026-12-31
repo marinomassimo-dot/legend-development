@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img" aria-labelledby="title desc">
+<title id="title">Pump pauses in WWOX research</title>
+<desc id="desc">Two human WWOX guide groups have lower WWOX transcripts but mixed pump module changes. In a separate hypothetical calculation, excitation can increase later despite an early decrease.</desc>
+<rect x="0" y="0" width="1160" height="700" rx="0" fill="#f3f6f7"/>
+<text x="34" y="37" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#006d67" font-weight="700" text-anchor="start">LEGEND     /     WWOX      •      SYNAPTIC VESICLES</text>
+<text x="34" y="83" font-family="DejaVu Sans,sans-serif" font-size="34" fill="#122e46" font-weight="700" text-anchor="start">What a shorter pump pause could change</text>
+<rect x="28" y="112" width="465" height="485" rx="14" fill="white"/>
+<rect x="510" y="112" width="622" height="485" rx="14" fill="white"/>
+<text x="50" y="150" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#122e46" font-weight="700" text-anchor="start">Measured RNA</text>
+<text x="50" y="178" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">Human induced neurons, day 10</text>
+<text x="50" y="203" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">Relative abundance vs 437 controls</text>
+<path d="M51 290 L469 290" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="52" y="278" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e46" font-weight="700" text-anchor="start">WWOX</text>
+<text x="326" y="278" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#006d67" font-weight="700" text-anchor="end">0.30×</text>
+<text x="326" y="241" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="700" text-anchor="end">i3   n=30</text>
+<text x="451" y="278" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#504caa" font-weight="700" text-anchor="end">0.39×</text>
+<text x="451" y="241" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="700" text-anchor="end">i4   n=63</text>
+<path d="M51 331 L469 331" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="52" y="319" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e46" font-weight="400" text-anchor="start">V1</text>
+<text x="326" y="319" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#006d67" font-weight="700" text-anchor="end">0.99×</text>
+<text x="451" y="319" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#504caa" font-weight="700" text-anchor="end">0.97×</text>
+<path d="M51 372 L469 372" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="52" y="360" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e46" font-weight="400" text-anchor="start">V0</text>
+<text x="326" y="360" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#006d67" font-weight="700" text-anchor="end">1.10×</text>
+<text x="451" y="360" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#504caa" font-weight="700" text-anchor="end">0.95×</text>
+<path d="M51 413 L469 413" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="52" y="401" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e46" font-weight="400" text-anchor="start">RAVE</text>
+<text x="326" y="401" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#006d67" font-weight="700" text-anchor="end">0.98×</text>
+<text x="451" y="401" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#504caa" font-weight="700" text-anchor="end">1.10×</text>
+<path d="M51 454 L469 454" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="52" y="442" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e46" font-weight="400" text-anchor="start">Vesicle</text>
+<text x="326" y="442" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#006d67" font-weight="700" text-anchor="end">0.99×</text>
+<text x="451" y="442" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#504caa" font-weight="700" text-anchor="end">1.00×</text>
+<path d="M51 495 L469 495" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="52" y="483" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e46" font-weight="400" text-anchor="start">Energy</text>
+<text x="326" y="483" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#006d67" font-weight="700" text-anchor="end">0.99×</text>
+<text x="451" y="483" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#504caa" font-weight="700" text-anchor="end">0.97×</text>
+<text x="50" y="538" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">Only 3 of 93 targeted profiles detected</text>
+<text x="50" y="561" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">SLC32A1. Pump timing was unmeasured.</text>
+<text x="535" y="150" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#122e46" font-weight="700" text-anchor="start">Modeled change in cargo</text>
+<text x="535" y="178" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">Extreme assumption of distinct starting states</text>
+<text x="535" y="203" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">Percentage points of full load after retrieval</text>
+<path d="M600 452 L1083 452" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="585" y="457" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="400" text-anchor="end">-2</text>
+<path d="M600 408 L1083 408" fill="none" stroke="#455e70" stroke-width="1.4"/>
+<text x="585" y="413" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="400" text-anchor="end">0</text>
+<path d="M600 364 L1083 364" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="585" y="369" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="400" text-anchor="end">2</text>
+<path d="M600 320 L1083 320" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="585" y="325" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="400" text-anchor="end">4</text>
+<path d="M600 276 L1083 276" fill="none" stroke="#d5dfe6" stroke-width="1"/>
+<text x="585" y="281" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="400" text-anchor="end">6</text>
+<text x="600.0" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">0</text>
+<text x="680.4" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">30</text>
+<text x="760.8" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">60</text>
+<text x="841.2" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">90</text>
+<text x="921.6" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">120</text>
+<text x="1002.0" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">150</text>
+<text x="1082.4" y="483" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">180</text>
+<path d="M607 236 L633 236" fill="none" stroke="#006d67" stroke-width="4"/>
+<text x="642" y="242" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#006d67" font-weight="700" text-anchor="start">GABA proxy</text>
+<path d="M608.04 408.0 L616.08 406.82254308068" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M616.08 406.82254308068 L626.8 400.2881899248" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M626.8 400.2881899248 L640.2 368.003690966" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M640.2 368.003690966 L653.6 346.76426775" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M653.6 346.76426775 L680.4 317.200724246" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M680.4 317.200724246 L720.6 285.998964536" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M720.6 285.998964536 L760.8 282.240419262" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M760.8 282.240419262 L841.2 307.66984469" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M841.2 307.66984469 L921.6 330.455908804" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M921.6 330.455908804 L1082.4 350.443687384" fill="none" stroke="#006d67" stroke-width="3"/>
+<circle cx="608.04" cy="408.0" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="616.08" cy="406.82254308068" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="626.8" cy="400.2881899248" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="640.2" cy="368.003690966" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="653.6" cy="346.76426775" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="680.4" cy="317.200724246" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<text x="680.4" y="302.200724246" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#006d67" font-weight="700" text-anchor="middle">+4.13</text>
+<circle cx="720.6" cy="285.998964536" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="760.8" cy="282.240419262" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="841.2" cy="307.66984469" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<circle cx="921.6" cy="330.455908804" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<text x="921.6" y="315.455908804" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#006d67" font-weight="700" text-anchor="middle">+3.52</text>
+<circle cx="1082.4" cy="350.443687384" r="5" stroke="white" stroke-width="1" fill="#006d67"/>
+<path d="M805 236 L831 236" fill="none" stroke="#a74221" stroke-width="4"/>
+<text x="840" y="242" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#a74221" font-weight="700" text-anchor="start">Glutamate proxy</text>
+<path d="M608.04 408.0 L616.08 408.175233021458" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M616.08 408.175233021458 L626.8 409.8551477087" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M626.8 409.8551477087 L640.2 415.9856079094" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M640.2 415.9856079094 L653.6 428.329593735" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M653.6 428.329593735 L680.4 431.573337612" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M680.4 431.573337612 L720.6 430.633633418" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M720.6 430.633633418 L760.8 428.8128065442" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M760.8 428.8128065442 L841.2 406.40852742896" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M841.2 406.40852742896 L921.6 370.21570026" fill="none" stroke="#a74221" stroke-width="3"/>
+<path d="M921.6 370.21570026 L1082.4 339.333909452" fill="none" stroke="#a74221" stroke-width="3"/>
+<circle cx="608.04" cy="408.0" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="616.08" cy="408.175233021458" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="626.8" cy="409.8551477087" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="640.2" cy="415.9856079094" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="653.6" cy="428.329593735" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="680.4" cy="431.573337612" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<text x="680.4" y="453.573337612" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#a74221" font-weight="700" text-anchor="middle">-1.07</text>
+<circle cx="720.6" cy="430.633633418" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="760.8" cy="428.8128065442" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="841.2" cy="406.40852742896" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<circle cx="921.6" cy="370.21570026" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<text x="921.6" y="392.21570026" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#a74221" font-weight="700" text-anchor="middle">+1.72</text>
+<circle cx="1082.4" cy="339.333909452" r="5" stroke="white" stroke-width="1" fill="#a74221"/>
+<text x="840" y="510" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e70" font-weight="400" text-anchor="middle">Seconds since retrieval</text>
+<text x="535" y="540" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">OFF 40% shorter, ON 30% or 40% shorter. Lines join</text>
+<text x="535" y="564" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">sampled bounds across four rat series and two time origins.</text>
+<text x="36" y="637" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#122e46" font-weight="700" text-anchor="start">The simulation uses separate inputs. No compound effect or WWOX kinetics were measured here.</text>
+<text x="36" y="671" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e70" font-weight="400" text-anchor="start">VM56  •  GSE152988, pooled UMI ratios     |     VM110  •  single-slot sensitivity, inactive I and active E, loss time 60 s</text>
+</svg>

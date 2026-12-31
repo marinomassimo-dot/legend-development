@@ -1,0 +1,13 @@
+mode	site	perturbations	modules	splits	min_mass	any_zero_halves
+guide	I	16	20	70	17	0
+guide	PV	16	20	70	6	0
+guide	E	16	20	70	35	0
+state	I	16	20	70	19	0
+state	PV	16	20	70	4	0
+state	E	16	20	70	32	0
+coarse	I	16	20	70	18	0
+coarse	PV	16	20	70	6	0
+coarse	E	16	20	70	41	0
+strict	I	16	20	70	6	0
+strict	PV	16	20	70	3	0
+strict	E	16	20	70	12	0

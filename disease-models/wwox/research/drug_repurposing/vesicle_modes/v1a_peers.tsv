@@ -1,0 +1,7 @@
+spec	scale	exclusion	n	poolAsHigh	weakerAsHigh	ribAsHigh	corr
+lane	standard	all	181	13	36	7	0.8845369693
+lane	standard	rib	181	20	39	7	0.7819723581
+lane	standard	broad	181	22	40	7	0.7567971091
+state	standard	all	181	68	53	92	0.8306093482
+state	standard	rib	181	46	51	92	0.7157791224
+state	standard	broad	181	45	35	92	0.6936692196

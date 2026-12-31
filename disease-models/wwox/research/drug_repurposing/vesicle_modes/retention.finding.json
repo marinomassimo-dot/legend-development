@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-retention",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM111.md",
+  "source_blob": "ecff5f3530f84b4e407c71ac521f9ae2cce3ff69",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-state",
+    "finding:vesicle-modes-tolerance",
+    "finding:vesicle-modes-margin"
+  ],
+  "context": "Five selected scenarios, new draws and incomplete reset.",
+  "endpoint": "Must the opposing modes reset at every retrieval?",
+  "finding": "Four remain strict passes at 25 percent state retention and one at 50 percent after sixteen bouts. No pass at full retention.",
+  "limits": "Strong transmitter-specific preference is assumed. The transition probabilities have not been measured.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

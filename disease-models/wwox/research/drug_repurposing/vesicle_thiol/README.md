@@ -6,6 +6,8 @@
 
 **N-acetylcysteine (NAC) becomes a better research comparator for assembly.** Compare it with the energy and redox substrate pyruvate separately. Their relative value depends on when energy and pumping fail. Neither alone nor in combination qualifies for WOREE on this evidence.
 
+**Follow-up.** [Pause duration and excitatory headroom](../vesicle_modes/README.md) compares starting state, loading, first-use output and repeated release.
+
 ## What changed
 
 | Observation | Evidence and consequence |
