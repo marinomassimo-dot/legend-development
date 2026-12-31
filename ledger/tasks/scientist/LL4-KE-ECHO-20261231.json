@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Interpolate same-gap controls on each side of the long trial.",
+  "CURRENT_STATE": "Seek alternative promoter evidence independent of the organoid splice reads.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1960,6 +1960,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
         }
       ]
+    },
+    "OBJ_64": {
+      "order": 64,
+      "steps": [
+        {
+          "step": "Is delay confounded by trial order?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "Can the same short gap bracket a long trial?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "Does interpolation support the direction at route level?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "How compatible are changes in actual sending activity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2471,6 +2501,14 @@
     "decision": "Compare pulse-aligned recovery with the entire available earlier voltage profile",
     "gap": "Overlapping shifts and arm order entangled with the reference delay.",
     "next": "Interpolate same-gap controls on each side of the long trial.",
+    "release": "Local only"
+  },
+  "WAVE_64_RESULT": {
+    "utc": "2026-12-31T13:50:31+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md",
+    "decision": "Bracket both trial orders with the same short delay and test the sending spike",
+    "gap": "Periodic confounding, peak estimator and downstream response unresolved.",
+    "next": "Seek alternative promoter evidence independent of the organoid splice reads.",
     "release": "Local only"
   }
 }
