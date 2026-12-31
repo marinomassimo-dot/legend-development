@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test terminal priming and isoform allocation warnings.",
+  "CURRENT_STATE": "Test the normal study against its own annotations.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1350,6 +1350,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
         }
       ]
+    },
+    "OBJ_44": {
+      "order": 44,
+      "steps": [
+        {
+          "step": "Where do reads actually terminate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Do nearby adenine tracts explain the signals?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Which ending survives both sensitivity rules?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Does the alternative first-exon assignment match across references?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1701,6 +1731,14 @@
     "decision": "The short RNA structure exists in normal hippocampal alignments. Long products are severely under-recovered.",
     "gap": "Internal priming and projection onto short annotations.",
     "next": "Test terminal priming and isoform allocation warnings.",
+    "release": "Local only"
+  },
+  "WAVE_44_RESULT": {
+    "utc": "2026-12-31T13:07:05+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md",
+    "decision": "Upstream splice common in normal long alignments yet rare in P17 allocation.",
+    "gap": "Unpaired studies and capture.",
+    "next": "Test the normal study against its own annotations.",
     "release": "Local only"
   }
 }
