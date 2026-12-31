@@ -43,7 +43,7 @@ def select_task(g,query):
             if query=='own_longSelf' and gap>=1000 and r['own']:yield r,'alt'
             if query=='own_longnoSelf' and gap>=1000 and not r['own']:yield r,'alt'
             if query=='own_longquiet' and gap>=1000 and not r['other']:yield r,'alt'
-            if query=='own_'+str(gap):yield r,'alt'
+            if query=='own_'+str(int(gap)):yield r,'alt'
         else:
             if r['lag']!=int(query.split('_')[1]):continue
             if query.endswith('init') and not r['init']:continue
