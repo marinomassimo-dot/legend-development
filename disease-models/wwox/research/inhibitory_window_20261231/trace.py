@@ -47,6 +47,7 @@ def calc(f,ctrl,post,out):
     count=Counter()
     records=[]
     history=[]
+    recency=[]
     vs={}
     ss={}
     for k,g in ac.items():
@@ -116,13 +117,16 @@ def calc(f,ctrl,post,out):
             stim_self=prior(lambda k:k==post)
             stim_other=prior(lambda k:k!=post and k!=d)
             history.append([(p[0]-stim_self)*1e3/r,(p[0]-stim_other)*1e3/r,p[0]/r])
+            priorx=post_v[max(0,lo-int(2*r)):lo]
+            high=np.flatnonzero(priorx>=-10)
+            recency.append(1e3*(pre+len(priorx)-high[-1])/r if len(high) else 99999.)
             records.append(([i,d,c,r,gap,(p[0]-prev)*1e3/r,drive],times[:9],cs,tail,v2))
             count['retained']+=1
     if not records:
         np.savez_compressed(out,meta=np.empty((0,7)))
     else:
         meta,times,cs,a,b=map(list,zip(*records))
-        np.savez_compressed(out,history=np.array(history),meta=np.array(meta),p=np.array(times),ns=np.array(list(map(len,cs))),cs=np.concatenate(cs),a=np.array(a,dtype='f'),b=np.array(b,dtype='f'))
+        np.savez_compressed(out,recency=np.array(recency),history=np.array(history),meta=np.array(meta),p=np.array(times),ns=np.array(list(map(len,cs))),cs=np.concatenate(cs),a=np.array(a,dtype='f'),b=np.array(b,dtype='f'))
     return dict(count)
 
 def extract(folder,row,path):

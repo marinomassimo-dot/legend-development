@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Additional experiments, disconnected input comparison, same support and response precision.",
+  "CURRENT_STATE": "First view. A recent target discharge may contaminate estimates of post-train inhibition. Expect a similar effect in a pair of control inputs.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -348,6 +348,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Which comparisons survive in all remaining experiments?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can the target history effect recur without an annotated connection?",
+          "status": "TODO"
+        },
+        {
+          "step": "What remains on comparable input histories?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can precision be separated from outright failure?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
