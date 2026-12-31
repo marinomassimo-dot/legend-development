@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Separate molecular composition from mature synaptic machinery.",
+  "CURRENT_STATE": "Check active A1 intervention against correct recruitment, while obtaining orthogonal window data.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -54,9 +54,9 @@
       "detail": "echo32fresh, independent planning suggestion, no blind credit (host history exposed prior preferences), no skill or search. Check same elapsed delay versus intervening activity and presynaptic GABA-B. Existing N13 and N22\u201324 already challenge both. Inspect exceptions separately."
     },
     "E32-G": {
-      "utc": "2026-12-31T12:38:59+00:00",
-      "status": "dispatched",
-      "detail": "echo32gal, host model default requested high, read-only public preclinical A1 comparator, no combination evaluation. One active."
+      "utc": "2026-12-31T12:41:10+00:00",
+      "status": "received",
+      "detail": "echo32gal Explore First 3.5 Experimental, Galeno 2.0. Prior general history. Check feedback-timed A1 agonist target suppression vs useful work, CPT and paired study. Targeted results to verify, no independent repeat count."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -1020,6 +1020,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
         }
       ]
+    },
+    "OBJ_33": {
+      "order": 33,
+      "steps": [
+        {
+          "step": "Which splice boundaries are supported?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "Does the apparent shift survive both junctions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "How does the transmitter receptor comparison change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "What additional coverage is needed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1283,6 +1313,14 @@
     "decision": "A1 direction varies with region and reference. Whole organoid signal nearly tracks presynaptic markers.",
     "gap": "No terminal engagement.",
     "next": "Separate molecular composition from mature synaptic machinery.",
+    "release": "Local only"
+  },
+  "WAVE_33_RESULT": {
+    "utc": "2026-12-31T12:47:17+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md",
+    "decision": "Cannot sign a long A1 receptor loss. Distal SNAP25 fraction increases at both edges.",
+    "gap": "Coding product and cellular source unknown.",
+    "next": "Check active A1 intervention against correct recruitment, while obtaining orthogonal window data.",
     "release": "Local only"
   }
 }
