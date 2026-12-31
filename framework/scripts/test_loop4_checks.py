@@ -1,6 +1,7 @@
 """Small synthetic replays. No scientific data or remote services."""
 import hashlib
 import json
+import math
 from pathlib import Path
 import subprocess
 import tempfile
@@ -19,6 +20,16 @@ class Checks(unittest.TestCase):
                        dict(observed=2.35), dict(observed=float("nan"))):
             with self.assertRaises(ValueError):
                 checks.baseline("second", **(ref | change))
+
+    def test_feature_scale_rejects_repeated_transform_before_thresholding(self):
+        raw = {"a": 0, "b": 3, "c": 15}
+        once = {k: math.log1p(v) for k, v in raw.items()}
+        twice = {k: math.log1p(v) for k, v in once.items()}
+        self.assertEqual([sum(v > 1 for v in m.values()) for m in (once, twice)], [2, 1])
+        self.assertEqual(checks.feature_scale(raw, once, transform=math.log1p, atol=0), 3)
+        for wrong in (twice, {"b": once["b"]}, once | {"c": math.nan}):
+            with self.assertRaises(ValueError):
+                checks.feature_scale(raw, wrong, transform=math.log1p, atol=0)
 
     def test_same_group_label_can_hide_different_weighting(self):
         # Same group and row IDs, but pooling gives the larger unit more weight.
@@ -148,6 +159,21 @@ class Checks(unittest.TestCase):
         fresh.update(outputs)
         with self.assertRaises(ValueError):
             replay()
+
+    def test_finding_ids_before_creation_and_after_collection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old, a, b = [Path(tmp, name + ".finding.json") for name in ("old", "a", "b")]
+            old.write_text(json.dumps(dict(id="prior", withdrawn=True)))
+            self.assertEqual(checks.check_new_findings([(a, "left"), (b, "right")], [old]), 2)
+            for batch in ([(a, " prior ")], [(a, "left"), (b, "left")],
+                          [(a, "left"), (a, "right")], [(old, "new")]):
+                with self.assertRaises(ValueError):
+                    checks.check_new_findings(batch, [old])
+            self.assertFalse(a.exists() or b.exists())
+            self.assertEqual(checks.check_findings([old]), 0)
+            a.write_text(json.dumps(dict(id=" prior ", superseded_by="other")))
+            with self.assertRaisesRegex(ValueError, "duplicate finding ID"):
+                checks.check_findings([old, a])
 
     def test_preflight_before_git_add(self):
         with tempfile.TemporaryDirectory() as tmp:
