@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Can a crossed design isolate a new inhibitory event?",
+  "CURRENT_STATE": "What constitutes a recoverable event?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -106,18 +106,48 @@
       "steps": [
         {
           "step": "Does the first target have independent identity?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
         },
         {
           "step": "Do all four routes have common sweeps?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
         },
         {
           "step": "How many independent preparations are eligible?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
         },
         {
           "step": "Can we calibrate late event detection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does short-window detection distinguish drift?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Could decay counterfeit a new event?",
+          "status": "TODO"
+        },
+        {
+          "step": "How many test opportunities per holding level?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can known inputs be recovered?",
           "status": "TODO"
         },
         {
@@ -148,6 +178,14 @@
     "decision": "Use exact preceding counts and a second blank.",
     "gap": "State confounded with order.",
     "next": "Test the crossed SynPhys arm and independent identity.",
+    "release": "Local only"
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-31T10:55:56+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md",
+    "decision": "Independent identity excludes pilot. Keep route comparison.",
+    "gap": "11 sweeps, fixed order and drift.",
+    "next": "Separate new deflections from the baseline.",
     "release": "Local only"
   }
 }
