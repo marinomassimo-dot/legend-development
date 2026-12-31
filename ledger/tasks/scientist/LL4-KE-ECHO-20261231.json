@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "What constitutes a recoverable event?",
+  "CURRENT_STATE": "Can omission be used as background?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -136,18 +136,48 @@
       "steps": [
         {
           "step": "Does short-window detection distinguish drift?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
         },
         {
           "step": "Could decay counterfeit a new event?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
         },
         {
           "step": "How many test opportunities per holding level?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
         },
         {
           "step": "Can known inputs be recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "How often are image and omission matched?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What does an off-grid control capture?",
+          "status": "TODO"
+        },
+        {
+          "step": "How does the first repeat after a gap compare?",
+          "status": "TODO"
+        },
+        {
+          "step": "How sensitive is the claimed benefit to reduced firing?",
           "status": "TODO"
         },
         {
@@ -186,6 +216,14 @@
     "decision": "Independent identity excludes pilot. Keep route comparison.",
     "gap": "11 sweeps, fixed order and drift.",
     "next": "Separate new deflections from the baseline.",
+    "release": "Local only"
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-31T10:58:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md",
+    "decision": "An empty late window does not exclude small events.",
+    "gap": "Calibrated in one pilot, no native event amplitude prior.",
+    "next": "Test the control logic on actual spikes.",
     "release": "Local only"
   }
 }
