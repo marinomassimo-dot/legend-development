@@ -1,0 +1,76 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "TASK_ID": "LL4-KE-ECHO-20261231",
+  "OBJECTIVE": "LEGEND Loop 4. Inhibitory events after activity, causal order and useful weak responses. Continue GAP and subsequent leads.",
+  "SCOPE": "Kepler. Four hours. Public aggregate and preclinical only. Hybrid independent and method readers with empty context. No clinical advice, external outreach, funding, scheduling or release.",
+  "START_UTC": "2026-12-31T10:46:58Z",
+  "DEADLINE_UTC": "2026-12-31T14:46:58Z",
+  "DEPENDENCIES": [
+    "8604fbcb8",
+    "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
+  "CURRENT_STATE": "Which resource actually observes events?",
+  "HANDOFFS": {
+    "E1-F": {
+      "utc": "2026-12-31T10:48:15+00:00",
+      "status": "planned",
+      "detail": "Fresh independent reader, host default high requested. Where next on inhibition after a train? Open resources and reason to redirect."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "ACTIVE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Do terminal arrivals have a separate marker?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Are delayed GABA events observable?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can true missing stimuli bound spontaneous firing?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which public data can connect these measurements?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
+        }
+      ]
+    }
+  },
+  "SINAPSI": {
+    "id": "SINAPSI-20261231-R1-KE",
+    "edition": "31 Dec 2026, 07:00 CET, return checked 08:58 CET",
+    "round": 1,
+    "answer": "From a voltage contrast at matched blank times to separate probabilities for evoked and blank firing. A larger difference could mask weaker requested firing. Preserve both at matched work. Avoid repeating N33."
+  }
+}
