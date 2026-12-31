@@ -196,18 +196,48 @@
       "steps": [
         {
           "step": "Is there a developmental creatine example that separates recovery of background activity from driven function and seizure burden?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G6.md \u00a71"
         },
         {
           "step": "Which simpler precursor has the strongest evidence of a central GSH response in very young humans, and does it substitute for \u03b3-GC?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G6.md \u00a72"
         },
         {
           "step": "Which measurements in the same system could discriminate benefit, recruitment cost and excessive activity if only summary counts were available?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G6.md \u00a73"
         },
         {
           "step": "Which ingredient or omission is the most informative next comparison after checking both rankings and shared evidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G6.md \u00a74"
+        },
+        {
+          "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G6.md decision and next four"
+        }
+      ]
+    },
+    "OBJ_G7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Can an existing public dataset distinguish WWOX-specific excitability failure from ordinary activity changes after these compounds?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which single component or matched comparison most directly tests activation, work and recovery without extra discharges?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which operational decision changes if assay or reporting ambiguities reverse the measured effect?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which findings remain reusable, which are missing, and which observation would warrant reconsidering the transfer priority?",
           "status": "TODO"
         },
         {
@@ -250,7 +280,7 @@
     "31 Dec R1 \u00a75 added at 08:58 CET. Adopt matched no-command comparison in G4 onward. G2 sections 1\u20132 preserve loss and gain counts. A zero current point cannot substitute for a simultaneous no-command control. Require absolute correct responses and unwanted firing, report both if contrast improves by losing hits. No duplicate voltage analysis."
   ],
   "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T08:17:26+00:00",
+  "UPDATED_UTC": "2026-12-31T08:20:53+00:00",
   "WAVE_1_RESULT": {
     "utc": "2026-12-31T07:47:40+00:00",
     "outcomes": [
@@ -264,12 +294,12 @@
   },
   "LAST_VERIFIED_BASE": "30934c5a0",
   "NEXT_FOUR": [
-    "Is there a developmental creatine example that separates recovery of background activity from driven function and seizure burden?",
-    "Which simpler precursor has the strongest evidence of a central GSH response in very young humans, and does it substitute for \u03b3-GC?",
-    "Which measurements in the same system could discriminate benefit, recruitment cost and excessive activity if only summary counts were available?",
-    "Which ingredient or omission is the most informative next comparison after checking both rankings and shared evidence?"
+    "Can an existing public dataset distinguish WWOX-specific excitability failure from ordinary activity changes after these compounds?",
+    "Which single component or matched comparison most directly tests activation, work and recovery without extra discharges?",
+    "Which operational decision changes if assay or reporting ambiguities reverse the measured effect?",
+    "Which findings remain reusable, which are missing, and which observation would warrant reconsidering the transfer priority?"
   ],
-  "NEXT_ACTION": "Is there a developmental creatine example that separates recovery of background activity from driven function and seizure burden?",
+  "NEXT_ACTION": "Can an existing public dataset distinguish WWOX-specific excitability failure from ordinary activity changes after these compounds?",
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T07:55:59+00:00",
     "outcomes": [
@@ -313,5 +343,16 @@
       "Keep both singles and measure overlap of biological states. No score change."
     ],
     "limits": "No extra blind verdict on the assay coverage count. VDAC1 remains unresolved. Separate pharmacological direction checked."
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-31T08:20:53+00:00",
+    "outcomes": [
+      "Creatine exposure and improved recovery in fetal sheep do not establish driven function.",
+      "Infant NAC regional MRS signal supports a GCL-dependent comparator only.",
+      "Normal EEG and no seizure must overlap in 4\u20135/7 vs 0\u20131/7. With early and late cycling added the contrast spans \u22121 to +4.",
+      "Paired .18 edition checked, both views unchanged. Use single creatine as the functional reference.",
+      "Retain the pair as conditional. No efficacy or transfer claim."
+    ],
+    "limits": "Blind pass considered. A second reader independently flagged the source p discrepancy but did not check this new composite. Exact enumeration verified algebra. No separate independent review of the bounds."
   }
 }
