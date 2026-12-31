@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check whether GABBR1 path identity would change what GABBR2 suggests.",
+  "CURRENT_STATE": "Inspect Wwox annotated paths and partner folds.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1230,6 +1230,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
         }
       ]
+    },
+    "OBJ_40": {
+      "order": 40,
+      "steps": [
+        {
+          "step": "Which first exons distinguish protein-compatible paths?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "What do receptor perturbations measure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "Do excitatory and inhibitory terminals agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "What would falsify a GABA-B-first explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1549,6 +1579,14 @@
     "decision": "Technical read assumptions can reverse the weight attached to a simple mixture.",
     "gap": "No independent same-cell estimate of exon use.",
     "next": "Check whether GABBR1 path identity would change what GABBR2 suggests.",
+    "release": "Local only"
+  },
+  "WAVE_40_RESULT": {
+    "utc": "2026-12-31T13:01:30+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md",
+    "decision": "GABA-B1a discriminates glutamate regulation better than loss of GABA autoregulation in these models.",
+    "gap": "Blocker background and connection.",
+    "next": "Inspect Wwox annotated paths and partner folds.",
     "release": "Local only"
   }
 }
