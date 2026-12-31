@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Inspect the raw exception before pooling.",
+  "CURRENT_STATE": "Check the compartmental basis for a transfer to Wwox.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -770,6 +770,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
         }
       ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "steps": [
+        {
+          "step": "Does schedule variation survive source checking?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "What do the released fits actually constrain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "What does raw receiver current show?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "Can a different origin account for both measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -969,6 +999,14 @@
     "decision": "Long intervals contain recipient stimulation in both cohorts. Two voltage-clamp exceptions share a sweep.",
     "gap": "No verified monosynaptic timing attribution.",
     "next": "Inspect the raw exception before pooling.",
+    "release": "Local only"
+  },
+  "WAVE_25_RESULT": {
+    "utc": "2026-12-31T12:26:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md",
+    "decision": "One shared long trial, estimator-dependent signs and large nearby fluctuations.",
+    "gap": "Insufficient independent delay variation.",
+    "next": "Check the compartmental basis for a transfer to Wwox.",
     "release": "Local only"
   }
 }

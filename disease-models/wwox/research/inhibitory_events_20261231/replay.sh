@@ -34,3 +34,4 @@ for s in flags route required double clean other; do run "$s" "$out"; done
 run plant "$out" collect build
 run burden "$out"
 for s in neighbor_overlap interval sequence return_input diagonal bracket; do run "$s" "$out"; done
+run exception "$out"
