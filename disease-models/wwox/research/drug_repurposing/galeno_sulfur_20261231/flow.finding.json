@@ -1,0 +1,28 @@
+{
+  "id": "galeno-sulfur-flow",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "G4.md",
+  "topics": [
+    "Energy",
+    "Creatine"
+  ],
+  "related": [
+    "compound:sulforaphane",
+    "finding:galeno-sulfur-weak",
+    "RP-082"
+  ],
+  "context": "Postnatal rat flow response in stimulated saline groups. Five SFN vs eight controls. Figure 8A only.",
+  "endpoint": "Time sensitivity of the displayed mean flow difference",
+  "finding": "Numerical extraction gives about +2.8 percentage points over 0–100 seconds and −7.4 over 120–200 seconds.",
+  "limits": "Plotted group means, post hoc windows. No raw subject traces, simultaneous neuronal workload, creatine, epilepsy cohort or WOREE inference.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-35370554"
+  ],
+  "show_limits": true,
+  "source_blob": "593fdcff5bd378b5793d411c86fa7c76fd6f7842",
+  "line": 22,
+  "pmid": "35370554"
+}

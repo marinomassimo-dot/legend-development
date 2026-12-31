@@ -1,0 +1,6 @@
+subset	rows	KD_numeric	add_numeric	direct_gt50	common_gt50	fewer_AED	follow_min_m	follow_max_m	diet_age_min_m	diet_age_max_m
+all	22	12	6	6	4	3	3	12	10	120
+KD_8_to_24_months	10	9	4	4	3	3	3	12	10	84
+numeric_both	6	6	6	6	4	3	6	12	10	120
+prior_numeric_only	12	12	6	6	4	3	3	12	10	120
+prior_dash	10	0	0	0	0	0	3	6	12	96

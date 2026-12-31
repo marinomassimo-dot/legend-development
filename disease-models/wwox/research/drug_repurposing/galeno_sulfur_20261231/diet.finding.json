@@ -1,0 +1,27 @@
+{
+  "id": "galeno-sulfur-diet",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "G4.md",
+  "topics": [
+    "Creatine",
+    "Epilepsy"
+  ],
+  "related": [
+    "compound:creatine",
+    "finding:galeno-sulfur-weak",
+    "RP-082"
+  ],
+  "context": "Table 2 of Kalamitsou 2019, 22 children on ketogenic diet. Thesis ND 47617 likely describes the same group.",
+  "endpoint": "Published counts and denominator sensitivity in pediatric refractory epilepsy",
+  "finding": "Six numerical improvements in the table vs seven implied in the abstract. Four of six exceed 50% if columns share the pre-diet reference.",
+  "limits": "Unknown denominator and medication chronology, prior diet response, no control, no SFN, no WOREE inference.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "kalamitsou-2019-imm-1000357"
+  ],
+  "show_limits": true,
+  "source_blob": "593fdcff5bd378b5793d411c86fa7c76fd6f7842",
+  "line": 38
+}

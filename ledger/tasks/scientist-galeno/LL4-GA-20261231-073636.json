@@ -136,18 +136,48 @@
       "steps": [
         {
           "step": "Does developmental SFN change neuronal output, vascular delivery or both under the same stimulation?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G4.md \u00a71"
         },
         {
           "step": "Which seizure results point in opposite directions and under what exposures?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G4.md \u00a72"
         },
         {
           "step": "Is there human evidence for preserved or increased functional output after creatine loading despite the acute slice result?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G4.md \u00a73"
         },
         {
           "step": "Which pediatric evidence and formulation constraints make a simpler comparator preferable to joint transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G4.md \u00a74"
+        },
+        {
+          "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G4.md decision and next four"
+        }
+      ]
+    },
+    "OBJ_G5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Can SFN act directly on creatine kinase or its transport system at a relevant exposure?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which active species and time course support induction without an early cost to redox reserve?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the strongest counterexample a different tissue, an alternative sulfur route or an overlooked single agent?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can a public molecular dataset change the priority or expose a specific gap for the paired comparison?",
           "status": "TODO"
         },
         {
@@ -182,7 +212,7 @@
     "31 Dec R1 \u00a75 added at 08:58 CET. Adopt matched no-command comparison in G4 onward. G2 sections 1\u20132 preserve loss and gain counts. A zero current point cannot substitute for a simultaneous no-command control. Require absolute correct responses and unwanted firing, report both if contrast improves by losing hits. No duplicate voltage analysis."
   ],
   "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T08:01:54+00:00",
+  "UPDATED_UTC": "2026-12-31T08:07:50+00:00",
   "WAVE_1_RESULT": {
     "utc": "2026-12-31T07:47:40+00:00",
     "outcomes": [
@@ -194,14 +224,14 @@
     ],
     "limits": "Heterogeneous populations and materials. No direct joint functional comparison."
   },
-  "LAST_VERIFIED_BASE": "c7822cedd",
+  "LAST_VERIFIED_BASE": "30934c5a0",
   "NEXT_FOUR": [
-    "Does developmental SFN change neuronal output, vascular delivery or both under the same stimulation?",
-    "Which seizure results point in opposite directions and under what exposures?",
-    "Is there human evidence for preserved or increased functional output after creatine loading despite the acute slice result?",
-    "Which pediatric evidence and formulation constraints make a simpler comparator preferable to joint transfer?"
+    "Can SFN act directly on creatine kinase or its transport system at a relevant exposure?",
+    "Which active species and time course support induction without an early cost to redox reserve?",
+    "Is the strongest counterexample a different tissue, an alternative sulfur route or an overlooked single agent?",
+    "Can a public molecular dataset change the priority or expose a specific gap for the paired comparison?"
   ],
-  "NEXT_ACTION": "Does developmental SFN change neuronal output, vascular delivery or both under the same stimulation?",
+  "NEXT_ACTION": "Can SFN act directly on creatine kinase or its transport system at a relevant exposure?",
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T07:55:59+00:00",
     "outcomes": [
@@ -223,5 +253,16 @@
       "Mechanistic probe, no standalone rank or promotion."
     ],
     "limits": "Direct central uptake remains open. Selection and doses differ across the cell studies. No separate blind pass on mass balance."
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-31T08:07:50+00:00",
+    "outcomes": [
+      "SFN minus control displayed flow switches from +2.8 to \u22127.4 points with time. No detectable PCr or ATP advantage in a separate seizure comparison.",
+      "Opposing results depend on seizure model and toxic acute vs repeated exposure. Carbamazepine interaction in mice.",
+      "Adult loaded corticomotor excitability can increase. No identified targeted inhibitory output.",
+      "Pediatric diet report gives 6 numerical changes, not the implied 7. A common earlier baseline would yield 4 above threshold. No joint inference.",
+      "Keep both singles and the no-command comparison. SINAPSI R1 \u00a75 applied in G4 decision. No rank move."
+    ],
+    "limits": "No individual inference from plot. Considered separate review but source conflicts documented and no efficacy promotion. Use a fresh opportunity reader if a consequential target signal emerges."
   }
 }
