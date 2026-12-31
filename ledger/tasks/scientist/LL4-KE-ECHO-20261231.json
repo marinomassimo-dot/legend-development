@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Examine Adk in the putative signaling compartments",
+  "CURRENT_STATE": "Resolve predicted Adk starts",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2715,6 +2715,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
         }
       ]
+    },
+    "OBJ_89": {
+      "order": 89,
+      "steps": [
+        {
+          "step": "Verify common subfield markers",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Separate state strata and intensity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Match Adora1 to Adk directions",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Assess marker dependence and interpretability",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3426,6 +3456,14 @@
     "decision": "Separate adenosine tone and evoked availability under a competing flux route",
     "gap": "No direction of transport or local free ligand in Wwox",
     "next": "Examine Adk in the putative signaling compartments",
+    "release": "Local only"
+  },
+  "WAVE_89_RESULT": {
+    "utc": "2026-12-31T14:36:56+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md",
+    "decision": "Contrast different putative origins of the largest Adk and Adora1 differences",
+    "gap": "Transcript does not identify active enzyme",
+    "next": "Resolve predicted Adk starts",
     "release": "Local only"
   }
 }
