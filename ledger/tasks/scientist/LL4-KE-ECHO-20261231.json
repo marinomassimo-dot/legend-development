@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Inspect accessible crossed stimulation timing.",
+  "CURRENT_STATE": "Ascertain adjacent inhibitory pathways in public mouse tissue.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -648,6 +648,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        }
+      ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "steps": [
+        {
+          "step": "Which target classes are defined without evoked responses?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What drives the actual time gap?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can a prior route be isolated?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which contrast survives timing support?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
