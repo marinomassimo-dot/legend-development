@@ -1,0 +1,99 @@
+{
+  "TASK_ID": "SL-5D-3112-R90",
+  "OWNER": "strategy-lead",
+  "SCOPE": "Public WWOX laboratory comparisons only. Paired ranking review and Atlas rendering.",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "PRIORITY": "Operator",
+  "OBJECTIVE": "Review all 90 comparisons with Galeno across protection, weak activation, endurance, recovery and stability including precision in time.",
+  "START_UTC": "2026-12-31T09:30:01Z",
+  "BASE": "691dfaa5d",
+  "LAST_VERIFIED_BASE": "05bd38d2b586c93a1428c872b8803a39e89f6659",
+  "DEPENDENCIES": [
+    "disease-models/wwox/research/resilience_combinations/2026-12-31.18.json",
+    "disease-models/wwox/research/resilience_combinations/delivery/2026-12-31.18.json"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/resilience_combinations/2026-12-31.19.json",
+  "INTERNAL_EDGES": [
+    "Preserve the operator-defined scope and all older editions. No inference of clinical efficacy."
+  ],
+  "ACCEPTANCE_CRITERIA": "Both views contain all 90 IDs, five explicit judgments, timing and comparator gaps. Audit tier, tied positions, exposure changes and evidence independently.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Galeno on transfer, permission covers internal consultation only.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": [
+      "unavailable public sources",
+      "integration collision"
+    ],
+    "on_exhaust": "PARK"
+  },
+  "MILESTONE_PLAN": [
+    "Assess independently",
+    "Reconcile functional and delivery evidence",
+    "Render and replay both orders"
+  ],
+  "CURRENT_STATE": "COMPLETED",
+  "NEXT_ACTION": "Reconsider only on a changed functional, exposure or comparator premise.",
+  "HANDOFFS": [
+    {
+      "request": "GA-5D-3112-R90",
+      "role": "Galeno",
+      "status": "Received and integrated",
+      "scope": "Transferability and constraints for each ID. Independent of new mechanism groups. Edition 18 at 691dfaa5d.",
+      "result": "All 90 reasons, source locators and limits reconciled against the shared profiles. No independent penalty change. Scenarios for NR and ALCAR remain outside the actual order.",
+      "record": "disease-models/wwox/research/resilience_combinations/delivery/2026-12-31.19.json"
+    }
+  ],
+  "UPDATED_UTC": "2026-12-31T09:49:48Z",
+  "RELEASE_STATUS": "Local main via task_close. No external publication in this assignment.",
+  "SELF_EVALUATION": "Compare like with like. The prior delivery rank was hidden by a shared base predecessor. A dual-view test now checks both previous ranks. Regenerating the actual references also caught two dates with an unrecognized PMID label and four shifted review lines. Restored all six graph references. Reused the published dossiers, no claim of an independent exhaustive read. Absence of comparative WWOX functional data is unresolved.",
+  "RESULT": {
+    "edition": "2026-12-31.19",
+    "stamp": "2026-12-31T09:42:31Z",
+    "reviewed": 90,
+    "holds": 50,
+    "triples": 7,
+    "mechanism": {
+      "strengthened": 4,
+      "weakened": 11,
+      "stable": 75
+    },
+    "delivery": {
+      "tier_improvements": 3,
+      "tier_declines": 5,
+      "penalty_changes": 0
+    },
+    "report": "disease-models/wwox/research/resilience_combinations/functional_reassessment_20261231.md",
+    "method": "Independent assessment plus Explore First 3.5 Experimental and targeted Galeno 2.0 review. Previously familiar with the order. Public comparisons only."
+  },
+  "CHECKS": [
+    "Published graph renderer verified all 90 records and paired evidence, 21 omission slots, 17 exact matches, 4 catalogue gaps.",
+    "Checked both Atlas access scenarios including offsets. Chromium desktop and narrow width filters agreed with both ranking tables.",
+    "Graph cards validated after restoring six stale references. The related 13 source bindings passed the active finding check.",
+    "All 36 combination and page tests passed, including one run separately with the local origin fixture."
+  ],
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "CLOSED",
+    "OBJ_1": {
+      "order": 1,
+      "started": "2026-12-31T09:30:01Z",
+      "source": "disease-models/wwox/research/resilience_combinations/2026-12-31.18.json",
+      "steps": [
+        {
+          "step": "Assess independently",
+          "status": "DONE"
+        },
+        {
+          "step": "Reconcile functional and delivery evidence",
+          "status": "DONE"
+        },
+        {
+          "step": "Render and replay both orders",
+          "status": "DONE"
+        }
+      ]
+    }
+  }
+}

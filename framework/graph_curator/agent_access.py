@@ -348,6 +348,8 @@ class Atlas:
             if scenario in ("delivery", "delivery-adjusted", "accesso_e_fattibilita") and delivery:
                 base = {r["id"]: r for r in rows}
                 rows = [dict(base[x["id"]], rank=x["rank"], base_rank=x["base_rank"],
+                             previous_rank=x.get("previous_delivery_rank"),
+                             previous_base_rank=base[x["id"]].get("previous_rank"),
                              delivery=x, record=base[x["id"]]["record"].replace("#", "?order=delivery#"))
                         for x in delivery["rows"]]
                 review.update(scenario="delivery", method=delivery["method"],

@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Five dimensions · 2026-12-31 09:42:31 UTC
+
+[Delivery review](2026-12-31.19.json) · [Shared functional method](../functional_review.md) · [All decisions and sensitivities](../functional_reassessment_20261231.md)
+
+Three tier gains and five tier declines follow changes in scientific priority. Each ID retains its own exposure constraint. The revised explanation separates oral ALA availability from unverified common exposure with ALCAR. Neither top-tier pairing has verified joint brain availability.
+
 ### Cycle 380 · 2026-12-31 07:56:00 UTC
 
 [Paired delivery review](2026-12-31.18.json) · [Evidence and decision](../../protection_activation_recovery/synthesis380.md)
