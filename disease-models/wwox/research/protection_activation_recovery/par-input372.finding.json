@@ -1,0 +1,32 @@
+{
+  "id": "par-input372",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "sources372.md",
+  "line": 9,
+  "topics": [
+    "NAC",
+    "GRM2",
+    "GRM5",
+    "PVALB",
+    "Hydrogen sulfide"
+  ],
+  "related": [
+    "finding:par-family362",
+    "finding:par-mixed372"
+  ],
+  "context": "WWOX · cycle 372 · public research",
+  "endpoint": "Competing input",
+  "finding": "Modified afferent drive is a competing explanation for a NAC effect. Separate deprivation experiments connect an antioxidant with PV and network outcomes.",
+  "limits": "Different species, regions and endpoints. No proof of sulfide mediation or a specific intrinsic action.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.10",
+  "evidence_sets": [
+    "pmid-22137594",
+    "pmid-39546120"
+  ],
+  "show_limits": true,
+  "source_blob": "0be90cfc76a647dbed8947b4d66f8e2f2bccd69a",
+  "portfolio": "RP-082",
+  "pmid": "22137594"
+}

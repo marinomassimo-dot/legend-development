@@ -1,0 +1,32 @@
+{
+  "id": "par-disposal358",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "turnover358.md",
+  "line": 7,
+  "topics": [
+    "SQOR",
+    "MPST",
+    "TST",
+    "KCNJ11"
+  ],
+  "related": [
+    "finding:par-routing357",
+    "finding:par-site358"
+  ],
+  "context": "WWOX · cycle 358 · public research",
+  "endpoint": "Handling",
+  "finding": "Production and disposal transcripts both decrease in P17 Syn1 tissues. The SQOR direction reverses in human organoids.",
+  "limits": "Tissue mixtures. No evidence that sulfur accumulates or is deficient.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.81",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "25a51af20ecbdae9b8bc0d6401996381d5e56738",
+  "portfolio": "RP-082"
+}

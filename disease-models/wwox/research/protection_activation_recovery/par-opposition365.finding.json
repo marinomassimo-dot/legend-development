@@ -1,0 +1,33 @@
+{
+  "id": "par-opposition365",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "direction365.md",
+  "line": 7,
+  "topics": [
+    "ABCC8",
+    "TRPM4",
+    "KCNJ11"
+  ],
+  "related": [
+    "finding:par-complex364",
+    "finding:par-opposed"
+  ],
+  "context": "WWOX · cycle 365 · public research",
+  "endpoint": "Subunit challenge",
+  "finding": "The hippocampal guide contrast of 0.639 reverses to 1.177 in matched P17 nuclei. Lower Abcc8 is the shared component.",
+  "limits": "Post-selected contrasts and one P17 pool per genotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.03",
+  "evidence_sets": [
+    "pmid-42039528",
+    "gse158684",
+    "gse158681",
+    "gse215425",
+    "gse156243"
+  ],
+  "show_limits": true,
+  "source_blob": "06ac63675bf77a40db8049341d08909b0585c0cd",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

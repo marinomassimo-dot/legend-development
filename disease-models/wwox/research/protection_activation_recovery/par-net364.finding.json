@@ -1,0 +1,34 @@
+{
+  "id": "par-net364",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "partner364.md",
+  "line": 7,
+  "topics": [
+    "SLC13A4",
+    "ACAN",
+    "NPTX2"
+  ],
+  "related": [
+    "finding:par-window364",
+    "finding:par-stage363"
+  ],
+  "context": "WWOX · cycle 364 · public research",
+  "endpoint": "Matrix mismatch",
+  "finding": "In P20 sulfate transporter heterozygotes Acan 1.00 and Nptx2 0.89 differ from increases in P17 Wwox neuronal deletion.",
+  "limits": "Forebrain versus separately dissected regions. RNA cannot resolve sulfation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.02",
+  "evidence_sets": [
+    "pmid-34256843",
+    "gse171765",
+    "gse158681",
+    "gse158682",
+    "gse156243",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "b962885e3ee64f0105ed6632146fdf43a9a28d3b",
+  "portfolio": "RP-082",
+  "pmid": "34256843"
+}

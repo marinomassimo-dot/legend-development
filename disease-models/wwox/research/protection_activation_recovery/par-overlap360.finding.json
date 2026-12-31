@@ -1,0 +1,29 @@
+{
+  "id": "par-overlap360",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "parallel360.md",
+  "line": 7,
+  "topics": [
+    "ETHE1",
+    "KCNQ5",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-zero359",
+    "finding:par-search360"
+  ],
+  "context": "WWOX · cycle 360 · public research",
+  "endpoint": "Coincidence",
+  "finding": "Twelve double detections versus 11.5 expected. Only eight tagged profiles can change overlap within informative blocks.",
+  "limits": "Co-regulation remains unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.83",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "2763bebd202ab91b90afe16cd91343d5762b9baa",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

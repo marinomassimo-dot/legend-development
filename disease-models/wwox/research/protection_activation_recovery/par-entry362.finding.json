@@ -1,0 +1,29 @@
+{
+  "id": "par-entry362",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select362.md",
+  "line": 9,
+  "topics": [
+    "KATP",
+    "PVALB",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-family362",
+    "finding:par-resample358"
+  ],
+  "context": "WWOX · cycle 362 · public research",
+  "endpoint": "Observed entry",
+  "finding": "Early count reduces late Brier loss from 0.131 to 0.072 at the same input. KATP transcripts add no reliable gain.",
+  "limits": "Early performance may mediate the endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.85",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "e60d059a0327cecd2d331e4d0d82a85be7091bbd",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

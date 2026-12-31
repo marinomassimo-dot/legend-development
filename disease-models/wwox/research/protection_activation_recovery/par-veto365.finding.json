@@ -1,0 +1,33 @@
+{
+  "id": "par-veto365",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "direction365.md",
+  "line": 19,
+  "topics": [
+    "TRPM4",
+    "Plasticity",
+    "Sulfide",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-complex364",
+    "finding:par-specificity365"
+  ],
+  "context": "WWOX · cycle 365 · public research",
+  "endpoint": "Functional veto",
+  "finding": "Reducing pathological responses may leave basal transmission apparently intact yet compromise activity-dependent plasticity.",
+  "limits": "Separate models with different manipulations and readouts. No patient inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.03",
+  "evidence_sets": [
+    "pmid-26631168",
+    "pmid-29971514",
+    "pmid-37101159",
+    "pmid-27984177"
+  ],
+  "show_limits": true,
+  "source_blob": "06ac63675bf77a40db8049341d08909b0585c0cd",
+  "portfolio": "RP-082",
+  "pmid": "26631168"
+}

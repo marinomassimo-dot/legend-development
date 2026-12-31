@@ -1,0 +1,34 @@
+{
+  "id": "par-location369",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interface369.md",
+  "line": 7,
+  "topics": [
+    "KCNJ8",
+    "ABCC9",
+    "KCNJ11",
+    "ABCC8",
+    "PVALB",
+    "Pericytes"
+  ],
+  "related": [
+    "finding:par-site369",
+    "finding:par-partition368"
+  ],
+  "context": "WWOX · cycle 369 · public research",
+  "endpoint": "Compartment",
+  "finding": "Separate public matrices support frequent coverage of the vascular pair in pericytes and the neuronal pair in cortical Pvalb profiles.",
+  "limits": "Pericytes from two mice. The 99 guide profiles provide just four variable strata for the second overlap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.07",
+  "evidence_sets": [
+    "pmid-30129931",
+    "pmid-42039528",
+    "gse98816"
+  ],
+  "show_limits": true,
+  "source_blob": "0ec4fc3592154ada86766939a8a70c684da4a677",
+  "portfolio": "RP-082",
+  "pmid": "30129931"
+}

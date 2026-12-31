@@ -1,0 +1,34 @@
+{
+  "id": "par-accept359",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "acceptor359.md",
+  "line": 11,
+  "topics": [
+    "SQOR",
+    "CoQ",
+    "Ubiquinol",
+    "SDH"
+  ],
+  "related": [
+    "finding:par-oxygen358",
+    "finding:par-specific359",
+    "finding:par-zero359"
+  ],
+  "context": "WWOX · cycle 359 · public research",
+  "endpoint": "Acceptor",
+  "finding": "The reduced fraction does not identify the rate of oxidized CoQ regeneration for mitochondrial sulfide oxidation.",
+  "limits": "Complex II reversal evidence is intestinal. Brain findings differ by deficiency model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.82",
+  "evidence_sets": [
+    "pmid-34808207",
+    "pmid-27856619",
+    "pmid-27856618",
+    "pmid-32975579"
+  ],
+  "show_limits": true,
+  "source_blob": "4a7dab05949abc19fa372779bda3dc5c4debcaa5",
+  "portfolio": "RP-082",
+  "pmid": "34808207"
+}

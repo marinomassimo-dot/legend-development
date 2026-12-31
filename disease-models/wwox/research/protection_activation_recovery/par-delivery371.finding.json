@@ -1,0 +1,33 @@
+{
+  "id": "par-delivery371",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ambiguity371.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Probenecid",
+    "P2RX7",
+    "D-serine"
+  ],
+  "related": [
+    "finding:par-distinct371",
+    "finding:par-diameter371",
+    "finding:par-increment370"
+  ],
+  "context": "WWOX · cycle 371 · public research",
+  "endpoint": "Delivery check",
+  "finding": "Brain injury CSF concentration does not identify free capillary-wall exposure. Additional neural effects can bias attribution.",
+  "limits": "The ex vivo measurement is not a threshold. The patient group and assays differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.09",
+  "evidence_sets": [
+    "pmid-28686657",
+    "pmid-38338895",
+    "pmid-24671093"
+  ],
+  "show_limits": true,
+  "source_blob": "cfc0d8fad8e221fb8e828d28dd76e977e2afc482",
+  "portfolio": "RP-082",
+  "pmid": "28686657"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-passive363",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "channel363.md",
+  "line": 5,
+  "topics": [
+    "KATP",
+    "PVALB",
+    "ABCC8"
+  ],
+  "related": [
+    "finding:par-family362",
+    "finding:par-entry362"
+  ],
+  "context": "WWOX · cycle 363 · public research",
+  "endpoint": "Adjustment",
+  "finding": "A small KATP gain at 100 pA disappears after electrical adjustment with an independent resistance measure.",
+  "limits": "Conditioning on a mediator can remove a real contribution. The electrode supplies ATP.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "b86b7e34ca3aedb086e1655c1c50bda380d94d71",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

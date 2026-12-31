@@ -1,0 +1,30 @@
+{
+  "id": "par-receptor367",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "break367.md",
+  "line": 7,
+  "topics": [
+    "NMDA receptors",
+    "Sulfide",
+    "GRIN2A",
+    "GRIN2B"
+  ],
+  "related": [
+    "finding:par-availability367",
+    "finding:par-veto365"
+  ],
+  "context": "WWOX · cycle 367 · public research",
+  "endpoint": "Opposite currents",
+  "finding": "Same nominal donor has opposite effects on charge in CA3 by developmental window and on two recombinant receptors.",
+  "limits": "No transfer to NAC in WWOX. Native magnitudes are outside a simple mixture of reported recombinant means.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.05",
+  "evidence_sets": [
+    "pmid-29225568"
+  ],
+  "show_limits": true,
+  "source_blob": "402099c9f433a3d9608efdbd6acff6f7c35c0ccc",
+  "portfolio": "RP-082",
+  "pmid": "29225568"
+}

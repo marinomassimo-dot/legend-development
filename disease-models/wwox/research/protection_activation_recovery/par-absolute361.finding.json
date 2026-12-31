@@ -1,0 +1,29 @@
+{
+  "id": "par-absolute361",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "common361.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "Recruitment",
+    "Recovery"
+  ],
+  "related": [
+    "finding:par-availability361",
+    "finding:par-resample358"
+  ],
+  "context": "WWOX · cycle 361 · public research",
+  "endpoint": "Transitions",
+  "finding": "At equal command, 16 cells fired early without late spikes and eight late without early spikes.",
+  "limits": "Single pulse. Spikes in the middle were allowed. No direct recovery estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.84",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "8f6043eb93584bb29a838b51d426bc9212d8e809",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "par-band377",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "demand377.md",
+  "line": 5,
+  "topics": [
+    "ETHE1",
+    "ACAN",
+    "PVALB",
+    "Sulfur"
+  ],
+  "related": [
+    "finding:par-added375"
+  ],
+  "context": "WWOX · cycle 377 · public research",
+  "endpoint": "Changing demand",
+  "finding": "In 223 healthy cells, Ethe1 and Acan give a small predictive gain by all six rules at two of five currents. After initial activity, one of five remains.",
+  "limits": "Correlated currents in 93 mice. Voltage excursions alone cannot identify inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.15",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "14c2ac86f330056b2f9342090052660ea93fe338",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

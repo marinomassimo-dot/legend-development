@@ -585,3 +585,51 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 355 · A rapid signal in the wrong compartment](sulfur355.md) · Separate vascular responses and neuronal effects before assigning a channel.
 
 [Cycle 356 · One precursor, separable sulfur pools](branch356.md) · Separate reactive sulfur turnover from glutathione synthesis and functional recruitment.
+
+[Cycle 357 · The direction changes with the current being measured](switch357.md) · Separate strong-input Kv2.1 recruitment from resting KATP and M-current effects.
+
+[Cycle 358 · Supply and disposal can move together](turnover358.md) · Resolve sulfide turnover before inferring the sign of a precursor effect.
+
+[Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](acceptor359.md) · Preserve oxidized acceptor turnover as a rival explanation for a CoQ effect.
+
+[Cycle 360 · Two marginal changes do not identify a shared response](parallel360.md) · Do not count matching class means as cellular coupling. Check tissue-to-culture transfer of quinones.
+
+[Cycle 361 · Compare neurons at the same input](common361.md) · Count both missed early responses and failures to sustain firing at a fixed input.
+
+[Cycle 362 · How much do markers add at the same input?](select362.md) · Predict recruitment and output separately and preserve input-specific explanations for an NAC effect.
+
+[Cycle 363 · A prediction from SUR1 depends on the electrical comparison](channel363.md) · Keep SUR1 conditional on electrical state and open a separate developmental sulfate question.
+
+[Cycle 364 · Sulfate supply fails to explain the entire signature](partner364.md) · Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect.
+
+[Cycle 365 · An unusual prediction can still be conditional](direction365.md) · Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models.
+
+[Cycle 366 · A pooled effect can belong to different cells](split366.md) · Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests.
+
+[Cycle 367 · Which step survives the exposure and function checks?](break367.md) · Weaken the shared sulfide mechanism without removing the independent redox rationale. Withdraw a general receptor-switch inference.
+
+[Cycle 368 · Stable population contrasts need not predict a cell's performance](dissociate368.md) · Lower the weight assigned to the two-transcript predictor. Maintain research priorities conditional on function.
+
+[Cycle 369 · An electrical brake for one cell may support supply for another](interface369.md) · Separate neuronal recruitment from vascular supply before changing KATP direction. Preserve the conditional redox comparison.
+
+[Cycle 370 · Vascular references and the cost of restoring an input](vessel370.md) · Advance the cortical Kir6.1 signal to a cell-composition challenge. Do not assign a common channel deficit.
+
+[Cycle 371 · A wider capillary at rest does not establish additional reserve](ambiguity371.md) · Weaken the clean transport interpretation of NAC plus probenecid. Preserve its experimental comparison and place.
+
+[Cycle 372 · What changes with age, measurement and transmitter input?](sources372.md) · Reject an age correction based on these cell selections. Compare the same neurons across a change in drive.
+
+[Cycle 373 · More current can recruit a cell without preserving its response](drive373.md) · Retire a binary silence criterion for strong input. Keep separate onset, waveform, propagation and effective inhibition.
+
+[Cycle 374 · Recruitment, attenuation and the availability of Kv3](quality374.md) · Add AUT00206 (investigational drug) plus NAC as an unranked question about available current. Retain the alternative of a single sufficient mechanism.
+
+[Cycle 375 · The channel form and the useful firing range](window375.md) · Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates.
+
+[Cycle 376 · A regional connection between Pvalb and a long channel form](state376.md) · Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold.
+
+[Cycle 377 · A narrow input window and the remaining inhibitory deficit](demand377.md) · Preserve the mechanistic redox comparison. Test for residual loss of effective inhibition separately from event frequency.
+
+[Cycle 378 · Where the two predictors cease to help](joint378.md) · Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone.
+
+[Cycle 379 · Match elapsed time and work separately](range379.md) · Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.
+
+[Cycle 380 · When less oxidation can coincide with less transmitter output](synthesis380.md) · Retain the redox comparison with explicit functional counterevidence. Compare timely suppression and the next useful response.

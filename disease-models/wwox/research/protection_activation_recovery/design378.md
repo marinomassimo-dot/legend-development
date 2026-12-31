@@ -1,0 +1,7 @@
+# Interpret the last remaining input window
+
+First prediction. Two small post-selection gains may collapse when combined. An alternative is a residual association with sulfur disposal that survives an adjustment for the extracellular matrix marker and improves prediction on both sides of 700 pA. Assess Acan alone, Ethe1 alone and both in the same held-out mice at 600, 700 and 800, with the early crossing count included. Require improvement over both single-marker models and baseline for the six conditions. Assess influence on the average by leaving out one set of test losses at a time and by drawing mice from the held-out results. Neither calculation refits the training set.
+
+For Abcc8, consider a different explanation for the negative high-drive slope. A thresholded endpoint can label a small voltage excursion as failure. Revisit 300 and 800 in the subset already active at both and examine both the count and reaching three late events under three definitions. No claim that markers identify the active channel.
+
+The parallel mosaic analysis asks how many other targets could generate a similar Ethe1 shift and whether both candidate transcripts are detected unusually often together at fixed detection margins. Do not equate transcript pairing with a compound effect or co-detection with molecular interaction. The decision question concerns evidence needed after NAC has already improved one presynaptic measure.

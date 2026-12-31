@@ -1,0 +1,28 @@
+{
+  "id": "par-ranks380",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "synthesis380.md",
+  "line": 9,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Riboflavin",
+    "Ubiquinol"
+  ],
+  "related": [
+    "finding:par-family380"
+  ],
+  "context": "WWOX · cycle 380 · public research",
+  "endpoint": "Priority and access",
+  "finding": "Two of 40 combinations have rank three or better on both lists. Strict order reverses in 55 of 780 comparisons.",
+  "limits": "Delivery and mechanistic review share inputs. Priority is not treatment effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.18",
+  "evidence_sets": [
+    "local-rp082"
+  ],
+  "show_limits": true,
+  "source_blob": "2459827e4af0f17a0530ac18591325f5382ff883",
+  "portfolio": "RP-082"
+}

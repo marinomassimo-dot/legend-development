@@ -1,0 +1,31 @@
+{
+  "id": "par-mosaic377",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "demand377.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "KCNC1",
+    "GPX1",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-regional376",
+    "finding:par-band377"
+  ],
+  "context": "WWOX · cycle 377 · public research",
+  "endpoint": "Independent perturbation",
+  "finding": "Within cortical Pvalb-class Wwox guide profiles total Kcnc1 is 0.991 and Pvalb 1.038 relative to two aligned controls. Ethe1 direction depends on matching.",
+  "limits": "Postnatal mosaic, conditional on identified cells. Not P17 bulk or isoform-specific.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.15",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "14c2ac86f330056b2f9342090052660ea93fe338",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

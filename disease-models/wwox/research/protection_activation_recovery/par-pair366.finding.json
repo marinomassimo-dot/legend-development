@@ -1,0 +1,33 @@
+{
+  "id": "par-pair366",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "split366.md",
+  "line": 13,
+  "topics": [
+    "Memantine",
+    "FP802",
+    "TRPM4",
+    "NMDA receptors"
+  ],
+  "related": [
+    "finding:par-veto365",
+    "finding:par-contrast366"
+  ],
+  "context": "WWOX · cycle 366 · public research",
+  "endpoint": "Two components",
+  "finding": "Carry the rat combination as a hypothesis. Require verified labels and units and an estimate of gain over each single.",
+  "limits": "Different genetic disease. Target exposure, incremental effect and plasticity in WWOX are open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.04",
+  "evidence_sets": [
+    "pmid-42032841",
+    "pmid-38325382",
+    "pmid-41790165",
+    "pmid-36256600"
+  ],
+  "show_limits": true,
+  "source_blob": "7d31fa7969f9ce809d2b9b98029b9203364d4977",
+  "portfolio": "RP-082",
+  "pmid": "42032841"
+}

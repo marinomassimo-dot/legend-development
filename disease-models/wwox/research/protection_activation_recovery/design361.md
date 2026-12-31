@@ -1,0 +1,7 @@
+# Fixed input and the meaning of persistence
+
+Cycle 361, before the fixed-step analysis. [277](offset277.tsv) gives a median first spiking current of 100 pA for the clean room Pvalb set. Use that absolute level for a common challenge. No per-cell recentering on successful firing. Keep failures even when no positive step reached threshold. Sensitivities at 60 and 140 pA. Reuse the same early and late spike rule and fixed step QC. Warm series held for direct transport, without threshold optimization. Sst and IT describe cell-class limits. Transport across preparations in one laboratory cannot validate WWOX.
+
+Initial judgment. At a fixed input passive excitability could explain both margins even if a channel is important on a selected sweep. Establish detection coverage before the next prediction task. A transcript panel cannot identify simultaneous enzymatic activity. Risk of an interaction being created by excluding nonresponders.
+
+Second reading. A cell might initiate too slowly despite having adequate late firing, or fire at entry then fail. Count neither, early only, late only and both, with silent middle distinguished from an unmeasured gap. Examine delayed responses and return after the pulse, avoid interpreting spontaneous output outside the recorded interval. Check whether a brain model identifies the actual quinone carrying sulfur electrons before extending an intestinal result. A partner is less useful if it only alters performance on a preselected spiking pulse.

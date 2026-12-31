@@ -1,0 +1,29 @@
+{
+  "id": "par-pulse375",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "window375.md",
+  "line": 5,
+  "topics": [
+    "PVALB",
+    "Recruitment",
+    "Membrane resistance"
+  ],
+  "related": [
+    "finding:par-peaks374",
+    "finding:par-scale374"
+  ],
+  "context": "WWOX · cycle 375 · public research",
+  "endpoint": "Strong input",
+  "finding": "Among 231 cells in 95 healthy mice at fixed strong current, 113, 137 or 100 reached the late criterion depending on event definition.",
+  "limits": "Somatic voltage excursions. No presynaptic arrival, GABA or WWOX loss was measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.13",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "c47752fbf90fdf39a15193d0a9ef124c091605d1",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

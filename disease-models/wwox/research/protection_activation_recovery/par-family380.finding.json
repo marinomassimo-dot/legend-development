@@ -1,0 +1,33 @@
+{
+  "id": "par-family380",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "synthesis380.md",
+  "line": 7,
+  "topics": [
+    "ETHE1",
+    "KCNC1",
+    "KCNQ5",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-fixed380",
+    "finding:par-joint378"
+  ],
+  "context": "WWOX · cycle 380 · public research",
+  "endpoint": "Family removal",
+  "finding": "Of 94 prior finding records in the window, 26 cite the same healthy recording study. Remove that source and the functional prediction test no longer stands.",
+  "limits": "Tag counts indicate shared provenance, not weight of evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.18",
+  "evidence_sets": [
+    "pmid-33184512",
+    "pmid-42039528",
+    "pmid-41705663",
+    "pmid-39942681"
+  ],
+  "show_limits": true,
+  "source_blob": "2459827e4af0f17a0530ac18591325f5382ff883",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

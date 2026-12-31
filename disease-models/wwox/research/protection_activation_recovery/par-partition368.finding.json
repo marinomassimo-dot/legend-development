@@ -1,0 +1,29 @@
+{
+  "id": "par-partition368",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "dissociate368.md",
+  "line": 5,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-contrast366",
+    "finding:par-hold367"
+  ],
+  "context": "WWOX · cycle 368 · public research",
+  "endpoint": "Separated litters",
+  "finding": "The fixed contrast retains both signs across 70 overlapping half samples against averaged controls. Newly selected pairs retain both signs in 43 held-out halves.",
+  "limits": "Eight litters reused. Choice of reference and feature set matters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.06",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "85ac77863dbc9f17c452068756d8ef15fbe3f692",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

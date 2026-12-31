@@ -1,0 +1,28 @@
+{
+  "id": "par-profile359",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "acceptor359.md",
+  "line": 5,
+  "topics": [
+    "SQOR",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:par-oxygen358",
+    "finding:par-disposal358"
+  ],
+  "context": "WWOX · cycle 359 · public research",
+  "endpoint": "Profile screen",
+  "finding": "P17 cortical SQOR is lower against a five-gene reference in two marker strata. The hippocampal direction varies.",
+  "limits": "Tiny subgroups. No sex assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.82",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "4a7dab05949abc19fa372779bda3dc5c4debcaa5",
+  "portfolio": "RP-082"
+}

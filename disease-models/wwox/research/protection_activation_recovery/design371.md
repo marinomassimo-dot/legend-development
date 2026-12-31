@@ -1,0 +1,14 @@
+# Can vascular composition alone imitate a channel change?
+
+Post hoc sensitivity plan, after knowing marker-level fold changes and adult cell references, before fitting mixtures. The cortical split may have a compositional explanation. A more pronounced split in hippocampus may be harder to imitate. These are exploratory expectations. A positive control for disrupted pericytes tests the scale of the ambiguity. A mathematically possible mixture need not be anatomically likely.
+
+Estimate the smallest worst-case multiplicative discrepancy between observed gene folds and those attainable by varying the proportions of four mural RNA sources while keeping expression within each type unchanged. Use each of the two adult source profiles separately. Let the starting vector sum to one and absorb an unknown common scale into the second vector. For tolerance q at least 1, each gene with observed fold f and positive cellular expression row e requires
+
+    f (e · starting) / q ≤ e · second ≤ q f (e · starting).
+
+Use positive predicted quantities. With cells resampled within source and label, enforce that a fit has nonzero mass for each included gene. Do not assign arbitrary counts to missing measurements. Solve by linear feasibility and bisection. Validate the unconstrained two-gene solution against the analytic range of the two-gene ratio for the original profiles. Preserve one feasible mixture at the reported upper bound as a mathematical example, never as inferred proportions.
+
+* Primary candidates Kcnj8 and Abcc9. Add Pdgfrb and Rgs5. Add Cspg4 separately because its dependence on transcript inclusion is known. Compare with requiring pericytes to supply at least half of both channel transcripts in both samples, a hypothetical sensitivity constraint. No inference that half is correct.
+* Test P17 Syn hippocampus and cortex in both coding and total, plus P47T cerebral cortex and cerebellum, with the three array comparisons in the pericyte-loss challenge. Assess the two other P17 models separately. Keep small groups, sex and repeated sources explicit. Examine nonvascular expression in a separate reference. Do not combine CPM and FPKM as commensurable.
+* Resample cells conditional on their source and mural type. Separately resample biological samples in their study arms (and sex in P47T) paired across genes and competing assumptions. Use 2,000 draws across the panel of studies to check sensitivity at tight through broad error tolerances. Sampling a cell cannot replace sampling a mouse. The end points are conditional model feasibility, not significance tests, posterior weights or fitted tissue proportions.
+* A persistent failure of narrow mixtures flags additional regulation or sources to seek. Do not promote a candidate from failure. Seek support independent of the vascular model for any neuronal interpretation.

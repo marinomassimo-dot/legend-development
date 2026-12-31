@@ -1,0 +1,32 @@
+{
+  "id": "par-residual377",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "demand377.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "GABA",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-mosaic377",
+    "finding:par-partner375"
+  ],
+  "context": "WWOX · cycle 377 · public research",
+  "endpoint": "Residual inhibition after NAC",
+  "finding": "Recovery of spontaneous event frequency under NAC in a different mouse model leaves the large Wwox amplitude deficit unresolved.",
+  "limits": "Intracellular chloride was imposed. No proof of a rescue of sustained inhibition in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.15",
+  "evidence_sets": [
+    "pmid-28819639",
+    "pmid-34634460",
+    "pmid-42031227"
+  ],
+  "show_limits": true,
+  "source_blob": "14c2ac86f330056b2f9342090052660ea93fe338",
+  "portfolio": "RP-082",
+  "pmid": "28819639"
+}

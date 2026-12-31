@@ -1,0 +1,21 @@
+# Cycle 362 · Input and intrinsic output after NAC
+
+**Scope.** Supporting comparison for [the prediction study](design362.md). Public rat synaptic and intrinsic measurements analyzed separately, followed by human group-level contrasts. No cellular treatment effect inferred from a mouse-marker predictor.
+
+**Synaptic comparator.** [PMID 36345724](https://pmc.ncbi.nlm.nih.gov/articles/PMC9642999/), Figure 6d–e, associated supplement 1 and source data. In rat nucleus accumbens after NAC, the event distributions shifted. The peak amplitude tests on per-cell means shown in the insets have P=0.11 and 0.14. Recalculating the cell means from the deposited workbook gives an exploratory difference of effects worth separating from two independent tests. Amplitude magnitudes are in pA.
+
+| Cell class | Vehicle mean | NAC mean | Change | Cells, vehicle and NAC |
+|---|---:|---:|---:|---|
+| D1 | 12.22 | 14.24 | +2.02 | 12 and 11 |
+| D2 | 13.42 | 11.87 | −1.54 | 7 and 11 |
+
+The D1 minus D2 difference of changes is +3.56 pA, from +3.09 to +4.22 when omitting one cell. A Welch-style 95% interval assuming four independent groups of cells would be +0.43 to +6.70. This is a sensitivity calculation only. Just 14% more standard error with the same critical value would reach zero. The public workbook does not map each cell to its rat, so the correct animal-level uncertainty and within-rat covariance cannot be reconstructed. Selection from multiple outcomes further limits interpretation. The inter-event interval changes are −15.7 and +176.8 ms respectively, with D2 intervals increasing.
+
+**Separate outcome.** In Figure 6 supplement 1, corresponding rheobase changes are +17.69 and +10.03 pA. Mean spike count across the six five-second ramps changes by −3.31 and −2.67. There is no convincing reported treatment effect on the frequency-current curves. This does not establish equivalence. There are 16 and 15 D1 cells, 11 and 15 D2 cells. The protocol held cells near −70 mV and the recording solution contained ATP and phosphocreatine. One cannot infer endogenous energetic reserve. The amplitudes and intrinsic observations have different sample counts, without a cell-level join across assays. These projection neuron subtypes are not cortical PV interneurons.
+
+**Auditory comparison.** [PMID 22036036](https://pmc.ncbi.nlm.nih.gov/articles/PMC3290754/), 16 healthy participants in the study, selected Results for Figures 2–4. In the condition without ketamine, NAC reduced the magnitude of the frequency-deviant mismatch response and increased P300 amplitude (both reported P=0.02 in follow-up comparisons). There was no overall NAC P300 effect (P=0.18) and no detected improvement in target accuracy or reaction time. The baseline condition and challenge had fixed order within day. This qualifies the [prior adult crossover result](reweight.md), [PMID 18004285](https://pubmed.ncbi.nlm.nih.gov/18004285/). A separate small early-psychosis study [PMID 28711476](https://pubmed.ncbi.nlm.nih.gov/28711476/) reports improved N100, an earlier endpoint. These are different populations, schedules and measurements. There is no demonstrated treatment-by-condition interaction across studies and no inference about WOREE benefit. Multiple components of an evoked waveform can move differently at the same time.
+
+## Public replay
+
+- [Rodent Figure 6 source data](https://pmc-oa-opendata.s3.amazonaws.com/PMC9642999.1/elife-77791-fig6-data1.xlsx) · [reanalysis](relay362.py) WORKBOOK OUT · [aggregates](relay362.tsv). Figure 6 source data 1 from [the eLife authors](https://doi.org/10.7554/eLife.77791), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). New analyses by LEGEND. The reader verifies SHA256. Use per-cell means in columns I–L. For the supplement, average ramps within each cell before the aggregate contrast. No individual experimental values distributed. No study-level weight from the number of miniature events.
+- The independent-groups sensitivity calculation uses the sum of four sample variances divided by their respective cell counts and Welch–Satterthwaite degrees of freedom. The standard error multiplier reaching zero is the absolute effect divided by the nominal half-width, 1.137 for the amplitude comparison. The uncertainty cannot substitute for rat identifiers.

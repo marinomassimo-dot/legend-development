@@ -1,0 +1,29 @@
+{
+  "id": "par-late357",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "switch357.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "ACAN",
+    "KCNB1"
+  ],
+  "related": [
+    "finding:par-increment352",
+    "finding:par-balance357"
+  ],
+  "context": "WWOX · cycle 357 · public research",
+  "endpoint": "Late firing",
+  "finding": "Acan improves late spike prediction by 0.00078 Brier units with exons but loses 0.00084 with summed counts.",
+  "limits": "Healthy intrinsic response within one pulse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.80",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "adb85df1f161abeb45c564c4361b155f37b5632e",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

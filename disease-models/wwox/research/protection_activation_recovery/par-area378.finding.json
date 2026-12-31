@@ -1,0 +1,30 @@
+{
+  "id": "par-area378",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "joint378.md",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "GABA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:par-residual377",
+    "finding:par-entry378"
+  ],
+  "context": "WWOX · cycle 378 · public research",
+  "endpoint": "Residual function",
+  "finding": "An illustrative area model shows why normalizing event frequency alone can leave a residual deficit even before considering timing.",
+  "limits": "Imposed chloride and separate models preclude reconstruction of native inhibitory action.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.16",
+  "evidence_sets": [
+    "pmid-28819639",
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "source_blob": "bce1e1a771ce8127a32cfb2614b673883fd1f8b8",
+  "portfolio": "RP-082",
+  "pmid": "28819639"
+}

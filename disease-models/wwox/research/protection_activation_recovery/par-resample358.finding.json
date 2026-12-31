@@ -1,0 +1,29 @@
+{
+  "id": "par-resample358",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "turnover358.md",
+  "line": 11,
+  "topics": [
+    "ACAN",
+    "KCNB1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-late357",
+    "finding:par-site358"
+  ],
+  "context": "WWOX · cycle 358 · public research",
+  "endpoint": "Resampling",
+  "finding": "Two thousand whole-mouse refits do not support preference for adding Acan to predict late firing.",
+  "limits": "Healthy intrinsic firing with variable training size.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-30.81",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "25a51af20ecbdae9b8bc0d6401996381d5e56738",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

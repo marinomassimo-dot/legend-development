@@ -8328,3 +8328,267 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Conditioning and identity](inhibitory_window_20261231/n36.md)
 - [Reciprocal opportunities](inhibitory_window_20261231/n37.md)
 - **Not medical advice.**
+
+### DL-MECH-450 — Can a transient sulfide signal change firing independently of resting voltage?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 357 · RP-082.
+- **Causal statement:** A delayed rectifier could change sustained output with limited impact at rest.
+- **Falsifying experiment / counter:** Check matched starting voltage, pulse strength and native channel dependence separately.
+- **Transfer limit to WWOX:** Different species, cell classes and exposures.
+- [Cycle 357 · The direction changes with the current being measured](protection_activation_recovery/switch357.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-451 — Could lower disposal mask reduced synthesis of sulfide?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 358 · RP-082.
+- **Causal statement:** Lower production and disposal may leave a resting pool unchanged while slowing its turnover.
+- **Falsifying experiment / counter:** Compare clearance after matched input and test residual effects under the same oxygen conditions.
+- **Transfer limit to WWOX:** Transcript levels set neither flux nor function.
+- [Cycle 358 · Supply and disposal can move together](protection_activation_recovery/turnover358.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-452 — Could high membrane antioxidant availability coexist with slow mitochondrial electron acceptance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 359 · RP-082.
+- **Causal statement:** Protection and sulfide disposal could dissociate under load.
+- **Falsifying experiment / counter:** Test oxidized acceptor regeneration and sulfide disappearance separately from membrane injury and late function.
+- **Transfer limit to WWOX:** No demonstrated deficiency or paired efficacy in WWOX.
+- [Cycle 359 · Separate the quantity of CoQ from the availability of the electron acceptor](protection_activation_recovery/acceptor359.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-453 — Does the same interneuron couple sulfur handling to Kv7.5?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 360 · RP-082.
+- **Causal statement:** Local sulfur disposal and excitability could change together within one class.
+- **Falsifying experiment / counter:** Require cell-level information after depth and source matching and a response under comparable activation.
+- **Transfer limit to WWOX:** Very few variable matched blocks. No neuronal pharmacological rescue measured.
+- [Cycle 360 · Two marginal changes do not identify a shared response](protection_activation_recovery/parallel360.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-454 — Could improving one phase of the response obscure impairment in another?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 361 · RP-082.
+- **Causal statement:** Early and late response can separate at equal current.
+- **Falsifying experiment / counter:** Assess both unconditionally and test the increment after observing the initial response.
+- **Transfer limit to WWOX:** No rescue or sustained recovery identified.
+- [Cycle 361 · Compare neurons at the same input](protection_activation_recovery/common361.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-455 — Does an initial electrical state hide a channel contribution to later inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-30 · Strategy Lead · cycle 362 · RP-082.
+- **Causal statement:** A small apparent marker increment may disappear after adjusting for a downstream mediator.
+- **Falsifying experiment / counter:** Compare nested predictions before and after passive and early response adjustment. Preserve failures.
+- **Transfer limit to WWOX:** No treatment in the prediction cohort. No rat cluster identifiers in the supporting workbook.
+- [Cycle 362 · How much do markers add at the same input?](protection_activation_recovery/select362.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-456 — Could channel partner or membrane area explain an apparent recruitment association?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 363 · RP-082.
+- **Causal statement:** A cell with lower resistance and a different membrane area could show an Abcc8 signal without a causal KATP current.
+- **Falsifying experiment / counter:** Contrast capacitance and specific partners with separate conductance and response outcomes.
+- **Transfer limit to WWOX:** No WWOX channel test or direct restoration of PV input by NAC.
+- [Cycle 363 · A prediction from SUR1 depends on the electrical comparison](protection_activation_recovery/channel363.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-457 — Could lower SUR1 reflect reduced depolarizing gain rather than loss of a potassium brake?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 364 · RP-082.
+- **Causal statement:** The net effect of lower SUR1 may depend on its functional partner and on the recruited cell.
+- **Falsifying experiment / counter:** Look for dissociation of Kir6.2 and TRPM4 responses, class-specific currents and output under repeated demand.
+- **Transfer limit to WWOX:** No assignment from RNA or glyburide alone. No equivalence from a small negative comparison.
+- [Cycle 364 · Sulfate supply fails to explain the entire signature](protection_activation_recovery/partner364.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-458 — Can preservation of baseline firing conceal an impairment in learning-related induction?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 365 · RP-082.
+- **Causal statement:** An intervention may reduce pathological recurrence but compromise evoked induction.
+- **Falsifying experiment / counter:** Separate first response, repeated recruitment, pathological recurrence and induction of plasticity.
+- **Transfer limit to WWOX:** An effect after a provoked seizure or a developmental deletion does not predict recovery in WWOX.
+- [Cycle 365 · An unusual prediction can still be conditional](protection_activation_recovery/direction365.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-459 — Can a redox imbalance change the ability to recruit inhibition without changing the hazard of an initial event?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 366 · RP-082.
+- **Causal statement:** Recruitment at fixed weak input and duration of an abnormal response can move independently.
+- **Falsifying experiment / counter:** Compare onset, duration, induction of plasticity and useful late inhibition separately at comparable work.
+- **Transfer limit to WWOX:** Evidence in other epilepsy models cannot determine the direction of an intervention in WOREE.
+- [Cycle 366 · A pooled effect can belong to different cells](protection_activation_recovery/split366.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-460 — Can reactive sulfur change recruitment through a context-dependent receptor signal without changing a potassium current?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 367 · RP-082.
+- **Causal statement:** A glial reactive sulfur signal could alter how a receiving cell responds to glutamate.
+- **Falsifying experiment / counter:** Retain the synaptic input and evoked current at matched drive with and without a receptor-specific change. Retire this explanation if only the intrinsic current changes.
+- **Transfer limit to WWOX:** Neither receptor composition nor a NAC-derived pulse is established in WWOX.
+- [Cycle 367 · Which step survives the exposure and function checks?](protection_activation_recovery/break367.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-461 — Could improving antioxidant capacity alter the electrical response to the next load?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 368 · RP-082.
+- **Causal statement:** Removing an oxidative brake may permit more initial activity but also increase the work that must be recovered.
+- **Falsifying experiment / counter:** Compare activation at fixed input and the next output at equal first work. Require maintained inhibitory delivery.
+- **Transfer limit to WWOX:** A gain with a direct opener cannot assign the redox mechanism in another subunit.
+- [Cycle 368 · Stable population contrasts need not predict a cell's performance](protection_activation_recovery/dissociate368.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-462 — Could one sulfur signal improve vascular support while constraining inhibitory recruitment?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 369 · RP-082.
+- **Causal statement:** A vascular Kir6.1-linked component could facilitate supply during a challenge even when neuronal Kir6.2 activation limits recruitment.
+- **Falsifying experiment / counter:** At matched neural output ask whether selective change in vascular recruitment alters recovery. Preserve the neuronal comparison if it does not.
+- **Transfer limit to WWOX:** Other disease models and adult reference cells cannot establish WOREE vascular impairment.
+- [Cycle 369 · An electrical brake for one cell may support supply for another](protection_activation_recovery/interface369.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-463 — Can a drug alter apparent vascular reserve even without changing its delivery partner?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 370 · RP-082.
+- **Causal statement:** Altering the resting vascular state could affect evoked delivery and mask a direct effect on neural recruitment.
+- **Falsifying experiment / counter:** Compare absolute resting and active supply with matched first output and free compound exposure.
+- **Transfer limit to WWOX:** A static RNA or permeability estimate cannot distinguish dynamic redistribution from a demand change.
+- [Cycle 370 · Vascular references and the cost of restoring an input](protection_activation_recovery/vessel370.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-464 — Could improving a resting supply measure obscure a loss of dynamic reserve?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 371 · RP-082.
+- **Causal statement:** Capillary dilation at rest could reduce the available evoked increment without worsening absolute delivery.
+- **Falsifying experiment / counter:** Compare absolute resting and active supply with matched first activity. A diminished increment at preserved peak does not establish a supply failure.
+- **Transfer limit to WWOX:** Measurements of caliber after exposure and the separate learning task do not test a compound effect on task performance.
+- [Cycle 371 · A wider capillary at rest does not establish additional reserve](protection_activation_recovery/ambiguity371.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-465 — Can a redox intervention restore afferent recruitment without changing neuronal conductance?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 372 · RP-082.
+- **Causal statement:** Altered input could preserve an intrinsic response yet change recruitment and network rhythm.
+- **Falsifying experiment / counter:** Compare evoked inputs with matched current responses in the same class. An isolated intrinsic effect challenges the input-only account.
+- **Transfer limit to WWOX:** Restored PV expression, oscillation and behavioral scores in a stress model cannot establish correction in WOREE.
+- [Cycle 372 · What changes with age, measurement and transmitter input?](protection_activation_recovery/sources372.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-466 — Can a synaptic rescue be limited by a fall in the quality of late electrical output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 373 · RP-082.
+- **Causal statement:** A cell may retain small repeated voltage excursions while losing the ability to drive release.
+- **Falsifying experiment / counter:** Matched axonal arrivals and preserved inhibitory effect despite changed somatic waveforms would weaken the explanation.
+- **Transfer limit to WWOX:** Healthy somatic recordings provide neither WWOX effects nor synaptic transmission.
+- [Cycle 373 · More current can recruit a cell without preserving its response](protection_activation_recovery/drive373.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-467 — Could improving channel availability change the value of modulating the channels already present?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 374 · RP-082.
+- **Causal statement:** Restoration of a redox-sensitive surface pool could increase the gain of Kv3 modulation or remove the need for it.
+- **Falsifying experiment / counter:** Check usable current and inhibitory benefit beyond both single agents. A GSH gain without additional current or inhibition fails the pair rationale.
+- **Transfer limit to WWOX:** The reported surface observation is in a cellular stress model using another antioxidant. No WWOX efficacy or direct Baylor identity.
+- [Cycle 374 · Recruitment, attenuation and the availability of Kv3](protection_activation_recovery/quality374.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-468 — Could an alteration of the long channel form selectively narrow the usable range of firing rates?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 375 · RP-082.
+- **Causal statement:** A missing or mistimed component of Kv3.1b may impair rapid spiking while sparing recruitment at lower rates.
+- **Falsifying experiment / counter:** Identify the product in appropriate cells. Check intermediate and high-rate timing alongside actual inhibitory efficacy. A simple change in composition weakens an intrinsic mechanism.
+- **Transfer limit to WWOX:** No direct WWOX measurement linking the long form to surface current or to drug response.
+- [Cycle 375 · The channel form and the useful firing range](protection_activation_recovery/window375.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-469 — Does the channel ratio identify a regional developmental state instead of a common gating deficit?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 376 · RP-082.
+- **Causal statement:** The whole-region ratio may be sensitive to contributions from different cell states with preserved within-state current.
+- **Falsifying experiment / counter:** Check long-form assignment and current within a defined stage and independently measured cell type. A persistent cell-intrinsic deficit would challenge a pure composition explanation.
+- **Transfer limit to WWOX:** No age-specific causal comparison or WWOX pharmacological sensitivity.
+- [Cycle 376 · A regional connection between Pvalb and a long channel form](protection_activation_recovery/state376.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-470 — Can a redox intervention restore frequency while leaving inhibitory effect impaired?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 377 · RP-082.
+- **Causal statement:** Release frequency and inhibitory impact may recover to different degrees at comparable input.
+- **Falsifying experiment / counter:** Compare actual arrival, release, inhibitory amplitude and target suppression. Restored late inhibition at matched work weakens the case for a second mechanism.
+- **Transfer limit to WWOX:** No WWOX intervention in the transfer study. No identified human channel engagement.
+- [Cycle 377 · A narrow input window and the remaining inhibitory deficit](protection_activation_recovery/demand377.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-471 — Can a redox marker and a matrix marker define distinct limits in the same response window?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 378 · RP-082.
+- **Causal statement:** The joint markers might flag late inhibition after effective early drive.
+- **Falsifying experiment / counter:** Check neighboring drive levels, whole-animal influence and actual inhibitory output. Prediction gains fail to transfer to the neighboring levels.
+- **Transfer limit to WWOX:** No direct sulfur or redox exposure, single-source reanalysis within each assay.
+- [Cycle 378 · Where the two predictors cease to help](protection_activation_recovery/joint378.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-472 — Is an apparent increase in output explained by more attempted inputs?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 379 · RP-082.
+- **Causal statement:** Higher recruitment may inflate a response sum while individual late responses weaken.
+- **Falsifying experiment / counter:** Match the pulse number and elapsed time separately and verify downstream suppression.
+- **Transfer limit to WWOX:** Another disorder under imposed chloride. No measured WWOX drug effect.
+- [Cycle 379 · Match elapsed time and work separately](protection_activation_recovery/range379.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-473 — Can a redox gain be offset by loss or delay of inhibitory transmission?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 380 · RP-082.
+- **Causal statement:** Reducing oxidation can affect signaling relevant to transmitter output. Delayed inhibition could also obstruct the next useful response.
+- **Falsifying experiment / counter:** At matched recruitment compare timely transmitter availability, target suppression and recovery of weak responses. Retain the single agent if a partner adds no useful effect.
+- **Transfer limit to WWOX:** Extracellular measurements and cross-model reports cannot establish a WWOX drug interaction.
+- [Cycle 380 · When less oxidation can coincide with less transmitter output](protection_activation_recovery/synthesis380.md) · RP-082
+- **Not medical advice.**

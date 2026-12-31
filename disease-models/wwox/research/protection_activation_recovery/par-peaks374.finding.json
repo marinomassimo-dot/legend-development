@@ -1,0 +1,28 @@
+{
+  "id": "par-peaks374",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "quality374.md",
+  "line": 5,
+  "topics": [
+    "PVALB",
+    "Firing",
+    "Kv3"
+  ],
+  "related": [
+    "finding:par-wave373"
+  ],
+  "context": "WWOX · cycle 374 · public research",
+  "endpoint": "Peak rule",
+  "finding": "The count of sustained late responses changes when the detector uses local prominence instead of a fixed voltage crossing.",
+  "limits": "Healthy mouse M1. Smaller voltage excursions cannot be equated to propagated spikes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.12",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "1c5588859d72d8a02d238111318c61499632e381",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}
