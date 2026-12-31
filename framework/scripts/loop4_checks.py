@@ -25,6 +25,22 @@ def baseline(endpoint, observed, expected, *, axes, reference_axes, settings,
         raise ValueError(f"{endpoint}: {observed} outside calibration against {expected}")
 
 
+def feature_scale(raw, observed, *, transform, atol, rtol=0):
+    """Check the intended transform once per stable key against independent raw values."""
+    if not all(math.isfinite(x) and x >= 0 for x in (atol, rtol)):
+        raise ValueError("invalid feature tolerance")
+    if not raw or raw.keys() != observed.keys():
+        raise ValueError("missing or changed feature keys")
+    for key, value in raw.items():
+        if not math.isfinite(value):
+            raise ValueError(f"{key}: nonfinite raw value")
+        expected = transform(value)
+        if (not math.isfinite(expected) or not math.isfinite(observed[key])
+                or not math.isclose(observed[key], expected, abs_tol=atol, rel_tol=rtol)):
+            raise ValueError(f"{key}: feature scale mismatch")
+    return len(raw)
+
+
 def unique(keys):
     items = list(keys)
     if len(set(items)) != len(items):
@@ -133,18 +149,40 @@ def replay_tables(expected, regenerated, *, delimiter="\t"):
     return dict(byte_check=replay_blocks(expected, digests), **groups)
 
 
+def _add_finding_id(ids, path, ident):
+    if not isinstance(ident, str) or not ident.strip():
+        raise ValueError(f"{path}: missing finding ID")
+    ident = ident.strip()
+    if ident in ids:
+        raise ValueError(f"{path}: duplicate finding ID {ident} in {ids[ident]}")
+    ids[ident] = path
+
+
+def check_new_findings(planned, existing):
+    """Check (path, ID) pairs against existing card paths before creating any files."""
+    ids, targets = {}, set()
+    for path in existing:
+        _add_finding_id(ids, path, json.loads(path.read_text(encoding="utf-8"))["id"])
+    for path, ident in planned:
+        target = path.resolve()
+        if path.is_symlink() or target.exists() or target in targets:
+            raise ValueError(f"{path}: finding path already used")
+        targets.add(target)
+        _add_finding_id(ids, path, ident)
+    return len(targets)
+
+
 def check_findings(paths):
-    """Check local active records before staging. Full graph validation still owns edges."""
+    """Check all batch IDs and active evidence before staging. The graph owns edges."""
     from scientific_graph_sources import evidence_sets
-    ids = set()
+    ids, active = {}, 0
     for path in paths:
         row = json.loads(path.read_text(encoding="utf-8"))
+        _add_finding_id(ids, path, row["id"])
         if row.get("withdrawn") or row.get("superseded_by"):
             continue
+        active += 1
         evidence_sets(row, path)
-        if row["id"] in ids:
-            raise ValueError(f"{path}: duplicate finding ID")
-        ids.add(row["id"])
         src = path.with_name(row["source"])
         if src.is_symlink() or src.suffix != ".md":
             raise ValueError(f"{path}: expected sibling Markdown source")
@@ -155,7 +193,7 @@ def check_findings(paths):
         if (row["source_blob"] != blob or type(line) is not int
                 or not 1 <= line <= len(body) or not body[line - 1].strip()):
             raise ValueError(f"{path}: stale source or locator")
-    return len(ids)
+    return active
 
 
 if __name__ == "__main__":
