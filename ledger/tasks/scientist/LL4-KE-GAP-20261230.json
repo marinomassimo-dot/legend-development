@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Pharmacological separation, early preservation, contrary function, transfer.",
+  "CURRENT_STATE": "Endogenous drive, target identity, CB1 dependence and transfer.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1085,6 +1085,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
         }
       ]
+    },
+    "OBJ_35": {
+      "order": 35,
+      "steps": [
+        {
+          "step": "Is selective timing perturbation demonstrated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Does prompt response survive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Could late function protect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Which functional criterion changes compound selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1361,6 +1391,14 @@
     "decision": "A stricter detection threshold misses dispersed input.",
     "gap": "No validated late-event diagnostic.",
     "next": "Pharmacological separation, early preservation, contrary function, transfer.",
+    "release": "Local only"
+  },
+  "WAVE_35_RESULT": {
+    "utc": "2026-12-31T07:22:21+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md",
+    "decision": "A change in timing ratio need not imply absolute excess late GABA.",
+    "gap": "No next-response outcome in the contrasts.",
+    "next": "Endogenous drive, target identity, CB1 dependence and transfer.",
     "release": "Local only"
   }
 }
