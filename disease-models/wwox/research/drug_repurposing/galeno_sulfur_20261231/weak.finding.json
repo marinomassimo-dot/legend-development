@@ -1,0 +1,29 @@
+{
+  "id": "galeno-sulfur-weak",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "G2.md",
+  "topics": [
+    "Creatine",
+    "Action potential",
+    "ATP"
+  ],
+  "related": [
+    "compound:creatine",
+    "finding:recovery67-current",
+    "RP-082"
+  ],
+  "context": "Acute bath creatine in mouse somatosensory pyramidal neurons. Figure 7 F and G with summary checks.",
+  "endpoint": "Recruitment at fixed weaker input and output on stronger input",
+  "finding": "At 150 pA, five of 37 initially firing cells fell silent, four returned on wash and one new cell fired. All five responded at 300 pA with fewer spikes during exposure, 48 to 31 pooled.",
+  "limits": "Descriptive transitions in 51 cells. After summary discrepancies are excluded four of 33 become silent. No oral, interneuron, metabolic, seizure or WWOX inference.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-38126335"
+  ],
+  "show_limits": true,
+  "source_blob": "ae307bbc27debfdafccf78f9e06eac74c11b2732",
+  "line": 17,
+  "pmid": "38126335"
+}
