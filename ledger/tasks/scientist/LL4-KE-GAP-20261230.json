@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Arrival, demyelination, success and relays.",
+  "CURRENT_STATE": "One driver, two recipient classes, repeated windows, differential recovery.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -505,6 +505,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
         }
       ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "steps": [
+        {
+          "step": "Can somatic recruitment recover while transmission fails?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "Can terminal numbers explain either phenotype?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "What is the right denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "Which probe could change this fork?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -629,6 +659,14 @@
     "decision": "Opposing excitatory facilitation evidence. Keep only a state clue.",
     "gap": "No neuron-specific loss attribution.",
     "next": "Arrival, demyelination, success and relays.",
+    "release": "Local only"
+  },
+  "WAVE_16_RESULT": {
+    "utc": "2026-12-31T03:20:28+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md",
+    "decision": "Somatic spikes alone do not control for lost transmission.",
+    "gap": "Propagation, number and amount remain distinct.",
+    "next": "One driver, two recipient classes, repeated windows, differential recovery.",
     "release": "Local only"
   }
 }
