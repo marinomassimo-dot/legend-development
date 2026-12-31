@@ -62,7 +62,7 @@ def run():
     sets=list(settings())
     for i,k in enumerate(sets):
         for seed in seeds:
-            v,fu=source(k,seed)
+            v,fu=load(k,seed)
             for w in [0,6,7,9]:
                 u=fu[:,w,0,:].sum(1)
                 old=fu[:,w,0,:7].sum(1)
