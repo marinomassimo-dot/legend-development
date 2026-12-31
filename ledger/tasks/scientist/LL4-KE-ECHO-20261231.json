@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge curve transfer",
+  "CURRENT_STATE": "Assess source and handling of adenosine",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2655,6 +2655,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md"
         }
       ]
+    },
+    "OBJ_87": {
+      "order": 87,
+      "steps": [
+        {
+          "step": "Estimate the conditional WT contrast",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "Vary slopes",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "Vary maximum and ligand",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "State the discriminating prediction",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3350,6 +3380,14 @@
     "decision": "Separate A1 binding and response shifts from compartment-specific loss",
     "gap": "Endogenous time course and ligand unknown",
     "next": "Challenge curve transfer",
+    "release": "Local only"
+  },
+  "WAVE_87_RESULT": {
+    "utc": "2026-12-31T14:34:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md",
+    "decision": "Bound the functional ambiguity of an externally shifted A1 midpoint",
+    "gap": "Hypothetical curves lack local ligand and capacity measurements",
+    "next": "Assess source and handling of adenosine",
     "release": "Local only"
   }
 }
