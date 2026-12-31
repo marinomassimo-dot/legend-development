@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Assess temporal transfer and spike budgets.",
+  "CURRENT_STATE": "Crossed physiological currents with measured detection records.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -315,6 +315,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
         }
       ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Does equal training change post-image accuracy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "Does fitting in the other history matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "What do pre-period and shuffled labels establish?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "Does random thinning preserve the post shift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -394,6 +424,14 @@
     "decision": "The extra cells recover a larger firing response in 40/43 first sessions. Only 22 of those 40 improve on the ordinary reader.",
     "gap": "Previous input is repeated and raising firing need not preserve an identity code.",
     "next": "Assess temporal transfer and spike budgets.",
+    "release": "Local only"
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-31T11:39:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md",
+    "decision": "A matched reader improves after a gap. It loses the average gain after thinning on both panels.",
+    "gap": "The matched spike count is downstream and does not identify energy demand or benefit in Wwox.",
+    "next": "Crossed physiological currents with measured detection records.",
     "release": "Local only"
   }
 }
