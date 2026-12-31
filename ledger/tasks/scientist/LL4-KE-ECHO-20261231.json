@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Stress technical read variance with actual totals and no new biological units.",
+  "CURRENT_STATE": "Check whether GABBR1 path identity would change what GABBR2 suggests.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1200,6 +1200,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
         }
       ]
+    },
+    "OBJ_39": {
+      "order": 39,
+      "steps": [
+        {
+          "step": "How well does the best curve fit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "How often under new independent counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "What if read variance is larger?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "Is a library effect shared across edges?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1511,6 +1541,14 @@
     "decision": "Two-source mathematical witness exists at expanded intervals, not a measured explanation.",
     "gap": "Joint fit may rely on several extremes.",
     "next": "Stress technical read variance with actual totals and no new biological units.",
+    "release": "Local only"
+  },
+  "WAVE_39_RESULT": {
+    "utc": "2026-12-31T12:59:58+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md",
+    "decision": "Technical read assumptions can reverse the weight attached to a simple mixture.",
+    "gap": "No independent same-cell estimate of exon use.",
+    "next": "Check whether GABBR1 path identity would change what GABBR2 suggests.",
     "release": "Local only"
   }
 }
