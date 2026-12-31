@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Assess source and handling of adenosine",
+  "CURRENT_STATE": "Examine Adk in the putative signaling compartments",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2685,6 +2685,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
         }
       ]
+    },
+    "OBJ_88": {
+      "order": 88,
+      "steps": [
+        {
+          "step": "Select competing source and clearance genes",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Quantify cell-type and state support",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Challenge denominator sensitivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Locate a discriminating functional intervention",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3388,6 +3418,14 @@
     "decision": "Bound the functional ambiguity of an externally shifted A1 midpoint",
     "gap": "Hypothetical curves lack local ligand and capacity measurements",
     "next": "Assess source and handling of adenosine",
+    "release": "Local only"
+  },
+  "WAVE_88_RESULT": {
+    "utc": "2026-12-31T14:36:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md",
+    "decision": "Separate adenosine tone and evoked availability under a competing flux route",
+    "gap": "No direction of transport or local free ligand in Wwox",
+    "next": "Examine Adk in the putative signaling compartments",
     "release": "Local only"
   }
 }

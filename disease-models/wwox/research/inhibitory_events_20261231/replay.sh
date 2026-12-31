@@ -89,3 +89,4 @@ run age_capture "$NUC"
 run age_span "$NUC" "$BULK" "$HIP"
 run local_overlap "${GROUPCACHE:?}"
 run response_shape
+run availability "$NUC"
