@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Calibrate cutoff, reverse sets, score timing and dispersed signal.",
+  "CURRENT_STATE": "Pharmacological separation, early preservation, contrary function, transfer.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1055,6 +1055,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
         }
       ]
+    },
+    "OBJ_34": {
+      "order": 34,
+      "steps": [
+        {
+          "step": "What thresholds arise on blanks?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "How do they transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "Is the correct latency recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "What happens if late input is dispersed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1323,6 +1353,14 @@
     "decision": "Sample selection alone fails to explain opposite contrasts.",
     "gap": "Quiet subset below ten. No release mechanism identified.",
     "next": "Calibrate cutoff, reverse sets, score timing and dispersed signal.",
+    "release": "Local only"
+  },
+  "WAVE_34_RESULT": {
+    "utc": "2026-12-31T07:20:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md",
+    "decision": "A stricter detection threshold misses dispersed input.",
+    "gap": "No validated late-event diagnostic.",
+    "next": "Pharmacological separation, early preservation, contrary function, transfer.",
     "release": "Local only"
   }
 }
