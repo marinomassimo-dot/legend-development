@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "A delay onto an inhibitory recipient can disinhibit a later target.",
+  "CURRENT_STATE": "Decay, repeatability, baseline and same-target background.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -541,23 +541,28 @@
       "steps": [
         {
           "step": "Which experiments include simultaneous targets?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
         },
         {
           "step": "How do first and last responses compare?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
         },
         {
           "step": "Is late voltage asymmetric?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
         },
         {
           "step": "Does a common driver guarantee concordance on recovery?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
         }
       ]
     }
@@ -692,6 +697,14 @@
     "decision": "Somatic spikes alone do not control for lost transmission.",
     "gap": "Propagation, number and amount remain distinct.",
     "next": "One driver, two recipient classes, repeated windows, differential recovery.",
+    "release": "Local only"
+  },
+  "WAVE_17_RESULT": {
+    "utc": "2026-12-31T04:20:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md",
+    "decision": "Matched recipients can disagree after the same train.",
+    "gap": "Recipient response vs terminal allocation.",
+    "next": "Decay, repeatability, baseline and same-target background.",
     "release": "Local only"
   }
 }
