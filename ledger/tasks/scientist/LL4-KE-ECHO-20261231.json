@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test the delay comparison without recorded intervening commands.",
+  "CURRENT_STATE": "Audit original voltages and matched pre-stimulus controls in 14 mouse slices.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1870,6 +1870,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md"
         }
       ]
+    },
+    "OBJ_61": {
+      "order": 61,
+      "steps": [
+        {
+          "step": "How many silent long opportunities have complete controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Do alternative amplitude estimators agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Does balancing the first pulse change recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Is any contrast supported at comparable acquisition time?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2357,6 +2387,14 @@
     "decision": "Constrain the proposed receptor stabilization pathway by compartment and time scale",
     "gap": "No neural WWOX phosphosite evidence in checked material.",
     "next": "Test the delay comparison without recorded intervening commands.",
+    "release": "Local only"
+  },
+  "WAVE_61_RESULT": {
+    "utc": "2026-12-31T13:36:27+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md",
+    "decision": "Challenge later return amplitudes by matching time and subtracting first responses",
+    "gap": "Only one pair at 30 seconds and methods disagree.",
+    "next": "Audit original voltages and matched pre-stimulus controls in 14 mouse slices.",
     "release": "Local only"
   }
 }
