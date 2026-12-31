@@ -9,14 +9,14 @@ old=here.parent/'terminal_timing_20261230'
 def read(p):
     with p.open()as f:return list(csv.DictReader(f,delimiter='\t'))
 def harvest(folder,out,tag):
-    r2=tag=='r2'
-    assert tag in ('r2','ctx')
+    r2=tag in ('r2','ctxr2')
+    assert tag in ('r2','ctx','ctxr2')
     file=folder/'combined.tsv'
     assert hashlib.sha256(file.read_bytes()).hexdigest()==(old/'second.sha256').read_text().split()[0]
-    known={r['srr']:r['hash_counts']for r in read(old/'other_qc.tsv')} if r2 else {}
+    known={r['srr']:r['hash_counts']for r in read(old/'other_qc.tsv')} if tag=='r2' else {}
     tags={x.split()[0]for x in file.read_text().splitlines()}
     sites=read(old/'panel.tsv')
-    keyfile=old/'mapping.tsv' if r2 else here/'ctxmap.tsv'
+    keyfile=old/'mapping.tsv' if tag=='r2' else here/'ctxmap.tsv'
     groups=read(keyfile)
     assert len(groups)==len({r['gsm']for r in groups})==10
     meta=[];data=[];shared=[]
@@ -64,7 +64,7 @@ def test(meta,obs,out,tag):
                     E=r['enter'];B=r['skip']+r.get('alt_enter',0)+r.get('short_entry',0)
                     L=r['leave']
                     R=r['alt_leave']if g=='Snap25' else r['skip']+r.get('alt_leave',0)
-                    b=1 if tag!='ctx'else 11 # offset 1 for 6874, 11 for 6884
+                    b=1 if not tag.startswith('ctx')else 11 # offset 1 for 6874, 11 for 6884
                     j=int(v['gsm'][-2:])-73-b
                     label=['M3','M2','M1','F5','F4','M7','M6','F9','F8','F10'][j]
                     assert label[0]==v['sex'] and (v['label']=='WT')==(j<5)

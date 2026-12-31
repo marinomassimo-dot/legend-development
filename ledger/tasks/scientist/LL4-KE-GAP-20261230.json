@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Regional signs, technical run shifts, release marks and follow-up.",
+  "CURRENT_STATE": "Tissue transfer could remove even the narrower splice clue.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -628,6 +628,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        }
+      ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "steps": [
+        {
+          "step": "Which branch moves in cortex?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does the technical split recur?",
+          "status": "TODO"
+        },
+        {
+          "step": "What do marker denominators change?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is an opposite read-end validation worth doing?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
