@@ -1,0 +1,29 @@
+{
+  "id": "par-volume385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 21,
+  "topics": [
+    "SST",
+    "Astrocytes",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-vessel384",
+    "finding:par-spatial384"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Astrocyte timing",
+  "finding": "In awake mouse sensory data, late HbT changes outgrew early ones under two manipulations. Calcium did not show an identical pattern.",
+  "limits": "No inference on bouton ATP or Kv2.1, five and six mice.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "pmid-40675952"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082",
+  "pmid": "40675952"
+}

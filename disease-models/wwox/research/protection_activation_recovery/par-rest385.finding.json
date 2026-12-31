@@ -1,0 +1,29 @@
+{
+  "id": "par-rest385",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "readiness385.md",
+  "line": 5,
+  "topics": [
+    "UNC13A",
+    "STXBP1",
+    "NSF"
+  ],
+  "related": [
+    "finding:par-asynchrony384",
+    "finding:par-ready384"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Release without spending",
+  "finding": "In severe priming models, spontaneous release could account for only a fraction of an evoked loss between 10 and 45 s.",
+  "limits": "Excitatory recordings. A long pause and severe perturbations, no rescue evidence in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "pmid-28635948"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082",
+  "pmid": "28635948"
+}

@@ -1,0 +1,7 @@
+# Do the observations support intervening on readiness?
+
+Initial view. An earlier-than-expected loss on a longer pause could give the opposite prediction to slow replenishment. Look for actual gap coverage before fitting curves. In the N33 sample use the same somatic and voltage criteria as in 381 and display the number of comparable observations at each interval. Do not equate 4 seconds with 45 seconds. Revisit the protein-length contrast and alignment to determine which changes would survive a shared-coding-sequence interpretation. Quantify whether strong activity is predicted better by alternative RNA features, especially relative to initial electrical output.
+
+Second pass with Explore First 3.5. If useful inhibition were restored on the next stimulus, it could arise entirely through improved weak recruitment. No increase in resting readiness or total charge would be required. Try to explain an apparent recovery advantage by equalizing recruitment probability, early expenditure or regional composition before invoking a new therapeutic target. Challenge increases in priming by looking for effects on spontaneous and excitatory transmission. Separate model-based priorities from practical brain exposure. No attribution to a named Baylor agent.
+
+A background reader proposes a competing interpretation of the interval. Clustering could shift the last spike, allowing longer rest before a later trigger. Continuous current allows a test of resumption within the same stimulation. Only separately commanded probes can test a response to a new trigger.

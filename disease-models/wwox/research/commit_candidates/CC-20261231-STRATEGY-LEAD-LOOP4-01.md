@@ -17,3 +17,11 @@ Prioritize the cost of recruitment and early voltage timing at matched input. A 
 ### [Cycle 384 · Can a larger release spend the next response?](../protection_activation_recovery/spend384.md)
 
 Keep early timing and total expenditure separate. Test whether the same input buys enough prompt control after a first use. Synapsin rescue culture, adult mouse vessels, healthy motor cortex and mosaic RNA are distinct settings. No functional WWOX comparison of the pairs.
+
+### [Cycle 385 · Can a cell lose readiness without spending its vesicles?](../protection_activation_recovery/readiness385.md)
+
+Ask whether readiness is lost in the pause. The ratio of Unc13a to Stxbp1 merits follow-up, with no established selective inhibitory shortage. Transfer from excitatory models is speculative. Expression contrasts are compositional, and neither of the healthy recordings tests WWOX loss.
+
+### [Cycle 386 · Does an intermediate pause outperform a longer rest?](../protection_activation_recovery/interval386.md)
+
+The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers. Allen fits in healthy slices and transcript estimates in a different preparation do not establish terminal availability in WOREE.

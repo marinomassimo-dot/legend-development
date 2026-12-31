@@ -1,0 +1,27 @@
+{
+  "id": "par-relative385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 9,
+  "topics": [
+    "UNC13A",
+    "STXBP1"
+  ],
+  "related": [
+    "finding:par-rest385"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Coding contrast",
+  "finding": "Coding Unc13a/Stxbp1 loss/control was below one in all four contrasts, including the two-long-model sensitivity.",
+  "limits": "No direct protein measurement. Sixty-five of 100 neighbours also show the shared negative direction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082"
+}

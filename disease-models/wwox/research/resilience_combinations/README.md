@@ -2346,3 +2346,15 @@ Prioritize the cost of recruitment and early voltage timing at matched input. A 
 [Cycle 384 · Can a larger release spend the next response?](../protection_activation_recovery/spend384.md) · [Paired review](2026-12-31.23.json)
 
 Keep early timing and total expenditure separate. Test whether the same input buys enough prompt control after a first use.
+
+### Cycle 385 · 2026-12-31 13:00:12 UTC
+
+[Cycle 385 · Can a cell lose readiness without spending its vesicles?](../protection_activation_recovery/readiness385.md) · [Paired review](2026-12-31.24.json)
+
+Ask whether readiness is lost in the pause. The ratio of Unc13a to Stxbp1 merits follow-up, with no established selective inhibitory shortage.
+
+### Cycle 386 · 2026-12-31 13:13:38 UTC
+
+[Cycle 386 · Does an intermediate pause outperform a longer rest?](../protection_activation_recovery/interval386.md) · [Paired review](2026-12-31.25.json)
+
+The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers.

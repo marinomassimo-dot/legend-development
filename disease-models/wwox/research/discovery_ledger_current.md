@@ -8647,3 +8647,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Synapsin rescue culture, adult mouse vessels, healthy motor cortex and mosaic RNA are distinct settings. No functional WWOX comparison of the pairs.
 - [Cycle 384 · Can a larger release spend the next response?](protection_activation_recovery/spend384.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-479 — Would a longer rest improve inhibitory output, or allow fusion competence to decay?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 385 · RP-082.
+- **Causal statement:** If fusion competence is lost during the pause, a later command may fail despite recovered energy and few spontaneous events.
+- **Falsifying experiment / counter:** Preserved or improved late output at equal first expenditure, adequate timing and matched drive weakens the de-priming account.
+- **Transfer limit to WWOX:** Transfer from excitatory models is speculative. Expression contrasts are compositional, and neither of the healthy recordings tests WWOX loss.
+- [Cycle 385 · Can a cell lose readiness without spending its vesicles?](protection_activation_recovery/readiness385.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-480 — Is the best rest interval for inhibition reproducible?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 386 · RP-082.
+- **Causal statement:** A rest optimum should predict a held-out response beyond a fixed longer pause at matched initial expenditure.
+- **Falsifying experiment / counter:** Loss of the advantage in new trains or after conditioning on preceding release would weaken the optimum.
+- **Transfer limit to WWOX:** Allen fits in healthy slices and transcript estimates in a different preparation do not establish terminal availability in WOREE.
+- [Cycle 386 · Does an intermediate pause outperform a longer rest?](protection_activation_recovery/interval386.md) · RP-082
+- **Not medical advice.**

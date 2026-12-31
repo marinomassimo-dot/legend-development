@@ -1,0 +1,28 @@
+{
+  "id": "par-transport385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 17,
+  "topics": [
+    "PVALB",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-onset384"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Two preparations",
+  "finding": "Exploratory earlier-minus-later starter differences have opposite signs in two cortex preparations before matching initial counts.",
+  "limits": "Three eligible visual records at 600 pA. Only 300–400 pA compared here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "pmid-33186530",
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082",
+  "pmid": "33186530"
+}

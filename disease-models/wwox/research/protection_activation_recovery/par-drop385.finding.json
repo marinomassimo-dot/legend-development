@@ -1,0 +1,28 @@
+{
+  "id": "par-drop385",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "readiness385.md",
+  "line": 19,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-transport385",
+    "finding:par-rest385"
+  ],
+  "context": "WWOX · cycle 385 · public research",
+  "endpoint": "Count paradox",
+  "finding": "Earlier starters in M1 had +0.93 late events on average with 5.87 points more zero late counts.",
+  "limits": "Different-mouse pair weights. The count advantage reverses at matched initial counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.24",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "3b30f3e5bb70fc11b8e7c7ee26513473649631f5",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

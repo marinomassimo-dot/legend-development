@@ -10,6 +10,18 @@ From cycle 55 onwards, the shared time in delivery method field `updated_at` rec
 
 Three tier gains and five tier declines follow changes in scientific priority. Each ID retains its own exposure constraint. The revised explanation separates oral ALA availability from unverified common exposure with ALCAR. Neither top-tier pairing has verified joint brain availability.
 
+### Cycle 386 · 2026-12-31 13:13:38 UTC
+
+[Paired delivery review](2026-12-31.25.json) · [Evidence and decision](../../protection_activation_recovery/interval386.md)
+
+No transferability upgrade for channel or metabolic pairs. A compound with binding but no timed inhibitory output remains a probe.
+
+### Cycle 385 · 2026-12-31 13:00:12 UTC
+
+[Paired delivery review](2026-12-31.24.json) · [Evidence and decision](../../protection_activation_recovery/readiness385.md)
+
+Keep the metabolic pairs conditional and channel combinations on hold. Reject a chaperone addition based on a relative RNA shift alone.
+
 ### Cycle 384 · 2026-12-31 12:50:09 UTC
 
 [Paired delivery review](2026-12-31.23.json) · [Evidence and decision](../../protection_activation_recovery/spend384.md)

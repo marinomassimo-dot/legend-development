@@ -1,0 +1,28 @@
+{
+  "id": "par-forms386",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "interval386.md",
+  "line": 9,
+  "topics": [
+    "UNC13A",
+    "STXBP1"
+  ],
+  "related": [
+    "finding:par-relative385",
+    "finding:par-normal385"
+  ],
+  "context": "WWOX · cycle 386 · public research",
+  "endpoint": "Coding ambiguity",
+  "finding": "Long transcripts differ in 57 coding bases and have different ends. Estimated A/B fold is 0.365 in Syn hippocampus vs 1.313 in cortex.",
+  "limits": "TPM assignments only. Shared coding bases cannot identify a splice switch.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.25",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "318ad00c455a15aa7a17b2adf3ebabfe1dfc873c",
+  "portfolio": "RP-082"
+}
