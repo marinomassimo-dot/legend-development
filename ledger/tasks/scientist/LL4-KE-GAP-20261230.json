@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Clearance, tonic contrast, chloride and potassium veto.",
+  "CURRENT_STATE": "Direct models, compound identity, inhibitory arm and denominator.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -810,6 +810,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
         }
       ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "steps": [
+        {
+          "step": "Which patterns need uptake?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "When is tonic rescue protective?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "Does chloride correction help specifically late?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "What would veto a combination?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1014,6 +1044,14 @@
     "decision": "Recipient feedback remains plausible. No CB1 blockade promotion.",
     "gap": "Cell class and GABA receptor effects.",
     "next": "Clearance, tonic contrast, chloride and potassium veto.",
+    "release": "Local only"
+  },
+  "WAVE_26_RESULT": {
+    "utc": "2026-12-31T05:10:26+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md",
+    "decision": "Tonic rescue may compromise a later opportunity.",
+    "gap": "No verified KCC2 incremental benefit in WWOX.",
+    "next": "Direct models, compound identity, inhibitory arm and denominator.",
     "release": "Local only"
   }
 }
