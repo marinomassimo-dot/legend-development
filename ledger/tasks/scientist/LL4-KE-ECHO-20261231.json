@@ -31,12 +31,17 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Can omission be used as background?",
+  "CURRENT_STATE": "What does a hit above omission mean?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
       "status": "received",
       "detail": "echo1fresh proposed mouse SynPhys 114916 plus three controls, decay subtraction, background injections, and rebound. Verified metadata and reused prior N12 and N36. Recheck target identity and clamp. No formal blind claim."
+    },
+    "E6-G": {
+      "utc": "2026-12-31T11:00:16+00:00",
+      "status": "planned",
+      "detail": "Independent open mechanism and pharmacology review. Galeno 2.0 plus Explore First. Default runtime, high request. How to preserve weak evoked events and specificity?"
     }
   },
   "AUTHORISED_QUEUE": {
@@ -166,18 +171,48 @@
       "steps": [
         {
           "step": "How often are image and omission matched?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
         },
         {
           "step": "What does an off-grid control capture?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
         },
         {
           "step": "How does the first repeat after a gap compare?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
         },
         {
           "step": "How sensitive is the claimed benefit to reduced firing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Verify both archive blocks and history matching.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Count the event and both blanks.",
+          "status": "TODO"
+        },
+        {
+          "step": "Check effects in both task states.",
+          "status": "TODO"
+        },
+        {
+          "step": "Challenge an improvement in the difference alone.",
           "status": "TODO"
         },
         {
@@ -224,6 +259,14 @@
     "decision": "An empty late window does not exclude small events.",
     "gap": "Calibrated in one pilot, no native event amplitude prior.",
     "next": "Test the control logic on actual spikes.",
+    "release": "Local only"
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-31T11:00:16+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md",
+    "decision": "Preserve both absolute responses and discrimination.",
+    "gap": "Unit-level comparison outside Wwox, raw data by request.",
+    "next": "Check whether omission itself is active.",
     "release": "Local only"
   }
 }
