@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Bound allocation and opportunity for technical artifacts.",
+  "CURRENT_STATE": "Challenge inferred coupling with other releases and empirical ends.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1410,6 +1410,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
         }
       ]
+    },
+    "OBJ_46": {
+      "order": 46,
+      "steps": [
+        {
+          "step": "Could stored reads resolve J and A?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "How many short assignments erase this ratio?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "Can the same transfer erase A/B?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "Are there released mouse raw runs to arbitrate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1777,6 +1807,14 @@
     "decision": "Two normal summaries support the upstream short start, four of eight labels cannot estimate J/A.",
     "gap": "Long path capture fragile.",
     "next": "Bound allocation and opportunity for technical artifacts.",
+    "release": "Local only"
+  },
+  "WAVE_46_RESULT": {
+    "utc": "2026-12-31T13:09:43+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md",
+    "decision": "B to A reassignment of 3.12 percent of B exposure proxy erases the Syn hippocampus A/B change.",
+    "gap": "Unknown actual allocation and start/end coupling.",
+    "next": "Challenge inferred coupling with other releases and empirical ends.",
     "release": "Local only"
   }
 }
