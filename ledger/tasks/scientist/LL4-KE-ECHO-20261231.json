@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Audit 229 residue competitor identity and relative abundance.",
+  "CURRENT_STATE": "Test transcript structures with independent normal long reads.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1290,6 +1290,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
         }
       ]
+    },
+    "OBJ_42": {
+      "order": 42,
+      "steps": [
+        {
+          "step": "Which coding portions are shared?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "How does the short/long balance move?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "What exactly was active in slices?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "Which result would redirect away from secretion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1625,6 +1655,14 @@
     "decision": "Bulk B2/B1 increase is not common. Smaller A-like receptor allocation falls in four related settings.",
     "gap": "Three-tenths of coding RNA assigned to alternatives.",
     "next": "Audit 229 residue competitor identity and relative abundance.",
+    "release": "Local only"
+  },
+  "WAVE_42_RESULT": {
+    "utc": "2026-12-31T13:04:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md",
+    "decision": "J-like/A changes do not imply greater absolute competitor. Hypothesize impaired GABA regulation of incoming glutamate.",
+    "gap": "Functional endogenous J remains unmeasured.",
+    "next": "Test transcript structures with independent normal long reads.",
     "release": "Local only"
   }
 }
