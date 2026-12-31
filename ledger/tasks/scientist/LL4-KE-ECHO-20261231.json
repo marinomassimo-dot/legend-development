@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check whether raising GABA-B2 alone can change the functional response",
+  "CURRENT_STATE": "Determine which alternative paths survive assay-level constraints and annotate evidence dependencies",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2325,6 +2325,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
         }
       ]
+    },
+    "OBJ_76": {
+      "order": 76,
+      "steps": [
+        {
+          "step": "Does isolated B2 alter surface levels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "Can remaining B1 have an unexpected sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "Is the required stoichiometry measured?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "What would change the ranking of mechanisms?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2932,6 +2962,14 @@
     "decision": "Distinguish broadly lower ADORA1 coverage from a selective short-form shift",
     "gap": "Per-synapse scaling and productive transcript remain unresolved",
     "next": "Check whether raising GABA-B2 alone can change the functional response",
+    "release": "Local only"
+  },
+  "WAVE_76_RESULT": {
+    "utc": "2026-12-31T14:11:48+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md",
+    "decision": "Separate receptor turnover from a shared postsynaptic signaling limitation",
+    "gap": "No functional B2 gain established in WWOX",
+    "next": "Determine which alternative paths survive assay-level constraints and annotate evidence dependencies",
     "release": "Local only"
   }
 }
