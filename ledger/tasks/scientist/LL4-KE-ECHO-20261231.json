@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Audit original voltages and matched pre-stimulus controls in 14 mouse slices.",
+  "CURRENT_STATE": "Test the timing of the change and its dependence on the first pulse and recipient.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1900,6 +1900,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
         }
       ]
+    },
+    "OBJ_62": {
+      "order": 62,
+      "steps": [
+        {
+          "step": "Do raw commands match the time stamps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "Are the correct recipients and clamp units identifiable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "What is the usable paired support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "Can time-shifted probes support an unconditioned comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2395,6 +2425,14 @@
     "decision": "Challenge later return amplitudes by matching time and subtracting first responses",
     "gap": "Only one pair at 30 seconds and methods disagree.",
     "next": "Audit original voltages and matched pre-stimulus controls in 14 mouse slices.",
+    "release": "Local only"
+  },
+  "WAVE_62_RESULT": {
+    "utc": "2026-12-31T13:48:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md",
+    "decision": "Align 1404 pulse opportunities with original sender and recipient voltage traces",
+    "gap": "Shared mouse sweeps and no terminal or native chloride measurements.",
+    "next": "Test the timing of the change and its dependence on the first pulse and recipient.",
     "release": "Local only"
   }
 }

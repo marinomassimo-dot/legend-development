@@ -2,7 +2,7 @@
 import subprocess,sys,gzip
 from pathlib import Path
 from link41 import rc
-def test(d):
+def verify_panel(d):
     source=d/'accepted.tsv'
     tags=dict(x.split() for x in source.read_text().splitlines())
     records=[]
@@ -19,4 +19,4 @@ def test(d):
     assert len(data)==len(tags)+1 and int(data[0].split()[1])==len(records)
     for x in data[1:]:assert x.split()[1:]==['3','2','2'],x
     print(len(tags),'targets verified',len(records),'strand, mismatch, quality, first/last positions')
-if __name__=='__main__':test(Path(sys.argv[1]))
+if __name__=='__main__':verify_panel(Path(sys.argv[1]))
