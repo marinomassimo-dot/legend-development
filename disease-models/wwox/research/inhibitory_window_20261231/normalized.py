@@ -3,7 +3,7 @@ import sys,zipfile,xml.etree.ElementTree as ET,re,csv,hashlib
 from pathlib import Path
 import numpy as np
 from statistics import geometric_mean as gm
-wanted=set("CPLX1 CPLX2 SYN2 SYN1 SYT1 SYT2 GAD1 GAD2 SLC32A1 SV2A SYP PVALB KCNC1 KCNC2".split())
+wanted=set("CPLX1 CPLX2 SYN2 SYN1 SYT1 SYT2 GAD1 GAD2 SLC32A1 SV2A SYP PVALB KCNC1 KCNC2 DOC2A DOC2B SYT7".split())
 from bulk import save
 rows=[]
 for N in [12,13]:
@@ -29,7 +29,7 @@ for N in [12,13]:
     if min(len(k),len(c))<2:print('check',name,k,c);continue
     if wanted-set(found):raise ValueError(wanted-set(found))
     for g in sorted(wanted):
-        for d in ['normalized','GAD1 GAD2 SLC32A1','SYN1 SYP SV2A','PVALB KCNC1 KCNC2','CPLX2']:
+        for d in ['normalized','GAD1 GAD2 SLC32A1','SYN1 SYP SV2A','PVALB KCNC1 KCNC2','CPLX2','DOC2B']:
             if g in d.split():continue
             val=found[g]
             if d!='normalized':
@@ -40,4 +40,4 @@ for N in [12,13]:
             def ratio(ix):return gm(val[[j for j in k if j!=ix]])/gm(val[[j for j in c if j!=ix]])
             sub=[ratio(i) for i in k+c]
             rows.append([N,name,g,loc[g],d.replace(' ','+'),len(k),len(c),*[round(v,6)for v in [ratio(None),min(sub),max(sub)]]])
-save(Path(sys.argv[2])/'normalized.tsv','file model gene row reference ko ctrl fold low high',rows)
+save(Path(sys.argv[2])/(sys.argv[3] if len(sys.argv)>3 else "normalized.tsv"),'file model gene row reference ko ctrl fold low high',rows)

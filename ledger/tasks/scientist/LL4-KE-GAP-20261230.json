@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Direct deletion, cell assignment, transfer, necessity.",
+  "CURRENT_STATE": "Excitatory enrichment, mixture, dilution, specificity.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -660,6 +660,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
         }
       ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "steps": [
+        {
+          "step": "Does direct deletion show the adult pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "Which cells supply the measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "Are directions stable to normalization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "What would change the compound question?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -824,6 +854,14 @@
     "decision": "Cortical Gabrg2 transfer fails. Opposed Doc2 paralogs emerge.",
     "gap": "Tissue, sample labels and junction selection.",
     "next": "Direct deletion, cell assignment, transfer, necessity.",
+    "release": "Local only"
+  },
+  "WAVE_21_RESULT": {
+    "utc": "2026-12-31T05:04:54+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md",
+    "decision": "Lower relative Doc2b spans contrasts. Inhibitory data too sparse.",
+    "gap": "Small pools, conditioning and relative RNA.",
+    "next": "Excitatory enrichment, mixture, dilution, specificity.",
     "release": "Local only"
   }
 }
