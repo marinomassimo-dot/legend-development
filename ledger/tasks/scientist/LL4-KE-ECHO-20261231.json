@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test whether GAT3 is uniformly protective across hippocampal circuits.",
+  "CURRENT_STATE": "Test the receiving and sending signatures of the two proposed downstream branches.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -890,6 +890,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
         }
       ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "steps": [
+        {
+          "step": "Does GAT3-dependent signaling facilitate or inhibit excitation in CA1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Does a dentate comparator disagree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Does a distinct behavioral outcome constrain the sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Can one molecular comparator isolate the effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1121,6 +1151,14 @@
     "decision": "Conditional compensation requires a large glial GAT1 share, with no established flux weights.",
     "gap": "Cell location and substrate access are unresolved.",
     "next": "Test whether GAT3 is uniformly protective across hippocampal circuits.",
+    "release": "Local only"
+  },
+  "WAVE_29_RESULT": {
+    "utc": "2026-12-31T12:33:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md",
+    "decision": "Activity-linked changes in excitation may be mechanistically separate from the direct inhibitory current.",
+    "gap": "Region and receptor blockade differ.",
+    "next": "Test the receiving and sending signatures of the two proposed downstream branches.",
     "release": "Local only"
   }
 }
