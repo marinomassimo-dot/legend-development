@@ -8,7 +8,7 @@ def now():return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec
 def fetch(folder,row,idx):
     ex=row['ext_id']
     url=ROOT+'synphys-'+ex+'.nwb'
-    f=folder/('transit-'+ex+'.nwb')
+    f=Path(os.environ.get('SYNPHYS_TEMP',folder))/('transit-'+ex+'.nwb')
     dest=folder/(ex+'.json')
     if dest.exists() and (folder/(ex+'.npz')).exists():
         return
@@ -21,7 +21,7 @@ def fetch(folder,row,idx):
             size=int(head.headers['Content-Length'])
             etag=head.headers['ETag']
             info.update(size=size,etag=etag.strip('"'))
-            if size>3_000_000_000 or shutil.disk_usage(folder).free < size+2_000_000_000:
+            if size>3_000_000_000 or shutil.disk_usage(f.parent).free < size+2_000_000_000:
                 info['skip']='size'
                 break
             if idx==0:

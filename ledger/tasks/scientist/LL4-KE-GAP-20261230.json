@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "First view. A recent target discharge may contaminate estimates of post-train inhibition. Expect a similar effect in a pair of control inputs.",
+  "CURRENT_STATE": "Check clamp mode, held potential, negative control, recovery calibration.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -356,23 +356,28 @@
       "steps": [
         {
           "step": "Which comparisons survive in all remaining experiments?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
         },
         {
           "step": "Can the target history effect recur without an annotated connection?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
         },
         {
           "step": "What remains on comparable input histories?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
         },
         {
           "step": "Can precision be separated from outright failure?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
         }
       ]
     }
@@ -459,6 +464,14 @@
     "decision": "The early effect repeats. Neither the late magnitude nor the stability response repeats.",
     "gap": "A passive or history contribution is still live.",
     "next": "Additional experiments, disconnected input comparison, same support and response precision.",
+    "release": "Local only"
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-31T01:13:17+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md",
+    "decision": "Recent activity can generate a large nominal control difference, but support is limited.",
+    "gap": "Seven held experiments below eight, somatic clocks only.",
+    "next": "Check clamp mode, held potential, negative control, recovery calibration.",
     "release": "Local only"
   }
 }
