@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Kv3 recruitment, individual release, counterexample and added benefit.",
+  "CURRENT_STATE": "Retrograde control, class, assay specificity and veto.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -750,6 +750,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
         }
       ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "steps": [
+        {
+          "step": "Where does Kv3 modulation help?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "Which terminals respond adversely?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "What is the quantitative break-even?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "When would a partner help?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -938,6 +968,14 @@
     "decision": "Same tonic charge loss accompanies opposite normalized sustained peaks.",
     "gap": "Glutamatergic comparison, panel denominators differ.",
     "next": "Kv3 recruitment, individual release, counterexample and added benefit.",
+    "release": "Local only"
+  },
+  "WAVE_24_RESULT": {
+    "utc": "2026-12-31T05:09:05+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md",
+    "decision": "Require net timed gain after recruitment.",
+    "gap": "Related compound may reduce terminal or upstream drive.",
+    "next": "Retrograde control, class, assay specificity and veto.",
     "release": "Local only"
   }
 }
