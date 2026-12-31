@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "What does a hit above omission mean?",
+  "CURRENT_STATE": "What recovers after an extra silent period?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -201,18 +201,48 @@
       "steps": [
         {
           "step": "Verify both archive blocks and history matching.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
         },
         {
           "step": "Count the event and both blanks.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
         },
         {
           "step": "Check effects in both task states.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
         },
         {
           "step": "Challenge an improvement in the difference alone.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Compare next flash after omission vs repeat.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Control the pre-flash state.",
+          "status": "TODO"
+        },
+        {
+          "step": "Check the same mice on a second day.",
+          "status": "TODO"
+        },
+        {
+          "step": "Can directed unit selection reverse the aggregate?",
           "status": "TODO"
         },
         {
@@ -267,6 +297,14 @@
     "decision": "Preserve both absolute responses and discrimination.",
     "gap": "Unit-level comparison outside Wwox, raw data by request.",
     "next": "Check whether omission itself is active.",
+    "release": "Local only"
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-31T11:14:35+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md",
+    "decision": "Keep the two absolute probabilities as co-outcomes.",
+    "gap": "State confounded with time. Same archive as the omission study.",
+    "next": "Test a recovery branch after an omitted opportunity.",
     "release": "Local only"
   }
 }
