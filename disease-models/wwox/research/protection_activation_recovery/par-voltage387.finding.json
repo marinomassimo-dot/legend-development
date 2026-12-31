@@ -1,0 +1,27 @@
+{
+  "id": "par-voltage387",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "return387.md",
+  "line": 23,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-off387"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Electrical prediction",
+  "finding": "Voltage in the preceding window can add information beyond duration since the last spike.",
+  "limits": "Conditional held-out prediction under strong drive, no identification of channel function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

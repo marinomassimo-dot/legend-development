@@ -1,0 +1,30 @@
+{
+  "id": "par-buffer387",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "return387.md",
+  "line": 5,
+  "topics": [
+    "GABA",
+    "PVALB",
+    "EGTA-AM"
+  ],
+  "related": [
+    "finding:par-ca299",
+    "finding:par-asynchrony384"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Timing cost",
+  "finding": "A buffer left 4.4% of the post-train release measure but also only 31% of the train response.",
+  "limits": "Five fast-spiking to principal connections, human epilepsy tissue, single challenge and no WWOX pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "pmid-22589699",
+    "pmid-28087765"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082",
+  "pmid": "22589699"
+}

@@ -242,18 +242,51 @@
       "steps": [
         {
           "step": "Does the 57-base insertion survive cell assignment, molecular collapse and independent checks of transcript termination?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return387.md"
         },
         {
           "step": "Does clustering make late responses more likely through longer pauses at equal initial expenditure, or predict failure to resume?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return387.md"
         },
         {
           "step": "Is the apparent recovery advantage preserved for the actual followers once the first return is separated from them?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return387.md"
         },
         {
           "step": "Which intervention could preserve response timing without paying through increased background release or glutamatergic recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/return387.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.26.json"
+        }
+      ],
+      "finished": "2026-12-31T13:51:23Z"
+    },
+    "OBJ_388": {
+      "order": 388,
+      "started": "2026-12-31T13:51:26Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/return387.md",
+      "steps": [
+        {
+          "step": "Could loss of inhibitory contacts coexist with momentary overactivity of surviving cells and does the Wwox mouse anatomy distinguish the two?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do signs of GABA-sensitive complement or engulfment pathways survive alternative glial reference genes in the Wwox tissues?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which cells can plausibly supply and receive those signals and is there transfer across Wwox models?",
+          "status": "TODO"
+        },
+        {
+          "step": "Would increasing inhibition or slowing removal of inhibitory contacts predictably protect the circuit, or can the intervention disrupt useful feedback?",
           "status": "TODO"
         },
         {
@@ -336,7 +369,7 @@
     }
   ],
   "RELEASE_STATUS": "Local only",
-  "NEXT_ACTION": "Does the 57-base insertion survive cell assignment, molecular collapse and independent checks of transcript termination? ",
+  "NEXT_ACTION": "Could loss of inhibitory contacts coexist with momentary overactivity of surviving cells and does the Wwox mouse anatomy distinguish the two? ",
   "SINAPSI": {
     "id": "SINAPSI-20261231-R1-SL",
     "round": 381,
@@ -344,8 +377,8 @@
     "verification": "disease-models/wwox/research/protection_activation_recovery/difference381.tsv and response381.md, Failure of subtraction. Paired electrical proxy only."
   },
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T13:13:41Z",
-  "LAST_VERIFIED_BASE": "fb62c282fb076bb6bb363aeb10912258fdc3e515",
+  "UPDATED_UTC": "2026-12-31T13:51:26Z",
+  "LAST_VERIFIED_BASE": "88dbd704f61c2e1d47489edf5cc6c0493f65db88",
   "WAVE_381_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/response381.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/response381.md#next-four",
@@ -368,7 +401,7 @@
       "par-overlap381"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/interval386.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/return387.md#next-four",
   "WAVE_382_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/meaning382.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/meaning382.md#next-four",
@@ -487,6 +520,33 @@
       "par-panel386",
       "par-bryo386",
       "par-short386"
+    ]
+  },
+  "WAVE_387_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/return387.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/return387.md#next-four",
+    "review": "2026-12-31.26",
+    "decision": "Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition. Keep the held pair out of both active orders. The transfer barrier remains additional to the functional result.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T13:51:23Z",
+    "reviewed_pairs": [
+      "roscovitine-egta-am",
+      "aut00206-ov350",
+      "aut00206-creatine",
+      "pyruvate-nac",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-buffer387",
+      "par-two387",
+      "par-followers387",
+      "par-residual387",
+      "par-continuity387",
+      "par-off387",
+      "par-model387",
+      "par-end387",
+      "par-class387",
+      "par-voltage387"
     ]
   }
 }

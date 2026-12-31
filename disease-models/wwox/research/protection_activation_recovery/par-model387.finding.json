@@ -1,0 +1,29 @@
+{
+  "id": "par-model387",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "return387.md",
+  "line": 17,
+  "topics": [
+    "SCN1A",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-off387"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Competing explanation",
+  "finding": "A model separates voltage threshold from kinetics of block. Generalization of a sodium-channel probe is challenged by a negative preclinical comparison.",
+  "limits": "Different model and exposure conditions. No transfer or pairing established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "pmid-40993139",
+    "pmid-32134913",
+    "pmid-38707709"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082",
+  "pmid": "40993139"
+}

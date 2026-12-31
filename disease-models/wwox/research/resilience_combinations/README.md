@@ -2358,3 +2358,9 @@ Ask whether readiness is lost in the pause. The ratio of Unc13a to Stxbp1 merits
 [Cycle 386 · Does an intermediate pause outperform a longer rest?](../protection_activation_recovery/interval386.md) · [Paired review](2026-12-31.25.json)
 
 The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers.
+
+### Cycle 387 · 2026-12-31 13:51:23 UTC
+
+[Cycle 387 · A good first return can hide an uncertain train](../protection_activation_recovery/return387.md) · [Paired review](2026-12-31.26.json)
+
+Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition.

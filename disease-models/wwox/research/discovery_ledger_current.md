@@ -8669,3 +8669,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Allen fits in healthy slices and transcript estimates in a different preparation do not establish terminal availability in WOREE.
 - [Cycle 386 · Does an intermediate pause outperform a longer rest?](protection_activation_recovery/interval386.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-481 — Can a return of voltage and early responsiveness hide a failure of sustained inhibition?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 387 · RP-082.
+- **Causal statement:** A cell may start another response after switch-off yet fail during maintained drive, while the first return overstates the restoration of inhibitory followers.
+- **Falsifying experiment / counter:** Restored output in the weakest followers at matched drive together with successful inhibition on the next weak input would challenge this limitation.
+- **Transfer limit to WWOX:** Healthy soma and fitted slice responses are distinct samples. The buffer intervention tested one component in a different epilepsy setting.
+- [Cycle 387 · A good first return can hide an uncertain train](protection_activation_recovery/return387.md) · RP-082
+- **Not medical advice.**

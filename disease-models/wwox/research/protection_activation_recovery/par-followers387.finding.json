@@ -1,0 +1,27 @@
+{
+  "id": "par-followers387",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "return387.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-held386",
+    "finding:par-two387"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Followers",
+  "finding": "With joint matching, the average fitted gain at 4 s vs 125 ms was 0.189 mV on event nine and 0.024 per follower.",
+  "limits": "31 supported healthy connections. A small average gain need not rescue the weakest response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082"
+}

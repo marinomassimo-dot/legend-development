@@ -1,0 +1,27 @@
+{
+  "id": "par-class387",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "return387.md",
+  "line": 21,
+  "topics": [
+    "UNC13A",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-end387",
+    "finding:par-select385"
+  ],
+  "context": "WWOX · cycle 387 · public research",
+  "endpoint": "Assignment",
+  "finding": "The cell-annotated stream and the corrected alignments have different coverage. No attribution of the insertion signal to an inhibitory WWOX cell.",
+  "limits": "Healthy hippocampus, sparse informative tags and one source unavailable.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.26",
+  "evidence_sets": [
+    "nemo-hipp-mouse"
+  ],
+  "show_limits": true,
+  "source_blob": "09a0622bf067336fd4206ba9559f11bd77304ae7",
+  "portfolio": "RP-082"
+}

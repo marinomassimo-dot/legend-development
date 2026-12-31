@@ -649,3 +649,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 385 · Can a cell lose readiness without spending its vesicles?](readiness385.md) · Ask whether readiness is lost in the pause. The ratio of Unc13a to Stxbp1 merits follow-up, with no established selective inhibitory shortage.
 
 [Cycle 386 · Does an intermediate pause outperform a longer rest?](interval386.md) · The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers.
+
+[Cycle 387 · A good first return can hide an uncertain train](return387.md) · Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition.
