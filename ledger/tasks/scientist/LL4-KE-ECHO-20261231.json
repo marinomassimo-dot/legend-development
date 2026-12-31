@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test the timing of the change and its dependence on the first pulse and recipient.",
+  "CURRENT_STATE": "Interpolate same-gap controls on each side of the long trial.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1930,6 +1930,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
         }
       ]
+    },
+    "OBJ_63": {
+      "order": 63,
+      "steps": [
+        {
+          "step": "Is the immediate return unusual relative to earlier available times?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "Does it depend on the negative reference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "Does the result hold in Pvalb sender subsets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "How does the first-response subtraction affect direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2433,6 +2463,14 @@
     "decision": "Align 1404 pulse opportunities with original sender and recipient voltage traces",
     "gap": "Shared mouse sweeps and no terminal or native chloride measurements.",
     "next": "Test the timing of the change and its dependence on the first pulse and recipient.",
+    "release": "Local only"
+  },
+  "WAVE_63_RESULT": {
+    "utc": "2026-12-31T13:49:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md",
+    "decision": "Compare pulse-aligned recovery with the entire available earlier voltage profile",
+    "gap": "Overlapping shifts and arm order entangled with the reference delay.",
+    "next": "Interpolate same-gap controls on each side of the long trial.",
     "release": "Local only"
   }
 }

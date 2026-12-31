@@ -65,3 +65,4 @@ run isoanchors
 run iso_domain "$ISO" "$ASSETS/Q9UBS5.json"
 run quiet
 run voltage "$out"
+run timeaxis "$out"
