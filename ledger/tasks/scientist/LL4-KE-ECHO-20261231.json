@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Quantify a technical counterexample without attributing it to the published quantifier.",
+  "CURRENT_STATE": "Review pharmacological counterexamples, then test abundance-matched alternatives.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -59,9 +59,9 @@
       "detail": "echo32gal Explore First 3.5 Experimental, Galeno 2.0. Prior general history. Check feedback-timed A1 agonist target suppression vs useful work, CPT and paired study. Targeted results to verify, no independent repeat count."
     },
     "E47-G": {
-      "utc": "2026-12-31T13:11:48+00:00",
-      "status": "dispatched",
-      "detail": "One high-effort background Galeno method reader echo47gal, fork_turns none. Scope public GABA-B selectivity, suppression or return. Deadline 13:27 UTC."
+      "utc": "2026-12-31T13:12:45+00:00",
+      "status": "received",
+      "detail": "echo47gal Explore First 3.5 Experimental, Galeno 2.0. Inherited historical requests, no blind credit. Identified endogenous vs agonist mismatch in piriform cortex, CGP55845 probe and CGP36216 comparison. Verify primary."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -1475,6 +1475,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
         }
       ]
+    },
+    "OBJ_48": {
+      "order": 48,
+      "steps": [
+        {
+          "step": "Can the size be reproduced at fixed A/B?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "Does an exact compatibility estimator agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "What would be inconsistent with that model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "Does it transfer to the human result?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1858,6 +1888,14 @@
     "decision": "763 old A-exclusive positions fit B as well. Keep coding distinction conditional.",
     "gap": "P17 terminal coverage unavailable.",
     "next": "Quantify a technical counterexample without attributing it to the published quantifier.",
+    "release": "Local only"
+  },
+  "WAVE_48_RESULT": {
+    "utc": "2026-12-31T13:13:53+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md",
+    "decision": "A fixed coding ratio permits the observed Syn hippocampal apparent drop with 3.58 percent extra B extension under one idealization.",
+    "gap": "Actual usage unknown and J/A fit incomplete.",
+    "next": "Review pharmacological counterexamples, then test abundance-matched alternatives.",
     "release": "Local only"
   }
 }
