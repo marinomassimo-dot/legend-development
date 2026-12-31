@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test the normal study against its own annotations.",
+  "CURRENT_STATE": "Bound allocation and opportunity for technical artifacts.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1380,6 +1380,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
         }
       ]
+    },
+    "OBJ_45": {
+      "order": 45,
+      "steps": [
+        {
+          "step": "Which annotated paths are assigned?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "What escapes assignment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "Do neural populations differ?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "What remains interpretable after comparing both measurement layers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1739,6 +1769,14 @@
     "decision": "Upstream splice common in normal long alignments yet rare in P17 allocation.",
     "gap": "Unpaired studies and capture.",
     "next": "Test the normal study against its own annotations.",
+    "release": "Local only"
+  },
+  "WAVE_45_RESULT": {
+    "utc": "2026-12-31T13:08:33+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md",
+    "decision": "Two normal summaries support the upstream short start, four of eight labels cannot estimate J/A.",
+    "gap": "Long path capture fragile.",
+    "next": "Bound allocation and opportunity for technical artifacts.",
     "release": "Local only"
   }
 }
