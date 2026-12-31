@@ -20,3 +20,7 @@ for p in "$F"/*.tsv; do
     cmp "$p" "$B/check/${p##*/}" || exit 1
 done
 ```
+
+## Later checks
+
+Use [rehydrate.py](rehydrate.py) with B/nuc to create the cache from the four compressed sparse inputs, or to verify a pre-existing cache element by element. Run [choose.py](choose.py) on B/syn to create draw.tsv. After the other extracts, [reverse.py](reverse.py) on B/syn with an explicit future UTC acquisition cutoff selects the reciprocal eligibility set. Replay uses [the locked acquisition table](reverse_files.tsv) to keep incomplete retrieval separate even if other files later become available. New time cannot fill in the original comparison. The Doc2 analysis requires the release 92 GTF in B/bulk as well as cDNA. No credentials or private inputs enter these comparisons.

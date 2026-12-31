@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Exact words, annotation completeness, length weighting and interpretation.",
+  "CURRENT_STATE": "Decision branches, energetic cost, compound vetoes and verified replay.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1265,6 +1265,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
         }
       ]
+    },
+    "OBJ_41": {
+      "order": 41,
+      "steps": [
+        {
+          "step": "Are any 101-base words specific?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "Which coding models have both ends?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "What does effective length weighting change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "What remains of the proposed link?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1589,6 +1619,14 @@
     "decision": "A short model reverses one Doc2 comparison.",
     "gap": "Sequence attribution remains unresolved.",
     "next": "Exact words, annotation completeness, length weighting and interpretation.",
+    "release": "Local only"
+  },
+  "WAVE_41_RESULT": {
+    "utc": "2026-12-31T07:50:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md",
+    "decision": "The neuronal ratio survives despite no complete-model increase of Doc2a.",
+    "gap": "The bulk ratio does not assign a mechanism.",
+    "next": "Decision branches, energetic cost, compound vetoes and verified replay.",
     "release": "Local only"
   }
 }
