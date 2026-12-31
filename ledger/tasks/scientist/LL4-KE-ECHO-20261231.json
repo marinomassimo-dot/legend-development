@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test a marker-scaled two-source composition bound.",
+  "CURRENT_STATE": "Search jointly for fixed sources and constant end efficiency.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1140,6 +1140,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md"
         }
       ]
+    },
+    "OBJ_37": {
+      "order": 37,
+      "steps": [
+        {
+          "step": "What can a fixed two-class model produce?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "Which pairs exceed the bound?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "Does read uncertainty cover violations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "What would rescue a mixture account?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1435,6 +1465,14 @@
     "decision": "Multiple candidate contexts give comparable co-order, no unique molecular clock.",
     "gap": "Small numbers and related proxies.",
     "next": "Test a marker-scaled two-source composition bound.",
+    "release": "Local only"
+  },
+  "WAVE_37_RESULT": {
+    "utc": "2026-12-31T12:51:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md",
+    "decision": "Ranking alone overstates a two-source explanation. An inhibitory proxy survives read uncertainty.",
+    "gap": "Necessary bounds are insufficient.",
+    "next": "Search jointly for fixed sources and constant end efficiency.",
     "release": "Local only"
   }
 }
