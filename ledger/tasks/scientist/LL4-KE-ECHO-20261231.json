@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test alternative assignments and control baselines",
+  "CURRENT_STATE": "Compare human start support",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2775,6 +2775,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md"
         }
       ]
+    },
+    "OBJ_91": {
+      "order": 91,
+      "steps": [
+        {
+          "step": "Separate shared coding sequence from unique window opportunities",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Check partial transcript mass",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Test baseline exchange as sensitivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Bound dependence on read allocation",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3502,6 +3532,14 @@
     "decision": "Resolve the long and short mouse Adk coding assignments and preserve the global counterexample",
     "gap": "Whole tissue TPM with shared coding sequence",
     "next": "Test alternative assignments and control baselines",
+    "release": "Local only"
+  },
+  "WAVE_91_RESULT": {
+    "utc": "2026-12-31T14:39:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md",
+    "decision": "Expose unequal Adk start identifiability and the influence of control background",
+    "gap": "Ambiguous short reads and alternative products",
+    "next": "Compare human start support",
     "release": "Local only"
   }
 }
