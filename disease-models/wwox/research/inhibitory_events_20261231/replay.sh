@@ -82,3 +82,4 @@ run evidence_audit
 run linked "${LINK:?}"
 run portfolio
 run age "${MATURE:?}" "$ISO"
+run age_pairs_all "$MATURE" "$ISO" "$BULK"

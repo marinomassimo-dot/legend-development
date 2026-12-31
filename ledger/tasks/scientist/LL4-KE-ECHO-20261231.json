@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Use all within-line time directions without counting pairs as replicates",
+  "CURRENT_STATE": "Test a within-library comparison of receptor routes that cancels total read depth",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2470,6 +2470,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
         }
       ]
+    },
+    "OBJ_81": {
+      "order": 81,
+      "steps": [
+        {
+          "step": "What is the exact WiBR3 reference vector?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "What occurs in all within-label older comparisons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "What survives restricting the age interval?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "Does reverse order reproduce the constellation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3109,6 +3139,14 @@
     "decision": "Find a developmental counterexample to specificity of the organoid subunit signal",
     "gap": "Averaging by time bin may conceal contrary intervals",
     "next": "Use all within-line time directions without counting pairs as replicates",
+    "release": "Local only"
+  },
+  "WAVE_81_RESULT": {
+    "utc": "2026-12-31T14:24:32+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md",
+    "decision": "Find exceptions to the binned developmental contrast and expose their denominator dependence",
+    "gap": "Overlapping dates and unrelated protocols",
+    "next": "Test a within-library comparison of receptor routes that cancels total read depth",
     "release": "Local only"
   }
 }
