@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Cortical second ends and shared recipient controls still being acquired. Synthetic 7,121,300 reads scored at every offset. Portable check tested on three completed read blocks. No new biological units.",
+  "CURRENT_STATE": "Shared input coverage, signed change, baseline and same-type controls.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -881,23 +881,28 @@
       "steps": [
         {
           "step": "Does cortical RNA preserve the forecast on R2?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
         },
         {
           "step": "Does run order still reverse the pump?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
         },
         {
           "step": "Do marker directions persist?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
         },
         {
           "step": "Which biological claim survives?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
         }
       ]
     }
@@ -1120,6 +1125,14 @@
     "decision": "Direct evidence supports recruitment as a first check. Conditional output unknown.",
     "gap": "No verified complete arrival to function record.",
     "next": "Technical validation, component shares, timing signature and flag removal.",
+    "release": "Local only"
+  },
+  "WAVE_28_RESULT": {
+    "utc": "2026-12-31T07:14:52+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md",
+    "decision": "Nptn entry persists, the cortical Gabrg2 and pump forecasts fail.",
+    "gap": "Paired reads and a mixed allele label.",
+    "next": "Shared input coverage, signed change, baseline and same-type controls.",
     "release": "Local only"
   }
 }
