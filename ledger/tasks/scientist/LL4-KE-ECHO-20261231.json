@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check whether selection excluded available relay observations",
+  "CURRENT_STATE": "Link late commands and their actual downstream responses",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2115,6 +2115,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
         }
       ]
+    },
+    "OBJ_69": {
+      "order": 69,
+      "steps": [
+        {
+          "step": "How many downstream contacts exist before selecting probes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "Does the first route have an excitatory alternative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "Can the recovered driver precede a timed command of the middle cell?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "What is the shortest available lag?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2666,6 +2696,14 @@
     "decision": "Follow the recovered inhibitory response one synapse further before assigning its circuit sign",
     "gap": "No observed matching downstream excitatory contact",
     "next": "Check whether selection excluded available relay observations",
+    "release": "Local only"
+  },
+  "WAVE_69_RESULT": {
+    "utc": "2026-12-31T14:03:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md",
+    "decision": "Locate convergent direct inhibition in ten of twelve candidate disinhibition paths",
+    "gap": "No relay probe within the first hundred milliseconds",
+    "next": "Link late commands and their actual downstream responses",
     "release": "Local only"
   }
 }
