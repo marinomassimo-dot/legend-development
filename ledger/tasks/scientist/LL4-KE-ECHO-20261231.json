@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "What recovers after an extra silent period?",
+  "CURRENT_STATE": "How much evidence transfers to a weak physical input?",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -231,18 +231,48 @@
       "steps": [
         {
           "step": "Compare next flash after omission vs repeat.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
         },
         {
           "step": "Control the pre-flash state.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
         },
         {
           "step": "Check the same mice on a second day.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
         },
         {
           "step": "Can directed unit selection reverse the aggregate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Verify original archive and index conventions.",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Count region-specific support.",
+          "status": "TODO"
+        },
+        {
+          "step": "Contrast low and strong against zero.",
+          "status": "TODO"
+        },
+        {
+          "step": "Challenge with side, movement and sparse labeling.",
           "status": "TODO"
         },
         {
@@ -305,6 +335,14 @@
     "decision": "Keep the two absolute probabilities as co-outcomes.",
     "gap": "State confounded with time. Same archive as the omission study.",
     "next": "Test a recovery branch after an omitted opportunity.",
+    "release": "Local only"
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-31T11:16:16+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md",
+    "decision": "Raw gain persists in previously quiet cells, despite a near-zero simple difference after background subtraction.",
+    "gap": "Absence of double omission prevents direct assignment to evoked gain.",
+    "next": "Check genuinely weak inputs in a different study.",
     "release": "Local only"
   }
 }
