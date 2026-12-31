@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Ask whether strengthened inhibition can disinhibit a third cell in the same record",
+  "CURRENT_STATE": "Check whether selection excluded available relay observations",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2085,6 +2085,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md"
         }
       ]
+    },
+    "OBJ_68": {
+      "order": 68,
+      "steps": [
+        {
+          "step": "Is the recipient independently inhibitory?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Which tested outputs are excitatory targets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Did the recipient receive a second command in the same sweep?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Can the sign of disinhibition be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2628,6 +2658,14 @@
     "decision": "Attribute start-window sensitivity to two sites and partial coding annotations",
     "gap": "Four control starts can include the canonical initiation codon",
     "next": "Ask whether strengthened inhibition can disinhibit a third cell in the same record",
+    "release": "Local only"
+  },
+  "WAVE_68_RESULT": {
+    "utc": "2026-12-31T14:02:53+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md",
+    "decision": "Follow the recovered inhibitory response one synapse further before assigning its circuit sign",
+    "gap": "No observed matching downstream excitatory contact",
+    "next": "Check whether selection excluded available relay observations",
     "release": "Local only"
   }
 }
