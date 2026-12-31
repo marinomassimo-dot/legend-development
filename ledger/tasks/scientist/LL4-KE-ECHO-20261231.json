@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Link late commands and their actual downstream responses",
+  "CURRENT_STATE": "Retrieve unfit voltages on both relay paths",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2145,6 +2145,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
         }
       ]
+    },
+    "OBJ_70": {
+      "order": 70,
+      "steps": [
+        {
+          "step": "Are third and middle aligned to the same drivers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Is the late command a first or returning stimulus?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Are there spike failures under matched drive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Does the next downstream response survive QC?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2704,6 +2734,14 @@
     "decision": "Locate convergent direct inhibition in ten of twelve candidate disinhibition paths",
     "gap": "No relay probe within the first hundred milliseconds",
     "next": "Link late commands and their actual downstream responses",
+    "release": "Local only"
+  },
+  "WAVE_70_RESULT": {
+    "utc": "2026-12-31T14:04:52+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md",
+    "decision": "Distinguish first versus ninth driven relay spikes before interpreting the late output",
+    "gap": "Second pathway lacks current clamp fits despite recorded responses",
+    "next": "Retrieve unfit voltages on both relay paths",
     "release": "Local only"
   }
 }
