@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Second read end, extremes, sequence flags and downstream branches.",
+  "CURRENT_STATE": "Isoform biology, calcium, maturation, timing.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -445,6 +445,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
         }
       ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Is R2 matched exactly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "Does Atp2b2 change outside extremes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "Do both opposed splice directions persist?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "What do sequence flags and branch choices change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -553,6 +583,14 @@
     "decision": "Known equal-area delay called low amount in 9/18.",
     "gap": "Shape, background and receiver gain confounded.",
     "next": "Second read end, extremes, sequence flags and downstream branches.",
+    "release": "Local only"
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-31T02:38:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md",
+    "decision": "Paired-end check fails joint Gabrg2 and Snap25 stability.",
+    "gap": "Separate allele, same RNA libraries.",
+    "next": "Isoform biology, calcium, maturation, timing.",
     "release": "Local only"
   }
 }
