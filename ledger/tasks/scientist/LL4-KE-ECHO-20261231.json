@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Inspect Wwox annotated paths and partner folds.",
+  "CURRENT_STATE": "Audit 229 residue competitor identity and relative abundance.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1260,6 +1260,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
         }
       ]
+    },
+    "OBJ_41": {
+      "order": 41,
+      "steps": [
+        {
+          "step": "Which paths are assigned?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "What tracks total B1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "Does B2 track either form?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "Does A1 and channel convergence transport?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1587,6 +1617,14 @@
     "decision": "GABA-B1a discriminates glutamate regulation better than loss of GABA autoregulation in these models.",
     "gap": "Blocker background and connection.",
     "next": "Inspect Wwox annotated paths and partner folds.",
+    "release": "Local only"
+  },
+  "WAVE_41_RESULT": {
+    "utc": "2026-12-31T13:03:05+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md",
+    "decision": "Bulk B2/B1 increase is not common. Smaller A-like receptor allocation falls in four related settings.",
+    "gap": "Three-tenths of coding RNA assigned to alternatives.",
+    "next": "Audit 229 residue competitor identity and relative abundance.",
     "release": "Local only"
   }
 }
