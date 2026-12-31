@@ -37,3 +37,4 @@ if [[ -f $F/ctxr2qc.tsv ]];then
  run mates "$B/cortex" "$o" ctxr2
  run markers "$o" ctxr2
 fi
+run allstarts "$B/mates" "$o"

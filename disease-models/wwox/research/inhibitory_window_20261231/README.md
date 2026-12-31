@@ -1,0 +1,58 @@
+# How much GABA arrives in time?
+
+Kepler · LL4-KE-GAP-20261230 · 30 Dec 2026 22:55:38 to 31 Dec 2026 07:55:38 UTC. Public preclinical research. [Opening question](plan.md) · [reproduction and data boundaries](reproduction.md).
+
+**Decision.** First localize failed recruitment and transmission in Wwox loss. Do not select a compound simply because it increases inhibition. The public [disease comparisons](n27.md) lack the same-terminal measurement that separates a missing event from a late one. The two defects can coexist. An [external hippocampal comparison](n3.md) shows that the direction can depend on the input class.
+
+## What changes the choice?
+
+|Observed state required in Wwox loss|Rival to exclude|Research consequence|
+|---|---|---|
+|Fewer recruited spikes per intended input|Weak or mistimed excitation of the interneuron, including a [possible upstream contribution](n23.md)|Keep [AUT00206](n24.md) as a conditional recruitment comparator. Verify propagation and timely gain per command before crediting recovery.|
+|Equal arrivals, lower integrated ligand, preserved timing|Fewer contacts, fusion failure, clearance or sensor gain|Resolve fusion events and GABA per fusion before choosing a supply, recycling or filling mechanism.|
+|Early loss and later gain, comparable total|Slow clearance, target filtering, direct activation of other inputs|Test displacement at matched arrivals. A longer inhibitory action could already be consuming the next useful response. A protective late brake remains possible.|
+|Prompt ligand restored, inhibition still ineffective|Receptor state, target voltage, potassium or chloride history|Only a residual native gradient problem raises [OV350](n26.md). Require benefit over each single agent and a preserved useful response.|
+|Late signal tracks target history before stimulation|Residual network activity or [feedback from the recipient](n25.md)|Keep the terminal mechanism open. Test against the same target's prehistory and an independent driver.|
+
+The useful outcome is suppression of unwanted activity **and** preserved response to a requested input, at comparable work. Keep intervals without requested input separate. Trial, command, somatic spike, terminal arrival, fusion and useful output have distinct denominators. An energetic cost per released molecule cannot establish the cost per prevented spike. The records do not jointly measure those quantities. No ranking change, combination efficacy, pediatric suitability or funding case follows.
+
+## Quantitative anchors
+
+* In a different mouse preparation, same-sweep comparisons after a 50 Hz train show an early response across three blocks. Positive hyperpolarization contrasts in 23/23, 19/20 and 23/27 experiments become 18/23, 11/20 and 16/27 at 60–110 ms after pulse eight. Reference choice changes the picture. See [first](n9.md), [second](n10.md), [third](n11.md), [holding comparison](n12.md) and [recipients](n17.md). The blocks share a collection. The unit is an experiment label, not a counted animal.
+* A [known equal-area signal](n13.md) partially shifted to 60 ms was read as loss in 9/18 control backgrounds. This tests an estimator. It does not estimate disease prevalence or imply the observed waveform is GABA.
+* The [Doc2 ratio](n21.md) is not sufficient to nominate an inhibitory terminal mechanism. [Selection checks](n22.md) and [contrary physiology](n23.md) retain a possible contribution from the cell delivering excitation. [Cplx1](n5.md) remains a timing clue without terminal confirmation. [Syn2](n6.md) depends strongly on annotation. [P47T](n14.md) is a separate allele and age. Its tissue data cannot be substituted for null-cell function.
+
+
+## Cycle record
+
+Each row links to the four checks, including negative results. Date of closure in UTC. All findings local. No public release.
+
+|Cycle|Close|Four observations|Decision|Gap|Status|
+|---|---|---|---|---|---|
+| [1](n1.md) | 30 23:02 | Spontaneous current small • paired drive can suppress a probe • residence can change • commands matter | Keep late action distinct from late release. | No directly timed Wwox pair assay. | Local |
+| [2](n2.md) | 30 23:07 | 128 directions • voltage drift • gap measurable • probe depends on reference | Retain the original and the local reference. | One selected pilot, no transmitter measurement. | Local |
+| [3](n3.md) | 30 23:09 | Delayed competition • fast and regular differ • tonic deficit responsive • legend conflict | A mixed disturbance can be hidden by averaging. | No proof of shared lesion or conservation. | Local |
+| [4](n4.md) | 30 23:12 | 145 and 147 nuclei • Syn2 ratio 0.895 • state sensitivity • overlap collapses | Type-specific physiology remains unidentified. Test the complexin lead. | One pool per group, anchors collapse. | Local |
+| [5](n5.md) | 30 23:16 | Cplx1 0.578 • bulk differs • normalization matters • delayed events elsewhere | Keep complexin-dependent timing separate from evidence of protein loss. | Syn2 mismatch exceeds common normalization. | Local |
+| [6](n6.md) | 30 23:19 | Annotation split • 0.533 to 0.934 • no unique words • other contrasts reconcile | Annotation explains the Syn2 discrepancy relative to Cplx2. | No mutant endpoint or protein measurement. | Local |
+| [7](n7.md) | 30 23:21 | Eight labels • predicted extension fails • proximal end dominates • tolerance matters | Do not infer a retained intron from the assigned terminal fragment. | The observed proximal endpoint could be technical. | Local |
+| [8](n8.md) | 30 23:24 | Priming context • coding boundary overlap • other polyA sites • annotation insufficient | The molecular shortcut fails. Return to the time window. | A brain-wide polyA cluster cannot exclude a developmental end. | Local |
+| [9](n9.md) | 30 23:58 | 32 experiments • early separation • late depends on baseline • probe depends on clock | The late amplitude is more sensitive to stability filters than the first response. | Not a measurement of transmitter, no matched 4 s comparison. | Local |
+| [10](n10.md) | 31 00:38 | Second group • early repeats • tail shrinks • stability changes | The early effect repeats. Neither the late magnitude nor the stability response repeats. | A passive or history contribution is still live. | Local |
+| [11](n11.md) | 31 01:13 | Third group • control shift • selection changes median • somatic timing stable | Recent activity can generate a large nominal control difference, but support is limited. | Seven held experiments below eight, somatic clocks only. | Local |
+| [12](n12.md) | 31 02:37 | Two potentials • early reproducible • late unstable • driver changes | Holding difference early 18/20 then 25/29. Late screen missed. | Presynaptic command changes too. | Local |
+| [13](n13.md) | 31 02:37 | 5/18 timed • 9/18 with more windows • integral fails • gain ambiguity | Known equal-area delay called low amount in 9/18. | Shape, background and receiver gain confounded. | Local |
+| [14](n14.md) | 31 02:38 | 20 runs • pump split attenuates • Gabrg2 sign unstable • mixed tags | Paired-end check fails joint Gabrg2 and Snap25 stability. | Separate allele, same RNA libraries. | Local |
+| [15](n15.md) | 31 02:39 | Snap25 branches • development matters • facilitation rises • counterexample | Opposing excitatory facilitation evidence. Keep only a state clue. | No neuron-specific loss attribution. | Local |
+| [16](n16.md) | 31 03:20 | Soma success • dependence on last success • connectivity declines elsewhere • three denominators | Somatic spikes alone do not control for lost transmission. | Propagation, number and amount remain distinct. | Local |
+| [17](n17.md) | 31 04:20 | 15 experiments • early concordance • late divergence • controls also discordant | Matched recipients can disagree after the same train. | Recipient response vs terminal allocation. | Local |
+| [18](n18.md) | 31 04:22 | PV decay shorter • split unreliable • prestimulus gap • limited overlap | Earlier baseline contrast challenges target specificity. | Only nine paired fits and three of eight repeat signs. | Local |
+| [19](n19.md) | 31 05:02 | 41 records • first 25/33 • late 22/33 • stable 15/31 | PV target control reduces late signal after baseline filtering. | Fewer qualifying sweeps and unknown terminal arrival. | Local |
+| [20](n20.md) | 31 05:03 | Cortical transfer fails • pump reverses • reference matters • Doc2 split | Cortical Gabrg2 transfer fails. Opposed Doc2 paralogs emerge. | Tissue, sample labels and junction selection. | Local |
+| [21](n21.md) | 31 05:04 | Five contrasts • Doc2b lower • author counts agree on ratio • sparse inhibitory tags | Lower relative Doc2b spans contrasts. Inhibitory data too sparse. | Small pools, conditioning and relative RNA. | Local |
+| [22](n22.md) | 31 05:05 | Excitatory enrichment • 0.751 to 0.883 • marker dependence • 521/1147 as low | Doc2 balance attenuates and can reverse under marker gates. | One pool per group, direction common among other genes. | Local |
+| [23](n23.md) | 31 05:07 | Optical glutamate • similar late charge loss • opposite sustained peaks • inhibitory exception | Same tonic charge loss accompanies opposite normalized sustained peaks. | Glutamatergic comparison, panel denominators differ. | Local |
+| [24](n24.md) | 31 05:09 | Recruitment clue • terminal risk • 25% offset by 20% • no pair evidence | Require net timed gain after recruitment. | Related compound may reduce terminal or upstream drive. | Local |
+| [25](n25.md) | 31 05:09 | Target activity • terminal calcium • probe cross-action • feedback rival | Recipient feedback remains plausible. No CB1 blockade promotion. | Cell class and GABA receptor effects. | Local |
+| [26](n26.md) | 31 05:10 | Dentate benefit • theta cost • thalamic risk • chloride gate | Tonic rescue may compromise a later opportunity. | No verified KCC2 incremental benefit in WWOX. | Local |
+| [27](n27.md) | 31 05:11 | Deletion sufficiency • compound unnamed • release unresolved • need useful response | Direct evidence supports recruitment as a first check. Conditional output unknown. | No verified complete arrival to function record. | Local |
