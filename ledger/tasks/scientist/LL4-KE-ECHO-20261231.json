@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Challenge the two RNA components separately in mouse Wwox material",
+  "CURRENT_STATE": "Calibrate Adora1 relative to other genes at comparable nuclear capture",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2530,6 +2530,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md"
         }
       ]
+    },
+    "OBJ_83": {
+      "order": 83,
+      "steps": [
+        {
+          "step": "Is the fold stable in each region?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "Is the same component responsible?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "How do detection and positive intensity contribute?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "Does selection explain the neuronal pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3185,6 +3215,14 @@
     "decision": "Decompose receptor balance before evaluating a developmental exception",
     "gap": "A comparable change can occur in unperturbed trajectories",
     "next": "Challenge the two RNA components separately in mouse Wwox material",
+    "release": "Local only"
+  },
+  "WAVE_83_RESULT": {
+    "utc": "2026-12-31T14:26:19+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md",
+    "decision": "Show the different components of receptor balance across Wwox models",
+    "gap": "Tissue and nuclear capture differ and P47T counters a uniform effect",
+    "next": "Calibrate Adora1 relative to other genes at comparable nuclear capture",
     "release": "Local only"
   }
 }
