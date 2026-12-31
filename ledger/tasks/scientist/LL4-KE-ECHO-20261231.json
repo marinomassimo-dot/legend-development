@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Use a partial receptor loss to test the transfer to endogenous braking",
+  "CURRENT_STATE": "Test independent receptor routes",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2421,23 +2421,28 @@
       "steps": [
         {
           "step": "How many are common?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
         },
         {
           "step": "Are unmatched ends technically unable to cover both?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
         },
         {
           "step": "What happens under unique start counts?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
         },
         {
           "step": "Is the same sensitivity present for other local controls?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
         }
       ]
     },
@@ -2618,6 +2623,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        }
+      ]
+    },
+    "OBJ_86": {
+      "order": 86,
+      "steps": [
+        {
+          "step": "Does reducing receptor sites shift sensitivity?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Is maximal suppression impaired?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is endogenous response lost?",
+          "status": "TODO"
+        },
+        {
+          "step": "What would overturn the receptor limitation?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
@@ -3299,6 +3329,14 @@
     "decision": "Compare receptor shifts with genes matched for span and normal regional profile",
     "gap": "Expression rarity does not quantify receptor reserve",
     "next": "Use a partial receptor loss to test the transfer to endogenous braking",
+    "release": "Local only"
+  },
+  "WAVE_79_RESULT": {
+    "utc": "2026-12-31T14:32:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md",
+    "decision": "Resolve adjacent marker disagreement using actual fragment support",
+    "gap": "Six libraries and limited position diversity",
+    "next": "Test independent receptor routes",
     "release": "Local only"
   }
 }

@@ -87,3 +87,4 @@ run age_split "$MATURE" "$ISO" "$BULK"
 run transfer_split
 run age_capture "$NUC"
 run age_span "$NUC" "$BULK" "$HIP"
+run local_overlap "${GROUPCACHE:?}"
