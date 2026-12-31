@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Isoform biology, calcium, maturation, timing.",
+  "CURRENT_STATE": "Arrival, demyelination, success and relays.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -475,6 +475,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
         }
       ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "What does the exon choice encode?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Is inhibitory output affected directly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Can the sign reverse with developmental compensation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Which result would change drug selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -591,6 +621,14 @@
     "decision": "Paired-end check fails joint Gabrg2 and Snap25 stability.",
     "gap": "Separate allele, same RNA libraries.",
     "next": "Isoform biology, calcium, maturation, timing.",
+    "release": "Local only"
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-31T02:39:56+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md",
+    "decision": "Opposing excitatory facilitation evidence. Keep only a state clue.",
+    "gap": "No neuron-specific loss attribution.",
+    "next": "Arrival, demyelination, success and relays.",
     "release": "Local only"
   }
 }
