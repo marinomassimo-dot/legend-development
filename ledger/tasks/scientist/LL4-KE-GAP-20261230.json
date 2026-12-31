@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "An incoming excitatory deficit could mimic primary inhibitory failure. Check both measured directions in the same pair.",
+  "CURRENT_STATE": "Driver overlap, interval balance, voltage reference and supported claims.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1181,23 +1181,28 @@
       "steps": [
         {
           "step": "Which pairs have simultaneous support?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
         },
         {
           "step": "Are both early polarities recovered?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
         },
         {
           "step": "Does the local response recover after the train?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
         },
         {
           "step": "What changes with voltage and selection?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
         }
       ]
     }
@@ -1500,6 +1505,14 @@
     "decision": "A nominal control can drive the recorded interneuron.",
     "gap": "No usable proximal conditioning contrast.",
     "next": "Retrieve reciprocal inputs, compare initial signs, probe and selection.",
+    "release": "Local only"
+  },
+  "WAVE_38_RESULT": {
+    "utc": "2026-12-31T07:47:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md",
+    "decision": "The input and output can both show reduced increments at 250 ms.",
+    "gap": "Different baselines and some unacquired records.",
+    "next": "Driver overlap, interval balance, voltage reference and supported claims.",
     "release": "Local only"
   }
 }
