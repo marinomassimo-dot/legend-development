@@ -60,6 +60,19 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.endpoint_audit([10, 20], bad, [1], label=20)
 
+    def test_paired_support_requires_both_arms_within_the_same_key(self):
+        keys = [("a", 1), ("a", 2)]
+        rows = list(zip(keys * 2, [0, 1, 0, 1]))
+        self.assertEqual(checks.paired_support(rows, arms=(0, 1)),
+                         dict(by_key={keys[0]: (2, 0), keys[1]: (0, 2)}, mixed=[]))
+        mixed = list(zip(keys * 2, [0, 1, 1, 0]))
+        self.assertEqual(checks.paired_support(mixed, arms=(0, 1))["mixed"], keys)
+        for invalid in ([], [(None, 0)], [(keys[0], 2)]):
+            with self.assertRaises(ValueError):
+                checks.paired_support(invalid, arms=(0, 1))
+        with self.assertRaises(ValueError):
+            checks.paired_support(rows, arms=(0, 0))
+
     def test_selection_before_adjustment(self):
         values = dict(before=1.094, restricted=1.003, after=1.)
         d = checks.selection(range(40), range(33), reversed(range(33)), **values)

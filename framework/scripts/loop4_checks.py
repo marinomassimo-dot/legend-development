@@ -67,6 +67,23 @@ def endpoint_audit(times, trajectories, endpoint, *, label):
                 repeated_rows=[indices for indices in groups.values() if len(indices) > 1])
 
 
+def paired_support(rows, *, arms):
+    """Count observations per (key, arm) before matching. Mixed keys only permit pairing."""
+    left, right = arms
+    if left == right or None in (left, right):
+        raise ValueError("expected two distinct arms")
+    counts = {}
+    for key, arm in rows:
+        if key is None or arm not in (left, right):
+            raise ValueError("missing key or unexpected arm")
+        counts.setdefault(key, Counter())[arm] += 1
+    if not counts:
+        raise ValueError("empty inventory")
+    by_key = {key: (n[left], n[right]) for key, n in counts.items()}
+    mixed = [key for key, (a, b) in by_key.items() if a and b]
+    return dict(by_key=by_key, mixed=mixed)
+
+
 def selection(original, kept, adjusted, *, before, restricted, after, neutral=None,
               group_only=None):
     """Optional group_only is the contrast on all profiles of the retained groups."""
