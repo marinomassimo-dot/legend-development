@@ -12,10 +12,15 @@ alternate="""if(last[k]+wait>time+1e-8){
    if(!r)return;
    k=ready[mix(random^0x2ceb3d4435bfb9c5ULL)%r];
   }"""
-def compute(cases=None,draws=altseeds,squared=False,independent=False):
+def compute(cases=None,draws=altseeds,squared=False,independent=False,preserve=False):
     tmp=p.work/'uniform';tmp.mkdir(exist_ok=True)
     src=(root/'history.cpp').read_text();assert src.count(orig)==1
     text=src.replace(orig,alternate).replace(',first=k;', ';')
+    if preserve:
+        marker='(on&&a==1?.7:.6)'
+        clock=(root/'paired.cpp').read_text()
+        assert clock.count(marker)==1 and text.count('#include "paired.cpp"')==1
+        text=text.replace('#include "paired.cpp"',clock.replace(marker,'(on?1.:(a==1?.8:.6))'))
     if independent:
         assert text.count('bool block')==1 and text.count('(block?l:0)')==1
         text=text.replace('bool block','int block').replace('(block?l:0)','block')
