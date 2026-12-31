@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Check clamp mode, held potential, negative control, recovery calibration.",
+  "CURRENT_STATE": "First view. Direct current could be less sensitive to prior target activation. Clamp choice also changes recruitment and sensitivity near reversal.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -378,6 +378,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Which paired voltage-clamp recordings cover a train?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "What does changing the holding potential resolve?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which error can be measured by the same-target negative controls?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can known timing signals be recovered?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
