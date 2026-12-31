@@ -77,3 +77,4 @@ run relayvolt "$out"
 run relaytime "$out"
 run train "$out"
 run decay "$out"
+run adenosine

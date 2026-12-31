@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Reassess the independent adenosine route with within-gene coverage controls",
+  "CURRENT_STATE": "Check whether raising GABA-B2 alone can change the functional response",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2295,6 +2295,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
         }
       ]
+    },
+    "OBJ_75": {
+      "order": 75,
+      "steps": [
+        {
+          "step": "Does short-specific sequence agree with the shared transcript?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Where is the largest decline?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Do intronic and quality controls explain it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Which synaptic denominator is informative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2894,6 +2924,14 @@
     "decision": "Test the measured baseline trend against the slope needed to mimic recovery",
     "gap": "Voltage cannot distinguish conductance from driving force",
     "next": "Reassess the independent adenosine route with within-gene coverage controls",
+    "release": "Local only"
+  },
+  "WAVE_75_RESULT": {
+    "utc": "2026-12-31T14:10:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md",
+    "decision": "Distinguish broadly lower ADORA1 coverage from a selective short-form shift",
+    "gap": "Per-synapse scaling and productive transcript remain unresolved",
+    "next": "Check whether raising GABA-B2 alone can change the functional response",
     "release": "Local only"
   }
 }
