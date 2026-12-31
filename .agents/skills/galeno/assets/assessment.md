@@ -23,6 +23,22 @@ Use the fields that answer the assignment. In a blind pass defer prior judgments
 **Increment** — pair vs each single, triple vs best pair and omissions, ordering, overlap, preserved work, glutamate and functional endpoint when relevant.
 **Source family** — identifier, URL, year, model, sample size and unit, exact panel/table/section, reading depth, duplicate sources and any recalculation.
 
+## Five functional dimensions shared by both orders
+
+**ID or blind label / edition or inherited source / control, singles, best pair and omissions for triples** —
+
+| Dimension | Direction and absolute outcome | Direct, indirect, conflicting, missing or unreviewed evidence | Model, comparator, time and locator |
+|---|---|---|---|
+| Protection | | | |
+| Activation | | | |
+| Endurance | | | |
+| Recovery | | | |
+| Stability | | | |
+
+**Timing precision** — useful window, latency, variability and late responses. State what remains unmeasured.
+**Trade-off and incremental value** — work performed, no-command comparison, joint observations, simpler option and reversal test.
+**Impact after disclosure** — mechanism decision and additional delivery constraints, including reasons for no change. Keep holds and avoid double counting.
+
 ## Pediatric feasibility
 
 For dose questions, use mandate §3. Give each age band and regimen its own row. Identify the highest documented dose among comparable studies and report applicable safety limits separately.

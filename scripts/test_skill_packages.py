@@ -226,6 +226,27 @@ class SkillPackageTests(unittest.TestCase):
             self.assertIn(f"| {code} ", form)
             self.assertIn(f"**{code} ", mandate)
 
+    def test_galeno_functional_review_reaches_both_orders_and_fresh_readers(self) -> None:
+        package = ROOT / ".agents/skills/galeno"
+        guide = "disease-models/wwox/research/resilience_combinations/functional_review.md"
+        method = (ROOT / guide).read_text(encoding="utf-8")
+        loop = (ROOT / "LEGEND_LOOP_4.md").read_text(encoding="utf-8")
+        self.assertIn(guide, loop.split("## One complete cycle")[1].split("## Harness Feedback Loop")[0])
+        self.assertIn(guide, (package / "references/project.md").read_text(encoding="utf-8"))
+        mandate = (package / "references/mandato.md").read_text(encoding="utf-8").split("## 5. ")[1]
+        form = (package / "assets/assessment.md").read_text(encoding="utf-8")
+        for label, term in (("Protection", "Protezione"), ("Activation", "Attivazione"),
+                            ("Endurance", "Tenuta"), ("Recovery", "Recupero"), ("Stability", "Stabilità")):
+            self.assertIn(f"**{term}**", mandate)
+            for document in (method, form):
+                self.assertEqual(document.count(f"| {label} |"), 1)
+        for ref in ("SKILL.md", "references/hybrid.md"):
+            entry = (package / ref).read_text(encoding="utf-8")
+            self.assertIn("five functional dimensions", entry)
+            self.assertIn("timing precision", entry)
+        for phrase in ("Timing precision", "best supported pair", "held entries", "both orders"):
+            self.assertIn(phrase, method)
+
     def test_non_content_skill_assets_are_complete(self) -> None:
         observed = {
             path.relative_to(root).as_posix()

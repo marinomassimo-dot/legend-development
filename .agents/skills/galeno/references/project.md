@@ -11,6 +11,8 @@ Use paths relative to the verified LEGEND checkout. Start with `AGENTS.md`, the 
 
 ## Ranking audit
 
+Apply the [shared functional review](../../../../disease-models/wwox/research/resilience_combinations/functional_review.md) at the permitted stage. For each ID verify five dimensions, timing precision, comparators, trade-offs and distinct consequences for both orders. Keep holds and inherited assessments visible. If isolated from the repository, apply mandate §5 and report the scope limit.
+
 Use `disease-models/wwox/research/resilience_combinations/README.md` and `disease-models/wwox/research/resilience_combinations/delivery/README.md`. Inspect the dated science JSON files and their delivery counterparts. Sort by date and numeric suffix, with an unsuffixed date first. Report newer unmatched or invalid files explicitly and identify the newest coherent pair. Do not silently downgrade the edition.
 
 Check method.version, method.source and method.updated_at, unique IDs, ordered components, base rank, ties, null holds and H status, prior edition and carry-forward history. Verify both views with `framework/graph_curator/combinations.py` and, for authorized editions, `framework/graph_curator/test_combinations.py`. Report local HEAD and relevant working changes, independently verified remote revision and revision actually served by Atlas separately. A tracking ref alone cannot confirm the live remote. Discrepancy grants no sync or release authority.
