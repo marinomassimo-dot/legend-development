@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Look at putative inhibitory subtypes and the joint GIRK signal.",
+  "CURRENT_STATE": "Test identical-delay work overlap from simultaneous commands.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -64,9 +64,9 @@
       "detail": "echo47gal Explore First 3.5 Experimental, Galeno 2.0. Inherited historical requests, no blind credit. Identified endogenous vs agonist mismatch in piriform cortex, CGP55845 probe and CGP36216 comparison. Verify primary."
     },
     "E52-G": {
-      "utc": "2026-12-31T13:17:44+00:00",
-      "status": "dispatched",
-      "detail": "One high-effort host background reader echo52gal, fork_turns none. Explore First and Galeno methods, distinct GIRK pharmacology and functional counterevidence. Deadline 13:33 UTC."
+      "utc": "2026-12-31T13:19:43+00:00",
+      "status": "received",
+      "detail": "echo52gal reports Explore First 3.5 Experimental and Galeno 2.0. ML297 as GIRK1 comparator, occlusion asymmetry and lower evoked function. Targeted results to audit."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -1630,6 +1630,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
         }
       ]
+    },
+    "OBJ_53": {
+      "order": 53,
+      "steps": [
+        {
+          "step": "How many inhibitory profiles survive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Do putative interneuron types disagree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Does co-availability of Kcnj3 and Kcnj6 distinguish these cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Can measurement opportunity reverse the ratio?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2053,6 +2083,14 @@
     "decision": "Brief current peak, offset and sustained desensitization can move separately.",
     "gap": "No direction in Wwox.",
     "next": "Look at putative inhibitory subtypes and the joint GIRK signal.",
+    "release": "Local only"
+  },
+  "WAVE_53_RESULT": {
+    "utc": "2026-12-31T13:19:43+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md",
+    "decision": "Kcnj3/Kcnj6 co-detection tracks marginal opportunity, subtype comparison underpowered.",
+    "gap": "No synaptic localization.",
+    "next": "Test identical-delay work overlap from simultaneous commands.",
     "release": "Local only"
   }
 }
