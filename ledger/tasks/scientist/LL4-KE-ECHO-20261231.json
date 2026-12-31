@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Is a side-lobe resistant criterion more informative?",
+  "CURRENT_STATE": "Assess generalization outside every crossed slice.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -44,9 +44,9 @@
       "detail": "Independent reader echo6gal proposed a noradrenergic control. Verified second pulse, mixed recruitment, weak stimulation, exposure, held secondary statistic in adrenergic.md. Bat paper numeric not independently replicated."
     },
     "E13-G": {
-      "utc": "2026-12-31T11:44:33+00:00",
-      "status": "dispatched",
-      "detail": "echo13gal, high requested with empty context, host default model. Public preclinical evidence on extracellular persistence after bursts. No shared conclusions."
+      "utc": "2026-12-31T11:48:36+00:00",
+      "status": "received",
+      "detail": "echo13gal Galeno 2.0 and Explore First 3.5. Reported host history despite fork_turns none, no blind credit. TPMPA counterexample and ratio threshold to verify. Targeted results only."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -506,23 +506,28 @@
       "steps": [
         {
           "step": "Define a shape check that retains local baseline curvature.",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
         },
         {
           "step": "Validate at known early responses.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
         },
         {
           "step": "Challenge with positive, reversed and overlapping additions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
         },
         {
           "step": "Define a test outside the 20 preparations.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
         }
       ]
     }
@@ -652,6 +657,14 @@
     "decision": "Paired positive additions can generate a mirror negative call. Withdraw polarity symmetry as a sufficient noise test.",
     "gap": "Close arrivals merge and a current candidate is not an exocytosis event.",
     "next": "Test recovery and use across a second set of preparations.",
+    "release": "Local only"
+  },
+  "WAVE_16_RESULT": {
+    "utc": "2026-12-31T11:50:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md",
+    "decision": "Signed subtraction reduces matched-template mirror alarms without establishing specificity of a late origin.",
+    "gap": "Kinetic mismatch leaves opposite calls. No intrinsic waveform identity.",
+    "next": "Assess generalization outside every crossed slice.",
     "release": "Local only"
   }
 }
