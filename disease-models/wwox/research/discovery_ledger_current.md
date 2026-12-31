@@ -8604,3 +8604,19 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Mouse cortical pyramidal current steps, juvenile rat circulation and fetal sheep background EEG do not measure inhibitory recruitment in WOREE. No oral pediatric coexposure is established.
 - RP-082. See disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/README.md and findings galeno-sulfur-weak, galeno-sulfur-flow and galeno-sulfur-overlap.
 - **Not medical advice.**
+
+### DL-MECH-475 — Adenosine tone could mask weaker activity-dependent control of excitatory input
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Kepler LL4-KE-ECHO-20261231 H-ECHO-07. GSE158681, GSE158682 and GSE158684 from one study family. GSE156243 is unresolved on the kinase starts. External physiology PMID 12235271 Table 2, 11850452 Figs. 8–9, 18957298 Figs. 1 and 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/gaba-echo-balance.json`.
+- **Causal statement:** In conditional neuronal Wwox deletion, a change in adenosine handling could alter the absolute first response while weaker A1 sensitivity limits activity-dependent suppression of excitatory input. An apparently adequate normalized next response could coexist with impaired initial recruitment.
+- **Falsifying experiment / counter:** Drop the A1 sensitivity explanation if measured endogenous A1 action and the input-specific ligand-response curve are preserved at matched arrivals, GABA history and actual work. If only baseline or local ligand changes, test supply first. If reduced responses to A1 and GABA-B are confined to the target, reconsider the shared effector.
+- **Transfer limit to WWOX:** No joint Wwox ligand, protein or functional measurement. RNA from mixed tissue and one pool of nuclei per group cannot establish local enzyme or receptor action. The modeled example is illustrative. Global hippocampal knockout and sparse human junctions challenge transfer.
+- [Nuclear receptor comparison](inhibitory_events_20261231/n83.md)
+- [Tonic counterexample](inhibitory_events_20261231/n88.md)
+- [Kinase estimates](inhibitory_events_20261231/n90.md)
+- [Assignment sensitivity](inhibitory_events_20261231/n91.md)
+- [Human support](inhibitory_events_20261231/n92.md)
+- [Decision and falsifier](inhibitory_events_20261231/n93.md)
+- **Not medical advice.**
