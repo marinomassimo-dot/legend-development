@@ -8421,3 +8421,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Evidence in other epilepsy models cannot determine the direction of an intervention in WOREE.
 - [Cycle 366 · A pooled effect can belong to different cells](protection_activation_recovery/split366.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-459 — Can reactive sulfur change recruitment through a context-dependent receptor signal without changing a potassium current?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 367 · RP-082.
+- **Causal statement:** A glial reactive sulfur signal could alter how a receiving cell responds to glutamate.
+- **Falsifying experiment / counter:** Retain the synaptic input and evoked current at matched drive with and without a receptor-specific change. Retire this explanation if only the intrinsic current changes.
+- **Transfer limit to WWOX:** Neither receptor composition nor a NAC-derived pulse is established in WWOX.
+- [Cycle 367 · Which step survives the exposure and function checks?](protection_activation_recovery/break367.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-460 — Could improving antioxidant capacity alter the electrical response to the next load?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 368 · RP-082.
+- **Causal statement:** Removing an oxidative brake may permit more initial activity but also increase the work that must be recovered.
+- **Falsifying experiment / counter:** Compare activation at fixed input and the next output at equal first work. Require maintained inhibitory delivery.
+- **Transfer limit to WWOX:** A gain with a direct opener cannot assign the redox mechanism in another subunit.
+- [Cycle 368 · Stable population contrasts need not predict a cell's performance](protection_activation_recovery/dissociate368.md) · RP-082
+- **Not medical advice.**

@@ -1,0 +1,30 @@
+{
+  "id": "par-joint368",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "dissociate368.md",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "KCNQ5",
+    "GPX1",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-partition368",
+    "finding:par-hold367"
+  ],
+  "context": "WWOX · cycle 368 · public research",
+  "endpoint": "Joint prediction",
+  "finding": "Combining the markers or adding their product fails to improve early and late held-out prediction consistently.",
+  "limits": "Healthy preparation with ATP buffering. Predictive interaction does not measure biochemistry.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.06",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "85ac77863dbc9f17c452068756d8ef15fbe3f692",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

@@ -2232,3 +2232,15 @@ Retain the electrical state question and withdraw a common SUR1 partner pattern 
 [Cycle 366 · A pooled effect can belong to different cells](../protection_activation_recovery/split366.md) · [Paired review](2026-12-31.04.json)
 
 Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests.
+
+### Cycle 367 · 2026-12-31 04:15:23 UTC
+
+[Cycle 367 · Which step survives the exposure and function checks?](../protection_activation_recovery/break367.md) · [Paired review](2026-12-31.05.json)
+
+Weaken the shared sulfide mechanism without removing the independent redox rationale. Withdraw a general receptor-switch inference.
+
+### Cycle 368 · 2026-12-31 05:19:37 UTC
+
+[Cycle 368 · Stable population contrasts need not predict a cell's performance](../protection_activation_recovery/dissociate368.md) · [Paired review](2026-12-31.06.json)
+
+Lower the weight assigned to the two-transcript predictor. Maintain research priorities conditional on function.

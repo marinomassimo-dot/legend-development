@@ -603,3 +603,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 365 · An unusual prediction can still be conditional](direction365.md) · Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models.
 
 [Cycle 366 · A pooled effect can belong to different cells](split366.md) · Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests.
+
+[Cycle 367 · Which step survives the exposure and function checks?](break367.md) · Weaken the shared sulfide mechanism without removing the independent redox rationale. Withdraw a general receptor-switch inference.
+
+[Cycle 368 · Stable population contrasts need not predict a cell's performance](dissociate368.md) · Lower the weight assigned to the two-transcript predictor. Maintain research priorities conditional on function.

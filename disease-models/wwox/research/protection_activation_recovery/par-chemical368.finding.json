@@ -1,0 +1,33 @@
+{
+  "id": "par-chemical368",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "dissociate368.md",
+  "line": 19,
+  "topics": [
+    "Sulforaphane",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:par-control367",
+    "finding:par-availability367"
+  ],
+  "context": "WWOX · cycle 368 · public research",
+  "endpoint": "Chemical identity",
+  "finding": "Detection of the NAC conjugate after sulforaphane alone does not demonstrate delivery of two exogenous agents.",
+  "limits": "Tissue mixtures and reversible dissociation complicate localization.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.06",
+  "evidence_sets": [
+    "pmid-21681606",
+    "pmid-16117612",
+    "pmid-34202008",
+    "pmid-20541518",
+    "pmid-39028412"
+  ],
+  "show_limits": true,
+  "source_blob": "85ac77863dbc9f17c452068756d8ef15fbe3f692",
+  "portfolio": "RP-082",
+  "pmid": "21681606"
+}

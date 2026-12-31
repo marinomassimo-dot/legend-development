@@ -4,6 +4,18 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 368 · 2026-12-31 05:19:37 UTC
+
+[Paired delivery review](2026-12-31.06.json) · [Evidence and decision](../../protection_activation_recovery/dissociate368.md)
+
+The same conjugate can be measured after one component. No new evidence of target exposure for the pair.
+
+### Cycle 367 · 2026-12-31 04:15:23 UTC
+
+[Paired delivery review](2026-12-31.05.json) · [Evidence and decision](../../protection_activation_recovery/break367.md)
+
+Revise the apparent clearance estimate for probenecid plus NAC. No new evidence of free neuronal exposure.
+
 ### Cycle 366 · 2026-12-31 02:29:08 UTC
 
 [Paired delivery review](2026-12-31.04.json) · [Evidence and decision](../../protection_activation_recovery/split366.md)
