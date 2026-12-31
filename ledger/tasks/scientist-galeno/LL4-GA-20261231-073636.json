@@ -1,0 +1,75 @@
+{
+  "TASK_ID": "LL4-GA-20261231-073636",
+  "OBJECTIVE": "LEGEND Loop 4. Pharmacology of sulforaphane with creatine and mechanistic evaluation of gamma-glutamylcysteine in WWOX deficiency. Test preserved evoked function, repeated work, recovery and unwanted activity.",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist-galeno",
+  "PRIORITY": "Operator",
+  "START_UTC": "2026-12-31T07:36:36Z",
+  "DEADLINE_UTC": "2026-12-31T08:36:36Z",
+  "BASE": "6b0c7a140",
+  "SCOPE": "One hour. Public scientific evidence, in silico work, hybrid fresh readers. No patient data, lab restart, dosing decisions or public release.",
+  "TASK_ACK": "2026-12-31T07:38:21+00:00",
+  "TASK_CLAIM": {
+    "actor": "scientist-galeno",
+    "generation": 1,
+    "at": "2026-12-31T07:38:21+00:00"
+  },
+  "ACCEPTANCE_CRITERIA": "Four sourced questions per round, contrary evidence, exposure and functional discrimination. Name open gates and reversible decisions.",
+  "CONTEXT_POLICY": "EXPLICIT_OPERATOR_REQUEST",
+  "REVIEW_REQUIREMENT": "Independent direction check. Hypotheses, no clinical or canonical claim.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 2,
+    "on_exhaust": "PARK",
+    "retryable": [
+      "temporary network failure"
+    ]
+  },
+  "MILESTONE_PLAN": [
+    "Start and decision criteria",
+    "Evidence for each of four questions per cycle",
+    "Paired comparison and handoff",
+    "Checks and closing feedback"
+  ],
+  "DEPENDENCIES": [
+    "RP-082 cycles 353-356",
+    "public evidence and local review surfaces"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/README.md",
+  "CURRENT_STATE": "IN_PROGRESS",
+  "INTERNAL_EDGES": "Repeated reviews and related readouts in one cohort count once. No full-text lot. Check original, correction and replacement together.",
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "OPEN",
+    "OBJ_G1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Is there a joint human or neural exposure-response study of sulforaphane and creatine, especially WWOX?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which chemical species of sulforaphane and which compartment actually have evidence in humans?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does creatine change usable phosphocreatine in the developing brain and under load?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can gamma-glutamylcysteine separate glutathione synthesis, sulfur signaling and preservation of function?",
+          "status": "TODO"
+        },
+        {
+          "step": "Compare both single agents and alternatives, name the next four questions and verify outputs.",
+          "status": "TODO"
+        }
+      ]
+    }
+  },
+  "HANDOFFS": [],
+  "METHOD": "Galeno v2.0 and Explore First 3.5 Experimental. Targeted review and reproducible analysis. Assignment confirmed in conversation. No new registration or inferred L2.",
+  "SINAPSI": "30 Dec 2026 11:04 CET cutoff R1 \u00a7\u00a73.1, 3.5, 4 and 5. Initial focus on joint exposure. Separate delayed recovery and third response after matched work before attributing benefit to reserve. Reconsider if single agents match. Extend, do not duplicate, prior ATP/GABA simulations.",
+  "RELEASE_STATUS": "Local task branch. No release.",
+  "UPDATED_UTC": "2026-12-31T07:38:21+00:00"
+}
