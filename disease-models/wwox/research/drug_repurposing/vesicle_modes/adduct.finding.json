@@ -1,0 +1,26 @@
+{
+  "id": "vesicle-modes-adduct",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM46.md",
+  "source_blob": "2594eccb765e8d1f7946b26752b90a7c152545d3",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Schisandrol A"
+  ],
+  "related": [
+    "finding:vesicle-modes-sola",
+    "finding:vesicle-modes-shield"
+  ],
+  "context": "Supplement S7A, displayed peptide assignments.",
+  "endpoint": "Do the two annotations establish a differential adduct?",
+  "finding": "The displayed increments are compatible with additional mass on both sides.",
+  "limits": "Underlying spectra and processing needed. Does not challenge orthogonal binding evidence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-36213534"
+  ],
+  "show_limits": true
+}

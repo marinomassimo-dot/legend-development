@@ -1,0 +1,7 @@
+group	n	detectable	nominal_depleted	both_depleted	hit_both	hit_pool	hit_either	hit_all	neither	cutoff045	cutoff055
+all	181	178	100	88	17	16	26	7	155	21	27
+full	180	177	100	88	17	16	26	7	154	21	27
+near	34	34	13	16	2	0	2	0	32	2	2
+stronger	100	100	100	79	11	14	19	6	81	15	19
+single_both	79	79	79	79	8	10	13	5	66	9	13
+selected	6	6	5	2	1	0	1	0	5	1	1

@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-modes-first-use",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM71.md",
+  "source_blob": "698fa2d33baa33b283c426bd9b1a7cee1420434c",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "Capsaicin",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-first-response",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Chronic mouse expression and independent physiology.",
+  "endpoint": "Would the evoked excitatory response suffice?",
+  "finding": "An evoked decrease can coexist with more spontaneous excitation.",
+  "limits": "Different model and time scale from the subunit claim. No WWOX rescue.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-40719096",
+    "pmid-17651868"
+  ],
+  "show_limits": true
+}

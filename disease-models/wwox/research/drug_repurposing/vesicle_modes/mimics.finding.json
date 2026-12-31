@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-mimics",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM63.md",
+  "source_blob": "90ae75f13f72feae0caaec3d23f6e7dbf3ab50d9",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-modes-calibration",
+    "finding:vesicle-modes-observation"
+  ],
+  "context": "Synthetic particles using baseline noise.",
+  "endpoint": "Is a faster optical return specific?",
+  "finding": "In one setting apparent return rises from 16.5 to 24.6 percent for shorter OFF and to 32.9 percent from a higher plateau alone.",
+  "limits": "Illustrative signal and kinetics. Neither empirical ligand action nor a trained biomarker.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968",
+    "figshare-33154970-v1"
+  ],
+  "show_limits": true
+}

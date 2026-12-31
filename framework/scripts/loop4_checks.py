@@ -1,6 +1,10 @@
 """Small opt-in checks for Loop 4. See framework/protocols/loop4_feedback.md."""
 import argparse
 from collections import Counter
+import csv
+import hashlib
+from io import TextIOWrapper
+from itertools import islice
 import json
 import math
 from pathlib import Path
@@ -99,6 +103,34 @@ def replay_blocks(expected, regenerated):
     changed = [key for key in regenerated if regenerated[key] != expected[key]]
     status = "mismatch" if changed else "partial" if missing else "complete"
     return dict(status=status, missing=missing, changed=changed)
+
+
+def replay_tables(expected, regenerated, *, delimiter="\t"):
+    """Audit raw bytes for every fresh table. Classify only byte matches by content."""
+    if not regenerated.keys() <= expected.keys():
+        raise ValueError("unexpected table")
+    digests = {}
+    kinds = ("empty", "header_only", "populated")
+    groups = {name: [] for name in kinds}
+    for key, path in regenerated.items():
+        try:
+            stream = Path(path).open("rb")
+        except FileNotFoundError:
+            continue  # replay_blocks reports the missing ID
+        with stream:
+            digest = hashlib.sha256()
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(chunk)
+            digests[key] = digest.hexdigest()
+            if digests[key] != expected[key]:
+                continue
+            stream.seek(0)
+            with TextIOWrapper(stream, encoding="utf-8-sig", newline="") as text:
+                rows = (row for row in csv.reader(text, delimiter=delimiter, strict=True)
+                        if any(cell.strip() for cell in row))
+                count = len(list(islice(rows, 2)))
+                groups[kinds[count]].append(key)
+    return dict(byte_check=replay_blocks(expected, digests), **groups)
 
 
 def check_findings(paths):

@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-modes-family",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "VM98.md",
+  "source_blob": "fdcd30fa1fce5546acbbfbcce459568848448a8b",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "Translation"
+  ],
+  "related": [
+    "finding:vesicle-modes-human-match",
+    "finding:vesicle-modes-support",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Human guide comparison with selected family removed.",
+  "endpoint": "Does the resemblance require ribosomal symbols?",
+  "finding": "Pooled contrast 0.02411 to 0.00998 when 23 RPL or RPS symbols are removed.",
+  "limits": "Family selected after inspection. Does not measure translation, catalytic impairment or drug response.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse152988",
+    "gse128367"
+  ],
+  "show_limits": true
+}

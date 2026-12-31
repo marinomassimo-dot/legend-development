@@ -1,0 +1,11 @@
+first	second	n	m	identicalPairs
+Fig4C	control	45	22	0
+Fig4C	GADblock	45	23	0
+Fig4C	B6present	45	24	0
+Fig4C	B6limited	45	48	0
+control	GADblock	22	23	0
+control	B6present	22	24	0
+control	B6limited	22	48	0
+GADblock	B6present	23	24	0
+GADblock	B6limited	23	48	0
+B6present	B6limited	24	48	0

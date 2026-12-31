@@ -1,0 +1,31 @@
+{
+  "id": "vesicle-modes-mechanism",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM102.md",
+  "source_blob": "7a7fca9ce753e91c6feb355f935d8bf40f95b0bf",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "EN6",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-geometry",
+    "finding:vesicle-modes-decision",
+    "finding:vesicle-modes-c381",
+    "finding:vesicle-modes-pulse",
+    "finding:vesicle-modes-tldc"
+  ],
+  "context": "Mouse fibroblast labeling, isolated organelles and HeLa context.",
+  "endpoint": "Is EN6 a restart compound?",
+  "finding": "ATP6V1A C277 competition ratio 6.3. Luminal acidification in isolated HeLa lysosomes depended on TMEM175 background.",
+  "limits": "Output and leak differ. No presynaptic OFF or transmitter-specific benefit measured.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-31285595",
+    "pmid-41565777"
+  ],
+  "show_limits": true
+}

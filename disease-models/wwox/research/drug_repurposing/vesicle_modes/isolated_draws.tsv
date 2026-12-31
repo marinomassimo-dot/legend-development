@@ -1,0 +1,5 @@
+arm	rawTimeCount	subsets	draws	uniqueTimesInDraws	uniqueTimesInSource	unmatchedDistinctByDraw	meanPercent	SE	directPercent	allTimePct
+500 microM Ca2+	131	10	200	56	68	0	19	2.081665999	17.03703704	17.55725191
+250 microM Ca2+	65	10	200	53	54	0	22	2.603416559	20	20
+50 microM Ca2+	41	10	200	38	38	0	5.5	1.166666667	4.87804878	4.87804878
+500 microM Mg2+	13	10	100	13	13	0	0	0	0	0

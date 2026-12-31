@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-modes-stress",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM76.md",
+  "source_blob": "a6f07d43c6eb44d2f31e3fb1ad90d246a706312c",
+  "line": 3,
+  "topics": [
+    "V-ATPase",
+    "Glutamate",
+    "Excitation"
+  ],
+  "related": [
+    "finding:vesicle-modes-selectivity",
+    "finding:vesicle-modes-order"
+  ],
+  "context": "Simulated differences in slot demand and pool size.",
+  "endpoint": "Can a low reference mimic selective benefit?",
+  "finding": "All 79 joint passes out of 14400 vanish when every excitatory reference must reach 0.1 percent of full load.",
+  "limits": "Post hoc floor. Initial supply, turnover and release assumed.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vesicle-modes-geometry",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VM102.md",
+  "source_blob": "7a7fca9ce753e91c6feb355f935d8bf40f95b0bf",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "EN6",
+    "ATP6V1A"
+  ],
+  "related": [
+    "finding:vesicle-modes-shield",
+    "finding:vesicle-modes-mechanism",
+    "finding:vesicle-modes-decision"
+  ],
+  "context": "Thirteen coordinate models, 39 copies of subunit A.",
+  "endpoint": "Can a nearly buried site still be chemically engaged?",
+  "finding": "Only one of 39 fitted C277 sulfur positions is exposed at radius two angstroms. A cellular chemical competition experiment nevertheless implicated this site.",
+  "limits": "Unequal conformations, compartments and probe chemistry. Structural copies are not independent samples.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pdb-6wm2",
+    "pdb-6wm3",
+    "pdb-6wm4",
+    "pdb-9brt",
+    "pdb-9bra",
+    "pdb-9brq",
+    "pmid-31285595"
+  ],
+  "show_limits": true
+}
