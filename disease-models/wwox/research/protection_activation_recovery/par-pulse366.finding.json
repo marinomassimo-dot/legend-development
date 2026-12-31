@@ -1,0 +1,29 @@
+{
+  "id": "par-pulse366",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split366.md",
+  "line": 5,
+  "topics": [
+    "ABCC8",
+    "PVALB",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:par-specificity365",
+    "finding:par-sur363"
+  ],
+  "context": "WWOX · cycle 366 · public research",
+  "endpoint": "Electrical control",
+  "finding": "Separating weak and stronger test currents changes the additional information associated with Abcc8 after resistance adjustment.",
+  "limits": "Healthy mouse held-out prediction under buffered recording conditions. No WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.04",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "7d31fa7969f9ce809d2b9b98029b9203364d4977",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

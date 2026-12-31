@@ -37,3 +37,7 @@ Test the chemical pattern of matrix sulfation and the identity of the SUR1 partn
 ### [Cycle 365 · An unusual prediction can still be conditional](../protection_activation_recovery/direction365.md)
 
 Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models. An effect after a provoked seizure or a developmental deletion does not predict recovery in WWOX.
+
+### [Cycle 366 · A pooled effect can belong to different cells](../protection_activation_recovery/split366.md)
+
+Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests. Evidence in other epilepsy models cannot determine the direction of an intervention in WOREE.

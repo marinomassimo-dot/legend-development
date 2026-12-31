@@ -8410,3 +8410,14 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** An effect after a provoked seizure or a developmental deletion does not predict recovery in WWOX.
 - [Cycle 365 · An unusual prediction can still be conditional](protection_activation_recovery/direction365.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-458 — Can a redox imbalance change the ability to recruit inhibition without changing the hazard of an initial event?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 366 · RP-082.
+- **Causal statement:** Recruitment at fixed weak input and duration of an abnormal response can move independently.
+- **Falsifying experiment / counter:** Compare onset, duration, induction of plasticity and useful late inhibition separately at comparable work.
+- **Transfer limit to WWOX:** Evidence in other epilepsy models cannot determine the direction of an intervention in WOREE.
+- [Cycle 366 · A pooled effect can belong to different cells](protection_activation_recovery/split366.md) · RP-082
+- **Not medical advice.**

@@ -2226,3 +2226,9 @@ Test the chemical pattern of matrix sulfation and the identity of the SUR1 partn
 [Cycle 365 · An unusual prediction can still be conditional](../protection_activation_recovery/direction365.md) · [Paired review](2026-12-31.03.json)
 
 Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models.
+
+### Cycle 366 · 2026-12-31 02:29:08 UTC
+
+[Cycle 366 · A pooled effect can belong to different cells](../protection_activation_recovery/split366.md) · [Paired review](2026-12-31.04.json)
+
+Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests.

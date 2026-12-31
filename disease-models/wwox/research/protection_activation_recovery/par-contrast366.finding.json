@@ -1,0 +1,30 @@
+{
+  "id": "par-contrast366",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "split366.md",
+  "line": 11,
+  "topics": [
+    "KCNQ5",
+    "GPX1",
+    "TRPM4",
+    "KCNJ11"
+  ],
+  "related": [
+    "finding:par-opposition365",
+    "finding:par-pulse366"
+  ],
+  "context": "WWOX · cycle 366 · public research",
+  "endpoint": "Two populations",
+  "finding": "None of four major hippocampal subclasses retains all three pooled directions. The cortical PV Kcnq5 to Gpx1 contrast remains uncommon in a seven-gene sensitivity check.",
+  "limits": "The markers were selected in the same screen. The contrast is at population level only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.04",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "7d31fa7969f9ce809d2b9b98029b9203364d4977",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

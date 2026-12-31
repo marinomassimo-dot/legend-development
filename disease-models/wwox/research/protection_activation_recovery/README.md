@@ -601,3 +601,5 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 364 · Sulfate supply fails to explain the entire signature](partner364.md) · Test the chemical pattern of matrix sulfation and the identity of the SUR1 partner before inferring a common defect.
 
 [Cycle 365 · An unusual prediction can still be conditional](direction365.md) · Retain the electrical state question and withdraw a common SUR1 partner pattern across WWOX models.
+
+[Cycle 366 · A pooled effect can belong to different cells](split366.md) · Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests.

@@ -341,18 +341,51 @@
       "steps": [
         {
           "step": "Does the post-selection Abcc8 gain at stronger input survive nonlinear passive adjustment, mouse omission and a shift in preparation?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
         },
         {
           "step": "Which cell states and other guide targets can account for the difference between the hippocampal subunit contrast and cortical PV Kcnq5?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
         },
         {
           "step": "Can the damaging consequences of TRPM4 activity be separated pharmacologically from physiological induction of plasticity?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
         },
         {
           "step": "Is there a fair pharmacological comparison with Kv7 and with NAC-derived signaling that protects useful recruitment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.04.json"
+        }
+      ],
+      "finished": "2026-12-31T02:29:08Z"
+    },
+    "OBJ_367": {
+      "order": 367,
+      "started": "2026-12-31T02:29:08Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/split366.md",
+      "steps": [
+        {
+          "step": "Does neuronal NAC exposure yield measured reactive sulfur in the same window and compartment as channel responses?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can developmental NMDA receptor context reverse a sulfide effect and is a coherent subunit shift evident in public WWOX models?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is the reported paired result distinguishable from simpler modulation including probenecid, and how should that affect NAC combinations?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which markers predict the late response at fixed input above the information in initial output across the two RNA definitions?",
           "status": "TODO"
         },
         {
@@ -382,14 +415,24 @@
       "utc": "2026-12-31T00:36:29Z",
       "evidence": "Fresh independent method reader with general WWOX familiarity. Verified Explore First 3.5 Experimental and Galeno 2.0 references loaded, public packet only, no primary-source or exposure verification. Agrees with the pre-existing plasticity concern. New suggestion is to challenge an acute TRPM4 comparator head to head with Kv7 and preserve both absolute second response and plasticity. Retain the challenge, no paired selection or independent efficacy evidence.",
       "last_update": "2026-12-31T00:37:02Z"
+    },
+    {
+      "id": "SUL-03",
+      "reader": "fresh_circuit",
+      "brief": "What should one investigate in the next two hours given mixed press and release of recruitment, public-guide marker contrasts and limits of the assay?",
+      "method": "Fresh, independent method reader with public packet only, no ranking or history, default Codex model, Explore First 3.5. No claims of independent validation.",
+      "state": "reconciled",
+      "utc": "2026-12-31T02:21:35Z",
+      "evidence": "Fresh context reader reported general topic familiarity but no exposure to the verdict and read Explore First 3.5. Emphasized exposure overlap during repeated activity. Give that question precedence over further channel attribution. Keep function at equal first output alongside absolute responses. The initial suppression denominator and buffered ATP concerns were already known.",
+      "last_update": "2026-12-31T02:26:17Z"
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Does the post-selection Abcc8 gain at stronger input survive nonlinear passive adjustment, mouse omission and a shift in preparation? ",
+  "NEXT_ACTION": "Does neuronal NAC exposure yield measured reactive sulfur in the same window and compartment as channel responses? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T02:06:48Z",
-  "LAST_VERIFIED_BASE": "a6d721dde48f7448581ebe4a0956d5fefae25bd0",
+  "UPDATED_UTC": "2026-12-31T02:29:08Z",
+  "LAST_VERIFIED_BASE": "9b26f0166e3fb6798ddb2fada12eb68399f3fabb",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
@@ -408,7 +451,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/direction365.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/split366.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -554,6 +597,25 @@
       "par-opposition365",
       "par-specificity365",
       "par-veto365"
+    ]
+  },
+  "WAVE_366_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/split366.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/split366.md#next-four",
+    "review": "2026-12-31.04",
+    "decision": "Add memantine (drug) plus FP802 (experimental compound) on hold. Keep induction of plasticity and residual input as separate tests. The new mixture is restricted. Simultaneous free exposure remains unverified.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T02:29:08Z",
+    "reviewed_pairs": [
+      "memantine-fp802",
+      "retigabine-bhb",
+      "nac-sfn"
+    ],
+    "graph": [
+      "par-pulse366",
+      "par-contrast366",
+      "par-pair366",
+      "par-episode366"
     ]
   }
 }
