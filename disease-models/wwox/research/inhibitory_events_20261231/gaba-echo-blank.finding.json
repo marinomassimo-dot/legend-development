@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-blank",
+  "source": "n7.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-decode",
+    "finding:gaba-echo-weak"
+  ],
+  "context": "Visual sequence in mice, 52 animals with eligible recordings.",
+  "endpoint": "History before a resumed stimulus",
+  "finding": "Higher visual firing after an omitted opportunity can already appear before the response window.",
+  "limits": "Omission can be an active condition. No Wwox or synaptic mechanism.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-visual-behavior-neuropixels-050"
+  ],
+  "source_blob": "1e258dad598fff17f3db16e16df1502b4b0b0b33",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

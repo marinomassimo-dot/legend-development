@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-relay",
+  "source": "n68.md",
+  "classification": "HYPOTHESIS",
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-shortcut",
+    "finding:gaba-echo-voltage"
+  ],
+  "context": "Inhibitory recipient in mouse multipatch.",
+  "endpoint": "H-ECHO-05 \u00b7 A sign change after a second inhibitory edge",
+  "finding": "More hyperpolarization of an inhibitory cell could disinhibit a third receiver. The 11 intermediate targets have no verified excitatory exit here.",
+  "limits": "Selection and missing connections. A driven intermediate spike bypasses endogenous recruitment.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "37eeaaea17bbe889b89fb66202c438ce8d7b95dc",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

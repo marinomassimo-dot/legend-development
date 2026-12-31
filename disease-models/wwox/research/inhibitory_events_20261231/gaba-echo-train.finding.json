@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-train",
+  "source": "n73.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-order",
+    "finding:gaba-echo-drift"
+  ],
+  "context": "Ten mouse slices, inhibitory recipients.",
+  "endpoint": "Recovery relative to the preceding train",
+  "finding": "After subtraction of the mean eight-pulse contrast, the median return difference is +196 \u00b5V, positive in nine slices.",
+  "limits": "Post hoc voltage sensitivity. Only three exceed all eight earlier contrasts. No transmitter or network sign.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "5a659c7f2230aef129c708dfd3fc6ab8a30efe37",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

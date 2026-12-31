@@ -1,0 +1,3 @@
+# Separate delays
+
+Use the VR21 synchronized 10 s gap, the same request streams and five sizes. Starting after the 1 s recycling wait, vary extra delay before pump-mediated loading (0,5,10,15 s) at a common 15 s exclusion. Test prompt availability with either 0 or 15 s loading delay. Also check coupled 5 and 10 s waits. Two clocks permitting different delays allow mechanistic possibilities. No measured probability of fusion before coat removal is implied. Preserve the robust and simple policies, both work and baseline floors and the sensitivity to early release. Fit each pair on one simulation stream and replay on the other. The 15/15 control must duplicate the VR22 outputs under the same seed. No new favorable condition is a validation sample.

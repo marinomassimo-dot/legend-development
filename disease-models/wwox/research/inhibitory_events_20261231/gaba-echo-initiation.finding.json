@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-initiation",
+  "source": "n67.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:gaba-echo-subunits",
+    "finding:gaba-echo-tail"
+  ],
+  "context": "H9 differentiated neurons after WWOX knockdown.",
+  "endpoint": "GABBR2 initiation support",
+  "finding": "Two positions near a partial transcript add 42 control tags and zero knockdown tags. Only four controls support the canonical coding start under the restricted analysis.",
+  "limits": "Single library per group. Post hoc filter. A precursor control lacks complete chromosome coverage.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse126075"
+  ],
+  "source_blob": "2917c39d12f0cdaa1e57d43c6052bc457be0edc5",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

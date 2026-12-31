@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-window",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR15.md",
+  "source_blob": "ac80d3f392b468c50747319cf610ae4ede3ade06",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-timing",
+    "finding:vesicle-reuse-history",
+    "finding:vesicle-reuse-sync-time",
+    "finding:vesicle-reuse-early"
+  ],
+  "context": "Conditional early cargo with matched histories.",
+  "endpoint": "What rules out the two common exceptions under a timing penalty?",
+  "finding": "At half weight, minimum early I gains fall to 1.761 and 1.707 points with original policies. No common refit passes.",
+  "limits": "Analyst cutoffs, no early WWOX measurement or calibration.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

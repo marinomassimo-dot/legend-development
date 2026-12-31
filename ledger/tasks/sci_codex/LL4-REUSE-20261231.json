@@ -1,0 +1,1553 @@
+{
+  "TASK_ID": "LL4-REUSE-20261231",
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "operator",
+  "ACTOR_ID": "SCI_CODEX",
+  "lead": "Lavoisier",
+  "assigned_on": "2026-12-31",
+  "OBJECTIVE": "LEGEND Loop 4. Four hours on vesicle reuse, class-specific filling, coat, ions and useful output in public WWOX models.",
+  "branch": "task/sci-ll4-reuse",
+  "start": "2026-12-31T10:46:10+00:00",
+  "deadline": "2026-12-31T14:46:10+00:00",
+  "base": "8604fbcb84e32feead85f55f15d51920b670db36",
+  "source": "Operator-selected continuation from vesicle_modes VM78, VM91, VM110 and VM118. Local VR numbering.",
+  "scope": "Only this hybrid run. Public preclinical data, temporary readers per Loop 4, no other activation, external publication or clinical advice.",
+  "CURRENT_STATE": "COMPLETE",
+  "MANDATE_STATE": "COMPLETE",
+  "SESSION_PROFILE": "STANDARD",
+  "TASK_ACK": "2026-12-31T10:46:10Z",
+  "TASK_CLAIM": "SCI_CODEX Lavoisier, task/sci-ll4-reuse",
+  "AUTHORISED_QUEUE": {
+    "OBJ_1": {
+      "order": 1,
+      "title": "VR1 First reuse and matched signals",
+      "steps": [
+        {
+          "step": "Is the first reuse the point when apparent selectivity is lost?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR1.md 1–2 and first_check.tsv"
+        },
+        {
+          "step": "What do the available controls say about evoked vs spontaneous?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR1.md 4 and N33"
+        },
+        {
+          "step": "What if availability differs by previous use even without pump specificity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR1.md 2–3"
+        },
+        {
+          "step": "Which measure would separate delay, quantal gain and useful inhibition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR1.md 3–4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR1.md Decision and Next"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "title": "VR2 Matched command and background",
+      "steps": [
+        {
+          "step": "What would spontaneous turnover do to the five distinct-state settings?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR2.md 1–2"
+        },
+        {
+          "step": "Does symmetric uncoating lag matter?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR2.md 1,3 and next lag series"
+        },
+        {
+          "step": "Can opportunity losses look like successful filling?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR2.md 3 and gate_original.tsv"
+        },
+        {
+          "step": "Which control identifies a change restricted to the probe?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR2.md 4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR2.md Decision"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "title": "VR3 Cargo capture and reuse",
+      "steps": [
+        {
+          "step": "Are both transporters affected in a matched assay?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR3.md 1"
+        },
+        {
+          "step": "Does the result survive discordant denominators and outliers?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR3.md 2"
+        },
+        {
+          "step": "Does clathrin dissociate optical recovery from reuse?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR3.md 3"
+        },
+        {
+          "step": "Can normalization mask weaker output?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR3.md 3–4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR3.md Decision"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "title": "VR4 Adaptor specificity in WWOX",
+      "steps": [
+        {
+          "step": "Is AP2M1 or a shared adaptor family lower in inhibitory profiles?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR4.md 1–2"
+        },
+        {
+          "step": "What do matched guide and own RNA controls show?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR4.md 2"
+        },
+        {
+          "step": "Does this transfer to P17 within subtype?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR4.md 3"
+        },
+        {
+          "step": "Can excitatory controls rule out parallel risk?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR4.md 4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR4.md Decision"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "title": "VR5 Recovery clock after coat removal",
+      "steps": [
+        {
+          "step": "Does a common delay remove the favorable sign?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR5.md 5 to 3 to 2 with tolerated margin"
+        },
+        {
+          "step": "Which class loses more baseline capacity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR5.md I, below floor with long delays"
+        },
+        {
+          "step": "Do first or late E signals escape?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR5.md No positive train estimate in low background"
+        },
+        {
+          "step": "Does a nonzero lag mimic selectivity without a useful I gain?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR5.md Lag alters baseline as well"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR5.md Check partial class overlap and refractory slots"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "title": "VR6 Syt3 versus vesicle filling",
+      "steps": [
+        {
+          "step": "Does juvenile signal survive library omission?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR6.md 0.68, coding Syn hippocampus"
+        },
+        {
+          "step": "Does balancing lineage and maturation preserve specificity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR6.md Only seven molecules in loss union"
+        },
+        {
+          "step": "Does any independent model carry the direction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR6.md PV and organoid comparisons near one"
+        },
+        {
+          "step": "What functional comparison actually discriminates refill from resupply?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR6.md Fusions per spike opposite cargo per fusion"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR6.md No individual sensor rescue inferred"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "title": "VR7 Expression control for release sensors",
+      "steps": [
+        {
+          "step": "Are the large reductions sensitive to reference omission?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR7.md Doc2b 0.32–0.35, omitted vesicle reference"
+        },
+        {
+          "step": "Does balancing initial abundance and deficit select them?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR7.md 14/40 equal or larger drops"
+        },
+        {
+          "step": "Which sensor has a cross-model sign?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR7.md Organoid pan ratio 0.9995"
+        },
+        {
+          "step": "Do new contrasts predict timely inhibition?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR7.md Miniatures vs evoked train diverge"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR7.md No promotion, check exported responses"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "title": "VR8 Inhibitory trace audit",
+      "steps": [
+        {
+          "step": "What is normalized in the two deposited datasets?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR8.md Normalized export"
+        },
+        {
+          "step": "Can any animal-level pairing be recovered?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR8.md Separate 6+6 and 4+4 mice, no matched inputs"
+        },
+        {
+          "step": "Do stress comparisons change with rate?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR8.md 100 Hz narrower than 20 Hz"
+        },
+        {
+          "step": "Can weaker initial recruitment masquerade as preservation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR8.md Fig2 inputs P18-20 not commensurate"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR8.md Do not infer absolute rescue"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "title": "VR9 How exclusive must restart be?",
+      "steps": [
+        {
+          "step": "What if states overlap?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR9.md Small overlap allowed"
+        },
+        {
+          "step": "What if I and E restart identically?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR9.md No late I criterion at half starts"
+        },
+        {
+          "step": "Can identical states satisfy first and late thresholds together?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR9.md E rises throughout at 0.03"
+        },
+        {
+          "step": "Are there real excitation gains or numerical exclusions?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR9.md Margin-sensitive vs real modeled gains"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR9.md Scan arbitrary starting probabilities"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "title": "VR10 Feasibility without symmetric assumptions",
+      "steps": [
+        {
+          "step": "Can a common biased state suffice?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR10.md 0/32"
+        },
+        {
+          "step": "What is the smallest separation required?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR10.md Minimum estimated 49 pp"
+        },
+        {
+          "step": "Which floor or contrast is decisive?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR10.md Post-train probe limits I"
+        },
+        {
+          "step": "Are conditional predictions consistent with raw held settings?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR10.md 28,672 correlated numerical checks"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR10.md Check loads and thresholds before inference"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "title": "VR11 How much of the sorting requirement comes from the decision criteria?",
+      "steps": [
+        {
+          "step": "Does the additional probe impose separation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR11.md Probe removal 45.6 pp"
+        },
+        {
+          "step": "Can different activity patterns fit a common state?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR11.md 0/1024 crossed activities and clocks"
+        },
+        {
+          "step": "How do looser thresholds affect this?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR11.md 2/32 with asymmetric relaxed margin"
+        },
+        {
+          "step": "Is the tolerance small relative to actual modeled output?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR11.md Relative thresholds require 33.6 pp"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR11.md No net efficacy inference"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "title": "VR12 Joint clock and delay",
+      "steps": [
+        {
+          "step": "Does delayed onset relax the required separation?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR12.md Minimum 50–59 pp"
+        },
+        {
+          "step": "Does the untreated floor confound this?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR12.md Floor-free optimistic still separates"
+        },
+        {
+          "step": "Could a common starting probability work at any lag?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR12.md No shared with crossed clocks"
+        },
+        {
+          "step": "Can a permissive E margin hide amplification?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR12.md Loose cap yields more solutions with delay"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR12.md Test causal prior history versus oracle"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "title": "VR13 Can one shared history rule mimic class-specific sorting?",
+      "steps": [
+        {
+          "step": "Do previous intervals discriminate without future information?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR13.md 2/320, zero matched"
+        },
+        {
+          "step": "What would knowing future duration buy?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR13.md Future-only 0/320"
+        },
+        {
+          "step": "Is the result sensitive to a refractory coat?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR13.md Both refractory 15 extra seconds"
+        },
+        {
+          "step": "Do swapped activity histories or input omission change the decision?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR13.md Both fail swap, nine source omission hits"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR13.md Check assignment order and re-fit with headroom"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "title": "VR14 SYP, transmitter loading and fusion timing",
+      "steps": [
+        {
+          "step": "Can filled vesicles fuse earlier without more final fusion?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR14.md Fig4 fast fusion without new yield"
+        },
+        {
+          "step": "Does Syp shift across WWOX datasets?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR14.md Syp not concordant"
+        },
+        {
+          "step": "Can a kinetic mixture reverse sign with time?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR14.md Printed parameters alone fail early calibration"
+        },
+        {
+          "step": "Does this imply separate I/E rate constants?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR14.md Mixed populations do not assign rates to cargo"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR14.md No SYP candidate; challenge temporal weighting."
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "title": "VR15 Sensitivity to earlier discharge of fuller vesicles",
+      "steps": [
+        {
+          "step": "Do the same observations fit both first and second moments?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR15.md VR15 §1"
+        },
+        {
+          "step": "Is preserving cumulative E sufficient for early E?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR15.md §2"
+        },
+        {
+          "step": "Does a common history rule survive temporal weighting?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR15.md §3"
+        },
+        {
+          "step": "Can the selected rule generalize to a fresh stream?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR15.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR15.md No calibrated latency law."
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "title": "VR16 SV2A at matched target opportunity",
+      "steps": [
+        {
+          "step": "Do hippocampal excitatory cells and cortical PV carry the same target direction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR16.md PV 1.058/1.078"
+        },
+        {
+          "step": "Where do direct Sv2a assignments sit?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR16.md Direct Sv2a hippocampal 0.81/0.91"
+        },
+        {
+          "step": "How many other target labels look similar?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR16.md 30/764 before rescaling"
+        },
+        {
+          "step": "Do functional SV2A data support sparing inhibitory trains?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR16.md Rat late inhibitory responses can fall"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR16.md Do not infer preferential benefit"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "title": "VR17 Is Sv2a assignment robust to the anatomy behind the two ratios?",
+      "steps": [
+        {
+          "step": "Does the sign repeat across ages?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR17.md Lower at both ages"
+        },
+        {
+          "step": "Which excitatory subclass contributes?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR17.md 0.47 in 14 matched mass"
+        },
+        {
+          "step": "Does animal or litter weighting account for the difference?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR17.md Effect persists with equal weight"
+        },
+        {
+          "step": "How representative is overlap across targeted groups?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR17.md Only 6 with joint support"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR17.md Challenge localization"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "title": "VR18 Falsify the local SV2A signal",
+      "steps": [
+        {
+          "step": "Does Sv2a stay low after CA1-like group omission and feature rescaling?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR18.md Ratio 0.51 within, 0.95 elsewhere"
+        },
+        {
+          "step": "Does it survive omitting each source family?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR18.md 0.13–0.55 across omissions"
+        },
+        {
+          "step": "Does Wfs1-positive P17 support the direction?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR18.md 0.88 after depth only, 0.77 state"
+        },
+        {
+          "step": "Does reference against matched expression show specificity?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR18.md 767 of 1625 comparable genes as low"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR18.md No ligand forecast"
+        }
+      ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "title": "VR19 Decision and portfolio check",
+      "steps": [
+        {
+          "step": "Which drug questions survive?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR19.md Chemical probes separate from SV2A"
+        },
+        {
+          "step": "What would elevate a bypass?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR19.md Do not interpret 5g duplicated exposure row"
+        },
+        {
+          "step": "Which combination has incremental evidence here?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR19.md No combination gain established"
+        },
+        {
+          "step": "Do both published criteria retain their individual holds?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR19.md 90 pairs or triples and 232 goal rows"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR19.md No priority change"
+        }
+      ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "title": "VR20 Are the two exceptions selection artifacts?",
+      "steps": [
+        {
+          "step": "Choose a free slot uniformly",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR20.md Uniform fallback"
+        },
+        {
+          "step": "Try more than one unseen stream",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR20.md Two new streams"
+        },
+        {
+          "step": "Freeze fitted rule and a simple rule",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR20.md 40 s rule survives"
+        },
+        {
+          "step": "Compare equal and swapped demand after resampling",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR20.md Reverse schedules fail"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR20.md Synchronize command times"
+        }
+      ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "title": "VR21 Synchronous challenge under a common time rule",
+      "steps": [
+        {
+          "step": "Are the favorable pairs temporally aligned?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR21.md Original gaps asymmetric"
+        },
+        {
+          "step": "Does pool size suffice at matched input?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR21.md 48 or 64 I versus 18 E"
+        },
+        {
+          "step": "What if event histories are reversed?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR21.md No reverse pair passes"
+        },
+        {
+          "step": "Do independently drawn slots preserve opportunities?",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR21.md At least 99.84 percent requests met"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR21.md Check moment-sensitive timed signal in these two cases"
+        }
+      ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "title": "VR22 How fragile are the two simultaneous exceptions?",
+      "steps": [
+        {
+          "step": "Weight earlier release more",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR22.md VR22 §1"
+        },
+        {
+          "step": "Preserve both time readouts",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR22.md §2"
+        },
+        {
+          "step": "Check a simpler rule",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR22.md §3"
+        },
+        {
+          "step": "Compare with published E/I reserve ordering",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR22.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR22.md No claim of a WWOX effect."
+        }
+      ]
+    },
+    "OBJ_23": {
+      "order": 23,
+      "title": "VR23 Can heterogeneity alone reverse the result?",
+      "steps": [
+        {
+          "step": "Test equal means with different dispersion.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR23.md VR23 §1"
+        },
+        {
+          "step": "Check effects hidden by pooling.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR23.md §2"
+        },
+        {
+          "step": "Bound the I/E reserve difference needed.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR23.md §3"
+        },
+        {
+          "step": "Reapply timing condition.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR23.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR23.md Separate filling onset and availability."
+        }
+      ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "title": "VR24 Separate filling onset from permission to fuse",
+      "steps": [
+        {
+          "step": "Vary filling delay at fixed exclusion.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR24.md VR24 §1"
+        },
+        {
+          "step": "Vary availability with fixed filling.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR24.md §2"
+        },
+        {
+          "step": "Compare intermediate coupled delays.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR24.md §3"
+        },
+        {
+          "step": "Test a shorter rule and early-window sensitivity.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR24.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR24.md No calibrated time threshold."
+        }
+      ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "title": "VR25 How much timing and reserve information do synaptic experiments provide?",
+      "steps": [
+        {
+          "step": "Look for actual acute recycling block responses in I and E.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR25.md VR25 §1"
+        },
+        {
+          "step": "Test cross-class ordering and timing uncertainty.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR25.md §2"
+        },
+        {
+          "step": "Check whether availability after reuse is random.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR25.md §3"
+        },
+        {
+          "step": "Examine non-pump explanations and chemical implications.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR25.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR25.md No activation inference."
+        }
+      ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "title": "VR26 Prefer recent use when several slots can fuse",
+      "steps": [
+        {
+          "step": "Separate common versus split working hypotheses.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR26.md VR26 §1"
+        },
+        {
+          "step": "Apply preference on I or E only.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR26.md §2"
+        },
+        {
+          "step": "Check request completion and reuse burden.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR26.md §3"
+        },
+        {
+          "step": "Replay prior policies.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR26.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR26.md No calibrated class bias."
+        }
+      ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "title": "VR27 When is an excitatory cost also a source of inhibition?",
+      "steps": [
+        {
+          "step": "Identify the receiving cells in Wwox measurements.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR27.md VR27 §1"
+        },
+        {
+          "step": "Look for primary target-dependent facilitation or depression.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR27.md §2"
+        },
+        {
+          "step": "Separate total transmitter from a relevant timed circuit response.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR27.md §3"
+        },
+        {
+          "step": "Challenge the ranking interpretation.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR27.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR27.md Retain the two receiver types."
+        }
+      ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "title": "VR28 How much timing dependence breaks an E-only advantage?",
+      "steps": [
+        {
+          "step": "Reproduce the two uniform cases.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR28.md VR28 §1"
+        },
+        {
+          "step": "Re-optimize for earlier windows with E bias.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR28.md §2"
+        },
+        {
+          "step": "Find the limiting early weight.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR28.md §3"
+        },
+        {
+          "step": "Assess selection, class and interpretation.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR28.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR28.md No calibrated time inference."
+        }
+      ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "title": "VR29 Would keeping the active lifetime intact solve the selectivity problem?",
+      "steps": [
+        {
+          "step": "Preserve ON and shorten only OFF.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR29.md VR29 §1"
+        },
+        {
+          "step": "Challenge both prompt and delayed return.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR29.md §2"
+        },
+        {
+          "step": "Permit separate starting histories by class.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR29.md §3"
+        },
+        {
+          "step": "Identify whether benefit or excitation constrains the fit.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR29.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR29.md No real chemical identified."
+        }
+      ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "title": "VR30 Would the same mean wait with variable return preserve the result?",
+      "steps": [
+        {
+          "step": "Compare fixed waits with heterogeneous waiting times.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR30.md VR30 §1"
+        },
+        {
+          "step": "Keep loading prompt or couple it to availability.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR30.md §2"
+        },
+        {
+          "step": "Track request floors and reserve dependence.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR30.md §3"
+        },
+        {
+          "step": "Check timely delivery on both streams.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR30.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR30.md No calibrated distribution."
+        }
+      ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "title": "VR31 How do earlier output and isolated OFF interact?",
+      "steps": [
+        {
+          "step": "Compare full and half timing windows.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR31.md VR31 §1"
+        },
+        {
+          "step": "Test each kinetic change separately.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR31.md §2"
+        },
+        {
+          "step": "Allow the common policy to change by readout.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR31.md §3"
+        },
+        {
+          "step": "Check whether replay preserves the same comparison.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR31.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR31.md Compare matched 40% OFF."
+        }
+      ]
+    },
+    "OBJ_32": {
+      "order": 32,
+      "title": "VR32 How stable is the small pure-OFF margin without refitting?",
+      "steps": [
+        {
+          "step": "Freeze both original common rules.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR32.md VR32 §1"
+        },
+        {
+          "step": "Regenerate histories on six independent random streams.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR32.md §2"
+        },
+        {
+          "step": "Retain the same worst-case readouts and command floor.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR32.md §3"
+        },
+        {
+          "step": "Identify the limiting readout if any rule fails.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR32.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR32.md Same duration source."
+        }
+      ]
+    },
+    "OBJ_33": {
+      "order": 33,
+      "title": "VR33 Separate effect of active lifetime on identical new event histories",
+      "steps": [
+        {
+          "step": "Retain the two frozen rules.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR33.md VR33 §1"
+        },
+        {
+          "step": "Repeat both timing penalties.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR33.md §2"
+        },
+        {
+          "step": "Change ON only with matched 40 percent OFF change.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR33.md §3"
+        },
+        {
+          "step": "Separate failure from joint robustness.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR33.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR33.md No net effect assigned."
+        }
+      ]
+    },
+    "OBJ_34": {
+      "order": 34,
+      "title": "VR34 Does optimizing for intact ON predetermine the conclusion?",
+      "steps": [
+        {
+          "step": "Fit to the adverse active duration.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR34.md VR34 §1"
+        },
+        {
+          "step": "Cross-evaluate all three durations.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR34.md §2"
+        },
+        {
+          "step": "Optimize a single compromise across them.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR34.md §3"
+        },
+        {
+          "step": "Preserve the half-weight and cumulative comparison in all six streams.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR34.md §4"
+        },
+        {
+          "step": "Reconcile alternatives, compound decision, graph, limits and four next questions.",
+          "status": "DONE",
+          "owner": "SCI_CODEX",
+          "evidence": "vesicle_reuse/VR34.md No binary intact ON requirement."
+        }
+      ]
+    },
+    "MANDATE_STATE": "COMPLETE"
+  },
+  "CHECKPOINT": {
+    "last_verified_result": "VR1 through VR34. All 77 tabular exports and SVG match replay, 40 Atlas records and 129 declared relations verified. Lint warnings identical to base.",
+    "first_incomplete_work": "None in this run. Future directions inactive."
+  },
+  "handoffs": {
+    "VR1-F": {
+      "role": "Independent reader, host model medium, fresh brief, Explore First 3.5",
+      "question": "Which comparison should lead under the public evidence?",
+      "state": "Received. Separate coat lag and productive filling. Some earlier GABA concepts visible, not blind. VR1/VR2."
+    },
+    "VR5-G": {
+      "role": "Independent Galeno 2.0 and Explore First 3.5 method reader; exposed to related prompts",
+      "question": "Pharmacology if coat delay matters",
+      "state": "Received. No selective coat rescue identified. Folimycin for filling sensitivity. Conditional OV350 comparison if release is spared and reversal drifts, check K and E. Abstract-level, no free exposure or efficacy inference."
+    },
+    "VR12-F": {
+      "role": "Fresh method reader, Explore First 3.5 Experimental",
+      "question": "Invest next two hours where, given results on retrieval and restart?",
+      "state": "Received. Exposed to numerical verdict, not a blind reviewer. Adopt common history rule with asymmetric prior reuse. Substitute elapsed prior interval for unmeasured true inactivity. Prospective model only."
+    },
+    "VR13-T": {
+      "role": "Independent scoped technical review, no prior result, familiar topic",
+      "question": "Temporal indexing, units, screening and replay",
+      "state": "No timing or indexing objection. Retain per-expected-request ceiling. Adopted omission from work screen too. Compare nested policies on fit only. Added common slack to assess ceiling sensitivity."
+    }
+  },
+  "SINAPSI": {
+    "SINAPSI-20261231-E-LA": "31 Dec cutoff 07 CET, VR1. Sections 3.1-3.2 and 4. Move from class-specific states to first actual reuse. Check timely as well as total release. Persistence at matched reuse weakens reserve alone. Do not duplicate N33.",
+    "SINAPSI-20261231-R1-LA": "VR1. Compare both no-command conditions and retain evoked and spontaneous signals on both sides. A switch of sign or loss of evoked response blocks selectivity. N33 is voltage.",
+    "application": "VR1 points 1–4, first_check.tsv. VR2 points 2–4 and contrast_original.tsv compare gross probe with matched and resampled spontaneous controls. The latter are modeled, not tissue measurements. VR3 shows risk from silencing."
+  },
+  "WAVE_1_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "All 81 selected reserve settings admit excess modeled E cargo already at first E reuse. Their 29 distinct tuples cannot establish terminal selectivity.",
+    "artifacts": [
+      "vesicle_reuse/VR1.md"
+    ]
+  },
+  "WAVE_3_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "AP-2 loss slows retrieval of both transporters. Silencing can normalize both surface signals. A normalized second-to-first trace can hide smaller optical excursions.",
+    "artifacts": [
+      "vesicle_reuse/VR3.md"
+    ]
+  },
+  "WAVE_4_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No consistent AP2 RNA depletion in cortical PV despite Wwox and positive perturbation signals. HIP inhibitory mass one in mosaic.",
+    "artifacts": [
+      "vesicle_reuse/VR4.md"
+    ]
+  },
+  "WAVE_2_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "The five selected exceptions survive light spontaneous load. Higher load erodes baseline inhibitory cargo even with preserved fusions. Extra coat lag handled separately.",
+    "artifacts": [
+      "vesicle_reuse/VR2.md"
+    ]
+  },
+  "WAVE_6_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Syt3 depletion is not selective or transferable. Separate vesicle delivery from cargo.",
+    "artifacts": [
+      "vesicle_reuse/VR6.md"
+    ]
+  },
+  "WAVE_7_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "DOC2B is reference-sensitive in human organoids, a weaker case for evoked support.",
+    "artifacts": [
+      "vesicle_reuse/VR7.md"
+    ]
+  },
+  "WAVE_8_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Age mismatch blocks absolute train reconstruction.",
+    "artifacts": [
+      "vesicle_reuse/VR8.md"
+    ]
+  },
+  "WAVE_5_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Delay reduces reference cargo, apparent zero-bound failures are numerical at low background.",
+    "artifacts": [
+      "vesicle_reuse/VR5.md"
+    ]
+  },
+  "WAVE_9_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Equal half starts fail despite adequate baseline.",
+    "artifacts": [
+      "vesicle_reuse/VR9.md"
+    ]
+  },
+  "WAVE_10_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No common starting probability across 32 grid settings without lag.",
+    "artifacts": [
+      "vesicle_reuse/VR10.md"
+    ]
+  },
+  "WAVE_11_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Common states require permissive E tolerance on the grid tested.",
+    "artifacts": [
+      "vesicle_reuse/VR11.md"
+    ]
+  },
+  "WAVE_12_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Combined grid requires class separation under primary criteria.",
+    "artifacts": [
+      "vesicle_reuse/VR12.md"
+    ]
+  },
+  "WAVE_14_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Purified-vesicle timing can shift apart from final fusion yield.",
+    "artifacts": [
+      "vesicle_reuse/VR14.md"
+    ]
+  },
+  "WAVE_16_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Regional Sv2a is lower in hippocampal excitatory assignments but higher in cortical PV.",
+    "artifacts": [
+      "vesicle_reuse/VR16.md"
+    ]
+  },
+  "WAVE_17_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Hippocampal ratio concentrated in CA1/ProS.",
+    "artifacts": [
+      "vesicle_reuse/VR17.md"
+    ]
+  },
+  "WAVE_18_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Local signal survives family omissions, magnitude and transfer are unstable.",
+    "artifacts": [
+      "vesicle_reuse/VR18.md"
+    ]
+  },
+  "WAVE_19_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "0 new qualifications. Retain all 50 holds.",
+    "artifacts": [
+      "vesicle_reuse/VR19.md"
+    ]
+  },
+  "WAVE_13_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Two history-dependent exceptions after optimizing joint headroom.",
+    "artifacts": [
+      "vesicle_reuse/VR13.md"
+    ]
+  },
+  "WAVE_20_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Both exceptions withstand uniform slot choice but unequal gaps limit interpretation.",
+    "artifacts": [
+      "vesicle_reuse/VR20.md"
+    ]
+  },
+  "WAVE_21_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Two of fifty under synchronous command times, both requiring very unequal reserve.",
+    "artifacts": [
+      "vesicle_reuse/VR21.md"
+    ]
+  },
+  "WAVE_22_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Both synchronized exceptions fail a conditional early-window requirement.",
+    "artifacts": [
+      "vesicle_reuse/VR22.md"
+    ]
+  },
+  "WAVE_23_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Matched means do not support the synchronous exception on this grid.",
+    "artifacts": [
+      "vesicle_reuse/VR23.md"
+    ]
+  },
+  "WAVE_25_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Fast depression changes on both sides. Prioritized reuse remains a competing explanation.",
+    "artifacts": [
+      "vesicle_reuse/VR25.md"
+    ]
+  },
+  "WAVE_26_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "A modest preference for recent slots on I removes both synchronous exceptions.",
+    "artifacts": [
+      "vesicle_reuse/VR26.md"
+    ]
+  },
+  "WAVE_27_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "More E cargo need not imply more principal cell firing.",
+    "artifacts": [
+      "vesicle_reuse/VR27.md"
+    ]
+  },
+  "WAVE_15_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No common policy retains both windows at the two sensitivity weights.",
+    "artifacts": [
+      "vesicle_reuse/VR15.md"
+    ]
+  },
+  "WAVE_28_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "No early half-weight pass in eight selected synchronous examples.",
+    "artifacts": [
+      "vesicle_reuse/VR28.md"
+    ]
+  },
+  "WAVE_24_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "A delay to availability matters more than a mandatory loading delay for these exceptions.",
+    "artifacts": [
+      "vesicle_reuse/VR24.md"
+    ]
+  },
+  "WAVE_29_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Isolated OFF shortening fails at prompt return, conditional gains at delayed return.",
+    "artifacts": [
+      "vesicle_reuse/VR29.md"
+    ]
+  },
+  "WAVE_31_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Preserving ON retains one common solution at half weight under both OFF changes.",
+    "artifacts": [
+      "vesicle_reuse/VR31.md"
+    ]
+  },
+  "WAVE_32_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Both selected cumulative rules clear six new numerical streams.",
+    "artifacts": [
+      "vesicle_reuse/VR32.md"
+    ]
+  },
+  "WAVE_30_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Variable waits retain two exceptions but alter the performance of the simplest policy.",
+    "artifacts": [
+      "vesicle_reuse/VR30.md"
+    ]
+  },
+  "WAVE_33_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "Active duration changes timed cargo at fixed OFF on matched numerical histories. No chemical identified.",
+    "artifacts": [
+      "vesicle_reuse/VR33.md"
+    ]
+  },
+  "WAVE_34_RESULT": {
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": [],
+    "outcome": "A 70% rule transfers to intact ON in one pair. Even direct optimization at 60% fails on both pairs.",
+    "artifacts": [
+      "vesicle_reuse/VR34.md"
+    ]
+  },
+  "closed_utc": "2026-12-31T14:46:14+00:00",
+  "review": "34 public comparison cycles, 170 recorded steps. Explore First 3.5 Experimental. 77 tables and chart agree with replay, 40 Atlas records and 129 declared relations verified on checkpoint 603910053. No qualification, publication or ongoing activity."
+}

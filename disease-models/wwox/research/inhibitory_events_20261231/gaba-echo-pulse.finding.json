@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-pulse",
+  "source": "n70.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-lateoutput",
+    "finding:gaba-echo-schedule"
+  ],
+  "context": "Two recorded three-cell pathways in mouse slices.",
+  "endpoint": "Ordinal of the next driven event",
+  "finding": "The next middle command changes from the first to the ninth across delay conditions.",
+  "limits": "Not the same load. A single spike flag can lack precise time.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "1295f87c91a943109334ee795b8c90b3032b0911",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

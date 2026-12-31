@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-lateoutput",
+  "source": "n72.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-pulse",
+    "finding:gaba-echo-sensitivity"
+  ],
+  "context": "Two targeted three-cell mouse pathways.",
+  "endpoint": "Background cost of a late template fit",
+  "finding": "For one first-command series, median final fit 559 \u00b5V, archived background 470 and median paired difference 7.4.",
+  "limits": "Sixteen trials on this path, second path lacks fits. No estimate of natural recruitment.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "703408cd0d6702709e7db56bfe7a6dd3c84b00ed",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

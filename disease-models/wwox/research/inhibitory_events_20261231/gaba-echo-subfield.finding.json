@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-subfield",
+  "source": "n30.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-uptake",
+    "finding:gaba-echo-adenosine"
+  ],
+  "context": "P17 neuronal deletion and independent marker reference.",
+  "endpoint": "Localization of lower Adora1",
+  "finding": "Lower Adora1 in matched excitatory nuclei does not establish a CA3-selective change.",
+  "limits": "One pool. Marker transfer across ages and preparation types.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684",
+    "geo-gse74985"
+  ],
+  "source_blob": "03fb06e1e1f7ffcc655011d7d4aeb6fb21409fd3",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

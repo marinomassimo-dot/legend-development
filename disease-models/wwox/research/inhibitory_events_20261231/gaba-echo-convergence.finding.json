@@ -1,0 +1,32 @@
+{
+  "id": "gaba-echo-convergence",
+  "source": "n76.md",
+  "classification": "HYPOTHESIS",
+  "topics": [
+    "WWOX",
+    "GABBR2",
+    "KCNJ3",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-subunits",
+    "finding:gaba-echo-channel"
+  ],
+  "context": "External comparisons of receptor turnover, deletion and transmitter metabolism.",
+  "endpoint": "H-ECHO-06 \u00b7 Shared output limitation",
+  "finding": "A weak postsynaptic potassium response could coexist with apparently preserved presynaptic regulation.",
+  "limits": "Different models. Higher organoid GABBR2 RNA need not raise a functional receptor.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-24114844",
+    "pmid-15240800",
+    "pmid-20570675",
+    "geo-gse156243"
+  ],
+  "source_blob": "56dadf4787cc79a1ef7d8de29753a6e72e02d11f",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

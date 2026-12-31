@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-adenosine",
+  "source": "n75.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-glia",
+    "finding:gaba-echo-subunits"
+  ],
+  "context": "WiBR3 human WWOX KO organoid sequence.",
+  "endpoint": "ADORA1 per reference",
+  "finding": "Three adjacent common regions fall to about 0.725 by read depth. Two synaptic references give 0.915 and 1.019.",
+  "limits": "Regions share molecules and samples. No selective splice effect or synaptic action established.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "97ceb94b36ea5a1cac8b927035c5f4543a220711",
+  "line": 8,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reuse-docking",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR25.md",
+  "source_blob": "656c318e4d4aa2838d5395a7da71256ca5527240",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:vesicle-reuse-priority",
+    "finding:vesicle-reuse-blockade"
+  ],
+  "context": "Cerebellar glutamatergic input onto interneurons.",
+  "endpoint": "Does pool identity matter during recovery?",
+  "finding": "First and late recovery tests diverge after blockade. Preferential reuse is a competing account.",
+  "limits": "Inhibitory terminal output was not measured. No WWOX strain or binding selectivity.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-37009220"
+  ],
+  "show_limits": true
+}

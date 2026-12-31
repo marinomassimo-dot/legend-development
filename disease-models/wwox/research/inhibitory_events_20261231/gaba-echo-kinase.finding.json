@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-kinase",
+  "source": "n90.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADK"
+  ],
+  "related": [
+    "finding:gaba-echo-kinase-human",
+    "finding:gaba-echo-kinase-support"
+  ],
+  "context": "P17 mouse hippocampus and cortex.",
+  "endpoint": "Adk short over long transcript estimates",
+  "finding": "Conditional models 0.436, 0.483 and 0.485 versus matched controls. Global hippocampal comparison 0.982.",
+  "limits": "Mixed tissue, shared reference sequence, no activity assignment or guarantee of distinct animals across regions.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "55813af5a44d2c5252912fe9dd48d062101e5896",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

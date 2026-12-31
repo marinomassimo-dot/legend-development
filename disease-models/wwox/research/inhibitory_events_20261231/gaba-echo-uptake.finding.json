@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-uptake",
+  "source": "n26.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SLC6A1",
+    "SLC6A11",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-glia",
+    "finding:gaba-echo-subfield"
+  ],
+  "context": "P17 mouse hippocampus, neuronal Wwox deletion.",
+  "endpoint": "Transporter split under matched marker evidence",
+  "finding": "Similar total Slc6a1 counts coexist with opposite transporter shifts in astrocyte-enriched nuclei.",
+  "limits": "One pool per group. No astrocyte-autonomous loss, uptake or surface abundance demonstrated.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684"
+  ],
+  "source_blob": "0228d7162f9e21d6739234442e3730f0a1c28b98",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

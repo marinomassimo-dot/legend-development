@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-adaptor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR3.md",
+  "source_blob": "798aace91d54a2d2e7ac42a0cf4b830a7bfa879b",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "VGAT",
+    "VGLUT1",
+    "AP2"
+  ],
+  "related": [
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-coat-control",
+    "finding:vesicle-reuse-challenge"
+  ],
+  "context": "Public mouse hippocampal cultures after loss of AP-2 mu.",
+  "endpoint": "Does cargo recovery differ by transporter?",
+  "finding": "Mean times increase 2.42-fold for VGAT and 2.20-fold for VGLUT1. Medians reverse that ordering.",
+  "limits": "Image counts diverge from some captions. Neither specificity nor WWOX transfer established.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-35014951"
+  ],
+  "show_limits": true
+}

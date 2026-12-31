@@ -1,0 +1,29 @@
+{
+  "id": "vesicle-reuse-matched",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR33.md",
+  "source_blob": "3d019fabb8168deecde7331b4b972ae8f0f4faaf",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-preserved-time",
+    "finding:vesicle-reuse-fixed",
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-receiver"
+  ],
+  "context": "Frozen selected restart policies, same 40% OFF cut at 64 vs 18.",
+  "endpoint": "Does active lifetime change earlier gain at fixed pause shortening?",
+  "finding": "Modeled I gain at half weight spans 4.91 to 4.99 points with intact ON versus 0.90 to 1.00 with 60% retained.",
+  "limits": "E increases too. Six simulation streams reuse one source. No exposed WWOX terminals.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,7 @@
+unit	before	after	pairs	valid3	higher3	higher3_doubleB2	higher3_lowerA1	higher3_lowerA1syn
+line	early	next	4	4	0	0	0	0
+line	early	late	4	4	2	2	0	0
+line	next	late	3	3	0	0	0	0
+composite	early	next	6	6	2	2	0	0
+composite	early	late	3	3	0	0	0	0
+composite	next	late	1	1	0	0	0	0

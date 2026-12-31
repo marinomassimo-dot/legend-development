@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-targeting",
+  "source": "n59.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1",
+    "APP"
+  ],
+  "related": [
+    "finding:gaba-echo-address",
+    "finding:gaba-echo-paths"
+  ],
+  "context": "External receptor targeting and function.",
+  "endpoint": "One retained extracellular domain",
+  "finding": "Losing one domain need not abolish targeting or suppression.",
+  "limits": "Targeting and functional responses come from distinct perturbations.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-20107064",
+    "pmid-30902970"
+  ],
+  "source_blob": "ecc9d07e40bda81ccbb3e194c4caca3c8428f8cc",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

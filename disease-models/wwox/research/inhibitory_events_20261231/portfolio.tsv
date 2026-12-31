@@ -1,0 +1,91 @@
+id	components	mechanism_rank	delivery_rank	protection	activation	endurance	recovery	stability	group
+nam-pyruvate	2	1	7	Indirect	Gap	Gap	Gap	Gap	Component comparisons on distinct endpoints
+nac-sfn	2	1	3	Indirect	Gap	Mixed	Gap	Indirect	Component comparisons on distinct endpoints
+creatine-pyruvate	2	3	7	Gap	Indirect	Gap	Gap	Gap	Time-resolved functional comparisons
+alcar-ala	2	3	7	Gap	Gap	Indirect	Mixed	Gap	Time-resolved functional comparisons
+sfn-creatine	2	3	3	Indirect	Indirect	Gap	Gap	Inconclusive	Time-resolved functional comparisons
+gln-pyruvate	2	3	7	Gap	Gap	Indirect	Indirect	Indirect	Time-resolved functional comparisons
+nam-creatine	2	7	1	Indirect	Indirect	Gap	Gap	Gap	Reserve after a separate constraint
+nac-creatine	2	7	1	Gap	Indirect	Indirect	Gap	Gap	Reserve after a separate constraint
+creatine-coq	2	9	7	Indirect	Indirect	Gap	Gap	Gap	Transfer from another endpoint or model
+b2-naca	2	9	18	Indirect	Gap	Gap	Gap	Gap	Transfer from another endpoint or model
+omaveloxolone-aebsf	2	9	18	Indirect	Gap	Gap	Gap	Indirect	Transfer from another endpoint or model
+pyruvate-dca	2	9	18	Indirect	Gap	Gap	Indirect	Indirect	Transfer from another endpoint or model
+b2-ubiquinol	2	13	7	Gap	Gap	Gap	Gap	Gap	Localize the residual deficit first
+pyruvate-nac	2	13	18	Inconclusive	Gap	Indirect	Gap	Gap	Localize the residual deficit first
+nr-pyruvate	2	13	18	Gap	Gap	Gap	Gap	Gap	Localize the residual deficit first
+nr-creatine	2	13	7	Gap	Indirect	Gap	Gap	Gap	Localize the residual deficit first
+alcar-creatine	2	13	7	Gap	Indirect	Inconclusive	Gap	Gap	Localize the residual deficit first
+pyruvate-sfn	2	13	18	Indirect	Gap	Gap	Indirect	Gap	Localize the residual deficit first
+thiamine-pyruvate	2	13	18	Gap	Gap	Gap	Gap	Gap	Localize the residual deficit first
+bhb-creatine	2	13	3	Gap	Indirect	Gap	Indirect	Gap	Localize the residual deficit first
+nac-probenecid	2	21	7	Gap	Indirect	Gap	Gap	Gap	Delivery controls with functional confounding
+ascorbate-tocopherol	2	21	3	Indirect	Indirect	Gap	Gap	Mixed	Delivery controls with functional confounding
+lactate-pyruvate	2	23	18	Gap	Gap	Indirect	Gap	Gap	Conditional mechanism controls
+nam-nac	2	23	7	Indirect	Gap	Gap	Gap	Gap	Conditional mechanism controls
+pyruvate-ag1	2	23	18	Indirect	Gap	Gap	Gap	Indirect	Conditional mechanism controls
+nam-my9b	2	23	18	Indirect	Gap	Gap	Gap	Gap	Conditional mechanism controls
+pyruvate-az67	2	23	18	Gap	Gap	Gap	Gap	Gap	Conditional mechanism controls
+pyruvate-s1qel	2	23	18	Gap	Gap	Gap	Gap	Gap	Conditional mechanism controls
+creatine-lactate	2	23	18	Gap	Indirect	Indirect	Gap	Gap	Conditional mechanism controls
+ag1-gsk2795039	2	23	18	Gap	Gap	Gap	Gap	Gap	Conditional mechanism controls
+tic-nac	2	23	18	Indirect	Gap	Gap	Gap	Gap	Conditional mechanism controls
+nac-ascorbate	2	23	7	Mixed	Indirect	Gap	Gap	Gap	Conditional mechanism controls
+cpr1b-creatine	2	23	18	Gap	Indirect	Gap	Gap	Gap	Conditional mechanism controls
+mim111-creatine	2	23	18	Gap	Indirect	Gap	Gap	Gap	Conditional mechanism controls
+nb6-pyruvate	2	23	18	Gap	Gap	Gap	Gap	Gap	Conditional mechanism controls
+nam-pyruvate-coq	3	36	18	Indirect	Gap	Gap	Gap	Gap	Resolve simpler two-component alternatives
+b2-ubiquinol-creatine	3	36	18	Gap	Indirect	Gap	Gap	Gap	Resolve simpler two-component alternatives
+creatine-pyruvate-nac	3	36	18	Gap	Indirect	Indirect	Gap	Gap	Resolve simpler two-component alternatives
+creatine-lactate-pyruvate	3	39	18	Gap	Indirect	Indirect	Gap	Gap	Resolve overlapping substrate contributions
+c7-bhb	2	39	18	Gap	Gap	Gap	Gap	Indirect	Resolve overlapping substrate contributions
+b2-ascorbate	2	NA	NA	Indirect	Indirect	Gap	Gap	Gap	On hold
+b2-coq	2	NA	NA	Indirect	Gap	Gap	Gap	Gap	On hold
+b2-idebenone	2	NA	NA	Indirect	Gap	Gap	Gap	Gap	On hold
+b2-vatiquinone	2	NA	NA	Mixed	Gap	Gap	Gap	Gap	On hold
+nac-ceftriaxone	2	NA	NA	Indirect	Gap	Gap	Mixed	Gap	On hold
+thiamine-biotin	2	NA	NA	Indirect	Gap	Gap	Indirect	Gap	On hold
+nadph-nac	2	NA	NA	Indirect	Gap	Gap	Gap	Gap	On hold
+nam-sfn	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+nam-pyruvate-sfn	3	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+pyruvate-nb4746	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+aut00206-pyruvate	2	NA	NA	Gap	Indirect	Gap	Gap	Gap	On hold
+aut00206-creatine	2	NA	NA	Gap	Mixed	Gap	Gap	Gap	On hold
+aut00206-pyruvate-creatine	3	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+perampanel-ubiquinol	2	NA	NA	Indirect	Gap	Gap	Gap	Gap	On hold
+ov350-creatine	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+nac-sfn-creatine	3	NA	NA	Indirect	Indirect	Gap	Gap	Gap	On hold
+selenite-nac	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+selenite-tocopherol	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+nac-sb3ct	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+gln-creatine	2	NA	NA	Gap	Indirect	Mixed	Gap	Gap	On hold
+gln-perampanel	2	NA	NA	Gap	Gap	Gap	Indirect	Gap	On hold
+creatine-ala	2	NA	NA	Indirect	Indirect	Gap	Gap	Gap	On hold
+nv354-creatine	2	NA	NA	Mixed	Gap	Gap	Gap	Gap	On hold
+tatbck-creatine	2	NA	NA	Indirect	Gap	Gap	Gap	Gap	On hold
+ggc-sfn	2	NA	NA	Inconclusive	Gap	Gap	Gap	Gap	On hold
+nac-dmf	2	NA	NA	Mixed	Gap	Gap	Gap	Gap	On hold
+sfn-selenite	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+nac-jnj54175446	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+bbp671-bhb	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+retigabine-bhb	2	NA	NA	Gap	Inconclusive	Gap	Gap	Gap	On hold
+b5-pz2891	2	NA	NA	Indirect	Gap	Gap	Gap	Gap	On hold
+c10-perampanel	2	NA	NA	Gap	Inconclusive	Gap	Gap	Indirect	On hold
+c8-c10	2	NA	NA	Mixed	Gap	Gap	Gap	Mixed	On hold
+ganaxolone-tiagabine	2	NA	NA	Gap	Gap	Gap	Gap	Inconclusive	On hold
+pyruvate-s3qel2	2	NA	NA	Gap	Gap	Indirect	Gap	Gap	On hold
+pyruvate-gpt	2	NA	NA	Gap	Indirect	Gap	Indirect	Gap	On hold
+pyruvate-ddl920	2	NA	NA	Gap	Gap	Gap	Gap	Indirect	On hold
+eu1180453-creatine	2	NA	NA	Gap	Indirect	Gap	Gap	Gap	On hold
+zln005-creatine	2	NA	NA	Gap	Indirect	Gap	Gap	Gap	On hold
+8015p2-creatine	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+pw1028-creatine	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+pw0204-creatine	2	NA	NA	Gap	Indirect	Inconclusive	Gap	Gap	On hold
+relutrigine-creatine	2	NA	NA	Gap	Gap	Indirect	Gap	Gap	On hold
+roscovitine-egta-am	2	NA	NA	Gap	Indirect	Gap	Gap	Gap	On hold
+aut00206-ov350	2	NA	NA	Gap	Indirect	Indirect	Gap	Gap	On hold
+aut00206-ov4071	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+ganaxolone-ov350	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+azd7325-ov350	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold
+memantine-fp802	2	NA	NA	Gap	Gap	Gap	Gap	Inconclusive	On hold
+aut00206-nac	2	NA	NA	Gap	Gap	Gap	Gap	Gap	On hold

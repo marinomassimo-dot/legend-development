@@ -1,0 +1,7 @@
+# Original trace check
+
+All fifteen eligible connections in [N61](n61.md). Extract the 125, 250 and 1,000 ms sweeps with no intervening command. Keep the N61 one-minute optimal assignment frozen and show the unmatched support, regardless of amplitude. Confirm driver command, detector timestamp, raw sender waveform, local absence of command on recipient and physical units before interpreting transients. Only same-sweep comparisons of traces are paired within a history.
+
+Primary diagnostic in current clamp, reference the somatic spike time. Measure mean voltage over +3 to +10 ms less −10 to −2 ms and invert, then compare one second minus short. Separate the first event, the return and their difference. Check adjacent early and late windows, shifted returns at −40 and −80 ms and shifted first pulses if available. A signal in a shifted slot is not an independent trial. More ongoing activity after the short interval could contribute to it. Do not select events on postsynaptic success, spike synchrony, favorable signs or template fit beyond the original eligibility. Record any overlap, dropped series and sensitivity to common support.
+
+A robust positive direction in original voltage beyond comparable baseline differences would make a timing measurement worthwhile, not establish a pool mechanism. A disagreement or a similar contrast before the probe leaves it open. No axonal arrival, ligand or target chloride measurement. No new biological units.

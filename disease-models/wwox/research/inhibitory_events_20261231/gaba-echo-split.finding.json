@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-split",
+  "source": "n82.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:gaba-echo-development",
+    "finding:gaba-echo-pool"
+  ],
+  "context": "Mixed WiBR3 samples versus the external developmental comparison.",
+  "endpoint": "Balance of two receptor transcripts",
+  "finding": "GABBR2/ADORA1 3.045 decomposes into 2.191 times 1.389 via GABBR1.",
+  "limits": "Some external age pairs meet both components. Shared terms cannot count as confirmation.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse150123",
+    "geo-gse156243"
+  ],
+  "source_blob": "ed804e3a12cd430d06b6c40e67dce9fbf9852466",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

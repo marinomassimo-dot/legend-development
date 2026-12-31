@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-sensitivity",
+  "source": "n18.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-late",
+    "finding:gaba-echo-blank"
+  ],
+  "context": "Injected waveforms on recorded mouse backgrounds.",
+  "endpoint": "Event detection limits",
+  "finding": "A matched positive imposed event changes the call rate by 0.093 at 3 pA versus 0.664 at 8 pA.",
+  "limits": "Simulation conditional on injection assumptions. No observed delayed transmitter amount.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "871b2b947dd5b32c0ce79add6ddab4ae06a56f7c",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

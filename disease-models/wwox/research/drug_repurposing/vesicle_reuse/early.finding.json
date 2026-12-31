@@ -1,0 +1,28 @@
+{
+  "id": "vesicle-reuse-early",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR28.md",
+  "source_blob": "eed9d16b6515d51d0a4e105bcb7b545eea0653a7",
+  "line": 5,
+  "topics": [
+    "V-ATPase",
+    "GABA",
+    "Synaptic recovery"
+  ],
+  "related": [
+    "finding:vesicle-reuse-window",
+    "finding:vesicle-reuse-priority",
+    "finding:vesicle-reuse-receiver"
+  ],
+  "context": "Earlier fusion sensitivity on eight selected cases.",
+  "endpoint": "Can a recent-slot bias on E rescue the earlier window?",
+  "finding": "No case permits the half-weight timing check. The largest separately optimized weight is about 0.419.",
+  "limits": "This weight has no calibrated biological units. Binary filling can eliminate the penalty.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-42971968"
+  ],
+  "show_limits": true
+}

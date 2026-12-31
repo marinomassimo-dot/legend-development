@@ -1,0 +1,29 @@
+{
+  "id": "gaba-echo-zone",
+  "source": "n89.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADK",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-subfield",
+    "finding:gaba-echo-kinase"
+  ],
+  "context": "P17 pooled nuclei.",
+  "endpoint": "Regional sensitivity",
+  "finding": "The largest relative Adk and Adora1 declines map to different putative classes.",
+  "limits": "Expression-based identity and no localization of active enzyme.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684",
+    "geo-gse74985"
+  ],
+  "source_blob": "2b5154858ea3c023bfbb93fa7c8b207ac28c47a6",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

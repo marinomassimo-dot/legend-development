@@ -1,0 +1,30 @@
+{
+  "id": "vesicle-reuse-sensor",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "VR7.md",
+  "source_blob": "ad58f1eb8342ca574facc337abdd842eb346a5b1",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "WWOX",
+    "DOC2B"
+  ],
+  "related": [
+    "finding:vesicle-reuse-resupply",
+    "finding:vesicle-reuse-miniature",
+    "finding:vesicle-reuse-sv-transfer"
+  ],
+  "context": "Mouse tissue and human cerebral organoids.",
+  "endpoint": "How specific is the transfer of a selected deficit?",
+  "finding": "Fourteen of forty comparison genes matched on source abundance, deficit and destination baseline fall at least as far as DOC2B.",
+  "limits": "Post hoc positive-count subset. Symbols linked directly, no complete orthology analysis.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243"
+  ],
+  "show_limits": true
+}

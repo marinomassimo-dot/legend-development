@@ -1,0 +1,233 @@
+goal	compound	priorRank	score	qualified	shift	reason
+crisi	Ganaxolone	1	56	no	0	Native reversal, K and spike control before attributing a weaker current to low release.
+crisi	Perampanel	2	55	no	0	No compound-specific increment from the reuse comparison.
+crisi	Memantina	3	51	no	0	No compound-specific increment from the reuse comparison.
+crisi	Cannabidiolo purificato	4	51	no	0	No compound-specific increment from the reuse comparison.
+crisi	Bexicaserin	5	49	no	0	No compound-specific increment from the reuse comparison.
+crisi	Brivaracetam	6	48	no	0	VR16–18. Target RNA diverges by assignment. Check inhibitory and excitatory absolute output, exposure and real reuse.
+crisi	Clobazam	6	48	no	0	No compound-specific increment from the reuse comparison.
+crisi	Lacosamide	6	48	no	0	No compound-specific increment from the reuse comparison.
+crisi	Levetiracetam	6	48	no	0	VR16–18. Target RNA diverges by assignment. Check inhibitory and excitatory absolute output, exposure and real reuse.
+crisi	Etosuccimide	10	48	no	0	No compound-specific increment from the reuse comparison.
+crisi	Fenfluramina	11	46	no	0	No compound-specific increment from the reuse comparison.
+crisi	Radiprodil	12	45	no	0	No compound-specific increment from the reuse comparison.
+crisi	Lamotrigina	13	45	no	0	No compound-specific increment from the reuse comparison.
+crisi	Soticlestat	14	43	no	0	No compound-specific increment from the reuse comparison.
+crisi	Valproato	15	43	no	0	No compound-specific increment from the reuse comparison.
+crisi	Rufinamide	16	42	no	0	No compound-specific increment from the reuse comparison.
+crisi	Topiramato	16	42	no	0	No compound-specific increment from the reuse comparison.
+crisi	Ketamina	18	42	no	0	No compound-specific increment from the reuse comparison.
+crisi	Azetukalner	19	41	no	0	No compound-specific increment from the reuse comparison.
+crisi	Riluzolo	20	41	no	0	No compound-specific increment from the reuse comparison.
+crisi	Pregabalin	21	40	no	0	No compound-specific increment from the reuse comparison.
+crisi	Oxcarbazepina	22	40	no	0	No compound-specific increment from the reuse comparison.
+crisi	Sultiame	23	39	no	0	No compound-specific increment from the reuse comparison.
+crisi	Destrometorfano	24	39	no	0	No compound-specific increment from the reuse comparison.
+crisi	Fenitoina	25	38	no	0	No compound-specific increment from the reuse comparison.
+crisi	Anakinra	26	37	no	0	No compound-specific increment from the reuse comparison.
+crisi	Stiripentolo	26	37	no	0	No compound-specific increment from the reuse comparison.
+crisi	Acetazolamide	28	37	no	0	No compound-specific increment from the reuse comparison.
+crisi	Felbamato	28	37	no	0	No compound-specific increment from the reuse comparison.
+crisi	Omaveloxolone	28	37	no	0	No compound-specific increment from the reuse comparison.
+crisi	RAP-219	31	36	no	0	No compound-specific increment from the reuse comparison.
+crisi	D-β-idrossibutirrato	32	36	no	0	No compound-specific increment from the reuse comparison.
+crisi	Trieptanoina	33	34	no	0	No compound-specific increment from the reuse comparison.
+crisi	CLP290	34	32	no	0	No compound-specific increment from the reuse comparison.
+crisi	Zonisamide	34	32	no	0	No compound-specific increment from the reuse comparison.
+crisi	AUT00206	36	31	no	0	Disentangle newly recruited spikes and failed opportunities from occupancy before assigning recovery.
+crisi	Minociclina	36	31	no	0	No compound-specific increment from the reuse comparison.
+crisi	Cenobamato	38	31	no	0	No compound-specific increment from the reuse comparison.
+crisi	OV350	38	31	no	0	Native reversal, K and spike control before attributing a weaker current to low release.
+crisi	Piperina	38	31	no	0	No compound-specific increment from the reuse comparison.
+crisi	Vigabatrin	38	31	no	0	Measure cargo in both classes and release per successful fusion after equal challenge.
+crisi	Gaboxadol	42	30	no	0	No compound-specific increment from the reuse comparison.
+crisi	N-acetilcisteina	42	30	no	0	Separate prevention or reserve from a change in ongoing state and transfer to repeated output.
+crisi	JZP6979	44	29	no	0	No compound-specific increment from the reuse comparison.
+crisi	Mecasermina	44	29	no	0	No compound-specific increment from the reuse comparison.
+crisi	Retigabina	44	29	no	0	No compound-specific increment from the reuse comparison.
+crisi	Arbaclofen	47	28	no	0	No compound-specific increment from the reuse comparison.
+crisi	Metformina	47	28	no	0	No compound-specific increment from the reuse comparison.
+crisi	Pioglitazone	47	28	no	0	No compound-specific increment from the reuse comparison.
+crisi	Z218484536	47	28	no	0	No compound-specific increment from the reuse comparison.
+crisi	Creatina	51	28	no	0	VR5–12. Test energy at equal useful work and first reuse. A change in the starting reserve is insufficient.
+crisi	Litio	51	28	no	0	No compound-specific increment from the reuse comparison.
+crisi	WNK463	51	28	no	0	No compound-specific increment from the reuse comparison.
+crisi	CDDO-EA	54	27	no	0	No compound-specific increment from the reuse comparison.
+crisi	Glicina	55	27	no	0	No compound-specific increment from the reuse comparison.
+crisi	Tiagabina	56	26	no	0	No compound-specific increment from the reuse comparison.
+crisi	Tiamina	57	25	no	0	No compound-specific increment from the reuse comparison.
+crisi	Olesoxime	58	24	no	0	No compound-specific increment from the reuse comparison.
+crisi	Fenilbutirrato sodico	59	24	no	0	No compound-specific increment from the reuse comparison.
+crisi	Glicerolo fenilbutirrato	59	24	no	0	No compound-specific increment from the reuse comparison.
+crisi	Tideglusib	59	24	no	0	No compound-specific increment from the reuse comparison.
+crisi	Uridina triacetato	59	24	no	0	No compound-specific increment from the reuse comparison.
+crisi	XPC-837	59	24	no	0	No compound-specific increment from the reuse comparison.
+crisi	Acido folinico	64	23	no	0	No compound-specific increment from the reuse comparison.
+crisi	Dicloroacetato	65	22	no	0	No compound-specific increment from the reuse comparison.
+crisi	L-serina	66	22	no	0	No compound-specific increment from the reuse comparison.
+crisi	Ubichinolo-10	66	22	no	0	No compound-specific increment from the reuse comparison.
+crisi	eNRG1 ricombinante	68	21	no	0	No compound-specific increment from the reuse comparison.
+crisi	XPC-5462	68	21	no	0	No compound-specific increment from the reuse comparison.
+crisi	XPC-7224	68	21	no	0	No compound-specific increment from the reuse comparison.
+crisi	Fasudil	71	20	no	0	No compound-specific increment from the reuse comparison.
+crisi	Ribitolo	71	20	no	0	No compound-specific increment from the reuse comparison.
+crisi	Nicotinamide riboside cloruro	73	20	no	0	No compound-specific increment from the reuse comparison.
+crisi	Taurina	74	19	no	0	No compound-specific increment from the reuse comparison.
+crisi	Tipepidina	74	19	no	0	No compound-specific increment from the reuse comparison.
+crisi	OV4071	76	19	no	0	No compound-specific increment from the reuse comparison.
+crisi	Acetil-L-carnitina	77	18	no	0	No compound-specific increment from the reuse comparison.
+crisi	Riboflavina	78	18	no	0	Separate prevention or reserve from a change in ongoing state and transfer to repeated output.
+crisi	Citicolina	79	17	no	0	No compound-specific increment from the reuse comparison.
+crisi	Acadesina	80	17	no	0	No compound-specific increment from the reuse comparison.
+crisi	Piruvato sodico	80	17	no	0	VR5–12. Test energy at equal useful work and first reuse. A change in the starting reserve is insufficient.
+crisi	2-deossi-D-glucosio	82	16	no	0	No compound-specific increment from the reuse comparison.
+crisi	Ataluren	82	16	no	0	No compound-specific increment from the reuse comparison.
+crisi	D-biotina	82	16	no	0	No compound-specific increment from the reuse comparison.
+crisi	L-citrullina	82	16	no	0	No compound-specific increment from the reuse comparison.
+crisi	Amlexanox	86	16	no	0	No compound-specific increment from the reuse comparison.
+crisi	Zatolmilast	86	16	no	0	No compound-specific increment from the reuse comparison.
+crisi	Idebenone	88	15	no	0	No compound-specific increment from the reuse comparison.
+crisi	DHA non esterificato	89	15	no	0	No compound-specific increment from the reuse comparison.
+crisi	Pridopidina	89	15	no	0	No compound-specific increment from the reuse comparison.
+crisi	Arimoclomol	91	14	no	0	No compound-specific increment from the reuse comparison.
+crisi	D-serina	92	14	no	0	No compound-specific increment from the reuse comparison.
+crisi	Elamipretide	92	14	no	0	No compound-specific increment from the reuse comparison.
+crisi	γ-L-glutammil-L-cisteina	94	13	no	0	No compound-specific increment from the reuse comparison.
+crisi	BRD3731	95	13	no	0	No compound-specific increment from the reuse comparison.
+crisi	Geranilgeraniolo	95	13	no	0	No compound-specific increment from the reuse comparison.
+crisi	Cimaglermin alfa	97	12	no	0	No compound-specific increment from the reuse comparison.
+crisi	Trealosio	97	12	no	0	No compound-specific increment from the reuse comparison.
+crisi	Ambroxolo	99	11	no	0	No compound-specific increment from the reuse comparison.
+crisi	Exaluren	99	11	no	0	No compound-specific increment from the reuse comparison.
+crisi	CHIR98014	101	10	no	0	No compound-specific increment from the reuse comparison.
+crisi	Clemastina	101	10	no	0	No compound-specific increment from the reuse comparison.
+crisi	Fosgonimeton	101	10	no	0	No compound-specific increment from the reuse comparison.
+crisi	C458	104	9	no	0	No compound-specific increment from the reuse comparison.
+crisi	ISRIB	104	9	no	0	No compound-specific increment from the reuse comparison.
+crisi	EPI-589	106	9	no	0	No compound-specific increment from the reuse comparison.
+crisi	Palbociclib	107	7	no	0	No compound-specific increment from the reuse comparison.
+crisi	TUDCA	107	7	no	0	No compound-specific increment from the reuse comparison.
+crisi	P110-TAT	109	7	no	0	No compound-specific increment from the reuse comparison.
+crisi	LKE	110	5	no	0	No compound-specific increment from the reuse comparison.
+crisi	D-ribosio	111	4	no	0	No compound-specific increment from the reuse comparison.
+crisi	EN4	111	4	no	0	No compound-specific increment from the reuse comparison.
+crisi	MYCi975	111	4	no	0	No compound-specific increment from the reuse comparison.
+crisi	Nutlin-3a	111	4	no	0	No compound-specific increment from the reuse comparison.
+crisi	BTX-A51	115	2	no	0	No compound-specific increment from the reuse comparison.
+crisi	Sobetirome	115	2	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Litio	1	44	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Metformina	2	40	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	BTX-A51	3	39	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	L-serina	4	39	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Trieptanoina	5	37	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Omaveloxolone	6	37	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Creatina	7	36	no	0	VR5–12. Test energy at equal useful work and first reuse. A change in the starting reserve is insufficient.
+sviluppo	Nicotinamide riboside cloruro	8	36	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Tiamina	9	35	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Ubichinolo-10	9	35	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Arimoclomol	11	35	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Fenilbutirrato sodico	11	35	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Uridina triacetato	11	35	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	N-acetilcisteina	14	34	no	0	Separate prevention or reserve from a change in ongoing state and transfer to repeated output.
+sviluppo	Olesoxime	14	34	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Riboflavina	14	34	no	0	Separate prevention or reserve from a change in ongoing state and transfer to repeated output.
+sviluppo	Glicerolo fenilbutirrato	17	34	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Ribitolo	17	34	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Acido folinico	19	33	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Mecasermina	19	33	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Acetil-L-carnitina	21	32	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	L-citrullina	21	32	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Minociclina	21	32	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Tideglusib	21	32	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Clemastina	25	32	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Ganaxolone	25	32	no	0	Native reversal, K and spike control before attributing a weaker current to low release.
+sviluppo	Pioglitazone	25	32	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Anakinra	28	31	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Riluzolo	28	31	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Citicolina	30	30	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Zonisamide	30	30	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	D-biotina	32	30	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Elamipretide	32	30	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	eNRG1 ricombinante	32	30	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Amlexanox	35	29	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	D-serina	35	29	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	γ-L-glutammil-L-cisteina	35	29	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Ataluren	38	29	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Geranilgeraniolo	38	29	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Idebenone	38	29	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Dicloroacetato	41	28	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	OV350	41	28	no	0	Native reversal, K and spike control before attributing a weaker current to low release.
+sviluppo	BRD3731	43	28	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Stiripentolo	43	28	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Zatolmilast	43	28	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	CHIR98014	46	27	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Etosuccimide	46	27	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	D-ribosio	48	27	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	D-β-idrossibutirrato	49	26	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Exaluren	49	26	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Piruvato sodico	49	26	no	0	VR5–12. Test energy at equal useful work and first reuse. A change in the starting reserve is insufficient.
+sviluppo	Ambroxolo	52	26	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	DHA non esterificato	52	26	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	TUDCA	52	26	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Brivaracetam	55	25	no	0	VR16–18. Target RNA diverges by assignment. Check inhibitory and excitatory absolute output, exposure and real reuse.
+sviluppo	Fasudil	55	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Fenfluramina	55	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Sobetirome	55	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Arbaclofen	59	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Lacosamide	59	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Piperina	59	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Pridopidina	59	25	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Levetiracetam	63	24	no	0	VR16–18. Target RNA diverges by assignment. Check inhibitory and excitatory absolute output, exposure and real reuse.
+sviluppo	Radiprodil	63	24	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Taurina	63	24	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Cannabidiolo purificato	66	24	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Trealosio	66	24	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Acetazolamide	68	23	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Destrometorfano	68	23	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	EN4	68	23	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Lamotrigina	68	23	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Memantina	68	23	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	CDDO-EA	73	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	EPI-589	73	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Fosgonimeton	73	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Palbociclib	73	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	ISRIB	77	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	P110-TAT	77	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Soticlestat	77	22	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	CLP290	80	21	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Gaboxadol	81	21	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Glicina	81	21	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	LKE	81	21	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Valproato	81	21	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Bexicaserin	85	20	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Clobazam	85	20	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Oxcarbazepina	85	20	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Pregabalin	85	20	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Topiramato	85	20	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Acadesina	90	19	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	C458	90	19	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Perampanel	92	18	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Nutlin-3a	93	18	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Rufinamide	94	17	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Felbamato	95	17	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	OV4071	96	16	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	XPC-837	97	15	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Fenitoina	98	15	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Cimaglermin alfa	99	14	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	MYCi975	99	14	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	WNK463	99	14	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Ketamina	102	14	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Retigabina	103	13	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Sultiame	104	13	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Tiagabina	104	13	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Vigabatrin	104	13	no	0	Measure cargo in both classes and release per successful fusion after equal challenge.
+sviluppo	Azetukalner	107	12	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Cenobamato	108	9	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	JZP6979	108	9	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Z218484536	110	9	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	2-deossi-D-glucosio	111	7	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	RAP-219	112	6	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	Tipepidina	112	6	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	XPC-5462	114	5	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	XPC-7224	114	5	no	0	No compound-specific increment from the reuse comparison.
+sviluppo	AUT00206	116	5	no	0	Disentangle newly recruited spikes and failed opportunities from occupancy before assigning recovery.

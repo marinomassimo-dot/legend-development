@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-sequence",
+  "source": "n33.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SNAP25"
+  ],
+  "related": [
+    "finding:gaba-echo-mixture",
+    "finding:gaba-echo-adenosine"
+  ],
+  "context": "Human WWOX KO organoid sequence, mixed tissue.",
+  "endpoint": "Alternative SNAP25 joins",
+  "finding": "The distal share rises by 20.71 and 11.17 percentage points at its two edges.",
+  "limits": "Both edges share the same six libraries. A larger share can accompany fewer total reads.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "9d58f57b6e629c191a8246b490e1d50bdf67f399",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vesicle-reuse-probe",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "VR19.md",
+  "source_blob": "79929a444947bc7e5171b922fb06efae2a7e0baa",
+  "line": 4,
+  "topics": [
+    "V-ATPase",
+    "KCC2",
+    "OV350"
+  ],
+  "related": [
+    "finding:vesicle-reuse-decision",
+    "finding:vesicle-reuse-portfolio"
+  ],
+  "context": "Postnatal exposure, adult provocation in Cdkl5 loss.",
+  "endpoint": "Do later latency and seizure burden agree?",
+  "finding": "First seizure latency increased. No resolved power reduction. The supplementary activity row duplicates latency values.",
+  "limits": "Do not use the duplicated row. No WWOX recovery evidence.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2026-12-31.1",
+  "evidence_sets": [
+    "pmid-41709000"
+  ],
+  "show_limits": true
+}

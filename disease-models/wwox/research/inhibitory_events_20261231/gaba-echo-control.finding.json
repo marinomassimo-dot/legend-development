@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-control",
+  "source": "n50.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-paths",
+    "finding:gaba-echo-alias"
+  ],
+  "context": "Matched long transcript alternatives in mouse tissue.",
+  "endpoint": "Other apparent path shifts",
+  "finding": "Eight of 90 comparator pairs show declines at least as large in all four contrasts.",
+  "limits": "Descriptive reference, neither a probability nor independent replication.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "95cbf8eca302a519d2f04c2d9036cd4e257d4673",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
