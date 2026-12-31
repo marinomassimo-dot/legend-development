@@ -40,3 +40,4 @@ fi
 run allstarts "$B/mates" "$o"
 run sham_test "$A" "$o"
 run onset "$A" "$o"
+run within "$A" "$o"

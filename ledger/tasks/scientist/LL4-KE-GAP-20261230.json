@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Within-contact response, voltage reference, temporal specificity, control drives.",
+  "CURRENT_STATE": "Empty time point, pulse response, high-minus-low effect and support.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -965,6 +965,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
         }
       ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "steps": [
+        {
+          "step": "Does a larger tail predict a smaller increment within a contact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "What is the absolute effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "Do drift or trial shifts reproduce it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "Do controls without an annotated connection do so?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1209,6 +1239,14 @@
     "decision": "A sharp onset benefits from knowing the time. Uncalibrated search fails.",
     "gap": "Dispersed input can remain hidden.",
     "next": "Within-contact response, voltage reference, temporal specificity, control drives.",
+    "release": "Local only"
+  },
+  "WAVE_31_RESULT": {
+    "utc": "2026-12-31T07:17:29+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md",
+    "decision": "Local and absolute changes after a train have opposite signs.",
+    "gap": "Differences already precede the probe.",
+    "next": "Empty time point, pulse response, high-minus-low effect and support.",
     "release": "Local only"
   }
 }
