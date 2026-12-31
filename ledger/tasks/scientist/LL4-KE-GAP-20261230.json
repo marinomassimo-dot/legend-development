@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Decay, repeatability, baseline and same-target background.",
+  "CURRENT_STATE": "Independent experiments for PV receivers, early, late and conditioning.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -52,6 +52,11 @@
       "utc": "2026-12-31T02:36:39+00:00",
       "status": "received",
       "detail": "gap12fresh, medium requested, Explore First 3.5 Experimental, abstracts and metadata. Suggested Allen dataset already used, no new evidence credit. Adopt integrated input and conditional success cautions. Check Scn1a arrival PMID35354025 and demyelination PMID35001871, possible upstream loss."
+    },
+    "G18-P": {
+      "utc": "2026-12-31T04:20:38+00:00",
+      "status": "dispatching",
+      "detail": "Independent method delegate after a new recipient comparison. No earlier judgment disclosed."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -565,6 +570,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
         }
       ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "steps": [
+        {
+          "step": "Can fitted passive decay account for it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "Do repeated sweeps reproduce it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "How does baseline matching change the signs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "Which comparison could block a receiver-specific claim?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -705,6 +740,14 @@
     "decision": "Matched recipients can disagree after the same train.",
     "gap": "Recipient response vs terminal allocation.",
     "next": "Decay, repeatability, baseline and same-target background.",
+    "release": "Local only"
+  },
+  "WAVE_18_RESULT": {
+    "utc": "2026-12-31T04:22:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md",
+    "decision": "Earlier baseline contrast challenges target specificity.",
+    "gap": "Only nine paired fits and three of eight repeat signs.",
+    "next": "Independent experiments for PV receivers, early, late and conditioning.",
     "release": "Local only"
   }
 }
