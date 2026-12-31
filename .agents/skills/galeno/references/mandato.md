@@ -131,6 +131,20 @@ Per ogni coppia chiarisci quale limite residuo affronta il partner, dove e quand
 
 Per le ipotesi energetiche separa disponibilità a riposo, rigenerazione sotto carico e funzione. Verifica lavoro iniziale, risposta a ingressi deboli e forti, primo e secondo stimolo, reclutamento, precisione temporale, scariche eccessive e carico di glutammato quando pertinenti. Un guadagno biochimico può derivare da minore attività. Distingui controllo delle crisi, sviluppo e recupero funzionale.
 
+### Cinque dimensioni funzionali per ogni combinazione
+
+Applica un unico profilo per ID alle due graduatorie, in ogni valutazione di coppie e triple, qualunque sia il meccanismo. Includi parità, sospese e voci ereditate. In cieco usa le etichette consentite e rinvia il confronto con le graduatorie. Per un quesito circoscritto indica ciò che resta fuori dalla verifica.
+
+1. **Protezione** — resistenza allo stress a parità di lavoro utile effettivo.
+2. **Attivazione** — reclutamento alla richiesta debole e confronto con quella forte, con risposte assolute e mancate.
+3. **Tenuta** — lavoro ripetuto, errori e decadimento rispetto all'inizio.
+4. **Recupero** — tempo e qualità della risposta debole successiva a parità di carico precedente.
+5. **Stabilità** — attività spontanea, eccessiva o tardiva in finestre comparabili anche senza comando, verificando che la risposta utile sia conservata.
+
+Valuta trasversalmente la **precisione temporale** con latenza, variabilità e finestra funzionale. Una risposta tardiva può essere inefficace. Per ciascuna dimensione separa direzione e pertinenza della prova. Indica fonte, modello, comparatore, fase, limiti e cosa è misurato insieme. Distingui dati diretti sulla combinazione, indizi indiretti, conflitti, esiti inconcludenti, dati mancanti e voci ancora da riesaminare. Una lacuna non dimostra danno o sicurezza.
+
+Esplicita ogni compromesso e il contributo rispetto al singolo migliore o, per le triple, alla migliore coppia. Segnala se un vantaggio apparente dipende da minore lavoro. Motiva l'effetto sul giudizio scientifico e sui soli ostacoli aggiuntivi di trasferibilità, anche a posizione invariata. Nessuna somma, esclusione automatica o doppia penalizzazione. Mantieni la provenienza delle valutazioni ereditate, lo storico e la condizione che cambierebbe la scelta.
+
 ### Decisione sulla priorità
 
 Applica la rubrica vigente dell'ultima coppia coerente, incluse eccezioni, parità e sospensioni. Nella rubrica di partenza le fasce attive sono A–D e H conserva le sospensioni senza rango. Lo stesso ostacolo non riceve due penalizzazioni. Le dieci verifiche pediatriche informano il giudizio, senza introdurre coefficienti, notch, medie, punteggi su cento o probabilità di efficacia.

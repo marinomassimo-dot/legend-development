@@ -1,0 +1,67 @@
+{
+  "TASK_ID": "GA-5D-3112",
+  "OWNER": "scientist-galeno",
+  "OBJECTIVE": "Make the five functional dimensions permanent and coordinate use in both orders with Strategy Lead.",
+  "BASE": "691dfaa5d",
+  "UPDATED_UTC": "2026-12-31T09:32:52+00:00",
+  "CURRENT_STATE": "COMPLETE",
+  "SCOPE": "Shared method, Galeno package, Loop 4 and tests. No historical edits, new clinical claims or timed run.",
+  "DELIVERABLE": "disease-models/wwox/research/resilience_combinations/functional_review.md",
+  "HANDOFFS": [
+    "GA-5D-3112 answered by Strategy Lead. Adopt timing precision across dimensions, the best pair for triples and explicit trade-offs.",
+    "Strategy Lead owns edition integration and Atlas. Galeno supplies the functional and delivery method."
+  ],
+  "DECISIONS_TAKEN": [
+    "One shared profile by ID, evidence direction separate from relevance and gaps. No automatic reordering.",
+    "Delivery uses only additional constraints after mechanism assessment."
+  ],
+  "DEFAULTS_TAKEN": [
+    {
+      "condition": "No weights specified",
+      "default_taken": "Qualitative comparisons",
+      "why_safe": "Preserves the current rubrics and historical editions",
+      "what_would_have_differed": "Weighting could reorder entries without evidence"
+    }
+  ],
+  "STOP_LOG": [],
+  "NEXT_ACTION": "Apply at each authorized combination assessment. No new window.",
+  "RELEASE_STATUS": "Local method. Check main ancestry for integration. Separate from publication and reassessment.",
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_METHOD": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Confirm baseline 2026-12-31.18 across 90 IDs",
+          "status": "DONE",
+          "evidence": "validate_delivery passed, 83 pairs, 7 triples, 50 holds."
+        },
+        {
+          "step": "Consult Strategy Lead",
+          "status": "DONE",
+          "evidence": "GA-5D-3112 answered. See handoffs."
+        },
+        {
+          "step": "Implement shared profile and reader handoff",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/functional_review.md"
+        },
+        {
+          "step": "Verify method and paired rankings",
+          "status": "DONE",
+          "evidence": "8 skill package tests with clean HOME and 7 combination tests passed. No efficacy regrading."
+        }
+      ]
+    }
+  },
+  "BASELINE_AUDIT": {
+    "edition": "2026-12-31.18",
+    "ranked": 40,
+    "held": 50,
+    "proposed": 64,
+    "mixture_studied": 11,
+    "compared_with_singles": 15,
+    "triple_comparator_coverage": "Five triples have all three component pairs listed. nam-pyruvate-coq and b2-ubiquinol-creatine have one each. Listing does not imply a direct test.",
+    "tier_saturation": "18 active rows in mechanism_band 2 with delivery_penalty 1, 2 or 3 share tier D. Preserve the separate barrier."
+  }
+}
