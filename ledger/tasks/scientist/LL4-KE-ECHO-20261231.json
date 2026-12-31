@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Use all eight conditioning responses as a prior-work sensitivity",
+  "CURRENT_STATE": "Model the voltage trend immediately before the recovery probe",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2235,6 +2235,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
         }
       ]
+    },
+    "OBJ_73": {
+      "order": 73,
+      "steps": [
+        {
+          "step": "Are preceding trains comparable in command and peaks?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "Does subtracting the mean train contrast preserve direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "Can any individual prior pulse explain the effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "What changes under ordering controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2818,6 +2848,14 @@
     "decision": "Measure the late output against both displaced activity and the stored background fit",
     "gap": "No common sign across two circuits",
     "next": "Use all eight conditioning responses as a prior-work sensitivity",
+    "release": "Local only"
+  },
+  "WAVE_73_RESULT": {
+    "utc": "2026-12-31T14:09:27+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md",
+    "decision": "Use all eight conditioning responses to challenge apparent voltage recovery",
+    "gap": "Summation, baseline curvature and class coverage",
+    "next": "Model the voltage trend immediately before the recovery probe",
     "release": "Local only"
   }
 }
