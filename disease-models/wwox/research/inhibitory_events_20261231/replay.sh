@@ -37,3 +37,4 @@ for s in neighbor_overlap interval sequence return_input diagonal bracket; do ru
 run exception "$out"
 run capture "${NUC:?}" "$out"
 run lineage "$NUC" "$out"
+run transfer_bound "$out"

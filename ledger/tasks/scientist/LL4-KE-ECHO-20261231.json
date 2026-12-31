@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check whether transporter location and function permit compensation.",
+  "CURRENT_STATE": "Test whether GAT3 is uniformly protective across hippocampal circuits.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -860,6 +860,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
         }
       ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "steps": [
+        {
+          "step": "Which localization is direct?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "Does measured function agree in forebrain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "What is strongest contrary evidence for astrocyte compensation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "What would a useful compound restore?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1083,6 +1113,14 @@
     "decision": "Compartment-specific contrast withstands some exclusions, with severe support loss.",
     "gap": "Tiny subtype and strict lineage coverage.",
     "next": "Check whether transporter location and function permit compensation.",
+    "release": "Local only"
+  },
+  "WAVE_28_RESULT": {
+    "utc": "2026-12-31T12:32:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md",
+    "decision": "Conditional compensation requires a large glial GAT1 share, with no established flux weights.",
+    "gap": "Cell location and substrate access are unresolved.",
+    "next": "Test whether GAT3 is uniformly protective across hippocampal circuits.",
     "release": "Local only"
   }
 }
