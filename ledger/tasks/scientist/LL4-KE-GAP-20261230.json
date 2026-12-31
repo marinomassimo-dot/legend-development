@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Independent experiments for PV receivers, early, late and conditioning.",
+  "CURRENT_STATE": "Regional signs, technical run shifts, release marks and follow-up.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -54,9 +54,9 @@
       "detail": "gap12fresh, medium requested, Explore First 3.5 Experimental, abstracts and metadata. Suggested Allen dataset already used, no new evidence credit. Adopt integrated input and conditional success cautions. Check Scn1a arrival PMID35354025 and demyelination PMID35001871, possible upstream loss."
     },
     "G18-P": {
-      "utc": "2026-12-31T04:20:38+00:00",
-      "status": "dispatching",
-      "detail": "Independent method delegate after a new recipient comparison. No earlier judgment disclosed."
+      "utc": "2026-12-31T04:50:53+00:00",
+      "status": "received",
+      "detail": "gap18p. Medium requested. Empty fork requested but delegate reports exposure, no blindness claim. Galeno 2.0 and Explore First 3.5 Experimental, abstracts and metadata only. Recipient conditioning and CB1 versus chloride, AM251 GABA-A confound and K load. Check both."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -600,6 +600,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
         }
       ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "steps": [
+        {
+          "step": "What survives PV-only controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Does early drive recur?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Is late voltage directional?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Can conditioning explain it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -748,6 +778,14 @@
     "decision": "Earlier baseline contrast challenges target specificity.",
     "gap": "Only nine paired fits and three of eight repeat signs.",
     "next": "Independent experiments for PV receivers, early, late and conditioning.",
+    "release": "Local only"
+  },
+  "WAVE_19_RESULT": {
+    "utc": "2026-12-31T05:02:29+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md",
+    "decision": "PV target control reduces late signal after baseline filtering.",
+    "gap": "Fewer qualifying sweeps and unknown terminal arrival.",
+    "next": "Regional signs, technical run shifts, release marks and follow-up.",
     "release": "Local only"
   }
 }
