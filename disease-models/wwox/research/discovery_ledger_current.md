@@ -8605,7 +8605,23 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - RP-082. See disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/README.md and findings galeno-sulfur-weak, galeno-sulfur-flow and galeno-sulfur-overlap.
 - **Not medical advice.**
 
-### DL-MECH-475 — Can a stronger real minus control difference conceal fewer useful events?
+### DL-MECH-475 — Adenosine tone could mask weaker activity-dependent control of excitatory input
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Kepler LL4-KE-ECHO-20261231 H-ECHO-07. GSE158681, GSE158682 and GSE158684 from one study family. GSE156243 is unresolved on the kinase starts. External physiology PMID 12235271 Table 2, 11850452 Figs. 8–9, 18957298 Figs. 1 and 6. Appended by `discovery_lead.py`. Staged as `disease-models/wwox/research/lead_staging/scientist/gaba-echo-balance.json`.
+- **Causal statement:** In conditional neuronal Wwox deletion, a change in adenosine handling could alter the absolute first response while weaker A1 sensitivity limits activity-dependent suppression of excitatory input. An apparently adequate normalized next response could coexist with impaired initial recruitment.
+- **Falsifying experiment / counter:** Drop the A1 sensitivity explanation if measured endogenous A1 action and the input-specific ligand-response curve are preserved at matched arrivals, GABA history and actual work. If only baseline or local ligand changes, test supply first. If reduced responses to A1 and GABA-B are confined to the target, reconsider the shared effector.
+- **Transfer limit to WWOX:** No joint Wwox ligand, protein or functional measurement. RNA from mixed tissue and one pool of nuclei per group cannot establish local enzyme or receptor action. The modeled example is illustrative. Global hippocampal knockout and sparse human junctions challenge transfer.
+- [Nuclear receptor comparison](inhibitory_events_20261231/n83.md)
+- [Tonic counterexample](inhibitory_events_20261231/n88.md)
+- [Kinase estimates](inhibitory_events_20261231/n90.md)
+- [Assignment sensitivity](inhibitory_events_20261231/n91.md)
+- [Human support](inhibitory_events_20261231/n92.md)
+- [Decision and falsifier](inhibitory_events_20261231/n93.md)
+- **Not medical advice.**
+
+### DL-MECH-476 — Can a stronger real minus control difference conceal fewer useful events?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8616,7 +8632,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 381 · A better difference can conceal fewer responses](protection_activation_recovery/response381.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-476 — Does an apparent gain in sustained inhibition depend on equalizing the first response?
+### DL-MECH-477 — Does an apparent gain in sustained inhibition depend on equalizing the first response?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8627,7 +8643,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 382 · What survives to the next image?](protection_activation_recovery/meaning382.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-477 — Is a larger early event after re-alignment mostly a fixed delay or trial-specific variability?
+### DL-MECH-478 — Is a larger early event after re-alignment mostly a fixed delay or trial-specific variability?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8638,7 +8654,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 383 · Which clock and which reserve?](protection_activation_recovery/clue383.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-478 — Does additional GABA simply spread release in time and raise first expenditure?
+### DL-MECH-479 — Does additional GABA simply spread release in time and raise first expenditure?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8649,7 +8665,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 384 · Can a larger release spend the next response?](protection_activation_recovery/spend384.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-479 — Would a longer rest improve inhibitory output, or allow fusion competence to decay?
+### DL-MECH-480 — Would a longer rest improve inhibitory output, or allow fusion competence to decay?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8660,7 +8676,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 385 · Can a cell lose readiness without spending its vesicles?](protection_activation_recovery/readiness385.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-480 — Is the best rest interval for inhibition reproducible?
+### DL-MECH-481 — Is the best rest interval for inhibition reproducible?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8671,7 +8687,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 386 · Does an intermediate pause outperform a longer rest?](protection_activation_recovery/interval386.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-481 — Can a return of voltage and early responsiveness hide a failure of sustained inhibition?
+### DL-MECH-482 — Can a return of voltage and early responsiveness hide a failure of sustained inhibition?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8682,7 +8698,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 387 · A good first return can hide an uncertain train](protection_activation_recovery/return387.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-482 — Does selective C3aR regulation mark excessive removal of still useful inhibitory contacts?
+### DL-MECH-483 — Does selective C3aR regulation mark excessive removal of still useful inhibitory contacts?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8693,7 +8709,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 388 · Fewer contacts or less inhibition per surviving contact?](protection_activation_recovery/contact388.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-483 — Does a Vgf-associated response change recurrent inhibition before useful output?
+### DL-MECH-484 — Does a Vgf-associated response change recurrent inhibition before useful output?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8704,7 +8720,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 389 · A receptor increase also seen after seizures](protection_activation_recovery/select389.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-484 — Can stronger recruitment also strengthen a restraint on PV cells?
+### DL-MECH-485 — Can stronger recruitment also strengthen a restraint on PV cells?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8715,7 +8731,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 390 · A direct return onto another inhibitory cell](protection_activation_recovery/recipient390.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-485 — Could a Kv2 contact determine how much of a vesicle pool can actually participate?
+### DL-MECH-486 — Could a Kv2 contact determine how much of a vesicle pool can actually participate?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8726,7 +8742,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 391 · Kv2 contacts and vesicles available for use](protection_activation_recovery/contact391.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-486 — Could uptake change residual transmitter and subsequent output in opposite directions?
+### DL-MECH-487 — Could uptake change residual transmitter and subsequent output in opposite directions?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8737,7 +8753,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 392 · A longer GABA signal can accompany a smaller response](protection_activation_recovery/uptake392.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-487 — Does the first recovered inhibitory response favor the wrong recipient?
+### DL-MECH-488 — Does the first recovered inhibitory response favor the wrong recipient?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8748,7 +8764,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 393 · A shared cell is not a shared deficit](protection_activation_recovery/source393.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-488 — Does an apparent return reflect reduced expenditure on earlier arrivals?
+### DL-MECH-489 — Does an apparent return reflect reduced expenditure on earlier arrivals?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8759,7 +8775,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 394 · Eight arrivals can spend different amounts](protection_activation_recovery/rate394.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-489 — Does the apparent loss of useful inhibition depend on conditioning on accepted trains?
+### DL-MECH-490 — Does the apparent loss of useful inhibition depend on conditioning on accepted trains?
 
 - **Tag:** IPOTESI
 - **Status:** open
@@ -8770,7 +8786,7 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - [Cycle 395 · A finite estimate can still fail quality control](protection_activation_recovery/selection395.md) · RP-082
 - **Not medical advice.**
 
-### DL-MECH-490 — Does the measurement lose visibility where timely inhibitory output is most important?
+### DL-MECH-491 — Does the measurement lose visibility where timely inhibitory output is most important?
 
 - **Tag:** IPOTESI
 - **Status:** open
