@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test cross-model direction and ask independently where to invest.",
+  "CURRENT_STATE": "Separate molecular composition from mature synaptic machinery.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -47,6 +47,16 @@
       "utc": "2026-12-31T11:48:36+00:00",
       "status": "received",
       "detail": "echo13gal Galeno 2.0 and Explore First 3.5. Reported host history despite fork_turns none, no blind credit. TPMPA counterexample and ratio threshold to verify. Targeted results only."
+    },
+    "E32-F": {
+      "utc": "2026-12-31T12:38:39+00:00",
+      "status": "received",
+      "detail": "echo32fresh, independent planning suggestion, no blind credit (host history exposed prior preferences), no skill or search. Check same elapsed delay versus intervening activity and presynaptic GABA-B. Existing N13 and N22\u201324 already challenge both. Inspect exceptions separately."
+    },
+    "E32-G": {
+      "utc": "2026-12-31T12:38:59+00:00",
+      "status": "dispatched",
+      "detail": "echo32gal, host model default requested high, read-only public preclinical A1 comparator, no combination evaluation. One active."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -980,6 +990,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
         }
       ]
+    },
+    "OBJ_32": {
+      "order": 32,
+      "steps": [
+        {
+          "step": "What can be verified in age-related public tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Can normalization change direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Do human organoids or a partial-loss allele agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Which interpretation should be prioritized after the independent check?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1235,6 +1275,14 @@
     "decision": "Strong pooled excitatory Adora1 shift, no robust anatomical priority.",
     "gap": "Missing membrane sensitivity and biological replication.",
     "next": "Test cross-model direction and ask independently where to invest.",
+    "release": "Local only"
+  },
+  "WAVE_32_RESULT": {
+    "utc": "2026-12-31T12:40:21+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md",
+    "decision": "A1 direction varies with region and reference. Whole organoid signal nearly tracks presynaptic markers.",
+    "gap": "No terminal engagement.",
+    "next": "Separate molecular composition from mature synaptic machinery.",
     "release": "Local only"
   }
 }
