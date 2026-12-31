@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Separate 20 primary and 18 detection-supported preparations.",
+  "CURRENT_STATE": "Optical GABA and postsynaptic responses may decouple.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -375,6 +375,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
         }
       ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Does the crossed difference detect the confirmed fast component?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "Do late excess calls withstand pre, far and polarity controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "Does single-driver detection and realignment change this?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "How does route order affect confidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -470,6 +500,14 @@
     "decision": "550 drivers linked to all nine recorded commands. Counts reveal accepted double flags.",
     "gap": "Presynaptic escape quality cannot prove propagation. Timing fixed within slice.",
     "next": "Separate 20 primary and 18 detection-supported preparations.",
+    "release": "Local only"
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-31T11:42:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md",
+    "decision": "20 primary preparations give a crossed late signal with only one fifth contributed by AX. Sign opposite control similar.",
+    "gap": "The probe intercept, controls and alignment leave release identity unresolved.",
+    "next": "Optical GABA and postsynaptic responses may decouple.",
     "release": "Local only"
   }
 }

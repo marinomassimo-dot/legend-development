@@ -47,7 +47,7 @@ def run(out):
             for d,tag in enumerate(['A','B']):
                 u=pulse[:,d];g=flags[:,d]
                 t=l[:,d][(u==1).all(axis=1)]
-                stats={f'lag_{k}':round(float(np.median(t[:,k-1])),6) if len(t)else '' for k in [1,8,9]}
+                stats={f'lag_{k}':round(float(np.median(t[:,k-1])),6) if len(t)else 'NA' for k in [1,8,9]}
                 data.append(dict(**key,driver=tag,total=u.size,zero=int((u==0).sum()),one=int((u==1).sum()),multiple=int((u>1).sum()),xc=int(g[:,:,0].sum()),yc=int(g[:,:,1].sum()),single=len(t),**stats))
                 for row in q:
                     for tags,width,xc,yc in row[d]['verification']:
