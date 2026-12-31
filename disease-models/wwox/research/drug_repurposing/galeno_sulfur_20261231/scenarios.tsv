@@ -1,0 +1,8 @@
+synthetic	input_hit	noise_A	noise_B	first	late	return	burst	survival	d_hit	d_net_A	d_net_B	d_first	d_late	d_return	d_return_ratio	d_burst	d_survival	illustrative_pass
+reference	80	20	20	90	54	45	20	50	0	0	0	0	0	0	0.0	0	0	0
+quieter	70	5	5	65	48	44	10	75	-10	5	5	-25	-6	-1	0.176923	-10	25	0
+gain_everywhere	95	35	40	98	70	57	32	70	15	0	-5	8	16	12	0.081633	12	20	0
+control_dependent	81	14	26	90	58	51	19	65	1	7	-5	0	4	6	0.066667	-1	15	0
+only_protection	80	20	20	90	54	45	20	80	0	0	0	0	0	0	0.0	0	30	0
+strong_only	68	8	8	90	64	56	15	80	-12	0	0	0	10	11	0.122222	-5	30	0
+increment	80	15	16	90	65	56	16	72	0	5	4	0	11	11	0.122222	-4	22	1

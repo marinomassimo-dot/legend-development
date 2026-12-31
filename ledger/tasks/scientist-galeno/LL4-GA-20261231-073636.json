@@ -226,18 +226,48 @@
       "steps": [
         {
           "step": "Can an existing public dataset distinguish WWOX-specific excitability failure from ordinary activity changes after these compounds?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G7.md \u00a71"
         },
         {
           "step": "Which single component or matched comparison most directly tests activation, work and recovery without extra discharges?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G7.md \u00a72"
         },
         {
           "step": "Which operational decision changes if assay or reporting ambiguities reverse the measured effect?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G7.md \u00a73"
         },
         {
           "step": "Which findings remain reusable, which are missing, and which observation would warrant reconsidering the transfer priority?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G7.md \u00a74"
+        },
+        {
+          "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G7.md decision and next four"
+        }
+      ]
+    },
+    "OBJ_G8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Does the human SFN brain estimate depend on total creatine as a reference?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Can the human creatine and developmental NAC readouts resolve the same species and compartment?",
+          "status": "TODO"
+        },
+        {
+          "step": "How could a change in a reference metabolite reverse an apparent pharmacodynamic gain?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which operational decision survives the measurement and safety challenges, and which remaining evidence is decisive?",
           "status": "TODO"
         },
         {
@@ -280,7 +310,7 @@
     "31 Dec R1 \u00a75 added at 08:58 CET. Adopt matched no-command comparison in G4 onward. G2 sections 1\u20132 preserve loss and gain counts. A zero current point cannot substitute for a simultaneous no-command control. Require absolute correct responses and unwanted firing, report both if contrast improves by losing hits. No duplicate voltage analysis."
   ],
   "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T08:20:53+00:00",
+  "UPDATED_UTC": "2026-12-31T08:25:15+00:00",
   "WAVE_1_RESULT": {
     "utc": "2026-12-31T07:47:40+00:00",
     "outcomes": [
@@ -294,12 +324,12 @@
   },
   "LAST_VERIFIED_BASE": "30934c5a0",
   "NEXT_FOUR": [
-    "Can an existing public dataset distinguish WWOX-specific excitability failure from ordinary activity changes after these compounds?",
-    "Which single component or matched comparison most directly tests activation, work and recovery without extra discharges?",
-    "Which operational decision changes if assay or reporting ambiguities reverse the measured effect?",
-    "Which findings remain reusable, which are missing, and which observation would warrant reconsidering the transfer priority?"
+    "Does the human SFN brain estimate depend on total creatine as a reference?",
+    "Can the human creatine and developmental NAC readouts resolve the same species and compartment?",
+    "How could a change in a reference metabolite reverse an apparent pharmacodynamic gain?",
+    "Which operational decision survives the measurement and safety challenges, and which remaining evidence is decisive?"
   ],
-  "NEXT_ACTION": "Can an existing public dataset distinguish WWOX-specific excitability failure from ordinary activity changes after these compounds?",
+  "NEXT_ACTION": "Does the human SFN brain estimate depend on total creatine as a reference?",
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T07:55:59+00:00",
     "outcomes": [
@@ -354,5 +384,16 @@
       "Retain the pair as conditional. No efficacy or transfer claim."
     ],
     "limits": "Blind pass considered. A second reader independently flagged the source p discrepancy but did not check this new composite. Exact enumeration verified algebra. No separate independent review of the bounds."
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-31T08:25:15+00:00",
+    "outcomes": [
+      "39 GEO series and 65 BioStudies cross-hits checked at metadata level. No qualifying public comparison found.",
+      "Pair versus both single components with absolute return, weak drive and unsolicited activity kept separate.",
+      "A net gain can accompany lost correct responses and an improved ratio can hide lower output in synthetic checks.",
+      "Regional concentration references still need inspection. Retain the single controls and the GCL comparison.",
+      "Lead staged for main reconciliation. No ranking change."
+    ],
+    "limits": "No blind adjudication of synthetic examples. Negative retrieval is bounded. Both no-command controls remain relevant."
   }
 }
