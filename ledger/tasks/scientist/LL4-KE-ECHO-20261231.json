@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Separate cell labeling and receptor partners in P17.",
+  "CURRENT_STATE": "Check pathway specificity, auxiliary subunits and adverse channel effects.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1565,6 +1565,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md"
         }
       ]
+    },
+    "OBJ_51": {
+      "order": 51,
+      "steps": [
+        {
+          "step": "Are GABA-B subunits available in the same nuclear labels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Does co-detection depart from marginal opportunity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Which A1 and potassium components move together?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Can regional and maturation labels change the sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1972,6 +2002,14 @@
     "decision": "8/90 control pairs reach all four folds. Exact long-tail matching unsupported.",
     "gap": "Cannot assign the cause of the broader RNA shift.",
     "next": "Separate cell labeling and receptor partners in P17.",
+    "release": "Local only"
+  },
+  "WAVE_51_RESULT": {
+    "utc": "2026-12-31T13:17:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md",
+    "decision": "B2 and B1 joint counts largely follow marginals. Kcnj3 decline may qualify a shared postsynaptic control.",
+    "gap": "GIRK composition and kinetics unresolved.",
+    "next": "Check pathway specificity, auxiliary subunits and adverse channel effects.",
     "release": "Local only"
   }
 }
