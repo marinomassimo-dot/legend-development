@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Compare architecture and anatomy alongside abundance",
+  "CURRENT_STATE": "Use a partial receptor loss to test the transfer to endogenous braking",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2590,6 +2590,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
         }
       ]
+    },
+    "OBJ_85": {
+      "order": 85,
+      "steps": [
+        {
+          "step": "Do measurements depend on genomic span?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Is there a length bias?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Does matching subregion alter reference rank?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Is a comparison among receptors consistent?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3261,6 +3291,14 @@
     "decision": "Calibrate Adora1 against comparable detection rates and held-out nuclei",
     "gap": "Transcript span and common cellular origin remain confounded",
     "next": "Compare architecture and anatomy alongside abundance",
+    "release": "Local only"
+  },
+  "WAVE_85_RESULT": {
+    "utc": "2026-12-31T14:28:32+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md",
+    "decision": "Compare receptor shifts with genes matched for span and normal regional profile",
+    "gap": "Expression rarity does not quantify receptor reserve",
+    "next": "Use a partial receptor loss to test the transfer to endogenous braking",
     "release": "Local only"
   }
 }

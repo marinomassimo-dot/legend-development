@@ -86,3 +86,4 @@ run age_pairs_all "$MATURE" "$ISO" "$BULK"
 run age_split "$MATURE" "$ISO" "$BULK"
 run transfer_split
 run age_capture "$NUC"
+run age_span "$NUC" "$BULK" "$HIP"
