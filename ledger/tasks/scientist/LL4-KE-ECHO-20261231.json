@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Assess generalization outside every crossed slice.",
+  "CURRENT_STATE": "Stress-test power and explore alternatives for conditional benefit.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -530,6 +530,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
         }
       ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "steps": [
+        {
+          "step": "Which recordings have common support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Is the early response recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Does late excess persist outside the crossed sample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Which control or baseline reverses attribution?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -665,6 +695,14 @@
     "decision": "Signed subtraction reduces matched-template mirror alarms without establishing specificity of a late origin.",
     "gap": "Kinetic mismatch leaves opposite calls. No intrinsic waveform identity.",
     "next": "Assess generalization outside every crossed slice.",
+    "release": "Local only"
+  },
+  "WAVE_17_RESULT": {
+    "utc": "2026-12-31T11:51:11+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md",
+    "decision": "In 36 other recordings the early effect recurs, with no consistent late excess at either window.",
+    "gap": "A command is not an arrival. Detector resolution varies with amplitude.",
+    "next": "Stress-test power and explore alternatives for conditional benefit.",
     "release": "Local only"
   }
 }
