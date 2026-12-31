@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Doc2 family membership, omission, denominator and transfer.",
+  "CURRENT_STATE": "Exact words, annotation completeness, length weighting and interpretation.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1235,6 +1235,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
         }
       ]
+    },
+    "OBJ_40": {
+      "order": 40,
+      "steps": [
+        {
+          "step": "Does full annotation reverse Doc2a/Doc2b?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "What happens if each coding model is omitted?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "What do counts and source identities permit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "Does this change the proposed branch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1551,6 +1581,14 @@
     "decision": "Matched controls preserve the sensitivity of the input result.",
     "gap": "The apparent asymmetry depends on interval and reference.",
     "next": "Doc2 family membership, omission, denominator and transfer.",
+    "release": "Local only"
+  },
+  "WAVE_40_RESULT": {
+    "utc": "2026-12-31T07:49:22+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md",
+    "decision": "A short model reverses one Doc2 comparison.",
+    "gap": "Sequence attribution remains unresolved.",
+    "next": "Exact words, annotation completeness, length weighting and interpretation.",
     "release": "Local only"
   }
 }
