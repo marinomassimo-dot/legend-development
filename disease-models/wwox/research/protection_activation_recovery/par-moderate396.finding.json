@@ -1,0 +1,27 @@
+{
+  "id": "par-moderate396",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "visibility396.md",
+  "line": 13,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-visibility396",
+    "finding:par-range395"
+  ],
+  "context": "WWOX · cycle 396 · public research",
+  "endpoint": "Comparator",
+  "finding": "At 50 Hz the restart and follower acceptance differ by less than 0.1 percentage points on the 20 versus 50 support.",
+  "limits": "Coverage is not sensitivity or treatment benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.35",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "c12f7c0ac077706063d195bc0bb281fea445f54f",
+  "portfolio": "RP-082"
+}

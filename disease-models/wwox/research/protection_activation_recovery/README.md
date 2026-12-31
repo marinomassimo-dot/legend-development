@@ -663,3 +663,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 392 · A longer GABA signal can accompany a smaller response](uptake392.md) · Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes.
 
 [Cycle 393 · A shared cell is not a shared deficit](source393.md) · Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question.
+
+[Cycle 394 · Eight arrivals can spend different amounts](rate394.md) · Compare absolute late and returning responses at equal earlier output. The same number of arrivals can support different work.
+
+[Cycle 395 · A finite estimate can still fail quality control](selection395.md) · Separate absent source spikes from unusable recipient estimates. The direction of the high-frequency difference per command remains unresolved.
+
+[Cycle 396 · When an assay loses visibility](visibility396.md) · Prefer the 20 versus 50 Hz check for visibility of both restart and followers. Retain the 100 Hz challenge as a sensitivity check.

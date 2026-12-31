@@ -1,0 +1,27 @@
+{
+  "id": "par-joint394",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "rate394.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-pace394",
+    "finding:par-branch391"
+  ],
+  "context": "WWOX · cycle 394 · public research",
+  "endpoint": "Recipients",
+  "finding": "On recurrent targets the first return rises but the average sum over four responses does not.",
+  "limits": "Five slices with different early work and background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.33",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "192a9a788aa1a70ee106788d7c73c2a679442036",
+  "portfolio": "RP-082"
+}

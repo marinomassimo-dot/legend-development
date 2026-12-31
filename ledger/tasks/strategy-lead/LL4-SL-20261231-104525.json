@@ -36,7 +36,7 @@
     "Count common evidence once."
   ],
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_381": {
       "order": 381,
       "started": "2026-12-31T10:46:21Z",
@@ -473,25 +473,97 @@
       "steps": [
         {
           "step": "Does a common source recover differently at higher stimulus frequency when the number of delivered spikes and pause are fixed?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/rate394.md"
         },
         {
           "step": "Which recipients keep a prompt response to the next command as well as output later in the second train?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/rate394.md"
         },
         {
           "step": "Can more timely output reflect reduced early expenditure rather than a larger reserve or faster refill?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/rate394.md"
         },
         {
           "step": "Which of the leading and suspended combinations should remain under consideration after removing any inference based solely on RNA?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/rate394.md"
         },
         {
           "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.33.json"
         }
-      ]
+      ],
+      "finished": "2026-12-31T14:41:18Z"
+    },
+    "OBJ_395": {
+      "order": 395,
+      "started": "2026-12-31T14:41:21Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/rate394.md",
+      "steps": [
+        {
+          "step": "Does frequency select successful trains before the analysis even starts, especially at the most demanding rate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection395.md"
+        },
+        {
+          "step": "Which answer survives using all intended commands, counting failed arrivals separately from missing measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection395.md"
+        },
+        {
+          "step": "Can the combined lifetime of twelve events hide a deficit specifically in timely late output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection395.md"
+        },
+        {
+          "step": "Which choice between recruitment, metabolic and uptake hypotheses is robust to missing measurements and still useful for compound selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/selection395.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.34.json"
+        }
+      ],
+      "finished": "2026-12-31T14:43:08Z"
+    },
+    "OBJ_396": {
+      "order": 396,
+      "started": "2026-12-31T14:43:10Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/selection395.md",
+      "steps": [
+        {
+          "step": "Are rejected but finite responses concentrated within particular connections or at short intervals within a connection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/visibility396.md"
+        },
+        {
+          "step": "Can accounting for quality selection alone change the apparent frequency dependence of late inhibition?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/visibility396.md"
+        },
+        {
+          "step": "Which condition preserves usable coverage of both restart and followers across the same connections?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/visibility396.md"
+        },
+        {
+          "step": "Which research decision can survive removing the high-frequency comparison altogether?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/visibility396.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.35.json"
+        }
+      ],
+      "finished": "2026-12-31T14:45:26Z"
     }
   },
   "HANDOFFS": [
@@ -510,10 +582,10 @@
       "reader": "Lavoisier",
       "brief": "Alla luce di VM78–79, quale osservazione indipendente distingue riuso vescicolare da riserva iniziale e reclutamento? Solo un parere al prossimo stacco del tuo lavoro, nessun duplicato.",
       "method": "Codex queue, public evidence, Explore First 3.5",
-      "state": "queued",
+      "state": "unresolved",
       "utc": "2026-12-31T10:46:49Z",
-      "evidence": "Await matching response.",
-      "last_update": "2026-12-31T10:46:50Z"
+      "evidence": "Queued. No matched reply verified during the window despite read attempts. No endorsement inferred.",
+      "last_update": "2026-12-31T14:42:35Z"
     },
     {
       "id": "GA381-SL",
@@ -586,17 +658,17 @@
       "last_update": "2026-12-31T14:23:51Z"
     }
   ],
-  "RELEASE_STATUS": "Local only",
-  "NEXT_ACTION": "Does a common source recover differently at higher stimulus frequency when the number of delivered spikes and pause are fixed? ",
+  "RELEASE_STATUS": "Local research changes only. Check local landing separately. No remote publication.",
+  "NEXT_ACTION": "Timed window closed. Four questions held in visibility396.md. No restart.",
   "SINAPSI": {
     "id": "SINAPSI-20261231-R1-SL",
     "round": 381,
     "decision": "Count absolute correct responses and time-matched no-command events separately. No global Doc2a rise inferred.",
     "verification": "disease-models/wwox/research/protection_activation_recovery/difference381.tsv and response381.md, Failure of subtraction. Paired electrical proxy only."
   },
-  "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T14:39:21Z",
-  "LAST_VERIFIED_BASE": "9808ca862b495ec41c2610a2d3550977148c3f4a",
+  "CURRENT_STATE": "COMPLETE",
+  "UPDATED_UTC": "2026-12-31T14:45:43Z",
+  "LAST_VERIFIED_BASE": "cd5a344c6076636817da61e496395c8f2691bf47",
   "WAVE_381_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/response381.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/response381.md#next-four",
@@ -619,7 +691,7 @@
       "par-overlap381"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/source393.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/visibility396.md#next-four",
   "WAVE_382_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/meaning382.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/meaning382.md#next-four",
@@ -886,5 +958,79 @@
       "par-peptide393",
       "par-uptake393"
     ]
+  },
+  "WAVE_394_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/rate394.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/rate394.md#next-four",
+    "review": "2026-12-31.33",
+    "decision": "Compare absolute late and returning responses at equal earlier output. The same number of arrivals can support different work. No observation of greater delivery or functional co-exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T14:41:18Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "creatine-pyruvate",
+      "pyruvate-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-pace394",
+      "par-joint394",
+      "par-spent394",
+      "par-choice394"
+    ]
+  },
+  "WAVE_395_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/selection395.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/selection395.md#next-four",
+    "review": "2026-12-31.34",
+    "decision": "Separate absent source spikes from unusable recipient estimates. The direction of the high-frequency difference per command remains unresolved. Filter-induced differences add no new evidence about delivery.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T14:43:08Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-support395",
+      "par-fit395",
+      "par-range395",
+      "par-preserve395"
+    ]
+  },
+  "WAVE_396_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/visibility396.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/visibility396.md#next-four",
+    "review": "2026-12-31.35",
+    "decision": "Prefer the 20 versus 50 Hz check for visibility of both restart and followers. Retain the 100 Hz challenge as a sensitivity check. No transferability changes. Observation coverage is independent of candidate exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T14:45:26Z",
+    "reviewed_pairs": [
+      "gln-pyruvate",
+      "pyruvate-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-visibility396",
+      "par-timed396",
+      "par-flags396",
+      "par-moderate396",
+      "par-residual396"
+    ]
+  },
+  "FINISHED_UTC": "2026-12-31T14:45:43Z",
+  "SELF_EVALUATION": {
+    "method": "Free first reading and Explore First 3.5 Experimental with Galeno 2.0. Omission and recipient controls changed what qualifies as an output. Kepler supplied a provisional pointer and Galeno a delivery review. No verified Lavoisier reply. Context exposure declared by two delegates precludes blind attribution to them.",
+    "correction": "Changed the denominator from complete trains to recorded commands. Signal magnitudes from rejected fits are diagnostic only. A favorable subtraction can hide fewer real responses.",
+    "limitation": "47 byte-matched tables include summary replays from cached blocks and new fits from processed data. Repeated analyses of shared studies are not independent evidence. No direct WWOX combination exposure or paired benefit.",
+    "next": "Use moderate-rate common support and evaluate raw quality before counting failures. Adjudicate uptake separately from vesicle reuse and recipient function."
+  },
+  "CLOSURE": {
+    "cycles": 16,
+    "findings": 106,
+    "related_links": 159,
+    "consultations": 9,
+    "editions": 16,
+    "replayed_tables": 47,
+    "active_research": false
   }
 }

@@ -1,0 +1,27 @@
+{
+  "id": "par-range395",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection395.md",
+  "line": 11,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-fit395",
+    "finding:par-spent394"
+  ],
+  "context": "WWOX · cycle 395 · public research",
+  "endpoint": "Bounds",
+  "finding": "The high-frequency follower difference spans both signs when unknown outcomes are allowed.",
+  "limits": "Electrical proxy at a chosen threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.34",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "d940295c7ab5d11587109721656e8b00e03ae016",
+  "portfolio": "RP-082"
+}

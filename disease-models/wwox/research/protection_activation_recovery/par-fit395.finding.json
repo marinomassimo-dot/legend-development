@@ -1,0 +1,26 @@
+{
+  "id": "par-fit395",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "selection395.md",
+  "line": 9,
+  "topics": [
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-support395"
+  ],
+  "context": "WWOX · cycle 395 · public research",
+  "endpoint": "Failures",
+  "finding": "At 100 Hz 585 of 1254 follower opportunities have a timed spike and a rejected finite fit.",
+  "limits": "Source failure and uncertain recipient output are different.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.34",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "d940295c7ab5d11587109721656e8b00e03ae016",
+  "portfolio": "RP-082"
+}

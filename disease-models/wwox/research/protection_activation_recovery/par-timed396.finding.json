@@ -1,0 +1,26 @@
+{
+  "id": "par-timed396",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "visibility396.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-visibility396"
+  ],
+  "context": "WWOX · cycle 396 · public research",
+  "endpoint": "Intervals",
+  "finding": "Within-link acceptance is similar on either side of the nominal 10 ms interval.",
+  "limits": "Only six links have both sides with 0.1 ms margin.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.35",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "c12f7c0ac077706063d195bc0bb281fea445f54f",
+  "portfolio": "RP-082"
+}

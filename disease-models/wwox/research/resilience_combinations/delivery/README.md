@@ -10,6 +10,24 @@ From cycle 55 onwards, the shared time in delivery method field `updated_at` rec
 
 Three tier gains and five tier declines follow changes in scientific priority. Each ID retains its own exposure constraint. The revised explanation separates oral ALA availability from unverified common exposure with ALCAR. Neither top-tier pairing has verified joint brain availability.
 
+### Cycle 396 · 2026-12-31 14:45:26 UTC
+
+[Paired delivery review](2026-12-31.35.json) · [Evidence and decision](../../protection_activation_recovery/visibility396.md)
+
+No transferability changes. Observation coverage is independent of candidate exposure.
+
+### Cycle 395 · 2026-12-31 14:43:08 UTC
+
+[Paired delivery review](2026-12-31.34.json) · [Evidence and decision](../../protection_activation_recovery/selection395.md)
+
+Filter-induced differences add no new evidence about delivery.
+
+### Cycle 394 · 2026-12-31 14:41:18 UTC
+
+[Paired delivery review](2026-12-31.33.json) · [Evidence and decision](../../protection_activation_recovery/rate394.md)
+
+No observation of greater delivery or functional co-exposure.
+
 ### Cycle 393 · 2026-12-31 14:39:19 UTC
 
 [Paired delivery review](2026-12-31.32.json) · [Evidence and decision](../../protection_activation_recovery/source393.md)

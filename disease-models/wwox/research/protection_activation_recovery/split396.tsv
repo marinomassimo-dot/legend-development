@@ -1,0 +1,9 @@
+hz	window	accepted	timed	excit_flag	outside_recording_voltage_window	prior_below_8ms	finite_prior
+20	follow	False	297	163	235	0	290
+20	follow	True	1069	1069	0	0	1057
+20	restart	False	105	55	77	0	103
+20	restart	True	350	350	0	0	347
+100	follow	False	585	54	199	0	567
+100	follow	True	538	538	0	0	526
+100	restart	False	74	12	57	0	69
+100	restart	True	298	298	0	0	291

@@ -53,3 +53,15 @@ Separate release, removal and the useful timing of inhibition. A smaller extrace
 ### [Cycle 393 · A shared cell is not a shared deficit](../protection_activation_recovery/source393.md)
 
 Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question. Few slices and selected connections. Mosaic and healthy mouse measurements lack a combined drug contrast.
+
+### [Cycle 394 · Eight arrivals can spend different amounts](../protection_activation_recovery/rate394.md)
+
+Compare absolute late and returning responses at equal earlier output. The same number of arrivals can support different work. Coarse voltage measure in healthy slices, no paired metabolic intervention.
+
+### [Cycle 395 · A finite estimate can still fail quality control](../protection_activation_recovery/selection395.md)
+
+Separate absent source spikes from unusable recipient estimates. The direction of the high-frequency difference per command remains unresolved. Fitted inhibitory voltage is not recipient spike suppression.
+
+### [Cycle 396 · When an assay loses visibility](../protection_activation_recovery/visibility396.md)
+
+Prefer the 20 versus 50 Hz check for visibility of both restart and followers. Retain the 100 Hz challenge as a sensitivity check. Healthy mouse quality flags and fitted voltages cannot establish the inhibitory mechanism in WWOX.

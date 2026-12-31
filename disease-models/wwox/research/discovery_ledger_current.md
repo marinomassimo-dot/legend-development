@@ -8746,3 +8746,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Few slices and selected connections. Mosaic and healthy mouse measurements lack a combined drug contrast.
 - [Cycle 393 · A shared cell is not a shared deficit](protection_activation_recovery/source393.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-488 — Does an apparent return reflect reduced expenditure on earlier arrivals?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 394 · RP-082.
+- **Causal statement:** Matched arrivals can accompany weaker earlier output, inflating an apparent recovery ratio without better follow-through.
+- **Falsifying experiment / counter:** Better absolute followers with preserved early output and no increase in false activity would favor improved recovery.
+- **Transfer limit to WWOX:** Coarse voltage measure in healthy slices, no paired metabolic intervention.
+- [Cycle 394 · Eight arrivals can spend different amounts](protection_activation_recovery/rate394.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-489 — Does the apparent loss of useful inhibition depend on conditioning on accepted trains?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 395 · RP-082.
+- **Causal statement:** Frequency-dependent acceptance could amplify a single-event recovery pattern and distort follow-through.
+- **Falsifying experiment / counter:** A common-support effect with calibrated detection and informative bounds at all command positions would weaken this explanation.
+- **Transfer limit to WWOX:** Fitted inhibitory voltage is not recipient spike suppression.
+- [Cycle 395 · A finite estimate can still fail quality control](protection_activation_recovery/selection395.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-490 — Does the measurement lose visibility where timely inhibitory output is most important?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 396 · RP-082.
+- **Causal statement:** A frequency-associated quality difference can distort the apparent separation of restart and follow-through.
+- **Falsifying experiment / counter:** Comparable acceptance across positions together with persistent target-specific loss in unselected observations would weaken the concern.
+- **Transfer limit to WWOX:** Healthy mouse quality flags and fitted voltages cannot establish the inhibitory mechanism in WWOX.
+- [Cycle 396 · When an assay loses visibility](protection_activation_recovery/visibility396.md) · RP-082
+- **Not medical advice.**

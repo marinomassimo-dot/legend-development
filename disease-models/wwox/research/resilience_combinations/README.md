@@ -2400,3 +2400,21 @@ Separate release, removal and the useful timing of inhibition. A smaller extrace
 [Cycle 393 · A shared cell is not a shared deficit](../protection_activation_recovery/source393.md) · [Paired review](2026-12-31.32.json)
 
 Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question.
+
+### Cycle 394 · 2026-12-31 14:41:18 UTC
+
+[Cycle 394 · Eight arrivals can spend different amounts](../protection_activation_recovery/rate394.md) · [Paired review](2026-12-31.33.json)
+
+Compare absolute late and returning responses at equal earlier output. The same number of arrivals can support different work.
+
+### Cycle 395 · 2026-12-31 14:43:08 UTC
+
+[Cycle 395 · A finite estimate can still fail quality control](../protection_activation_recovery/selection395.md) · [Paired review](2026-12-31.34.json)
+
+Separate absent source spikes from unusable recipient estimates. The direction of the high-frequency difference per command remains unresolved.
+
+### Cycle 396 · 2026-12-31 14:45:26 UTC
+
+[Cycle 396 · When an assay loses visibility](../protection_activation_recovery/visibility396.md) · [Paired review](2026-12-31.35.json)
+
+Prefer the 20 versus 50 Hz check for visibility of both restart and followers. Retain the 100 Hz challenge as a sensitivity check.

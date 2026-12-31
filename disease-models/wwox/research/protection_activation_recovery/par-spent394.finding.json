@@ -1,0 +1,27 @@
+{
+  "id": "par-spent394",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "rate394.md",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-pace394",
+    "finding:par-joint394"
+  ],
+  "context": "WWOX · cycle 394 · public research",
+  "endpoint": "Expenditure",
+  "finding": "Tight pairing gives a return gain of 0.085 mV and a follower gain of 0.001 mV.",
+  "limits": "Both intervals include zero. Early voltage is not energetic work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.33",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "192a9a788aa1a70ee106788d7c73c2a679442036",
+  "portfolio": "RP-082"
+}
