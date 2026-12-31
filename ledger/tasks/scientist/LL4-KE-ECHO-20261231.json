@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Review pharmacological counterexamples, then test abundance-matched alternatives.",
+  "CURRENT_STATE": "Check whether a similarly long, rare RNA assignment generally falls.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1505,6 +1505,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
         }
       ]
+    },
+    "OBJ_49": {
+      "order": 49,
+      "steps": [
+        {
+          "step": "Is agonist sensitivity sufficient?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Which inhibitory impulse changes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Does less firing persist?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Can the controls identify a compartment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1896,6 +1926,14 @@
     "decision": "A fixed coding ratio permits the observed Syn hippocampal apparent drop with 3.58 percent extra B extension under one idealization.",
     "gap": "Actual usage unknown and J/A fit incomplete.",
     "next": "Review pharmacological counterexamples, then test abundance-matched alternatives.",
+    "release": "Local only"
+  },
+  "WAVE_49_RESULT": {
+    "utc": "2026-12-31T13:14:39+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md",
+    "decision": "Retain antagonist probe only. Paired p-value and reported error combination inconsistent on raw scale.",
+    "gap": "Conditioning differs between tests.",
+    "next": "Check whether a similarly long, rare RNA assignment generally falls.",
     "release": "Local only"
   }
 }
