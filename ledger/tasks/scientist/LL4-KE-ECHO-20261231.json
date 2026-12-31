@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Model the voltage trend immediately before the recovery probe",
+  "CURRENT_STATE": "Reassess the independent adenosine route with within-gene coverage controls",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2265,6 +2265,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
         }
       ]
+    },
+    "OBJ_74": {
+      "order": 74,
+      "steps": [
+        {
+          "step": "Is the prior voltage moving?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "Does slope correction erase the difference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "What unobserved slope could erase it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "Do earlier probe shifts show the same pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2856,6 +2886,14 @@
     "decision": "Use all eight conditioning responses to challenge apparent voltage recovery",
     "gap": "Summation, baseline curvature and class coverage",
     "next": "Model the voltage trend immediately before the recovery probe",
+    "release": "Local only"
+  },
+  "WAVE_74_RESULT": {
+    "utc": "2026-12-31T14:10:08+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md",
+    "decision": "Test the measured baseline trend against the slope needed to mimic recovery",
+    "gap": "Voltage cannot distinguish conductance from driving force",
+    "next": "Reassess the independent adenosine route with within-gene coverage controls",
     "release": "Local only"
   }
 }
