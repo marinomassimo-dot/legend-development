@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Excitatory enrichment, mixture, dilution, specificity.",
+  "CURRENT_STATE": "Synapse class, asynchronous route, recovery and conflicting evidence.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -690,6 +690,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
         }
       ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "steps": [
+        {
+          "step": "Which marker classes supply it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "Can mixture alone remove it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "What do stricter exclusions change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "Is the direction unusual among measured controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -862,6 +892,14 @@
     "decision": "Lower relative Doc2b spans contrasts. Inhibitory data too sparse.",
     "gap": "Small pools, conditioning and relative RNA.",
     "next": "Excitatory enrichment, mixture, dilution, specificity.",
+    "release": "Local only"
+  },
+  "WAVE_22_RESULT": {
+    "utc": "2026-12-31T05:05:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md",
+    "decision": "Doc2 balance attenuates and can reverse under marker gates.",
+    "gap": "One pool per group, direction common among other genes.",
+    "next": "Synapse class, asynchronous route, recovery and conflicting evidence.",
     "release": "Local only"
   }
 }
