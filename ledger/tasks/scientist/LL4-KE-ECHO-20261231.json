@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Audit the strongest direct Wwox transfer and new discriminating measurements.",
+  "CURRENT_STATE": "Inspect accessible crossed stimulation timing.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -620,6 +620,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
         }
       ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "steps": [
+        {
+          "step": "Which functional comparison is direct?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "Which activity coupling remains unknown?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "Is the hint compatible with alternative cell sources?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "What new data could actually turn this decision?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -779,6 +809,14 @@
     "decision": "Competitive probe only. Initial cost and different timing preclude transfer. Keep all absolute references.",
     "gap": "Partial targeted access. Method reader reported context exposure and no blind credit.",
     "next": "Audit the strongest direct Wwox transfer and new discriminating measurements.",
+    "release": "Local only"
+  },
+  "WAVE_20_RESULT": {
+    "utc": "2026-12-31T11:59:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md",
+    "decision": "One matched history effect at either point anchor is too small.",
+    "gap": "Exposure, duration, susceptibility and conditioning bursts are unidentified.",
+    "next": "Inspect accessible crossed stimulation timing.",
     "release": "Local only"
   }
 }
