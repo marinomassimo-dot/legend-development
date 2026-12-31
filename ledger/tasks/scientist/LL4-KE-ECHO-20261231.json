@@ -31,12 +31,12 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Do visual omissions and matched repeats support paired contrasts?",
+  "CURRENT_STATE": "Can a crossed design isolate a new inhibitory event?",
   "HANDOFFS": {
     "E1-F": {
-      "utc": "2026-12-31T10:48:52+00:00",
-      "status": "dispatched",
-      "detail": "Independent empty context reader echo1fresh, host default high requested. Resource and alternatives."
+      "utc": "2026-12-31T10:54:14+00:00",
+      "status": "received",
+      "detail": "echo1fresh proposed mouse SynPhys 114916 plus three controls, decay subtraction, background injections, and rebound. Verified metadata and reused prior N12 and N36. Recheck target identity and clamp. No formal blind claim."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -76,18 +76,48 @@
       "steps": [
         {
           "step": "Which mice have both regions?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
         },
         {
           "step": "Does block order duplicate exposure?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
         },
         {
           "step": "Can we match near identical history?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
         },
         {
           "step": "How should a null be interpreted?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Does the first target have independent identity?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Do all four routes have common sweeps?",
+          "status": "TODO"
+        },
+        {
+          "step": "How many independent preparations are eligible?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can we calibrate late event detection?",
           "status": "TODO"
         },
         {
@@ -110,6 +140,14 @@
     "decision": "Require both empty time and expected omission. Measure spikes separately.",
     "gap": "No single retrieved source measures release and response in Wwox.",
     "next": "Check independent support for real events.",
+    "release": "Local only"
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-31T10:54:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md",
+    "decision": "Use exact preceding counts and a second blank.",
+    "gap": "State confounded with order.",
+    "next": "Test the crossed SynPhys arm and independent identity.",
     "release": "Local only"
   }
 }
