@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Test class transfer with retained partial-support warning.",
+  "CURRENT_STATE": "Inspect the raw exception before pooling.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -740,6 +740,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md"
         }
       ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "steps": [
+        {
+          "step": "How many labels and recordings overlap?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Does the complete-train timing limitation recur?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Does target stimulation cover long delays?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Which direction survives measured background and order?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -931,6 +961,14 @@
     "decision": "Different burst histories at a similar last interval do not give a stable sign.",
     "gap": "One slice remains with same-gap flanking reference timing.",
     "next": "Test class transfer with retained partial-support warning.",
+    "release": "Local only"
+  },
+  "WAVE_24_RESULT": {
+    "utc": "2026-12-31T12:25:23+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md",
+    "decision": "Long intervals contain recipient stimulation in both cohorts. Two voltage-clamp exceptions share a sweep.",
+    "gap": "No verified monosynaptic timing attribution.",
+    "next": "Inspect the raw exception before pooling.",
     "release": "Local only"
   }
 }

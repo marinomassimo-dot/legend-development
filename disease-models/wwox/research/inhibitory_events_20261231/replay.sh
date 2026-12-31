@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Start with the derived public recording caches in A, SYNDB and STEIN. See reproduction.md.
+set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
+f="$(cd "$(dirname "$0")" && pwd)"
+export PYTHONPATH="$f:$f/../protection_activation_recovery:$f/../inhibitory_window_20261231:${PYTHONPATH:-}"
+: "${A:?}" "${SYNDB:?}" "${STEIN:?}" "${1:?Pass a new output directory}"
+mkdir -p "$1"
+out="$(cd "$1" && pwd)"
+test "$f" != "$out"
+run() { local script="$1"; shift; printf '%s %s\n' "$(date -u +%T)" "$script"; python3 -B "$f/$script.py" "$@"; }
+run roster "$out/roster.tsv"
+run reserve "$out/reserve.tsv"
+run crossed "$out/crossed.tsv"
+run spikes "$out"
+for s in describe ranks transfer conditional; do run "$s" "$out"; done
+for s in weak_check weak weak_alt; do run "$s" "$STEIN" "$out"; done
+run mouse "$out"
+for n in 8 16; do run identify "$out" "$n"; done
+run held "$out"
+for n in 8 16; do
+    run contexts "$out" "$n"
+    run temporal "$out" "$n" collect build
+    run rarefy "$out" "$n" 256 collect build
+done
+run transfer_eval "$out"
+run quad "$out"
+run pilot "$out"
+run waves "$out/kernel.tsv"
+run detect "$out"
+run calibration "$out" pilot
+run calibration "$out" full
+for s in flags route required double clean other; do run "$s" "$out"; done
+run plant "$out" collect build
+run burden "$out"
+for s in neighbor_overlap interval sequence return_input diagonal bracket; do run "$s" "$out"; done
