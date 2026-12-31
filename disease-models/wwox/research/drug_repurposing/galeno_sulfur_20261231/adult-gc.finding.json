@@ -1,0 +1,28 @@
+{
+  "id": "galeno-sulfur-adult-gc",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "G1.md",
+  "topics": [
+    "Glutathione",
+    "Energy"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine",
+    "RP-082"
+  ],
+  "context": "Public endpoint check on 31 December 2026.",
+  "endpoint": "Adult brain glutathione readout for gamma-glutamylcysteine",
+  "finding": "Two of three adult registry matches specified brain GSH in single-group studies. No results were posted for any of the three.",
+  "limits": "Planned MRS endpoints cannot demonstrate intact peptide entry, repeated inhibitory function or pediatric feasibility.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "nct07050173",
+    "nct07064005",
+    "nct07583251"
+  ],
+  "show_limits": true,
+  "source_blob": "9fc4210e3b37c544b6aa891de84b962185b8a242",
+  "line": 27
+}

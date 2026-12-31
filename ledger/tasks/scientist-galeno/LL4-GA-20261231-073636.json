@@ -46,22 +46,52 @@
       "steps": [
         {
           "step": "Is there a joint human or neural exposure-response study of sulforaphane and creatine, especially WWOX?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G1.md \u00a71"
         },
         {
           "step": "Which chemical species of sulforaphane and which compartment actually have evidence in humans?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G1.md \u00a72"
         },
         {
           "step": "Does creatine change usable phosphocreatine in the developing brain and under load?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G1.md \u00a73"
         },
         {
           "step": "Can gamma-glutamylcysteine separate glutathione synthesis, sulfur signaling and preservation of function?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G1.md \u00a74"
         },
         {
           "step": "Compare both single agents and alternatives, name the next four questions and verify outputs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G1.md decision and next four"
+        }
+      ]
+    },
+    "OBJ_G2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Which weak responses are lost under acute creatine?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does loss persist against both flanks and threshold definitions?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can preserved high-drive responses hide weak-input loss?",
+          "status": "TODO"
+        },
+        {
+          "step": "How much apparent saving follows reduced spike work alone?",
+          "status": "TODO"
+        },
+        {
+          "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
           "status": "TODO"
         }
       ]
@@ -71,12 +101,33 @@
     {
       "id": "GA-FRESH-1",
       "scope": "Independent first direction from operator question and public evidence. No prior verdict. Empty context.",
-      "status": "dispatch requested",
-      "configuration": "Codex inherited model, high effort requested. No Sonnet mapping. One active reader."
+      "status": "Returned, reviewed once. GA-FRESH-1, fresh Codex context, Galeno 2.0 and Explore First 3.5 reported. Runtime effort not independently observed.",
+      "configuration": "Codex inherited model, high effort requested. No Sonnet mapping. One active reader.",
+      "reply": "Acute effects vs retained reserve, inspect washout with intracellular PCr retention, consider vascular SFN and gamma-GC recycling on second stress. eLife 89317 Fig 7, doi:10.3389/fncel.2022.855161 Fig 7 and doi:10.1038/ncomms1722 Figs 2\u20133.",
+      "action": "Pre-existing creatine result in cycle 67. Extend rather than repeat with recruitment and capacity endpoints. Separate glutathione reductase specificity from durability. No independent experimental replication."
     }
   ],
   "METHOD": "Galeno v2.0 and Explore First 3.5 Experimental. Targeted review and reproducible analysis. Assignment confirmed in conversation. No new registration or inferred L2.",
   "SINAPSI": "30 Dec 2026 11:04 CET cutoff R1 \u00a7\u00a73.1, 3.5, 4 and 5. Initial focus on joint exposure. Separate delayed recovery and third response after matched work before attributing benefit to reserve. Reconsider if single agents match. Extend, do not duplicate, prior ATP/GABA simulations.",
   "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T07:38:21+00:00"
+  "UPDATED_UTC": "2026-12-31T07:47:40+00:00",
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-31T07:47:40+00:00",
+    "outcomes": [
+      "13 pair records, no joint neuronal intervention in the abstracts.",
+      "Plasma metabolites do not prove parent at a terminal. The pediatric trial excludes recent seizures.",
+      "Pediatric brain loading is uncertain and PCr/ATP can improve with falling ATP.",
+      "Two adult MRS protocols pending, no demonstration of brain parent or maintained function.",
+      "No scientific or delivery promotion. Next ask about weak recruitment versus retained reserve."
+    ],
+    "limits": "Heterogeneous populations and materials. No direct joint functional comparison."
+  },
+  "LAST_VERIFIED_BASE": "6b0c7a140",
+  "NEXT_FOUR": [
+    "Which weak responses are lost under acute creatine?",
+    "Does loss persist against both flanks and threshold definitions?",
+    "Can preserved high-drive responses hide weak-input loss?",
+    "How much apparent saving follows reduced spike work alone?"
+  ],
+  "NEXT_ACTION": "Which weak responses are lost under acute creatine?"
 }

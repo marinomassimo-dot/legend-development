@@ -1,0 +1,7 @@
+NCT	last_post	status	results	design	masking	enrollment_type	participants	minimum	maximum	endpoint_group	GSH_measure	time
+NCT07050173	2026-06-03	RECRUITING	False	SINGLE_GROUP	NONE	ESTIMATED	30	30 Years	70 Years	primaryOutcomes	brain	12 months
+NCT07050173	2026-06-03	RECRUITING	False	SINGLE_GROUP	NONE	ESTIMATED	30	30 Years	70 Years	primaryOutcomes	blood	12 months
+NCT07050173	2026-06-03	RECRUITING	False	SINGLE_GROUP	NONE	ESTIMATED	30	30 Years	70 Years	secondaryOutcomes	brain and blood	12 months
+NCT07064005	2026-05-04	RECRUITING	False	SINGLE_GROUP	NONE	ESTIMATED	12	50 Years	80 Years	primaryOutcomes	brain	12 months
+NCT07064005	2026-05-04	RECRUITING	False	SINGLE_GROUP	NONE	ESTIMATED	12	50 Years	80 Years	primaryOutcomes	blood	12 months
+NCT07583251	2026-11-27	ACTIVE_NOT_RECRUITING	False	SEQUENTIAL	NONE	ESTIMATED	9	55 Years	80 Years	secondaryOutcomes	blood	3.5 months
