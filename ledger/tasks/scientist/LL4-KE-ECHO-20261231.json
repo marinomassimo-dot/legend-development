@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Localize conditional downstream readouts in hippocampal Wwox nuclei.",
+  "CURRENT_STATE": "Stress-test assignment and test whether a mixed excitatory shift suffices.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -926,23 +926,28 @@
       "steps": [
         {
           "step": "Can CA-like populations represent the sender vs the receiver?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
         },
         {
           "step": "What do A1 and GluN2B detection show?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
         },
         {
           "step": "Does developmental state change direction?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
         },
         {
           "step": "What directly measured result would replace this proxy?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
         },
         {
           "step": "Capture checks, route and next questions.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
         }
       ]
     }
@@ -1184,6 +1189,14 @@
     "decision": "Activity-linked changes in excitation may be mechanistically separate from the direct inhibitory current.",
     "gap": "Region and receptor blockade differ.",
     "next": "Test the receiving and sending signatures of the two proposed downstream branches.",
+    "release": "Local only"
+  },
+  "WAVE_30_RESULT": {
+    "utc": "2026-12-31T12:36:18+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md",
+    "decision": "An Adora1 decrease is not restricted to the inferred Schaffer sender.",
+    "gap": "Weak source validation, opposite mosaic and no direct terminal measurement.",
+    "next": "Stress-test assignment and test whether a mixed excitatory shift suffices.",
     "release": "Local only"
   }
 }
