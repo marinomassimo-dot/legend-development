@@ -166,18 +166,48 @@
       "steps": [
         {
           "step": "Can SFN act directly on creatine kinase or its transport system at a relevant exposure?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G5.md \u00a71"
         },
         {
           "step": "Which active species and time course support induction without an early cost to redox reserve?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G5.md \u00a72"
         },
         {
           "step": "Is the strongest counterexample a different tissue, an alternative sulfur route or an overlooked single agent?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G5.md \u00a73"
         },
         {
           "step": "Can a public molecular dataset change the priority or expose a specific gap for the paired comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G5.md \u00a74"
+        },
+        {
+          "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G5.md decision and next four"
+        }
+      ]
+    },
+    "OBJ_G6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Is there a developmental creatine example that separates recovery of background activity from driven function and seizure burden?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which simpler precursor has the strongest evidence of a central GSH response in very young humans, and does it substitute for \u03b3-GC?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which measurements in the same system could discriminate benefit, recruitment cost and excessive activity if only summary counts were available?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which ingredient or omission is the most informative next comparison after checking both rankings and shared evidence?",
           "status": "TODO"
         },
         {
@@ -207,8 +237,10 @@
     {
       "id": "GA-FRESH-3",
       "scope": "Fresh direction on management and pharmacological alternative after the exposure and function conflicts. No rankings or verdicts.",
-      "status": "Ready to dispatch",
-      "configuration": "Fresh Codex context, inherited model, high requested. One reader."
+      "status": "Returned and reconciled, GA-FRESH-3, Galeno v2.0 at 6b0c7a140 and Explore First 3.5 Experimental reported.",
+      "configuration": "Fresh Codex context, inherited model, high requested. One reader.",
+      "reply": "Give creatine monohydrate alone the first functional comparison. Review fetal sheep recovery, ketogenic adjunct denominator and developmental NAC MRS. Energy-dependent GSS and GPX1 distinguished.",
+      "action": "Adopt creatine for workload-first contrast and keep SFN as separate stress comparator. Same fetal dataset already covered in fuel164. Extend to joint-event bounds and compare the developmental NAC study. No replication claimed."
     }
   ],
   "METHOD": "Galeno v2.0 and Explore First 3.5 Experimental. Targeted review and reproducible analysis. Assignment confirmed in conversation. No new registration or inferred L2.",
@@ -218,7 +250,7 @@
     "31 Dec R1 \u00a75 added at 08:58 CET. Adopt matched no-command comparison in G4 onward. G2 sections 1\u20132 preserve loss and gain counts. A zero current point cannot substitute for a simultaneous no-command control. Require absolute correct responses and unwanted firing, report both if contrast improves by losing hits. No duplicate voltage analysis."
   ],
   "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T08:07:50+00:00",
+  "UPDATED_UTC": "2026-12-31T08:17:26+00:00",
   "WAVE_1_RESULT": {
     "utc": "2026-12-31T07:47:40+00:00",
     "outcomes": [
@@ -232,12 +264,12 @@
   },
   "LAST_VERIFIED_BASE": "30934c5a0",
   "NEXT_FOUR": [
-    "Can SFN act directly on creatine kinase or its transport system at a relevant exposure?",
-    "Which active species and time course support induction without an early cost to redox reserve?",
-    "Is the strongest counterexample a different tissue, an alternative sulfur route or an overlooked single agent?",
-    "Can a public molecular dataset change the priority or expose a specific gap for the paired comparison?"
+    "Is there a developmental creatine example that separates recovery of background activity from driven function and seizure burden?",
+    "Which simpler precursor has the strongest evidence of a central GSH response in very young humans, and does it substitute for \u03b3-GC?",
+    "Which measurements in the same system could discriminate benefit, recruitment cost and excessive activity if only summary counts were available?",
+    "Which ingredient or omission is the most informative next comparison after checking both rankings and shared evidence?"
   ],
-  "NEXT_ACTION": "Can SFN act directly on creatine kinase or its transport system at a relevant exposure?",
+  "NEXT_ACTION": "Is there a developmental creatine example that separates recovery of background activity from driven function and seizure burden?",
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T07:55:59+00:00",
     "outcomes": [
@@ -270,5 +302,16 @@
       "Keep both singles and the no-command comparison. SINAPSI R1 \u00a75 applied in G4 decision. No rank move."
     ],
     "limits": "No individual inference from plot. Considered separate review but source conflicts documented and no efficacy promotion. Use a fresh opportunity reader if a consequential target signal emerges."
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-31T08:17:26+00:00",
+    "outcomes": [
+      "All eight fixed creatine symbols absent from competition groups. No negative activity inference.",
+      "Acute GSH depletion and longer response can differ in nonneuronal models.",
+      "Vascular potassium channels can dissociate the flow change from measured sulfide.",
+      "Six KEAP1 scores calibrated. GSR in MCF7, GCLC incomplete. Probe displacement does not indicate enzyme activity.",
+      "Keep both singles and measure overlap of biological states. No score change."
+    ],
+    "limits": "No extra blind verdict on the assay coverage count. VDAC1 remains unresolved. Separate pharmacological direction checked."
   }
 }
