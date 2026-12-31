@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-span",
+  "source": "n85.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADORA1"
+  ],
+  "related": [
+    "finding:gaba-echo-pool",
+    "finding:gaba-echo-subfield"
+  ],
+  "context": "Same P17 excitatory nuclei with an older normal anatomical comparator.",
+  "endpoint": "Neighbor challenge",
+  "finding": "Two of 100 comparable genes have ratios at least as low as Adora1 after span and geography matching.",
+  "limits": "Descriptive reference rank only. No replication or screening significance.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684",
+    "geo-gse74985"
+  ],
+  "source_blob": "b71d6480a51f24ba3331cd6d35a481352c8be90a",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-subunits",
+  "source": "n57.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR2",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-initiation",
+    "finding:gaba-echo-address"
+  ],
+  "context": "WiBR3 human WWOX KO organoids versus controls.",
+  "endpoint": "GABBR2 over GABBR1 junction coverage",
+  "finding": "Geometric ratio 2.236 across four KO vs two controls. Each single omission preserves direction.",
+  "limits": "One genetic background. Nineteen covered joins are correlated. No demonstration of functional complexes.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "7bdbd0e9dc5a0994b486fa5125f0c3a0725a92c5",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

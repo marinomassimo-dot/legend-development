@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-schedule",
+  "source": "n24.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-overlap",
+    "finding:gaba-echo-relay"
+  ],
+  "context": "Mouse multipatch recordings, inhibitory recipients.",
+  "endpoint": "Elapsed time versus intervening work",
+  "finding": "All 737 qualifying nominal four-second trials contain a target command during recovery.",
+  "limits": "Command is neither terminal work nor a complete spike inventory.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "4f6cc947a9d0e285cc607f10c822c87a998d93b4",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

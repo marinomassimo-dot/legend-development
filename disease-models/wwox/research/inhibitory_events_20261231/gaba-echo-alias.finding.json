@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-alias",
+  "source": "n48.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-tail",
+    "finding:gaba-echo-control"
+  ],
+  "context": "Conditional allocation model.",
+  "endpoint": "A false change with constant coding ratio",
+  "finding": "An illustrative 3.58% alternative tail contribution under a simplified 75-base assignment can reproduce 0.428.",
+  "limits": "Counterexample, no measured tail change. The predicted short product ratio misses an observed contrast.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "84eec7069c4858dc2163facd1940e4d262239f33",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

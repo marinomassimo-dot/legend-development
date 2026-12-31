@@ -1,0 +1,12 @@
+slice	middle	send_ch	middle_ch	cre	matches	next_ex	any_test	next_in_to_ex
+363	2997	7	2	pvalb	5	0	0	0
+370	3033	7	6	pvalb	2	0	0	0
+401	3298	7	2	sst	4	0	0	0
+1013	5170	7	4	sst	4	0	0	0
+1013	5171	7	5	vip	2	0	0	0
+1127	8775	7	3	pvalb	5	0	0	0
+1185	9114	6	1	pvalb	6	1	1	0
+2353	15868	7	2	pvalb	5	0	0	0
+2468	16636	7	5	pvalb	4	0	0	0
+2811	18573	7	1	pvalb	4	0	0	0
+3982	23560	6	2	pvalb	2	0	0	0

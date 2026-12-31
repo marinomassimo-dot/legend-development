@@ -1,0 +1,12 @@
+check	definition	first	second	contrast_or_remaining
+plant_raw	net_calls_per_sweep	0.0805791	-0.1763447	0.2569238
+plant_sub	net_calls_per_sweep	0.1505646	-0.111073	0.2616376
+relay_in_pair_out_pair	any_direct_vs_total	10	11	1
+relay_out_pair	any_direct_vs_total	6	6	0
+relay_slice	any_direct_vs_total	6	6	0
+kinase_hip_S	short_vs_total_relative_to_glut	0.58207724	1.1929289	0.48793959
+kinase_hip_N	short_vs_total_relative_to_glut	0.39124856	0.85897173	0.45548479
+kinase_ctx_S	short_vs_total_relative_to_glut	0.61331525	1.1841292	0.51794623
+kinase_hip_global	short_vs_total_relative_to_glut	0.88409813	0.91717188	0.96393942
+tonic_reference	higher_ratio_and_lower_next_vs_all	15	15	0
+tonic_shift	higher_ratio_and_lower_next_vs_all	9	15	6

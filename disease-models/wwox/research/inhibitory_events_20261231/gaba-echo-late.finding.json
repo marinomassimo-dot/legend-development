@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-late",
+  "source": "n17.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:gaba-echo-sensitivity",
+    "finding:gaba-echo-sensor"
+  ],
+  "context": "Public mouse synaptic recordings.",
+  "endpoint": "Delayed event attribution",
+  "finding": "An early difference from comparison connections does not entail a detectable delayed excess over background.",
+  "limits": "Resolution deteriorates for small events and unobserved background inputs.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "80046486b56613baa95ed587b0beab7d5a525161",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

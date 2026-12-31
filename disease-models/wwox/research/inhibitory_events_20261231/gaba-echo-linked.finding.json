@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-linked",
+  "source": "n78.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-subunits",
+    "finding:gaba-echo-edges"
+  ],
+  "context": "Human organoid reads across adjacent GABBR1 joins.",
+  "endpoint": "Two-junction allocation",
+  "finding": "A-like/B-compatible fold 0.994, 0.703\u20131.405 omitting one library.",
+  "limits": "Two controls and four KO. No equivalence or full protein assignment.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "06f80f46cb6ff6d9cc785cfdd46acb44f4accb92",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

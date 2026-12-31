@@ -1,0 +1,3 @@
+# Two remaining late paths
+
+Selected after N70. First compare return pulse 9 relative to baseline in the intermediate and last cell, followed by the next output at the last cell, using −10 to −2 minus +3 to +10 ms in µV, no template. Check recorded commands, peak in the driven cell and displaced windows 40 and 80 ms earlier. Stratify by path, pulse number, commanded strength. The tentative inverse relation would predict a lower last response with larger intermediate voltage deflection across comparable trials. Fixed command may abolish a recruitment effect. Downstream command evoked potential cannot establish a voluntary relay. No pooling with faster trials.

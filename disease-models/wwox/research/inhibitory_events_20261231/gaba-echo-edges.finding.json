@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-edges",
+  "source": "n79.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR1"
+  ],
+  "related": [
+    "finding:gaba-echo-linked",
+    "finding:gaba-echo-alias"
+  ],
+  "context": "Same human organoid libraries.",
+  "endpoint": "Opportunity to cover both boundaries",
+  "finding": "99 of 105 discordant observations cannot reach the other word.",
+  "limits": "Capture and strand differences unresolved. No molecular deduplication.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "1db5d2a8573d18a6838600aa758875fcd4034513",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

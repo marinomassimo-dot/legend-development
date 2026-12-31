@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-kinase-support",
+  "source": "n91.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADK"
+  ],
+  "related": [
+    "finding:gaba-echo-kinase",
+    "finding:gaba-echo-edges"
+  ],
+  "context": "Adk coding reference challenge.",
+  "endpoint": "Unique junction opportunities",
+  "finding": "At 75 bases, zero long and 71 short spanning windows distinguish the transcript within the ten-model set.",
+  "limits": "Potential coverage only. No direct read alignment.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "2ef3c7e50ff85e0d277128fc416cc4a298e54935",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

@@ -1,0 +1,7 @@
+class	width	n_cdna	join0	all	unique_within_gene	unique_spanning
+L	31	10	127	1752	44	0
+L	75	10	127	1708	44	0
+L	100	10	127	1683	44	9
+S	31	10	170	1788	167	27
+S	75	10	170	1744	167	71
+S	100	10	170	1719	167	96

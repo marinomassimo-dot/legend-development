@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-pool",
+  "source": "n83.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "ADORA1",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:gaba-echo-span",
+    "finding:gaba-echo-location"
+  ],
+  "context": "P17 neuronal deletion and control, putative excitatory nuclei.",
+  "endpoint": "Adora1 versus Gabbr2",
+  "finding": "Gabbr2 0.979 and Adora1 0.515 on common weight 934 per pool.",
+  "limits": "Single library each. Detection drives much of the ratio. No terminal assignment.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684"
+  ],
+  "source_blob": "b926c9dafacf36341f9779a16e136d4ff89a529e",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

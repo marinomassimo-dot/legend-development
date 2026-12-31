@@ -1,0 +1,28 @@
+{
+  "id": "gaba-echo-stabilize",
+  "source": "n66.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABBR2"
+  ],
+  "related": [
+    "finding:gaba-echo-surface",
+    "finding:gaba-echo-convergence"
+  ],
+  "context": "External ischemic cortical tissue and cultured neurons.",
+  "endpoint": "Current rescue and subsequent firing",
+  "finding": "A peptide raises baclofen responses and reduces firing.",
+  "limits": "Different neuron counts and uncertain culture timing. No intact Wwox recruitment or reliable exposure for this peptide.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-35698024",
+    "pmid-40356975"
+  ],
+  "source_blob": "87a1b55dca53dab9eee8dd7bc6836fa8a6da0845",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

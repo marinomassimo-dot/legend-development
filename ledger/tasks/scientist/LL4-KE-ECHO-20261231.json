@@ -1,0 +1,4218 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "TASK_ID": "LL4-KE-ECHO-20261231",
+  "OBJECTIVE": "LEGEND Loop 4. Inhibitory events after activity, causal order and useful weak responses. Continue GAP and subsequent leads.",
+  "SCOPE": "Kepler. Four hours. Public aggregate and preclinical only. Hybrid independent and method readers with empty context. No clinical advice, external outreach, funding, scheduling or release.",
+  "START_UTC": "2026-12-31T10:46:58Z",
+  "DEADLINE_UTC": "2026-12-31T14:46:58Z",
+  "DEPENDENCIES": [
+    "8604fbcb8",
+    "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
+  "HANDOFFS": {
+    "E1-F": {
+      "utc": "2026-12-31T10:54:14+00:00",
+      "status": "received",
+      "detail": "echo1fresh proposed mouse SynPhys 114916 plus three controls, decay subtraction, background injections, and rebound. Verified metadata and reused prior N12 and N36. Recheck target identity and clamp. No formal blind claim."
+    },
+    "E6-G": {
+      "utc": "2026-12-31T11:06:43+00:00",
+      "status": "received",
+      "detail": "Independent reader echo6gal proposed a noradrenergic control. Verified second pulse, mixed recruitment, weak stimulation, exposure, held secondary statistic in adrenergic.md. Bat paper numeric not independently replicated."
+    },
+    "E13-G": {
+      "utc": "2026-12-31T11:48:36+00:00",
+      "status": "received",
+      "detail": "echo13gal Galeno 2.0 and Explore First 3.5. Reported host history despite fork_turns none, no blind credit. TPMPA counterexample and ratio threshold to verify. Targeted results only."
+    },
+    "E32-F": {
+      "utc": "2026-12-31T12:38:39+00:00",
+      "status": "received",
+      "detail": "echo32fresh, independent planning suggestion, no blind credit (host history exposed prior preferences), no skill or search. Check same elapsed delay versus intervening activity and presynaptic GABA-B. Existing N13 and N22\u201324 already challenge both. Inspect exceptions separately."
+    },
+    "E32-G": {
+      "utc": "2026-12-31T12:41:10+00:00",
+      "status": "received",
+      "detail": "echo32gal Explore First 3.5 Experimental, Galeno 2.0. Prior general history. Check feedback-timed A1 agonist target suppression vs useful work, CPT and paired study. Targeted results to verify, no independent repeat count."
+    },
+    "E47-G": {
+      "utc": "2026-12-31T13:12:45+00:00",
+      "status": "received",
+      "detail": "echo47gal Explore First 3.5 Experimental, Galeno 2.0. Inherited historical requests, no blind credit. Identified endogenous vs agonist mismatch in piriform cortex, CGP55845 probe and CGP36216 comparison. Verify primary."
+    },
+    "E52-G": {
+      "utc": "2026-12-31T13:19:43+00:00",
+      "status": "received",
+      "detail": "echo52gal reports Explore First 3.5 Experimental and Galeno 2.0. ML297 as GIRK1 comparator, occlusion asymmetry and lower evoked function. Targeted results to audit."
+    },
+    "E65-G": {
+      "utc": "2026-12-31T13:54:57+00:00",
+      "status": "received",
+      "detail": "echo65gal used Explore First 3.5 Experimental, Galeno 2.0. General history, no blind credit. R1-Pep timing inconsistency, co-restored GIRK2 and decreased firing. Audit before interpretation."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "Do terminal arrivals have a separate marker?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        },
+        {
+          "step": "Are delayed GABA events observable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        },
+        {
+          "step": "Can true missing stimuli bound spontaneous firing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        },
+        {
+          "step": "Which public data can connect these measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Which mice have both regions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        },
+        {
+          "step": "Does block order duplicate exposure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        },
+        {
+          "step": "Can we match near identical history?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        },
+        {
+          "step": "How should a null be interpreted?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Does the first target have independent identity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        },
+        {
+          "step": "Do all four routes have common sweeps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        },
+        {
+          "step": "How many independent preparations are eligible?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        },
+        {
+          "step": "Can we calibrate late event detection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does short-window detection distinguish drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        },
+        {
+          "step": "Could decay counterfeit a new event?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        },
+        {
+          "step": "How many test opportunities per holding level?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        },
+        {
+          "step": "Can known inputs be recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "How often are image and omission matched?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        },
+        {
+          "step": "What does an off-grid control capture?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        },
+        {
+          "step": "How does the first repeat after a gap compare?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        },
+        {
+          "step": "How sensitive is the claimed benefit to reduced firing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Verify both archive blocks and history matching.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        },
+        {
+          "step": "Count the event and both blanks.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        },
+        {
+          "step": "Check effects in both task states.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        },
+        {
+          "step": "Challenge an improvement in the difference alone.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "Compare next flash after omission vs repeat.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        },
+        {
+          "step": "Control the pre-flash state.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        },
+        {
+          "step": "Check the same mice on a second day.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        },
+        {
+          "step": "Can directed unit selection reverse the aggregate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Verify original archive and index conventions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        },
+        {
+          "step": "Count region-specific support.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        },
+        {
+          "step": "Contrast low and strong against zero.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        },
+        {
+          "step": "Challenge with side, movement and sparse labeling.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Can repeats identify which image in held periods?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
+        },
+        {
+          "step": "Is identity present before reappearance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
+        },
+        {
+          "step": "Can the population count alone suffice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
+        },
+        {
+          "step": "Does gain survive testing in other cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Does equal training change post-image accuracy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "Does fitting in the other history matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "What do pre-period and shuffled labels establish?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "Does random thinning preserve the post shift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Can electrode, clock and sample records be joined reliably?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "Do zero or multiple detections cluster?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "How does the source quality criterion treat repeated detections?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "What support remains with both drivers and strict identity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Does the crossed difference detect the confirmed fast component?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "Do late excess calls withstand pre, far and polarity controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "Does single-driver detection and realignment change this?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "How does route order affect confidence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "How does the optical signal compare to current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "How much is sensor kinetics?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "Can nonsynaptic effects change an independent route?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "What would invalidate extrapolation to Wwox?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "How much unconditioned gain erases the normalized disadvantage?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "Does optical uncertainty exclude a release explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "What is needed to distinguish driving force from conductance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "Which rank or timing claims survive the counterexample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "Which amplitudes are actually recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "Can two events be separated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "Does variable shape or decay change the sign control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "When is a null event estimate uninformative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "steps": [
+        {
+          "step": "Define a shape check that retains local baseline curvature.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
+        },
+        {
+          "step": "Validate at known early responses.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
+        },
+        {
+          "step": "Challenge with positive, reversed and overlapping additions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
+        },
+        {
+          "step": "Define a test outside the 20 preparations.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "steps": [
+        {
+          "step": "Which recordings have common support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Is the early response recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Does late excess persist outside the crossed sample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Which control or baseline reverses attribution?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "steps": [
+        {
+          "step": "What survives added pulses at fixed times?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
+        },
+        {
+          "step": "What changes with shape?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
+        },
+        {
+          "step": "Is the late result stable at fixed detector?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
+        },
+        {
+          "step": "How much apparent specificity is available to controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md"
+        }
+      ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "steps": [
+        {
+          "step": "Does competition improve a normalized response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "What first-response cost would cancel the gain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "Is the apparent preference stable across agonist contexts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "Which controls or transfers fail?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md"
+        }
+      ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "steps": [
+        {
+          "step": "Which functional comparison is direct?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "Which activity coupling remains unknown?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "Is the hint compatible with alternative cell sources?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "What new data could actually turn this decision?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md"
+        }
+      ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "steps": [
+        {
+          "step": "Which target classes are defined without evoked responses?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
+        },
+        {
+          "step": "What drives the actual time gap?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
+        },
+        {
+          "step": "Can a prior route be isolated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
+        },
+        {
+          "step": "Which contrast survives timing support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md"
+        }
+      ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "steps": [
+        {
+          "step": "How many sweeps actually leave the recipient undriven?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "Are other inhibitory routes active?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "How does the first probe change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "What would be observed if first-response drift dominated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md"
+        }
+      ]
+    },
+    "OBJ_23": {
+      "order": 23,
+      "steps": [
+        {
+          "step": "Do first probe magnitudes differ after four vs eight?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md"
+        },
+        {
+          "step": "Does the result depend on minimal support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md"
+        },
+        {
+          "step": "What does the first-response comparator show?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md"
+        },
+        {
+          "step": "Can an order-restricted analysis distinguish drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md"
+        }
+      ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "steps": [
+        {
+          "step": "How many labels and recordings overlap?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Does the complete-train timing limitation recur?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Does target stimulation cover long delays?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Which direction survives measured background and order?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md"
+        }
+      ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "steps": [
+        {
+          "step": "Does schedule variation survive source checking?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "What do the released fits actually constrain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "What does raw receiver current show?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "Can a different origin account for both measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md"
+        }
+      ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "steps": [
+        {
+          "step": "What was already measured?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "How many unselected cells supply each transcript?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "Does co-detection exceed marginal expectation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "Can a threshold or depth shift change the apparent loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md"
+        }
+      ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "steps": [
+        {
+          "step": "Does it require neuronal markers in astrocytes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "Which inhibitory subtypes carry the shift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "Can shared depth and cell-class changes explain the aggregate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "How unusual is it among comparably detected genes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md"
+        }
+      ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "steps": [
+        {
+          "step": "Which localization is direct?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "Does measured function agree in forebrain?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "What is strongest contrary evidence for astrocyte compensation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "What would a useful compound restore?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md"
+        }
+      ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "steps": [
+        {
+          "step": "Does GAT3-dependent signaling facilitate or inhibit excitation in CA1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Does a dentate comparator disagree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Does a distinct behavioral outcome constrain the sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Can one molecular comparator isolate the effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md"
+        }
+      ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "steps": [
+        {
+          "step": "Can CA-like populations represent the sender vs the receiver?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
+        },
+        {
+          "step": "What do A1 and GluN2B detection show?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
+        },
+        {
+          "step": "Does developmental state change direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
+        },
+        {
+          "step": "What directly measured result would replace this proxy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md"
+        }
+      ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "steps": [
+        {
+          "step": "How many labels survive independent split panels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Do divergent labels account for the major decrease?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Do matched neuronal backgrounds show a similar change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Does an axon-specific claim survive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md"
+        }
+      ]
+    },
+    "OBJ_32": {
+      "order": 32,
+      "steps": [
+        {
+          "step": "What can be verified in age-related public tissue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Can normalization change direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Do human organoids or a partial-loss allele agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Which interpretation should be prioritized after the independent check?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md"
+        }
+      ]
+    },
+    "OBJ_33": {
+      "order": 33,
+      "steps": [
+        {
+          "step": "Which splice boundaries are supported?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "Does the apparent shift survive both junctions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "How does the transmitter receptor comparison change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "What additional coverage is needed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md"
+        }
+      ]
+    },
+    "OBJ_34": {
+      "order": 34,
+      "steps": [
+        {
+          "step": "When does antagonism improve return?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "What is the control target?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "Are both pulse measures restored?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "Does the time constant fit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md"
+        }
+      ]
+    },
+    "OBJ_35": {
+      "order": 35,
+      "steps": [
+        {
+          "step": "Does the distal form rise?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Do independent word rules agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Can one KO or one culture set the apparent direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Can a developmental state account for it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md"
+        }
+      ]
+    },
+    "OBJ_36": {
+      "order": 36,
+      "steps": [
+        {
+          "step": "Which state predicts the order?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md"
+        },
+        {
+          "step": "What does an orthogonal maturation readout say?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md"
+        },
+        {
+          "step": "Does the same ordering appear among KO cultures?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md"
+        },
+        {
+          "step": "Can a receptor axis serve as the same clock?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md"
+        }
+      ]
+    },
+    "OBJ_37": {
+      "order": 37,
+      "steps": [
+        {
+          "step": "What can a fixed two-class model produce?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "Which pairs exceed the bound?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "Does read uncertainty cover violations?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "What would rescue a mixture account?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md"
+        }
+      ]
+    },
+    "OBJ_38": {
+      "order": 38,
+      "steps": [
+        {
+          "step": "Is each edge compatible separately?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Can one source pair fit both?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Does compatibility require extreme capture?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Which held-out library could reverse this?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md"
+        }
+      ]
+    },
+    "OBJ_39": {
+      "order": 39,
+      "steps": [
+        {
+          "step": "How well does the best curve fit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "How often under new independent counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "What if read variance is larger?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "Is a library effect shared across edges?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md"
+        }
+      ]
+    },
+    "OBJ_40": {
+      "order": 40,
+      "steps": [
+        {
+          "step": "Which first exons distinguish protein-compatible paths?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "What do receptor perturbations measure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "Do excitatory and inhibitory terminals agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "What would falsify a GABA-B-first explanation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md"
+        }
+      ]
+    },
+    "OBJ_41": {
+      "order": 41,
+      "steps": [
+        {
+          "step": "Which paths are assigned?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "What tracks total B1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "Does B2 track either form?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "Does A1 and channel convergence transport?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md"
+        }
+      ]
+    },
+    "OBJ_42": {
+      "order": 42,
+      "steps": [
+        {
+          "step": "Which coding portions are shared?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "How does the short/long balance move?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "What exactly was active in slices?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "Which result would redirect away from secretion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md"
+        }
+      ]
+    },
+    "OBJ_43": {
+      "order": 43,
+      "steps": [
+        {
+          "step": "Is the extended short end actually reached?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "Is the fully spliced A path distinguishable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "What changes by insisting on both termini?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "Does relative recovery agree with short-read estimates?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md"
+        }
+      ]
+    },
+    "OBJ_44": {
+      "order": 44,
+      "steps": [
+        {
+          "step": "Where do reads actually terminate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Do nearby adenine tracts explain the signals?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Which ending survives both sensitivity rules?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Does the alternative first-exon assignment match across references?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md"
+        }
+      ]
+    },
+    "OBJ_45": {
+      "order": 45,
+      "steps": [
+        {
+          "step": "Which annotated paths are assigned?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "What escapes assignment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "Do neural populations differ?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "What remains interpretable after comparing both measurement layers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md"
+        }
+      ]
+    },
+    "OBJ_46": {
+      "order": 46,
+      "steps": [
+        {
+          "step": "Could stored reads resolve J and A?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "How many short assignments erase this ratio?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "Can the same transfer erase A/B?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "Are there released mouse raw runs to arbitrate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md"
+        }
+      ]
+    },
+    "OBJ_47": {
+      "order": 47,
+      "steps": [
+        {
+          "step": "What do newer transcript models link?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Do they preserve coding structure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Do distal extensions map only to A?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Which expression finding is invalidated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md"
+        }
+      ]
+    },
+    "OBJ_48": {
+      "order": 48,
+      "steps": [
+        {
+          "step": "Can the size be reproduced at fixed A/B?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "Does an exact compatibility estimator agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "What would be inconsistent with that model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "Does it transfer to the human result?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md"
+        }
+      ]
+    },
+    "OBJ_49": {
+      "order": 49,
+      "steps": [
+        {
+          "step": "Is agonist sensitivity sufficient?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Which inhibitory impulse changes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Does less firing persist?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Can the controls identify a compartment?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        }
+      ]
+    },
+    "OBJ_50": {
+      "order": 50,
+      "steps": [
+        {
+          "step": "Which control pairs share coding ends?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md"
+        },
+        {
+          "step": "Is the rare longer drop exceptional?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md"
+        },
+        {
+          "step": "Does matching on both arms change the answer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md"
+        },
+        {
+          "step": "How does the comparison behave across tissues?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md"
+        }
+      ]
+    },
+    "OBJ_51": {
+      "order": 51,
+      "steps": [
+        {
+          "step": "Are GABA-B subunits available in the same nuclear labels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Does co-detection depart from marginal opportunity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Which A1 and potassium components move together?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Can regional and maturation labels change the sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
+        }
+      ]
+    },
+    "OBJ_52": {
+      "order": 52,
+      "steps": [
+        {
+          "step": "What do Kctd12 and Kctd16 do separately?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Do concentrations and time change the sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Can equal peak mask an altered tail?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Which activation control is needed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        }
+      ]
+    },
+    "OBJ_53": {
+      "order": 53,
+      "steps": [
+        {
+          "step": "How many inhibitory profiles survive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Do putative interneuron types disagree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Does co-availability of Kcnj3 and Kcnj6 distinguish these cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Can measurement opportunity reverse the ratio?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md"
+        }
+      ]
+    },
+    "OBJ_54": {
+      "order": 54,
+      "steps": [
+        {
+          "step": "Does any equal-gap trial vary target work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "Can outside commands be varied independently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "Can short and long trials share an actual quiet history?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "What does a different comparator rescue?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md"
+        }
+      ]
+    },
+    "OBJ_55": {
+      "order": 55,
+      "steps": [
+        {
+          "step": "Which subunits can be read?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Are two agonist responses interchangeable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Can loss of offset occur with normal direct current?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Does activation preserve subsequent work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md"
+        }
+      ]
+    },
+    "OBJ_56": {
+      "order": 56,
+      "steps": [
+        {
+          "step": "Which source runs and labels are verified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md"
+        },
+        {
+          "step": "What is the common coding-site denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md"
+        },
+        {
+          "step": "Does the old junction count reproduce?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md"
+        },
+        {
+          "step": "Can site counts be summed as molecules?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md"
+        }
+      ]
+    },
+    "OBJ_57": {
+      "order": 57,
+      "steps": [
+        {
+          "step": "Which joins can specify the predicted coding paths?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "Is the subunit change preserved with exact matches?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "Does an apparent isoform shift exceed positional drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "What null comparison is still missing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        }
+      ]
+    },
+    "OBJ_58": {
+      "order": 58,
+      "steps": [
+        {
+          "step": "Can reads traverse the short shared exon?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "Can the continuous alternative be marked independently?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "Are intergenic or intronic matches excluded?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "What would falsify an upstream coding-path change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md"
+        }
+      ]
+    },
+    "OBJ_59": {
+      "order": 59,
+      "steps": [
+        {
+          "step": "Which human domain would be removed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Does single-domain loss prevent axonal localization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Does it prevent receptor trapping?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Is transport access more important than ligand binding?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md"
+        }
+      ]
+    },
+    "OBJ_60": {
+      "order": 60,
+      "steps": [
+        {
+          "step": "Can activity increase receptor residence?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md"
+        },
+        {
+          "step": "Can the same activity remove receptors later?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md"
+        },
+        {
+          "step": "Which compartment and endpoint constrain the switch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md"
+        },
+        {
+          "step": "Does WWOX loss identify a kinase or phosphatase direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md"
+        }
+      ]
+    },
+    "OBJ_61": {
+      "order": 61,
+      "steps": [
+        {
+          "step": "How many silent long opportunities have complete controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Do alternative amplitude estimators agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Does balancing the first pulse change recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Is any contrast supported at comparable acquisition time?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md"
+        }
+      ]
+    },
+    "OBJ_62": {
+      "order": 62,
+      "steps": [
+        {
+          "step": "Do raw commands match the time stamps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "Are the correct recipients and clamp units identifiable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "What is the usable paired support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "Can time-shifted probes support an unconditioned comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md"
+        }
+      ]
+    },
+    "OBJ_63": {
+      "order": 63,
+      "steps": [
+        {
+          "step": "Is the immediate return unusual relative to earlier available times?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "Does it depend on the negative reference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "Does the result hold in Pvalb sender subsets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "How does the first-response subtraction affect direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md"
+        }
+      ]
+    },
+    "OBJ_64": {
+      "order": 64,
+      "steps": [
+        {
+          "step": "Is delay confounded by trial order?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "Can the same short gap bracket a long trial?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "Does interpolation support the direction at route level?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "How compatible are changes in actual sending activity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md"
+        }
+      ]
+    },
+    "OBJ_65": {
+      "order": 65,
+      "steps": [
+        {
+          "step": "Are the neural promoter files usable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Is the initiating region for B separated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Does the ratio transfer after differentiation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Can the gene sums contradict local counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md"
+        }
+      ]
+    },
+    "OBJ_66": {
+      "order": 66,
+      "steps": [
+        {
+          "step": "Does R1-Pep preserve a baclofen response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Is the interval identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Does subsequent electrical work improve?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Is there a selective delivery or rescue claim available?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md"
+        }
+      ]
+    },
+    "OBJ_67": {
+      "order": 67,
+      "steps": [
+        {
+          "step": "Which starts supply each window?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md"
+        },
+        {
+          "step": "Are the displaced tags continuous?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md"
+        },
+        {
+          "step": "Does neighboring transcription explain them?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md"
+        },
+        {
+          "step": "Which direction survives a gene-level check?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md"
+        }
+      ]
+    },
+    "OBJ_68": {
+      "order": 68,
+      "steps": [
+        {
+          "step": "Is the recipient independently inhibitory?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Which tested outputs are excitatory targets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Did the recipient receive a second command in the same sweep?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Can the sign of disinhibition be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md"
+        }
+      ]
+    },
+    "OBJ_69": {
+      "order": 69,
+      "steps": [
+        {
+          "step": "How many downstream contacts exist before selecting probes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "Does the first route have an excitatory alternative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "Can the recovered driver precede a timed command of the middle cell?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "What is the shortest available lag?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md"
+        }
+      ]
+    },
+    "OBJ_70": {
+      "order": 70,
+      "steps": [
+        {
+          "step": "Are third and middle aligned to the same drivers?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Is the late command a first or returning stimulus?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Are there spike failures under matched drive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Does the next downstream response survive QC?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md"
+        }
+      ]
+    },
+    "OBJ_71": {
+      "order": 71,
+      "steps": [
+        {
+          "step": "Can we recover both recordings?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Are the command and measured spikes correctly aligned?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Do the two routes have a direct bypass signal?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Does downstream output reproduce the inverse relationship?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md"
+        }
+      ]
+    },
+    "OBJ_72": {
+      "order": 72,
+      "steps": [
+        {
+          "step": "Does the voltage reach its maximum after the fixed window?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "Does baseline subtraction explain the large fitted scale?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "How does the relation vary with latency?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "Is the direct bypass measurable in the same trials?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md"
+        }
+      ]
+    },
+    "OBJ_73": {
+      "order": 73,
+      "steps": [
+        {
+          "step": "Are preceding trains comparable in command and peaks?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "Does subtracting the mean train contrast preserve direction?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "Can any individual prior pulse explain the effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "What changes under ordering controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md"
+        }
+      ]
+    },
+    "OBJ_74": {
+      "order": 74,
+      "steps": [
+        {
+          "step": "Is the prior voltage moving?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "Does slope correction erase the difference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "What unobserved slope could erase it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "Do earlier probe shifts show the same pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md"
+        }
+      ]
+    },
+    "OBJ_75": {
+      "order": 75,
+      "steps": [
+        {
+          "step": "Does short-specific sequence agree with the shared transcript?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Where is the largest decline?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Do intronic and quality controls explain it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Which synaptic denominator is informative?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md"
+        }
+      ]
+    },
+    "OBJ_76": {
+      "order": 76,
+      "steps": [
+        {
+          "step": "Does isolated B2 alter surface levels?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "Can remaining B1 have an unexpected sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "Is the required stoichiometry measured?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "What would change the ranking of mechanisms?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md"
+        }
+      ]
+    },
+    "OBJ_77": {
+      "order": 77,
+      "steps": [
+        {
+          "step": "Which observations are directly WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "Which paths repeat a public sample?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "What rival could explain the organoid-specific pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "Can the lesion and a failed prediction be recovered from Atlas?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
+        }
+      ]
+    },
+    "OBJ_78": {
+      "order": 78,
+      "steps": [
+        {
+          "step": "Do six read totals agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Does A relative to B survive exclusion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Does including C change interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Are B-segment and internal controls concordant?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        }
+      ]
+    },
+    "OBJ_79": {
+      "order": 79,
+      "steps": [
+        {
+          "step": "How many are common?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
+        },
+        {
+          "step": "Are unmatched ends technically unable to cover both?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
+        },
+        {
+          "step": "What happens under unique start counts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
+        },
+        {
+          "step": "Is the same sensitivity present for other local controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md"
+        }
+      ]
+    },
+    "OBJ_80": {
+      "order": 80,
+      "steps": [
+        {
+          "step": "Is there a separate public developmental series with comparable genes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
+        },
+        {
+          "step": "Does B2 over B1 rise across maturation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
+        },
+        {
+          "step": "Does ADORA1 decline with it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
+        },
+        {
+          "step": "Which other developmental ratios would have to move in parallel?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md"
+        }
+      ]
+    },
+    "OBJ_81": {
+      "order": 81,
+      "steps": [
+        {
+          "step": "What is the exact WiBR3 reference vector?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "What occurs in all within-label older comparisons?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "What survives restricting the age interval?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "Does reverse order reproduce the constellation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md"
+        }
+      ]
+    },
+    "OBJ_82": {
+      "order": 82,
+      "steps": [
+        {
+          "step": "Does B2 over A1 increase independently of library size?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md"
+        },
+        {
+          "step": "How much follows B2/B1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md"
+        },
+        {
+          "step": "Can the size occur within age-matched support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md"
+        },
+        {
+          "step": "What would separate maturation from coupling?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md"
+        }
+      ]
+    },
+    "OBJ_83": {
+      "order": 83,
+      "steps": [
+        {
+          "step": "Is the fold stable in each region?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "Is the same component responsible?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "How do detection and positive intensity contribute?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "Does selection explain the neuronal pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md"
+        }
+      ]
+    },
+    "OBJ_84": {
+      "order": 84,
+      "steps": [
+        {
+          "step": "How many genes are measurable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Where is the target relative to matched controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Does choice of reference arm dominate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Can dividing the controls reduce selection bias?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md"
+        }
+      ]
+    },
+    "OBJ_85": {
+      "order": 85,
+      "steps": [
+        {
+          "step": "Do measurements depend on genomic span?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Is there a length bias?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Does matching subregion alter reference rank?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Is a comparison among receptors consistent?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md"
+        }
+      ]
+    },
+    "OBJ_86": {
+      "order": 86,
+      "steps": [
+        {
+          "step": "Does reducing receptor sites shift sensitivity?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md"
+        },
+        {
+          "step": "Is maximal suppression impaired?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md"
+        },
+        {
+          "step": "Is endogenous response lost?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md"
+        },
+        {
+          "step": "What would overturn the receptor limitation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md"
+        }
+      ]
+    },
+    "OBJ_87": {
+      "order": 87,
+      "steps": [
+        {
+          "step": "Estimate the conditional WT contrast",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "Vary slopes",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "Vary maximum and ligand",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "State the discriminating prediction",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md"
+        }
+      ]
+    },
+    "OBJ_88": {
+      "order": 88,
+      "steps": [
+        {
+          "step": "Select competing source and clearance genes",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Quantify cell-type and state support",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Challenge denominator sensitivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Locate a discriminating functional intervention",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md"
+        }
+      ]
+    },
+    "OBJ_89": {
+      "order": 89,
+      "steps": [
+        {
+          "step": "Verify common subfield markers",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Separate state strata and intensity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Match Adora1 to Adk directions",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Assess marker dependence and interpretability",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md"
+        }
+      ]
+    },
+    "OBJ_90": {
+      "order": 90,
+      "steps": [
+        {
+          "step": "Find supported coding sequences",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md"
+        },
+        {
+          "step": "Check correspondence to known short and long forms",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md"
+        },
+        {
+          "step": "Compare per-library estimates",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md"
+        },
+        {
+          "step": "Challenge localization and stage",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md"
+        }
+      ]
+    },
+    "OBJ_91": {
+      "order": 91,
+      "steps": [
+        {
+          "step": "Separate shared coding sequence from unique window opportunities",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Check partial transcript mass",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Test baseline exchange as sensitivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Bound dependence on read allocation",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
+        }
+      ]
+    },
+    "OBJ_92": {
+      "order": 92,
+      "steps": [
+        {
+          "step": "Reconcile completed human run counts",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Count the two start joins",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Challenge dependence on one library",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Check assignment to more than one CDS",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        }
+      ]
+    },
+    "OBJ_93": {
+      "order": 93,
+      "steps": [
+        {
+          "step": "State the discriminating cellular signal",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Bound the baseline denominator error",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Separate timing from receptor sensitivity",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Falsify the missing branch against alternatives",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md"
+        }
+      ]
+    },
+    "OBJ_94": {
+      "order": 94,
+      "steps": [
+        {
+          "step": "Verify both orders and timing",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "Identify recovery gaps",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "Challenge frequent compound alternatives",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "State the decision boundary without reranking",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md"
+        }
+      ]
+    },
+    "OBJ_95": {
+      "order": 95,
+      "steps": [
+        {
+          "step": "Validate the graph projection",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Reconcile regenerated blocks",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Add independent denominator tests",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Check external dependencies",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md"
+        }
+      ]
+    },
+    "OBJ_96": {
+      "order": 96,
+      "steps": [
+        {
+          "step": "Identify the matched marker denominators",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "Contrast short form with total Adk",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "Check stability to panel and omission",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "State the non-identifiability limit",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md"
+        }
+      ]
+    },
+    "OBJ_97": {
+      "order": 97,
+      "steps": [
+        {
+          "step": "Which event denominator survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Which sign can flip in a relay?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Does transcription identify a unique cause?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Which compound claim fails first?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md"
+        }
+      ]
+    }
+  },
+  "SINAPSI": {
+    "id": "SINAPSI-20261231-R1-KE",
+    "edition": "31 Dec 2026, 07:00 CET, return checked 08:58 CET",
+    "round": 1,
+    "answer": "From a voltage contrast at matched blank times to separate probabilities for evoked and blank firing. A larger difference could mask weaker requested firing. Preserve both at matched work. Avoid repeating N33.",
+    "usage": "n1.md items 3\u20134. A scheduled omission can evoke an event. Added an earlier off-grid window."
+  },
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-31T10:51:02+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md",
+    "decision": "Require both empty time and expected omission. Measure spikes separately.",
+    "gap": "No single retrieved source measures release and response in Wwox.",
+    "next": "Check independent support for real events.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No single retrieved source measures release and response in Wwox.",
+        "default_taken": "Require both empty time and expected omission. Measure spikes separately.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n1.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Check independent support for real events."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-31T10:54:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n2.md",
+    "decision": "Use exact preceding counts and a second blank.",
+    "gap": "State confounded with order.",
+    "next": "Test the crossed SynPhys arm and independent identity.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-31T10:55:56+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n3.md",
+    "decision": "Independent identity excludes pilot. Keep route comparison.",
+    "gap": "11 sweeps, fixed order and drift.",
+    "next": "Separate new deflections from the baseline.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "11 sweeps, fixed order and drift.",
+        "default_taken": "Independent identity excludes pilot. Keep route comparison.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n3.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Separate new deflections from the baseline."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-31T10:58:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n4.md",
+    "decision": "An empty late window does not exclude small events.",
+    "gap": "Calibrated in one pilot, no native event amplitude prior.",
+    "next": "Test the control logic on actual spikes.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-31T11:00:16+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n5.md",
+    "decision": "Preserve both absolute responses and discrimination.",
+    "gap": "Unit-level comparison outside Wwox, raw data by request.",
+    "next": "Check whether omission itself is active.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-31T11:14:35+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n6.md",
+    "decision": "Keep the two absolute probabilities as co-outcomes.",
+    "gap": "State confounded with time. Same archive as the omission study.",
+    "next": "Test a recovery branch after an omitted opportunity.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "State confounded with time. Same archive as the omission study.",
+        "default_taken": "Keep the two absolute probabilities as co-outcomes.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n6.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test a recovery branch after an omitted opportunity."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-31T11:16:16+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n7.md",
+    "decision": "Raw gain persists in previously quiet cells, despite a near-zero simple difference after background subtraction.",
+    "gap": "Absence of double omission prevents direct assignment to evoked gain.",
+    "next": "Check genuinely weak inputs in a different study.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-31T11:18:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n8.md",
+    "decision": "Keep intensity and zero contrast separate, classify the narrow predecessor contrast as unsupported.",
+    "gap": "Only four mice initially for VISp, eight with changed selection.",
+    "next": "Test image identity, withhold training neighbors and separate ordered state blocks.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-31T11:38:15+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n9.md",
+    "decision": "The extra cells recover a larger firing response in 40/43 first sessions. Only 22 of those 40 improve on the ordinary reader.",
+    "gap": "Previous input is repeated and raising firing need not preserve an identity code.",
+    "next": "Assess temporal transfer and spike budgets.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Previous input is repeated and raising firing need not preserve an identity code.",
+        "default_taken": "The extra cells recover a larger firing response in 40/43 first sessions. Only 22 of those 40 improve on the ordinary reader.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n9.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Assess temporal transfer and spike budgets."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-31T11:39:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n10.md",
+    "decision": "A matched reader improves after a gap. It loses the average gain after thinning on both panels.",
+    "gap": "The matched spike count is downstream and does not identify energy demand or benefit in Wwox.",
+    "next": "Crossed physiological currents with measured detection records.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The matched spike count is downstream and does not identify energy demand or benefit in Wwox.",
+        "default_taken": "A matched reader improves after a gap. It loses the average gain after thinning on both panels.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n10.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Crossed physiological currents with measured detection records."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-31T11:40:58+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n11.md",
+    "decision": "550 drivers linked to all nine recorded commands. Counts reveal accepted double flags.",
+    "gap": "Presynaptic escape quality cannot prove propagation. Timing fixed within slice.",
+    "next": "Separate 20 primary and 18 detection-supported preparations.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-31T11:42:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n12.md",
+    "decision": "20 primary preparations give a crossed late signal with only one fifth contributed by AX. Sign opposite control similar.",
+    "gap": "The probe intercept, controls and alignment leave release identity unresolved.",
+    "next": "Optical GABA and postsynaptic responses may decouple.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-31T11:44:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n13.md",
+    "decision": "Heterosynaptic conditioning ratio 0.87 vs 0.73 under uptake block, no directional resolution of optical probe change.",
+    "gap": "Different cell and slice samples and unknown absolute reference.",
+    "next": "Bound normalization artifacts and distinguish response gain from driving force.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Different cell and slice samples and unknown absolute reference.",
+        "default_taken": "Heterosynaptic conditioning ratio 0.87 vs 0.73 under uptake block, no directional resolution of optical probe change.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n13.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Bound normalization artifacts and distinguish response gain from driving force."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-31T11:45:52+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n14.md",
+    "decision": "An illustrative 19.2 percent reference increase reverses the relative comparison. Driving force and conductance each suffice algebraically.",
+    "gap": "No paired absolute effect or local reversal assay in this comparison.",
+    "next": "Calibrate overlapping late emissions in the 20 preparations.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-31T11:47:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n15.md",
+    "decision": "Paired positive additions can generate a mirror negative call. Withdraw polarity symmetry as a sufficient noise test.",
+    "gap": "Close arrivals merge and a current candidate is not an exocytosis event.",
+    "next": "Test recovery and use across a second set of preparations.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_16_RESULT": {
+    "utc": "2026-12-31T11:50:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n16.md",
+    "decision": "Signed subtraction reduces matched-template mirror alarms without establishing specificity of a late origin.",
+    "gap": "Kinetic mismatch leaves opposite calls. No intrinsic waveform identity.",
+    "next": "Assess generalization outside every crossed slice.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Kinetic mismatch leaves opposite calls. No intrinsic waveform identity.",
+        "default_taken": "Signed subtraction reduces matched-template mirror alarms without establishing specificity of a late origin.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n16.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Assess generalization outside every crossed slice."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_17_RESULT": {
+    "utc": "2026-12-31T11:51:11+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n17.md",
+    "decision": "In 36 other recordings the early effect recurs, with no consistent late excess at either window.",
+    "gap": "A command is not an arrival. Detector resolution varies with amplitude.",
+    "next": "Stress-test power and explore alternatives for conditional benefit.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_18_RESULT": {
+    "utc": "2026-12-31T11:53:01+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n18.md",
+    "decision": "The planted contrast works at sufficient amplitude. An active comparator can hide an effect.",
+    "gap": "A standardized sample of real backgrounds does not identify native events.",
+    "next": "Challenge pharmacological normalization with the fresh E13-G contribution.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "A standardized sample of real backgrounds does not identify native events.",
+        "default_taken": "The planted contrast works at sufficient amplitude. An active comparator can hide an effect.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n18.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Challenge pharmacological normalization with the fresh E13-G contribution."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_19_RESULT": {
+    "utc": "2026-12-31T11:54:16+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n19.md",
+    "decision": "Competitive probe only. Initial cost and different timing preclude transfer. Keep all absolute references.",
+    "gap": "Partial targeted access. Method reader reported context exposure and no blind credit.",
+    "next": "Audit the strongest direct Wwox transfer and new discriminating measurements.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_20_RESULT": {
+    "utc": "2026-12-31T11:59:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n20.md",
+    "decision": "One matched history effect at either point anchor is too small.",
+    "gap": "Exposure, duration, susceptibility and conditioning bursts are unidentified.",
+    "next": "Inspect accessible crossed stimulation timing.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Exposure, duration, susceptibility and conditioning bursts are unidentified.",
+        "default_taken": "One matched history effect at either point anchor is too small.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n20.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Inspect accessible crossed stimulation timing."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_21_RESULT": {
+    "utc": "2026-12-31T12:11:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n21.md",
+    "decision": "No usable within-route timing difference across intact adjacent trains.",
+    "gap": "Blocked timing support before fitting.",
+    "next": "Count direct intervening stimulation and its relation to recovery.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_22_RESULT": {
+    "utc": "2026-12-31T12:11:41+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n22.md",
+    "decision": "Nominal four-second gaps contain direct stimulation of the recipient.",
+    "gap": "Firing, native chloride and the spontaneous background remain unresolved.",
+    "next": "Hold the final interval similar and vary earlier work.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_23_RESULT": {
+    "utc": "2026-12-31T12:12:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n23.md",
+    "decision": "Different burst histories at a similar last interval do not give a stable sign.",
+    "gap": "One slice remains with same-gap flanking reference timing.",
+    "next": "Test class transfer with retained partial-support warning.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_24_RESULT": {
+    "utc": "2026-12-31T12:25:23+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n24.md",
+    "decision": "Long intervals contain recipient stimulation in both cohorts. Two voltage-clamp exceptions share a sweep.",
+    "gap": "No verified monosynaptic timing attribution.",
+    "next": "Inspect the raw exception before pooling.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No verified monosynaptic timing attribution.",
+        "default_taken": "Long intervals contain recipient stimulation in both cohorts. Two voltage-clamp exceptions share a sweep.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n24.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Inspect the raw exception before pooling."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_25_RESULT": {
+    "utc": "2026-12-31T12:26:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n25.md",
+    "decision": "One shared long trial, estimator-dependent signs and large nearby fluctuations.",
+    "gap": "Insufficient independent delay variation.",
+    "next": "Check the compartmental basis for a transfer to Wwox.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_26_RESULT": {
+    "utc": "2026-12-31T12:29:21+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n26.md",
+    "decision": "Opposite cell-enriched Slc6a1 shifts and no excess joint loss under the anchor.",
+    "gap": "No flux. One matrix per arm and non-neuronal secondary changes.",
+    "next": "Challenge cell assignment, compositional support and within-pool selectivity.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_27_RESULT": {
+    "utc": "2026-12-31T12:31:27+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n27.md",
+    "decision": "Compartment-specific contrast withstands some exclusions, with severe support loss.",
+    "gap": "Tiny subtype and strict lineage coverage.",
+    "next": "Check whether transporter location and function permit compensation.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_28_RESULT": {
+    "utc": "2026-12-31T12:32:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n28.md",
+    "decision": "Conditional compensation requires a large glial GAT1 share, with no established flux weights.",
+    "gap": "Cell location and substrate access are unresolved.",
+    "next": "Test whether GAT3 is uniformly protective across hippocampal circuits.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_29_RESULT": {
+    "utc": "2026-12-31T12:33:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n29.md",
+    "decision": "Activity-linked changes in excitation may be mechanistically separate from the direct inhibitory current.",
+    "gap": "Region and receptor blockade differ.",
+    "next": "Test the receiving and sending signatures of the two proposed downstream branches.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Region and receptor blockade differ.",
+        "default_taken": "Activity-linked changes in excitation may be mechanistically separate from the direct inhibitory current.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n29.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test the receiving and sending signatures of the two proposed downstream branches."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_30_RESULT": {
+    "utc": "2026-12-31T12:36:18+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n30.md",
+    "decision": "An Adora1 decrease is not restricted to the inferred Schaffer sender.",
+    "gap": "Weak source validation, opposite mosaic and no direct terminal measurement.",
+    "next": "Stress-test assignment and test whether a mixed excitatory shift suffices.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Weak source validation, opposite mosaic and no direct terminal measurement.",
+        "default_taken": "An Adora1 decrease is not restricted to the inferred Schaffer sender.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n30.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Stress-test assignment and test whether a mixed excitatory shift suffices."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_31_RESULT": {
+    "utc": "2026-12-31T12:38:03+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n31.md",
+    "decision": "Strong pooled excitatory Adora1 shift, no robust anatomical priority.",
+    "gap": "Missing membrane sensitivity and biological replication.",
+    "next": "Test cross-model direction and ask independently where to invest.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_32_RESULT": {
+    "utc": "2026-12-31T12:40:21+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n32.md",
+    "decision": "A1 direction varies with region and reference. Whole organoid signal nearly tracks presynaptic markers.",
+    "gap": "No terminal engagement.",
+    "next": "Separate molecular composition from mature synaptic machinery.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No terminal engagement.",
+        "default_taken": "A1 direction varies with region and reference. Whole organoid signal nearly tracks presynaptic markers.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n32.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Separate molecular composition from mature synaptic machinery."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_33_RESULT": {
+    "utc": "2026-12-31T12:47:17+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n33.md",
+    "decision": "Cannot sign a long A1 receptor loss. Distal SNAP25 fraction increases at both edges.",
+    "gap": "Coding product and cellular source unknown.",
+    "next": "Check active A1 intervention against correct recruitment, while obtaining orthogonal window data.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_34_RESULT": {
+    "utc": "2026-12-31T12:48:39+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n34.md",
+    "decision": "Do not optimize low second spikes. A1 blockade also confounds prior work.",
+    "gap": "Rapid offset and free active exposure unknown.",
+    "next": "Check whether absolute distal counts rise under competing denominators.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_35_RESULT": {
+    "utc": "2026-12-31T12:49:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n35.md",
+    "decision": "Distal fraction changes alongside fewer proximal reads. Distal level more fragile.",
+    "gap": "Subtypes and excluded controls.",
+    "next": "Challenge a common developmental clock.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_36_RESULT": {
+    "utc": "2026-12-31T12:50:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n36.md",
+    "decision": "Multiple candidate contexts give comparable co-order, no unique molecular clock.",
+    "gap": "Small numbers and related proxies.",
+    "next": "Test a marker-scaled two-source composition bound.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_37_RESULT": {
+    "utc": "2026-12-31T12:51:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n37.md",
+    "decision": "Ranking alone overstates a two-source explanation. An inhibitory proxy survives read uncertainty.",
+    "gap": "Necessary bounds are insufficient.",
+    "next": "Search jointly for fixed sources and constant end efficiency.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_38_RESULT": {
+    "utc": "2026-12-31T12:52:47+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n38.md",
+    "decision": "Two-source mathematical witness exists at expanded intervals, not a measured explanation.",
+    "gap": "Joint fit may rely on several extremes.",
+    "next": "Stress technical read variance with actual totals and no new biological units.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_39_RESULT": {
+    "utc": "2026-12-31T12:59:58+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n39.md",
+    "decision": "Technical read assumptions can reverse the weight attached to a simple mixture.",
+    "gap": "No independent same-cell estimate of exon use.",
+    "next": "Check whether GABBR1 path identity would change what GABBR2 suggests.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_40_RESULT": {
+    "utc": "2026-12-31T13:01:30+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n40.md",
+    "decision": "GABA-B1a discriminates glutamate regulation better than loss of GABA autoregulation in these models.",
+    "gap": "Blocker background and connection.",
+    "next": "Inspect Wwox annotated paths and partner folds.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_41_RESULT": {
+    "utc": "2026-12-31T13:03:05+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n41.md",
+    "decision": "Bulk B2/B1 increase is not common. Smaller A-like receptor allocation falls in four related settings.",
+    "gap": "Three-tenths of coding RNA assigned to alternatives.",
+    "next": "Audit 229 residue competitor identity and relative abundance.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Three-tenths of coding RNA assigned to alternatives.",
+        "default_taken": "Bulk B2/B1 increase is not common. Smaller A-like receptor allocation falls in four related settings.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n41.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Audit 229 residue competitor identity and relative abundance."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_42_RESULT": {
+    "utc": "2026-12-31T13:04:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n42.md",
+    "decision": "J-like/A changes do not imply greater absolute competitor. Hypothesize impaired GABA regulation of incoming glutamate.",
+    "gap": "Functional endogenous J remains unmeasured.",
+    "next": "Test transcript structures with independent normal long reads.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Functional endogenous J remains unmeasured.",
+        "default_taken": "J-like/A changes do not imply greater absolute competitor. Hypothesize impaired GABA regulation of incoming glutamate.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n42.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test transcript structures with independent normal long reads."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_43_RESULT": {
+    "utc": "2026-12-31T13:05:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n43.md",
+    "decision": "The short RNA structure exists in normal hippocampal alignments. Long products are severely under-recovered.",
+    "gap": "Internal priming and projection onto short annotations.",
+    "next": "Test terminal priming and isoform allocation warnings.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_44_RESULT": {
+    "utc": "2026-12-31T13:07:05+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n44.md",
+    "decision": "Upstream splice common in normal long alignments yet rare in P17 allocation.",
+    "gap": "Unpaired studies and capture.",
+    "next": "Test the normal study against its own annotations.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_45_RESULT": {
+    "utc": "2026-12-31T13:08:33+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n45.md",
+    "decision": "Two normal summaries support the upstream short start, four of eight labels cannot estimate J/A.",
+    "gap": "Long path capture fragile.",
+    "next": "Bound allocation and opportunity for technical artifacts.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_46_RESULT": {
+    "utc": "2026-12-31T13:09:43+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n46.md",
+    "decision": "B to A reassignment of 3.12 percent of B exposure proxy erases the Syn hippocampus A/B change.",
+    "gap": "Unknown actual allocation and start/end coupling.",
+    "next": "Challenge inferred coupling with other releases and empirical ends.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_47_RESULT": {
+    "utc": "2026-12-31T13:12:09+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n47.md",
+    "decision": "763 old A-exclusive positions fit B as well. Keep coding distinction conditional.",
+    "gap": "P17 terminal coverage unavailable.",
+    "next": "Quantify a technical counterexample without attributing it to the published quantifier.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "P17 terminal coverage unavailable.",
+        "default_taken": "763 old A-exclusive positions fit B as well. Keep coding distinction conditional.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n47.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Quantify a technical counterexample without attributing it to the published quantifier."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_48_RESULT": {
+    "utc": "2026-12-31T13:13:53+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n48.md",
+    "decision": "A fixed coding ratio permits the observed Syn hippocampal apparent drop with 3.58 percent extra B extension under one idealization.",
+    "gap": "Actual usage unknown and J/A fit incomplete.",
+    "next": "Review pharmacological counterexamples, then test abundance-matched alternatives.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_49_RESULT": {
+    "utc": "2026-12-31T13:14:39+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md",
+    "decision": "Retain antagonist probe only. Paired p-value and reported error combination inconsistent on raw scale.",
+    "gap": "Conditioning differs between tests.",
+    "next": "Check whether a similarly long, rare RNA assignment generally falls.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_50_RESULT": {
+    "utc": "2026-12-31T13:16:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n50.md",
+    "decision": "8/90 control pairs reach all four folds. Exact long-tail matching unsupported.",
+    "gap": "Cannot assign the cause of the broader RNA shift.",
+    "next": "Separate cell labeling and receptor partners in P17.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_51_RESULT": {
+    "utc": "2026-12-31T13:17:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md",
+    "decision": "B2 and B1 joint counts largely follow marginals. Kcnj3 decline may qualify a shared postsynaptic control.",
+    "gap": "GIRK composition and kinetics unresolved.",
+    "next": "Check pathway specificity, auxiliary subunits and adverse channel effects.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "GIRK composition and kinetics unresolved.",
+        "default_taken": "B2 and B1 joint counts largely follow marginals. Kcnj3 decline may qualify a shared postsynaptic control.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n51.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Check pathway specificity, auxiliary subunits and adverse channel effects."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_52_RESULT": {
+    "utc": "2026-12-31T13:18:25+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md",
+    "decision": "Brief current peak, offset and sustained desensitization can move separately.",
+    "gap": "No direction in Wwox.",
+    "next": "Look at putative inhibitory subtypes and the joint GIRK signal.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_53_RESULT": {
+    "utc": "2026-12-31T13:19:43+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n53.md",
+    "decision": "Kcnj3/Kcnj6 co-detection tracks marginal opportunity, subtype comparison underpowered.",
+    "gap": "No synaptic localization.",
+    "next": "Test identical-delay work overlap from simultaneous commands.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_54_RESULT": {
+    "utc": "2026-12-31T13:20:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n54.md",
+    "decision": "No strict comparison varies target stimulation at fixed route and interval.",
+    "gap": "The sole other-command contrast carries drift.",
+    "next": "Verify direct GIRK selectivity and the asymmetry of receptor convergence.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The sole other-command contrast carries drift.",
+        "default_taken": "No strict comparison varies target stimulation at fixed route and interval.",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n54.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Verify direct GIRK selectivity and the asymmetry of receptor convergence."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_55_RESULT": {
+    "utc": "2026-12-31T13:25:09+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n55.md",
+    "decision": "Keep a subunit-dependent tool with an explicit functional veto.",
+    "gap": "No work-matched rescue or native WWOX kinetics.",
+    "next": "Audit coding joins in the human runs.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_56_RESULT": {
+    "utc": "2026-12-31T13:26:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md",
+    "decision": "Reconcile six public organoid libraries across exact junction and region panels",
+    "gap": "One background and no donor replication.",
+    "next": "Evaluate human coding joins relative to their positional controls.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_57_RESULT": {
+    "utc": "2026-12-31T13:28:45+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md",
+    "decision": "Check GABBR2 over GABBR1 and directional consistency across 19 covered junctions",
+    "gap": "No localization, stoichiometry or B-specific junction.",
+    "next": "Measure the alternative start and locally linked coding routes.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No localization, stoichiometry or B-specific junction.",
+        "default_taken": "Check GABBR2 over GABBR1 and directional consistency across 19 covered junctions",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n57.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Measure the alternative start and locally linked coding routes."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_58_RESULT": {
+    "utc": "2026-12-31T13:32:22+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n58.md",
+    "decision": "Specify linked 41-base tests and verify their masking and boundary controls",
+    "gap": "Fresh scan pending and no protein measurement.",
+    "next": "Stress-test domain loss against targeting and mobility.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_59_RESULT": {
+    "utc": "2026-12-31T13:33:44+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n59.md",
+    "decision": "Separate axonal arrival from retention after a single sushi-domain deletion",
+    "gap": "Mouse constructs and rat mobility only.",
+    "next": "Check whether activation and extended exposure can invert the surface change.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_60_RESULT": {
+    "utc": "2026-12-31T13:35:06+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n60.md",
+    "decision": "Constrain the proposed receptor stabilization pathway by compartment and time scale",
+    "gap": "No neural WWOX phosphosite evidence in checked material.",
+    "next": "Test the delay comparison without recorded intervening commands.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_61_RESULT": {
+    "utc": "2026-12-31T13:36:27+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n61.md",
+    "decision": "Challenge later return amplitudes by matching time and subtracting first responses",
+    "gap": "Only one pair at 30 seconds and methods disagree.",
+    "next": "Audit original voltages and matched pre-stimulus controls in 14 mouse slices.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_62_RESULT": {
+    "utc": "2026-12-31T13:48:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n62.md",
+    "decision": "Align 1404 pulse opportunities with original sender and recipient voltage traces",
+    "gap": "Shared mouse sweeps and no terminal or native chloride measurements.",
+    "next": "Test the timing of the change and its dependence on the first pulse and recipient.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_63_RESULT": {
+    "utc": "2026-12-31T13:49:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n63.md",
+    "decision": "Compare pulse-aligned recovery with the entire available earlier voltage profile",
+    "gap": "Overlapping shifts and arm order entangled with the reference delay.",
+    "next": "Interpolate same-gap controls on each side of the long trial.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_64_RESULT": {
+    "utc": "2026-12-31T13:50:31+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n64.md",
+    "decision": "Bracket both trial orders with the same short delay and test the sending spike",
+    "gap": "Periodic confounding, peak estimator and downstream response unresolved.",
+    "next": "Seek alternative promoter evidence independent of the organoid splice reads.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_65_RESULT": {
+    "utc": "2026-12-31T13:55:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n65.md",
+    "decision": "Withhold promoter replication after strand-specific recount and chromosome coverage audit",
+    "gap": "Single H9 libraries with different assays and no usable raw precursor control.",
+    "next": "Audit the receptor-retention probe and its adverse comparator while the new streams complete.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Single H9 libraries with different assays and no usable raw precursor control.",
+        "default_taken": "Withhold promoter replication after strand-specific recount and chromosome coverage audit",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n65.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Audit the receptor-retention probe and its adverse comparator while the new streams complete."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_66_RESULT": {
+    "utc": "2026-12-31T13:59:50+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n66.md",
+    "decision": "Separate restoration of cortical agonist current from preservation of weak input",
+    "gap": "Exposure and usable output unknown",
+    "next": "Localize initiation changes before assigning receptor availability",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_67_RESULT": {
+    "utc": "2026-12-31T14:02:09+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n67.md",
+    "decision": "Attribute start-window sensitivity to two sites and partial coding annotations",
+    "gap": "Four control starts can include the canonical initiation codon",
+    "next": "Ask whether strengthened inhibition can disinhibit a third cell in the same record",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_68_RESULT": {
+    "utc": "2026-12-31T14:02:53+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n68.md",
+    "decision": "Follow the recovered inhibitory response one synapse further before assigning its circuit sign",
+    "gap": "No observed matching downstream excitatory contact",
+    "next": "Check whether selection excluded available relay observations",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No observed matching downstream excitatory contact",
+        "default_taken": "Follow the recovered inhibitory response one synapse further before assigning its circuit sign",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n68.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Check whether selection excluded available relay observations"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_69_RESULT": {
+    "utc": "2026-12-31T14:03:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n69.md",
+    "decision": "Locate convergent direct inhibition in ten of twelve candidate disinhibition paths",
+    "gap": "No relay probe within the first hundred milliseconds",
+    "next": "Link late commands and their actual downstream responses",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_70_RESULT": {
+    "utc": "2026-12-31T14:04:52+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n70.md",
+    "decision": "Distinguish first versus ninth driven relay spikes before interpreting the late output",
+    "gap": "Second pathway lacks current clamp fits despite recorded responses",
+    "next": "Retrieve unfit voltages on both relay paths",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_71_RESULT": {
+    "utc": "2026-12-31T14:08:01+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n71.md",
+    "decision": "Recover both downstream records and withdraw the apparent common inverse pattern",
+    "gap": "Late kinetics and pre-event variation remain",
+    "next": "Challenge late amplitude with time and scale controls",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Late kinetics and pre-event variation remain",
+        "default_taken": "Recover both downstream records and withdraw the apparent common inverse pattern",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n71.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Challenge late amplitude with time and scale controls"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_72_RESULT": {
+    "utc": "2026-12-31T14:08:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n72.md",
+    "decision": "Measure the late output against both displaced activity and the stored background fit",
+    "gap": "No common sign across two circuits",
+    "next": "Use all eight conditioning responses as a prior-work sensitivity",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_73_RESULT": {
+    "utc": "2026-12-31T14:09:27+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n73.md",
+    "decision": "Use all eight conditioning responses to challenge apparent voltage recovery",
+    "gap": "Summation, baseline curvature and class coverage",
+    "next": "Model the voltage trend immediately before the recovery probe",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Summation, baseline curvature and class coverage",
+        "default_taken": "Use all eight conditioning responses to challenge apparent voltage recovery",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n73.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Model the voltage trend immediately before the recovery probe"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_74_RESULT": {
+    "utc": "2026-12-31T14:10:08+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n74.md",
+    "decision": "Test the measured baseline trend against the slope needed to mimic recovery",
+    "gap": "Voltage cannot distinguish conductance from driving force",
+    "next": "Reassess the independent adenosine route with within-gene coverage controls",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_75_RESULT": {
+    "utc": "2026-12-31T14:10:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n75.md",
+    "decision": "Distinguish broadly lower ADORA1 coverage from a selective short-form shift",
+    "gap": "Per-synapse scaling and productive transcript remain unresolved",
+    "next": "Check whether raising GABA-B2 alone can change the functional response",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_76_RESULT": {
+    "utc": "2026-12-31T14:11:48+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n76.md",
+    "decision": "Separate receptor turnover from a shared postsynaptic signaling limitation",
+    "gap": "No functional B2 gain established in WWOX",
+    "next": "Determine which alternative paths survive assay-level constraints and annotate evidence dependencies",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No functional B2 gain established in WWOX",
+        "default_taken": "Separate receptor turnover from a shared postsynaptic signaling limitation",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n76.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Determine which alternative paths survive assay-level constraints and annotate evidence dependencies"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_77_RESULT": {
+    "utc": "2026-12-31T14:14:59+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md",
+    "decision": "Map primary provenance and reveal repeated evidence before counting routes",
+    "gap": "Different source identifiers can still share samples",
+    "next": "Read the linked exon contrasts under the frozen rules",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_78_RESULT": {
+    "utc": "2026-12-31T14:15:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md",
+    "decision": "Withdraw a simple selective A-like deficit after reading across both flanking joins",
+    "gap": "Local markers differ despite 31 bases of overlap",
+    "next": "Measure which exact reads and start offsets create discordance at the two markers",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_80_RESULT": {
+    "utc": "2026-12-31T14:23:36+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n80.md",
+    "decision": "Find a developmental counterexample to specificity of the organoid subunit signal",
+    "gap": "Averaging by time bin may conceal contrary intervals",
+    "next": "Use all within-line time directions without counting pairs as replicates",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Averaging by time bin may conceal contrary intervals",
+        "default_taken": "Find a developmental counterexample to specificity of the organoid subunit signal",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n80.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Use all within-line time directions without counting pairs as replicates"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_81_RESULT": {
+    "utc": "2026-12-31T14:24:32+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n81.md",
+    "decision": "Find exceptions to the binned developmental contrast and expose their denominator dependence",
+    "gap": "Overlapping dates and unrelated protocols",
+    "next": "Test a within-library comparison of receptor routes that cancels total read depth",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_82_RESULT": {
+    "utc": "2026-12-31T14:25:33+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n82.md",
+    "decision": "Decompose receptor balance before evaluating a developmental exception",
+    "gap": "A comparable change can occur in unperturbed trajectories",
+    "next": "Challenge the two RNA components separately in mouse Wwox material",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_83_RESULT": {
+    "utc": "2026-12-31T14:26:19+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n83.md",
+    "decision": "Show the different components of receptor balance across Wwox models",
+    "gap": "Tissue and nuclear capture differ and P47T counters a uniform effect",
+    "next": "Calibrate Adora1 relative to other genes at comparable nuclear capture",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_84_RESULT": {
+    "utc": "2026-12-31T14:27:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n84.md",
+    "decision": "Calibrate Adora1 against comparable detection rates and held-out nuclei",
+    "gap": "Transcript span and common cellular origin remain confounded",
+    "next": "Compare architecture and anatomy alongside abundance",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_85_RESULT": {
+    "utc": "2026-12-31T14:28:32+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n85.md",
+    "decision": "Compare receptor shifts with genes matched for span and normal regional profile",
+    "gap": "Expression rarity does not quantify receptor reserve",
+    "next": "Use a partial receptor loss to test the transfer to endogenous braking",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Expression rarity does not quantify receptor reserve",
+        "default_taken": "Compare receptor shifts with genes matched for span and normal regional profile",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n85.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Use a partial receptor loss to test the transfer to endogenous braking"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_79_RESULT": {
+    "utc": "2026-12-31T14:32:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n79.md",
+    "decision": "Resolve adjacent marker disagreement using actual fragment support",
+    "gap": "Six libraries and limited position diversity",
+    "next": "Test independent receptor routes",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Six libraries and limited position diversity",
+        "default_taken": "Resolve adjacent marker disagreement using actual fragment support",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n79.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test independent receptor routes"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_86_RESULT": {
+    "utc": "2026-12-31T14:33:40+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n86.md",
+    "decision": "Separate A1 binding and response shifts from compartment-specific loss",
+    "gap": "Endogenous time course and ligand unknown",
+    "next": "Challenge curve transfer",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_87_RESULT": {
+    "utc": "2026-12-31T14:34:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n87.md",
+    "decision": "Bound the functional ambiguity of an externally shifted A1 midpoint",
+    "gap": "Hypothetical curves lack local ligand and capacity measurements",
+    "next": "Assess source and handling of adenosine",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Hypothetical curves lack local ligand and capacity measurements",
+        "default_taken": "Bound the functional ambiguity of an externally shifted A1 midpoint",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n87.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Assess source and handling of adenosine"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_88_RESULT": {
+    "utc": "2026-12-31T14:36:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n88.md",
+    "decision": "Separate adenosine tone and evoked availability under a competing flux route",
+    "gap": "No direction of transport or local free ligand in Wwox",
+    "next": "Examine Adk in the putative signaling compartments",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No direction of transport or local free ligand in Wwox",
+        "default_taken": "Separate adenosine tone and evoked availability under a competing flux route",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n88.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Examine Adk in the putative signaling compartments"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_89_RESULT": {
+    "utc": "2026-12-31T14:36:56+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n89.md",
+    "decision": "Contrast different putative origins of the largest Adk and Adora1 differences",
+    "gap": "Transcript does not identify active enzyme",
+    "next": "Resolve predicted Adk starts",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_90_RESULT": {
+    "utc": "2026-12-31T14:38:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n90.md",
+    "decision": "Resolve the long and short mouse Adk coding assignments and preserve the global counterexample",
+    "gap": "Whole tissue TPM with shared coding sequence",
+    "next": "Test alternative assignments and control baselines",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_91_RESULT": {
+    "utc": "2026-12-31T14:39:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md",
+    "decision": "Expose unequal Adk start identifiability and the influence of control background",
+    "gap": "Ambiguous short reads and alternative products",
+    "next": "Compare human start support",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Ambiguous short reads and alternative products",
+        "default_taken": "Expose unequal Adk start identifiability and the influence of control background",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n91.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Compare human start support"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_92_RESULT": {
+    "utc": "2026-12-31T14:40:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md",
+    "decision": "Withhold transfer of the conditional kinase ratio after checking human starts",
+    "gap": "Sparse denominator and mixed human samples",
+    "next": "Define the functional fork",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Sparse denominator and mixed human samples",
+        "default_taken": "Withhold transfer of the conditional kinase ratio after checking human starts",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n92.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Define the functional fork"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_93_RESULT": {
+    "utc": "2026-12-31T14:41:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n93.md",
+    "decision": "Make receptor sensitivity versus background tone a falsifiable alternative",
+    "gap": "Local ligand and endogenous sensitivity have not been measured together",
+    "next": "Test whether any current compound comparison already answers the question",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Local ligand and endogenous sensitivity have not been measured together",
+        "default_taken": "Make receptor sensitivity versus background tone a falsifiable alternative",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n93.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Test whether any current compound comparison already answers the question"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_94_RESULT": {
+    "utc": "2026-12-31T14:41:58+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n94.md",
+    "decision": "Retain the existing functional comparison holds and require absolute recovery",
+    "gap": "No joint direct test of the two inferred defects",
+    "next": "Verify source overlap and independent replay",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No joint direct test of the two inferred defects",
+        "default_taken": "Retain the existing functional comparison holds and require absolute recovery",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n94.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Verify source overlap and independent replay"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_95_RESULT": {
+    "utc": "2026-12-31T14:43:50+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n95.md",
+    "decision": "Verify local graph readback, overlap and reproducible table coverage",
+    "gap": "Shared samples and changing upstream references",
+    "next": "Challenge state-related explanations",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_96_RESULT": {
+    "utc": "2026-12-31T14:44:39+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n96.md",
+    "decision": "Check five marker denominators for short start versus total coding Adk",
+    "gap": "Reference panels cannot establish cell of origin",
+    "next": "Reconcile the remaining functional alternatives with adverse evidence",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Reference panels cannot establish cell of origin",
+        "default_taken": "Check five marker denominators for short start versus total coding Adk",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n96.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Reconcile the remaining functional alternatives with adverse evidence"
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_97_RESULT": {
+    "utc": "2026-12-31T14:47:01+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n97.md",
+    "decision": "Prioritize absolute response, arrival, ligand timing and target identity before pharmacological inference",
+    "gap": "No joint Wwox functional verification or reliable human kinase-start transfer",
+    "next": "Four unassigned discriminators in N97. No automatic continuation.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No joint Wwox functional verification or reliable human kinase-start transfer",
+        "default_taken": "Prioritize absolute response, arrival, ligand timing and target identity before pharmacological inference",
+        "why_safe": "Reversible public-data check. Limits, source dependencies and alternative tests in disease-models/wwox/research/inhibitory_events_20261231/n97.md",
+        "what_would_have_differed": "Improved information could change the next comparison. Four unassigned discriminators in N97. No automatic continuation."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "CLOSE": {
+    "at": "2026-12-31T14:47:01+00:00",
+    "scope": "Four hours. 97 cycles. Local public-data analysis. 52 graph findings, 104 inquiry links and 242 derived tables checked. No standing activity.",
+    "handoff": "disease-models/wwox/research/inhibitory_events_20261231/README.md"
+  },
+  "DAILY_REVIEW": "SINAPSI 31 Dec 2026 R1. Separate omitted opportunities, pre-event background and useful weak responses. N1, N9\u201310, N18, N54 and N97. No repeat of prior N33."
+}

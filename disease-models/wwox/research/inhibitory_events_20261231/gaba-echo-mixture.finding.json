@@ -1,0 +1,27 @@
+{
+  "id": "gaba-echo-mixture",
+  "source": "n39.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "SNAP25"
+  ],
+  "related": [
+    "finding:gaba-echo-sequence",
+    "finding:gaba-echo-subunits"
+  ],
+  "context": "Sensitivity study on the same six libraries.",
+  "endpoint": "Composition as a quantitative rival",
+  "finding": "Dispersion assumptions change whether a two-source mixture can fit both edges.",
+  "limits": "Source assumptions and illustrative refits cannot estimate cell proportions.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse156243"
+  ],
+  "source_blob": "b1cb62a83090e4fceef6dc3936438856b0611d61",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
