@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Evaluate human coding joins relative to their positional controls.",
+  "CURRENT_STATE": "Measure the alternative start and locally linked coding routes.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1750,6 +1750,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n56.md"
         }
       ]
+    },
+    "OBJ_57": {
+      "order": 57,
+      "steps": [
+        {
+          "step": "Which joins can specify the predicted coding paths?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "Is the subunit change preserved with exact matches?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "Does an apparent isoform shift exceed positional drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "What null comparison is still missing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2205,6 +2235,14 @@
     "decision": "Reconcile six public organoid libraries across exact junction and region panels",
     "gap": "One background and no donor replication.",
     "next": "Evaluate human coding joins relative to their positional controls.",
+    "release": "Local only"
+  },
+  "WAVE_57_RESULT": {
+    "utc": "2026-12-31T13:28:45+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n57.md",
+    "decision": "Check GABBR2 over GABBR1 and directional consistency across 19 covered junctions",
+    "gap": "No localization, stoichiometry or B-specific junction.",
+    "next": "Measure the alternative start and locally linked coding routes.",
     "release": "Local only"
   }
 }
