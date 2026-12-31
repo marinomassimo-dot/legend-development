@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check whether a similarly long, rare RNA assignment generally falls.",
+  "CURRENT_STATE": "Check rare longer RNA path specificity without post hoc sign selection.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -1533,6 +1533,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n49.md"
+        }
+      ]
+    },
+    "OBJ_50": {
+      "order": 50,
+      "steps": [
+        {
+          "step": "Which control pairs share coding ends?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Is the rare longer drop exceptional?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does matching on both arms change the answer?",
+          "status": "TODO"
+        },
+        {
+          "step": "How does the comparison behave across tissues?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }
