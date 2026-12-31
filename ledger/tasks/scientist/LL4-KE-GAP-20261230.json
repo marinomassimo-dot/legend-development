@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Retrieve reciprocal inputs, compare initial signs, probe and selection.",
+  "CURRENT_STATE": "An incoming excitatory deficit could mimic primary inhibitory failure. Check both measured directions in the same pair.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1173,6 +1173,31 @@
           "step": "Capture checks, route and next questions.",
           "status": "DONE",
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        }
+      ]
+    },
+    "OBJ_38": {
+      "order": 38,
+      "steps": [
+        {
+          "step": "Which pairs have simultaneous support?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Are both early polarities recovered?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does the local response recover after the train?",
+          "status": "TODO"
+        },
+        {
+          "step": "What changes with voltage and selection?",
+          "status": "TODO"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "TODO"
         }
       ]
     }

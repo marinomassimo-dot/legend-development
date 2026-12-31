@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-next",
+  "source": "n31.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-voltage",
+    "finding:gaba-gap-third"
+  ],
+  "context": "Mouse cortical contacts after eight commands at 50 Hz.",
+  "endpoint": "Local increment vs total voltage at a 125 ms gap",
+  "finding": "Within recordings with larger late voltage the next local increment is smaller by median 0.138 mV, but absolute hyperpolarization is larger by 0.819 mV.",
+  "limits": "First block disagrees. Voltage history and different probe backgrounds. Selected nonspiking recipients.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "7e409823a1e955f043b18ddb71b1336a3ea756cf",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
