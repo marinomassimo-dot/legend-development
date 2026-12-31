@@ -6,6 +6,8 @@
 
 [At the same 40% shorter pause](VR33.md), keeping the full active lifetime produced a larger early I gain than keeping 60%. It also raised E. One of 25 modeled reserve pairs passed the intermediate timing check for both pure OFF changes. This combination of timing and reserve remains unmeasured in WWOX.
 
+[Reversing the selection](VR34.md) shows that 70% of the original active lifetime can suffice in a selected pair. A rule tuned for one condition may fail in another. No drug ranking follows from the model.
+
 ## How the decision changed
 
 * **Keep a shared mechanism open under narrow conditions.** A constant starting probability shared by inhibitory (I) and excitatory (E) terminals fails all 32 no-delay settings. A rule conditioned on the preceding interval can fit two of 320 combinations after numerical replay. With simultaneous demands a different pair of examples requires much greater effective I capacity. Requiring timely delivery as well as cumulative delivery can remove this advantage. [Starting state](VR10.md) · [Prior history](VR13.md) · [Synchronous test](VR21.md) · [Mixture bound](VR23.md)
@@ -52,6 +54,7 @@ Each row links the four findings for one cycle. The final column states the deci
 | [VR31](VR31.md) | One common half-weight case | Four with stronger cut alone | Split rules less restrictive | Fixed result holds | Match kinetic changes |
 | [VR32](VR32.md) | Frozen cumulative rules | Both pass six streams | Work retained | Most constrained by late I | Same source family |
 | [VR33](VR33.md) | Matched OFF | Preserved ON improves I | E rises too | No validated drug | Resolve timing at matched work |
+| [VR34](VR34.md) | Change fit target | 70% transfers in one pair | 60% misses under direct fit | Rules can overfit | No binary requirement |
 
 ## The next four questions
 

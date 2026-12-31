@@ -24,6 +24,7 @@
     "finding:vesicle-reuse-priority",
     "finding:vesicle-reuse-preserve",
     "finding:vesicle-reuse-matched",
+    "finding:vesicle-reuse-reverse",
     "finding:vesicle-modes-decision"
   ],
   "context": "Public WWOX RNA and separate vesicle preparations.",

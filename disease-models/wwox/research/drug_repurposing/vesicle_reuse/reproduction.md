@@ -55,6 +55,7 @@ for stage in synchrony sync_timing heterogeneity frontier separable priority ear
 do
   python3 "$stage.py" "$CACHE" 32768
 done
+python3 reverse.py "$CACHE"
 python3 display.py
 python3 verify.py
 ~~~

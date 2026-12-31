@@ -96,7 +96,7 @@ def check():
     print('Frozen matched histories OK')
 def graph():
     rows=[json.loads(p.read_text())for p in home.glob('*.finding.json')]
-    assert len(rows)==len(set(t['id']for t in rows))==39
+    assert len(rows)==len(set(t['id']for t in rows))==40
     for t in rows:
         path=home/t['source']
         assert t['source_blob']==subprocess.check_output(['git','hash-object',str(path)],text=True).strip()
