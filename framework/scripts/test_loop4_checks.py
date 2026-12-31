@@ -98,6 +98,28 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 checks.replay_blocks(expected, invalid)
 
+    def test_byte_matches_are_not_populated_counts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = {"data": b"id\tvalue\n1\t0\n", "audit": b"id\tvalue\n\n\t\n",
+                    "quoted": b'"two\nlines"\tvalue\n', "empty": b""}
+            paths = {key: Path(tmp, key) for key in data}
+            expected = {key: hashlib.sha256(raw).hexdigest() for key, raw in data.items()}
+            for key, path in paths.items():
+                path.write_bytes(data[key])
+            result = checks.replay_tables(expected, paths)
+            self.assertEqual(result["byte_check"]["status"], "complete")
+            self.assertEqual(result["populated"], ["data"])
+            self.assertEqual(result["header_only"], ["audit", "quoted"])
+            self.assertEqual(result["empty"], ["empty"])
+            paths["audit"].write_bytes(b"id\tvalue\r\n")
+            paths["empty"] = Path(tmp, "absent")
+            result = checks.replay_tables(expected, paths)
+            self.assertEqual(result["byte_check"], dict(status="mismatch",
+                             changed=["audit"], missing=["empty"]))
+            self.assertEqual(result["header_only"], ["quoted"])
+            with self.assertRaises(ValueError):
+                checks.replay_tables(expected, paths | {"new": paths["data"]})
+
     def test_coverage_per_table(self):
         def replay(keys, columns):
             return checks.coverage("summary", range(196), keys,
