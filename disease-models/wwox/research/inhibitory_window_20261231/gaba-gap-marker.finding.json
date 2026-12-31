@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-marker",
+  "source": "n5.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "CPLX1",
+    "SYT7"
+  ],
+  "related": [
+    "finding:gaba-gap-doc",
+    "finding:gaba-gap-filter"
+  ],
+  "context": "P17 mouse hippocampus, neuronal deletion, inhibitory marker selection.",
+  "endpoint": "Dependence of Cplx1 on nuclear selection",
+  "finding": "Weighted Cplx1 ratio 0.578, below one after single omissions. A separate deletion preparation links complexin loss to delayed release.",
+  "limits": "One pool per group, no terminal protein or release measurement. Cerebellar transfer is conditional.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158684",
+    "pmid-38568977"
+  ],
+  "source_blob": "2640446606b6bd0b0a8ce38f9374e30f63760eda",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

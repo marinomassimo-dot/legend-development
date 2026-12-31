@@ -1,0 +1,16 @@
+{
+  "kind": "MECH",
+  "title": "Recent excitation could change the inhibitory output of a recruited interneuron",
+  "tag": "IPOTESI",
+  "status": "open",
+  "source": "Kepler LL4-KE-GAP-20261230 H-GAP-01. Wwox recruitment clue from AES 1.019. External comparisons PMID 10449797 Figs. 1–4, 20720128 Figs. 3 and 5, 20081851 abstract. Public Allen Synaptic Physiology r2.1 mouse comparison.",
+  "causal_statement": "In neuronal Wwox loss, recent excitatory input could condition timely inhibitory output even after successful recruitment. Its sign could differ by contact class. A late relative excess could arise from loss of the prompt component without absolute delayed gain.",
+  "falsifier": "Drop this account if timing and ligand per verified arrival are invariant across matched excitatory histories and identified inputs with sufficient sensitivity. If only recruitment changes, retain the input or propagation branch. If timely ligand is normal and suppression still fails, move to native target action.",
+  "transfer_limit": "The conditioned responses come from other preparations. No direct Wwox timing, endogenous CB1 dependence, or change in uptake established. A post-train drift can also mimic a lost next response.",
+  "links": [
+    "[Recipient contrast](inhibitory_window_20261231/n33.md)",
+    "[Pharmacological dissociation](inhibitory_window_20261231/n35.md)",
+    "[Conditioning and identity](inhibitory_window_20261231/n36.md)",
+    "[Reciprocal opportunities](inhibitory_window_20261231/n37.md)"
+  ]
+}

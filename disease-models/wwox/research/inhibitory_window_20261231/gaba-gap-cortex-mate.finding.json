@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-cortex-mate",
+  "source": "n28.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABRG2",
+    "NPTN"
+  ],
+  "related": [
+    "finding:gaba-gap-cortex",
+    "finding:gaba-gap-gradient"
+  ],
+  "context": "Adult mouse P47T cortex, same ten libraries as the first-end comparison.",
+  "endpoint": "Paired-end sensitivity of Gabrg2 entry",
+  "finding": "Second-end gaps in percentage points switch from \u22122.56 to +1.62 across acquisitions. Lower Nptn entry persists.",
+  "limits": "Conditional on deposited labels. One mixed RNA flag. No receptor, protein or GABA function.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "8eb035fc561b1d82b0d8d991bc697ebbc71921f1",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

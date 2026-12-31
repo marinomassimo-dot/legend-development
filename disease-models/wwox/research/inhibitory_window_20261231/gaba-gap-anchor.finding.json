@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-anchor",
+  "source": "n27.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "WWOX-loss"
+  ],
+  "related": [
+    "finding:gaba-gap-arrival",
+    "finding:gaba-gap-sources"
+  ],
+  "context": "Direct Wwox cortical evidence.",
+  "endpoint": "Detection, recruitment and transfer",
+  "finding": "A detected rate ratio of 0.816 is compatible with a change in detection efficiency alone. Direct transfer remains unresolved.",
+  "limits": "Identity calculation only. Spontaneous currents with imposed chloride and a conference report cannot resolve timed terminal output.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "pmid-34634460",
+    "aes-2026-1019"
+  ],
+  "source_blob": "c02adee8ce391e6bbd67453ff438dba04ccc7397",
+  "line": 7,
+  "portfolio": "RP-082",
+  "reading_depth": "queried_not_full_read",
+  "version": "2026-12-31",
+  "show_limits": true
+}

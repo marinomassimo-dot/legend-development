@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-triple",
+  "source": "n33.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-next",
+    "finding:gaba-gap-empty"
+  ],
+  "context": "Same 24 experiment labels in all three intervals.",
+  "endpoint": "Paired difference by choice of empty landmark",
+  "finding": "A pulse is detectable in 21/24 comparisons per longer gap. The high-minus-low effect changes sign according to the empty comparison, even under fixed driver membership.",
+  "limits": "Direction refers to a median. Means are positive for both. Stable voltage filter leaves only nine.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "8ae7d94e0bafdbe29fd257e6c855451e9794dcd3",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

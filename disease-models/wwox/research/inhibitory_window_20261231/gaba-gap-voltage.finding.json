@@ -1,0 +1,28 @@
+{
+  "id": "gaba-gap-voltage",
+  "source": "n11.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:gaba-gap-clamp",
+    "finding:gaba-gap-recipient"
+  ],
+  "context": "Public cortical mouse comparator. Current clamp, PV input and target history.",
+  "endpoint": "Initial and late voltage after 50 Hz drive",
+  "finding": "The held group shows 23 of 27 positive early and 16 of 27 positive late hyperpolarization contrasts.",
+  "limits": "Baseline and command history matter. Experiment means, not animal estimates. No Wwox contrast.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "allen-synphys-r21"
+  ],
+  "source_blob": "ef0b83df19b7243d2b8fb65f3a1ae532f56eea63",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

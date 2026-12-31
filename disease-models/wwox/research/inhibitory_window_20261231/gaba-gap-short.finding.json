@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-short",
+  "source": "n40.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "DOC2A",
+    "DOC2B"
+  ],
+  "related": [
+    "finding:gaba-gap-doc",
+    "finding:gaba-gap-filter"
+  ],
+  "context": "Same mouse RNA used for the Doc2a/Doc2b comparison.",
+  "endpoint": "Dependence on the 251-base Doc2a-209 assignment",
+  "finding": "Omitting this partial coding model changes the ratio from 2.983 to 1.819 in neuronal hippocampus and from 1.462 to 0.788 in Nestin deletion.",
+  "limits": "Versioned reference and processed TPM. Exclusion is a sensitivity test. No direct terminal protein.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse158681",
+    "geo-gse158682"
+  ],
+  "source_blob": "6ecbc252a1f0a811f7b78779520b3d004046bce1",
+  "line": 6,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}

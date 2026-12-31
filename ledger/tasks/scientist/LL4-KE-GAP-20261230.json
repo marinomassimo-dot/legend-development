@@ -1,0 +1,1900 @@
+{
+  "DIRECTIVE_VERSION": 1,
+  "GENERATION": 1,
+  "OWNER": "scientist",
+  "PRIORITY": "operator",
+  "CONTEXT_POLICY": "QUESTION_DRIVEN",
+  "REVIEW_REQUIREMENT": "Independent checks and transparent attribution. No unsupported canonical promotions.",
+  "INTERACTION_MODE": "AUTONOMOUS_COMPLETE",
+  "RETRY_POLICY": {
+    "max_attempts": 3,
+    "retryable": "transient access",
+    "on_exhaust": "PARK"
+  },
+  "ACCEPTANCE_CRITERIA": "Four questions per cycle. Functional discrimination and pharmacological counterexamples, verified data, local records and feedback once after the whole window.",
+  "MILESTONE_PLAN": [
+    "Separate prior evidence and missing observation",
+    "Test rivals with controls",
+    "Independent review and compound feasibility",
+    "Replay and consolidate locally"
+  ],
+  "INTERNAL_EDGES": [
+    "Count common collections once."
+  ],
+  "TASK_ID": "LL4-KE-GAP-20261230",
+  "OBJECTIVE": "LEGEND Loop 4. Test GABA amount versus temporal mistargeting after repeated input in neuronal Wwox loss. Follow emerging alternatives and compound consequences.",
+  "SCOPE": "Kepler. Nine hours. Public aggregate and preclinical only. Hybrid independent and method readers. No recurring activity, private inputs, clinical advice, external outreach or public release.",
+  "START_UTC": "2026-12-30T22:55:38Z",
+  "DEADLINE_UTC": "2026-12-31T07:55:38Z",
+  "DEPENDENCIES": [
+    "a79618837",
+    "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
+  ],
+  "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
+  "CURRENT_STATE": "Closed, no standing authority. See report.",
+  "HANDOFFS": {
+    "G1-F": {
+      "utc": "2026-12-30T22:58:39+00:00",
+      "status": "received",
+      "detail": "gapfresh. Explore First 3.5 Experimental, requested medium. Prior exposure to GAD65 and conditional spike output. Count commanded pulses as well as successful ones, test loss of protective tonic activity (PMID 24962993), inspect Allen raw time coverage. Independent interpretation, no blind vote."
+    },
+    "G4-P": {
+      "utc": "2026-12-30T23:12:40+00:00",
+      "status": "received",
+      "detail": "gap4p at c673e6b4e. Medium requested, Explore First 3.5 Experimental, Galeno 2.0. Abstracts. Kv3 terminal tradeoff PMID 34539351, tonic risk PMID 19966779, no exposure claim. Revisit as a separate question, avoid double counting SynII."
+    },
+    "G10-F": {
+      "utc": "2026-12-31T00:38:00+00:00",
+      "status": "received",
+      "detail": "gap10fresh. Medium requested, Explore First 3.5 Experimental. No previous verdict given. Same-sweep disconnected comparison, forward kernels and injected delayed events. Adopt injection and negative controls. Calibrate to voltage only."
+    },
+    "G12-F": {
+      "utc": "2026-12-31T02:36:39+00:00",
+      "status": "received",
+      "detail": "gap12fresh, medium requested, Explore First 3.5 Experimental, abstracts and metadata. Suggested Allen dataset already used, no new evidence credit. Adopt integrated input and conditional success cautions. Check Scn1a arrival PMID35354025 and demyelination PMID35001871, possible upstream loss."
+    },
+    "G18-P": {
+      "utc": "2026-12-31T04:50:53+00:00",
+      "status": "received",
+      "detail": "gap18p. Medium requested. Empty fork requested but delegate reports exposure, no blindness claim. Galeno 2.0 and Explore First 3.5 Experimental, abstracts and metadata only. Recipient conditioning and CB1 versus chloride, AM251 GABA-A confound and K load. Check both."
+    },
+    "G28-F": {
+      "utc": "2026-12-31T06:19:15+00:00",
+      "status": "received",
+      "detail": "gap28fresh, medium requested, Explore First 3.5. Independent supplied-facts review. Endorses prior-adjusted contrast, proposes sham-trigger comparison matched by history and slope. Short prehistory limits matching. Check eligible nonstimulated probes explicitly."
+    }
+  },
+  "AUTHORISED_QUEUE": {
+    "MANDATE_STATE": "COMPLETE",
+    "OBJ_1": {
+      "order": 1,
+      "steps": [
+        {
+          "step": "What direct Wwox evidence resolves the time of inhibitory transmission?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
+        },
+        {
+          "step": "Can loss of synchronization conserve output but fail a timed response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
+        },
+        {
+          "step": "Can late action persist after normal release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
+        },
+        {
+          "step": "Which data permit separating these effects per intended input, arrival and functional response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Which mouse pair records are usable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "Is the inter-train baseline valid?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "How long is the gap after the last spike?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "What can the new waveform distinguish?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md"
+        }
+      ]
+    },
+    "OBJ_3": {
+      "order": 3,
+      "steps": [
+        {
+          "step": "Can late release leave less for the next input?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "Which timing effect protects function?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "Can prolonged exposure be traced to clearance?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "What molecular signature would separate the two accounts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md"
+        }
+      ]
+    },
+    "OBJ_4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "How well are the types supported?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "Is Syn2 loss necessary?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "Does maturity explain the profile?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "How does the aggregate differ from the strata?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md"
+        }
+      ]
+    },
+    "OBJ_5": {
+      "order": 5,
+      "steps": [
+        {
+          "step": "Which selections and single counts drive Cplx1?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Does it transfer to P17 bulk or organoids?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Is the direction robust to functional denominators?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Would lower complexin favor small or delayed output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md"
+        }
+      ]
+    },
+    "OBJ_6": {
+      "order": 6,
+      "steps": [
+        {
+          "step": "Which Syn2 transcripts are affected?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
+        },
+        {
+          "step": "Can effective length and annotation reconcile the discrepancy?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
+        },
+        {
+          "step": "What sequence would separate the models?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
+        },
+        {
+          "step": "Does the sign repeat across regions and deletion contexts?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md"
+        }
+      ]
+    },
+    "OBJ_7": {
+      "order": 7,
+      "steps": [
+        {
+          "step": "How many contexts cover the terminal branch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "Are longer paths compatible with apparent retention?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "What changes across ages?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "How sensitive is the apparent allocation to endpoint tolerance and neighboring junctions?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md"
+        }
+      ]
+    },
+    "OBJ_8": {
+      "order": 8,
+      "steps": [
+        {
+          "step": "Is the genomic sequence compatible with internal priming?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Where is the coding stop?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Does an independent public resource support a cleavage site?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Does it alter the timing comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md"
+        }
+      ]
+    },
+    "OBJ_9": {
+      "order": 9,
+      "steps": [
+        {
+          "step": "Which experiments and controls resolve the chosen window?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
+        },
+        {
+          "step": "Does the expected first response appear?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
+        },
+        {
+          "step": "Is there a distinct residual voltage after 60 ms?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
+        },
+        {
+          "step": "Does a local probe reflect absolute voltage?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md"
+        }
+      ]
+    },
+    "OBJ_10": {
+      "order": 10,
+      "steps": [
+        {
+          "step": "Does the second block recover the signed effects?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "Can order or target history account for them?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "Does the passive null account for the difference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "What independent readout is needed to interpret the remainder?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md"
+        }
+      ]
+    },
+    "OBJ_11": {
+      "order": 11,
+      "steps": [
+        {
+          "step": "Which comparisons survive in all remaining experiments?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
+        },
+        {
+          "step": "Can the target history effect recur without an annotated connection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
+        },
+        {
+          "step": "What remains on comparable input histories?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
+        },
+        {
+          "step": "Can precision be separated from outright failure?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md"
+        }
+      ]
+    },
+    "OBJ_12": {
+      "order": 12,
+      "steps": [
+        {
+          "step": "Which paired voltage-clamp recordings cover a train?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
+        },
+        {
+          "step": "What does changing the holding potential resolve?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
+        },
+        {
+          "step": "Which error can be measured by the same-target negative controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
+        },
+        {
+          "step": "Can known timing signals be recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
+        }
+      ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Can richer windows identify a known transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "What changes with delay or reference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "Can an integrated measure recover the missing amount?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "What remains observationally equivalent?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        }
+      ]
+    },
+    "OBJ_14": {
+      "order": 14,
+      "steps": [
+        {
+          "step": "Is R2 matched exactly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "Does Atp2b2 change outside extremes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "Do both opposed splice directions persist?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "What do sequence flags and branch choices change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md"
+        }
+      ]
+    },
+    "OBJ_15": {
+      "order": 15,
+      "steps": [
+        {
+          "step": "What does the exon choice encode?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Is inhibitory output affected directly?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Can the sign reverse with developmental compensation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Which result would change drug selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md"
+        }
+      ]
+    },
+    "OBJ_16": {
+      "order": 16,
+      "steps": [
+        {
+          "step": "Can somatic recruitment recover while transmission fails?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "Can terminal numbers explain either phenotype?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "What is the right denominator?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "Which probe could change this fork?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md"
+        }
+      ]
+    },
+    "OBJ_17": {
+      "order": 17,
+      "steps": [
+        {
+          "step": "Which experiments include simultaneous targets?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
+        },
+        {
+          "step": "How do first and last responses compare?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
+        },
+        {
+          "step": "Is late voltage asymmetric?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
+        },
+        {
+          "step": "Does a common driver guarantee concordance on recovery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md"
+        }
+      ]
+    },
+    "OBJ_18": {
+      "order": 18,
+      "steps": [
+        {
+          "step": "Can fitted passive decay account for it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "Do repeated sweeps reproduce it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "How does baseline matching change the signs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "Which comparison could block a receiver-specific claim?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md"
+        }
+      ]
+    },
+    "OBJ_19": {
+      "order": 19,
+      "steps": [
+        {
+          "step": "What survives PV-only controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Does early drive recur?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Is late voltage directional?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Can conditioning explain it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md"
+        }
+      ]
+    },
+    "OBJ_20": {
+      "order": 20,
+      "steps": [
+        {
+          "step": "Which branch moves in cortex?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
+        },
+        {
+          "step": "Does the technical split recur?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
+        },
+        {
+          "step": "What do marker denominators change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
+        },
+        {
+          "step": "Is an opposite read-end validation worth doing?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md"
+        }
+      ]
+    },
+    "OBJ_21": {
+      "order": 21,
+      "steps": [
+        {
+          "step": "Does direct deletion show the adult pattern?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "Which cells supply the measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "Are directions stable to normalization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "What would change the compound question?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md"
+        }
+      ]
+    },
+    "OBJ_22": {
+      "order": 22,
+      "steps": [
+        {
+          "step": "Which marker classes supply it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "Can mixture alone remove it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "What do stricter exclusions change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "Is the direction unusual among measured controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md"
+        }
+      ]
+    },
+    "OBJ_23": {
+      "order": 23,
+      "steps": [
+        {
+          "step": "Which synapses depend on Doc2a?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "Does Doc2b loss change evoked delivery?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "Can Syt7 or stimulus conditions reverse attribution?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "What would overturn upstream prioritization?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md"
+        }
+      ]
+    },
+    "OBJ_24": {
+      "order": 24,
+      "steps": [
+        {
+          "step": "Where does Kv3 modulation help?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "Which terminals respond adversely?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "What is the quantitative break-even?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "When would a partner help?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md"
+        }
+      ]
+    },
+    "OBJ_25": {
+      "order": 25,
+      "steps": [
+        {
+          "step": "Does conditioning alter release?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "Which cells show it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "Can the comparator mimic the readout?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "What would stop this branch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md"
+        }
+      ]
+    },
+    "OBJ_26": {
+      "order": 26,
+      "steps": [
+        {
+          "step": "Which patterns need uptake?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "When is tonic rescue protective?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "Does chloride correction help specifically late?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "What would veto a combination?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md"
+        }
+      ]
+    },
+    "OBJ_27": {
+      "order": 27,
+      "steps": [
+        {
+          "step": "Which model isolates an inhibitory defect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "Can the compound be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "Does functional follow-up measure transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "What would overturn the next comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md"
+        }
+      ]
+    },
+    "OBJ_28": {
+      "order": 28,
+      "steps": [
+        {
+          "step": "Does cortical RNA preserve the forecast on R2?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
+        },
+        {
+          "step": "Does run order still reverse the pump?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
+        },
+        {
+          "step": "Do marker directions persist?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
+        },
+        {
+          "step": "Which biological claim survives?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md"
+        }
+      ]
+    },
+    "OBJ_29": {
+      "order": 29,
+      "steps": [
+        {
+          "step": "Can both targets see the same negative command?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "Does the signed gap attenuate?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "What happens under prehistory controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "Does a like-type contrast also shrink?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md"
+        }
+      ]
+    },
+    "OBJ_30": {
+      "order": 30,
+      "steps": [
+        {
+          "step": "Does local onset detection improve?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "What does searching latency cost?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "Which controls mimic it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "Can dispersed input be excluded?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md"
+        }
+      ]
+    },
+    "OBJ_31": {
+      "order": 31,
+      "steps": [
+        {
+          "step": "Does a larger tail predict a smaller increment within a contact?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "What is the absolute effect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "Do drift or trial shifts reproduce it?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "Do controls without an annotated connection do so?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
+        }
+      ]
+    },
+    "OBJ_32": {
+      "order": 32,
+      "steps": [
+        {
+          "step": "Which experiments cover both times?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Is a real pulse detectable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Does high-minus-low persist beyond drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Do trial choice and prior stability matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        }
+      ]
+    },
+    "OBJ_33": {
+      "order": 33,
+      "steps": [
+        {
+          "step": "Which recordings support all gaps?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "Does matching eliminate the reversal?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "How does the real change compare to both empty changes?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "Does the control set matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md"
+        }
+      ]
+    },
+    "OBJ_34": {
+      "order": 34,
+      "steps": [
+        {
+          "step": "What thresholds arise on blanks?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "How do they transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "Is the correct latency recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "What happens if late input is dispersed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md"
+        }
+      ]
+    },
+    "OBJ_35": {
+      "order": 35,
+      "steps": [
+        {
+          "step": "Is selective timing perturbation demonstrated?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Does prompt response survive?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Could late function protect?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Which functional criterion changes compound selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md"
+        }
+      ]
+    },
+    "OBJ_36": {
+      "order": 36,
+      "steps": [
+        {
+          "step": "Does endogenous glutamate recruit this response?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Which terminals are affected?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Does CB1 dependence generalize?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Does this change the comparison for WWOX?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
+        }
+      ]
+    },
+    "OBJ_37": {
+      "order": 37,
+      "steps": [
+        {
+          "step": "Which recorded PV outputs have excitatory inputs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "Which share the receiver?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "Can event order be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "What support remains with a negative input control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        }
+      ]
+    },
+    "OBJ_38": {
+      "order": 38,
+      "steps": [
+        {
+          "step": "Which pairs have simultaneous support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
+        },
+        {
+          "step": "Are both early polarities recovered?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
+        },
+        {
+          "step": "Does the local response recover after the train?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
+        },
+        {
+          "step": "What changes with voltage and selection?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md"
+        }
+      ]
+    },
+    "OBJ_39": {
+      "order": 39,
+      "steps": [
+        {
+          "step": "Are controls shared?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "Does interval choice matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "Does reference choice matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "How many labels retain support?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md"
+        }
+      ]
+    },
+    "OBJ_40": {
+      "order": 40,
+      "steps": [
+        {
+          "step": "Does full annotation reverse Doc2a/Doc2b?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "What happens if each coding model is omitted?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "What do counts and source identities permit?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "Does this change the proposed branch?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md"
+        }
+      ]
+    },
+    "OBJ_41": {
+      "order": 41,
+      "steps": [
+        {
+          "step": "Are any 101-base words specific?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "Which coding models have both ends?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "What does effective length weighting change?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "What remains of the proposed link?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md"
+        }
+      ]
+    },
+    "OBJ_42": {
+      "order": 42,
+      "steps": [
+        {
+          "step": "What discriminates a timing loss?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n42.md"
+        },
+        {
+          "step": "What happens after vesicle reuse?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n42.md"
+        },
+        {
+          "step": "Which compound would earn a comparison?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n42.md"
+        },
+        {
+          "step": "What can be independently verified and what remains open?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n42.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n42.md"
+        }
+      ]
+    }
+  },
+  "SINAPSI": {
+    "edition": "2026-12-30 11:04 CET",
+    "answer": "Already answered for this edition in LL4-KE-PV-20261230. Application of section 5 in cycle 1 point 4. Same opportunities needed for output and timing. Cost remains unmeasured."
+  },
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-30T23:02:49+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n1.md",
+    "decision": "Keep late action distinct from late release.",
+    "gap": "No directly timed Wwox pair assay.",
+    "next": "Check trace coverage, baselines, post-train window and added information.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No directly timed Wwox pair assay.",
+        "default_taken": "Keep late action distinct from late release.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n1.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Check trace coverage, baselines, post-train window and added information."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_2_RESULT": {
+    "utc": "2026-12-30T23:07:10+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n2.md",
+    "decision": "Retain the original and the local reference.",
+    "gap": "One selected pilot, no transmitter measurement.",
+    "next": "Timed release, adaptive function, uptake discriminator and expected molecular footprint.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "One selected pilot, no transmitter measurement.",
+        "default_taken": "Retain the original and the local reference.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n2.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Timed release, adaptive function, uptake discriminator and expected molecular footprint."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-30T23:09:13+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n3.md",
+    "decision": "A mixed disturbance can be hidden by averaging.",
+    "gap": "No proof of shared lesion or conservation.",
+    "next": "Test identity, Syn2, maturity and averaging.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_4_RESULT": {
+    "utc": "2026-12-30T23:12:40+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n4.md",
+    "decision": "Type-specific physiology remains unidentified. Test the complexin lead.",
+    "gap": "One pool per group, anchors collapse.",
+    "next": "Test selection, independent libraries, denominators and mechanism.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "One pool per group, anchors collapse.",
+        "default_taken": "Type-specific physiology remains unidentified. Test the complexin lead.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n4.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Test selection, independent libraries, denominators and mechanism."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_5_RESULT": {
+    "utc": "2026-12-30T23:16:35+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n5.md",
+    "decision": "Keep complexin-dependent timing separate from evidence of protein loss.",
+    "gap": "Syn2 mismatch exceeds common normalization.",
+    "next": "Test transcript identity, scaling, discriminating sequence and development.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_6_RESULT": {
+    "utc": "2026-12-30T23:19:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n6.md",
+    "decision": "Annotation explains the Syn2 discrepancy relative to Cplx2.",
+    "gap": "No mutant endpoint or protein measurement.",
+    "next": "Check compatible read ends, alternatives, age and ambiguous assignment.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_7_RESULT": {
+    "utc": "2026-12-30T23:21:00+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n7.md",
+    "decision": "Do not infer a retained intron from the assigned terminal fragment.",
+    "gap": "The observed proximal endpoint could be technical.",
+    "next": "Local sequence, coding ends, orthogonal support and consequence.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-30T23:24:15+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n8.md",
+    "decision": "The molecular shortcut fails. Return to the time window.",
+    "gap": "A brain-wide polyA cluster cannot exclude a developmental end.",
+    "next": "Audit 32 draws, early response, residual and probe baseline.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_9_RESULT": {
+    "utc": "2026-12-30T23:58:26+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n9.md",
+    "decision": "The late amplitude is more sensitive to stability filters than the first response.",
+    "gap": "Not a measurement of transmitter, no matched 4 s comparison.",
+    "next": "Check distinct experiments, voltage history, passive decay and functional meaning.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Not a measurement of transmitter, no matched 4 s comparison.",
+        "default_taken": "The late amplitude is more sensitive to stability filters than the first response.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n9.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Check distinct experiments, voltage history, passive decay and functional meaning."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_10_RESULT": {
+    "utc": "2026-12-31T00:38:00+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n10.md",
+    "decision": "The early effect repeats. Neither the late magnitude nor the stability response repeats.",
+    "gap": "A passive or history contribution is still live.",
+    "next": "Additional experiments, disconnected input comparison, same support and response precision.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_11_RESULT": {
+    "utc": "2026-12-31T01:13:17+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n11.md",
+    "decision": "Recent activity can generate a large nominal control difference, but support is limited.",
+    "gap": "Seven held experiments below eight, somatic clocks only.",
+    "next": "Check clamp mode, held potential, negative control, recovery calibration.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_12_RESULT": {
+    "utc": "2026-12-31T02:37:00+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md",
+    "decision": "Holding difference early 18/20 then 25/29. Late screen missed.",
+    "gap": "Presynaptic command changes too.",
+    "next": "Known signal calibration, delay, integral and identifiability.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-31T02:37:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md",
+    "decision": "Known equal-area delay called low amount in 9/18.",
+    "gap": "Shape, background and receiver gain confounded.",
+    "next": "Second read end, extremes, sequence flags and downstream branches.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Shape, background and receiver gain confounded.",
+        "default_taken": "Known equal-area delay called low amount in 9/18.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n13.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Second read end, extremes, sequence flags and downstream branches."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_14_RESULT": {
+    "utc": "2026-12-31T02:38:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n14.md",
+    "decision": "Paired-end check fails joint Gabrg2 and Snap25 stability.",
+    "gap": "Separate allele, same RNA libraries.",
+    "next": "Isoform biology, calcium, maturation, timing.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Separate allele, same RNA libraries.",
+        "default_taken": "Paired-end check fails joint Gabrg2 and Snap25 stability.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n14.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Isoform biology, calcium, maturation, timing."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_15_RESULT": {
+    "utc": "2026-12-31T02:39:56+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n15.md",
+    "decision": "Opposing excitatory facilitation evidence. Keep only a state clue.",
+    "gap": "No neuron-specific loss attribution.",
+    "next": "Arrival, demyelination, success and relays.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_16_RESULT": {
+    "utc": "2026-12-31T03:20:28+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n16.md",
+    "decision": "Somatic spikes alone do not control for lost transmission.",
+    "gap": "Propagation, number and amount remain distinct.",
+    "next": "One driver, two recipient classes, repeated windows, differential recovery.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_17_RESULT": {
+    "utc": "2026-12-31T04:20:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n17.md",
+    "decision": "Matched recipients can disagree after the same train.",
+    "gap": "Recipient response vs terminal allocation.",
+    "next": "Decay, repeatability, baseline and same-target background.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_18_RESULT": {
+    "utc": "2026-12-31T04:22:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n18.md",
+    "decision": "Earlier baseline contrast challenges target specificity.",
+    "gap": "Only nine paired fits and three of eight repeat signs.",
+    "next": "Independent experiments for PV receivers, early, late and conditioning.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_19_RESULT": {
+    "utc": "2026-12-31T05:02:29+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n19.md",
+    "decision": "PV target control reduces late signal after baseline filtering.",
+    "gap": "Fewer qualifying sweeps and unknown terminal arrival.",
+    "next": "Regional signs, technical run shifts, release marks and follow-up.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_20_RESULT": {
+    "utc": "2026-12-31T05:03:46+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n20.md",
+    "decision": "Cortical Gabrg2 transfer fails. Opposed Doc2 paralogs emerge.",
+    "gap": "Tissue, sample labels and junction selection.",
+    "next": "Direct deletion, cell assignment, transfer, necessity.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Tissue, sample labels and junction selection.",
+        "default_taken": "Cortical Gabrg2 transfer fails. Opposed Doc2 paralogs emerge.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n20.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Direct deletion, cell assignment, transfer, necessity."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_21_RESULT": {
+    "utc": "2026-12-31T05:04:54+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n21.md",
+    "decision": "Lower relative Doc2b spans contrasts. Inhibitory data too sparse.",
+    "gap": "Small pools, conditioning and relative RNA.",
+    "next": "Excitatory enrichment, mixture, dilution, specificity.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_22_RESULT": {
+    "utc": "2026-12-31T05:05:51+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n22.md",
+    "decision": "Doc2 balance attenuates and can reverse under marker gates.",
+    "gap": "One pool per group, direction common among other genes.",
+    "next": "Synapse class, asynchronous route, recovery and conflicting evidence.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_23_RESULT": {
+    "utc": "2026-12-31T05:07:54+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n23.md",
+    "decision": "Same tonic charge loss accompanies opposite normalized sustained peaks.",
+    "gap": "Glutamatergic comparison, panel denominators differ.",
+    "next": "Kv3 recruitment, individual release, counterexample and added benefit.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_24_RESULT": {
+    "utc": "2026-12-31T05:09:05+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n24.md",
+    "decision": "Require net timed gain after recruitment.",
+    "gap": "Related compound may reduce terminal or upstream drive.",
+    "next": "Retrograde control, class, assay specificity and veto.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_25_RESULT": {
+    "utc": "2026-12-31T05:09:48+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n25.md",
+    "decision": "Recipient feedback remains plausible. No CB1 blockade promotion.",
+    "gap": "Cell class and GABA receptor effects.",
+    "next": "Clearance, tonic contrast, chloride and potassium veto.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_26_RESULT": {
+    "utc": "2026-12-31T05:10:26+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n26.md",
+    "decision": "Tonic rescue may compromise a later opportunity.",
+    "gap": "No verified KCC2 incremental benefit in WWOX.",
+    "next": "Direct models, compound identity, inhibitory arm and denominator.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_27_RESULT": {
+    "utc": "2026-12-31T05:11:06+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n27.md",
+    "decision": "Direct evidence supports recruitment as a first check. Conditional output unknown.",
+    "gap": "No verified complete arrival to function record.",
+    "next": "Technical validation, component shares, timing signature and flag removal.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_28_RESULT": {
+    "utc": "2026-12-31T07:14:52+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n28.md",
+    "decision": "Nptn entry persists, the cortical Gabrg2 and pump forecasts fail.",
+    "gap": "Paired reads and a mixed allele label.",
+    "next": "Shared input coverage, signed change, baseline and same-type controls.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Paired reads and a mixed allele label.",
+        "default_taken": "Nptn entry persists, the cortical Gabrg2 and pump forecasts fail.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n28.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Shared input coverage, signed change, baseline and same-type controls."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_29_RESULT": {
+    "utc": "2026-12-31T07:15:34+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n29.md",
+    "decision": "The control does not generally attenuate the gap.",
+    "gap": "Full history matching leaves four experiments.",
+    "next": "Known onset, unknown latency, slow decay and dispersed arrival.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Full history matching leaves four experiments.",
+        "default_taken": "The control does not generally attenuate the gap.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n29.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Known onset, unknown latency, slow decay and dispersed arrival."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_30_RESULT": {
+    "utc": "2026-12-31T07:16:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n30.md",
+    "decision": "A sharp onset benefits from knowing the time. Uncalibrated search fails.",
+    "gap": "Dispersed input can remain hidden.",
+    "next": "Within-contact response, voltage reference, temporal specificity, control drives.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Dispersed input can remain hidden.",
+        "default_taken": "A sharp onset benefits from knowing the time. Uncalibrated search fails.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n30.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Within-contact response, voltage reference, temporal specificity, control drives."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_31_RESULT": {
+    "utc": "2026-12-31T07:17:29+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md",
+    "decision": "Local and absolute changes after a train have opposite signs.",
+    "gap": "Differences already precede the probe.",
+    "next": "Empty time point, pulse response, high-minus-low effect and support.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Differences already precede the probe.",
+        "default_taken": "Local and absolute changes after a train have opposite signs.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n31.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Empty time point, pulse response, high-minus-low effect and support."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_32_RESULT": {
+    "utc": "2026-12-31T07:19:02+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md",
+    "decision": "A local decrement can occur with no next command.",
+    "gap": "Control choice and changing samples remain confounded.",
+    "next": "Intersect gaps, separate sample effects, compare both empty intervals and hold sources constant.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Control choice and changing samples remain confounded.",
+        "default_taken": "A local decrement can occur with no next command.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n32.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Intersect gaps, separate sample effects, compare both empty intervals and hold sources constant."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_33_RESULT": {
+    "utc": "2026-12-31T07:19:57+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n33.md",
+    "decision": "Sample selection alone fails to explain opposite contrasts.",
+    "gap": "Quiet subset below ten. No release mechanism identified.",
+    "next": "Calibrate cutoff, reverse sets, score timing and dispersed signal.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Quiet subset below ten. No release mechanism identified.",
+        "default_taken": "Sample selection alone fails to explain opposite contrasts.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n33.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Calibrate cutoff, reverse sets, score timing and dispersed signal."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_34_RESULT": {
+    "utc": "2026-12-31T07:20:38+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n34.md",
+    "decision": "A stricter detection threshold misses dispersed input.",
+    "gap": "No validated late-event diagnostic.",
+    "next": "Pharmacological separation, early preservation, contrary function, transfer.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No validated late-event diagnostic.",
+        "default_taken": "A stricter detection threshold misses dispersed input.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n34.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Pharmacological separation, early preservation, contrary function, transfer."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_35_RESULT": {
+    "utc": "2026-12-31T07:22:21+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n35.md",
+    "decision": "A change in timing ratio need not imply absolute excess late GABA.",
+    "gap": "No next-response outcome in the contrasts.",
+    "next": "Endogenous drive, target identity, CB1 dependence and transfer.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_36_RESULT": {
+    "utc": "2026-12-31T07:23:13+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md",
+    "decision": "Recent excitatory activity may change inhibition even when recruitment succeeds.",
+    "gap": "No resolved terminal-specific mechanism or WWOX confirmation.",
+    "next": "Input and output identity, shared targets, order and control overlap.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [],
+    "STOP_LOG": []
+  },
+  "WAVE_37_RESULT": {
+    "utc": "2026-12-31T07:25:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md",
+    "decision": "A nominal control can drive the recorded interneuron.",
+    "gap": "No usable proximal conditioning contrast.",
+    "next": "Retrieve reciprocal inputs, compare initial signs, probe and selection.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No usable proximal conditioning contrast.",
+        "default_taken": "A nominal control can drive the recorded interneuron.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n37.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Retrieve reciprocal inputs, compare initial signs, probe and selection."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_38_RESULT": {
+    "utc": "2026-12-31T07:47:24+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n38.md",
+    "decision": "The input and output can both show reduced increments at 250 ms.",
+    "gap": "Different baselines and some unacquired records.",
+    "next": "Driver overlap, interval balance, voltage reference and supported claims.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Different baselines and some unacquired records.",
+        "default_taken": "The input and output can both show reduced increments at 250 ms.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n38.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Driver overlap, interval balance, voltage reference and supported claims."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_39_RESULT": {
+    "utc": "2026-12-31T07:48:14+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n39.md",
+    "decision": "Matched controls preserve the sensitivity of the input result.",
+    "gap": "The apparent asymmetry depends on interval and reference.",
+    "next": "Doc2 family membership, omission, denominator and transfer.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The apparent asymmetry depends on interval and reference.",
+        "default_taken": "Matched controls preserve the sensitivity of the input result.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n39.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Doc2 family membership, omission, denominator and transfer."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_40_RESULT": {
+    "utc": "2026-12-31T07:49:22+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n40.md",
+    "decision": "A short model reverses one Doc2 comparison.",
+    "gap": "Sequence attribution remains unresolved.",
+    "next": "Exact words, annotation completeness, length weighting and interpretation.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Sequence attribution remains unresolved.",
+        "default_taken": "A short model reverses one Doc2 comparison.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n40.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Exact words, annotation completeness, length weighting and interpretation."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_41_RESULT": {
+    "utc": "2026-12-31T07:50:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n41.md",
+    "decision": "The neuronal ratio survives despite no complete-model increase of Doc2a.",
+    "gap": "The bulk ratio does not assign a mechanism.",
+    "next": "Decision branches, energetic cost, compound vetoes and verified replay.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "The bulk ratio does not assign a mechanism.",
+        "default_taken": "The neuronal ratio survives despite no complete-model increase of Doc2a.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n41.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Decision branches, energetic cost, compound vetoes and verified replay."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "WAVE_42_RESULT": {
+    "utc": "2026-12-31T07:55:45+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n42.md",
+    "decision": "Check arrivals and timing at matched work before selecting a partner.",
+    "gap": "No integrated functional Wwox assay or verified persistence after reuse.",
+    "next": "Four unanswered questions in n42, no scheduled work.",
+    "release": "Local only",
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "No integrated functional Wwox assay or verified persistence after reuse.",
+        "default_taken": "Check arrivals and timing at matched work before selecting a partner.",
+        "why_safe": "Reversible public-data comparison only. Preserved uncertainty and source overlap in disease-models/wwox/research/inhibitory_window_20261231/n42.md",
+        "what_would_have_differed": "Additional resolution would affect the next comparison. Four unanswered questions in n42, no scheduled work."
+      }
+    ],
+    "STOP_LOG": []
+  },
+  "CLOSE": {
+    "at": "2026-12-31T07:55:45+00:00",
+    "scope": "Nine hours. 42 cycles. Local analysis only. 32 graph findings, 64 inquiry links and 123 derived tables verified. No standing activity.",
+    "handoff": "disease-models/wwox/research/inhibitory_window_20261231/README.md"
+  },
+  "DAILY_REVIEW": "SINAPSI 31 Dec 2026 \u00a7\u00a73.1\u20133.3, 4 read at N39 after Dec 30 opening. Checked model omission instead of treating a ratio as a protein gain. N40\u201341. Keep a window independent of the reporter, ask about first documented reuse, avoid re-running the reserve simulation. N42."
+}

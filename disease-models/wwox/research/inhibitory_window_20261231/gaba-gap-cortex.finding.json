@@ -1,0 +1,29 @@
+{
+  "id": "gaba-gap-cortex",
+  "source": "n20.md",
+  "classification": "INFERENCE",
+  "topics": [
+    "WWOX",
+    "GABRG2",
+    "SNAP25",
+    "NPTN"
+  ],
+  "related": [
+    "finding:gaba-gap-mate",
+    "finding:gaba-gap-doc"
+  ],
+  "context": "P47T cortex. Same project as hippocampal marker comparisons.",
+  "endpoint": "Regional transfer of Gabrg2 and Snap25",
+  "finding": "Contrary to the forecast, the Gabrg2 entry share changes by \u22124.22 then \u22122.49 points. A smaller downstream Snap25 share accompanies more of the competing branch.",
+  "limits": "Relative read counts. No transmitter or terminal assignment. Same sample labels across runs.",
+  "attribution": "LEGEND Kepler",
+  "evidence_sets": [
+    "geo-gse215425"
+  ],
+  "source_blob": "507249debcdd2bbe041af790e4531a299d7b309c",
+  "line": 5,
+  "portfolio": "RP-082",
+  "reading_depth": "dataset_only",
+  "version": "2026-12-31",
+  "show_limits": true
+}
