@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Known signal calibration, delay, integral and identifiability.",
+  "CURRENT_STATE": "Second read end, extremes, sequence flags and downstream branches.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -415,6 +415,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n12.md"
         }
       ]
+    },
+    "OBJ_13": {
+      "order": 13,
+      "steps": [
+        {
+          "step": "Can richer windows identify a known transfer?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "What changes with delay or reference?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "Can an integrated measure recover the missing amount?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "What remains observationally equivalent?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -515,6 +545,14 @@
     "decision": "Holding difference early 18/20 then 25/29. Late screen missed.",
     "gap": "Presynaptic command changes too.",
     "next": "Known signal calibration, delay, integral and identifiability.",
+    "release": "Local only"
+  },
+  "WAVE_13_RESULT": {
+    "utc": "2026-12-31T02:37:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n13.md",
+    "decision": "Known equal-area delay called low amount in 9/18.",
+    "gap": "Shape, background and receiver gain confounded.",
+    "next": "Second read end, extremes, sequence flags and downstream branches.",
     "release": "Local only"
   }
 }
