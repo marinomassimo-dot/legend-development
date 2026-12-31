@@ -2388,3 +2388,15 @@ PV cells receive inhibition too. Assess output onto principal and inhibitory tar
 [Cycle 391 · Kv2 contacts and vesicles available for use](../protection_activation_recovery/contact391.md) · [Paired review](2026-12-31.30.json)
 
 Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection.
+
+### Cycle 392 · 2026-12-31 14:33:07 UTC
+
+[Cycle 392 · A longer GABA signal can accompany a smaller response](../protection_activation_recovery/uptake392.md) · [Paired review](2026-12-31.31.json)
+
+Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes.
+
+### Cycle 393 · 2026-12-31 14:39:19 UTC
+
+[Cycle 393 · A shared cell is not a shared deficit](../protection_activation_recovery/source393.md) · [Paired review](2026-12-31.32.json)
+
+Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question.

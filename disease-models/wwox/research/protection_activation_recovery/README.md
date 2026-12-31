@@ -659,3 +659,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 390 · A direct return onto another inhibitory cell](recipient390.md) · PV cells receive inhibition too. Assess output onto principal and inhibitory targets separately before assigning functional benefit.
 
 [Cycle 391 · Kv2 contacts and vesicles available for use](contact391.md) · Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection.
+
+[Cycle 392 · A longer GABA signal can accompany a smaller response](uptake392.md) · Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes.
+
+[Cycle 393 · A shared cell is not a shared deficit](source393.md) · Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question.

@@ -8724,3 +8724,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** The reporter measures predominantly glutamatergic output. No WWOX terminal result or probe combination established.
 - [Cycle 391 · Kv2 contacts and vesicles available for use](protection_activation_recovery/contact391.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-486 — Could uptake change residual transmitter and subsequent output in opposite directions?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 392 · RP-082.
+- **Causal statement:** Uptake may shorten extracellular exposure while contributing to vesicle refill and modulating feedback on release.
+- **Falsifying experiment / counter:** Matched removal, cytosolic supply and evoked conductance despite altered residual transmitter favor an alternative.
+- **Transfer limit to WWOX:** Hypoxic terminals, immature synapses, mouse tissue and healthy circuit contrasts do not establish functional rescue in WOREE.
+- [Cycle 392 · A longer GABA signal can accompany a smaller response](protection_activation_recovery/uptake392.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-487 — Does the first recovered inhibitory response favor the wrong recipient?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 393 · RP-082.
+- **Causal statement:** Additional recruitment might support a large recurrent restart without sustained useful inhibition at principal cells.
+- **Falsifying experiment / counter:** Matched PV and principal recipient response recovery throughout the second train under controlled presynaptic work would weaken this asymmetry.
+- **Transfer limit to WWOX:** Few slices and selected connections. Mosaic and healthy mouse measurements lack a combined drug contrast.
+- [Cycle 393 · A shared cell is not a shared deficit](protection_activation_recovery/source393.md) · RP-082
+- **Not medical advice.**

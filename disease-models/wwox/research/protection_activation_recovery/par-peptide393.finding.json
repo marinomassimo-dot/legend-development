@@ -1,0 +1,29 @@
+{
+  "id": "par-peptide393",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source393.md",
+  "line": 13,
+  "topics": [
+    "VGF",
+    "SCG2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:par-vgf390",
+    "finding:par-drive381"
+  ],
+  "context": "WWOX · cycle 393 · public research",
+  "endpoint": "Held-out firing",
+  "finding": "Peptide transcripts add no positive point gain in any of six predictions after three markers.",
+  "limits": "Uncertainty includes benefit. Healthy somatic response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.32",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "276f25d71b41b17d75d1da2b93240425e5d3f8ff",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

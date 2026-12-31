@@ -407,18 +407,84 @@
       "steps": [
         {
           "step": "Does the larger return to recurrent targets survive matching for elapsed time, early work and initial amplitude, and are all followers supported?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/uptake392.md"
         },
         {
           "step": "Can NAC and pyruvate spare metabolic resources simply by changing work or peroxide in the medium, independently of terminal performance?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/uptake392.md"
         },
         {
           "step": "Is the apparent Kv2 signature specific after accounting for cell maturity and regional mixtures, and do activity markers improve sustained firing prediction?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/uptake392.md"
         },
         {
           "step": "Which comparison separates restoring recruitment from restoring the promptly reusable fraction of inhibitory output?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/uptake392.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.31.json"
+        }
+      ],
+      "finished": "2026-12-31T14:33:07Z"
+    },
+    "OBJ_393": {
+      "order": 393,
+      "started": "2026-12-31T14:33:10Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/uptake392.md",
+      "steps": [
+        {
+          "step": "Does a common cell population support the apparent Kv2, uptake and synthesis changes, or do they separate across PV, other inhibitory and glial cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source393.md"
+        },
+        {
+          "step": "Do activity markers or uptake transcripts help predict late responses at a fixed initial response in held-out mice?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source393.md"
+        },
+        {
+          "step": "Can the timing of the change in PV output be separated from a difference in the scale of the recipient response, with explicit negative controls?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source393.md"
+        },
+        {
+          "step": "Which observations would prioritize metabolic support over a vesicle or uptake explanation for the first failed response after a pause?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/source393.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.32.json"
+        }
+      ],
+      "finished": "2026-12-31T14:39:19Z"
+    },
+    "OBJ_394": {
+      "order": 394,
+      "started": "2026-12-31T14:39:21Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/source393.md",
+      "steps": [
+        {
+          "step": "Does a common source recover differently at higher stimulus frequency when the number of delivered spikes and pause are fixed?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which recipients keep a prompt response to the next command as well as output later in the second train?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can more timely output reflect reduced early expenditure rather than a larger reserve or faster refill?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which of the leading and suspended combinations should remain under consideration after removing any inference based solely on RNA?",
           "status": "TODO"
         },
         {
@@ -521,7 +587,7 @@
     }
   ],
   "RELEASE_STATUS": "Local only",
-  "NEXT_ACTION": "Does the larger return to recurrent targets survive matching for elapsed time, early work and initial amplitude, and are all followers supported? ",
+  "NEXT_ACTION": "Does a common source recover differently at higher stimulus frequency when the number of delivered spikes and pause are fixed? ",
   "SINAPSI": {
     "id": "SINAPSI-20261231-R1-SL",
     "round": 381,
@@ -529,8 +595,8 @@
     "verification": "disease-models/wwox/research/protection_activation_recovery/difference381.tsv and response381.md, Failure of subtraction. Paired electrical proxy only."
   },
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T14:27:16Z",
-  "LAST_VERIFIED_BASE": "2651d6762acfe079bc03708720d25e8fa5d08ef3",
+  "UPDATED_UTC": "2026-12-31T14:39:21Z",
+  "LAST_VERIFIED_BASE": "9808ca862b495ec41c2610a2d3550977148c3f4a",
   "WAVE_381_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/response381.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/response381.md#next-four",
@@ -553,7 +619,7 @@
       "par-overlap381"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/contact391.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/source393.md#next-four",
   "WAVE_382_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/meaning382.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/meaning382.md#next-four",
@@ -781,6 +847,44 @@
       "par-cell391",
       "par-branch391",
       "par-cost391"
+    ]
+  },
+  "WAVE_392_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/uptake392.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/uptake392.md#next-four",
+    "review": "2026-12-31.31",
+    "decision": "Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes. No patient or joint target exposure data. Hold transferability constant.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T14:33:07Z",
+    "reviewed_pairs": [
+      "pyruvate-nac",
+      "creatine-pyruvate-nac"
+    ],
+    "graph": [
+      "par-overlap392",
+      "par-kcnb392",
+      "par-transport392",
+      "par-remove392",
+      "par-oxidant392"
+    ]
+  },
+  "WAVE_393_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/source393.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/source393.md#next-four",
+    "review": "2026-12-31.32",
+    "decision": "Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question. The same guide nucleus provides no evidence for concurrent protein engagement or candidate access.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T14:39:19Z",
+    "reviewed_pairs": [
+      "aut00206-ov350",
+      "gln-pyruvate"
+    ],
+    "graph": [
+      "par-together393",
+      "par-litters393",
+      "par-timing393",
+      "par-peptide393",
+      "par-uptake393"
     ]
   }
 }

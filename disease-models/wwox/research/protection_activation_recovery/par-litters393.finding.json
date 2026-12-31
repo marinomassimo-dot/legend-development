@@ -1,0 +1,27 @@
+{
+  "id": "par-litters393",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "source393.md",
+  "line": 9,
+  "topics": [
+    "PVALB",
+    "KCNB2"
+  ],
+  "related": [
+    "finding:par-together393",
+    "finding:par-kcnb392"
+  ],
+  "context": "WWOX · cycle 393 · public research",
+  "endpoint": "Robustness",
+  "finding": "The positive channel contrast is lost after omitting a litter.",
+  "limits": "Only 31 guide-arm UMIs and eight litters.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.32",
+  "evidence_sets": [
+    "whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "276f25d71b41b17d75d1da2b93240425e5d3f8ff",
+  "portfolio": "RP-082"
+}

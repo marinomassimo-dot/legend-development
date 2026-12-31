@@ -45,3 +45,11 @@ PV cells receive inhibition too. Assess output onto principal and inhibitory tar
 ### [Cycle 391 · Kv2 contacts and vesicles available for use](../protection_activation_recovery/contact391.md)
 
 Kv2 organization may change vesicle availability independently of potassium current. Assess both branches before attributing benefit to protection. The reporter measures predominantly glutamatergic output. No WWOX terminal result or probe combination established.
+
+### [Cycle 392 · A longer GABA signal can accompany a smaller response](../protection_activation_recovery/uptake392.md)
+
+Separate release, removal and the useful timing of inhibition. A smaller extracellular signal is compatible with several opposite changes. Hypoxic terminals, immature synapses, mouse tissue and healthy circuit contrasts do not establish functional rescue in WOREE.
+
+### [Cycle 393 · A shared cell is not a shared deficit](../protection_activation_recovery/source393.md)
+
+Co-detection in a cell with near-universal transporter RNA cannot establish a shared deficit. Retain recipient-specific timing as a question. Few slices and selected connections. Mosaic and healthy mouse measurements lack a combined drug contrast.

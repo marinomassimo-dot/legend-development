@@ -6101,7 +6101,7 @@
     "source_artefacts.tsv": "efd24d2cf8eb3fdb",
     "target_roles.tsv": "eba59af50b33cfe8"
    },
-   "receipt_ledger_lines": 4734
+   "receipt_ledger_lines": 4737
   },
   "inventory": {
    "all_families_by_access_category": {
@@ -8746,7 +8746,7 @@
    "inputs": {
     "T1_cards": "cd901c6283c445c0",
     "T2_pertinence": "59d15d3c06233d6c",
-    "T3_receipts": "a679556aa4082770",
+    "T3_receipts": "5e065a8afb1c56f7",
     "T4_needs": "87e24b6b4eb37de3",
     "T5_pharmacology": "c8ec35a5f404ccca",
     "T6_identity": "186bd57e16d4aa8b"
@@ -8868,7 +8868,7 @@
     "42422765",
     "42587157"
    ],
-   "receipts_on_cited_pmids": 78,
+   "receipts_on_cited_pmids": 79,
    "research_objective": "broad_durable_recovery",
    "tracks": [
     "A"
@@ -12921,7 +12921,7 @@
    "inputs": {
     "T1_cards": "fd17de6d9e84164c",
     "T2_pertinence": "40d3f822d9a26184",
-    "T3_receipts": "ae9a96e31e6ef57b",
+    "T3_receipts": "c2fd5b6ecab16cc8",
     "T4_needs": "614b4e0a41c6a227",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "30921a9013e88d22"
@@ -13186,7 +13186,7 @@
     "42735667",
     "9168839"
    ],
-   "receipts_on_cited_pmids": 249,
+   "receipts_on_cited_pmids": 250,
    "research_objective": "",
    "tracks": [
     "A"
@@ -13942,7 +13942,7 @@
    "inputs": {
     "T1_cards": "63cb4c5895b939af",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "09f16246ddf609f9",
+    "T3_receipts": "5340b931b3ccbe41",
     "T4_needs": "c3cb663b4a8f81ca",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "1b6967b150a8ef31"
@@ -14008,7 +14008,7 @@
     "42397075",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 123,
+   "receipts_on_cited_pmids": 124,
    "research_objective": "",
    "tracks": [
     "A"
@@ -15220,7 +15220,7 @@
    "inputs": {
     "T1_cards": "0b8e2844e2406cfd",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "f6eaf1cffaf4fdb4",
+    "T3_receipts": "02ff0d5736b6fdfb",
     "T4_needs": "34001ad580d89a15",
     "T5_pharmacology": "8c626cf958b60b56",
     "T6_identity": "b9cf666861d789c0"
@@ -15296,7 +15296,7 @@
     "42111266",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 119,
+   "receipts_on_cited_pmids": 120,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -17148,7 +17148,7 @@
    "inputs": {
     "T1_cards": "0ce7f89797c07ef2",
     "T2_pertinence": "403956ddfaf8ef49",
-    "T3_receipts": "21f7c882f9712279",
+    "T3_receipts": "e5f14fb689706ace",
     "T4_needs": "492f1e05d520cfd1",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "7de12fe35682551b"
@@ -17351,7 +17351,7 @@
     "40092791",
     "42397075"
    ],
-   "receipts_on_cited_pmids": 54,
+   "receipts_on_cited_pmids": 55,
    "research_objective": "",
    "tracks": [
     "A"
