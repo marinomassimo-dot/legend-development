@@ -36,7 +36,7 @@
     "Track sources and cohorts once. Pair public mechanism and delivery reviews at the same instant."
   ],
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_357": {
       "order": 357,
       "started": "2026-12-30T22:58:27Z",
@@ -882,11 +882,11 @@
       "last_update": "2026-12-31T06:19:32Z"
     }
   ],
-  "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Can available recordings distinguish a delayed inhibitory response from reduced release after controlling for event detectability? ",
+  "RELEASE_STATUS": "Local research changes only. Check local landing separately. No remote publication.",
+  "NEXT_ACTION": "Timed window closed. Four questions held in synthesis380.md. No restart.",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
-  "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T07:56:00Z",
+  "CURRENT_STATE": "COMPLETE",
+  "UPDATED_UTC": "2026-12-31T07:57:59Z",
   "LAST_VERIFIED_BASE": "89dbdf1d3b38630f04a88facf2b3d59533cb2eb5",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
@@ -1346,5 +1346,21 @@
     "reverse": "Retain a partner if matched arrivals, timely inhibition and the next useful response improve beyond either single agent.",
     "avoided": "Reused VT16 lead, checked PMID 22864357 abstract. Shared PMID 28819639 counted once.",
     "applied": "disease-models/wwox/research/protection_activation_recovery/synthesis380.md#counterexample"
+  },
+  "FINISHED_UTC": "2026-12-31T07:57:59Z",
+  "SELF_EVALUATION": {
+    "method": "Free assessment and Explore First 3.5 Experimental with Galeno 2.0 delivery filter and five isolated strategic handoffs. A held-out marker changed the specificity assessment.",
+    "correction": "A double log on an already transformed feature was corrected before release. The background count is 499 rather than 498. A single short transcript reversed a subunit contrast.",
+    "limitation": "The 98 findings share study families. Summary replay is not a second run of all raw fits. No direct WWOX combination exposure or paired functional benefit.",
+    "next": "Require timely inhibition at matched arrival, controlled detectability and preservation of the next weak response. Separate vascular from neuronal action."
+  },
+  "CLOSURE": {
+    "cycles": 24,
+    "findings": 98,
+    "related_links": 188,
+    "consultations": 5,
+    "editions": 24,
+    "replayed_tables": 108,
+    "active_research": false
   }
 }
