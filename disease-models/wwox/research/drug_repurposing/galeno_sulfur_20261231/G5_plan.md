@@ -1,0 +1,7 @@
+# G5 · Can direct chemical competition change the paired comparison?
+
+Initial judgment. A creatine kinase hit would matter only if native sulforaphane (SFN) altered a relevant isoform's function at the site and time of interest. Protection from oxidation and direct modification could have opposite effects. Work backwards from recovered function to the simpler explanation of altered glial supply or lower excitatory drive. Keep GSH changes and unbound parent separate.
+
+After checking the [Clulow et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6034444/) design, before looking up rows, check supplementary tables S3 and S4 for CKB, CKM, CKMT1A, CKMT1B, CKMT2, SLC6A8, GATM and GAMT. Check GCLC, GCLM, GSS, GSR, GPX1, GPX4, SLC7A11 and SLC1A1 as sulfur comparators. Use KEAP1 as the canonical pathway check, include GAPDH as a thiol-rich reference without assuming detection. Search for unanticipated relevant isoforms and names separately. Where possible distinguish detectable baseline peptides (S1–2) from selected targets (S3–4), two cell lines from biological replication in a target tissue and probe displacement from activity. Do not compare a listed target to an unmeasured one as if the latter were a verified negative.
+
+A positive row warrants checking a competing functional explanation. A negative screen bounded by coverage cannot establish biochemical compatibility. Also revisit the early response to SFN and evidence for a direct shift in firing in the same experiment as altered GSH. No new rankings from off-tissue hits.
