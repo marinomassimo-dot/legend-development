@@ -37,10 +37,10 @@
     "public evidence and local review surfaces"
   ],
   "DELIVERABLE": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/README.md",
-  "CURRENT_STATE": "IN_PROGRESS",
+  "CURRENT_STATE": "COMPLETE",
   "INTERNAL_EDGES": "Repeated reviews and related readouts in one cohort count once. No full-text lot. Check original, correction and replacement together.",
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "OPEN",
+    "MANDATE_STATE": "COMPLETE",
     "OBJ_G1": {
       "order": 1,
       "steps": [
@@ -256,23 +256,28 @@
       "steps": [
         {
           "step": "Does the human SFN brain estimate depend on total creatine as a reference?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G8.md \u00a71"
         },
         {
           "step": "Can the human creatine and developmental NAC readouts resolve the same species and compartment?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G8.md \u00a72"
         },
         {
           "step": "How could a change in a reference metabolite reverse an apparent pharmacodynamic gain?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G8.md \u00a73"
         },
         {
           "step": "Which operational decision survives the measurement and safety challenges, and which remaining evidence is decisive?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G8.md \u00a74"
         },
         {
           "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G8.md decision and next four"
         }
       ]
     }
@@ -309,8 +314,8 @@
     "31 Dec 2026 07:00 CET cutoff R1, inspected during G1/G2 transition. Sections 3.4 and 4 reinforce comparing weak drive at matched input alongside metabolic reserve and separating vascular from neuronal responses. A stable weak response under fixed input would reduce the demand objection. G2 goes past cycle 67 aggregate counts to paired recruitment and recovery. No duplicate simulation.",
     "31 Dec R1 \u00a75 added at 08:58 CET. Adopt matched no-command comparison in G4 onward. G2 sections 1\u20132 preserve loss and gain counts. A zero current point cannot substitute for a simultaneous no-command control. Require absolute correct responses and unwanted firing, report both if contrast improves by losing hits. No duplicate voltage analysis."
   ],
-  "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T08:25:15+00:00",
+  "RELEASE_STATUS": "Scientific handoff complete. Local integration checks pending at handoff. No public release. Lead staged for numbered append on main.",
+  "UPDATED_UTC": "2026-12-31T08:34:51+00:00",
   "WAVE_1_RESULT": {
     "utc": "2026-12-31T07:47:40+00:00",
     "outcomes": [
@@ -320,16 +325,26 @@
       "Two adult MRS protocols pending, no demonstration of brain parent or maintained function.",
       "No scientific or delivery promotion. Next ask about weak recruitment versus retained reserve."
     ],
-    "limits": "Heterogeneous populations and materials. No direct joint functional comparison."
+    "limits": "Heterogeneous populations and materials. No direct joint functional comparison.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Search coverage",
+        "default_taken": "Bound negative to screened hits",
+        "why_safe": "Explicit restricted inference in G1",
+        "what_would_have_differed": "Stronger conclusions would require resolving search coverage"
+      }
+    ],
+    "evidence_commit": "9733a4e21"
   },
   "LAST_VERIFIED_BASE": "30934c5a0",
   "NEXT_FOUR": [
-    "Does the human SFN brain estimate depend on total creatine as a reference?",
-    "Can the human creatine and developmental NAC readouts resolve the same species and compartment?",
-    "How could a change in a reference metabolite reverse an apparent pharmacodynamic gain?",
-    "Which operational decision survives the measurement and safety challenges, and which remaining evidence is decisive?"
+    "Can active SFN response and a larger usable PCr pool be demonstrated at the same time and site in the relevant developing system?",
+    "Is the next weak response preserved at equal initial work and two time-matched no-command baselines, with no excess afterdischarge?",
+    "Does incremental protection persist beyond the stronger single once vascular support, treatment timing and the cost of restoring the thiols are separated?",
+    "Is intact \u03b3-GC used by neurons or is the change explained by cleavage or glial transfer, and what supports the next peroxide challenge?"
   ],
-  "NEXT_ACTION": "Does the human SFN brain estimate depend on total creatine as a reference?",
+  "NEXT_ACTION": "Verify landing, close feedback once at expiry. No further cycle.",
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T07:55:59+00:00",
     "outcomes": [
@@ -339,7 +354,17 @@
       "Demand sensitivity only. Acute slice, no evidence of retained PCr in the same cell.",
       "Keep both rankings. Require fixed input and matched output alongside reserve. SINAPSI R1 31 Dec applied in G2 sections 1 and 4."
     ],
-    "limits": "G2 is descriptive. Independent method reader requested. No need for a separate blind verdict on a workbook replay."
+    "limits": "G2 is descriptive. Independent method reader requested. No need for a separate blind verdict on a workbook replay.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Conflicting cells",
+        "default_taken": "Retain 150 and 300 pA separately",
+        "why_safe": "Explicit restricted inference in G2",
+        "what_would_have_differed": "Stronger conclusions would require resolving conflicting cells"
+      }
+    ],
+    "evidence_commit": "91f757e38"
   },
   "WAVE_3_RESULT": {
     "utc": "2026-12-31T08:01:54+00:00",
@@ -350,7 +375,17 @@
       "Compare reduced peptide, CysGly, free cysteine and NAC at comparable exposure. Neuronal GCL dependence challenges simple bypass.",
       "Mechanistic probe, no standalone rank or promotion."
     ],
-    "limits": "Direct central uptake remains open. Selection and doses differ across the cell studies. No separate blind pass on mass balance."
+    "limits": "Direct central uptake remains open. Selection and doses differ across the cell studies. No separate blind pass on mass balance.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Unknown recycling",
+        "default_taken": "Consider complete recycling",
+        "why_safe": "Explicit restricted inference in G3",
+        "what_would_have_differed": "Stronger conclusions would require resolving unknown recycling"
+      }
+    ],
+    "evidence_commit": "5de10042d"
   },
   "WAVE_4_RESULT": {
     "utc": "2026-12-31T08:07:50+00:00",
@@ -361,7 +396,17 @@
       "Pediatric diet report gives 6 numerical changes, not the implied 7. A common earlier baseline would yield 4 above threshold. No joint inference.",
       "Keep both singles and the no-command comparison. SINAPSI R1 \u00a75 applied in G4 decision. No rank move."
     ],
-    "limits": "No individual inference from plot. Considered separate review but source conflicts documented and no efficacy promotion. Use a fresh opportunity reader if a consequential target signal emerges."
+    "limits": "No individual inference from plot. Considered separate review but source conflicts documented and no efficacy promotion. Use a fresh opportunity reader if a consequential target signal emerges.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Flow timing",
+        "default_taken": "Label time windows exploratory",
+        "why_safe": "Explicit restricted inference in G4",
+        "what_would_have_differed": "Stronger conclusions would require resolving flow timing"
+      }
+    ],
+    "evidence_commit": "48115f099"
   },
   "WAVE_5_RESULT": {
     "utc": "2026-12-31T08:17:26+00:00",
@@ -372,7 +417,17 @@
       "Six KEAP1 scores calibrated. GSR in MCF7, GCLC incomplete. Probe displacement does not indicate enzyme activity.",
       "Keep both singles and measure overlap of biological states. No score change."
     ],
-    "limits": "No extra blind verdict on the assay coverage count. VDAC1 remains unresolved. Separate pharmacological direction checked."
+    "limits": "No extra blind verdict on the assay coverage count. VDAC1 remains unresolved. Separate pharmacological direction checked.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Partial proteome",
+        "default_taken": "Keep eight exact symbols",
+        "why_safe": "Explicit restricted inference in G5",
+        "what_would_have_differed": "Stronger conclusions would require resolving partial proteome"
+      }
+    ],
+    "evidence_commit": "e3fa9f261"
   },
   "WAVE_6_RESULT": {
     "utc": "2026-12-31T08:20:53+00:00",
@@ -383,7 +438,17 @@
       "Paired .18 edition checked, both views unchanged. Use single creatine as the functional reference.",
       "Retain the pair as conditional. No efficacy or transfer claim."
     ],
-    "limits": "Blind pass considered. A second reader independently flagged the source p discrepancy but did not check this new composite. Exact enumeration verified algebra. No separate independent review of the bounds."
+    "limits": "Blind pass considered. A second reader independently flagged the source p discrepancy but did not check this new composite. Exact enumeration verified algebra. No separate independent review of the bounds.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Missing joint data",
+        "default_taken": "Bound overlap assuming common subjects",
+        "why_safe": "Explicit restricted inference in G6",
+        "what_would_have_differed": "Stronger conclusions would require resolving missing joint data"
+      }
+    ],
+    "evidence_commit": "03e51a256"
   },
   "WAVE_7_RESULT": {
     "utc": "2026-12-31T08:25:15+00:00",
@@ -394,6 +459,43 @@
       "Regional concentration references still need inspection. Retain the single controls and the GCL comparison.",
       "Lead staged for main reconciliation. No ranking change."
     ],
-    "limits": "No blind adjudication of synthetic examples. Negative retrieval is bounded. Both no-command controls remain relevant."
-  }
+    "limits": "No blind adjudication of synthetic examples. Negative retrieval is bounded. Both no-command controls remain relevant.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Unknown activity",
+        "default_taken": "Stress test 100 synthetic opportunities",
+        "why_safe": "Explicit restricted inference in G7",
+        "what_would_have_differed": "Stronger conclusions would require resolving unknown activity"
+      }
+    ],
+    "evidence_commit": "e0f20e05c"
+  },
+  "WAVE_8_RESULT": {
+    "utc": "2026-12-31T08:34:51+00:00",
+    "outcomes": [
+      "S2D has six adults",
+      "Water reference and separate PCr",
+      "Changing denominators can reverse direction",
+      "Keep comparisons and no clinical priority",
+      "No reordering. See README and review."
+    ],
+    "limits": "No extra blind vote. Data-driven limits and contrary review retained.",
+    "STOP_LOG": [],
+    "DEFAULTS_TAKEN": [
+      {
+        "condition": "Incomplete paired data",
+        "default_taken": "Use six paired observations only",
+        "why_safe": "Explicit restricted inference in G8",
+        "what_would_have_differed": "Stronger conclusions would require resolving incomplete paired data"
+      }
+    ],
+    "evidence_commit": "47a81757f"
+  },
+  "SELF_EVALUATION": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/review.md",
+  "DECISIONS_TAKEN": [
+    "Preserve both rankings",
+    "Compare singles before pair",
+    "Keep gamma-GC mechanistic"
+  ]
 }
