@@ -31,33 +31,63 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Which resource actually observes events?",
+  "CURRENT_STATE": "Do visual omissions and matched repeats support paired contrasts?",
   "HANDOFFS": {
     "E1-F": {
-      "utc": "2026-12-31T10:48:15+00:00",
-      "status": "planned",
-      "detail": "Fresh independent reader, host default high requested. Where next on inhibition after a train? Open resources and reason to redirect."
+      "utc": "2026-12-31T10:48:52+00:00",
+      "status": "dispatched",
+      "detail": "Independent empty context reader echo1fresh, host default high requested. Resource and alternatives."
     }
   },
   "AUTHORISED_QUEUE": {
-    "MANDATE_STATE": "ACTIVE",
+    "MANDATE_STATE": "OPEN",
     "OBJ_1": {
       "order": 1,
       "steps": [
         {
           "step": "Do terminal arrivals have a separate marker?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
         },
         {
           "step": "Are delayed GABA events observable?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
         },
         {
           "step": "Can true missing stimuli bound spontaneous firing?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
         },
         {
           "step": "Which public data can connect these measurements?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md"
+        }
+      ]
+    },
+    "OBJ_2": {
+      "order": 2,
+      "steps": [
+        {
+          "step": "Which mice have both regions?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Does block order duplicate exposure?",
+          "status": "TODO"
+        },
+        {
+          "step": "Can we match near identical history?",
+          "status": "TODO"
+        },
+        {
+          "step": "How should a null be interpreted?",
           "status": "TODO"
         },
         {
@@ -71,6 +101,15 @@
     "id": "SINAPSI-20261231-R1-KE",
     "edition": "31 Dec 2026, 07:00 CET, return checked 08:58 CET",
     "round": 1,
-    "answer": "From a voltage contrast at matched blank times to separate probabilities for evoked and blank firing. A larger difference could mask weaker requested firing. Preserve both at matched work. Avoid repeating N33."
+    "answer": "From a voltage contrast at matched blank times to separate probabilities for evoked and blank firing. A larger difference could mask weaker requested firing. Preserve both at matched work. Avoid repeating N33.",
+    "usage": "n1.md items 3\u20134. A scheduled omission can evoke an event. Added an earlier off-grid window."
+  },
+  "WAVE_1_RESULT": {
+    "utc": "2026-12-31T10:51:02+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n1.md",
+    "decision": "Require both empty time and expected omission. Measure spikes separately.",
+    "gap": "No single retrieved source measures release and response in Wwox.",
+    "next": "Check independent support for real events.",
+    "release": "Local only"
   }
 }
