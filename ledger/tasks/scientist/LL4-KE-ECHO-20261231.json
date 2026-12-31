@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Read the linked exon contrasts under the frozen rules",
+  "CURRENT_STATE": "Measure which exact reads and start offsets create discordance at the two markers",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2385,6 +2385,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n77.md"
         }
       ]
+    },
+    "OBJ_78": {
+      "order": 78,
+      "steps": [
+        {
+          "step": "Do six read totals agree?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Does A relative to B survive exclusion?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Does including C change interpretation?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Are B-segment and internal controls concordant?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3008,6 +3038,14 @@
     "decision": "Map primary provenance and reveal repeated evidence before counting routes",
     "gap": "Different source identifiers can still share samples",
     "next": "Read the linked exon contrasts under the frozen rules",
+    "release": "Local only"
+  },
+  "WAVE_78_RESULT": {
+    "utc": "2026-12-31T14:15:55+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n78.md",
+    "decision": "Withdraw a simple selective A-like deficit after reading across both flanking joins",
+    "gap": "Local markers differ despite 31 bases of overlap",
+    "next": "Measure which exact reads and start offsets create discordance at the two markers",
     "release": "Local only"
   }
 }

@@ -79,3 +79,4 @@ run train "$out"
 run decay "$out"
 run adenosine
 run evidence_audit
+run linked "${LINK:?}"
