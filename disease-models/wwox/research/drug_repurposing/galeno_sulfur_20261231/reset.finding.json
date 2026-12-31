@@ -1,0 +1,28 @@
+{
+  "id": "galeno-sulfur-reset",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "G3.md",
+  "topics": [
+    "Glutathione",
+    "Energy"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine",
+    "finding:galeno-sulfur-gcl",
+    "RP-082"
+  ],
+  "context": "Conditional equivalent accounting, using adult mouse tissue starting pools in Supplementary Table S2.",
+  "endpoint": "Gross GSH equivalents required to restore the gamma-GC pool",
+  "finding": "If return depends entirely on GSH, GSH demand spared after full reset is zero, even when peroxide disposal repeats.",
+  "limits": "Algebraic scenarios only. No measured recycling rate, site, intracellular access, function or clinical effect.",
+  "attribution": "LEGEND Galeno",
+  "version": "2026-12-31",
+  "evidence_sets": [
+    "pmid-22395609"
+  ],
+  "show_limits": true,
+  "source_blob": "c07e83f44f438eed05661aee20a7f33448fcefb0",
+  "line": 38,
+  "pmid": "22395609"
+}

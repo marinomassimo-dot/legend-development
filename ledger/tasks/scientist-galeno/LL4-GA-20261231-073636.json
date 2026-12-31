@@ -106,18 +106,48 @@
       "steps": [
         {
           "step": "Can an oral \u03b3-GC measurement identify intact central delivery?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G3.md \u00a71"
         },
         {
           "step": "Can \u03b3-GC itself support repeated antioxidant turnover when GSS is limited?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G3.md \u00a72"
         },
         {
           "step": "Is another sulfur fate a credible competing explanation for a functional change?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G3.md \u00a73"
         },
         {
           "step": "Which matched comparison would distinguish protection with preserved inhibitory function from a lower workload?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G3.md \u00a74"
+        },
+        {
+          "step": "Compare both priorities and independent objections. Document the next four questions and verify outputs.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/drug_repurposing/galeno_sulfur_20261231/G3.md decision and next four"
+        }
+      ]
+    },
+    "OBJ_G4": {
+      "order": 4,
+      "steps": [
+        {
+          "step": "Does developmental SFN change neuronal output, vascular delivery or both under the same stimulation?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which seizure results point in opposite directions and under what exposures?",
+          "status": "TODO"
+        },
+        {
+          "step": "Is there human evidence for preserved or increased functional output after creatine loading despite the acute slice result?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which pediatric evidence and formulation constraints make a simpler comparator preferable to joint transfer?",
           "status": "TODO"
         },
         {
@@ -148,10 +178,11 @@
   "METHOD": "Galeno v2.0 and Explore First 3.5 Experimental. Targeted review and reproducible analysis. Assignment confirmed in conversation. No new registration or inferred L2.",
   "SINAPSI": [
     "30 Dec 2026 11:04 CET cutoff R1 \u00a7\u00a73.1, 3.5, 4 and 5. Initial focus on joint exposure. Separate delayed recovery and third response after matched work before attributing benefit to reserve. Reconsider if single agents match. Extend, do not duplicate, prior ATP/GABA simulations.",
-    "31 Dec 2026 07:00 CET cutoff R1, inspected during G1/G2 transition. Sections 3.4 and 4 reinforce comparing weak drive at matched input alongside metabolic reserve and separating vascular from neuronal responses. A stable weak response under fixed input would reduce the demand objection. G2 goes past cycle 67 aggregate counts to paired recruitment and recovery. No duplicate simulation."
+    "31 Dec 2026 07:00 CET cutoff R1, inspected during G1/G2 transition. Sections 3.4 and 4 reinforce comparing weak drive at matched input alongside metabolic reserve and separating vascular from neuronal responses. A stable weak response under fixed input would reduce the demand objection. G2 goes past cycle 67 aggregate counts to paired recruitment and recovery. No duplicate simulation.",
+    "31 Dec R1 \u00a75 added at 08:58 CET. Adopt matched no-command comparison in G4 onward. G2 sections 1\u20132 preserve loss and gain counts. A zero current point cannot substitute for a simultaneous no-command control. Require absolute correct responses and unwanted firing, report both if contrast improves by losing hits. No duplicate voltage analysis."
   ],
   "RELEASE_STATUS": "Local task branch. No release.",
-  "UPDATED_UTC": "2026-12-31T07:55:59+00:00",
+  "UPDATED_UTC": "2026-12-31T08:01:54+00:00",
   "WAVE_1_RESULT": {
     "utc": "2026-12-31T07:47:40+00:00",
     "outcomes": [
@@ -163,14 +194,14 @@
     ],
     "limits": "Heterogeneous populations and materials. No direct joint functional comparison."
   },
-  "LAST_VERIFIED_BASE": "7024aa2bd",
+  "LAST_VERIFIED_BASE": "c7822cedd",
   "NEXT_FOUR": [
-    "Can an oral \u03b3-GC measurement identify intact central delivery?",
-    "Can \u03b3-GC itself support repeated antioxidant turnover when GSS is limited?",
-    "Is another sulfur fate a credible competing explanation for a functional change?",
-    "Which matched comparison would distinguish protection with preserved inhibitory function from a lower workload?"
+    "Does developmental SFN change neuronal output, vascular delivery or both under the same stimulation?",
+    "Which seizure results point in opposite directions and under what exposures?",
+    "Is there human evidence for preserved or increased functional output after creatine loading despite the acute slice result?",
+    "Which pediatric evidence and formulation constraints make a simpler comparator preferable to joint transfer?"
   ],
-  "NEXT_ACTION": "Can an oral \u03b3-GC measurement identify intact central delivery?",
+  "NEXT_ACTION": "Does developmental SFN change neuronal output, vascular delivery or both under the same stimulation?",
   "WAVE_2_RESULT": {
     "utc": "2026-12-31T07:55:59+00:00",
     "outcomes": [
@@ -181,5 +212,16 @@
       "Keep both rankings. Require fixed input and matched output alongside reserve. SINAPSI R1 31 Dec applied in G2 sections 1 and 4."
     ],
     "limits": "G2 is descriptive. Independent method reader requested. No need for a separate blind verdict on a workbook replay."
+  },
+  "WAVE_3_RESULT": {
+    "utc": "2026-12-31T08:01:54+00:00",
+    "outcomes": [
+      "The quoted 53% is lymphocyte GSH change, not fractional bioavailability.",
+      "GPX1 dependence is possible. GSR direct reduction is unsupported.",
+      "Conditional GSH-mediated return eliminates net thiol saving after reset. Matched 576-row algebraic replay.",
+      "Compare reduced peptide, CysGly, free cysteine and NAC at comparable exposure. Neuronal GCL dependence challenges simple bypass.",
+      "Mechanistic probe, no standalone rank or promotion."
+    ],
+    "limits": "Direct central uptake remains open. Selection and doses differ across the cell studies. No separate blind pass on mass balance."
   }
 }
