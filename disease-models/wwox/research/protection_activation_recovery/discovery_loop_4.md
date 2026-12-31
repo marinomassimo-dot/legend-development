@@ -1,6 +1,6 @@
 # LEGEND Discovery Loop 4
 
-Use the [shared LEGEND Loop 4 procedure](../../../../LEGEND_LOOP_4.md) for the time window, hybrid collaboration, Codex queue and recovery. This page locates the WWOX work for a new reader.
+Use the [shared LEGEND Loop 4 procedure](../../../../LEGEND_LOOP_4.md) for the time window, hybrid collaboration, Codex queue and recovery. Before choosing questions on start or resume, complete the [SINAPSI reading and response](../../../../LEGEND_LOOP_4.md#sinapsi), including pending interpretations from prior editions. This page locates the WWOX work for a new reader.
 
 ## Find the last completed cycle
 

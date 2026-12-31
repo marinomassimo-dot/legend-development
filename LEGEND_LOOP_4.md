@@ -7,7 +7,7 @@ The operator chooses **X** and may specify questions, collaborators or a narrowe
 ## Start or resume
 
 1. **New run.** Confirm the active instruction and any suspension. If the duration or end time is missing, ask for it. Record the start and deadline once in UTC using the operator's time window. Preserve solo, read-only and confidentiality limits. A run grants no standing authority, scheduler or publication rights.
-2. **Read [SINAPSI](#sinapsi) before starting research.** Each participating WWOX researcher checks the Orchestrator’s daily report before choosing a direction. On an authorized resume check for a newer edition. Preserve blind and source-first work as described below.
+2. **Read [SINAPSI](#sinapsi) before choosing the four questions.** On each authorized start or resume, handle unanswered editions and pending §5 revisions first, even when the date of the latest report has not changed. The previous four open questions remain provisional. Preserve blind and source-first work as described below.
 3. **Find the questions.** Use the operator's current selection or follow the latest completed cycle in the relevant research index. For WWOX use the [cycle index and paired reviews](disease-models/wwox/research/protection_activation_recovery/discovery_loop_4.md). Verify the revision and the four open questions against their source. If they conflict, reconcile the source records before choosing a direction.
 4. **Resume.** Read the [existing task contract](governance/annex_a_task_contract.md) under `ledger/tasks/<actor>/<TASK_ID>.json`. Include `LEGEND Loop 4` in the objective so a successor can find the run by scope and date. Reconcile the queue and evidence at each boundary. An open task alone never authorizes a restart. If the record is ambiguous or the original deadline cannot be recovered, clarify before dispatching.
 
@@ -30,11 +30,22 @@ Include the task ID and last verified revision in the report. Keep operational a
 
 ### SINAPSI
 
-The Orchestrator supplies one internal scientific brief across linked worktrees. Read the full edition, especially sections 3 and 4, from the shared checkout.
+The Orchestrator supplies one internal scientific brief across linked worktrees. Read the full edition, especially sections 3 and 4. **Strategy Lead (SL), Lavoisier (LA) and Keplero / Kepler (KE)** use the shared reader below before selecting, confirming or dispatching a round. Use your assigned reader code. It does not assign an actor or grant authority. Other participants read the shared `files/handoffs/SINAPSI/latest.md` and check for updates to editions they answered.
 
 ```bash
-cat "$(git rev-parse --path-format=absolute --git-common-dir)/../files/handoffs/SINAPSI/latest.md"
+root="$(git rev-parse --path-format=absolute --git-common-dir)/.."
+python3 -IB "$root/framework/scripts/sinapsi_start.py" "${reader:?SL, LA or KE}"
 ```
+
+**Before round selection.** Read the first pending item in full. An E item is the original report. Answer it independently before viewing its §5, including a missed response from an earlier date. R1, R2 and subsequent items are the Orchestrator's dated interpretations. For each, cite its ID in your own chat and in the current task's SINAPSI field. Explain adoption, reasoned dissent or the missing observation and how it affects your provisional comparison. Record that decision using the same command with the following arguments. It displays the next item.
+
+```bash
+python3 -IB "$root/framework/scripts/sinapsi_start.py" "${reader:?}" \
+  --record "${item_id:?}" --task "${task_id:?}" --round "${round_id:?}" \
+  --before "${prior_choice:?}" --after "${revised_choice_and_reason:?}" --test "${discriminating_observation:?}"
+```
+
+Continue until no item remains. Recheck before fixing the questions if new feedback arrived. Keep each researcher's own direction and acknowledge operator-selected questions. A completed response to the original does not cover a later synthesis. A decision entered here still needs verification in the round. In read-only work, use the permitted handoff instead of writing. If the reader is unavailable, check the dated originals and pending notes in the shared handoff manually. Keep gaps open. Never wait for colleagues or restart a closed run to clear a pending item.
 
 **Daily edition.** The Orchestrator requests four independent background reviews, each with a fresh context and explicit `reasoning_effort="ultra"`, in succession under the [delegation budget](framework/protocols/delegation_budget.md). Cover scientific memory, causal alternatives, quantitative robustness and strategy across research directions. Verify the replies against the sources. Distinguish requested effort from observed effort and disclose any missing review. End both the inline and shared report with this question for researchers.
 
@@ -46,7 +57,7 @@ cat "$(git rev-parse --path-format=absolute --git-common-dir)/../files/handoffs/
 
 **After the replies.** When combining replies changes a comparison, produces a usable shared measure or exposes a consequential disagreement, the Orchestrator adds a dated §5 to the source edition before the closing question. Keep the original and the individual contributions. State the added inference, its limits, what would disprove it, who can use it and the source locations. Distinguish reuse from independent evidence. The next daily brief carries forward only material changes and unresolved decisions, with a pointer to the dated synthesis. A report alone never qualifies a scientific claim for Atlas.
 
-**Return the interpretation.** The Orchestrator sends the shared conclusion, a pointer to §5 and its implication for each recipient back to the authorized participants who already responded. Use the [Codex queue](#codex-queue) only under explicit operator authorization. Track delivery once per edition, revision and recipient. Keep deferred deliveries open. Filing §5 alone leaves delivery pending.
+**Return the interpretation.** The Orchestrator sends the shared conclusion, a pointer to §5 and its implication for each recipient back to the authorized participants who already responded. Use the [Codex queue](#codex-queue) only under explicit operator authorization. Track delivery once per edition, revision and recipient. Keep deferred deliveries open across date changes. Reconcile startup responses with the visible reply and the current mandate before any dispatch. If the recipient already answered the synthesis at startup, verify that response and skip a duplicate message. Filing §5 alone leaves delivery pending.
 
 At the first natural break in an ongoing run, check for a new edition **or a new §5 on the same edition**. Read only the new material if already briefed. In the normal round update, cite the dated synthesis and indicate adoption, reasoned dissent or the missing observation. No second questionnaire. The Orchestrator verifies use against the round and carries unresolved questions into the next edition.
 

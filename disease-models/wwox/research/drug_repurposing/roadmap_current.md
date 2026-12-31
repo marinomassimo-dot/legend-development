@@ -43,7 +43,9 @@ The SCI51 and EBP references above are dated examples to reconcile with the curr
 ### Standing guidance by situation
 
 <!-- OPERATOR_GUIDANCE:BEGIN -->
-Current operator intent, consolidated 2026-11-19, extended 2026-12-29. These are decision aids inside the existing authority, mission and controls, not an approval or a checklist. Read the relevant original when the decision needs more context. Any inferred interpretation is labelled as tentative and linked separately; it carries no operator authority. Method: cross-session transport section 12, EMPATHY. A later documented instruction takes precedence within its scope.
+Current operator intent, consolidated 2026-11-19, extended 2026-12-31. These are decision aids inside the existing authority, mission and controls, not an approval or a checklist. Read the relevant original when the decision needs more context. Any inferred interpretation is labelled as tentative and linked separately; it carries no operator authority. Method: cross-session transport section 12, EMPATHY. A later documented instruction takes precedence within its scope.
+
+**Before choosing WWOX Loop 4 questions on start or resume (operator, 2026-12-31, standing).** Follow [SINAPSI](../../../../LEGEND_LOOP_4.md#sinapsi). Strategy Lead, Lavoisier and Keplero check the shared reader for unanswered originals and later §5 revisions. Record the impact on the provisional choice before fixing the round. Respect independent reading restrictions. A pending response never reopens a closed mandate.
 
 **When seeking help (operator, 2026-12-29, standing).** Use [LEGEND Hybrid Delegation](../../../../LEGEND_LOOP_4.md#hybrid-collaboration) to protect ongoing work. The authorized requester can brief a fresh reader directly when a public method suffices.
 
