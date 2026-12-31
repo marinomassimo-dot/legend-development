@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Compare human start support",
+  "CURRENT_STATE": "Define the functional fork",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -2805,6 +2805,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n91.md"
         }
       ]
+    },
+    "OBJ_92": {
+      "order": 92,
+      "steps": [
+        {
+          "step": "Reconcile completed human run counts",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Count the two start joins",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Challenge dependence on one library",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Check assignment to more than one CDS",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -3540,6 +3570,14 @@
     "decision": "Expose unequal Adk start identifiability and the influence of control background",
     "gap": "Ambiguous short reads and alternative products",
     "next": "Compare human start support",
+    "release": "Local only"
+  },
+  "WAVE_92_RESULT": {
+    "utc": "2026-12-31T14:40:37+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n92.md",
+    "decision": "Withhold transfer of the conditional kinase ratio after checking human starts",
+    "gap": "Sparse denominator and mixed human samples",
+    "next": "Define the functional fork",
     "release": "Local only"
   }
 }
