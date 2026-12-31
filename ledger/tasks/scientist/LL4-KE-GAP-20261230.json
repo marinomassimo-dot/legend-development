@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Input and output identity, shared targets, order and control overlap.",
+  "CURRENT_STATE": "Retrieve reciprocal inputs, compare initial signs, probe and selection.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -1145,6 +1145,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n36.md"
         }
       ]
+    },
+    "OBJ_37": {
+      "order": 37,
+      "steps": [
+        {
+          "step": "Which recorded PV outputs have excitatory inputs?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "Which share the receiver?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "Can event order be identified?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "What support remains with a negative input control?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1437,6 +1467,14 @@
     "decision": "Recent excitatory activity may change inhibition even when recruitment succeeds.",
     "gap": "No resolved terminal-specific mechanism or WWOX confirmation.",
     "next": "Input and output identity, shared targets, order and control overlap.",
+    "release": "Local only"
+  },
+  "WAVE_37_RESULT": {
+    "utc": "2026-12-31T07:25:04+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n37.md",
+    "decision": "A nominal control can drive the recorded interneuron.",
+    "gap": "No usable proximal conditioning contrast.",
+    "next": "Retrieve reciprocal inputs, compare initial signs, probe and selection.",
     "release": "Local only"
   }
 }
