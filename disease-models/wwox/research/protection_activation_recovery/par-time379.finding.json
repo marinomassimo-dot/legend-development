@@ -1,0 +1,28 @@
+{
+  "id": "par-time379",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "range379.md",
+  "line": 5,
+  "topics": [
+    "KCNC1",
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-area378"
+  ],
+  "context": "WWOX · cycle 379 · public research",
+  "endpoint": "Same connection",
+  "finding": "In the older mutant subset the mean fifth peak scarcely changes between 20 and 80 Hz, while the mean at 200 ms falls.",
+  "limits": "Other genetic model. Restricted to connected, observed pairs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.17",
+  "evidence_sets": [
+    "pmid-41705663"
+  ],
+  "show_limits": true,
+  "source_blob": "daac7e260e9035e81fa0388a49db443bceb3aeca",
+  "portfolio": "RP-082",
+  "pmid": "41705663"
+}

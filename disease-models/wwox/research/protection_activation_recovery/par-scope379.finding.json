@@ -1,0 +1,28 @@
+{
+  "id": "par-scope379",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "range379.md",
+  "line": 9,
+  "topics": [
+    "KCNC1",
+    "Development"
+  ],
+  "related": [
+    "finding:par-time379",
+    "finding:par-sum379"
+  ],
+  "context": "WWOX · cycle 379 · public research",
+  "endpoint": "Selection",
+  "finding": "The direction of the fifth-pulse comparison in older mutants depends on recording dates. The 200 ms decline persists on date omission in four groups.",
+  "limits": "Dates are not animal identifiers. No age trajectory within an individual.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.17",
+  "evidence_sets": [
+    "pmid-41705663"
+  ],
+  "show_limits": true,
+  "source_blob": "daac7e260e9035e81fa0388a49db443bceb3aeca",
+  "portfolio": "RP-082",
+  "pmid": "41705663"
+}

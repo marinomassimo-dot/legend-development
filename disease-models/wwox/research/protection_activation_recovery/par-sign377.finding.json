@@ -1,0 +1,28 @@
+{
+  "id": "par-sign377",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "demand377.md",
+  "line": 7,
+  "topics": [
+    "ABCC8",
+    "KATP",
+    "KCNQ5"
+  ],
+  "related": [
+    "finding:par-band377"
+  ],
+  "context": "WWOX · cycle 377 · public research",
+  "endpoint": "Direction versus performance",
+  "finding": "Adjusted Abcc8 associations change sign across drive levels without consistent held-out benefit at high drive.",
+  "limits": "Strong changes in prevalence. No inference about the active channel complex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.15",
+  "evidence_sets": [
+    "pmid-33184512"
+  ],
+  "show_limits": true,
+  "source_blob": "14c2ac86f330056b2f9342090052660ea93fe338",
+  "portfolio": "RP-082",
+  "pmid": "33184512"
+}

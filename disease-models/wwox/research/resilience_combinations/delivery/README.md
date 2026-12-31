@@ -4,6 +4,24 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 379 · 2026-12-31 07:52:37 UTC
+
+[Paired delivery review](2026-12-31.17.json) · [Evidence and decision](../../protection_activation_recovery/range379.md)
+
+Unchanged. Paired waveform analysis cannot establish a route to joint exposure.
+
+### Cycle 378 · 2026-12-31 07:51:06 UTC
+
+[Paired delivery review](2026-12-31.16.json) · [Evidence and decision](../../protection_activation_recovery/joint378.md)
+
+No exposure revision from an RNA predictor.
+
+### Cycle 377 · 2026-12-31 07:47:51 UTC
+
+[Paired delivery review](2026-12-31.15.json) · [Evidence and decision](../../protection_activation_recovery/demand377.md)
+
+No upward transfer from spontaneous event recovery to pair exposure.
+
 ### Cycle 376 · 2026-12-31 07:43:46 UTC
 
 [Paired delivery review](2026-12-31.14.json) · [Evidence and decision](../../protection_activation_recovery/state376.md)

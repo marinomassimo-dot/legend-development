@@ -1,0 +1,27 @@
+{
+  "id": "par-sum379",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "range379.md",
+  "line": 7,
+  "topics": [
+    "GABA",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:par-time379"
+  ],
+  "context": "WWOX · cycle 379 · public research",
+  "endpoint": "Accumulation",
+  "finding": "All nine older mutant complete columns increase the sum of peak magnitudes at higher input rate. Mean peak per command falls in eight.",
+  "limits": "More inputs. Neither integrated charge nor downstream suppression.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.17",
+  "evidence_sets": [
+    "pmid-41705663"
+  ],
+  "show_limits": true,
+  "source_blob": "daac7e260e9035e81fa0388a49db443bceb3aeca",
+  "portfolio": "RP-082",
+  "pmid": "41705663"
+}

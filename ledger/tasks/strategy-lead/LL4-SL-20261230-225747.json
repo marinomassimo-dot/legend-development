@@ -704,18 +704,117 @@
       "steps": [
         {
           "step": "Does a focal marker from the strong-drive study retain predictive gain at other currents, at fixed cell composition?",
-          "status": "IN_PROGRESS"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
         },
         {
           "step": "Can Kcnc1, Kcnb1 or Kcnq5 describe opposite effects at moderate and strong drive even if an average effect is small?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
         },
         {
           "step": "Can the Pvalb signal be separated from a broad maturation signature using an independent Wwox perturbation?",
-          "status": "TODO"
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
         },
         {
           "step": "Which residual function after NAC would favor a partner for inhibition rather than one for antioxidant supply?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.15.json"
+        }
+      ],
+      "finished": "2026-12-31T07:47:51Z"
+    },
+    "OBJ_378": {
+      "order": 378,
+      "started": "2026-12-31T07:47:51Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/demand377.md",
+      "steps": [
+        {
+          "step": "Do Ethe1 and Acan predict independently at 700 pA or depend on the same few animals?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Can Abcc8 distinguish failure at high drive after verified initial recruitment, and how sensitive is the comparison to a change in response scale?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Does the apparent Ethe1 shift survive consideration of other perturbations and co-detection with Acan in Wwox-targeted cells?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Which sign of a functional effect could be missed by pooling release frequency and postsynaptic response when judging the NAC pair?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.16.json"
+        }
+      ],
+      "finished": "2026-12-31T07:51:06Z"
+    },
+    "OBJ_379": {
+      "order": 379,
+      "started": "2026-12-31T07:51:08Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/joint378.md",
+      "steps": [
+        {
+          "step": "Does a higher stimulation rate cause loss of late inhibitory current within the same pair at fixed pulse number or only at a fixed elapsed time?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Do signs agree when comparing the absolute last response, the sum of sampled peaks and normalization by the first?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Which age and connection selection differences most threaten the comparison in a Kv3 model?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Which readout could still distinguish NAC-related changes in initial recruitment from a KATP, Kv7 or Kv2 effect during sustained work?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md"
+        },
+        {
+          "step": "Reconcile the evidence, both rankings, graph, registries, handoffs and four new questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/resilience_combinations/2026-12-31.17.json"
+        }
+      ],
+      "finished": "2026-12-31T07:52:37Z"
+    },
+    "OBJ_380": {
+      "order": 380,
+      "started": "2026-12-31T07:52:37Z",
+      "source": "disease-models/wwox/research/protection_activation_recovery/range379.md",
+      "steps": [
+        {
+          "step": "Does the 200 ms contrast in connected pairs extend to 40 and 120 Hz, and is it stable if the exact same columns are required across rates?",
+          "status": "IN_PROGRESS"
+        },
+        {
+          "step": "Which of the sulfur, matrix and voltage marker conclusions survives removing each study family?",
+          "status": "TODO"
+        },
+        {
+          "step": "Does agreement between biological and delivery rank identify a stronger mechanism or just a more feasible comparison?",
+          "status": "TODO"
+        },
+        {
+          "step": "Which public observation would reorder the leading NAC comparisons after accounting for the difference between recruitment and maintained inhibition?",
           "status": "TODO"
         },
         {
@@ -778,11 +877,11 @@
     }
   ],
   "RELEASE_STATUS": "Local research. No remote publication.",
-  "NEXT_ACTION": "Does a focal marker from the strong-drive study retain predictive gain at other currents, at fixed cell composition? ",
+  "NEXT_ACTION": "Does the 200 ms contrast in connected pairs extend to 40 and 120 Hz, and is it stable if the exact same columns are required across rates? ",
   "METHOD": "Free assessment with Explore First 3.5 Experimental in each cycle. Galeno 2.0 for exposure. Respect contact and data boundaries.",
   "CURRENT_STATE": "IN_PROGRESS",
-  "UPDATED_UTC": "2026-12-31T07:43:46Z",
-  "LAST_VERIFIED_BASE": "4437d72471f26921e7c621e219e9b9875ddfefb1",
+  "UPDATED_UTC": "2026-12-31T07:52:37Z",
+  "LAST_VERIFIED_BASE": "89dbdf1d3b38630f04a88facf2b3d59533cb2eb5",
   "WAVE_357_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/switch357.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/switch357.md#next-four",
@@ -801,7 +900,7 @@
       "par-joint357"
     ]
   },
-  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/state376.md#next-four",
+  "NEXT_FOUR": "disease-models/wwox/research/protection_activation_recovery/range379.md#next-four",
   "WAVE_358_RESULT": {
     "evidence": "disease-models/wwox/research/protection_activation_recovery/turnover358.md",
     "next_four": "disease-models/wwox/research/protection_activation_recovery/turnover358.md#next-four",
@@ -1154,6 +1253,61 @@
       "par-regional376",
       "par-age376",
       "par-marker376"
+    ]
+  },
+  "WAVE_377_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/demand377.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/demand377.md#next-four",
+    "review": "2026-12-31.15",
+    "decision": "Preserve the mechanistic redox comparison. Test for residual loss of effective inhibition separately from event frequency. No upward transfer from spontaneous event recovery to pair exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:47:51Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-band377",
+      "par-sign377",
+      "par-mosaic377",
+      "par-residual377"
+    ]
+  },
+  "WAVE_378_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/joint378.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/joint378.md#next-four",
+    "review": "2026-12-31.16",
+    "decision": "Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone. No exposure revision from an RNA predictor.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:51:06Z",
+    "reviewed_pairs": [
+      "nac-sfn",
+      "aut00206-nac"
+    ],
+    "graph": [
+      "par-overlap378",
+      "par-entry378",
+      "par-joint378",
+      "par-area378"
+    ]
+  },
+  "WAVE_379_RESULT": {
+    "evidence": "disease-models/wwox/research/protection_activation_recovery/range379.md",
+    "next_four": "disease-models/wwox/research/protection_activation_recovery/range379.md#next-four",
+    "review": "2026-12-31.17",
+    "decision": "Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons. Unchanged. Paired waveform analysis cannot establish a route to joint exposure.",
+    "status": "Local on research branch",
+    "utc": "2026-12-31T07:52:37Z",
+    "reviewed_pairs": [
+      "aut00206-nac",
+      "aut00206-ov350"
+    ],
+    "graph": [
+      "par-time379",
+      "par-sum379",
+      "par-scope379",
+      "par-return379"
     ]
   }
 }

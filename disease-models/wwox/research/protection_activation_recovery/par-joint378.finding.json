@@ -1,0 +1,30 @@
+{
+  "id": "par-joint378",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "joint378.md",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "ETHE1",
+    "ACAN",
+    "GPX1"
+  ],
+  "related": [
+    "finding:par-overlap378",
+    "finding:par-mosaic377"
+  ],
+  "context": "WWOX · cycle 378 · public research",
+  "endpoint": "Other targets",
+  "finding": "Wwox-guide cortical profiles show 23 Ethe1 and Acan co-detections versus 22.33 expected conditional on margins in five depth strata.",
+  "limits": "Co-detection is insensitive to enzyme flux. Perturbations come from one study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.16",
+  "evidence_sets": [
+    "pmid-42039528"
+  ],
+  "show_limits": true,
+  "source_blob": "bce1e1a771ce8127a32cfb2614b673883fd1f8b8",
+  "portfolio": "RP-082",
+  "pmid": "42039528"
+}

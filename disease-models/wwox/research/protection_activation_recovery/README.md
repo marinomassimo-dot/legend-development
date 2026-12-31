@@ -623,3 +623,9 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 375 · The channel form and the useful firing range](window375.md) · Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 combinations unranked. Prioritize whether the appropriate channel form remains available at useful input rates.
 
 [Cycle 376 · A regional connection between Pvalb and a long channel form](state376.md) · Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold.
+
+[Cycle 377 · A narrow input window and the remaining inhibitory deficit](demand377.md) · Preserve the mechanistic redox comparison. Test for residual loss of effective inhibition separately from event frequency.
+
+[Cycle 378 · Where the two predictors cease to help](joint378.md) · Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone.
+
+[Cycle 379 · Match elapsed time and work separately](range379.md) · Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.

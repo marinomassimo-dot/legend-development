@@ -8531,3 +8531,36 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** No age-specific causal comparison or WWOX pharmacological sensitivity.
 - [Cycle 376 · A regional connection between Pvalb and a long channel form](protection_activation_recovery/state376.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-469 — Can a redox intervention restore frequency while leaving inhibitory effect impaired?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 377 · RP-082.
+- **Causal statement:** Release frequency and inhibitory impact may recover to different degrees at comparable input.
+- **Falsifying experiment / counter:** Compare actual arrival, release, inhibitory amplitude and target suppression. Restored late inhibition at matched work weakens the case for a second mechanism.
+- **Transfer limit to WWOX:** No WWOX intervention in the transfer study. No identified human channel engagement.
+- [Cycle 377 · A narrow input window and the remaining inhibitory deficit](protection_activation_recovery/demand377.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-470 — Can a redox marker and a matrix marker define distinct limits in the same response window?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 378 · RP-082.
+- **Causal statement:** The joint markers might flag late inhibition after effective early drive.
+- **Falsifying experiment / counter:** Check neighboring drive levels, whole-animal influence and actual inhibitory output. Prediction gains fail to transfer to the neighboring levels.
+- **Transfer limit to WWOX:** No direct sulfur or redox exposure, single-source reanalysis within each assay.
+- [Cycle 378 · Where the two predictors cease to help](protection_activation_recovery/joint378.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-471 — Is an apparent increase in output explained by more attempted inputs?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 379 · RP-082.
+- **Causal statement:** Higher recruitment may inflate a response sum while individual late responses weaken.
+- **Falsifying experiment / counter:** Match the pulse number and elapsed time separately and verify downstream suppression.
+- **Transfer limit to WWOX:** Another disorder under imposed chloride. No measured WWOX drug effect.
+- [Cycle 379 · Match elapsed time and work separately](protection_activation_recovery/range379.md) · RP-082
+- **Not medical advice.**

@@ -81,3 +81,15 @@ Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 co
 ### [Cycle 376 · A regional connection between Pvalb and a long channel form](../protection_activation_recovery/state376.md)
 
 Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold. No age-specific causal comparison or WWOX pharmacological sensitivity.
+
+### [Cycle 377 · A narrow input window and the remaining inhibitory deficit](../protection_activation_recovery/demand377.md)
+
+Preserve the mechanistic redox comparison. Test for residual loss of effective inhibition separately from event frequency. No WWOX intervention in the transfer study. No identified human channel engagement.
+
+### [Cycle 378 · Where the two predictors cease to help](../protection_activation_recovery/joint378.md)
+
+Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone. No direct sulfur or redox exposure, single-source reanalysis within each assay.
+
+### [Cycle 379 · Match elapsed time and work separately](../protection_activation_recovery/range379.md)
+
+Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons. Another disorder under imposed chloride. No measured WWOX drug effect.

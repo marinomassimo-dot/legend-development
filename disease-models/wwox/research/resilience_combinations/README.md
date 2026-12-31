@@ -2292,3 +2292,21 @@ Weaken the extrapolation supporting AUT00206 plus NAC. Keep both proposed Kv3 co
 [Cycle 376 · A regional connection between Pvalb and a long channel form](../protection_activation_recovery/state376.md) · [Paired review](2026-12-31.14.json)
 
 Prioritize resolving the regional Pvalb dependence. Leave both proposed Kv3 comparisons on hold.
+
+### Cycle 377 · 2026-12-31 07:47:51 UTC
+
+[Cycle 377 · A narrow input window and the remaining inhibitory deficit](../protection_activation_recovery/demand377.md) · [Paired review](2026-12-31.15.json)
+
+Preserve the mechanistic redox comparison. Test for residual loss of effective inhibition separately from event frequency.
+
+### Cycle 378 · 2026-12-31 07:51:06 UTC
+
+[Cycle 378 · Where the two predictors cease to help](../protection_activation_recovery/joint378.md) · [Paired review](2026-12-31.16.json)
+
+Keep matrix and sulfur signals separate. Require useful late inhibition, not frequency alone.
+
+### Cycle 379 · 2026-12-31 07:52:37 UTC
+
+[Cycle 379 · Match elapsed time and work separately](../protection_activation_recovery/range379.md) · [Paired review](2026-12-31.17.json)
+
+Separate fixed-pulse from fixed-time inhibition. Hold both Kv3 comparisons.

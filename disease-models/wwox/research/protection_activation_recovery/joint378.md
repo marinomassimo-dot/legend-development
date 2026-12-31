@@ -1,0 +1,22 @@
+# Cycle 378 · Where the two predictors cease to help
+
+**Decision.** Keep sulfur disposal and extracellular matrix maturation as separate hypotheses. A narrow point of convergence in healthy cortex does not qualify a pair of interventions. Keep the NAC redox and delivery comparisons at their current positions.
+
+**Joint prediction.** [Pre-check](design378.md), [results](added378.tsv), [PMID 33184512](https://pubmed.ncbi.nlm.nih.gov/33184512/). With the same cells and initial activity covariates as in [377](demand377.md), adding Acan and Ethe1 together beats the baseline and both singles in six of six cases at 700 pA and zero of six at both 600 and 800. The smallest 700 pA improvement is 0.000485 in mean squared prediction error. Removing one mouse's test contribution can reverse that comparison. For all six estimates the middle 95% of 5,000 resampled test-loss comparisons includes zero. Only 36–40 of 93 mice show simultaneous improvement against all three references in each definition separately. Refits are not performed in the resamples. These checks are post-selection, with overlapping training sets. Do not treat the intervals as external uncertainty estimates.
+
+**Starting conditions.** [Abcc8 outcome dependence](sign378.tsv). All 223 cells already have at least one early event at both 300 and 800 pA in all three definitions. Consequently the early restriction does not isolate a new subset. At 800 the association with late count is negative for every readout (−0.885 to −0.228 events per standard deviation of the predictor), but at 300 it is negative for exons alone and positive with introns included. All binary slopes at 300 were positive. A sign reversal is sensitive to the endpoint and does not justify inferring a bidirectional channel mechanism.
+
+**Other targets.** [PMID 42039528](https://pubmed.ncbi.nlm.nih.gov/42039528/), [matched perturbation reference](background378.tsv). In five depth bins with 98 aligned guide profiles and a 1.5-fold support range, 133 of 1,528 other perturbations reach or exceed the Ethe1 ratio. Thirty reach or exceed the Kcnq5 ratio, four reach or fall below the Gpx1 ratio. Among those same Wwox profiles, Ethe1 and Acan occur together in 23 versus 22.33 expected under independent detection within five depth strata ([exact margins](together378.tsv), upper tail 0.470). Ethe1 and Kcnq5 occur together in 12 versus 12.62 expected. Expression power, guide performance and animal context differ across targets. These counts do not test physical association or demonstrate biological independence.
+
+**Residual function.** Compare [the NAC source in 377](demand377.md), [PMID 28819639](https://pmc.ncbi.nlm.nih.gov/articles/PMC5559903/), with [the imposed-chloride comparison](convergence305.md), [PMID 34634460](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609180/). In a hypothetical linear system with identical event frequencies after rescue, unchanged relative peak 27.5/57.3, identical waveform shape and no covariance, equal summed area would require a 57.3/27.5 = 2.084-fold relative duration. In a real neuron, more frequent events could coincide with less charge per event, altered driving force or mistimed inhibition. This calculation is a counterexample, not a reconstruction of current or a desired prolongation. Total charge can itself mask a loss of timing. Compare absolute late effect, waveform and downstream suppression separately.
+
+## Replay
+
+Run `python3 added378.py SCRATCH OUT` and `python3 linked378.py CACHE OUT` with [the inputs of 377](demand377.md). Mode zero uses exons alone. Mode one includes introns. In each mouse draw, take the minimum improvement of both markers over the three reference predictions after reweighting held-out losses. Leave-one estimates remove a test contribution only. The comparison with guide targets varies matching depth and overlap requirements. The co-detection check convolves hypergeometric probability masses conditional on the two detected margins in each UMI band. No matching between experiments.
+
+## Next four
+
+1. Does a higher stimulation rate cause loss of late inhibitory current within the same pair at fixed pulse number or only at a fixed elapsed time?
+2. Do signs agree when comparing the absolute last response, the sum of sampled peaks and normalization by the first?
+3. Which age and connection selection differences most threaten the comparison in a Kv3 model?
+4. Which readout could still distinguish NAC-related changes in initial recruitment from a KATP, Kv7 or Kv2 effect during sustained work?
