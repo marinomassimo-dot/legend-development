@@ -31,7 +31,7 @@
     "LL4-KE-PV-20261230 cycle 18 and explicit operator starting question"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_window_20261231/",
-  "CURRENT_STATE": "Empty time point, pulse response, high-minus-low effect and support.",
+  "CURRENT_STATE": "Intersect gaps, separate sample effects, compare both empty intervals and hold sources constant.",
   "HANDOFFS": {
     "G1-F": {
       "utc": "2026-12-30T22:58:39+00:00",
@@ -995,6 +995,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n31.md"
         }
       ]
+    },
+    "OBJ_32": {
+      "order": 32,
+      "steps": [
+        {
+          "step": "Which experiments cover both times?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Is a real pulse detectable?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Does high-minus-low persist beyond drift?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Do trial choice and prior stability matter?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -1247,6 +1277,14 @@
     "decision": "Local and absolute changes after a train have opposite signs.",
     "gap": "Differences already precede the probe.",
     "next": "Empty time point, pulse response, high-minus-low effect and support.",
+    "release": "Local only"
+  },
+  "WAVE_32_RESULT": {
+    "utc": "2026-12-31T07:19:02+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_window_20261231/n32.md",
+    "decision": "A local decrement can occur with no next command.",
+    "gap": "Control choice and changing samples remain confounded.",
+    "next": "Intersect gaps, separate sample effects, compare both empty intervals and hold sources constant.",
     "release": "Local only"
   }
 }
