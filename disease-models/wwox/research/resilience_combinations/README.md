@@ -2364,3 +2364,15 @@ The apparent best intermediate pause fails to beat 4 s on held-out mouse trains.
 [Cycle 387 · A good first return can hide an uncertain train](../protection_activation_recovery/return387.md) · [Paired review](2026-12-31.26.json)
 
 Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition.
+
+### Cycle 388 · 2026-12-31 14:00:28 UTC
+
+[Cycle 388 · Fewer contacts or less inhibition per surviving contact?](../protection_activation_recovery/contact388.md) · [Paired review](2026-12-31.27.json)
+
+C3ar1 merits a regional question. Neither excess inhibitory contact removal nor the direction of a complement intervention is established.
+
+### Cycle 389 · 2026-12-31 14:09:06 UTC
+
+[Cycle 389 · A receptor increase also seen after seizures](../protection_activation_recovery/select389.md) · [Paired review](2026-12-31.28.json)
+
+Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ.

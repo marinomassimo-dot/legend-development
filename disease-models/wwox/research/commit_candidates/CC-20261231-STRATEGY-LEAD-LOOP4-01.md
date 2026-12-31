@@ -29,3 +29,11 @@ The apparent best intermediate pause fails to beat 4 s on held-out mouse trains.
 ### [Cycle 387 · A good first return can hide an uncertain train](../protection_activation_recovery/return387.md)
 
 Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition. Healthy soma and fitted slice responses are distinct samples. The buffer intervention tested one component in a different epilepsy setting.
+
+### [Cycle 388 · Fewer contacts or less inhibition per surviving contact?](../protection_activation_recovery/contact388.md)
+
+C3ar1 merits a regional question. Neither excess inhibitory contact removal nor the direction of a complement intervention is established. Different animal preparations, sparse nuclei and unknown native GABA polarity leave the direction open.
+
+### [Cycle 389 · A receptor increase also seen after seizures](../protection_activation_recovery/select389.md)
+
+Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ. Different ages, regions and models. A cell label or precursor transcript does not identify a released peptide.

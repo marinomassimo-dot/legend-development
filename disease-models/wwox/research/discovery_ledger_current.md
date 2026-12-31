@@ -8680,3 +8680,25 @@ Leads staged in the candidates of `BATCH_20261019_003` (groups H3, H4 and H5). A
 - **Transfer limit to WWOX:** Healthy soma and fitted slice responses are distinct samples. The buffer intervention tested one component in a different epilepsy setting.
 - [Cycle 387 · A good first return can hide an uncertain train](protection_activation_recovery/return387.md) · RP-082
 - **Not medical advice.**
+
+### DL-MECH-482 — Does selective C3aR regulation mark excessive removal of still useful inhibitory contacts?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 388 · RP-082.
+- **Causal statement:** If removal is causal, excess engulfment per viable bouton should precede contact loss and selective preservation should improve timed spike restraint.
+- **Falsifying experiment / counter:** Preserved contacts without timely target restraint, or receptor change only after loss, breaks the simple interpretation.
+- **Transfer limit to WWOX:** Different animal preparations, sparse nuclei and unknown native GABA polarity leave the direction open.
+- [Cycle 388 · Fewer contacts or less inhibition per surviving contact?](protection_activation_recovery/contact388.md) · RP-082
+- **Not medical advice.**
+
+### DL-MECH-483 — Does a Vgf-associated response change recurrent inhibition before useful output?
+
+- **Tag:** IPOTESI
+- **Status:** open
+- **Created:** 2026-12-31 · Strategy Lead · cycle 389 · RP-082.
+- **Causal statement:** A gain in contacts onto PV cells could coexist with impaired timed principal-cell inhibition.
+- **Falsifying experiment / counter:** No change in recurrent currents or in PV recruitment under matched input would weaken a functional interpretation of density.
+- **Transfer limit to WWOX:** Different ages, regions and models. A cell label or precursor transcript does not identify a released peptide.
+- [Cycle 389 · A receptor increase also seen after seizures](protection_activation_recovery/select389.md) · RP-082
+- **Not medical advice.**

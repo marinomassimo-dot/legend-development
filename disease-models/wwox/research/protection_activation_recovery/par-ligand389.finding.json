@@ -1,0 +1,29 @@
+{
+  "id": "par-ligand389",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "select389.md",
+  "line": 13,
+  "topics": [
+    "VGF",
+    "C3AR1"
+  ],
+  "related": [
+    "finding:par-peptide389",
+    "finding:par-opposite388"
+  ],
+  "context": "WWOX · cycle 389 · public research",
+  "endpoint": "Ligand limit",
+  "finding": "TLQP-21 can alter phagocytosis in mouse cells. Human macrophage responses raise a transfer objection.",
+  "limits": "No evidence for synapse-specific engulfment from these substrates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.28",
+  "evidence_sets": [
+    "pmid-31924226",
+    "pmid-36776827"
+  ],
+  "show_limits": true,
+  "source_blob": "b2abeb5a7e10a0a747d5fc90c7e2c1e31cd384e0",
+  "portfolio": "RP-082",
+  "pmid": "31924226"
+}

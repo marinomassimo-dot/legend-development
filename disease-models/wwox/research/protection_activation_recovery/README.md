@@ -651,3 +651,7 @@ Count correct responses per opportunity, omissions, errors and spontaneous activ
 [Cycle 386 · Does an intermediate pause outperform a longer rest?](interval386.md) · The apparent best intermediate pause fails to beat 4 s on held-out mouse trains. Keep longer rest and examine the actual followers.
 
 [Cycle 387 · A good first return can hide an uncertain train](return387.md) · Weakening for the held roscovitine and EGTA-AM control. A smaller delayed component may come at the expense of prompt inhibition.
+
+[Cycle 388 · Fewer contacts or less inhibition per surviving contact?](contact388.md) · C3ar1 merits a regional question. Neither excess inhibitory contact removal nor the direction of a complement intervention is established.
+
+[Cycle 389 · A receptor increase also seen after seizures](select389.md) · Acquired seizure and injury models reproduce C3ar1 increases. Vgf is higher across P47T forebrain but the deletion models differ.

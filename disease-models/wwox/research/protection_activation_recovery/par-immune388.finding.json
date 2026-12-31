@@ -1,0 +1,28 @@
+{
+  "id": "par-immune388",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact388.md",
+  "line": 7,
+  "topics": [
+    "C3AR1",
+    "WWOX",
+    "C3"
+  ],
+  "related": [
+    "finding:par-anatomy388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Hippocampal signal",
+  "finding": "Hippocampal coding ratios for C3ar1 are 1.983, 2.471 and 2.091 across mouse loss contrasts. Cortical Syn is 1.005.",
+  "limits": "Small groups from one study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "gse158681",
+    "gse158682"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082"
+}

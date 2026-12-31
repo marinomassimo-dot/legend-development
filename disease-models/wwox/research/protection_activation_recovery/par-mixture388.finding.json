@@ -1,0 +1,29 @@
+{
+  "id": "par-mixture388",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact388.md",
+  "line": 13,
+  "topics": [
+    "C3AR1",
+    "Microglia"
+  ],
+  "related": [
+    "finding:par-cross388",
+    "finding:par-immune388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Cell mixture",
+  "finding": "None of the 100 nearest healthy microglial profiles reach the same minimum across three loss contrasts and P47T hippocampus.",
+  "limits": "Selected gene and related tissues. Cell states can still account for the difference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "gse52564",
+    "gse158681",
+    "gse215425"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082"
+}

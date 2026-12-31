@@ -1,0 +1,26 @@
+{
+  "id": "par-probed389",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select389.md",
+  "line": 15,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-anatomy388"
+  ],
+  "context": "WWOX · cycle 389 · public research",
+  "endpoint": "Which connections count",
+  "finding": "In a selected near cohort, onset within 1.5 ms in 83/314 candidate pairs or 83/85 inhibitory pairs with latency.",
+  "limits": "Negative calls, missing timing and variable probing. No trial jitter measure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.28",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "source_blob": "b2abeb5a7e10a0a747d5fc90c7e2c1e31cd384e0",
+  "portfolio": "RP-082"
+}

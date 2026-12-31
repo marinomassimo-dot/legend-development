@@ -1,0 +1,28 @@
+{
+  "id": "par-anatomy388",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "contact388.md",
+  "line": 5,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "AIF1"
+  ],
+  "related": [
+    "finding:par-continuity387"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Anatomy",
+  "finding": "Fewer PV labelled cells and increased IBA-1 area overlap in CA1.",
+  "limits": "No count of functional contacts per surviving axon.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "pmid-30290271"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082",
+  "pmid": "30290271"
+}

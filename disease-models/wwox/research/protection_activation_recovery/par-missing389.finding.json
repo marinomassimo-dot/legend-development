@@ -1,0 +1,27 @@
+{
+  "id": "par-missing389",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select389.md",
+  "line": 5,
+  "topics": [
+    "C3AR1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:par-place388"
+  ],
+  "context": "WWOX · cycle 389 · public research",
+  "endpoint": "Sparse control",
+  "finding": "Only six KO C3ar1 detections remain on stringent overlap. No microglia carrying Wwox guides in the second resource.",
+  "limits": "Sparse nuclear RNA and absent support cannot test cell-autonomous changes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.28",
+  "evidence_sets": [
+    "gse158684",
+    "ucsc-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "source_blob": "b2abeb5a7e10a0a747d5fc90c7e2c1e31cd384e0",
+  "portfolio": "RP-082"
+}

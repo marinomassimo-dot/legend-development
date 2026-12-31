@@ -1,0 +1,27 @@
+{
+  "id": "par-count388",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "contact388.md",
+  "line": 9,
+  "topics": [
+    "C3AR1",
+    "C3"
+  ],
+  "related": [
+    "finding:par-immune388"
+  ],
+  "context": "WWOX · cycle 388 · public research",
+  "endpoint": "Reprocessing",
+  "finding": "Published normalized rows preserve the direction in hippocampus with different magnitudes.",
+  "limits": "The same mice contribute. No receptor activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.27",
+  "evidence_sets": [
+    "pmid-33914858"
+  ],
+  "show_limits": true,
+  "source_blob": "d2cdcaa918da277fbc1e07ba5015f55635a2f507",
+  "portfolio": "RP-082",
+  "pmid": "33914858"
+}

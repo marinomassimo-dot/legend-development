@@ -1,0 +1,27 @@
+{
+  "id": "par-acquired389",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "select389.md",
+  "line": 7,
+  "topics": [
+    "C3AR1",
+    "C3"
+  ],
+  "related": [
+    "finding:par-immune388"
+  ],
+  "context": "WWOX · cycle 389 · public research",
+  "endpoint": "Acquired response",
+  "finding": "At 12 h after pilocarpine both C3ar1 and C3 rise more than ninefold in CA1. NeuN-negative C3ar1 is about twofold in a separate kainate series.",
+  "limits": "Different sources including pooled RNA. Does not date the Wwox signal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-31.28",
+  "evidence_sets": [
+    "gse241219",
+    "gse138100"
+  ],
+  "show_limits": true,
+  "source_blob": "b2abeb5a7e10a0a747d5fc90c7e2c1e31cd384e0",
+  "portfolio": "RP-082"
+}
