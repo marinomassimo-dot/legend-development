@@ -31,7 +31,7 @@
     "LL4-KE-GAP-20261230 cycle 42, DL-MECH-449, public context since, new explicit operator start"
   ],
   "DELIVERABLE": "disease-models/wwox/research/inhibitory_events_20261231/",
-  "CURRENT_STATE": "Check pathway specificity, auxiliary subunits and adverse channel effects.",
+  "CURRENT_STATE": "Look at putative inhibitory subtypes and the joint GIRK signal.",
   "HANDOFFS": {
     "E1-F": {
       "utc": "2026-12-31T10:54:14+00:00",
@@ -62,6 +62,11 @@
       "utc": "2026-12-31T13:12:45+00:00",
       "status": "received",
       "detail": "echo47gal Explore First 3.5 Experimental, Galeno 2.0. Inherited historical requests, no blind credit. Identified endogenous vs agonist mismatch in piriform cortex, CGP55845 probe and CGP36216 comparison. Verify primary."
+    },
+    "E52-G": {
+      "utc": "2026-12-31T13:17:44+00:00",
+      "status": "dispatched",
+      "detail": "One high-effort host background reader echo52gal, fork_turns none. Explore First and Galeno methods, distinct GIRK pharmacology and functional counterevidence. Deadline 13:33 UTC."
     }
   },
   "AUTHORISED_QUEUE": {
@@ -1595,6 +1600,36 @@
           "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n51.md"
         }
       ]
+    },
+    "OBJ_52": {
+      "order": 52,
+      "steps": [
+        {
+          "step": "What do Kctd12 and Kctd16 do separately?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Do concentrations and time change the sign?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Can equal peak mask an altered tail?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Which activation control is needed?",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        },
+        {
+          "step": "Capture checks, route and next questions.",
+          "status": "DONE",
+          "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md"
+        }
+      ]
     }
   },
   "SINAPSI": {
@@ -2010,6 +2045,14 @@
     "decision": "B2 and B1 joint counts largely follow marginals. Kcnj3 decline may qualify a shared postsynaptic control.",
     "gap": "GIRK composition and kinetics unresolved.",
     "next": "Check pathway specificity, auxiliary subunits and adverse channel effects.",
+    "release": "Local only"
+  },
+  "WAVE_52_RESULT": {
+    "utc": "2026-12-31T13:18:25+00:00",
+    "evidence": "disease-models/wwox/research/inhibitory_events_20261231/n52.md",
+    "decision": "Brief current peak, offset and sustained desensitization can move separately.",
+    "gap": "No direction in Wwox.",
+    "next": "Look at putative inhibitory subtypes and the joint GIRK signal.",
     "release": "Local only"
   }
 }
