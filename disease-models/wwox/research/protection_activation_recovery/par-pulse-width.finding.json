@@ -1,0 +1,27 @@
+{
+  "id": "par-pulse-width",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "three_rates.md",
+  "source_blob": "36f0a42f9be0fedc115d8f5e8a2fef15e536c771",
+  "line": 11,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-three-rates",
+    "finding:par-frequency-bounds"
+  ],
+  "context": "Allen r2.1 mouse PV to excitatory recordings, 250 ms pause, no Wwox intervention.",
+  "endpoint": "Does the visibility contrast survive fixed stimulus width?",
+  "finding": "On 31 shared short-pulse links the 50 minus 100 Hz follower acceptance difference is +3.72 points. All 24 long-pulse links have zero accepted 100 Hz followers.",
+  "limits": "Post hoc. Width groups differ in membership. Three mixed links excluded. Rejection does not establish release failure.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2027-01-01.1",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-082"
+}
