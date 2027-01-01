@@ -62,6 +62,10 @@ def decision_preview(row, entry):
     parts = ['<div class="decision-preview">']
     parts.append('<p><strong>What would change the decision?</strong> '+e(row["test"])+'</p>')
     if entry:
+        if "delivery_penalty" in entry:
+            value = entry["delivery_penalty"]
+            penalty = "On hold" if value is None else str(value)
+            parts.append('<p><strong>Additional delivery penalty</strong> · '+e(penalty)+'</p>')
         parts.append('<p class="base-only"><strong>Delivery constraint</strong> · '+e(entry["reason"])+'</p>')
         if entry["test"] != row["test"]:
             parts.append('<p><strong>Exposure or comparison needed</strong> · '+e(entry["test"])+'</p>')

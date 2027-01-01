@@ -498,7 +498,7 @@ def evidence_sets(row, path):
     return sets
 
 
-def classified_findings(g, records, files, root):
+def classified_findings(g, records, files, root, citations=None):
     """Only explicit, version-bound statements may create scientific navigation edges."""
     notes = portfolio_notes(g, files)
     current = set()
@@ -555,6 +555,8 @@ def classified_findings(g, records, files, root):
         # Public, reviewed metadata only. One analysis can reuse several inputs.
         # Do not infer independence from a missing key or from distinct analysis IDs.
         details["source_blob"] = files[source]
+        if citations is not None and source not in citations:
+            citations[source] = list(consultation_context.cited_supplements(body))
         dossier_notes = consultation.annotations(body.splitlines())
         if dossier_notes:
             details["dossier_notes"] = dossier_notes
@@ -668,7 +670,8 @@ def build(root, commit, files):
             capabilities(g, path, body, files)
         else:
             sections(g, path, body)
-    review = classified_findings(g, findings, files, root)
+    citations = {}
+    review = classified_findings(g, findings, files, root, citations)
     reviewed_corrections(g, corrections, review)
     # A citation is navigable even if this tree has no matching deep-dive manifest.
     for _, target, _, _, _ in g.pending:
@@ -691,7 +694,7 @@ def build(root, commit, files):
                 for path, row in findings if row.get("withdrawn") or row.get("superseded_by")}
     return consultation_context.enrich(consultation.attach({"commit": commit, "finding_review": review, "inactive": inactive, "nodes": g.nodes,
                                 "edges": g.edges, "coverage": dict(g.coverage),
-                                "unresolved": dict(g.unresolved)}), ledger)
+                                "unresolved": dict(g.unresolved)}), ledger, citations)
 
 
 def compound_register(g, path, body, files):

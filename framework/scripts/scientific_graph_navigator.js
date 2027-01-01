@@ -1017,7 +1017,11 @@ const navigatorMap = (() => {
       if (l.id !== n.id && g.nodes[l.id]) nodeRow(panel, l.id, citation);
       else {
         panel.append(line);
-        if (l.status === 'receipt mention') panel.append(make('small', l.scope));
+        if (l.status === 'receipt mention') {
+          panel.append(make('small', l.scope));
+          for (const ref of l.dossier_mentions || []) panel.append(make('p', ref.panel + ' · dossier line ' + ref.line));
+          if (l.supplement_review) panel.append(make('p', 'Supplement · ' + l.supplement_review));
+        }
       }
     }
     if (!locators.length) panel.append(make('p', 'No passage linked here. Check the original source.'));
@@ -1032,6 +1036,7 @@ const navigatorMap = (() => {
         check.append(make('p', 'Dossier · ' + item.relation + ' · line ' + item.line + ' · ' + item.text));
       } else if (g.nodes[item.id]) nodeRow(check, item.id, item.qualification || item.next_action || item.relation || 'Decision');
     }
+    for (const c of review.checks || []) check.append(make('p', 'Dossier check · ' + c.relation + ' · line ' + c.line + ' · ' + c.text));
     const families = review.families;
     for (const id of families) {
       const key = 'evidence-set:' + id;
@@ -1055,7 +1060,8 @@ const navigatorMap = (() => {
             inputs.length && families.length ? 'No declared overlap' : 'Overlap unknown';
           const via = hop === 2 ? 'via ' + prior : '';
           const common = [...topics(data)].filter(term => target.has(term));
-          candidates.push([id, [overlap, via, data.endpoint, data.evidence_scope].filter(Boolean).join(' · '), common.length, hop]);
+          const checks = (data.consultation?.checks || []).map(c => 'Check ' + c.relation + ' at dossier line ' + c.line + ' · ' + c.text);
+          candidates.push([id, [overlap, via, data.endpoint, data.evidence_scope, ...checks].filter(Boolean).join(' · '), common.length, hop]);
         }
       }
       frontier = next;

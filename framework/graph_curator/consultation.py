@@ -40,7 +40,7 @@ def annotations(lines):
     """Only unambiguous dossier-level headings. Keep their origin separate from finding claims."""
     recorded = defaultdict(list)
     for line, text in enumerate(lines, 1):
-        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Unresolved|Reopen)\.\*\* (.+)$",
+        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
                          text, re.I)
         if match:
             name, value = match.groups()
@@ -91,10 +91,13 @@ def attach(graph):
         links = adjacent[node["id"]]
         papers = [key for key, rel, _, _ in links if rel == "analysis linked to study"]
         locators, objections, assumptions, decisions = [], [], [], []
+        checks = []
         for annotation in d.get("dossier_notes", []):
             relation = annotation["relation"]
             item = dict(annotation, path=node["path"], scope="dossier")
-            if relation in ("risk", "objection"):
+            if relation in ("specificity", "sensitivity", "counterexample"):
+                checks.append(item)
+            elif relation in ("risk", "objection"):
                 objections.append(item)
             elif relation == "assumption":
                 assumptions.append(item)
@@ -134,7 +137,7 @@ def attach(graph):
         locators.extend(row for row in d.get("consultation", {}).get("locators", [])
                         if row.get("status") == "receipt mention")
         d["consultation"] = dict(
-            locators=locators, objections=objections, families=d.get("evidence_sets", []),
+            locators=locators, objections=objections, checks=checks, families=d.get("evidence_sets", []),
             assumptions=assumptions, decision=decisions, unresolved=d.get("evidence_scope", ""),
             papers=papers, source_blob=d.get("source_blob", ""),
             related=sorted({key for key, rel, _, _ in links if rel == "related question only"
@@ -169,7 +172,7 @@ def combination(review, id):
                 test=row["test"], assessment=row["assessment"], evidence=row["evidence"],
                 findings=row["findings"], papers=row["papers"],
                 delivery={k: adjusted[k] for k in ("rank", "base_rank", "delivery", "reason",
-                                                    "test", "tier", "penalty", "transfer_sources")
+                                                    "test", "tier", "delivery_penalty", "mechanism_band", "transfer_sources")
                           if k in adjusted} if adjusted else None,
                 exposure=components, record=row.get("record"),
                 scope="Listed alternatives are catalogue entries. Check the actual comparison.")
@@ -278,7 +281,10 @@ def evidence(records, ident):
              and ":".join(n["id"].split(":")[:2]) in papers]
     items.sort(key=lambda r: (r["path"], int(re.search(r"\[(\d+)\]", r["anchor"])[1])
                               if re.fullmatch(r"entries\[\d+\]", r.get("anchor", "")) else -1))
-    return dict(papers=papers, dossier_inputs=secondary, receipt_mentions=mentions, inventory="indexed passages only", items=items,
+    return dict(papers=papers, dossier_inputs=secondary, receipt_mentions=mentions,
+                receipt_mention_count=len(mentions),
+                verified_link_count=sum(r.get("status") == "verified" for r in selected.get("locators", [])),
+                inventory="indexed passages only", items=items,
                 sources=[origin(records[paper]) for paper in papers if paper in records],
                 coverage="partial or unknown" if items else "no passages indexed",
                 scope="Source metadata only. Open the full document for coverage and comparators. "
@@ -371,7 +377,8 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                 comparison = {key: comparison[key] for key in ("id", "components", "rank", "limit",
                                                                "test", "alternatives", "record")}
                 if adjusted:
-                    comparison["delivery"] = {key: adjusted[key] for key in ("rank", "reason", "test")}
+                    comparison["delivery"] = {key: adjusted[key] for key in
+                                              ("rank", "reason", "test", "delivery_penalty") if key in adjusted}
             return dict(result, comparison=comparison)
         row = next((r for r in review["ranking"] if r["id"] == ident), None)
         if not row:
@@ -428,9 +435,9 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
         details = dependencies(records, node, family)
         lateral = list(consultation_context.alternatives(records, node, family))
         return dict(result, **page(details.pop("items"), offset, limit), **details,
-                    objections=data.get("objections", []),
+                    objections=data.get("objections", []), checks=data.get("checks", []),
                     related_questions=page(lateral, offset, limit),
-                    navigation="Question links only. Check context, inputs and limits before inferring replication.")
+                    navigation="Question links only. Dossier checks are leads for review, not adjudicated objections. Verify sample overlap.")
     if view == "history":
         entries = list(data.get("decision", []))
         linked = [records[key] for key in data.get("related", []) if key in records]
