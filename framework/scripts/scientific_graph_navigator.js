@@ -991,6 +991,11 @@ const navigatorMap = (() => {
     );
   }
   function researchLinks(n, box) {
+    if (n.kind === 'dismissal_ledger') {
+      const memory = decisionMemory(n);
+      if (memory) box.append(memory);
+      return;
+    }
     const d = n.details || {}, review = d.consultation;
     if (!review && !/^PMID:\d{6,9}$/.test(n.id)) return;
     const panel = make('details', '');
@@ -1036,13 +1041,13 @@ const navigatorMap = (() => {
     check.append(make('summary', 'What could change this conclusion?'));
     box.append(check);
     if (review.unresolved) check.append(make('p', review.unresolved));
-    for (const item of [...review.objections, ...review.assumptions, ...review.decision]) {
+    for (const item of [...(review.objections || []), ...(review.assumptions || []), ...(review.decision || [])]) {
       if (item.scope === 'dossier' && item.text) {
         check.append(make('p', 'Dossier · ' + item.relation + ' · line ' + item.line + ' · ' + item.text));
       } else if (g.nodes[item.id]) nodeRow(check, item.id, item.qualification || item.next_action || item.relation || 'Decision');
     }
     for (const c of review.checks || []) check.append(make('p', 'Dossier check · ' + c.relation + ' · line ' + c.line + ' · ' + c.text));
-    const families = review.families;
+    const families = review.families || [];
     for (const id of families) {
       const key = 'evidence-set:' + id;
       const links = (adjacency.get(key) || []).filter(e => e.r === 'analyses input');

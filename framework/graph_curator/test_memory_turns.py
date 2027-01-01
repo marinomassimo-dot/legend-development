@@ -1,0 +1,104 @@
+"""Focused regressions for the decision history of combination reviews."""
+import json
+from pathlib import Path
+import unittest
+
+from memory_turns import turning_points
+
+
+def event(edition, rank=3, **changes):
+    return dict({"reviewed": "2026-12-31", "edition": edition, "rank": rank,
+                 "change": "Stable", "reason": "Same question", "assessment": "Open",
+                 "test": "Compare both singles", "limit": "Unknown uptake"}, **changes)
+
+
+class TurningPoints(unittest.TestCase):
+    def test_glutamine_pyruvate(self):
+        folder = Path(__file__).resolve().parents[2] / "disease-models/wwox/research/resilience_combinations"
+        key = "gln-pyruvate"
+        events = []
+        for version in ("2026-12-30.04", "2026-12-30.05", "2026-12-31.18", "2026-12-31.19"):
+            science = json.loads((folder / (version + ".json")).read_text())
+            delivery = json.loads((folder / "delivery" / (version + ".json")).read_text())
+            row = next(item for item in science if item["id"] == key)
+            day, number = version.split(".")
+            events.append(dict(row, reviewed=day, edition=int(number),
+                               updated_at=delivery["method"]["updated_at"]))
+        row = dict(events[-1], history=events[:-1])
+        result = turning_points(dict(ranking=[row], delivery=delivery), row, 0, 30)
+        moves = [item for item in result["items"] if item.get("rank_changed")]
+        self.assertEqual([(i["previous_rank"], i["rank"], i["change"]) for i in moves],
+                         [(24, 3, "Strengthened"), (23, 24, "Carried forward")])
+        self.assertIn("during-train failure", moves[0]["reason"])
+        self.assertIn("cycle 282", moves[1]["reason"])
+        self.assertEqual(moves[1]["history_offset"], 2)
+        self.assertIn("delivery", moves[1]["missing"])
+        self.assertEqual(moves[1]["previous_edition"]["edition"], 4)
+        self.assertEqual(moves[0]["delivery"]["tier"], "C")
+        self.assertIn("same exposure constraint", moves[0]["delivery"]["impact"])
+        self.assertIn("uptake", moves[0]["limit"])
+        self.assertIn("both singles", moves[0]["test"])
+
+    def test_stable_rank_changed_limit_and_pagination(self):
+        row = dict(event(4), id="ab", components=["A", "B"],
+                   history=[event(1), event(2), event(3)])
+        review = dict(ranking=[row], consultation_history={"ab": [
+            dict(index=0, limit="Old", test="Old test"),
+            dict(index=1, limit="New", test="New test")]})
+        for item in row["history"]:
+            del item["limit"], item["test"]
+        result = turning_points(review, row, 1, 1)
+        self.assertEqual((result["total"], result["offset"], result["omitted"]), (3, 1, 2))
+        change = result["items"][0]
+        self.assertFalse(change["rank_changed"])
+        self.assertEqual(change["before"], {"limit": "Old", "test": "Old test"})
+        self.assertEqual(change["history_offset"], 2)
+
+    def test_unknown_is_not_a_hold_or_a_carry_forward(self):
+        old = event(1, None)
+        del old["limit"], old["test"]
+        row = dict(event(2, None), id="ab", components=["A", "B"], history=[old])
+        review = dict(ranking=[row], delivery=dict(rows=[dict(
+            id="ab", rank=None, tier="H", delivery_penalty=None,
+            delivery_history=[dict(edition=1, rank=1, tier="A", status="New", prior=None)])]))
+        items = turning_points(review, row, 0, 10)["items"]
+        self.assertIsNone(items[1]["limit"])
+        self.assertIn("test", items[1]["missing"])
+        self.assertIsNone(items[1]["delivery"])
+        self.assertIsNone(items[0]["delivery"]["delivery_penalty"])
+        self.assertNotIn("delivery_penalty", items[0]["delivery"]["missing"])
+        self.assertIn("delivery_penalty", items[2]["delivery"]["missing"])
+        self.assertNotIn("rank", items[2])
+
+    def test_repeated_edition_number_cannot_join_different_days(self):
+        old = event(2, updated_at="2026-12-30T12:00:00Z", reviewed="2026-12-30")
+        row = dict(event(2, updated_at="2026-12-31T12:00:00Z"), id="ab",
+                   components=["A", "B"], history=[old])
+        delivery = dict(method=dict(updated_at=row["updated_at"]), rows=[dict(
+            id="ab", rank=7, tier="C", delivery_penalty=2, previous_delivery_rank=7,
+            delivery_history=[dict(edition=2, updated_at="2026-12-29T12:00:00Z",
+                                   rank=7, tier="C", status="New")])])
+        items = turning_points(dict(ranking=[row], delivery=delivery), row, 0, 10)["items"]
+        self.assertIsNone(items[1]["delivery"])
+        self.assertNotIn("history_offset", items[2])
+        self.assertEqual(items[2]["delivery"]["updated_at"], "2026-12-29T12:00:00Z")
+
+    def test_exact_omissions_and_independent_delivery_change(self):
+        row = dict(event(3, updated_at="t3"), id="abc", components=["A", "B", "C"],
+                   history=[event(1, updated_at="t1"), event(2, updated_at="t2")])
+        pairs = [dict(id="ab", components=["B", "A"]), dict(id="ac2", components=["A", "C2"])]
+        delivery = dict(method=dict(updated_at="t3"), rows=[dict(
+            id="abc", rank=1, tier="A", delivery_penalty=0, previous_delivery_rank=1,
+            delivery_history=[dict(edition=1, updated_at="t1", rank=7, tier="C", status="New"),
+                              dict(edition=2, updated_at="t2", rank=1, tier="A", prior=7)])])
+        items = turning_points(dict(ranking=[row, *pairs], delivery=delivery), row, 0, 10)["items"]
+        self.assertEqual([x["id"] for x in items[0]["alternatives"]], ["ab", None, None])
+        self.assertEqual(items[0]["delivery"]["delivery_penalty"], 0)
+        self.assertFalse(items[1]["rank_changed"])
+        self.assertTrue(items[1]["delivery"]["rank_changed"])
+        self.assertTrue(items[1]["delivery"]["tier_changed"])
+        self.assertNotIn("delivery_penalty", items[1]["delivery"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -269,6 +269,33 @@ def links(row, nodes):
     return '<ul><li>' + '</li><li>'.join(items) + '</li></ul>' + ' · '.join(sources)
 
 
+def review_changes(result, row):
+    """Reuse the same dated transitions as the agent reader. Keep full history below."""
+    from memory_turns import turning_points
+    if not result.get("consultation_history"):
+        return ""
+    changes = turning_points(result, row, 0, 6)
+    items = []
+    for event in changes["items"]:
+        delivery = event.get("delivery") or {}
+        date = event.get("updated_at") or delivery.get("updated_at") or event.get("reviewed") or "Date incomplete"
+        parts = []
+        if "rank" in event:
+            if event.get("rank_changed"):
+                parts.append(f'Mechanism {event["previous_rank"] or "Hold"} → {event["rank"] or "Hold"}')
+            parts.append(event.get("reason") or "Reason unavailable")
+            for field in event.get("before", {}):
+                parts.append(f'{field.title()} · {event["before"][field]} → {event.get(field)}')
+        if delivery:
+            parts.append("Delivery · " + (delivery.get("impact") or delivery.get("reason") or "See delivery review"))
+        items.append("<li><strong>" + escape(str(date)) + "</strong> · " +
+                     " · ".join(escape(str(p)) for p in parts) + "</li>")
+    return ('<details><summary>Decision history · selected changes</summary>'
+            '<p>Field edits or rank movements alone cannot establish new evidence. '
+            'Delivery reviews without matching timestamps are separate.</p><ol>' +
+            "".join(items) + f'</ol><small>{changes["omitted"]} other entries outside this preview.</small></details>')
+
+
 def render(result, nodes):
     e = escape
     rows = result["ranking"]
@@ -338,7 +365,7 @@ def render(result, nodes):
 <p><strong>{review_label(row)} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{detail}
 <h4>Related Atlas findings and study records</h4>
 <small>Links can describe individual components, different models or contrary findings. Several entries may reuse one study.</small>
-{links(row,nodes)}{past}</details></article>""")
+{links(row,nodes)}{review_changes(result,row)}{past}</details></article>""")
     template = Path(__file__).with_name("combinations.html").read_text()
     return (template.replace("REVIEWED_ON", review_label(result) + " · review " + str(result["edition"]))
             .replace("ACTIVE_COUNT", str(len(rows)-ties[None]))

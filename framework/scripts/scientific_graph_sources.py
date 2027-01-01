@@ -17,6 +17,8 @@ from registry_records import SOURCES, heading_lines, identity_token, parse_recor
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "graph_curator"))
 import consultation
 import consultation_context
+import memory_decisions
+import memory_conflicts
 
 BASE = "disease-models/wwox/"
 RESEARCH = BASE + "research/"
@@ -150,6 +152,8 @@ def registries(g, path, body):
         fields = dict(record.fields())
         label = fields.get("Title", record.record_id)
         details = {k: v for k, v in fields.items() if QUALIFIER.search(k)}
+        if stem == "dismissal_ledger_current":
+            details["dismissal_steps"] = memory_decisions.dismissal(record)
         g.node(nid, stem.removesuffix("_current"), label, path, line=record.line,
                anchor=record.record_id, status=fields.get("Status", ""), details=details)
         g.references(nid, record.match_text, path + "#" + record.record_id)
@@ -558,6 +562,9 @@ def classified_findings(g, records, files, root, citations=None):
         details["source_blob"] = files[source]
         if citations is not None and source not in citations:
             citations[source] = list(consultation_context.cited_supplements(body))
+        mentions = memory_conflicts.extract(body)
+        if mentions:
+            details["phase_mentions"] = mentions
         dossier_notes = consultation.annotations(body.splitlines())
         if dossier_notes:
             details["dossier_notes"] = dossier_notes
@@ -685,6 +692,7 @@ def build(root, commit, files):
     for n in list(g.nodes.values()):
         if n["kind"] in ("research strand", "evidence chain"):
             g.link(hub, n["id"], "navigation only", n["path"])
+    memory_decisions.link_premises(g)
     g.finish()
     # A linked finding can sort after its source. Use the same targets as finish().
     for start, target, kind, _, _ in g.pending:

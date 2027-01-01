@@ -1,6 +1,8 @@
 """Optional, revision-bound views over the existing public graph and combination reviews."""
 from collections import defaultdict
 import consultation_context
+import memory_decisions
+import memory_conflicts
 from itertools import combinations
 import json
 import re
@@ -9,8 +11,9 @@ class ConsultationError(ValueError):
     """Fixed, actionable messages for readers. Never include a path or a user value."""
 
 
+MEMORY_VIEWS = ("why", "revive", "what_if", "turning_points", "conflicts", "analogies")
 VIEWS = ("brief", "locators", "evidence", "dependencies", "changes", "history",
-         "search", "unresolved", "combination")
+         "search", "unresolved", "combination") + MEMORY_VIEWS
 # Retrieval hints only. A protein name, a gene symbol and a preparation retain their types.
 ALIASES = (
     ("Miro1", "protein", "RHOT1", "gene", "encoded by"),
@@ -70,12 +73,21 @@ def annotations(lines):
     """Only unambiguous dossier-level headings. Keep their origin separate from finding claims."""
     recorded = defaultdict(list)
     for line, text in enumerate(lines, 1):
-        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
+        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Necessary premise|Contributory premise|Accessory premise|Alternative(?: route| mechanism| controls| denominator)?|Rival(?: circuits| that fits)?|Deferred|Correction|Restriction|Comparator change|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
                          text, re.I)
         if match:
             name, value = match.groups()
-            recorded[name.lower()].append(dict(line=line, text=value, relation=name.lower()))
-    return [items[0] for items in recorded.values() if len(items) == 1]
+            tag = name.lower()
+            item = dict(line=line, text=value, relation=tag)
+            if tag.endswith(" premise"):
+                item.update(relation="assumption", role=tag.split()[0])
+            if tag.startswith(("alternative", "rival")):
+                tag = "alternative"
+                item.update(relation=tag, heading=name)
+            recorded[tag].append(item)
+    return [item for tag, items in recorded.items()
+            if len(items) == 1 or tag.endswith(" premise") or tag in ("alternative", "deferred")
+            for item in items]
 
 
 def fields(node):
@@ -116,6 +128,9 @@ def attach(graph):
                 adjacent[b].append((a, relation, basis, note))
     for node in nodes.values():
         d = node["details"]
+        if node["kind"] == "dismissal_ledger":
+            memory_decisions.attach(node)
+            continue
         if node["kind"] not in ("classified finding", "disease assertions", "drug assertions"):
             continue
         links = adjacent[node["id"]]
@@ -131,7 +146,8 @@ def attach(graph):
                 objections.append(item)
             elif relation == "assumption":
                 assumptions.append(item)
-            elif relation in ("decision", "reopen"):
+            elif relation in ("decision", "reopen", "alternative", "unresolved", "deferred",
+                              "correction", "restriction", "comparator change"):
                 decisions.append(item)
         for key, relation, basis, note in links:
             other = nodes[key]
@@ -168,7 +184,8 @@ def attach(graph):
                                    "qualification": note, "context": data.get("context", ""),
                                    "endpoint": data.get("endpoint", "")})
             elif relation in ("depends on assumption", "assumes"):
-                assumptions.append({**origin(other), "relation": relation, "basis": basis})
+                if other["kind"] != "documented premise":
+                    assumptions.append({**origin(other), "relation": relation, "basis": basis})
             elif relation == "classified finding" and other["kind"] == "research portfolio":
                 decisions.append({**origin(other), "scope": "portfolio"})
         if papers and node["kind"] == "classified finding":
@@ -182,13 +199,16 @@ def attach(graph):
         # Reprojection after publishing can change graph links but keeps dossier-level mentions.
         locators.extend(row for row in d.get("consultation", {}).get("locators", [])
                         if row.get("status") == "receipt mention")
+        # Reproject only previously screened, explicitly linked denominator metadata.
         d["consultation"] = dict(
+            phase_mentions=d.get("consultation", {}).get("phase_mentions", []),
             locators=locators, objections=objections, checks=checks, families=d.get("evidence_sets", []),
             assumptions=assumptions, decision=decisions, unresolved=compact(node).get("evidence_scope", ""),
             papers=papers, source_blob=d.get("source_blob", ""),
             related=sorted({key for key, rel, _, _ in links if rel == "related question only"
                      and nodes[key]["kind"] == "classified finding"}))
-    return graph
+    graph["memory_views"] = list(MEMORY_VIEWS)
+    return memory_conflicts.attach(graph)
 
 
 def history_limits(folder, review):
@@ -451,12 +471,41 @@ def compare(before, after, ident="", inactive=None):
 
 def consult(records, revision, view="brief", node_id="", query="", family="", since="",
             offset=0, limit=3, previous=None, review=None, inactive=None):
+    """Distinguish empty navigation from an experimental result, including on legacy maps."""
+    result = _consult(records, revision, view, node_id, query, family, since,
+                      offset, limit, previous, review, inactive)
+    if result.get("total") != 0 or view in ("changes", "combination", "brief"):
+        return result
+    node = records.get(node_id)
+    if node:
+        result["source"] = origin(node)
+    if query or view in ("search", "analogies", "conflicts"):
+        reason = "no matching indexed record"
+    elif node and view in ("history", "why", "dependencies", "what_if", "revive") and node["kind"] not in (
+            "classified finding", "disease assertions", "drug assertions", "dismissal_ledger",
+            "documented premise", "research portfolio", "research need", "open question"):
+        reason = "view unavailable for this record kind"
+    elif node and (not fields(node).get("consultation") or view == "what_if"):
+        reason = "insufficient indexed metadata"
+    else:
+        reason = "no documented link for this request"
+    result["empty_reason"] = reason
+    return result
+
+
+def _consult(records, revision, view="brief", node_id="", query="", family="", since="",
+            offset=0, limit=3, previous=None, review=None, inactive=None):
     if view not in VIEWS or not 1 <= limit <= 30 or offset < 0:
         raise ConsultationError("Choose a view, nonnegative offset and limit 1–30")
-    if (family and view != "dependencies" or since and view != "changes"
-            or query and view not in ("search", "unresolved")):
-        raise ConsultationError("Use family with dependencies, since with changes and query with search or unresolved")
+    if (family and view not in ("dependencies", "what_if") or since and view != "changes"
+            or query and view not in ("search", "unresolved", "what_if", "conflicts", "analogies", "revive")):
+        raise ConsultationError("Unsupported filter for this view. Check the consultation examples.")
     result = dict(revision=revision, view=view)
+    if view == "analogies":
+        from memory_analogies import analogies
+        return dict(result, **analogies(records, node_id, query, offset, limit))
+    if view == "conflicts":
+        return dict(result, **memory_conflicts.conflicts(records, node_id, query, offset, limit))
     if view == "changes":
         if not since or previous is None:
             raise ConsultationError("Select an available previous revision")
@@ -474,7 +523,7 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                        for key in old if key != "revision" and old[key] != new[key]}
             return dict(result, since=since, id=ident, fields=changes)
         return dict(result, since=since, **page(compare(previous, records, node_id, inactive), offset, limit))
-    if view in ("brief", "combination", "history") and review is not None:
+    if view in ("brief", "combination", "history", "turning_points") and review is not None:
         if review["revision"] != revision:
             raise ConsultationError("Combination revision mismatch")
         ident = node_id.removeprefix("combination:")
@@ -491,11 +540,16 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
         row = next((r for r in review["ranking"] if r["id"] == ident), None)
         if not row:
             raise ConsultationError("Unknown combination ID")
+        if view == "turning_points":
+            from memory_turns import turning_points
+            return dict(result, id=ident, **turning_points(review, row, offset, limit))
         history = combination_history(review, row)
         return dict(result, id=ident, **page(history, offset, limit))
     node = records.get(node_id)
     if node_id and not node:
         raise ConsultationError("Unknown record in this revision")
+    if view == "revive":
+        return dict(result, **memory_decisions.revival(records, node_id, query, offset, limit))
     if view == "search":
         hits = search(records, query, node)
         return dict(result, suggestions=hits["suggestions"], **page(hits["matches"], offset, limit))
@@ -516,6 +570,10 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                             record = compact(other)
                             items.append(dict(record, reason="related observation",
                                               question=record.get("evidence_scope", "")))
+            elif n["kind"] == "dismissal_ledger":
+                for trigger in memory_decisions.notes(n).get("triggers", []):
+                    items.append(dict(compact(n), reason="recorded trigger, check latest disposition",
+                                      question=trigger.get("text", "Open the source"), trigger=trigger))
             elif n["kind"] in ("research need", "open question") and n.get("status", "").casefold() not in {
                     "concluded", "done", "closed", "cancelled", "superseded", "resolved"}:
                 items.append(dict(compact(n), reason="question", question=n["label"]))
@@ -525,6 +583,10 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                     **page(sorted(items, key=lambda x: x["id"]), offset, limit))
     if not node:
         raise ConsultationError("Supply the exact node ID")
+    if view == "why":
+        return dict(result, **memory_decisions.why(node, offset, limit))
+    if view == "what_if":
+        return dict(result, **memory_decisions.counterfactual(records, node, query, family, offset, limit))
     if view == "evidence":
         details = evidence(records, node_id)
         return dict(result, **page(details.pop("items"), offset, limit), **details)
@@ -541,6 +603,11 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
         return dict(result, **page(data.get("locators", []), offset, limit),
                     scope="Only explicit links. Missing locators leave verification open.")
     if view == "dependencies":
+        if node["kind"] == "dismissal_ledger":
+            if family:
+                raise ConsultationError("Select a documented premise for this dismissal.")
+            return dict(result, **page(data.get("assumptions", []), offset, limit),
+                        scope="Recorded premises. Check the source before applying a different context.")
         details = dependencies(records, node, family)
         lateral = list(consultation_context.alternatives(records, node, family))
         return dict(result, **page(details.pop("items"), offset, limit), **details,
