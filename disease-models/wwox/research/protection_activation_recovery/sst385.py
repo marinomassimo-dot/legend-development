@@ -24,7 +24,7 @@ def report(x,out):
     for arm,tag,t,z in read(x):
         n=z.shape[-1]
         def metrics(a):
-            signs=a@np.array(list(itertools.product([-1,1],repeat=n))).T
+            signs=a @ np.array(list(itertools.product([-1,1],repeat=n))).T
             p=np.mean(abs(signs)>=abs(sum(a))-1e-8)
             omit=(sum(a)-a)/(n-1)
             return [a.mean(),a.std(ddof=1)/np.sqrt(n),sum(a<0),omit.min(),omit.max(),p]

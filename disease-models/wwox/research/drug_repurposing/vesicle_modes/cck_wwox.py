@@ -42,7 +42,7 @@ def run(p,r,m,out):
                         exp+=h*x[s][~wt[s]].mean()
                         if t:opps.append(a['source'][s[0]])
                     k=int((x[matched]&wt[matched]).sum());assert abs(pm.sum()-1)<1e-8
-                    test.append([reg,mode,a['labels'][ctrl],key,wt[matched].sum(),(~wt[matched]).sum(),len(set(opps)),k,exp,pm@np.arange(len(pm)),pm[0],pm[:k+1].sum(),pm[k:].sum()])
+                    test.append([reg,mode,a['labels'][ctrl],key,wt[matched].sum(),(~wt[matched]).sum(),len(set(opps)),k,exp,pm @ np.arange(len(pm)),pm[0],pm[:k+1].sum(),pm[k:].sum()])
     write('cck_arms','region gate arm n positive mice litters Slc17a8 Wwox UMIs',summaries)
     write('cck_opportunity','region match reference gate wwox controls miceDetected obs ctrlExpectation fixedMarginExpectation probabilityZero lower upper',test)
 if __name__=='__main__':run(*map(Path,sys.argv[1:]))

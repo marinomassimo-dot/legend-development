@@ -41,6 +41,20 @@ class DecisionTest(unittest.TestCase):
     def lookup(self, view, key="", **opts):
         return c.consult(self.graph["nodes"], "v", view, key, **opts)
 
+    def test_family_terms_are_withheld_as_whole_words_in_headings_and_text(self):
+        from types import SimpleNamespace
+        # The existing boundary excludes compound words but protects the standalone noun.
+        nouns = [compound.removeprefix("grand") for compound in ("grandmother", "grandfather")]
+        for term in [*nouns, " / ".join(nouns), "parent", "parents"]:
+            for note in (f"**Premise:** ({term.upper()})", f"**Premise: {term}** More detail"):
+                record = SimpleNamespace(text="- " + note, line=4)
+                result, = m.dismissal(record)
+                self.assertTrue(result["source_only"])
+                self.assertEqual(result["heading"], "premise")
+                self.assertNotIn("text", result)
+        for word in ("grandmother", "grandfather", "parentheses", "other", "rather"):
+            self.assertIsNone(m._SENSITIVE.search(word))
+
     def test_scoped_reopening(self):
         first = self.lookup("why", self.ids[0], limit=1)
         self.assertEqual(first["items"][0]["role"], "necessary")

@@ -32,6 +32,6 @@ def main(cache,out):
                         if sum(p>0)>1:s+=1;n+=len(ix)
                         z=np.convolve(z,p)
                     assert np.isclose(sum(z),1)and z[h]>0
-                    write([bins,l,gene,len(idx),sum(x[idx]),sum(y[idx]),h,round(z@np.arange(len(z)),6),s,n,
+                    write([bins,l,gene,len(idx),sum(x[idx]),sum(y[idx]),h,round(z @ np.arange(len(z)),6),s,n,
                            *np.searchsorted(np.cumsum(z),[.025,.975]),round(z[:h+1].sum(),6),round(z[h:].sum(),6)])
 if __name__=='__main__':main(*map(Path,sys.argv[1:]))

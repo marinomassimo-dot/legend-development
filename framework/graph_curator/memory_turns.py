@@ -40,6 +40,40 @@ def _delivery_change(event, previous):
     return result
 
 
+def _new_tie(review, item):
+    """Report a single observed insertion, separately from the author's judgment."""
+    prior = item.get("previous_edition") or {}
+    day, edition = item.get("reviewed"), item.get("edition")
+    if (item.get("change") != "Carried forward" or not day or day != prior.get("reviewed")
+            or not isinstance(edition, int) or prior.get("edition") != edition - 1
+            or not item.get("previous_rank") or item["rank"] != item["previous_rank"] + 1):
+        return None
+    before, after = {}, {}
+    candidates = []
+    for row in review["ranking"]:
+        events = [*row.get("history", []), row]
+        for index, event in enumerate(events):
+            if event.get("reviewed") != day or event.get("edition") not in (edition - 1, edition):
+                continue
+            group = after if event["edition"] == edition else before
+            if row["id"] in group or "rank" not in event:
+                return None
+            group[row["id"]] = event["rank"]
+            if group is after and not index and event.get("change") == "New":
+                candidates.append(row)
+    if len(candidates) != 1 or not before:
+        return None
+    entrant, = candidates
+    rank = after[entrant["id"]]
+    if (not rank or rank >= item["previous_rank"] or rank not in before.values()
+            or set(after) != set(before) | {entrant["id"]} or entrant["id"] in before):
+        return None
+    if any(after[key] != (old + (old > rank) if old else old) for key, old in before.items()):
+        return None
+    return dict(id=entrant["id"], label=entrant.get("label") or " + ".join(entrant["components"]),
+                tied_rank=rank)
+
+
 def turning_points(review, row, offset, limit):
     """Return newest decisions first, with offsets into the complete mechanism history."""
     from consultation import combination_history, page
@@ -95,7 +129,23 @@ def turning_points(review, row, offset, limit):
         items.append(item)
     items.extend({"delivery": event} for _, event in sorted(by_time.items(), reverse=True))
     items.extend(reversed(unmatched))
+    # Keep pagination untouched. Summaries reference existing events, never extra observations.
     result = page(items, offset, limit)
+    if offset == 0:
+        recent = []
+        for point in items:
+            if not point.get("rank_changed"):
+                continue
+            summary = {k: point.get(k) for k in ("history_offset", "reviewed", "updated_at",
+                      "edition", "previous_rank", "rank", "rank_changed", "change", "reason", "previous_edition")}
+            summary["delivery_impact"] = (point.get("delivery") or {}).get("impact")
+            entry = _new_tie(review, point)
+            if entry:
+                summary["new_tie"] = entry
+            recent.append(summary)
+            if len(recent) == 2:
+                break
+        result["recent_rank_changes"] = recent
     result["scope"] = ("Current and first records, changes in rank, assessment, limit or test, "
                        "selected judgment and delivery changes. Field changes may be editorial. "
                        "Missing delivery means no matching event in this export. "

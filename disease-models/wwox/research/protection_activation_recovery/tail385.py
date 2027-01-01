@@ -34,7 +34,7 @@ def split(vis,q,b,out):
                     used=np.unique(np.r_[idx,jdx]);n=len(used)
                     k=np.searchsorted(used,idx)*n+np.searchsorted(used,jdx)
                     a=w[:,used]
-                    def rec(v):return ((a@np.bincount(k,v,minlength=n*n).reshape(n,n))*a).sum(1)
+                    def rec(v):return ((a @ np.bincount(k,v,minlength=n*n).reshape(n,n))*a).sum(1)
                     den=rec(np.ones(len(i)));den[den==0]=np.nan
                     pull.append(np.stack([rec(v)/den for v in comp.T]))
                 draw=np.array(pull).mean(0);rm=np.array(loo).mean(0)

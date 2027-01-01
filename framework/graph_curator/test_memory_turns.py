@@ -39,6 +39,34 @@ class TurningPoints(unittest.TestCase):
         self.assertIn("uptake", moves[0]["limit"])
         self.assertIn("both singles", moves[0]["test"])
 
+    def test_preview_keeps_rank_changes_beyond_the_first_page(self):
+        from combinations import review_changes
+        row = dict(event(11, rank=1), id="ab", components=["A", "B"],
+                   history=[event(1, rank=2), event(2, change="Carried forward",
+                            reason="Assessment retained"),
+                            *[event(i, limit=f"Edit {i}") for i in range(3, 11)]])
+        peer = dict(event(2, rank=1), id="cd", components=["C", "D"],
+                    history=[event(1, rank=1)])
+        added = dict(event(2, rank=1, change="New"), id="ef", components=["E", "F"])
+        review = dict(ranking=[row, peer, added], consultation_history={"ab": []})
+        first = turning_points(review, row, 0, 1)
+        rest = turning_points(review, row, 1, 50)
+        self.assertEqual(first["items"] + rest["items"], turning_points(review, row, 0, 50)["items"])
+        self.assertNotIn("recent_rank_changes", rest)
+        self.assertEqual([x["rank"] for x in first["recent_rank_changes"]], [1, 3])
+        self.assertEqual(first["recent_rank_changes"][-1]["new_tie"]["id"], "ef")
+        preview = review_changes(review, row)
+        self.assertEqual(preview.count("Mechanism 2 → 3"), 1)
+        self.assertEqual(preview.count("Mechanism 3 → 1"), 1)
+        self.assertIn("Assessment retained", preview)
+        self.assertIn("E + F entered at joint rank 1", preview)
+        self.assertIn(f'{first["total"] - 7} other entries', preview)
+        peer["rank"] = 2
+        self.assertNotIn("new_tie", turning_points(review, row, 0, 1)["recent_rank_changes"][-1])
+        peer["rank"] = 1
+        added["history"] = [event(0, rank=2)]
+        self.assertNotIn("new_tie", turning_points(review, row, 0, 1)["recent_rank_changes"][-1])
+
     def test_stable_rank_changed_limit_and_pagination(self):
         row = dict(event(4), id="ab", components=["A", "B"],
                    history=[event(1), event(2), event(3)])

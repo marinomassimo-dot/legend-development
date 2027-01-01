@@ -11,7 +11,7 @@ _ROLES = (
     ("decision", r"check 20|verdict|verdetto|outcome|immediate outcome|conseguenza|decision|update|what reopened|what falls|why it is false"),
     ("alternative", r"unresolved|alternative|rival|deferred|next step|counterexample|objection|ipotesi alternativa"),
 )
-_SENSITIVE = re.compile(r"\b(?:proband\w*|patients?|pazient\w*|parents?|mother|father|index case|"
+_SENSITIVE = re.compile(r"\b(?:proband\w*|patients?|pazient\w*|parents?|(?:mo|fa)ther|index case|"
                         r"participant\w*|individual with|private|confidential|germline sample)\b|@|/home/", re.I)
 
 

@@ -52,7 +52,7 @@ def simulate(cache,n=50000,seed=301255):
             wt=np.ones(8)if method=='mass' else 1/obs[:,4]
             F,D,Rf,Rd,_=wt@obs
             y=(F/D)/(Rf/Rd)
-            values=(wt@st.reshape(8,-1)).reshape(n,6)
+            values=(wt @ st.reshape(8,-1)).reshape(n,6)
             assert values[:,0].min()>0
             samples=values[:,1:]/values[:,0,None]/(Rf/Rd)
             # Alternative conditional mean scaling of D, without synthetic new observations.
