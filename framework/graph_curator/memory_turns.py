@@ -40,6 +40,24 @@ def _delivery_change(event, previous):
     return result
 
 
+def _at_move(record, event, sparse):
+    """Prefer a dated original. Keep absent, explicit null and conflicting evidence distinct."""
+    if record.get("match") != "exact":
+        return None, record["match"]
+    if not event.get("updated_at") or record.get("updated_at") != event["updated_at"] or record["base_rank"] != event["rank"]:
+        return None, "conflict"
+    original = dict(record, edition=event["edition"])
+    if "previous_delivery_rank" in original:
+        original["prior"] = original.pop("previous_delivery_rank")
+    if sparse:
+        if any(sparse[k] != original[k] for k in ("rank", "tier", "impact") if k in sparse and k in original):
+            return None, "conflict"
+        if "status" in sparse:
+            original["status"] = sparse["status"]
+    state = "absent" if "impact" not in original else "null" if original["impact"] is None else "recorded"
+    return _delivery_change(original, {"tier": original.get("previous_tier")}), state
+
+
 def _new_tie(review, item):
     """Report a single observed insertion, separately from the author's judgment."""
     prior = item.get("previous_edition") or {}
@@ -81,6 +99,8 @@ def turning_points(review, row, offset, limit):
 
     history = combination_history(review, row)
     events, current = _delivery_events(review, row["id"])
+    archived = {r["index"]: r["delivery_at_move"]
+                for r in review.get("consultation_history", {}).get(row["id"], []) if "delivery_at_move" in r}
     by_time = {}
     unmatched = []
     previous = None
@@ -121,6 +141,10 @@ def turning_points(review, row, offset, limit):
                     delivery=delivery)
         if prior:
             item["previous_edition"] = {k: prior.get(k) for k in ("reviewed", "edition", "updated_at")}
+        record = archived.get(len(history)-1-index)
+        if record is not None and event.get("rank_changed"):
+            delivery, state = _at_move(record, event, delivery)
+            item.update(delivery=delivery, delivery_impact_status=state)
         if delivery is None:
             item["missing"].append("delivery")
         if index == 0:
@@ -138,7 +162,11 @@ def turning_points(review, row, offset, limit):
                 continue
             summary = {k: point.get(k) for k in ("history_offset", "reviewed", "updated_at",
                       "edition", "previous_rank", "rank", "rank_changed", "change", "reason", "previous_edition")}
-            summary["delivery_impact"] = (point.get("delivery") or {}).get("impact")
+            delivery = point.get("delivery") or {}
+            summary["delivery_impact"] = delivery.get("impact")
+            if "delivery_impact_status" in point:
+                summary["delivery_impact_status"] = point["delivery_impact_status"]
+                summary["delivery"] = delivery or None
             entry = _new_tie(review, point)
             if entry:
                 summary["new_tie"] = entry

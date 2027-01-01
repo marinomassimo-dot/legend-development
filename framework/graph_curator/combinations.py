@@ -295,10 +295,12 @@ def review_changes(result, row):
             parts.append(event.get("reason") or "Reason unavailable")
             for field in event.get("before", {}):
                 parts.append(f'{field.title()} · {event["before"][field]} → {event.get(field)}')
-        if event.get("delivery_impact"):
-            parts.append("Delivery · " + event["delivery_impact"])
-        if delivery:
-            parts.append("Delivery · " + (delivery.get("impact") or delivery.get("reason") or "See delivery review"))
+        if delivery or event.get("delivery_impact"):
+            impact = event.get("delivery_impact") or delivery.get("impact") or delivery.get("reason")
+            movement = ""
+            if delivery.get("match") == "exact" and delivery.get("rank_changed"):
+                movement = f'{delivery["previous_rank"] or "Hold"} → {delivery["rank"] or "Hold"} · '
+            parts.append("Delivery · " + movement + (impact or "See delivery review"))
         items.append("<li><strong>" + escape(str(date)) + "</strong> · " +
                      " · ".join(escape(str(p)) for p in parts) + "</li>")
     return ('<details><summary>Decision history · selected changes</summary>'
