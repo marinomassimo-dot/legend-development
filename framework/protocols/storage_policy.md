@@ -18,12 +18,38 @@ never the derived bytes. The repository carries the *index* of what is outside i
 | B. Public data that can be downloaded again | GEO/LINCS (`files/geo/GSE92742`, 22 GB), BrainSpan, reference tables | `files/geo`, `files/rsr6_*` | Keep a manifest beside it (accession, URL, file names, SHA-256, the script or command that fetches it, and the repository paths of the derived tables). Delete the raw bytes once the derived tables are committed and the fetch command is verified; re-download on demand. Operator approves each dataset once. |
 | C. Regenerable output | derived caches, rendered pages, `*_cache_*`, built page folders | `files/` | Never archived. Keep only the latest build; rebuild by the named command. Old builds are deleted at the next build. The Atlas catalog is NOT in this class (next row). |
 | F. Live database | `files/graph-curation/output/catalog.sqlite` and its folder (reviews, curation state, history; read by the curator and the Atlas MCP) | `files/graph-curation/output` | Never deleted and never swept. Not regenerable: it holds curation decisions. If space is needed, copy to the Mac; the VPS copy stays. Only its owner changes it. |
-| D. Scratch | `/tmp/legend-*`, `/tmp/tmp*`, battery and test clones, `~/.claude/jobs/<id>/tmp`, `files/legend-*.XXXXXX` audit folders | see left | Time to live 2 days after the owner finishes; `storage_policy.py sweep --apply` removes it (skips anything with an open handle, the current job's folder, or anything not directly under an allowed root). The creator of a clone or venv deletes it at task end; a scratch path is never cited by a tracked file. |
+| D. Scratch | `/tmp/legend-*`, `/tmp/tmp*`, battery and test clones, `~/.claude/jobs/<id>/tmp`, `files/legend-*.XXXXXX` audit folders | see left | Two days after the owner finishes, check the [recovery references](#protect-recovery-material-before-cleanup) before removal. A job marked done may still supply a suspended session. |
 | E. Transcripts and logs | `~/.claude/projects` (about 9 GB) | VPS | Archive to the Mac when older than 30 days; the repository keeps summaries, not transcripts. Operator-run (`rsync` from the Mac). |
 
 Worktrees: remove at landing (LEGEND_CORE 21e item 3); a worktree clean, on main and idle for
 40 hours goes at the next check. Never a live window's, never SCI_CODEX's, never one with commits
 not on main.
+
+## Protect recovery material before cleanup
+
+Before removing scratch, compare the proposed directories with the suspension
+and resume notes, task records, local handoffs and saved job state. Check both
+the owning session and any other session that depends on a file inside. An
+absent process or a completed job alone gives no assurance of safe removal.
+Keep blocked, paused, active and unverified jobs. Preserve the whole directory
+if a record points inside it. The general sweep skips Git checkouts.
+
+`storage_policy.py sweep` previews the holds. With `--apply` it repeats the
+inventory before deleting. `owned_scratch.py` and `verify_run.py` check recovery
+references before releasing their own boxes. An unreadable inventory stops
+removal. Check unrecorded dependencies with the owner before manual cleanup.
+
+For private or indirect dependencies, keep one absolute path per line in the
+ignored `files/cleanup-holds.txt` on the host. Include paths from suspended
+sessions even when the producing job has finished. Keep the hold until the
+owner verifies a durable copy, the contents and all resume paths. Store private
+material outside the repository. Record the verified replacement in the local
+handoff and verify that the old reference still works if a saved prompt uses it.
+Do not start a session, enable a schedule or run a recovered script to test it.
+
+The suspension record for the Advisor campaign is an example of a dependency
+on a finished job. The saved hourly and direction-round prompts both depend on
+the same checklist. Its working path needs protection even after the job ends.
 
 **A superseded seat's worktree goes when its successor starts, not 40 hours later** (ADV, 2026-12-22).
 The host that launches a successor removes the predecessor's worktree in the same turn, once it is

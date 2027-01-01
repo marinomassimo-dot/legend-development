@@ -65,6 +65,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import owned_scratch  # noqa: E402
 import process_wait  # noqa: E402
+import scratch_retention  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 PREFIX = "legend-verify-"
@@ -349,6 +350,8 @@ def conclude(run_dir: Path, task_record: Path | None = None) -> dict:
         box = Path(m["box"])
         freed = unique_bytes(box)
         again = box_problem(m) or (f"in use by process {processes_using(box)[0]}" if processes_using(box) else None)   # last look before the removal itself
+        if not again:
+            again = scratch_retention.hold_reason(box)
         if again:
             m["cleanup"] = {"state": "KEPT", "reasons": [again], "at": now()}
         else:
