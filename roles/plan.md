@@ -107,6 +107,14 @@ under §21d. Confirm uptake with every Scientist including Blind Reviewer and re
 the outcome to the operator. On restart, recover open reviews from the shared inbox.
 Keep the duty with `plan` across chat, host and role-holder changes.
 
+### Public Atlas MCP reader
+
+Maintain the [publication check and rollback](../framework/manuals/scientific_graph.md#restore-the-mcp-reader-check)
+on the shared reader host. On a host change, bind alerts to the current PLAN chat
+and verify the first edition before enabling the timer. Review failures, verify
+the active package and report the impact to the operator. Successful checks stay
+in the local log.
+
 ## Weekly cadence
 
 | When | What | Output |
