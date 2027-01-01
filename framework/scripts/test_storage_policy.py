@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import contextlib
 import io
+import json
 import os
 import re
 import shutil
@@ -87,6 +88,51 @@ class SweepCandidates(unittest.TestCase):
     def test_the_evidence_folder_of_verification_runs_is_never_scratch(self) -> None:
         self.clone("legend-verify-keep", 30)
         self.assertEqual(self.names(), set())
+
+    def test_sweep_preserves_suspended_references_and_rejects_checkouts(self):
+        jobs = self.tmp.parent / "jobs"
+        with patch.object(sp, "JOBS", jobs):
+            for name, state in (("completed", "done"), ("paused", "blocked"), ("free", "done")):
+                box = jobs / name / "tmp"
+                box.mkdir(parents=True)
+                (box / "resume.txt").write_text("fixture")
+                (box.parent / "state.json").write_text(json.dumps({"state": state}))
+                age(box, 3)
+            notes = self.repo / "files/handoffs"
+            notes.mkdir(parents=True)
+            (notes / "suspension.md").write_text("Resume from jobs/completed/tmp/resume.txt")
+            checkout = self.clone("legend-checkout", 3)
+            (checkout / "repo/.git").write_text("gitdir: outside")
+            age(checkout, 3)
+            self.assertEqual(sp.main(["sweep", "--apply"]), 0)
+            self.assertTrue((jobs / "completed/tmp/resume.txt").is_file())
+            self.assertTrue((jobs / "paused/tmp").is_dir())
+            self.assertTrue(checkout.is_dir())
+            self.assertFalse((jobs / "free/tmp").exists())
+
+    def test_explicit_recovery_hold_and_unreadable_inventory(self):
+        box = self.clone("legend-paused", 4)
+        pins = self.repo / "files/cleanup-holds.txt"
+        pins.parent.mkdir()
+        pins.write_text(str(box / "repo/src/a.py") + "\n")
+        self.assertEqual(sp.main(["sweep", "--apply"]), 0)
+        self.assertTrue(box.is_dir())
+        pins.write_text("relative-path\n")
+        self.assertEqual(sp.main(["sweep", "--apply"]), 2)
+        self.assertTrue(box.is_dir())
+
+    def test_reference_added_after_planning_prevents_deletion(self):
+        box = self.clone("legend-referenced", 3)
+        handoff = self.repo / "files/handoffs/paused.md"
+        handoff.parent.mkdir(parents=True)
+        plan = sp.sweep_plan
+        def late_reference(candidates):
+            result = plan(candidates)
+            handoff.write_text(str(box / "repo/src/a.py"))
+            return result
+        with patch.object(sp, "sweep_plan", side_effect=late_reference):
+            self.assertEqual(sp.main(["sweep", "--apply"]), 0)
+        self.assertTrue(box.is_dir())
 
     def test_a_process_running_an_executable_from_the_folder_holds_it(self) -> None:
         """verify_run.py checks cwd, executable, open files and mapped files; the sweep looked only at the first and the third."""

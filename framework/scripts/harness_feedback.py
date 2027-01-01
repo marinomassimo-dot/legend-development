@@ -265,7 +265,9 @@ def sweep(path, pin):
                       "Dal checkout LEGEND esegui python3 framework/scripts/harness_feedback.py "
                       "--pending e segui framework/protocols/loop4_feedback.md#evolvi per le finestre "
                       "scadute. Verifica anche le autodiagnosi mancanti, le risposte degli Scientist "
-                      "e le azioni aperte. Nessuna riattivazione scientifica.", resume=True)
+                      "e le azioni aperte. Consulta eventuali appunti locali per la data in "
+                      "~/.local/state/legend/evolvi/ e valuta il cambio di metodo su esempi "
+                      "riscontrabili. Nessuna riattivazione scientifica.", resume=True)
             else:
                 notify(thread, "HFL recovery", resume=True)
         except (OSError, subprocess.SubprocessError):

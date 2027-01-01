@@ -44,12 +44,14 @@ import os
 import re
 import shutil
 import stat
+import subprocess
 import sys
 import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import owned_scratch  # noqa: E402
+import scratch_retention  # noqa: E402
 
 THRESHOLDS_GB = (("critical", 15), ("preventive", 30), ("attention", 50))
 HOME = Path.home()
@@ -207,6 +209,27 @@ def allowed(p: Path) -> bool:
     r = p.resolve()
     roots = [TMP.resolve(), JOBS.resolve(), (repo_root() / "files").resolve()]
     return any(r.parent == root or (r.name == "tmp" and r.parent.parent == root) for root in roots)
+
+
+def sweep_plan(boxes: list[tuple[Path, str]]) -> dict[Path, str]:
+    """Make reporting and deletion use the same retention rules."""
+    holds = scratch_retention.protected(repo_root(), [p for p, _ in boxes], JOBS)
+    held = open_paths()
+    for path, _ in boxes:
+        if not allowed(path) or path.is_symlink() or path.parent.is_symlink():
+            holds[path] = "outside allowed roots"
+        elif in_use(path, held):
+            holds[path] = "in use"
+        elif path not in holds:
+            for _, dirs, files in os.walk(path, followlinks=False, onerror=raise_walk_error):
+                if ".git" in dirs or ".git" in files:
+                    holds[path] = "Git checkout or worktree"
+                    break
+    return holds
+
+
+def raise_walk_error(error):
+    raise error
 
 
 def _chmod_rm(func, path, _exc):
@@ -404,7 +427,8 @@ def cmd_report(a) -> int:
     cands = candidates(2, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None)
     held = open_paths()
     seen: set[tuple[int, int]] = set()
-    sw = sum(footprint(p, seen) for p, _ in cands if not in_use(p, held))
+    protected = sweep_plan(cands)
+    sw = sum(footprint(p, seen) for p, _ in cands if p not in protected)
     print(f"{gb(sw)}  sweepable class D scratch now (ttl 2 d, not in use)")
     ttl_held = [(p, k) for p, k in candidates(1 / 24, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None) if not in_use(p, held)]
     cutoff_names = {p for p, _ in cands}
@@ -431,16 +455,21 @@ def cmd_report(a) -> int:
 
 def cmd_sweep(a) -> int:
     own = os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None
-    held = open_paths()
+    boxes = sorted(candidates(a.ttl_days, own))
+    holds = sweep_plan(boxes)
+    if a.apply:
+        # A recorded dependency can appear between the initial inventory and the sweep.
+        holds.update(sweep_plan(boxes))
     total = 0
-    for p, kind in sorted(candidates(a.ttl_days, own)):
-        if not allowed(p):
-            print(f"SKIP not under an allowed root: {p}")
-            continue
-        if in_use(p, held):
-            print(f"SKIP in use: {p}")
+    for p, kind in boxes:
+        if p in holds:
+            print(f"SKIP {holds[p]}: {p}")
             continue
         n = du(p)
+        if a.apply and (p.is_symlink() or not p.is_dir() or
+                        touched_since(p, time.time() - a.ttl_days * 86400) or owner_is_alive(p)):
+            print(f"SKIP changed since inventory: {p}")
+            continue
         total += n
         print(f"{'DELETE' if a.apply else 'would delete'} {gb(n)}  {kind}: {p}")
         if a.apply:
@@ -460,7 +489,11 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--apply", action="store_true")
     s.set_defaults(fn=cmd_sweep)
     a = ap.parse_args(argv)
-    return a.fn(a)
+    try:
+        return a.fn(a)
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        print(f"Storage check stopped: {type(exc).__name__}", file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":

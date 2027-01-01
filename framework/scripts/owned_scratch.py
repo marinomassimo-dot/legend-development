@@ -59,6 +59,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import process_wait  # noqa: E402
+import scratch_retention  # noqa: E402
 
 OWNER = ".owner"
 
@@ -135,6 +136,8 @@ def release(box: Path, repo: Path | None = None, caller: int | None = None) -> N
     Raises Refused (and removes nothing) unless the box passes ``_check_releasable``.
     """
     _check_releasable(box, caller)
+    if reason := scratch_retention.hold_reason(box):
+        raise Refused(reason)
     if repo is not None:
         for tree in _registered_under(repo, box):
             subprocess.run(["git", "-C", str(repo), "worktree", "remove", "--force", "--force",
@@ -153,6 +156,8 @@ def reap(prefix: str, repo: Path | None = None, dry_run: bool = False) -> list[P
     for box in sorted(Path(tempfile.gettempdir()).glob(prefix + "*")):
         if not box.is_dir() or box.is_symlink() or box.stat().st_uid != os.getuid() \
                 or owner_alive(box):
+            continue
+        if scratch_retention.hold_reason(box):
             continue
         reaped.append(box)
         if not dry_run:

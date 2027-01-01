@@ -115,6 +115,13 @@ and verify the first edition before enabling the timer. Review failures, verify
 the active package and report the impact to the operator. Successful checks stay
 in the local log.
 
+### Scratch recovery safeguards
+
+Maintain the [retention checks](../framework/protocols/storage_policy.md#protect-recovery-material-before-cleanup)
+for temporary directories and test them against session recovery records.
+Before a cleanup, verify that suspended sessions retain access to their
+instructions, evidence and handoffs. Preserve uncertain cases for the owner.
+
 ## Weekly cadence
 
 | When | What | Output |
