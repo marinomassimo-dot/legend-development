@@ -18,7 +18,7 @@ def weights(n,m,balance):
 def bounds(a,m,balance):
     w=weights(len(a),m,balance)
     assert np.allclose(w.sum(1),1)
-    return (w@np.sort(a)).min(),(w@np.sort(a)[::-1]).max()
+    return (w @ np.sort(a)).min(),(w @ np.sort(a)[::-1]).max()
 def run(q,out):
     sources={}
     for line in Path(__file__).with_suffix('.sha256').read_text().splitlines():

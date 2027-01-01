@@ -22,7 +22,7 @@ def resid(x,g):
     # Equal weight per mouse. Projection on an intercept and baseline, no predictive claim.
     wt=1/np.bincount(g)[g]
     q=np.column_stack([np.ones(len(g)),x])*np.sqrt(wt[:,None])
-    return (np.eye(len(g))-q@np.linalg.pinv(q))*np.sqrt(wt[None,:])
+    return (np.eye(len(g))-q @ np.linalg.pinv(q))*np.sqrt(wt[None,:])
 def run(b,out):
     r,x,n,g,w,arr,z=common(b)
     rows=[];slopes=[];base=[];summary=[]

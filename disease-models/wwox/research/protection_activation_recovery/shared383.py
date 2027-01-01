@@ -43,7 +43,7 @@ def run(c,out):
                     if policy=='litter':z=z/np.bincount(group)[group,None,None]
                     tot=np.zeros((L,3,mat.shape[1]))
                     np.add.at(tot,group,z)
-                    details.append((keep@tot.reshape(L,-1)).reshape(-1,3,mat.shape[1]))
+                    details.append((keep @ tot.reshape(L,-1)).reshape(-1,3,mat.shape[1]))
                 for k,den in enumerate(['depth','Mpc1','Gad1+Gad2']):
                     if den=='Gad1+Gad2' and tag=='E':continue
                     for j,g in enumerate(genes):
