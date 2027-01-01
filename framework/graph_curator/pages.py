@@ -23,6 +23,7 @@ from portal import publish
 from published_inputs import DATA
 from shared_annotations import project
 from map_assets import publish as publish_map, source_for
+import consultation
 from evaluation_log import render as render_evaluations
 from evaluate_public import evaluate
 from records import declared_relations
@@ -705,6 +706,8 @@ def build(root, out):
             for k, v in node["details"].items()
             if not PARENTAL.search(json.dumps([k, v], ensure_ascii=False))
         }
+    # Build public views from screened fields and edges only.
+    consultation.attach(graph)
     map_html = science.map_bytes(graph).replace(
         b"</header>",
         b'<a style="color:white" href="./">LEGEND Atlas</a><a style="color:white" href="catalogo.html">Source catalog</a></header>',

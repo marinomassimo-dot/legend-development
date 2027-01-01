@@ -15,6 +15,32 @@ Use `legend_map(node_id="RP-054", limit=3)` or the local `brief` below. For an u
 
 For a comparison or handoff, include one line in the existing decision record with the node and revision, verified source locator, and what it changed or confirmed. If the route failed, name the gap and direct source used. A lookup alone does not count as verification. ADV checks this when consuming results. Leave this line out of blind materials and do not create an extra report.
 
+## Optional consultation views
+
+Use the original paper, a direct registry lookup or an Atlas view according to the question. The optional CLI `consult` and MCP `legend_consult` use the same projection. Keep the revision fixed across pages. Both return JSON. Use `--rev` on the graph CLI or `revision` on MCP to check a specific edition. The default page holds three items. Use `limit` up to 30 and advance `offset` by the number returned. `omitted` counts all items outside this page. The graph CLI's `--measure` reports wall time and bytes. Use actual provider usage for token comparisons.
+
+```bash
+python3 framework/scripts/scientific_graph.py consult brief finding:relay-reserve
+python3 framework/scripts/scientific_graph.py consult locators finding:relay-reserve
+python3 framework/scripts/scientific_graph.py consult evidence PMID:34190042
+python3 framework/scripts/scientific_graph.py consult dependencies finding:vesicle-reuse-reverse --family pmid-42971968
+python3 framework/scripts/scientific_graph.py consult history finding:vesicle-reuse-reverse
+python3 framework/scripts/scientific_graph.py consult search --query 'second response at matched work'
+python3 framework/scripts/scientific_graph.py consult unresolved finding:relay-reserve
+python3 framework/scripts/scientific_graph.py consult brief combination:b2-ubiquinol-creatine
+python3 framework/scripts/scientific_graph.py consult combination b2-ubiquinol-creatine
+python3 framework/scripts/scientific_graph.py consult changes finding:relay-reserve --since HEAD~1
+```
+
+For MCP use `legend_consult(view="locators", node_id="finding:relay-reserve", limit=3)`. The existing `brief ID --locators` and `legend_map(node_id=ID, locators=true)` add a short preview. An older edition can lack consultation metadata. In that case consult the source at the pinned revision. The local Atlas reader accepts `--atlas-dir DIR --view locators --node ID`. To compare two Atlas exports start it with `--previous-atlas-dir OLD` and supply the exact previous revision in `since`. The graph CLI resolves both revisions directly from Git.
+
+- **Locators.** `cited` identifies the finding and its own passage. Figure references come from the text immediately following its declared PMID. A shared PMID alone never transfers panels. `verified` requires a direct locator link, an explicit found status, an active reading receipt for that study and matching source fingerprints. The check concerns the documented link. `recorded` leaves verification open. `sought` marks a search. Use the reading depth and limits alongside each reference.
+- **Evidence.** Use a PMID or a linked finding for the indexed passage inventory in manifest order. It exposes recorded anchors, surfaces and available comparator or sample fields. Open the full document for missing material. Order and selection may still anchor a reader. A blind pass requires its own authorized packet.
+- **Dependencies.** Inspect direct contrary links, dossier risks, declared assumptions and shared inputs. `family` shows records affected by excluding that declared input and lists their remaining inputs. Check the context and actual overlap before judging replication. A missing input leaves the counterfactual open.
+- **History and changes.** Linked decisions retain their dossier or portfolio origin. A combination ID prefixed with `combination:` retrieves dated mechanism reviews, including changes at unchanged rank. Compare revisions for changed limits, explicit withdrawals, supersessions and corrections. A missing record without a recorded reason is marked removed.
+- **Search and unresolved.** Search by a question, measure or name. Exact matches come first. Related names retain the type and relation, including Miro1 and RHOT1. CoQ10 suggestions preserve formulation differences. Related measures expose unmatched terms and each result's context. Supply an anchor ID to compare contexts. The unresolved view retrieves observations with recorded limits and open questions for reconsideration. Check whether the original explanation survives.
+- **Combinations.** Expand the exact combination ID to compare the original assessment, functional comparison, timing, omission pairs and delivery constraints. Component references preserve the stated form, route, exposure, bottleneck and pediatric limits. Catalogue membership alone leaves the actual comparison open.
+
 ## Short local lookup
 
 `brief` returns the source, status, decision fields and at most ten typed links. Direct qualifications and objections come first. Check omitted counts, labels marked as excerpts and dated notes before relying on a summary. Correction flags are keyword hints. Notes are sections starting with a dated ADV heading in the portfolio next-action field. Undated text and other fields still require the full row. Request the exact note again for each ID you need. The curator prepares an index from committed content before private overlays. Other checkouts rebuild it on demand when the revision or reader differs.
@@ -146,7 +172,7 @@ In `legend_map`, search by name or identifier, or open an exact node to see its 
 
 `legend_compound` with `brief=true` returns the rank, score, status, limitation, and deciding evidence for both goals. Follow a dossier ID to its citations. Integrated documents link to the source line at the recorded revision. Indexed studies can have separate evidence records. The comparison with Graphify can be repeated by indexing the curator's code through its local extractor and querying that graph over MCP.
 
-For a read-only local edition, build from a clean checkout of one approved public commit into a **new** directory. Use the complete directory, including the catalogue assets. Keep `agent_access.py` and `map_assets.py` from that commit together. With the Python MCP v2 SDK installed, configure the local stdio process to run the second command with absolute paths.
+For a read-only local edition, build from a clean checkout of one approved public commit into a **new** directory. Use the complete directory, including the catalogue assets. Keep `agent_access.py`, `map_assets.py` and `consultation.py` from that commit together. With the Python MCP v2 SDK installed, configure the local stdio process to run the second command with absolute paths.
 
 ```bash
 python3 -B framework/graph_curator/pages.py /path/to/edition

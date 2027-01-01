@@ -12,6 +12,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from agent_access import Atlas
+import consultation
 from compound_page import compound_page, related_section
 from map_assets import bucket, publish as publish_map, record as map_record
 from pages import index_sources, write_json, evidence_files, research_context
@@ -31,6 +32,113 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def consultation_graph(self):
+        def node(key, kind, label, **fields):
+            return dict(id=key, kind=kind, label=label, path="case.md", line=3,
+                        status="active", details=fields)
+        paper = "PMID:12345678"
+        loc = paper + ":first"
+        nodes = {
+            paper: node(paper, "paper evidence", "paper", receipt="r1"),
+            loc: dict(node(loc, "source locator", "prior verdict", anchor="Fig. 2G",
+                           surface="figure", receipt_bound=True, found_or_sought="found",
+                           comparator="control"), anchor="entries[0]"),
+            "finding:a": node("finding:a", "classified finding", "Miro1", endpoint="second pulse",
+                              context="sample A", evidence_scope="limit", epistemic_status="DATA",
+                              figure_citation="Fig. 2G", evidence_sets=["pool"], classification_file="a.json"),
+            "finding:b": node("finding:b", "classified finding", "RHOT1", endpoint="recovery",
+                              context="sample B", evidence_scope="other", epistemic_status="INFERENCE",
+                              evidence_sets=["pool", "other"], figure_citation="Fig. 5F"),
+        }
+        edges = [("finding:a", paper, "analysis linked to study", "a", ""),
+                 ("finding:b", paper, "analysis linked to study", "b", ""),
+                 (loc, paper, "located in paper", "p", ""),
+                 ("finding:a", loc, "cites locator", "a", ""),
+                 ("finding:b", "finding:a", "contradicts", "b", "context differs"),
+                 ("finding:b", "finding:a", "related question only", "b", "")]
+        return consultation.attach(dict(commit="r1", nodes=nodes, edges=edges))
+
+    def test_consultation_parity_and_evidence_firewall(self):
+        graph = self.consultation_graph()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("revisione", "indice"):
+                write_json(root / (name + ".json"), {"revision": "r1"})
+            publish_map(root, graph, write_json)
+            atlas = Atlas(root)
+            atlas.pin_local()
+            for view in ("brief", "locators", "evidence", "dependencies", "unresolved", "history"):
+                with self.subTest(view=view):
+                    expected = consultation.consult(graph["nodes"], "r1", view, "finding:a")
+                    self.assertEqual(atlas.consult(view, "finding:a"), expected)
+            result = atlas.consult("locators", "finding:a")
+            self.assertEqual([x["status"] for x in result["items"]], ["cited", "verified"])
+            self.assertEqual(atlas.consult("locators", "finding:b")["total"], 1)
+            self.assertNotIn("5F", str(result))
+            evidence = atlas.consult("evidence", "finding:a")
+            self.assertEqual(evidence["items"][0]["comparator"], "control")
+            self.assertNotIn("prior verdict", str(evidence))
+            self.assertNotIn("Miro1", str(evidence))
+            self.assertNotIn("locators", atlas.explore(node_id="finding:a")["center"])
+            self.assertEqual(atlas.explore(node_id="finding:a", locators=True)["center"]["locators"], result)
+            with self.assertRaisesRegex(ValueError, "revision"):
+                atlas.consult("brief", "finding:a", revision="r0")
+
+    def test_consultation_unbound_receipts_and_shared_families(self):
+        graph = self.consultation_graph()
+        nodes = graph["nodes"]
+        del nodes["PMID:12345678:first"]["details"]["receipt_bound"]
+        consultation.attach(graph)
+        result = consultation.consult(nodes, "r1", "locators", "finding:a")
+        self.assertEqual(result["items"][1]["status"], "recorded")
+        shared = consultation.consult(nodes, "r1", "dependencies", "finding:a", family="pool")
+        self.assertEqual([r["remaining"] for r in shared["items"]], [[], ["other"]])
+        self.assertEqual(shared["objections"][0]["qualification"], "context differs")
+        with self.assertRaises(ValueError):
+            consultation.consult(nodes, "r1", "dependencies", "finding:a", family="absent")
+        self.assertEqual(consultation.consult(nodes, "r1", "unresolved", "finding:b")["items"][0]["id"],
+                         "finding:a")
+
+    def test_consultation_search_and_changes(self):
+        nodes = self.consultation_graph()["nodes"]
+        search = consultation.consult(nodes, "r1", "search", query="Miro1")
+        self.assertEqual(search["items"][0]["match"], "exact")
+        self.assertEqual(search["items"][1]["match"], "related name")
+        self.assertEqual(search["suggestions"][0]["type"], "gene")
+        self.assertEqual(consultation.suggestions("CoQ10")[0]["type"], "reduced form")
+        self.assertEqual(consultation.consult(nodes, "r1", "search", query="second response")["items"][0]["match"],
+                         "related measurement")
+        changed = dict(nodes)
+        changed.pop("finding:b")
+        changed["finding:a"] = dict(nodes["finding:a"], details=dict(nodes["finding:a"]["details"],
+                                                                     evidence_scope="new limit"))
+        result = consultation.consult(changed, "r2", "changes", since="r1", previous=nodes,
+                                      inactive={"finding:b": "withdrawn"})
+        self.assertEqual([row["change"] for row in result["items"]], ["revised", "withdrawn"])
+        self.assertEqual(result["items"][0]["fields"]["evidence_scope"]["after"], "new limit")
+
+    def test_consultation_revision_comparison_and_exact_figures(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            older, newer = Path(tmp, "older"), Path(tmp, "newer")
+            for folder, revision in ((older, "old"), (newer, "new")):
+                folder.mkdir()
+                graph = self.consultation_graph()
+                graph["commit"] = revision
+                if folder == newer:
+                    graph["nodes"]["finding:a"]["details"]["evidence_scope"] = "new limit"
+                for name in ("revisione", "indice"):
+                    write_json(folder / (name + ".json"), {"revision": revision})
+                publish_map(folder, graph, write_json)
+            atlas = Atlas(newer, previous=older)
+            result = atlas.consult("changes", "finding:a", since="old")
+            self.assertEqual(result["items"][0]["fields"]["evidence_scope"]["after"], "new limit")
+            with self.assertRaisesRegex(ValueError, "revision"):
+                atlas.consult("changes", "finding:a", since="wrong")
+        text = "[PMID 12345678](https://example.org/), Figs. 2G and 4J–L. PMID 99999999, Fig. 5F."
+        self.assertEqual(consultation.figure_citation(text, "12345678"), "Figs. 2G and 4J–L")
+        self.assertEqual(consultation.figure_citation(text, "99999999"), "Fig. 5F")
+        self.assertFalse(consultation.figure_citation(text, "1234567"))
+
     def test_bridge_card_and_assertion_keep_their_own_sources(self):
         base = dict(id="card:q", path="test.card.json", label="test")
         card = map_record(dict(base, kind="intervention card", details=dict(

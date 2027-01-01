@@ -23,6 +23,7 @@ import tempfile
 import time
 
 import scientific_graph_sources as source
+import consultation
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -53,9 +54,11 @@ def graph_at(root, rev):
     signature = hashlib.sha256()
     for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py", "repurposing_compound_analyses.py"):
         signature.update((HERE / name).read_bytes())
+    for path in (Path(consultation.__file__), HERE / "fulltext_receipts.py"):
+        signature.update(path.read_bytes())
     # Tool availability depends on the tracked filenames as well as the scientific blobs.
     for path, oid in files.items():
-        if (source.selected(path) or source.TOOL.fullmatch(path)
+        if (path == source.LEDGER or source.selected(path) or source.TOOL.fullmatch(path)
                 or path.startswith(source.RESEARCH) and path.endswith(".md")):
             signature.update((path + "\0" + oid + "\n").encode())
     cache = root / "files/scientific_graph_cache" / (signature.hexdigest() + ".json.gz")
@@ -595,7 +598,7 @@ def prepare_briefs(root, graph, wanted=None):
     return answer
 
 
-def brief(root, rev, node, limit, notes=()):
+def brief(root, rev, node, limit, notes=(), locators=False):
     commit = subprocess.check_output(
         ["git", "rev-parse", "--verify", "--end-of-options", rev + "^{commit}"],
         cwd=root, text=True).strip()
@@ -631,8 +634,41 @@ def brief(root, rev, node, limit, notes=()):
     if result["found"]:
         result["links"] = result["links"][:limit]
         result["omitted_links"] = result["total_links"] - len(result["links"])
+    if locators and result["found"]:
+        result["locators"] = consult(root, commit, "locators", node, limit=min(limit, 3))
     return {"commit": commit, **result,
             "scope": "Navigation only. Verify the source, limits and contrary records. Missing links are inconclusive."}
+
+
+def combination_review(root, graph):
+    """Load only versioned review files, even when the checkout has newer work."""
+    from combinations import DIRECTORY, read_reviews
+    _, files = source.tree_blobs(root, graph["commit"])
+    prefix = DIRECTORY.as_posix() + "/"
+    with tempfile.TemporaryDirectory() as directory:
+        folder = Path(directory)
+        for name, oid in files.items():
+            if not name.startswith(prefix) or not re.fullmatch(
+                    r"(?:delivery/)?\d{4}-\d{2}-\d{2}(?:\.\d{2})?\.json", name[len(prefix):]):
+                continue
+            path = folder / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(subprocess.check_output(["git", "cat-file", "blob", oid], cwd=root))
+        return read_reviews(folder, graph["commit"], graph["nodes"])
+
+
+def consult(root, rev, view="brief", node_id="", query="", family="", since="", offset=0, limit=3):
+    graph = graph_at(root, rev)
+    previous = review = None
+    combo = view == "combination" or (view in ("brief", "history", "changes") and node_id.startswith("combination:"))
+    if view == "changes" and since:
+        old = graph_at(root, since)
+        previous = combination_review(root, old) if combo else old["nodes"]
+        since = old["commit"]
+    if combo:
+        review = combination_review(root, graph)
+    return consultation.consult(graph["nodes"], graph["commit"], view, node_id, query, family,
+                                since, offset, limit, previous, review, graph.get("inactive"))
 
 
 def usage_file(root):
@@ -730,7 +766,7 @@ def cli():
     p.add_argument("--root", type=Path, default=ROOT)
     p.add_argument("--rev", default="HEAD", help="committed tree; defaults to current checkout")
     p.add_argument("--json", action="store_true")
-    p.add_argument("--limit", type=int, default=10)
+    p.add_argument("--limit", type=int, default=None)
     p.add_argument("--measure", action="store_true", help="report wall time and output bytes; provider tokens unknown")
     sub = p.add_subparsers(dest="action")
     sub.add_parser("overview")
@@ -740,6 +776,15 @@ def cli():
     short = sub.add_parser("brief", help="Short navigation record for an exact node")
     short.add_argument("node")
     short.add_argument("--note", action="append", default=[], help="Dated ADV note in a portfolio row (repeatable)")
+    short.add_argument("--locators", action="store_true", help="Expand up to three explicit references")
+    view = sub.add_parser("consult", help="Optional public consultation views")
+    view.add_argument("view", choices=consultation.VIEWS)
+    view.add_argument("node_id", nargs="?", default="")
+    view.add_argument("--query", default="")
+    view.add_argument("--family", default="")
+    view.add_argument("--since", default="")
+    view.add_argument("--offset", type=int, default=0)
+    view.add_argument("--limit", type=int, default=argparse.SUPPRESS)
     sub.add_parser("serve").add_argument("--port", type=int, default=8765)
     s = sub.add_parser("search")
     s.add_argument("question")
@@ -765,6 +810,8 @@ def cli():
     s.add_argument("--goal", default="")
     s.add_argument("--scenario", default="base")
     a = p.parse_args()
+    if a.limit is None:
+        a.limit = 3 if a.action == "consult" else 10
     if a.limit < 1 or getattr(a, "hops", 1) < 0:
         p.error("Limit must be positive and hops non-negative")
     start = time.monotonic()
@@ -773,7 +820,9 @@ def cli():
     if a.action == "usage":
         result = usage(a.root, a.worktrees, a.since)
     elif a.action == "brief":
-        result = brief(a.root, a.rev, a.node, a.limit, a.note)
+        result = brief(a.root, a.rev, a.node, a.limit, a.note, a.locators)
+    elif a.action == "consult":
+        result = consult(a.root, a.rev, a.view, a.node_id, a.query, a.family, a.since, a.offset, a.limit)
     elif a.action == "rankings":
         result = rankings(a.root, a.directory, a.goal, a.scenario, a.compound, a.limit)
     else:
@@ -810,7 +859,7 @@ def cli():
             atomic(a.output, map_bytes(g))
             result = {"map": str(a.output.resolve()), "scope": "private working view" if a.with_working_rankings else "committed sources"}
         result = {"commit": g["commit"], **result}
-    output = json.dumps(result, ensure_ascii=False, indent=2) if a.json else render_text(result)
+    output = json.dumps(result, ensure_ascii=False, indent=2) if a.json or a.action == "consult" else render_text(result)
     print(output)
     if a.action != "usage":
         matched = result.get("found")

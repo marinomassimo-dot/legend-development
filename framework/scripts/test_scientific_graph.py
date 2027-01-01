@@ -41,6 +41,19 @@ class ScientistGraphTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             build("old", records=row + row)
 
+    def test_manifest_receipt_must_bind_the_same_study_and_source(self):
+        document = dict(pmid="12345678", receipt="r", source_artifacts=[dict(path="paper", sha256="hash")],
+                        verbatim_locators=dict(entries=[dict(anchor="Figure 2", artifact="paper",
+                                                           surface="figure", snippet="recorded passage")]))
+        reading = dict(study_id={"pmid": "12345678"}, source_locator="paper", source_fingerprint="hash")
+        for receipts, bound in (({"r": reading}, True), ({}, False),
+                                ({"r": dict(reading, source_fingerprint="wrong")}, False),
+                                ({"r": dict(reading, study_id={"pmid": "99999999"})}, False)):
+            graph = src.Graph()
+            src.manifest(graph, "test.json", json.dumps(document), receipts)
+            locator = next(n for n in graph.nodes.values() if n["kind"] == "source locator")
+            self.assertEqual(locator["details"].get("receipt_bound", False), bound)
+
     def test_versioned_finding(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

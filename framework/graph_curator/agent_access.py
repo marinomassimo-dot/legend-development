@@ -12,7 +12,8 @@ from urllib.error import HTTPError
 from urllib.parse import quote, urljoin
 from urllib.request import Request, urlopen
 
-from map_assets import bucket, record as map_record, source_for
+import consultation
+from map_assets import OPTIONAL_FIELDS, bucket, record as map_record, source_for
 
 PUBLIC = "https://marinomassimo-dot.github.io/legend-development/atlante/"
 
@@ -26,8 +27,9 @@ RANK_SCENARIOS = {
 
 
 class Atlas:
-    def __init__(self, folder=None):
+    def __init__(self, folder=None, previous=None):
         self.folder = folder
+        self.previous = previous
         self.expected_revision = None
 
     def pin_local(self):
@@ -101,8 +103,45 @@ class Atlas:
             raise ValueError("Atlas release changed while reading. Retry the request.")
         return data
 
+    def records(self, revision):
+        part = self.map_part(revision, "indice")
+        if part is None:
+            return self.map_graph(revision)[0]
+        return consultation.published_index(part["records"])
+
+    def consult(self, view="brief", node_id="", query="", family="", since="",
+                offset=0, limit=3, revision=""):
+        current = self.read("revisione.json")["revision"]
+        if revision and revision != current:
+            raise ValueError("Requested Atlas revision unavailable")
+        previous = review = None
+        combo = view == "combination" or (view in ("brief", "history", "changes") and node_id.startswith("combination:"))
+        if view == "changes" and since:
+            if self.previous is None:
+                raise ValueError("Use --previous-atlas-dir for a comparison of two published editions")
+            prior = Atlas(self.previous)
+            prior.pin_local()
+            if prior.expected_revision != since:
+                raise ValueError("Previous Atlas revision mismatch")
+            previous = prior.read("combinations.json") if combo else prior.records(since)
+        if combo:
+            review = self.read("combinations.json")
+            records = {}
+        elif view in ("brief", "locators") and node_id:
+            part = self.map_part(current, bucket(node_id))
+            if part is None:
+                records = self.map_graph(current)[0]
+            else:
+                center = part["nodes"].get(node_id) if node_id in part["adjacency"] else None
+                records = {node_id: dict(center, consultation=part.get("consultation", {}).get(node_id, {}))} if center else {}
+        else:
+            records = self.records(current)
+        inactive = (self.map_part(current, "indice") or {}).get("inactive") if view == "changes" and not combo else None
+        return consultation.consult(records, current, view, node_id, query, family,
+                                    since, offset, limit, previous, review, inactive)
+
     def explore(
-        self, query="", node_id="", direction="both", offset=0, limit=8, field="all"
+        self, query="", node_id="", direction="both", offset=0, limit=8, field="all", locators=False
     ):
         if direction not in ("both", "in", "out") or offset < 0 or not 1 <= limit <= 30:
             raise ValueError("Use both, in or out, offset >= 0 and limit 1 to 30")
@@ -147,6 +186,10 @@ class Atlas:
                 peers = part["nodes"]
             if center is None:
                 return {"revision": revision, "found": False}
+            if locators:
+                center = dict(center, locators=self.consult("locators", node_id, revision=revision))
+        elif locators:
+            raise ValueError("Choose an exact node for locators")
         if term:
             part = self.map_part(revision, "indice")
             records = (
@@ -161,6 +204,7 @@ class Atlas:
             matches = []
             tokens = term.split()
             for node in records:
+                node = {k: v for k, v in node.items() if k not in OPTIONAL_FIELDS}
                 if node["id"] in omitted:
                     continue
                 context = node.get("context", {})
@@ -527,6 +571,12 @@ def main():
     parser.add_argument(
         "--atlas-dir", type=Path, help="Read a locally built public atlas"
     )
+    parser.add_argument("--previous-atlas-dir", type=Path, help="Local public Atlas for revision comparison")
+    parser.add_argument("--view", choices=consultation.VIEWS)
+    parser.add_argument("--family", default="")
+    parser.add_argument("--since", default="")
+    parser.add_argument("--revision", default="")
+    parser.add_argument("--locators", action="store_true")
     parser.add_argument("--query", help="Find map records by label or recorded field")
     parser.add_argument(
         "--node", help="Open a record by ID, or use with --query for lateral matches"
@@ -536,13 +586,20 @@ def main():
         default="all",
         choices=("all", "title", "target", "model", "endpoint", "provenance"),
     )
-    parser.add_argument("--limit", default=8, type=int)
+    parser.add_argument("--limit", type=int)
     parser.add_argument("--offset", default=0, type=int)
     parser.add_argument("--direction", default="both", choices=("both", "in", "out"))
     args = parser.parse_args()
-    atlas = Atlas(args.atlas_dir)
+    if args.limit is None:
+        args.limit = 3 if args.view else 8
+    atlas = Atlas(args.atlas_dir, args.previous_atlas_dir)
     if args.atlas_dir is not None:
         atlas.pin_local()
+    if args.view:
+        print(json.dumps(atlas.consult(args.view, args.node or "", args.query or "",
+                                      args.family, args.since, args.offset, args.limit, args.revision),
+                         ensure_ascii=False, indent=2))
+        return
     if args.query is not None or args.node is not None:
         print(
             json.dumps(
@@ -552,7 +609,7 @@ def main():
                     field=args.field,
                     limit=args.limit,
                     offset=args.offset,
-                    direction=args.direction,
+                    direction=args.direction, locators=args.locators,
                 ),
                 ensure_ascii=False,
                 indent=2,
@@ -577,9 +634,18 @@ def main():
         offset: int = 0,
         limit: int = 8,
         field: str = "all",
+        locators: bool = False,
     ) -> dict:
         """Find records by title, target, model, endpoint or provenance (credit, version or input ID). Open an exact node to see its directed edges and sources. Supply both node_id and query to find lateral text matches outside its immediate neighborhood. Matches are navigation, with the matched fields indicated."""
-        return atlas.explore(query, node_id, direction, offset, limit, field)
+        return atlas.explore(query, node_id, direction, offset, limit, field, locators)
+
+    @server.tool()
+    def legend_consult(view: str = "brief", node_id: str = "", query: str = "", family: str = "",
+                       since: str = "", offset: int = 0, limit: int = 3, revision: str = "") -> dict:
+        """Read brief, locators, evidence, dependencies, changes, history, search, unresolved or combination.
+        Use an exact node ID, query for search, family for input exclusion, and since with a configured
+        previous public Atlas. Use combination:ID for combination history. Evidence omits verdicts."""
+        return atlas.consult(view, node_id, query, family, since, offset, limit, revision)
 
     @server.tool()
     def legend_sources(query: str, scope: str = "", limit: int = 8, offset: int = 0) -> dict:

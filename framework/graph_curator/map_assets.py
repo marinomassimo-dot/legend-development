@@ -4,6 +4,10 @@ from collections import defaultdict
 import hashlib
 from urllib.parse import quote
 
+OPTIONAL_FIELDS = ("consultation", "found_or_sought", "decision", "outcome", "next_action",
+                   "source_blob", "would_change", "method", "comparator", "sample_size",
+                   "denominator", "panel")
+
 FIELDS = (
     "target_id",
     "endpoint",
@@ -49,7 +53,7 @@ def source_for(node, revision):
     return url + mode + revision + "/" + quote(path, safe="/") + suffix
 
 
-def record(node, revision):
+def record(node, revision, *, extended=False):
     details = node.get("details") or {}
     source = source_for(node, revision)
     result = {
@@ -80,6 +84,12 @@ def record(node, revision):
             **evidence,
             "source": {**exact, "record": locator_page(exact["locator"])},
         }
+    if extended:
+        for key in OPTIONAL_FIELDS:
+            if key in details:
+                result[key] = details[key]
+        if node["kind"] == "source locator" and "anchor" in details:
+            result["panel"] = details["anchor"]
     if source:
         result["source"] = source
     if node.get("anchor"):
@@ -105,9 +115,11 @@ def publish(out, graph, write_json):
         out / "mappa/indice.json",
         {
             "revision": revision,
+            "inactive": graph.get("inactive", {}),
             "records": [
-                {key: value for key, value in node.items() if key not in {"source", "decision_evidence"}}
-                for node in nodes.values()
+                {key: value for key, value in record(node, revision, extended=True).items()
+                 if key not in {"source", "decision_evidence"}}
+                for node in graph["nodes"].values()
             ],
         },
     )
@@ -132,5 +144,7 @@ def publish(out, graph, write_json):
                 "revision": revision,
                 "adjacency": rows,
                 "nodes": {key: nodes[key] for key in sorted(neighbors | rows.keys())},
+                "consultation": {key: graph["nodes"][key]["details"]["consultation"]
+                                 for key in rows if graph["nodes"][key].get("details", {}).get("consultation")},
             },
         )
