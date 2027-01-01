@@ -229,7 +229,7 @@ On a lab host with the MCP SDK installed, register the server in Claude Code fro
 ### Restore the MCP reader check
 
 PLAN owns this user service. On a new Linux host, use a clean checkout of `main`
-with the published commit available locally, a `development` remote, systemd user
+with a `development` remote, systemd user
 services, Codex CLI with `queue`, and Python 3.11 or later with the MCP v2 SDK.
 Run from the checkout root. Use the same interpreter for the service and the
 shared Codex reader. For a fresh host with an existing SDK environment:
@@ -253,7 +253,9 @@ The installer checks the public edition before enabling the timer. Every five
 minutes it checks for a new revision. It compares Pages with the remote and
 local Git modules, tests the nine tools, eleven consultation improvements,
 six memory views and scoped premises, and compares CLI and MCP results.
-Identical packages are tested in place. A changed package passes in isolation
+The check can fetch missing objects for a published data update. It verifies
+the reader modules against local `main` before using them. Identical packages
+are tested in place. A changed package passes in isolation
 before the shared link is replaced and the checks run again. A failed switch
 restores the previous package. An interrupted switch is recovered on the next
 run. A fresh installation has no previous package to restore.

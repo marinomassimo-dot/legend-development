@@ -129,8 +129,11 @@ def verify_edition(revision):
     remote = git("ls-remote", "development", "refs/heads/main").decode().split()
     if not remote or remote[0] != revision:
         raise RuntimeError("Pages and development/main differ")
-    subprocess.run(["git", "merge-base", "--is-ancestor", revision, "main"],
-                   cwd=ROOT, timeout=20, check=True)
+    # The publisher can advance the data in a separate checkout. Fetch objects
+    # without moving local refs. stage() still checks every module against main.
+    if subprocess.run(["git", "cat-file", "-e", revision + "^{commit}"],
+                      cwd=ROOT, timeout=20).returncode:
+        git("fetch", "--no-tags", "--no-write-fetch-head", "development", "refs/heads/main")
     paths = git("ls-tree", "--name-only", revision + ":framework/graph_curator").decode().splitlines()
     if {p for p in paths if p.startswith("memory_") and p.endswith(".py")} != {
             p for p in MODULES if p.startswith("memory_")}:
