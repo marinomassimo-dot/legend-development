@@ -4,6 +4,8 @@ import hashlib
 import html
 import json
 import os
+import re
+import time
 import tempfile
 from collections import defaultdict
 from pathlib import Path
@@ -33,6 +35,68 @@ def asset(folder, payload):
     if not (folder / name).exists():
         atomic(folder / name, payload)
     return name
+
+
+GRACE = 7 * 86400
+BOOTSTRAP = b"window.LEGEND_CATALOG="
+SCRIPT_TAG = '<script src="ASSET_PREFIX/CATALOG_SCRIPT"></script>'
+
+
+def private_page(page, assets, used, template, url, meta):
+    """The curator holds its output lock. Only the current private HTML needs the index."""
+    if template.count(SCRIPT_TAG) != 1:
+        raise ValueError("Missing or ambiguous catalogue bootstrap")
+    # Replace placeholders only in the template. HTML parsers recognize </script>
+    # even in a JS string. JSON escapes preserve the value and the synchronous load.
+    before, after = template.split(SCRIPT_TAG)
+    data = pack(meta).replace("<", r"\u003c")
+    html_page = (before.replace("ASSET_PREFIX", url) +
+                 "<script>window.LEGEND_CATALOG=" + data + ";</script>" +
+                 after.replace("ASSET_PREFIX", url))
+
+    ledger = assets.parent / "nav-retired.json"
+    migration = not ledger.exists()
+    previous = {} if migration else json.loads(ledger.read_bytes())
+    if not isinstance(previous, dict) or any(type(t) is not int or t <= 0 for t in previous.values()):
+        raise ValueError("Invalid catalogue retirement dates")
+    # A returning shard must lose its former expiry BEFORE it becomes reachable.
+    # An interruption here can extend its lifetime, never shorten it.
+    if used.intersection(previous):
+        previous = {k: v for k, v in previous.items() if k not in used}
+        atomic(ledger, pack(previous).encode())
+
+    outgoing = set()
+    if migration and page.exists():
+        outgoing = set(re.findall(r"nav/([0-9a-f]{64}\.js)", page.read_text()))
+    atomic(page, html_page.encode())
+    now = int(time.time()) + 1
+    retired = {}
+    legacy = []
+    for item in assets.glob("*.js"):
+        if (item.name in used or not re.fullmatch(r"[a-f0-9]{64}\.js", item.name)
+                or item.is_symlink() or not item.is_file()):
+            continue
+        if migration:
+            # One-time migration. Preserve every surviving lazy shard for at
+            # least another week, including those from incomplete old editions.
+            with item.open("rb") as f:
+                if f.read(len(BOOTSTRAP)) == BOOTSTRAP:
+                    legacy.append((item.stat().st_mtime, item.name))
+                    continue
+        since = previous.get(item.name, now)
+        if now - since > GRACE:
+            item.unlink()
+        else:
+            retired[item.name] = since
+    # Old synchronous indexes were written once per scan. Age each from
+    # the next scan, protecting the final external index for a full week.
+    legacy.sort()
+    for pos, (_, name) in enumerate(legacy):
+        retired[name] = int(legacy[pos + 1][0]) + 1 if pos + 1 < len(legacy) else now
+    for name in outgoing.intersection(retired):
+        retired[name] = now
+    if retired != previous or migration:
+        atomic(ledger, pack(retired).encode())
 
 
 def partition(key):
@@ -143,26 +207,25 @@ def publish(db, root, folder, semantic, status, *, public_page=None, notes=None)
         "sources": sources,
         "state": status,
     }
-    script = asset(assets, ("window.LEGEND_CATALOG=" + pack(meta) + ";").encode())
-    used.add(script)
-    if public_page:
-        atomic(
-            folder / "catalogue-index.json",
-            pack({"revision": status["revision"], "asset": script}).encode(),
-        )
     template = (HERE / "portal.html").read_text()
     page = public_page or root / "files" / "atlante-legend.html"
-    url = os.path.relpath(assets, page.parent)
+    url = html.escape(os.path.relpath(assets, page.parent))
+    if not public_page:
+        private_page(page, assets, used, template, url, meta)
+        return page
+
+    # Public readers validate the separately hashed index against this pointer.
+    script = asset(assets, BOOTSTRAP + pack(meta).encode() + b";")
+    used.add(script)
+    atomic(
+        folder / "catalogue-index.json",
+        pack({"revision": status["revision"], "asset": script}).encode(),
+    )
     atomic(
         page,
-        template.replace("ASSET_PREFIX", html.escape(url))
-        .replace("CATALOG_SCRIPT", script)
-        .encode(),
+        template.replace("ASSET_PREFIX", url).replace("CATALOG_SCRIPT", script).encode(),
     )
-    # Readers may still have yesterday's page open. Old shards can be collected after a grace period.
-    import time
-
     for item in assets.glob("*.js"):
-        if item.name not in used and time.time() - item.stat().st_mtime > 7 * 86400:
+        if item.name not in used and time.time() - item.stat().st_mtime > GRACE:
             item.unlink()
     return page
