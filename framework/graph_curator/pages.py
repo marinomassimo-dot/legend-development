@@ -494,7 +494,9 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
         "compounds": names,
     }
     review = combinations.read_reviews(root, state["revision"], graph["nodes"])
-    write_json(out / "combinations.json", review)
+    write_json(out / "combinations.json", {
+        **review, "consultation_history": consultation.history_limits(root / combinations.DIRECTORY, review)
+    })
     brief["combinations"] = {"record": "combinations.json", "goal": review["goal"],
                              "reviewed": review["reviewed"], "updated_at": review["updated_at"],
                              "count": len(review["ranking"])}

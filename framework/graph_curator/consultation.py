@@ -1,6 +1,7 @@
 """Optional, revision-bound views over the existing public graph and combination reviews."""
 from collections import defaultdict
 from itertools import combinations
+import json
 import re
 
 VIEWS = ("brief", "locators", "evidence", "dependencies", "changes", "history",
@@ -33,6 +34,31 @@ def figure_citation(text, pmid):
     tail = re.sub(r"^\]\(https?://[^)]+\)", "", tail)
     match = FIGURE.match(tail.lstrip(" ,;:"))
     return match.group() if match else ""
+
+
+def cited_panels(citation):
+    """Expand only explicit single panels or letter ranges within one numbered figure."""
+    if not citation:
+        return set()
+    body = re.sub(r"^(?:Figs?\.?|Figures?)\s+", "", citation, flags=re.I)
+    panels = set()
+    for part in re.split(r"\s*,\s*(?:and\s+)?|\s+and\s+", body):
+        match = re.fullmatch(r"(\d+)([A-Za-z])(?:[–-]([A-Za-z]))?", part)
+        if not match:
+            continue
+        number, first, last = match.groups()
+        for letter in range(ord(first.upper()), ord((last or first).upper()) + 1):
+            panels.add(number + chr(letter))
+    return panels
+
+
+def exact_panel(anchor):
+    """Require one unambiguous panel on the locator itself."""
+    if not isinstance(anchor, str):
+        return None
+    match = re.fullmatch(r"(?:Fig(?:ure)?\.?\s*)?(\d+)\s*(?:panel\s*)?([A-Za-z])",
+                         anchor.strip(), re.I)
+    return match[1] + match[2].upper() if match else None
 
 
 def annotations(lines):
@@ -101,9 +127,22 @@ def attach(graph):
                     papers.append(paper)
                 row = passages(other)
                 receipt = nodes.get(paper, {}).get("details", {}).get("receipt")
-                row["status"] = ("verified" if receipt and data.get("receipt_bound")
-                                 and row["status"] == "found"
-                                 else "sought" if row["status"] == "sought" else "recorded")
+                panel = exact_panel(row["panel"])
+                match = (row["surface"] == "figure" and panel
+                         and panel in cited_panels(d.get("figure_citation", "")))
+                if row["status"] == "sought":
+                    row["status"] = "sought"
+                elif row["status"] == "found" and receipt and data.get("receipt_bound") and match:
+                    row["status"] = "verified"
+                    row["matched_panel"] = panel
+                else:
+                    row["status"] = "recorded"
+                    if not match:
+                        row["verification_gap"] = "Exact cited panel not established"
+                    elif not receipt or not data.get("receipt_bound"):
+                        row["verification_gap"] = "Reading receipt not bound to this surface"
+                    else:
+                        row["verification_gap"] = "No explicit found status"
                 if receipt and data.get("receipt_bound"):
                     row["receipt"] = receipt
                 locators.append(row)
@@ -116,17 +155,68 @@ def attach(graph):
             elif relation == "classified finding" and other["kind"] == "research portfolio":
                 decisions.append({**origin(other), "scope": "portfolio"})
         if papers and node["kind"] == "classified finding":
+            citation = d.get("figure_citation", "")
+            confirmed = {r["matched_panel"] for r in locators if r["status"] == "verified"}
             locators.insert(0, {**origin(node), "status": "cited", "pmid": papers[0][5:],
-                                "citation": d.get("figure_citation", ""),
-                                "card": d.get("classification_file", "")})
+                                "citation": citation, "card": d.get("classification_file", ""),
+                                "verified_panels": sorted(confirmed),
+                                "unverified_panels": sorted(cited_panels(citation) - confirmed)})
         # The source limit survives a change of explanation. It is a prompt for review.
         d["consultation"] = dict(
             locators=locators, objections=objections, families=d.get("evidence_sets", []),
-            assumptions=assumptions, decision=decisions, unresolved=d.get("evidence_scope", ""),
+            assumptions=assumptions, decision=decisions, unresolved=compact(node).get("evidence_scope", ""),
             papers=papers, source_blob=d.get("source_blob", ""),
             related=[key for key, rel, _, _ in links if rel == "related question only"
                      and nodes[key]["kind"] == "classified finding"])
     return graph
+
+
+def history_limits(folder, review):
+    """Keep only transitions in limits and reopening tests, keyed to the existing review sequence."""
+    series = {row["id"]: [*row["history"], row] for row in review["ranking"]}
+    changes = defaultdict(list)
+    positions = defaultdict(int)
+    last = {}
+    for path in sorted(folder.glob("*.json"), key=lambda f: f.stem):
+        day, _, number = path.stem.partition(".")
+        for row in json.loads(path.read_text(encoding="utf-8")):
+            key = row["id"]
+            index = positions[key]
+            if key not in series or index >= len(series[key]):
+                raise ValueError("Unexpected combination history entry")
+            event = series[key][index]
+            if (event["reviewed"], event["edition"], event["rank"]) != (day, int(number or 1), row["rank"]):
+                raise ValueError("Mismatched combination history")
+            values = {field: row[field] for field in ("limit", "test")}
+            if values != last.get(key):
+                changes[key].append(dict(index=index, **values))
+                last[key] = values
+            positions[key] += 1
+    if any(positions[key] != len(events) for key, events in series.items()):
+        raise ValueError("Incomplete combination history")
+    return dict(changes)
+
+
+def combination_history(review, row):
+    """Join the historical fields by edition. Keep old exports explicit about missing data."""
+    events = [*row["history"], row]
+    changes = {entry["index"]: entry for entry in review.get("consultation_history", {}).get(row["id"], [])}
+    previous, values, results = None, {}, []
+    for index, event in enumerate(events):
+        if index in changes:
+            values = {k: changes[index][k] for k in ("limit", "test")}
+        item = {k: event[k] for k in ("reviewed", "updated_at", "edition", "rank", "assessment",
+                                      "change", "reason", "evidence", "findings", "papers") if k in event}
+        item.update({k: event[k] if k in event else values.get(k) for k in ("limit", "test")})
+        if previous is not None:
+            item["rank_changed"] = item["rank"] != previous["rank"]
+            item["changed_fields"] = [k for k in ("assessment", "limit", "test", "reason", "evidence",
+                                                  "findings", "papers")
+                                      if item.get(k) != previous.get(k) and item.get(k) is not None
+                                      and previous.get(k) is not None]
+        results.append(item)
+        previous = item
+    return list(reversed(results))
 
 
 def combination(review, id):
@@ -177,9 +267,18 @@ def published_index(rows):
 
 def compact(node):
     d = fields(node)
-    return {**origin(node), "label": node["label"], "kind": node["kind"],
-            **{k: d[k] for k in ("endpoint", "context", "evidence_scope", "reading_depth",
-                                  "epistemic_status", "version", "attribution") if k in d}}
+    result = {**origin(node), "label": node["label"], "kind": node["kind"],
+              **{k: d[k] for k in ("endpoint", "context", "evidence_scope", "reading_depth",
+                                    "epistemic_status", "version", "attribution") if k in d}}
+    if not result.get("evidence_scope"):
+        for key in ("limits", "limit", "uncertainty"):
+            if d.get(key):
+                result["evidence_scope"] = d[key]
+                result["limit_field"] = key
+                break
+    if node["kind"] == "classified finding" and not result.get("evidence_scope"):
+        result["limit_status"] = "unavailable in this edition"
+    return result
 
 
 def suggestions(query):
@@ -343,8 +442,7 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
         row = next((r for r in review["ranking"] if r["id"] == ident), None)
         if not row:
             raise ValueError("Unknown combination ID")
-        history = [{k: row[k] for k in ("reviewed", "updated_at", "edition", "rank", "assessment",
-                   "change", "reason", "evidence", "findings", "papers") if k in row}, *reversed(row["history"])]
+        history = combination_history(review, row)
         return dict(result, id=ident, **page(history, offset, limit))
     node = records.get(node_id)
     if node_id and not node:
@@ -359,14 +457,16 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
             d = fields(n)
             if n["kind"] == "classified finding":
                 entry = d.get("consultation", {})
-                if d.get("epistemic_status") == "DATA" and entry.get("unresolved"):
-                    items.append(dict(compact(n), reason="recorded limit", question=entry["unresolved"]))
+                record = compact(n)
+                if d.get("epistemic_status") == "DATA" and record.get("evidence_scope"):
+                    items.append(dict(record, reason="recorded limit", question=record["evidence_scope"]))
                 elif node and d.get("epistemic_status") in ("HYPOTHESIS", "INFERENCE"):
                     for key in entry.get("related", []):
                         other = records.get(key)
                         if other and fields(other).get("epistemic_status") == "DATA":
-                            items.append(dict(compact(other), reason="related observation",
-                                              question=fields(other).get("evidence_scope", "")))
+                            record = compact(other)
+                            items.append(dict(record, reason="related observation",
+                                              question=record.get("evidence_scope", "")))
             elif n["kind"] in ("research need", "open question") and n.get("status", "").casefold() not in {
                     "concluded", "done", "closed", "cancelled", "superseded", "resolved"}:
                 items.append(dict(compact(n), reason="question", question=n["label"]))

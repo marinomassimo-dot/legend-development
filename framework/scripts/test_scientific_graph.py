@@ -45,9 +45,12 @@ class ScientistGraphTest(unittest.TestCase):
         document = dict(pmid="12345678", receipt="r", source_artifacts=[dict(path="paper", sha256="hash")],
                         verbatim_locators=dict(entries=[dict(anchor="Figure 2", artifact="paper",
                                                            surface="figure", snippet="recorded passage")]))
-        reading = dict(study_id={"pmid": "12345678"}, source_locator="paper", source_fingerprint="hash")
+        reading = dict(study_id={"pmid": "12345678"}, source_locator="paper", source_fingerprint="hash",
+                       coverage={"figures": "read"})
         for receipts, bound in (({"r": reading}, True), ({}, False),
                                 ({"r": dict(reading, source_fingerprint="wrong")}, False),
+                                ({"r": dict(reading, coverage={"figures": "captions_only"})}, False),
+                                ({"r": dict(reading, coverage={"figures": "not_read"})}, False),
                                 ({"r": dict(reading, study_id={"pmid": "99999999"})}, False)):
             graph = src.Graph()
             src.manifest(graph, "test.json", json.dumps(document), receipts)
