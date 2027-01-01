@@ -55,6 +55,71 @@ class DecisionTest(unittest.TestCase):
         for word in ("grandmother", "grandfather", "parentheses", "other", "rather"):
             self.assertIsNone(m._SENSITIVE.search(word))
 
+    def scoped_graph(self, lines):
+        g = source.Graph()
+        for key in ("finding:a", "finding:b", "finding:c"):
+            notes = c.annotations(lines, key)
+            g.node(key, "classified finding", "Shared result", "same.md",
+                   details=dict(dossier_notes=notes, version="2026-03-03.1", source_blob="bead"))
+        m.link_premises(g)
+        g.finish()
+        self.graph = c.attach(dict(nodes=g.nodes, edges=g.edges))
+
+    def test_one_finding_two_decisions_same_words_different_roles(self):
+        self.scoped_graph([
+            "**Decision.** Shared context.",
+            "[finding:a] 2027-01-01 **Necessary premise.** Uptake. **Prior.** Test pair. "
+            "**Evidence.** Uptake absent. **Decision.** Defer pair. **What remains.** Single still plausible. "
+            "**Reopen.** Reassess after transport.",
+            "[finding:a] **Contributory premise.** Uptake. **Decision.** Retain single. **Reopen.** Check decay.",
+            "[finding:b] **Accessory premise.** Uptake. **Decision.** Separate question.",
+        ])
+        result = self.lookup("why", "finding:a", limit=20)
+        a, b = [r for r in result["items"] if r.get("premise_id")]
+        self.assertEqual((a["scope"], a["line"], a["reviewed_on"], a["finding_version"], a["source_blob"]),
+                         ("finding", 2, "2027-01-01", "2026-03-03.1", "bead"))
+        self.assertEqual(len(self.lookup("what_if", "finding:a")["items"]), 2)
+        for row, role, decision in ((a, "necessary", "Defer pair."), (b, "contributory", "Retain single.")):
+            item, = self.lookup("what_if", row["premise_id"])["items"]
+            self.assertEqual(item["role"], role)
+            self.assertEqual(item["boundaries"][0]["text"], decision)
+            self.assertEqual(item["other_premises"], [])
+            self.assertEqual(item["record"]["id"], "finding:a")
+        first, = self.lookup("what_if", a["premise_id"])["items"]
+        self.assertEqual(first["survives"][0]["text"], "Single still plausible.")
+        self.assertEqual([x["relation"] for x in first["rationale"]], ["prior", "evidence"])
+        self.assertNotIn("decay", json.dumps(first))
+        hit, = self.lookup("revive", "finding:a", query="transport")["items"]
+        self.assertEqual(hit["disposition"]["text"], "Defer pair.")
+        self.assertNotIn("decay", json.dumps(hit))
+        self.assertEqual(self.lookup("what_if", "finding:b")["items"][0]["role"], "accessory")
+        self.assertEqual(self.lookup("what_if", "finding:c")["total"], 0)
+        self.assertEqual(self.lookup("why", "finding:c")["total"], 1)
+        self.assertEqual(self.lookup("revive", "finding:b")["total"], 0)
+
+    def test_scoped_fragments_never_complete_one_another(self):
+        self.scoped_graph(["[finding:a] **Premise.** Equal workload.",
+                           "[finding:b] **Reopen.** Paired work.",
+                           "[finding:a] **Reopen.** Separate result."])
+        entry, = self.lookup("what_if", "finding:a")["items"]
+        self.assertEqual(entry["role"], "unspecified")
+        for field in ("reconsider", "boundaries", "survives", "rationale"):
+            self.assertEqual(entry[field], [])
+        self.assertEqual(self.lookup("why", "finding:b")["items"][0]["relation"], "reopen")
+        self.assertEqual(self.lookup("why", "finding:c")["total"], 0)
+        self.assertEqual(self.lookup("what_if", "finding:b")["total"], 0)
+
+    def test_examples_ambiguity_and_sensitive_notes_do_not_enter_graph(self):
+        line = "[finding:a] **Premise.** Hidden."
+        lines = ["~~~~md", line, "~~~", line, "~~~~", "```", line, "```", "<!--", line, "-->",
+                 "    " + line, "> " + line, "[finding:ab] **Premise.** Hidden.",
+                 line + " **Necessary premise.** Duplicate.", line + " **Decision.** Private.",
+                 line + " **Decision.** X **Decision.** Y", line + " **Unknown.** Y",
+                 "[finding:a] 2027-02-29 **Premise.** Hidden.", line + " **Decision.**"]
+        self.scoped_graph(lines)
+        self.assertNotIn("Hidden", json.dumps(self.graph))
+        self.assertEqual(self.lookup("why", "finding:a")["total"], 0)
+
     def test_scoped_reopening(self):
         first = self.lookup("why", self.ids[0], limit=1)
         self.assertEqual(first["items"][0]["role"], "necessary")
