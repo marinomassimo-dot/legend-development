@@ -7,7 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 
 
-async def run(entry, revision, expected, premises):
+async def run(entry, revision, expected, premises, previous=None):
     from mcp import ClientSession, StdioServerParameters
     from mcp.client.stdio import stdio_client
 
@@ -87,6 +87,13 @@ async def run(entry, revision, expected, premises):
             assert all(x['limit'] and x['test'] for x in history['items'])
             bad=await session.call_tool('legend_consult',{'view':'changes','node_id':key,'since':'unknown'})
             assert bad.is_error
+            if previous:
+                assert overview["capabilities"]["previous_revision"] == previous
+                diff = await consult("changes", "finding:par-pulse-width")
+                assert diff["since"] == previous
+                assert diff == await consult("changes", "finding:par-pulse-width", since=previous)
+                combo = await consult("changes", "combination:nam-pyruvate")
+                assert combo["since"] == previous
             print('09 decisions and revision comparison PASS',flush=True)
             measure = await consult('search',query='second response at matched work')
             classified = [x for x in measure['items'] if x['kind']=='classified finding']
