@@ -49,12 +49,18 @@ def atomic(path, payload):
         Path(name).unlink(missing_ok=True)
 
 
+def consultation_sources():
+    folder = Path(consultation.__file__).resolve().parent
+    return (Path(consultation.__file__), Path(source.consultation_context.__file__),
+            HERE / "fulltext_receipts.py", *sorted(folder.glob("memory_*.py")))
+
+
 def graph_at(root, rev):
     sha, files = source.tree_blobs(root, rev)
     signature = hashlib.sha256()
     for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py", "repurposing_compound_analyses.py"):
         signature.update((HERE / name).read_bytes())
-    for path in (Path(consultation.__file__), Path(source.consultation_context.__file__), HERE / "fulltext_receipts.py"):
+    for path in consultation_sources():
         signature.update(path.read_bytes())
     # Tool availability depends on the tracked filenames as well as the scientific blobs.
     for path, oid in files.items():
@@ -91,7 +97,12 @@ def overview(g, limit=10):
     counts = Counter(n["kind"] for n in g["nodes"].values())
     axes = sorted((n for n in g["nodes"].values() if n["kind"] in ("research strand", "evidence chain")),
                   key=lambda n: (n["kind"] != "evidence chain", n["label"]))
-    return {"scope": SCOPE, "counts": dict(sorted(counts.items())), "edges": len(g["edges"]),
+    declared = g.get("memory_views") or ()
+    available = [view for view in consultation.VIEWS if view in declared]
+    return {"revision": g["commit"], "capabilities": {"reader_views": list(consultation.VIEWS),
+            "memory_views": available, "memory_edition": "declared" if "memory_views" in g else "legacy_or_undeclared",
+            "comparison_available": True, "comparison_requires": "A Git revision"},
+            "scope": SCOPE, "counts": dict(sorted(counts.items())), "edges": len(g["edges"]),
             "sources": g["coverage"], "unresolved_references": g["unresolved"],
             "orientation_total": len(axes), "orientation": [concise(n) for n in axes[:limit]],
             "next": "search WORDS, brief ID, open ID, path FROM TO, impact ID, diff REV, map FILE, rankings"}
@@ -408,7 +419,7 @@ def brief_signature(revision):
     for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py",
                  "repurposing_compound_analyses.py"):
         digest.update((HERE / name).read_bytes())
-    for path in (Path(consultation.__file__), Path(source.consultation_context.__file__), HERE / "fulltext_receipts.py"):
+    for path in consultation_sources():
         digest.update(path.read_bytes())
     return digest.hexdigest()
 
@@ -668,13 +679,14 @@ def combination_review(root, graph, *, history=False):
 def consult(root, rev, view="brief", node_id="", query="", family="", since="", offset=0, limit=3):
     graph = graph_at(root, rev)
     previous = review = None
-    combo = view == "combination" or (view in ("brief", "history", "changes") and node_id.startswith("combination:"))
+    combo = view == "combination" or (view in ("brief", "history", "changes", "turning_points")
+                                      and node_id.startswith("combination:"))
     if view == "changes" and since:
         old = graph_at(root, since)
         previous = combination_review(root, old) if combo else old["nodes"]
         since = old["commit"]
     if combo:
-        review = combination_review(root, graph, history=view == "history")
+        review = combination_review(root, graph, history=view in ("history", "turning_points"))
     return consultation.consult(graph["nodes"], graph["commit"], view, node_id, query, family,
                                 since, offset, limit, previous, review, graph.get("inactive"))
 

@@ -26,6 +26,27 @@ RANK_SCENARIOS = {
 }
 
 
+MEMORY_VIEWS = consultation.MEMORY_VIEWS
+
+
+def capabilities(orientation, previous=False):
+    """Report reader support separately from the features declared by the edition."""
+    advertised = orientation.get("memory_views")
+    declared = {v for v in advertised if isinstance(v, str)} if isinstance(advertised, (list, tuple)) else set()
+    reader = list(consultation.VIEWS)
+    memory = [view for view in MEMORY_VIEWS if view in declared and view in reader]
+    missing = [view for view in MEMORY_VIEWS if view not in memory]
+    return {
+        "reader_views": reader,
+        "memory_views": memory,
+        "missing_memory_views": missing,
+        "memory_edition": "declared" if advertised is not None else "legacy_or_undeclared",
+        "comparison_available": previous,
+        "comparison_requires": "A second pinned local edition",
+        "scope": "Availability describes the edition. Check coverage on each record.",
+    }
+
+
 class Atlas:
     def __init__(self, folder=None, previous=None):
         self.folder = folder
@@ -123,13 +144,29 @@ class Atlas:
             return self.map_graph(revision)[0]
         return consultation.published_index(part["records"])
 
+    def overview(self, revision=""):
+        current = self.read("revisione.json")["revision"]
+        if revision and revision != current:
+            raise consultation.ConsultationError("Requested Atlas revision unavailable")
+        orientation = self.read("orientamento.json")
+        if orientation.get("revision") != current:
+            raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
+        return {**orientation, "base_url": PUBLIC,
+                "capabilities": capabilities(orientation, self.previous is not None)}
+
     def consult(self, view="brief", node_id="", query="", family="", since="",
                 offset=0, limit=3, revision=""):
         current = self.read("revisione.json")["revision"]
         if revision and revision != current:
             raise consultation.ConsultationError("Requested Atlas revision unavailable")
+        if view in MEMORY_VIEWS:
+            available = self.overview(current)["capabilities"]["memory_views"]
+            if view not in available:
+                raise consultation.ConsultationError(
+                    "This edition does not declare this memory view. Check legend_overview or open the source.")
         previous = review = None
-        combo = view == "combination" or (view in ("brief", "history", "changes") and node_id.startswith("combination:"))
+        combo = view == "combination" or (view in ("brief", "history", "changes", "turning_points")
+                                          and node_id.startswith("combination:"))
         if view == "changes" and since:
             if self.previous is None:
                 raise consultation.ConsultationError("Use --previous-atlas-dir for a comparison of two published editions")
@@ -587,6 +624,7 @@ def main():
         "--atlas-dir", type=Path, help="Read a locally built public atlas"
     )
     parser.add_argument("--previous-atlas-dir", type=Path, help="Local public Atlas for revision comparison")
+    parser.add_argument("--overview", action="store_true", help="Show the edition and supported views")
     parser.add_argument("--view", choices=consultation.VIEWS)
     parser.add_argument("--family", default="")
     parser.add_argument("--since", default="")
@@ -610,6 +648,9 @@ def main():
     atlas = Atlas(args.atlas_dir, args.previous_atlas_dir)
     if args.atlas_dir is not None:
         atlas.pin_local()
+    if args.overview:
+        print(json.dumps(atlas.overview(args.revision), ensure_ascii=False, indent=2))
+        return
     if args.view:
         print(json.dumps(atlas.consult(args.view, args.node or "", args.query or "",
                                       args.family, args.since, args.offset, args.limit, args.revision),
@@ -639,8 +680,11 @@ def main():
 
     @server.tool()
     def legend_overview() -> dict:
-        """Open the current model, evidence chains, open questions, negative results and qualification counts with source links."""
-        return {**atlas.read("orientamento.json"), "base_url": PUBLIC}
+        """Show the pinned revision, reader views, edition capabilities and source routes."""
+        try:
+            return atlas.overview()
+        except consultation.ConsultationError as exc:
+            raise ToolError(str(exc)) from None
 
     @server.tool()
     def legend_map(
@@ -658,9 +702,12 @@ def main():
     @server.tool()
     def legend_consult(view: str = "brief", node_id: str = "", query: str = "", family: str = "",
                        since: str = "", offset: int = 0, limit: int = 3, revision: str = "") -> dict:
-        """Read brief, locators, evidence, dependencies, changes, history, search, unresolved or combination.
-        Use an exact node ID, query for search, family for input exclusion, and since with a configured
-        previous public Atlas. Use combination:ID for combination history. Evidence omits verdicts."""
+        """Check legend_overview for the current revision and available views.
+        Use brief, locators, evidence, dependencies, changes, history, search, unresolved or combination.
+        Memory views accept why with an ID, revive or analogies with an ID or query, what_if with
+        a node ID and either family or a premise ID in query, conflicts with PMID:ID and optional
+        query, and turning_points with
+        combination:ID. Pin revision when paging. Changes require a configured previous edition."""
         try:
             return atlas.consult(view, node_id, query, family, since, offset, limit, revision)
         except consultation.ConsultationError as exc:
