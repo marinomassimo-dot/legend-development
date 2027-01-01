@@ -1,5 +1,8 @@
 """Small regressions at the boundary between provenance, retrieval and presentation."""
 import unittest
+import tempfile
+from pathlib import Path
+from agent_access import Atlas
 import consultation
 from map_assets import record
 from consultation_context import RECEIPTS, alternatives, cited_supplements, enrich
@@ -93,6 +96,19 @@ class ContextTest(unittest.TestCase):
         self.assertEqual(result["objections"], [])
         check, = result["related_questions"]["items"][0]["checks"]
         self.assertEqual((check["line"], check["text"]), (2, "7 of 12."))
+
+    def test_only_one_combination_edition_is_reused_and_replacement_is_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            folder = Path(name)
+            path = folder / "combinations.json"
+            path.write_text('{"revision":"r1"}')
+            atlas = Atlas(folder)
+            first = atlas.combination_review("r1")
+            self.assertIs(first, atlas.combination_review("r1"))
+            path.write_text('{"revision":"new"}')
+            with self.assertRaisesRegex(ValueError, "revision"):
+                atlas.combination_review("r1")
+            self.assertEqual(atlas.combination_review("new")["revision"], "new")
 
     def test_delivery_penalty_is_preserved_including_zero_and_hold(self):
         for penalty in (None, 0, 1):
