@@ -40,6 +40,25 @@ def _delivery_change(event, previous):
     return result
 
 
+def _at_move(record, event, sparse):
+    """Prefer a dated original. Keep absent, explicit null and conflicting evidence distinct."""
+    if record.get("match") != "exact":
+        return None, record["match"]
+    if (not event.get("updated_at") or record.get("updated_at") != event["updated_at"]
+            or record["base_rank"] != event["rank"]):
+        return None, "conflict"
+    original = dict(record, edition=event["edition"])
+    if "previous_delivery_rank" in original:
+        original["prior"] = original.pop("previous_delivery_rank")
+    if sparse:
+        if any(sparse[k] != original[k] for k in ("rank", "tier", "impact") if k in sparse and k in original):
+            return None, "conflict"
+        if "status" in sparse:
+            original["status"] = sparse["status"]
+    state = "absent" if "impact" not in original else "null" if original["impact"] is None else "recorded"
+    return _delivery_change(original, {"tier": original.get("previous_tier")}), state
+
+
 def _new_tie(review, item):
     """Report a single observed insertion, separately from the author's judgment."""
     prior = item.get("previous_edition") or {}
@@ -81,6 +100,8 @@ def turning_points(review, row, offset, limit):
 
     history = combination_history(review, row)
     events, current = _delivery_events(review, row["id"])
+    archived = {r["index"]: r["delivery_at_move"]
+                for r in review.get("consultation_history", {}).get(row["id"], []) if "delivery_at_move" in r}
     by_time = {}
     unmatched = []
     previous = None
@@ -101,6 +122,9 @@ def turning_points(review, row, offset, limit):
         if index == 0 and current and not current.get("updated_at"):
             # The current row is explicit even in an export without a clock.
             delivery = unmatched.pop()["delivery"]
+        record = archived.get(len(history) - 1 - index)
+        if record is not None:
+            delivery, state = _at_move(record, event, delivery)
         changed = event.get("changed_fields", [])
         core = [k for k in ("assessment", "limit", "test") if k in changed]
         judgment = event.get("change")
@@ -109,7 +133,7 @@ def turning_points(review, row, offset, limit):
             or (judgment != "Unresolved" and "reason" in changed))
         delivery_turn = delivery and (delivery["rank_changed"] or delivery["tier_changed"]
                                      or delivery.get("status") in ("New", "Strengthened", "Weakened"))
-        if index and prior and not (event.get("rank_changed") or core or decision or delivery_turn):
+        if index and prior and record is None and not (event.get("rank_changed") or core or decision or delivery_turn):
             continue
         item = {k: event.get(k) for k in ("reviewed", "edition", "updated_at", "rank",
                                           "change", "assessment", "reason", "limit", "test")}
@@ -121,6 +145,8 @@ def turning_points(review, row, offset, limit):
                     delivery=delivery)
         if prior:
             item["previous_edition"] = {k: prior.get(k) for k in ("reviewed", "edition", "updated_at")}
+        if record is not None:
+            item["delivery_impact_status"] = state
         if delivery is None:
             item["missing"].append("delivery")
         if index == 0:
@@ -138,7 +164,11 @@ def turning_points(review, row, offset, limit):
                 continue
             summary = {k: point.get(k) for k in ("history_offset", "reviewed", "updated_at",
                       "edition", "previous_rank", "rank", "rank_changed", "change", "reason", "previous_edition")}
-            summary["delivery_impact"] = (point.get("delivery") or {}).get("impact")
+            delivery = point.get("delivery") or {}
+            summary["delivery_impact"] = delivery.get("impact")
+            if "delivery_impact_status" in point:
+                summary["delivery_impact_status"] = point["delivery_impact_status"]
+                summary["delivery"] = delivery or None
             entry = _new_tie(review, point)
             if entry:
                 summary["new_tie"] = entry
@@ -146,6 +176,18 @@ def turning_points(review, row, offset, limit):
             if len(recent) == 2:
                 break
         result["recent_rank_changes"] = recent
+        # Delivery may move independently while the mechanism retains its rank.
+        separate = []
+        for point in items:
+            delivery = point.get("delivery") or {}
+            if (point.get("rank_changed") is False and delivery.get("match") == "exact"
+                    and (delivery["rank_changed"] or delivery["tier_changed"])):
+                separate.append({k: point[k] for k in ("history_offset", "updated_at", "edition",
+                                 "rank_changed", "delivery", "delivery_impact_status")})
+                if len(separate) == 2:
+                    break
+        if separate:
+            result["recent_delivery_only_changes"] = separate
     result["scope"] = ("Current and first records, changes in rank, assessment, limit or test, "
                        "selected judgment and delivery changes. Field changes may be editorial. "
                        "Missing delivery means no matching event in this export. "

@@ -278,9 +278,11 @@ def review_changes(result, row):
     items = []
     moves = {e["history_offset"]: e for e in changes["recent_rank_changes"]}
     selected = list(changes["items"])
-    for idx, move in moves.items():
+    for move in [*moves.values(), *changes.get("recent_delivery_only_changes", [])]:
+        idx = move["history_offset"]
         if not any(e.get("history_offset") == idx for e in selected):
             selected.append(move)
+    selected.sort(key=lambda e: e.get("history_offset", float("inf")))
     for event in selected:
         delivery = event.get("delivery") or {}
         date = event.get("updated_at") or delivery.get("updated_at") or event.get("reviewed") or "Date incomplete"
@@ -295,10 +297,12 @@ def review_changes(result, row):
             parts.append(event.get("reason") or "Reason unavailable")
             for field in event.get("before", {}):
                 parts.append(f'{field.title()} · {event["before"][field]} → {event.get(field)}')
-        if event.get("delivery_impact"):
-            parts.append("Delivery · " + event["delivery_impact"])
-        if delivery:
-            parts.append("Delivery · " + (delivery.get("impact") or delivery.get("reason") or "See delivery review"))
+        if delivery or event.get("delivery_impact"):
+            impact = event.get("delivery_impact") or delivery.get("impact") or delivery.get("reason")
+            movement = ""
+            if delivery.get("match") == "exact" and delivery.get("rank_changed"):
+                movement = f'{delivery["previous_rank"] or "Hold"} → {delivery["rank"] or "Hold"} · '
+            parts.append("Delivery · " + movement + (impact or "See delivery review"))
         items.append("<li><strong>" + escape(str(date)) + "</strong> · " +
                      " · ".join(escape(str(p)) for p in parts) + "</li>")
     return ('<details><summary>Decision history · selected changes</summary>'

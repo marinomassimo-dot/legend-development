@@ -39,6 +39,113 @@ class TurningPoints(unittest.TestCase):
         self.assertIn("uptake", moves[0]["limit"])
         self.assertIn("both singles", moves[0]["test"])
 
+    def test_exact_delivery_at_move_and_preview(self):
+        import tempfile
+        from combinations import DIRECTORY, review_changes
+        from consultation import history_limits
+        folder = Path(__file__).resolve().parents[2] / DIRECTORY
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/"delivery").mkdir()
+            events = []
+            for version in ("2026-12-30.04", "2026-12-30.05", "2026-12-31.18", "2026-12-31.19"):
+                name = version + ".json"
+                row, = [r for r in json.loads((folder/name).read_text()) if r["id"] == "gln-pyruvate"]
+                (root/name).write_text(json.dumps([row]))
+                source = json.loads((folder/"delivery"/name).read_text())
+                source["rows"] = [r for r in source["rows"] if r["id"] == row["id"]]
+                (root/"delivery"/name).write_text(json.dumps(source))
+                day, n = version.split(".")
+                events.append(dict(row, reviewed=day, edition=int(n), updated_at=source["method"]["updated_at"]))
+            row = dict(events[-1], history=events[:-1])
+            report = dict(ranking=[row], delivery=source)
+            report["consultation_history"] = history_limits(root, report)
+            points = turning_points(report, row, 0, 1)
+            latest, earlier = points["recent_rank_changes"]
+            before, after = earlier["delivery"], latest["delivery"]
+            self.assertEqual((before["previous_rank"], before["rank"], before["previous_tier"], before["tier"]),
+                             (16, 17, "D", "D"))
+            self.assertEqual((after["previous_rank"], after["rank"], after["previous_tier"], after["tier"]),
+                             (17, 7, "D", "C"))
+            self.assertEqual(before["delivery_penalty"], after["delivery_penalty"])
+            self.assertEqual(before["source"], (DIRECTORY/"delivery/2026-12-30.05.json").as_posix())
+            self.assertIn("preceding tie", earlier["delivery_impact"])
+            self.assertIn("same exposure constraint", latest["delivery_impact"])
+            preview = review_changes(report, row)
+            for summary in (earlier, latest):
+                self.assertEqual(preview.count(summary["delivery_impact"]), 1)
+            self.assertIn("16 → 17", preview)
+            self.assertTrue(all(x.count("Delivery · ") <= 1 for x in preview.split("<li>")))
+
+    def test_both_orders_and_delivery_only_turns_from_original_editions(self):
+        import tempfile
+        from collections import Counter
+        from combinations import DIRECTORY, review_changes
+        from consultation import history_limits
+        folder = Path(__file__).resolve().parents[2] / DIRECTORY
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "delivery").mkdir()
+            history = {}
+            for n in (4, 5, 6):
+                name = f"2026-12-30.{n:02}.json"
+                for sub in (Path(), Path("delivery")):
+                    (root / sub / name).write_bytes((folder / sub / name).read_bytes())
+                source = json.loads((root / "delivery" / name).read_text())
+                stamp = source["method"]["updated_at"]
+                for r in json.loads((root / name).read_text()):
+                    history.setdefault(r["id"], []).append(dict(
+                        r, reviewed="2026-12-30", edition=n, updated_at=stamp))
+                if n == 5:
+                    expected = {r["id"]: r for r in source["rows"]}
+                    target = stamp
+            rows = [dict(series[-1], history=series[:-1]) for series in history.values()]
+            report = dict(ranking=rows)
+            report["consultation_history"] = history_limits(root, report)
+            counts = Counter()
+            for row in rows:
+                points = turning_points(report, row, 0, 1)
+                changes = points["recent_rank_changes"] + points.get("recent_delivery_only_changes", [])
+                turns = [r for r in changes if r["updated_at"] == target]
+                if not turns:
+                    continue
+                turn, = turns
+                d = turn["delivery"]
+                raw = expected[row["id"]]
+                self.assertEqual(d["impact"], raw["impact"])
+                self.assertEqual(d["previous_rank"], raw["previous_delivery_rank"])
+                self.assertEqual(d["rank"], raw["rank"])
+                counts[turn["rank_changed"], d["rank_changed"]] += 1
+                block, = [e for e in review_changes(report, row).split("<li>") if target in e]
+                self.assertEqual(block.count("Delivery · "), 1)
+                self.assertIn(raw["impact"], block)
+                self.assertEqual("16 → 17" in block.split("Delivery · ")[1], d["rank_changed"])
+                self.assertEqual("Mechanism " in block, turn["rank_changed"])
+            self.assertEqual(counts, {(True, True): 18, (True, False): 6, (False, True): 3})
+
+    def test_no_inheritance_from_wrong_or_ambiguous_delivery_edition(self):
+        from consultation import _delivery_at_move
+        from combinations import DIRECTORY
+        from memory_turns import _at_move
+        stamp = "2026-12-30T00:50:35Z"
+        path = DIRECTORY/"2026-12-30.05.json"
+        base = dict(id="ab", components=["A", "B"], rank=2, updated_at=stamp, edition=5)
+        method = dict(source=path.as_posix(), version=path.stem, updated_at=stamp)
+        side = dict(id="ab", components=base["components"], base_rank=2, rank=7, tier="C")
+        def join(rows, meta=method, current=base):
+            archived = _delivery_at_move(path, dict(rows=rows, method=meta), base, stamp)
+            return _at_move(archived, current, None)
+        self.assertEqual(join([side])[1], "absent")
+        self.assertEqual(join([dict(side, impact=None)])[1], "null")
+        self.assertEqual(join([dict(side, impact="Same input")])[1], "recorded")
+        self.assertEqual(join([side], dict(method, updated_at="2026-12-30T00:51:35Z")), (None,"conflict"))
+        self.assertEqual(join([side], dict(method, version="2026-12-30.06")), (None,"conflict"))
+        self.assertEqual(join([side], current=dict(base, updated_at=None)), (None,"conflict"))
+        for rows in ([side, dict(side, impact="Conflicting assessment")], [dict(side, id="ac")], [dict(side, components=["A","C"])],
+                     [dict(side, base_rank=3)]):
+            self.assertEqual(join(rows), (None,"conflict"))
+        self.assertEqual(_delivery_at_move(path, None, base, stamp), {"match":"unavailable"})
+
     def test_preview_keeps_rank_changes_beyond_the_first_page(self):
         from combinations import review_changes
         row = dict(event(11, rank=1), id="ab", components=["A", "B"],

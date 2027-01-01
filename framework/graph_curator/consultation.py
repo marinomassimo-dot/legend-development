@@ -278,14 +278,41 @@ def attach(graph):
     return memory_conflicts.attach(graph)
 
 
+def _delivery_at_move(path, archive, row, stamp):
+    """The compact history can omit an unchanged assessment when ranks move."""
+    from combinations import DIRECTORY
+    if not stamp or not archive:
+        return {"match": "unavailable"}
+    method = archive["method"]
+    rows = [r for r in archive["rows"] if r["id"] == row["id"]]
+    if (method.get("version") != path.stem or method.get("updated_at") != stamp
+            or method.get("source") != (DIRECTORY / path.name).as_posix()
+            or len(rows) != 1 or rows[0].get("components") != row["components"]
+            or "base_rank" not in rows[0] or rows[0]["base_rank"] != row["rank"]):
+        return {"match": "conflict"}
+    original, = rows
+    fields = ("rank", "tier", "previous_tier", "previous_delivery_rank", "impact", "reason",
+              "test", "delivery_penalty", "mechanism_band", "base_rank")
+    result = {k: original[k] for k in fields if k in original}
+    result.update(match="exact", source=(DIRECTORY / "delivery" / path.name).as_posix(),
+                  updated_at=stamp, version=path.stem)
+    return result
+
+
 def history_limits(folder, review):
-    """Keep only transitions in limits and reopening tests, keyed to the existing review sequence."""
+    """Keep limits, tests and original delivery rows at moves in either order."""
     series = {row["id"]: [*row["history"], row] for row in review["ranking"]}
     changes = defaultdict(list)
     positions = defaultdict(int)
     last = {}
     for path in sorted(folder.glob("*.json"), key=lambda f: f.stem):
         day, _, number = path.stem.partition(".")
+        sidecar = path.parent / "delivery" / path.name
+        archive = json.loads(sidecar.read_text(encoding="utf-8")) if sidecar.is_file() else None
+        delivery_moves = {r["id"] for r in (archive or {}).get("rows", [])
+                          if r.get("previous_tier") and (
+                              r["previous_tier"] != r.get("tier")
+                              or ("previous_delivery_rank" in r and r["previous_delivery_rank"] != r.get("rank")))}
         for row in json.loads(path.read_text(encoding="utf-8")):
             key = row["id"]
             index = positions[key]
@@ -295,8 +322,13 @@ def history_limits(folder, review):
             if (event["reviewed"], event["edition"], event["rank"]) != (day, int(number or 1), row["rank"]):
                 raise ConsultationError("Mismatched combination history")
             values = {field: row[field] for field in ("limit", "test")}
-            if values != last.get(key):
-                changes[key].append(dict(index=index, **values))
+            moved = index and (series[key][index - 1]["rank"] != row["rank"]
+                               or (event.get("updated_at") and key in delivery_moves))
+            if moved or values != last.get(key):
+                change = dict(index=index, **values)
+                if moved:
+                    change["delivery_at_move"] = _delivery_at_move(path, archive, row, event.get("updated_at"))
+                changes[key].append(change)
                 last[key] = values
             positions[key] += 1
     if any(positions[key] != len(events) for key, events in series.items()):
