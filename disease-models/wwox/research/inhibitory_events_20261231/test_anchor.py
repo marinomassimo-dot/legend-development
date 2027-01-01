@@ -1,6 +1,5 @@
 """Known-string quality, strand and boundary controls. No biological data are created."""
-import subprocess,sys,gzip
-from pathlib import Path
+import subprocess,gzip
 from link41 import rc
 def verify_panel(d):
     source=d/'accepted.tsv'
@@ -19,4 +18,8 @@ def verify_panel(d):
     assert len(data)==len(tags)+1 and int(data[0].split()[1])==len(records)
     for x in data[1:]:assert x.split()[1:]==['3','2','2'],x
     print(len(tags),'targets verified',len(records),'strand, mismatch, quality, first/last positions')
-if __name__=='__main__':verify_panel(Path(sys.argv[1]))
+
+
+if __name__ == "__main__":
+    from scanner_fixture import run_check
+    run_check("link41.cpp", verify_panel)

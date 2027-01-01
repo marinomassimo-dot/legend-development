@@ -94,3 +94,7 @@ class AnalogiesTest(unittest.TestCase):
         self.assertEqual(page[1]["shared_inputs"], [])
         self.assertEqual(page[1]["overlap"], "possible common source")
         self.assertEqual(page[1]["families"], ["allen-synphys-21-mouse-v1-coarse"])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

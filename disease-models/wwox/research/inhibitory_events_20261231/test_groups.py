@@ -1,6 +1,5 @@
 """Known-string unit test of 10-base offset, strand reversal, quality and 86-base boundaries."""
-from pathlib import Path
-import subprocess,sys,gzip
+import subprocess,gzip
 from collections import Counter
 from link41 import rc
 def test(d):
@@ -29,4 +28,8 @@ def test(d):
         observed[tuple(sorted((k,int(a),int(b)) for k,a,b in (v.split(':')for v in u.split(','))))]+=int(n)
     assert Counter(pattern)==observed
     print(len(records),'known offsets, exact overlaps, orientations and quality masks passed')
-if __name__=='__main__':test(Path(sys.argv[1]))
+
+
+if __name__ == "__main__":
+    from scanner_fixture import run_check
+    run_check("linked_groups.cpp", test)

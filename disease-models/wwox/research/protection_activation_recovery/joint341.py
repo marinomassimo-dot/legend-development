@@ -1,9 +1,17 @@
 """Public UCSC mosaic. From root run python3 joint341.py CACHE OUT.
 Follow oxidant248.sha256 and oxidant248.py. Output contains aggregate statistics only.
 """
+import sys
+
+if __name__ == "__main__":
+    if any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+        print(__doc__)
+        raise SystemExit(0)
+    if len(sys.argv) != 3:
+        raise SystemExit(__doc__)
+
 import csv
 from pathlib import Path
-import sys
 import numpy as np
 from balance227 import support
 from oxidant248 import load

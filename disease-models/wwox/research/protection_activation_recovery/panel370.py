@@ -1,5 +1,14 @@
 """Public marker reference stress test. See plan370.md. From root run panel370.py CACHE OUT."""
-import re,csv,gzip,numpy as np,sys,hashlib,itertools
+import sys
+
+if __name__ == "__main__":
+    if any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+        print(__doc__)
+        raise SystemExit(0)
+    if len(sys.argv) != 3:
+        raise SystemExit(__doc__)
+
+import re,csv,gzip,numpy as np,hashlib,itertools
 from pathlib import Path
 from collections import defaultdict, Counter
 from location369 import read,save

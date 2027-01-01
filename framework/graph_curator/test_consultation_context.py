@@ -162,3 +162,7 @@ class ContextTest(unittest.TestCase):
         self.assertNotIn("#combination-generic", html)
         self.assertEqual(html.count("No separate entry"), 2)
         self.assertIn("Brain &amp; membrane", html)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

@@ -275,6 +275,21 @@ class DocumentedCommandIntegrityTests(unittest.TestCase):
                         self.assertIn(flag, result.stdout)
                         self.assertEqual(list(root.iterdir()), [entry])
 
+    def test_recovery_help_does_not_start_a_replay(self) -> None:
+        base = ROOT / "disease-models/wwox/research/protection_activation_recovery"
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            entry = root / "entry.py"
+            for name in ("joint341.py", "conditional342.py", "panel370.py"):
+                entry.write_bytes((base / name).read_bytes())
+                for args in (["--help"], ["CACHE", "--help"], ["CACHE", "OUT", "-h"], ["CACHE"]):
+                    with self.subTest(name=name, args=args):
+                        result = subprocess.run([sys.executable, "-IBS", str(entry), *args], cwd=root,
+                                                text=True, capture_output=True, timeout=15)
+                        self.assertEqual(result.returncode == 0, args != ["CACHE"], result.stderr)
+                        self.assertIn("CACHE OUT", result.stderr if result.returncode else result.stdout)
+                        self.assertEqual(list(root.iterdir()), [entry])
+
     def test_markdown_scan_prunes_peer_worktrees_but_keeps_local_documents(self) -> None:
         # The population is index-derived, so the fixture must be a real repository: a bare
         # temporary directory has no index and `tracked_documents` fails closed on it by design.
