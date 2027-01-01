@@ -62,6 +62,18 @@ For example, run `python3 framework/scripts/scientific_graph.py consult why dism
 
 When an important judgment changes, a short sentence in the existing dossier may preserve what mattered. “We expected X because P. D weakens this part, leaves Y open and makes Z worth revisiting if T appears.” Ordinary prose remains valid. Optional headings such as `**Necessary premise.**`, `**Contributory premise.**`, `**Accessory premise.**`, `**Alternative.**`, `**Deferred.**`, `**Correction.**`, `**Restriction.**`, `**Comparator change.**` and `**Reopen.**` expose explicit notes. Include the reason for deferral and the observation that could change it when known. Dossier scope stays visible on every related finding. A premise key refers to a particular passage within an edition. Similar wording elsewhere does not merge premises. Missing roles remain unspecified. Quoted notes can be truncated or limited to a source link. Chronology alone cannot recover the reason for a decision.
 
+#### A note for one finding
+
+To keep a decision local to one finding, start a line in its existing Markdown source with the exact ID in brackets. A date, when present, dates the review. The finding keeps its own version. The source link and blob identify the reviewed text. A short example follows.
+
+```text
+[finding:example] 2027-01-01 **Contributory premise.** Workload was comparable. **Decision.** Defer the pair after the workload check failed. **What remains.** The single agent still merits review. **Reopen.** Compare at equal work.
+```
+
+Use only the parts you know. A lone `**Reopen.**` is useful. Other labels include `**Premise.**` (unspecified role), `**Necessary premise.**`, `**Accessory premise.**`, `**Prior.**`, `**Evidence.**`, `**Alternative.**`, `**Deferred.**` and `**Correction.**`. Use a separate line for another decision. The reader never joins separate lines to complete an argument. Keep ordinary prose for complex or ambiguous links. Unrecognised or repeated labels in a scoped line leave it unindexed. Fenced examples are skipped. Refresh the existing source hashes for all classifications citing the edited file after reviewing their locators.
+
+[The short-pulse reassessment](../../disease-models/wwox/research/protection_activation_recovery/three_rates.md#strategy-lead-reassessment-of-the-measurement-choice) illustrates the distinction between measurement and biology. Try `python3 framework/scripts/scientific_graph.py consult why finding:par-pulse-width --limit 8` or `legend_consult(view="why", node_id="finding:par-pulse-width", limit=8)`. In `what_if`, select one premise ID with `query` if needed. Read `survives` for explicitly retained conclusions. In `revive`, each scoped condition travels with its own line. Empty fields leave the issue open. Keep the date of any new reassessment explicit when revisiting older evidence.
+
 ### Reading the same records in the browser
 
 In Map, use the search selector for a measurement, a recorded limit or the passage index by PMID. Related wording is opt-in. The paper link with `?view=evidence` hides previous interpretations until requested. A numeric panel listed as a `receipt mention` is tied to both a declared study and the exact dossier output. An explicit declaration of non-inspection is displayed separately from unknown coverage. A more precise dossier reference requires a matching study URL and supplement number. The receipt and dossier remain separate sources. The full record can document additional qualifications. Free prose cannot enter the panel field.

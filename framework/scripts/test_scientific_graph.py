@@ -71,7 +71,7 @@ class ScientistGraphTest(unittest.TestCase):
             note = rp.parent / "result.md"
             path = note.relative_to(root).as_posix()
             rp.write_text("id\ttheme\topportunity\tstatus\tsources\nRP-001\tglia\ttest\topen\tresult.md\n")
-            note.write_text("PMID 12345678")
+            note.write_text("PMID 12345678\n[finding:test] **Premise.** Matched conditions.")
             g = commit()
             self.assertIn(path, g["finding_review"])
             self.assertTrue(any(e[2] == "lists source" for e in g["edges"]))
@@ -108,6 +108,12 @@ class ScientistGraphTest(unittest.TestCase):
             linked = classify()
             self.assertNotIn(path, linked["finding_review"])
             self.assertTrue(any(e[:2] == ("finding:test", "finding:later") for e in linked["edges"]))
+            nodes = linked["nodes"]
+            premise, = nodes["finding:test"]["details"]["consultation"]["assumptions"]
+            self.assertEqual(premise["source_blob"], data["source_blob"])
+            self.assertEqual(nodes["finding:later"]["details"]["consultation"]["assumptions"], [])
+            neutral = src.consultation.evidence(nodes, "finding:test")
+            self.assertNotIn("Matched conditions", json.dumps(neutral))
             later.unlink()
             self.assertIn("finding:later", commit()["finding_review"][path])
             del data["related"]
@@ -116,6 +122,7 @@ class ScientistGraphTest(unittest.TestCase):
             self.assertIn(path, g["finding_review"])
             self.assertNotIn("finding:test", g["nodes"])
             self.assertNotIn("evidence-set:study-a", g["nodes"])
+            self.assertNotIn(premise["premise_id"], g["nodes"])
             data.update(version="2", limits="revised scope")
             revised = classify()["nodes"]["finding:test"]["details"]
             self.assertEqual((revised["version"], revised["evidence_scope"]), ("2", "revised scope"))

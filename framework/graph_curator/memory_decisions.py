@@ -93,11 +93,38 @@ def why(node, offset, limit):
         for item in d.get(name, []):
             if item not in entries:
                 entries.append(item)
-    disposition = [r for r in d.get("decision", []) if r.get("relation") in ("boundary", "decision", "correction", "restriction", "comparator change")]
+    entries.sort(key=lambda r: (0, r["line"], r["position"]) if _scope(r) is not None else (1, 0))
+    disposition = [r for r in d.get("decision", []) if r.get("relation") in
+                   ("boundary", "decision", "correction", "restriction", "comparator change")]
+    if any(_scope(r) for r in entries):
+        # A nearby general decision is not the disposition of a scoped premise.
+        disposition = [r for r in disposition if _scope(r) and r["relation"] in ("decision", "correction")]
     return dict(record=compact(node), **page(entries, offset, limit),
                 latest_recorded_note=disposition[-1] if disposition else None,
                 families=d.get("families", []),
                 scope="Recorded reasons and review leads. Dossier context can apply more broadly than this finding.")
+
+
+def _scope(row):
+    # Within one node, authored lines stand alone. Preserve legacy registry / dossier semantics.
+    return row["line"] if row.get("scope") == "finding" else None
+
+
+def _routes(node):
+    groups = {}
+    for row in notes(node).get("decision", ()):
+        groups.setdefault(_scope(row), []).append(row)
+    for line, rows in groups.items():
+        if line is not None:
+            if any(r["relation"] in ("alternative", "reopen", "deferred") for r in rows):
+                yield line, rows
+        else:
+            allowed = {"alternative", "reopen", "unresolved", "deferred"}
+            if node["kind"] == "dismissal_ledger":
+                allowed.update(("trigger", "boundary", "decision"))
+            routes = [r for r in rows if r.get("relation") in allowed]
+            if routes:
+                yield None, routes
 
 
 def revival(records, node_id, query, offset, limit):
@@ -107,23 +134,18 @@ def revival(records, node_id, query, offset, limit):
         raise ConsultationError("Provide a finding, a dismissal or a new observation to compare.")
     hits = []
     for node in ([records[node_id]] if node_id else records.values()):
-        data = notes(node)
-        routes = [r for r in data.get("decision", []) if r.get("relation") in
-                  ("trigger", "reopen", "alternative", "unresolved", "deferred", "boundary", "decision") and
-                  (node["kind"]=="dismissal_ledger" or r["relation"] in ("alternative", "reopen", "unresolved", "deferred"))]
-        if not routes:
-            continue
-        exact = set(re.findall(r"[\w-]+", (node["label"]+" "+" ".join(r.get("text","") for r in routes)).casefold()))
-        if terms and not terms & exact:
-            continue
-        changes = [r for r in routes if r["relation"]=="decision"]
-        conditions = [r for r in routes if r["relation"] in ("trigger", "reopen")]
-        hits.append(dict(record=compact(node), disposition=changes[-1] if changes else None,
-                         matched=sorted(terms & exact), unmatched=sorted(terms-exact),
-                         condition_coverage="indexed" if conditions else "no explicit condition indexed",
-                         conditions=conditions,
-                         limits=[r for r in routes if r["relation"] in ("boundary", "alternative", "unresolved", "deferred")],
-                         history_id=node["id"]))
+        for line, routes in _routes(node):
+            exact = set(re.findall(r"[\w-]+", (("" if line else node["label"])+" "+" ".join(r.get("text","") for r in routes)).casefold()))
+            if terms and not terms & exact:
+                continue
+            changes = [r for r in routes if r["relation"] in ("decision", "correction")]
+            conditions = [r for r in routes if r["relation"] in ("trigger", "reopen")]
+            hits.append(dict(record=compact(node), disposition=changes[-1] if changes else None,
+                             matched=sorted(terms & exact), unmatched=sorted(terms-exact),
+                             condition_coverage="indexed" if conditions else "no explicit condition indexed",
+                             conditions=conditions,
+                             limits=[r for r in routes if r["relation"] in ("boundary", "alternative", "unresolved", "deferred")],
+                             history_id=node["id"], source_line=line))
     hits.sort(key=lambda hit:(len(hit["unmatched"]),hit["record"]["id"]))
     return dict(**page(hits,offset,limit),scope="Review candidates only. Compare the original model, timing and "
                 "endpoint. A word match never satisfies a trigger. Read history for the latest recorded scope.")
@@ -150,13 +172,16 @@ def counterfactual(records, node, premise, family, offset, limit):
             d=notes(other)
             for item in d.get("assumptions",[]):
                 if item.get("premise_id") == key:
+                    local = [r for r in d.get("decision", []) if _scope(r) == _scope(item)]
                     affected.append(dict(record=compact(other),role=item.get("role","unspecified"),
                         scope=item.get("scope","unspecified"),source_line=item.get("line"),
                         other_premises=sorted({a["premise_id"] for a in d["assumptions"]
-                                               if a.get("premise_id") and a["premise_id"]!=key}),
+                                               if _scope(a) == _scope(item) and a.get("premise_id") and a["premise_id"]!=key}),
                         retained_inputs=d.get("families",[]),
-                        boundaries=[r for r in d.get("decision",[]) if r.get("relation") in ("boundary", "decision", "correction", "restriction", "comparator change")],
-                        reconsider=[r for r in d.get("decision",[]) if r.get("relation") in ("alternative", "reopen", "trigger", "unresolved", "deferred")]))
+                        survives=[r for r in local if r["relation"] == "boundary"],
+                        rationale=[r for r in local if r["relation"] in ("prior", "evidence")],
+                        boundaries=[r for r in local if r.get("relation") in ("boundary", "decision", "correction", "restriction", "comparator change")],
+                        reconsider=[r for r in local if r.get("relation") in ("alternative", "reopen", "trigger", "unresolved", "deferred")]))
                     break
     return dict(premise=key, **page(sorted(affected,key=lambda x:x["record"]["id"]),offset,limit),
                 scope="Review only the argument that needs this premise. Other inputs require separate review. "

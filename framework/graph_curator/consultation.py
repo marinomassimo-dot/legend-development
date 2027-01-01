@@ -69,10 +69,71 @@ def exact_panel(anchor):
     return match[1] + match[2].upper() if match else None
 
 
-def annotations(lines):
-    """Only unambiguous dossier-level headings. Keep their origin separate from finding claims."""
+# Optional inline record. Its unit of meaning is a single authored line.
+_FINDING_NOTE = re.compile(r"^\[(finding:[a-z0-9][a-z0-9-]{0,80})\] (?:(\d{4}-\d{2}-\d{2}) )?(\*\*.+)$")
+_NOTE_FIELD = re.compile(r"(?:^| )\*\*([^*]+)\.\*\* ")
+
+
+def finding_note(text, line, finding):
+    """Only explicit labels on this finding. No inference from proximity or source order."""
+    from datetime import date
+    match = _FINDING_NOTE.fullmatch(text)
+    if not match or match[1] != finding:
+        return []
+    info = dict(scope="finding", finding_id=finding, line=line)
+    if match[2]:
+        try:
+            info["reviewed_on"] = date.fromisoformat(match[2]).isoformat()
+        except ValueError:
+            return []
+    content = match[3]
+    if memory_decisions._SENSITIVE.search(content):
+        return []  # never project a partial rationale
+    markers = list(_NOTE_FIELD.finditer(content))
+    if not markers or markers[0].start() or content.count("**") != 2 * len(markers):
+        return []
+    result = []
+    for pos, marker in enumerate(markers):
+        tag = marker[1].lower()
+        end = markers[pos+1].start() if pos+1 < len(markers) else len(content)
+        value = content[marker.end():end].strip()
+        if not value:
+            return []
+        item = dict(info, relation=tag, position=pos)
+        if tag in ("premise", "assumption", "necessary premise", "contributory premise", "accessory premise"):
+            item.update(relation="assumption", role=tag.split()[0] if " " in tag else "unspecified")
+        elif tag == "what remains":
+            item["relation"] = "boundary"
+        elif tag not in ("decision", "correction", "reopen", "alternative", "deferred", "prior", "evidence"):
+            return []
+        if any(other["relation"] == item["relation"] for other in result):
+            return []  # never combine two arguments on one line
+        item.update(text=value[:550], truncated=len(value) > 550)
+        result.append(item)
+    return result
+
+
+def annotations(lines, finding=None):
+    """Distinguish context shared by the dossier from explicitly scoped notes."""
     recorded = defaultdict(list)
+    scoped = []
+    fence = None
+    comment = False
     for line, text in enumerate(lines, 1):
+        if fence:
+            if fence.fullmatch(text):
+                fence = None
+            continue
+        if comment or "<!--" in text:
+            comment = "-->" not in text.split("<!--")[-1]
+            continue
+        block = re.match(r"^ {0,3}(`{3,}|~{3,})", text)
+        if block:
+            fence = re.compile(r" {0,3}" + block[1][0] + "{%d,}" % len(block[1]) + r"\s*")
+            continue
+        if finding and text.startswith("[finding:"):
+            scoped.extend(finding_note(text, line, finding))
+            continue
         match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Necessary premise|Contributory premise|Accessory premise|Alternative(?: route| mechanism| controls| denominator)?|Rival(?: circuits| that fits)?|Deferred|Correction|Restriction|Comparator change|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
                          text, re.I)
         if match:
@@ -85,7 +146,7 @@ def annotations(lines):
                 tag = "alternative"
                 item.update(relation=tag, heading=name)
             recorded[tag].append(item)
-    return [item for tag, items in recorded.items()
+    return scoped + [item for tag, items in recorded.items()
             if len(items) == 1 or tag.endswith(" premise") or tag in ("alternative", "deferred")
             for item in items]
 
@@ -139,7 +200,13 @@ def attach(graph):
         checks = []
         for annotation in d.get("dossier_notes", []):
             relation = annotation["relation"]
-            item = dict(annotation, path=node["path"], scope="dossier")
+            item = dict(annotation, path=node["path"])
+            item.setdefault("scope", "dossier")
+            if item["scope"] == "finding":
+                if item["finding_id"] != node["id"]:
+                    continue
+                item["source_blob"] = d.get("source_blob", "")
+                item["finding_version"] = d.get("version", "")
             if relation in ("specificity", "sensitivity", "counterexample"):
                 checks.append(item)
             elif relation in ("risk", "objection"):
@@ -147,7 +214,7 @@ def attach(graph):
             elif relation == "assumption":
                 assumptions.append(item)
             elif relation in ("decision", "reopen", "alternative", "unresolved", "deferred",
-                              "correction", "restriction", "comparator change"):
+                              "correction", "restriction", "comparator change", "prior", "evidence", "boundary"):
                 decisions.append(item)
         for key, relation, basis, note in links:
             other = nodes[key]

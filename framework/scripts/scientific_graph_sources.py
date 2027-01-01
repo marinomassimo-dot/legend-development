@@ -565,7 +565,7 @@ def classified_findings(g, records, files, root, citations=None):
         mentions = memory_conflicts.extract(body)
         if mentions:
             details["phase_mentions"] = mentions
-        dossier_notes = consultation.annotations(body.splitlines())
+        dossier_notes = consultation.annotations(body.splitlines(), "finding:" + ident)
         if dossier_notes:
             details["dossier_notes"] = dossier_notes
         if pmid:

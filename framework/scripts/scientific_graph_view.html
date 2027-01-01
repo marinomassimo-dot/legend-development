@@ -194,18 +194,20 @@ function decisionEvidence(n) {
 function decisionMemory(n){
   const c=n.details?.consultation;
   if(!c) return null;
-  const rows=[...(c.decision||[]), ...(c.assumptions||[]), ...(c.objections||[]), ...(c.checks||[])];
+  const rows=[...(c.assumptions||[]), ...(c.decision||[]), ...(c.objections||[]), ...(c.checks||[])];
+  const order=r=>r.scope==='finding'?r.line:Infinity;
+  rows.sort((a,b)=>order(a)-order(b)||(a.position||0)-(b.position||0));
   const box=make('details','');
   box.className='decision-evidence';
   const seen=new Set();
   for(const entry of rows){
     const text=entry.text||entry.outcome||entry.qualification||entry.next_action;
     if(!text&&!entry.source_only)continue;
-    const key=JSON.stringify([entry.path,entry.line,text]);
+    const key=JSON.stringify([entry.path,entry.line,entry.relation,text]);
     if(seen.has(key))continue;
     seen.add(key);
     const line=make('p','');
-    line.append(make('strong',[entry.relation||entry.scope,entry.role,entry.trigger_status].filter(Boolean).join(' · ')),
+    line.append(make('strong',[entry.scope==='finding'?'Finding · L'+entry.line:entry.scope,entry.reviewed_on,entry.relation==='boundary'?'What remains':entry.relation,entry.role,entry.trigger_status].filter(Boolean).join(' · ')),
       document.createTextNode(' — '+(text||'Open the source for context')+(entry.truncated?' …':'')+' '));
     if(entry.path)line.append(sourceLink({path:entry.path,line:entry.line,anchor:'L'+entry.line}));
     if(entry.premise_id&&g.nodes[entry.premise_id]){
