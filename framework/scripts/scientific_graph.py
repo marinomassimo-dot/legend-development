@@ -649,15 +649,16 @@ def combination_review(root, graph):
     from combinations import DIRECTORY, read_reviews
     _, files = source.tree_blobs(root, graph["commit"])
     prefix = DIRECTORY.as_posix() + "/"
+    def included(name):
+        return name.startswith(prefix) and re.fullmatch(
+            r"(?:delivery/)?\d{4}-\d{2}-\d{2}(?:\.\d{2})?\.json", name[len(prefix):])
+
     with tempfile.TemporaryDirectory() as directory:
         folder = Path(directory)
-        for name, oid in files.items():
-            if not name.startswith(prefix) or not re.fullmatch(
-                    r"(?:delivery/)?\d{4}-\d{2}-\d{2}(?:\.\d{2})?\.json", name[len(prefix):]):
-                continue
+        for name, body in source.blobs(root, files, included):
             path = folder / name
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(subprocess.check_output(["git", "cat-file", "blob", oid], cwd=root))
+            path.write_text(body, encoding="utf-8")
         return read_reviews(folder, graph["commit"], graph["nodes"])
 
 

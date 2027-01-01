@@ -84,8 +84,8 @@ def tree_blobs(root, revision):
     return commit, files
 
 
-def blobs(root, files):
-    chosen = [(p, oid) for p, oid in files.items() if selected(p)]
+def blobs(root, files, include=selected):
+    chosen = [(p, oid) for p, oid in files.items() if include(p)]
     ids = "".join(oid + "\n" for _, oid in chosen).encode()
     raw = io.BytesIO(subprocess.check_output(["git", "cat-file", "--batch"], cwd=root, input=ids))
     for path, oid in chosen:
