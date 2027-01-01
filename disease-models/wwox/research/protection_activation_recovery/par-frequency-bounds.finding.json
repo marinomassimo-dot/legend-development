@@ -1,0 +1,27 @@
+{
+  "id": "par-frequency-bounds",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "three_rates.md",
+  "source_blob": "36f0a42f9be0fedc115d8f5e8a2fef15e536c771",
+  "line": 13,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-range395",
+    "finding:par-pulse-width"
+  ],
+  "context": "Allen r2.1 mouse PV to excitatory recordings, 250 ms pause, no Wwox intervention.",
+  "endpoint": "Is late inhibition stronger at 50 than 100 Hz?",
+  "finding": "The direction of the 0.25 mV hit contrast is unresolved even on 31 short-pulse links, with attainable differences from -15.82 to +12.20 points.",
+  "limits": "Missingness bounds, not sampling limits. Electrical proxy only. No Wwox comparison.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2027-01-01.1",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-082"
+}

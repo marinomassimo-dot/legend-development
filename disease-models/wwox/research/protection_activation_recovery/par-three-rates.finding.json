@@ -1,0 +1,28 @@
+{
+  "id": "par-three-rates",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "three_rates.md",
+  "source_blob": "36f0a42f9be0fedc115d8f5e8a2fef15e536c771",
+  "line": 7,
+  "topics": [
+    "PVALB",
+    "GABA"
+  ],
+  "related": [
+    "finding:par-visibility396",
+    "finding:par-moderate396",
+    "finding:par-pulse-gap"
+  ],
+  "context": "Allen r2.1 mouse PV to excitatory recordings, 250 ms pause, no Wwox intervention.",
+  "endpoint": "How many followers are observable on the same links?",
+  "finding": "At 20, 50 and 100 Hz, 82.85%, 86.63% and 48.83% of follower estimates pass on 58 common links with four recorded source spikes.",
+  "limits": "Spike timestamps do not verify terminal invasion. Pulse formats differ. Same data as 395 and 396.",
+  "attribution": "LEGEND SCI_CODEX",
+  "version": "2027-01-01.1",
+  "evidence_sets": [
+    "allen-r21"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-082"
+}
