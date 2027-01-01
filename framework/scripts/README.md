@@ -318,6 +318,7 @@ not by running it.
 
 | Module | What it defines |
 |---|---|
+| `framework/scripts/scratch_retention.py` | recovery holds shared by storage sweeps, owned scratch and verification runs. A reference to a file protects its containing scratch directory. |
 | `framework/scripts/scientific_graph_sources.py` | adapters from immutable scientific records and the tool catalogue to the scientist’s navigation graph |
 | `framework/scripts/browser_scratch.py` | how a test runs a headless browser and leaves no profile folder or child process behind (`run_browser`, `remove_tree`; the 247 stale `~/legend_browser_tmp/tmp*` profiles of 2026-11-28) |
 | `framework/scripts/repo_root.py` | where the repository authority root is — one answer or a refusal, never a guess |
