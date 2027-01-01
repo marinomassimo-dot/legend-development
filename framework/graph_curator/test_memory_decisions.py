@@ -84,3 +84,7 @@ class DecisionTest(unittest.TestCase):
         self.assertIn("matching", self.lookup("revive", query="missingterm")["empty_reason"])
         with self.assertRaises(c.ConsultationError):
             self.lookup("why", "absent")
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

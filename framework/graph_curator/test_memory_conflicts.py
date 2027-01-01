@@ -80,3 +80,7 @@ class Conflicts(unittest.TestCase):
                      ". PMID 20691264 post-train 8 and 5 cells.", ". Post-train 8 and 5 percent.",
                      ". During the train and post-train 8 and 5 cells."):
             self.assertEqual(mc.extract(head + tail), [])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
