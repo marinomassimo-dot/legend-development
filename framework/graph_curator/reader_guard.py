@@ -2,6 +2,7 @@
 import argparse
 import asyncio
 import fcntl
+import gzip
 import hashlib
 import json
 import os
@@ -99,6 +100,12 @@ def installed():
 
 def restore():
     pending = json.loads((HERE / "guard-pending.json").read_text())
+    if "pair" in pending:
+        active = HERE / "editions/active.json"
+        if pending["pair"] is None:
+            active.unlink(missing_ok=True)
+        else:
+            save(active, pending["pair"])
     if pending["old"] is None:
         if ENTRY.is_symlink() and ENTRY.resolve() == Path(pending["candidate"]):
             ENTRY.unlink()
@@ -123,9 +130,8 @@ def verify_edition(revision):
     atlas = agent_access.Atlas()
     if public_revision() != revision:
         raise RuntimeError("Atlas changed during verification")
-    for name in ("orientamento.json", "mappa/indice.json", "combinations.json"):
-        if atlas.read(name)["revision"] != revision:
-            raise RuntimeError("Mixed public Atlas revisions")
+    data = {name: atlas.read(name) for name in agent_access.COMPARISON_FILES}
+    agent_access.validate_snapshot(data, revision)
     remote = git("ls-remote", "development", "refs/heads/main").decode().split()
     if not remote or remote[0] != revision:
         raise RuntimeError("Pages and development/main differ")
@@ -138,6 +144,38 @@ def verify_edition(revision):
     if {p for p in paths if p.startswith("memory_") and p.endswith(".py")} != {
             p for p in MODULES if p.startswith("memory_")}:
         raise RuntimeError("Reader dependencies changed")
+    return data
+
+
+def prepare_pair(directory, revision, data, prior):
+    """Stage an immutable comparison export. Only the guard switches the manifest."""
+    agent_access.validate_snapshot(data, revision)
+    directory.mkdir(mode=0o700, exist_ok=True)
+    digests = dict(prior["digests"]) if prior else {}
+    previous = prior["current"] if prior else None
+    if previous == revision:
+        previous = prior["previous"]
+    if previous:
+        agent_access.snapshot(directory, previous, digests[previous])
+    payload = gzip.compress(json.dumps(data, ensure_ascii=False, separators=(",", ":"),
+                                       sort_keys=True).encode(), compresslevel=2, mtime=0)
+    digest = hashlib.sha256(payload).hexdigest()
+    path = directory / (revision + ".json.gz")
+    if path.is_symlink():
+        raise RuntimeError("Unexpected comparison snapshot link")
+    if path.exists():
+        # gzip headers may change across Python versions. Preserve the original bytes.
+        existing = path.read_bytes()
+        digest = hashlib.sha256(existing).hexdigest()
+        if existing != payload and gzip.decompress(existing) != gzip.decompress(payload):
+            raise RuntimeError("Existing comparison export differs at the same revision")
+    else:
+        atomic(path, payload)
+    if digests.setdefault(revision, digest) != digest:
+        raise RuntimeError("Comparison export failed integrity check")
+    agent_access.snapshot(directory, revision, digest)
+    return dict(current=revision, previous=previous, digests=digests,
+                reconstructed=prior.get("reconstructed", []) if prior else [])
 
 
 def premise_cases(revision):
@@ -167,13 +205,16 @@ def premise_cases(revision):
             ("revive", PREMISE, "", revive), ("why", sibling, "", other)]
 
 
-def test(entry, revision, expected, premises):
-    asyncio.run(reader_checks.run(entry, revision, expected=expected, premises=premises))
+def test(entry, revision, expected, premises, previous=None):
+    asyncio.run(reader_checks.run(entry, revision, expected=expected, premises=premises,
+                                  previous=previous))
 
 
 def check_reader(revision):
     verify_configuration()
-    verify_edition(revision)
+    active = HERE / "editions/active.json"
+    prior = json.loads(active.read_bytes()) if active.exists() else None
+    pair = prepare_pair(active.parent, revision, verify_edition(revision), prior)
     if not ENTRY.is_symlink() and not ENTRY.exists() and not (HERE / "activated.json").exists():
         old, meta = None, {}
     else:
@@ -181,26 +222,30 @@ def check_reader(revision):
     candidate = stage(revision)
     expected = reader_checks.cli(ROOT, revision)
     premises = premise_cases(revision)
-    if hashes(candidate) == meta.get("modules"):
-        test(ENTRY, revision, expected, premises)
+    same = hashes(candidate) == meta.get("modules")
+    if not same:
+        test(candidate, revision, expected, premises)
         verify_edition(revision)
-        return
-    test(candidate, revision, expected, premises)
-    verify_edition(revision)
+    else:
+        candidate = old
     if old is None:
         if ENTRY.exists() or ENTRY.is_symlink():
             raise RuntimeError("Reader appeared during installation")
     elif installed() != (old, meta):
         raise RuntimeError("Reader changed during verification")
     previous = str(old) if old else None
-    save(HERE / "guard-pending.json", dict(old=previous, candidate=str(candidate), metadata=meta))
+    save(HERE / "guard-pending.json",
+         dict(old=previous, candidate=str(candidate), metadata=meta, pair=prior))
     try:
-        replace(candidate)
-        test(ENTRY, revision, expected, premises)
+        if not same:
+            replace(candidate)
+        save(active, pair)
+        test(ENTRY, revision, expected, premises, pair["previous"])
         verify_edition(revision)
         if ENTRY.resolve() != candidate:
             raise RuntimeError("Unexpected active reader")
-        save(HERE / "activated.json", dict(revision=revision, previous=previous, modules=hashes(candidate)))
+        if not same:
+            save(HERE / "activated.json", dict(revision=revision, previous=previous, modules=hashes(candidate)))
         (HERE / "guard-pending.json").unlink()
     except BaseException as exc:
         restore()

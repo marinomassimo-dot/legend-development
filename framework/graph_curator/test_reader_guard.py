@@ -32,6 +32,11 @@ class ReaderGuard(unittest.TestCase):
         self.enterContext(patch.object(guard, "stage", return_value=self.new))
         self.alert = self.enterContext(patch.object(guard, "notify"))
         self.probe = self.enterContext(patch.object(guard, "test"))
+        self.pair = self.enterContext(patch.object(guard, "prepare_pair", return_value={
+            "current": "new", "previous": "old", "digests": {}}))
+        self.manifest = root / "editions/active.json"
+        self.manifest.parent.mkdir()
+        guard.save(self.manifest, {"current": "old"})
 
     def test_failed_switch_restores_package_and_alerts_once(self):
         self.probe.side_effect = [None, RuntimeError("after switch")] * 2
@@ -40,6 +45,7 @@ class ReaderGuard(unittest.TestCase):
                 with self.assertRaises(guard.RolledBack):
                     guard.run()
                 self.assertEqual(self.entry.resolve(), self.old)
+                self.assertEqual(json.loads(self.manifest.read_bytes()), {"current": "old"})
                 self.assertEqual(json.loads(self.active.read_text()), self.metadata)
         self.alert.assert_called_once()
 
@@ -49,6 +55,14 @@ class ReaderGuard(unittest.TestCase):
         self.assertEqual(self.entry.resolve(), self.new)
         self.assertEqual(self.probe.call_count, 2)
         self.alert.assert_not_called()
+
+    def test_data_only_update_restores_pair_if_acceptance_fails(self):
+        guard.stage.return_value = self.old
+        self.probe.side_effect = RuntimeError("comparison failed")
+        with self.assertRaises(guard.RolledBack):
+            guard.check_reader("new")
+        self.assertEqual(json.loads(self.manifest.read_bytes()), {"current": "old"})
+        self.assertEqual(self.entry.resolve(), self.old)
 
     def test_interrupted_switch_recovers_before_next_check(self):
         guard.save(guard.HERE / "guard-pending.json", dict(

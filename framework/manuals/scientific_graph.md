@@ -226,6 +226,36 @@ Check the distributed file hashes before launch. The reader pins the local revis
 
 On a lab host with the MCP SDK installed, register the server in Claude Code from the project root using `claude mcp add --scope local --transport stdio legend_atlas -- /path/to/lab/files/graph-curation/bin/public-atlas/venv/bin/python /path/to/lab/files/graph-curation/bin/public-atlas/agent_access.py`. Fresh sessions can discover the project server from linked worktrees. Check the connection with `claude mcp get legend_atlas`. The Python command provides an alternative for isolated configurations.
 
+### Compare verified public editions
+
+For a managed reader, inspect `legend_overview().capabilities`. When
+`comparison_available` is true and `previous_revision` is present, use
+`legend_consult(view="changes", node_id="finding:par-pulse-width")`.
+The default baseline is the preceding distinct edition accepted by this
+host. A skipped publication may lie between the two revisions. Pin both
+`revision` and `since` from the response when paging. An explicit `since`
+may also name an older verified comparison snapshot listed in
+`comparison_revisions`. The current side always follows the public Atlas.
+`reconstructed_revisions` distinguishes historical snapshots rebuilt from
+their exact released commits with the public exporter and its checks.
+The standalone two-directory mode still requires an explicit `since`.
+
+The guard retains compressed comparison inputs under its local `editions`
+directory. The public revision, main index, orientation, full map index
+and combination history must agree on revision, counts and unique IDs.
+The first verified edition initializes storage. A second distinct edition
+enables comparison. The active manifest binds the pair to its SHA-256
+digests. A failed switch restores the previous manifest alongside the
+reader. If Pages advances ahead of verification, comparisons stay unavailable
+until the new edition passes. Ordinary lookups remain available.
+No private catalog or source documents enter these snapshots.
+
+Check changed fields before interpreting a difference. A shared document
+edit can affect multiple fingerprints. Check the finding-scoped premise
+and dated decision separately. A newly documented rationale may describe
+a choice already made. A change in observability does not measure a change
+in inhibition.
+
 ### Restore the MCP reader check
 
 PLAN owns this user service. On a new Linux host, use a clean checkout of `main`

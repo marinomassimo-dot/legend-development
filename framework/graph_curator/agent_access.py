@@ -47,10 +47,47 @@ def capabilities(orientation, previous=False):
     }
 
 
+COMPARISON_FILES = ("revisione.json", "indice.json", "orientamento.json",
+                    "mappa/indice.json", "combinations.json")
+
+
+def validate_snapshot(data, revision):
+    """Check all public comparison inputs before accepting a snapshot."""
+    if not re.fullmatch("[0-9a-f]{40}", revision) or any(
+            data.get(name, {}).get("revision") != revision for name in COMPARISON_FILES):
+        raise consultation.ConsultationError("Incomplete or mixed Atlas snapshot")
+    overview = data["orientamento.json"]
+    nodes = data["mappa/indice.json"]["records"]
+    ranking = data["combinations.json"]["ranking"]
+    if (not nodes or len(nodes) != overview["graph"]["nodes"]
+            or len(nodes) != data["indice.json"]["nodes"]
+            or len(ranking) != overview["combinations"]["count"]
+            or len(ranking) != data["indice.json"]["combinations"]["count"]
+            or len({row["id"] for row in ranking}) != len(ranking)):
+        raise consultation.ConsultationError("Incomplete Atlas comparison indexes")
+    consultation.published_index(nodes)
+
+
+def snapshot(directory, revision, digest):
+    if not re.fullmatch("[0-9a-f]{40}", revision):
+        raise consultation.ConsultationError("Invalid snapshot revision")
+    payload = (directory / (revision + ".json.gz")).read_bytes()
+    if hashlib.sha256(payload).hexdigest() != digest:
+        raise consultation.ConsultationError("Atlas snapshot digest mismatch")
+    data = json.loads(gzip.decompress(payload))
+    validate_snapshot(data, revision)
+    return data
+
+
 class Atlas:
     def __init__(self, folder=None, previous=None):
         self.folder = folder
         self.previous = previous
+        # Only the managed, versioned stdio package opts in automatically.
+        package = Path(__file__).resolve().parent
+        self.editions = (package.parent / "editions"
+                         if not folder and not previous and re.fullmatch("[0-9a-f]{40}", package.name)
+                         else None)
         self.expected_revision = None
         self._combination_cache = None
 
@@ -144,6 +181,25 @@ class Atlas:
             return self.map_graph(revision)[0]
         return consultation.published_index(part["records"])
 
+    def comparison(self, current):
+        if not self.editions:
+            return {}
+        try:
+            pair = json.loads((self.editions / "active.json").read_bytes())
+            older = pair["previous"]
+            if (pair["current"] != current or not older or older == current
+                    or not isinstance(pair["digests"], dict)):
+                return {}
+            for rev in (current, older):
+                if not re.fullmatch("[0-9a-f]{40}", rev):
+                    return {}
+                payload = (self.editions / (rev + ".json.gz")).read_bytes()
+                if hashlib.sha256(payload).hexdigest() != pair["digests"][rev]:
+                    return {}
+            return pair
+        except (OSError, KeyError, ValueError, TypeError):
+            return {}
+
     def overview(self, revision=""):
         current = self.read("revisione.json")["revision"]
         if revision and revision != current:
@@ -151,8 +207,13 @@ class Atlas:
         orientation = self.read("orientamento.json")
         if orientation.get("revision") != current:
             raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
-        return {**orientation, "base_url": PUBLIC,
-                "capabilities": capabilities(orientation, self.previous is not None)}
+        pair = self.comparison(current)
+        info = capabilities(orientation, self.previous is not None or bool(pair))
+        if pair:
+            info.update(previous_revision=pair["previous"], comparison_default="previous verified edition",
+                        comparison_revisions=[rev for rev in pair["digests"] if rev != current],
+                        reconstructed_revisions=pair.get("reconstructed", []))
+        return {**orientation, "base_url": PUBLIC, "capabilities": info}
 
     def consult(self, view="brief", node_id="", query="", family="", since="",
                 offset=0, limit=3, revision=""):
@@ -167,6 +228,28 @@ class Atlas:
         previous = review = None
         combo = view == "combination" or (view in ("brief", "history", "changes", "turning_points")
                                           and node_id.startswith("combination:"))
+        if view == "changes" and self.editions:
+            pair = self.comparison(current)
+            if not pair:
+                raise consultation.ConsultationError("No verified comparison for this Atlas revision")
+            since = since or pair["previous"]
+            if since == current or since not in pair["digests"]:
+                raise consultation.ConsultationError("Previous Atlas revision unavailable")
+            try:
+                old = snapshot(self.editions, since, pair["digests"][since])
+                new = snapshot(self.editions, current, pair["digests"][current])
+            except (OSError, KeyError, ValueError, TypeError) as exc:
+                raise consultation.ConsultationError("Cannot verify previous Atlas snapshot") from exc
+            # Compare exactly the two validated projections, even while Pages is rotating.
+            if combo:
+                previous, review = old["combinations.json"], new["combinations.json"]
+                records = {}
+            else:
+                previous = consultation.published_index(old["mappa/indice.json"]["records"])
+                records = consultation.published_index(new["mappa/indice.json"]["records"])
+            return consultation.consult(records, current, view, node_id, query, family,
+                                        since, offset, limit, previous, review,
+                                        new["mappa/indice.json"].get("inactive"))
         if view == "changes" and since:
             if self.previous is None:
                 raise consultation.ConsultationError("Use --previous-atlas-dir for a comparison of two published editions")
@@ -707,7 +790,8 @@ def main():
         Memory views accept why with an ID, revive or analogies with an ID or query, what_if with
         a node ID and either family or a premise ID in query, conflicts with PMID:ID and optional
         query, and turning_points with
-        combination:ID. Pin revision when paging. Changes require a configured previous edition."""
+        combination:ID. Pin revision when paging. For changes omit since for the previous verified
+        edition or pin a listed comparison revision. A record edit alone does not establish a new decision."""
         try:
             return atlas.consult(view, node_id, query, family, since, offset, limit, revision)
         except consultation.ConsultationError as exc:
