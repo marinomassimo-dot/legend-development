@@ -278,9 +278,11 @@ def review_changes(result, row):
     items = []
     moves = {e["history_offset"]: e for e in changes["recent_rank_changes"]}
     selected = list(changes["items"])
-    for idx, move in moves.items():
+    for move in [*moves.values(), *changes.get("recent_delivery_only_changes", [])]:
+        idx = move["history_offset"]
         if not any(e.get("history_offset") == idx for e in selected):
             selected.append(move)
+    selected.sort(key=lambda e: e.get("history_offset", float("inf")))
     for event in selected:
         delivery = event.get("delivery") or {}
         date = event.get("updated_at") or delivery.get("updated_at") or event.get("reviewed") or "Date incomplete"

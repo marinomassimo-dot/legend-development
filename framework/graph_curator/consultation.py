@@ -300,15 +300,19 @@ def _delivery_at_move(path, archive, row, stamp):
 
 
 def history_limits(folder, review):
-    """Keep limits, tests and original delivery rows at mechanism rank changes."""
+    """Keep limits, tests and original delivery rows at moves in either order."""
     series = {row["id"]: [*row["history"], row] for row in review["ranking"]}
     changes = defaultdict(list)
     positions = defaultdict(int)
     last = {}
     for path in sorted(folder.glob("*.json"), key=lambda f: f.stem):
         day, _, number = path.stem.partition(".")
-        archive = None
         sidecar = path.parent / "delivery" / path.name
+        archive = json.loads(sidecar.read_text(encoding="utf-8")) if sidecar.is_file() else None
+        delivery_moves = {r["id"] for r in (archive or {}).get("rows", [])
+                          if r.get("previous_tier") and (
+                              r["previous_tier"] != r.get("tier")
+                              or ("previous_delivery_rank" in r and r["previous_delivery_rank"] != r.get("rank")))}
         for row in json.loads(path.read_text(encoding="utf-8")):
             key = row["id"]
             index = positions[key]
@@ -318,12 +322,11 @@ def history_limits(folder, review):
             if (event["reviewed"], event["edition"], event["rank"]) != (day, int(number or 1), row["rank"]):
                 raise ConsultationError("Mismatched combination history")
             values = {field: row[field] for field in ("limit", "test")}
-            moved = index and series[key][index - 1]["rank"] != row["rank"]
+            moved = index and (series[key][index - 1]["rank"] != row["rank"]
+                               or (event.get("updated_at") and key in delivery_moves))
             if moved or values != last.get(key):
                 change = dict(index=index, **values)
                 if moved:
-                    if archive is None and event.get("updated_at") and sidecar.is_file():
-                        archive = json.loads(sidecar.read_text(encoding="utf-8"))
                     change["delivery_at_move"] = _delivery_at_move(path, archive, row, event.get("updated_at"))
                 changes[key].append(change)
                 last[key] = values
