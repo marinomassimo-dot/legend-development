@@ -73,7 +73,7 @@ def annotations(lines):
     """Only unambiguous dossier-level headings. Keep their origin separate from finding claims."""
     recorded = defaultdict(list)
     for line, text in enumerate(lines, 1):
-        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Necessary premise|Contributory premise|Accessory premise|Alternative|Deferred|Correction|Restriction|Comparator change|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
+        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Necessary premise|Contributory premise|Accessory premise|Alternative(?: route| mechanism| controls| denominator)?|Rival(?: circuits| that fits)?|Deferred|Correction|Restriction|Comparator change|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
                          text, re.I)
         if match:
             name, value = match.groups()
@@ -81,6 +81,9 @@ def annotations(lines):
             item = dict(line=line, text=value, relation=tag)
             if tag.endswith(" premise"):
                 item.update(relation="assumption", role=tag.split()[0])
+            if tag.startswith(("alternative", "rival")):
+                tag = "alternative"
+                item.update(relation=tag, heading=name)
             recorded[tag].append(item)
     return [item for tag, items in recorded.items()
             if len(items) == 1 or tag.endswith(" premise") or tag in ("alternative", "deferred")

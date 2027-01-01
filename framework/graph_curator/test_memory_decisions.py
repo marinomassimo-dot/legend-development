@@ -71,6 +71,13 @@ class DecisionTest(unittest.TestCase):
         with self.assertRaises(c.ConsultationError):
             self.lookup("what_if", self.ids[0], query=second)
 
+    def test_distinct_routes_and_dossier_scope(self):
+        rows = c.annotations(["**Alternative route.** indirect",
+                              "**Rival.** upstream change", "**Deferred.** access unresolved",
+                              "**Decision.** one", "**Decision.** two"])
+        self.assertEqual([x["relation"] for x in rows], ["alternative", "alternative", "deferred"])
+        self.assertEqual(rows[1]["heading"], "Rival")
+
     def test_navigation_without_a_conclusion(self):
         self.assertEqual(self.lookup("why", "other")["source"]["path"], "other.md")
         self.assertIn("kind", self.lookup("why", "other")["empty_reason"])
