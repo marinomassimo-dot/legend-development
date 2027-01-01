@@ -110,6 +110,13 @@ class ContextTest(unittest.TestCase):
                 atlas.combination_review("r1")
             self.assertEqual(atlas.combination_review("new")["revision"], "new")
 
+    def test_combination_membership_change_never_infers_a_withdrawal(self):
+        for before, after, what in (([], [{"id":"ab"}], "added"), ([{"id":"ab"}], [], "removed")):
+            result = consultation.consult({}, "r2", "changes", "combination:ab", since="r1",
+                                         previous=dict(revision="r1", ranking=before),
+                                         review=dict(revision="r2", ranking=after))
+            self.assertEqual(result["change"], what)
+
     def test_delivery_penalty_is_preserved_including_zero_and_hold(self):
         for penalty in (None, 0, 1):
             rank = None if penalty is None else 3

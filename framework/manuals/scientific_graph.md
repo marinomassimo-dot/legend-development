@@ -47,7 +47,9 @@ In Map, use the search selector for a measurement, a recorded limit or the passa
 
 Explicit dossier checks on specificity, sensitivity or counterexamples retain the original text and line. Treat these as leads for review. From a finding, follow related questions up to two steps and inspect the route, shared inputs and context. For example, try `consult dependencies finding:vesicle-reuse-sv2a --family shi-2026-whole-brain-perturb`. Overlap can be unknown even between records with different identifiers. In the combinations view, check each omission against exact component names. A missing pair in this catalogue leaves its value open. Expand individual entries for exposure evidence.
 
-When comparing older exports, a `coverage` change concerns fields newly available or absent in the projection. Compare the underlying source before interpreting any index difference. The CLI rebuilds both commits with the current reader. MCP compares the two supplied snapshots as exported.
+When comparing older exports, a `coverage` change concerns fields newly available or absent in the projection. Compare the underlying source before interpreting any index difference. The CLI rebuilds both commits with the current reader. MCP compares the two supplied snapshots as exported. For combinations, a change in catalogue membership alone carries no reason for entry or removal.
+
+The public Atlas includes working rankings and curator annotations and applies publication filters. The Git view uses the committed records. For like-for-like checks, compare common IDs at one revision and inspect missing fields and extra record kinds separately. Keep the publication filters in force even if this prevents exact parity. The MCP reader reuses one combination edition for successive consultation requests. The release revision is checked on each call and a replaced local file invalidates the cached copy.
 
 ## Short local lookup
 

@@ -464,6 +464,11 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
             if not review or review["revision"] != revision or previous["revision"] != since:
                 raise ConsultationError("Combination revision mismatch")
             ident = node_id.split(":", 1)[1]
+            before, after = (any(r["id"] == ident for r in edition["ranking"])
+                             for edition in (previous, review))
+            if before != after:
+                return dict(result, since=since, id=ident, change="added" if after else "removed",
+                            scope="Catalogue membership only. The reason remains open.")
             old, new = combination(previous, ident), combination(review, ident)
             changes = {key: {"before": old[key], "after": new[key]}
                        for key in old if key != "revision" and old[key] != new[key]}

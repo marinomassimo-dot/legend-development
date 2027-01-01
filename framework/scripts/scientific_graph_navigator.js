@@ -997,7 +997,12 @@ const navigatorMap = (() => {
     panel.className = 'nv-lateral nv-evidence';
     panel.append(make('summary', 'Sources and reading scope'));
     box.append(panel);
+    if (n.kind === 'classified finding' && !review?.unresolved)
+      box.append(make('p', 'Research limit unavailable in this edition. Check the original before comparing.'));
     const locators = review?.locators || [];
+    if (locators.length) panel.append(make('p',
+      locators.filter(r => r.status === 'receipt mention').length + ' reading mentions · ' +
+      locators.filter(r => r.status === 'verified').length + ' verified panel links'));
     const papers = new Set([...(review?.papers || []), ...locators.filter(l => l.pmid).map(l => 'PMID:' + l.pmid)]);
     if (!review) papers.add(n.id);
     panel.append(make('p', [d.endpoint, d.reading_depth?.replaceAll('_', ' '), g.commit?.slice(0, 9)].filter(Boolean).join(' · ')));
