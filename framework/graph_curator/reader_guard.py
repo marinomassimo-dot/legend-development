@@ -126,20 +126,33 @@ def restore():
     print("Rollback verified", old.parent.name, flush=True)
 
 
+def verify_remote(revision):
+    remote = git("ls-remote", "development", "refs/heads/main").decode().split()
+    if not remote:
+        raise RuntimeError("Missing development/main")
+    head = remote[0]
+    # A separate publisher can advance the remote before the local checkout.
+    # Fetch objects without moving local refs. stage() still checks every module.
+    if any(subprocess.run(["git", "cat-file", "-e", commit + "^{commit}"],
+                          cwd=ROOT, timeout=20).returncode for commit in (head, revision)):
+        git("fetch", "--no-tags", "--no-write-fetch-head", "development", "refs/heads/main")
+    if head == revision:
+        return
+    # The manual alone does not trigger the Pages workflow. Only accept that
+    # exact difference on the published commit's own line of history.
+    git("merge-base", "--is-ancestor", revision, head)
+    changed = git("diff", "--no-renames", "--name-only", "-z", revision, head)
+    if changed != b"framework/manuals/scientific_graph.md\0":
+        raise RuntimeError("Pages and development/main differ")
+
+
 def verify_edition(revision):
     atlas = agent_access.Atlas()
     if public_revision() != revision:
         raise RuntimeError("Atlas changed during verification")
     data = {name: atlas.read(name) for name in agent_access.COMPARISON_FILES}
     agent_access.validate_snapshot(data, revision)
-    remote = git("ls-remote", "development", "refs/heads/main").decode().split()
-    if not remote or remote[0] != revision:
-        raise RuntimeError("Pages and development/main differ")
-    # The publisher can advance the data in a separate checkout. Fetch objects
-    # without moving local refs. stage() still checks every module against main.
-    if subprocess.run(["git", "cat-file", "-e", revision + "^{commit}"],
-                      cwd=ROOT, timeout=20).returncode:
-        git("fetch", "--no-tags", "--no-write-fetch-head", "development", "refs/heads/main")
+    verify_remote(revision)
     paths = git("ls-tree", "--name-only", revision + ":framework/graph_curator").decode().splitlines()
     if {p for p in paths if p.startswith("memory_") and p.endswith(".py")} != {
             p for p in MODULES if p.startswith("memory_")}:
