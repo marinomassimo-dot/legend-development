@@ -230,7 +230,8 @@ def manifest(g, path, body, receipts=None):
         details = {k: entry[k] for k in ("surface", "anchor", "snippet", "panel_text_relation", "found_or_sought",
                                           "contradicts_needle", "qualifies_needle", "method", "comparator",
                                           "sample_size", "denominator") if entry.get(k)}
-        if verified and entry.get("artifact") == source and anchor and quote:
+        if (verified and entry.get("artifact") == source and anchor and quote
+                and (entry.get("surface") != "figure" or receipt.get("coverage", {}).get("figures") == "read")):
             details["receipt_bound"] = True
         g.node(nid, "source locator", compact(entry.get("proposition") or anchor or pointer),
                path, anchor=pointer, details=details, status="recorded locator")

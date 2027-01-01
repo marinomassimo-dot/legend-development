@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 OPTIONAL_FIELDS = ("consultation", "found_or_sought", "decision", "outcome", "next_action",
                    "source_blob", "would_change", "method", "comparator", "sample_size",
-                   "denominator", "panel")
+                   "denominator", "panel", "limit", "uncertainty")
 
 FIELDS = (
     "target_id",

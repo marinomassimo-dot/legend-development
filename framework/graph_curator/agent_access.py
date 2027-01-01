@@ -387,6 +387,7 @@ class Atlas:
         scenario = scenario_keys.get(scenario.strip().casefold().replace("_", " "), scenario)
         if goal.strip().casefold() in {"combinations", "resilience", "neuronal resilience & recovery"}:
             review = dict(self.read("combinations.json"))
+            review.pop("consultation_history", None)
             rows = review.pop("ranking")
             delivery = review.pop("delivery", None)
             if scenario in ("delivery", "delivery-adjusted", "accesso_e_fattibilita") and delivery:

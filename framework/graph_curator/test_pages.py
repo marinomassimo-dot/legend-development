@@ -84,6 +84,26 @@ class PublicAtlasTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "revision"):
                 atlas.consult("brief", "finding:a", revision="r0")
 
+    def test_verified_requires_exact_panel_on_the_recorded_surface(self):
+        for anchor, surface, citation, expected in (
+                ("Figure 2G", "figure", "Fig. 2G", "verified"),
+                ("Fig. 2F", "figure", "Fig. 2G", "recorded"),
+                ("Fig. 2", "figure", "Fig. 2G", "recorded"),
+                ("Fig. 2G", "body", "Fig. 2G", "recorded"),
+                ("Fig. 2G", "figure", "Fig. 2", "recorded"),
+                ("Fig. 2G", "figure", "", "recorded"),
+                ("Fig. 2G and 5F", "figure", "Fig. 2G", "recorded"),
+                ("Figure 4K", "figure", "Figs. 2G and 4J–L", "verified"),
+                ("Figure 4M", "figure", "Figs. 2G and 4J–L", "recorded")):
+            with self.subTest(anchor=anchor, surface=surface, citation=citation):
+                graph = self.consultation_graph()
+                nodes = graph["nodes"]
+                nodes["PMID:12345678:first"]["details"].update(anchor=anchor, surface=surface)
+                nodes["finding:a"]["details"]["figure_citation"] = citation
+                consultation.attach(graph)
+                result = consultation.consult(nodes, "r1", "locators", "finding:a")
+                self.assertEqual(result["items"][1]["status"], expected)
+
     def test_consultation_unbound_receipts_and_shared_families(self):
         graph = self.consultation_graph()
         nodes = graph["nodes"]
@@ -116,6 +136,43 @@ class PublicAtlasTest(unittest.TestCase):
                                       inactive={"finding:b": "withdrawn"})
         self.assertEqual([row["change"] for row in result["items"]], ["revised", "withdrawn"])
         self.assertEqual(result["items"][0]["fields"]["evidence_scope"]["after"], "new limit")
+
+    def test_limits_keep_their_source_including_legacy_records(self):
+        graph = self.consultation_graph()
+        nodes = graph["nodes"]
+        for key in ("evidence_scope", "consultation"):
+            nodes["finding:a"]["details"].pop(key)
+        nodes["finding:a"]["details"]["limits"] = "long limit " * 47
+        result = consultation.consult(nodes, "r1", "brief", "finding:a")
+        self.assertEqual(result["record"]["evidence_scope"], "long limit " * 47)
+        self.assertEqual(result["record"]["limit_field"], "limits")
+        result = consultation.consult(nodes, "r1", "unresolved", "finding:a")
+        self.assertEqual(result["items"][0]["question"], "long limit " * 47)
+        del nodes["finding:a"]["details"]["limits"]
+        result = consultation.consult(nodes, "r1", "brief", "finding:a")
+        self.assertIn("unavailable", result["record"]["limit_status"])
+        self.assertNotIn("evidence_scope", result["record"])
+
+    def test_history_keeps_limits_at_unchanged_rank_and_does_not_backfill(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old = dict(id="ab", rank=1, reviewed="2026-01-01", edition=1, limit="Old limit", test="Old test")
+            new = dict(old, edition=2, limit="New limit", test="New test")
+            write_json(root / "2026-01-01.json", [old])
+            write_json(root / "2026-01-01.02.json", [new])
+            event = {k: old[k] for k in ("rank", "reviewed", "edition")}
+            review = dict(revision="r1", ranking=[dict(new, history=[event])])
+            args = ({}, "r1", "history", "combination:ab")
+            self.assertIsNone(consultation.consult(*args, review=review)["items"][1]["limit"])
+            review["consultation_history"] = consultation.history_limits(root, review)
+            result = consultation.consult(*args, review=review)["items"]
+            self.assertFalse(result[0]["rank_changed"])
+            self.assertEqual(result[0]["changed_fields"], ["limit", "test"])
+            self.assertEqual((result[1]["limit"], result[1]["test"]), ("Old limit", "Old test"))
+            self.assertEqual(result[0]["limit"], "New limit")
+            write_json(root / "2026-01-01.02.json", [dict(new, rank=2)])
+            with self.assertRaisesRegex(ValueError, "history"):
+                consultation.history_limits(root, review)
 
     def test_consultation_revision_comparison_and_exact_figures(self):
         with tempfile.TemporaryDirectory() as tmp:

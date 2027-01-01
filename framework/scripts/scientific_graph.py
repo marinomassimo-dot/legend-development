@@ -640,7 +640,7 @@ def brief(root, rev, node, limit, notes=(), locators=False):
             "scope": "Navigation only. Verify the source, limits and contrary records. Missing links are inconclusive."}
 
 
-def combination_review(root, graph):
+def combination_review(root, graph, *, history=False):
     """Load only versioned review files, even when the checkout has newer work."""
     from combinations import DIRECTORY, read_reviews
     _, files = source.tree_blobs(root, graph["commit"])
@@ -655,7 +655,10 @@ def combination_review(root, graph):
             path = folder / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(body, encoding="utf-8")
-        return read_reviews(folder, graph["commit"], graph["nodes"])
+        review = read_reviews(folder, graph["commit"], graph["nodes"])
+        if history:
+            review["consultation_history"] = consultation.history_limits(folder / DIRECTORY, review)
+        return review
 
 
 def consult(root, rev, view="brief", node_id="", query="", family="", since="", offset=0, limit=3):
@@ -667,7 +670,7 @@ def consult(root, rev, view="brief", node_id="", query="", family="", since="", 
         previous = combination_review(root, old) if combo else old["nodes"]
         since = old["commit"]
     if combo:
-        review = combination_review(root, graph)
+        review = combination_review(root, graph, history=view == "history")
     return consultation.consult(graph["nodes"], graph["commit"], view, node_id, query, family,
                                 since, offset, limit, previous, review, graph.get("inactive"))
 
