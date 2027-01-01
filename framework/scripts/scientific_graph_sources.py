@@ -9,12 +9,17 @@ import posixpath
 import re
 import subprocess
 from collections import Counter
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
+import sys
 
 from registry_records import SOURCES, heading_lines, identity_token, parse_record_text
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "graph_curator"))
+import consultation
+
 BASE = "disease-models/wwox/"
 RESEARCH = BASE + "research/"
+LEDGER = BASE + "registries/fulltext_read_receipts.jsonl"
 DRUG = RESEARCH + "drug_repurposing/"
 PORTFOLIO = DRUG + "research_portfolio.tsv"
 CORRECTIONS = DRUG + "portfolio_corrections.tsv"
@@ -78,8 +83,8 @@ def tree_blobs(root, revision):
     return commit, files
 
 
-def blobs(root, files):
-    chosen = [(p, oid) for p, oid in files.items() if selected(p)]
+def blobs(root, files, include=selected):
+    chosen = [(p, oid) for p, oid in files.items() if include(p)]
     ids = "".join(oid + "\n" for _, oid in chosen).encode()
     raw = io.BytesIO(subprocess.check_output(["git", "cat-file", "--batch"], cwd=root, input=ids))
     for path, oid in chosen:
@@ -186,11 +191,31 @@ def pathograph(g, path, body):
             g.link(ident, ref, "extracted from", row["source_ref"])
 
 
-def manifest(g, path, body):
+def verified_receipts(root, files):
+    """Use only the committed ledger. A missing, invalid or withdrawn receipt cannot verify a locator."""
+    if LEDGER not in files:
+        return {}
+    from fulltext_receipts import active_receipts, validate_ledger_chain
+    raw = subprocess.check_output(["git", "cat-file", "blob", files[LEDGER]], cwd=root)
+    rows = [json.loads(line) for line in raw.splitlines() if line.strip()]
+    if validate_ledger_chain(rows):
+        return {}
+    return {r["event_id"]: r for r in active_receipts(rows)
+            if r.get("record_kind") == "contemporaneous_receipt"
+            and r.get("evidence_depth") in ("partial_fulltext_read", "complete_fulltext_read")}
+
+
+def manifest(g, path, body, receipts=None):
     data = json.loads(body)
     pmid = str(data.get("pmid") or PurePosixPath(path).stem.removeprefix("PMID"))
     paper = g.node("PMID:" + pmid, "paper evidence", "PMID " + pmid, path,
                    details={k: data[k] for k in ("doi", "receipt") if data.get(k)})
+    receipt = (receipts or {}).get(data.get("receipt"), {})
+    artifacts = {a.get("path"): a.get("sha256") for a in data.get("source_artifacts", [])
+                 if isinstance(a, dict)}
+    source = receipt.get("source_locator")
+    verified = (source and str(receipt.get("study_id", {}).get("pmid")) == pmid
+                and receipt.get("source_fingerprint") and artifacts.get(source) == receipt["source_fingerprint"])
     loc = data.get("verbatim_locators") or {}
     entries = loc.get("entries", []) if isinstance(loc, dict) else loc
     for i, entry in enumerate(entries):
@@ -203,7 +228,10 @@ def manifest(g, path, body):
         if nid in g.nodes:
             nid += ":" + str(i)
         details = {k: entry[k] for k in ("surface", "anchor", "snippet", "panel_text_relation", "found_or_sought",
-                                          "contradicts_needle", "qualifies_needle") if entry.get(k)}
+                                          "contradicts_needle", "qualifies_needle", "method", "comparator",
+                                          "sample_size", "denominator") if entry.get(k)}
+        if verified and entry.get("artifact") == source and anchor and quote:
+            details["receipt_bound"] = True
         g.node(nid, "source locator", compact(entry.get("proposition") or anchor or pointer),
                path, anchor=pointer, details=details, status="recorded locator")
         g.aliases[path + "|" + pointer] = nid
@@ -517,6 +545,12 @@ def classified_findings(g, records, files, root):
                        classification_file=path)
         # Public, reviewed metadata only. One analysis can reuse several inputs.
         # Do not infer independence from a missing key or from distinct analysis IDs.
+        details["source_blob"] = files[source]
+        dossier_notes = consultation.annotations(body.splitlines())
+        if dossier_notes:
+            details["dossier_notes"] = dossier_notes
+        if pmid:
+            details["figure_citation"] = consultation.figure_citation(body.splitlines()[line - 1], pmid)
         for key in ("attribution", "version"):
             if key in row:
                 value = field(key)
@@ -554,6 +588,8 @@ def classified_findings(g, records, files, root):
             g.link(nid, topic, "indexed under topic", path, note)
         for other in related:
             g.link(nid, other, "related question only", path, note)
+        for pointer in assertion_locators(compact(row.get("locator", ""))):
+            g.link(nid, pointer, "cites locator", path)
     for path in notes.keys() - current:
         review.setdefault(path, "Portfolio source without a classified finding")
     g.coverage["classified findings"] = len(records) - g.unresolved.get("finding needs review", 0)
@@ -597,6 +633,7 @@ def build(root, commit, files):
     g = Graph()
     findings = []
     corrections = ""
+    receipts = verified_receipts(root, files) if any("/deepdive_manifests/" in p for p in files) else {}
     for path, body in blobs(root, files):
         g.coverage["source files"] += 1
         if finding_file(path):
@@ -616,7 +653,7 @@ def build(root, commit, files):
         elif path.endswith(".card.json"):
             card(g, path, body)
         elif "/deepdive_manifests/" in path:
-            manifest(g, path, body)
+            manifest(g, path, body, receipts)
         elif path == ROUTER or path.endswith("/SKILL.md"):
             capabilities(g, path, body, files)
         else:
@@ -640,8 +677,11 @@ def build(root, commit, files):
         if kind == "related question only" and g.aliases.get(target, target) not in g.nodes:
             review.setdefault(g.nodes[start]["path"], "Check missing related node " + target)
     attach_dossier_decisions(g)
-    return {"commit": commit, "finding_review": review, "nodes": g.nodes, "edges": g.edges, "coverage": dict(g.coverage),
-            "unresolved": dict(g.unresolved)}
+    inactive = {"finding:" + row["id"].strip(): ("withdrawn" if row.get("withdrawn") else "superseded")
+                for path, row in findings if row.get("withdrawn") or row.get("superseded_by")}
+    return consultation.attach({"commit": commit, "finding_review": review, "inactive": inactive, "nodes": g.nodes,
+                                "edges": g.edges, "coverage": dict(g.coverage),
+                                "unresolved": dict(g.unresolved)})
 
 
 def compound_register(g, path, body, files):
