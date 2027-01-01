@@ -276,16 +276,27 @@ def review_changes(result, row):
         return ""
     changes = turning_points(result, row, 0, 6)
     items = []
-    for event in changes["items"]:
+    moves = {e["history_offset"]: e for e in changes["recent_rank_changes"]}
+    selected = list(changes["items"])
+    for idx, move in moves.items():
+        if not any(e.get("history_offset") == idx for e in selected):
+            selected.append(move)
+    for event in selected:
         delivery = event.get("delivery") or {}
         date = event.get("updated_at") or delivery.get("updated_at") or event.get("reviewed") or "Date incomplete"
         parts = []
         if "rank" in event:
             if event.get("rank_changed"):
                 parts.append(f'Mechanism {event["previous_rank"] or "Hold"} → {event["rank"] or "Hold"}')
+                parts.append(event.get("change") or "Judgment unavailable")
+                new = moves.get(event.get("history_offset"), {}).get("new_tie")
+                if new:
+                    parts.append(f'Catalogue change · {new["label"]} entered at joint rank {new["tied_rank"]}')
             parts.append(event.get("reason") or "Reason unavailable")
             for field in event.get("before", {}):
                 parts.append(f'{field.title()} · {event["before"][field]} → {event.get(field)}')
+        if event.get("delivery_impact"):
+            parts.append("Delivery · " + event["delivery_impact"])
         if delivery:
             parts.append("Delivery · " + (delivery.get("impact") or delivery.get("reason") or "See delivery review"))
         items.append("<li><strong>" + escape(str(date)) + "</strong> · " +
@@ -293,7 +304,7 @@ def review_changes(result, row):
     return ('<details><summary>Decision history · selected changes</summary>'
             '<p>Field edits or rank movements alone cannot establish new evidence. '
             'Delivery reviews without matching timestamps are separate.</p><ol>' +
-            "".join(items) + f'</ol><small>{changes["omitted"]} other entries outside this preview.</small></details>')
+            "".join(items) + f'</ol><small>{changes["total"] - len(selected)} other entries outside this preview.</small></details>')
 
 
 def render(result, nodes):
