@@ -1,8 +1,13 @@
 """Optional, revision-bound views over the existing public graph and combination reviews."""
 from collections import defaultdict
+import consultation_context
 from itertools import combinations
 import json
 import re
+
+class ConsultationError(ValueError):
+    """Fixed, actionable messages for readers. Never include a path or a user value."""
+
 
 VIEWS = ("brief", "locators", "evidence", "dependencies", "changes", "history",
          "search", "unresolved", "combination")
@@ -15,7 +20,7 @@ ALIASES = (
 MEASURES = (
     ("second response", "second pulse", "second stimulus", "second train", "paired pulse",
      "seconda risposta", "second impulse"),
-    ("recovery", "recovery of inhibition", "inhibitory recovery", "recovery after"),
+    ("recovery of inhibition", "inhibitory recovery", "recovery of inhibitory"),
     ("work", "workload", "matched work", "equal work", "fixed work", "parità di lavoro"),
 )
 FIGURE = re.compile(r"\b(?:Figs?\.?|Figures?)\s+\d+[A-Za-z]?(?:[–-][A-Za-z0-9]+)?"
@@ -65,7 +70,7 @@ def annotations(lines):
     """Only unambiguous dossier-level headings. Keep their origin separate from finding claims."""
     recorded = defaultdict(list)
     for line, text in enumerate(lines, 1):
-        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Unresolved|Reopen)\.\*\* (.+)$",
+        match = re.match(r"^(?:\d+\. )?\*\*(Decision|Risk|Objection|Assumption|Unresolved|Reopen|Specificity|Sensitivity|Counterexample)\.\*\* (.+)$",
                          text, re.I)
         if match:
             name, value = match.groups()
@@ -81,12 +86,21 @@ def origin(node):
     return {k: node[k] for k in ("id", "path", "line", "anchor") if node.get(k)}
 
 
+def panel_reference(value):
+    """Only numeric figure/table references can enter the low-anchoring index."""
+    match = re.fullmatch(r"(?:Supplementary |Extended Data )?(?:Fig(?:ure)?s?\.?|Tables?|Panels?)\s+"
+                         r"[Ss]?\d{1,3}[A-Za-z]?(?:[-–][A-Za-z0-9]{1,4})?"
+                         r"(?:(?:,\s*(?:and\s+)?|\s+and\s+)[Ss]?\d{1,3}[A-Za-z]?(?:[-–][A-Za-z0-9]{1,4})?)*",
+                         str(value).strip(), re.I)
+    return match.group() if match else ""
+
+
 def passages(node):
     """Only declared observation metadata. Avoid verdicts, prose and result-ranked ordering."""
     d = fields(node)
     tag = re.match(r"^(found|sought)\b", str(d.get("found_or_sought", "")).strip(), re.I)
     return {**origin(node), "surface": d.get("surface", ""),
-            "panel": d.get("panel", d.get("anchor", "")), "status": tag[1].lower() if tag else "unspecified",
+            "panel": panel_reference(d.get("panel", "" if "details" not in node else d.get("anchor", ""))), "status": tag[1].lower() if tag else "unspecified",
             **{k: d[k] for k in ("method", "comparator", "denominator", "sample_size")
                if d.get(k)}}
 
@@ -107,10 +121,13 @@ def attach(graph):
         links = adjacent[node["id"]]
         papers = [key for key, rel, _, _ in links if rel == "analysis linked to study"]
         locators, objections, assumptions, decisions = [], [], [], []
+        checks = []
         for annotation in d.get("dossier_notes", []):
             relation = annotation["relation"]
             item = dict(annotation, path=node["path"], scope="dossier")
-            if relation in ("risk", "objection"):
+            if relation in ("specificity", "sensitivity", "counterexample"):
+                checks.append(item)
+            elif relation in ("risk", "objection"):
                 objections.append(item)
             elif relation == "assumption":
                 assumptions.append(item)
@@ -162,12 +179,15 @@ def attach(graph):
                                 "verified_panels": sorted(confirmed),
                                 "unverified_panels": sorted(cited_panels(citation) - confirmed)})
         # The source limit survives a change of explanation. It is a prompt for review.
+        # Reprojection after publishing can change graph links but keeps dossier-level mentions.
+        locators.extend(row for row in d.get("consultation", {}).get("locators", [])
+                        if row.get("status") == "receipt mention")
         d["consultation"] = dict(
-            locators=locators, objections=objections, families=d.get("evidence_sets", []),
+            locators=locators, objections=objections, checks=checks, families=d.get("evidence_sets", []),
             assumptions=assumptions, decision=decisions, unresolved=compact(node).get("evidence_scope", ""),
             papers=papers, source_blob=d.get("source_blob", ""),
-            related=[key for key, rel, _, _ in links if rel == "related question only"
-                     and nodes[key]["kind"] == "classified finding"])
+            related=sorted({key for key, rel, _, _ in links if rel == "related question only"
+                     and nodes[key]["kind"] == "classified finding"}))
     return graph
 
 
@@ -183,17 +203,17 @@ def history_limits(folder, review):
             key = row["id"]
             index = positions[key]
             if key not in series or index >= len(series[key]):
-                raise ValueError("Unexpected combination history entry")
+                raise ConsultationError("Unexpected combination history entry")
             event = series[key][index]
             if (event["reviewed"], event["edition"], event["rank"]) != (day, int(number or 1), row["rank"]):
-                raise ValueError("Mismatched combination history")
+                raise ConsultationError("Mismatched combination history")
             values = {field: row[field] for field in ("limit", "test")}
             if values != last.get(key):
                 changes[key].append(dict(index=index, **values))
                 last[key] = values
             positions[key] += 1
     if any(positions[key] != len(events) for key, events in series.items()):
-        raise ValueError("Incomplete combination history")
+        raise ConsultationError("Incomplete combination history")
     return dict(changes)
 
 
@@ -223,7 +243,7 @@ def combination(review, id):
     """Join by exact ID and component names. Preserve both orders and the original limits."""
     rows = {r["id"]: r for r in review["ranking"]}
     if id not in rows:
-        raise ValueError("Unknown combination ID")
+        raise ConsultationError("Unknown combination ID")
     row = rows[id]
     parts = row["components"]
     pairs = {frozenset(r["components"]): r["id"] for r in rows.values()
@@ -233,7 +253,7 @@ def combination(review, id):
     delivery = review.get("delivery", {})
     adjusted = next((r for r in delivery.get("rows", []) if r["id"] == id), None)
     if adjusted and (adjusted["components"] != parts or adjusted["base_rank"] != row["rank"]):
-        raise ValueError("Inconsistent delivery comparison")
+        raise ConsultationError("Inconsistent delivery comparison")
     components = {}
     if adjusted:
         for name in parts:
@@ -246,7 +266,7 @@ def combination(review, id):
                 test=row["test"], assessment=row["assessment"], evidence=row["evidence"],
                 findings=row["findings"], papers=row["papers"],
                 delivery={k: adjusted[k] for k in ("rank", "base_rank", "delivery", "reason",
-                                                    "test", "tier", "penalty", "transfer_sources")
+                                                    "test", "tier", "delivery_penalty", "mechanism_band", "transfer_sources")
                           if k in adjusted} if adjusted else None,
                 exposure=components, record=row.get("record"),
                 scope="Listed alternatives are catalogue entries. Check the actual comparison.")
@@ -261,7 +281,7 @@ def published_index(rows):
     """Use the same fields as a committed graph. Old snapshots expose only their recorded scope."""
     records = {row["id"]: row for row in rows}
     if len(records) != len(rows):
-        raise ValueError("Duplicate record in consultation index")
+        raise ConsultationError("Duplicate record in consultation index")
     return records
 
 
@@ -294,15 +314,28 @@ def suggestions(query):
 def search(records, query, anchor=None):
     query = query.strip().casefold()
     if not query:
-        raise ValueError("Supply a question or measurement")
+        raise ConsultationError("Supply a question or measurement")
     hints = suggestions(query)
     matches = []
     terms = [t for t in re.findall(r"\w+", query) if t not in
              {"the", "of", "a", "to", "at", "and", "in", "on", "is", "does", "how", "what",
               "il", "la", "di", "a", "e", "che", "con", "del", "della"}]
     if not terms:
-        raise ValueError("Supply a measurement or named entity")
-    measures = [group for group in MEASURES if any(term in query for term in group)]
+        raise ConsultationError("Supply a measurement or named entity")
+    # Expand only the requested measurement. Preserve other qualifiers (cell, state, etc.).
+    def pattern(phrase):
+        return re.compile(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)")
+
+    phrase_match = pattern(query)
+    term_matches = {t: pattern(t) for t in terms}
+    measures, covered = [], set()
+    for group in MEASURES:
+        expressions = {phrase: pattern(phrase) for phrase in group}
+        requested = [phrase for phrase, expr in expressions.items() if expr.search(query)]
+        if requested:
+            measures.append(expressions)
+            covered.update(word for phrase in requested for word in phrase.split())
+    qualifiers = term_matches.keys() - covered
     for node in records.values():
         if anchor and node["id"] == anchor["id"]:
             continue
@@ -312,9 +345,9 @@ def search(records, query, anchor=None):
         text = " ".join(values.values()).casefold()
         exact = query in (node["label"].casefold(), node["id"].casefold(),
                           values["target_id"].casefold())
-        hit = [k for k, v in values.items() if query in v.casefold()]
+        hit = [k for k, v in values.items() if phrase_match.search(v.casefold())]
         reason = "exact" if exact else "phrase" if hit else ""
-        if not reason and all(t in text for t in terms):
+        if not reason and all(expr.search(text) for expr in term_matches.values()):
             reason = "terms"
         if not reason:
             for hint in hints:
@@ -322,14 +355,15 @@ def search(records, query, anchor=None):
                     reason = "related name"
                     hit = [hint["term"]]
                     break
-        if not reason and measures:
-            hit = [next((phrase for phrase in group if phrase in text), "") for group in measures]
+        if not reason and measures and all(term_matches[t].search(text) for t in qualifiers):
+            hit = [next((phrase for phrase, expr in group.items() if expr.search(text)), "")
+                   for group in measures]
             if all(hit):
                 reason = "related measurement"
         if reason:
             entry = dict(compact(node), match=reason, matched=hit)
             if reason == "related measurement":
-                entry["unmatched_terms"] = [t for t in terms if t not in text]
+                entry["unmatched_terms"] = [t for t, expr in term_matches.items() if not expr.search(text)]
             if anchor:
                 entry["context_differs"] = d.get("context") != fields(anchor).get("context")
             matches.append((("exact", "phrase", "terms", "related name", "related measurement")
@@ -342,13 +376,18 @@ def evidence(records, ident):
     node = records[ident]
     selected = fields(node).get("consultation", {})
     papers = selected.get("papers", []) if selected else [ident]
-    if not papers or any(not re.fullmatch(r"PMID:\d{6,9}", p) for p in papers):
-        raise ValueError("Choose a PMID or a finding with an explicit paper link")
+    mentions = [loc for loc in selected.get("locators", []) if loc.get("status") == "receipt mention"]
+    secondary = sorted({"PMID:" + loc["pmid"] for loc in mentions} - set(papers))
+    if not (papers or secondary) or any(not re.fullmatch(r"PMID:\d{6,9}", p) for p in papers):
+        raise ConsultationError("Choose a PMID or a finding with an explicit paper link")
     items = [passages(n) for n in records.values() if n["kind"] == "source locator"
              and ":".join(n["id"].split(":")[:2]) in papers]
     items.sort(key=lambda r: (r["path"], int(re.search(r"\[(\d+)\]", r["anchor"])[1])
                               if re.fullmatch(r"entries\[\d+\]", r.get("anchor", "")) else -1))
-    return dict(papers=papers, inventory="indexed passages only", items=items,
+    return dict(papers=papers, dossier_inputs=secondary, receipt_mentions=mentions,
+                receipt_mention_count=len(mentions),
+                verified_link_count=sum(r.get("status") == "verified" for r in selected.get("locators", [])),
+                inventory="indexed passages only", items=items,
                 sources=[origin(records[paper]) for paper in papers if paper in records],
                 coverage="partial or unknown" if items else "no passages indexed",
                 scope="Source metadata only. Open the full document for coverage and comparators. "
@@ -359,7 +398,7 @@ def dependencies(records, node, family):
     data = fields(node).get("consultation", {})
     families = data.get("families", [])
     if family and family not in families:
-        raise ValueError("Choose a declared family of this finding")
+        raise ConsultationError("Choose a declared family of this finding")
     peers = []
     for other in records.values():
         if other["kind"] != "classified finding":
@@ -384,7 +423,7 @@ def compare(before, after, ident="", inactive=None):
     for key in keys:
         left, right = before.get(key), after.get(key)
         if left is None and right is None:
-            raise ValueError("Unknown ID in both revisions")
+            raise ConsultationError("Unknown ID in both revisions")
         if not left or not right:
             change = "added" if right else (inactive or {}).get(key, "removed")
             items.append(dict(id=key, change=change, source=origin(right or left)))
@@ -401,7 +440,11 @@ def compare(before, after, ident="", inactive=None):
             if a != b:
                 changed[name] = dict(before=a, after=b)
         if changed:
-            items.append(dict(id=key, change="revised", fields=changed,
+            # Rebuilding an older index can add or remove projection-only fields.
+            derived = {"consultation", "source_blob", "figure_citation"}
+            coverage = {k for k in derived & changed.keys() if k not in old or k not in new}
+            items.append(dict(id=key, change="coverage" if coverage == changed.keys() else "revised",
+                              fields=changed, **({"coverage_fields": sorted(coverage)} if coverage else {}),
                               before=origin(left), after=origin(right)))
     return items
 
@@ -409,18 +452,23 @@ def compare(before, after, ident="", inactive=None):
 def consult(records, revision, view="brief", node_id="", query="", family="", since="",
             offset=0, limit=3, previous=None, review=None, inactive=None):
     if view not in VIEWS or not 1 <= limit <= 30 or offset < 0:
-        raise ValueError("Choose a view, nonnegative offset and limit 1–30")
+        raise ConsultationError("Choose a view, nonnegative offset and limit 1–30")
     if (family and view != "dependencies" or since and view != "changes"
             or query and view not in ("search", "unresolved")):
-        raise ValueError("Use family with dependencies, since with changes and query with search or unresolved")
+        raise ConsultationError("Use family with dependencies, since with changes and query with search or unresolved")
     result = dict(revision=revision, view=view)
     if view == "changes":
         if not since or previous is None:
-            raise ValueError("Select an available previous revision")
+            raise ConsultationError("Select an available previous revision")
         if node_id.startswith("combination:"):
             if not review or review["revision"] != revision or previous["revision"] != since:
-                raise ValueError("Combination revision mismatch")
+                raise ConsultationError("Combination revision mismatch")
             ident = node_id.split(":", 1)[1]
+            before, after = (any(r["id"] == ident for r in edition["ranking"])
+                             for edition in (previous, review))
+            if before != after:
+                return dict(result, since=since, id=ident, change="added" if after else "removed",
+                            scope="Catalogue membership only. The reason remains open.")
             old, new = combination(previous, ident), combination(review, ident)
             changes = {key: {"before": old[key], "after": new[key]}
                        for key in old if key != "revision" and old[key] != new[key]}
@@ -428,7 +476,7 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
         return dict(result, since=since, **page(compare(previous, records, node_id, inactive), offset, limit))
     if view in ("brief", "combination", "history") and review is not None:
         if review["revision"] != revision:
-            raise ValueError("Combination revision mismatch")
+            raise ConsultationError("Combination revision mismatch")
         ident = node_id.removeprefix("combination:")
         if view in ("brief", "combination"):
             comparison = combination(review, ident)
@@ -437,16 +485,17 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                 comparison = {key: comparison[key] for key in ("id", "components", "rank", "limit",
                                                                "test", "alternatives", "record")}
                 if adjusted:
-                    comparison["delivery"] = {key: adjusted[key] for key in ("rank", "reason", "test")}
+                    comparison["delivery"] = {key: adjusted[key] for key in
+                                              ("rank", "reason", "test", "delivery_penalty") if key in adjusted}
             return dict(result, comparison=comparison)
         row = next((r for r in review["ranking"] if r["id"] == ident), None)
         if not row:
-            raise ValueError("Unknown combination ID")
+            raise ConsultationError("Unknown combination ID")
         history = combination_history(review, row)
         return dict(result, id=ident, **page(history, offset, limit))
     node = records.get(node_id)
     if node_id and not node:
-        raise ValueError("Unknown record in this revision")
+        raise ConsultationError("Unknown record in this revision")
     if view == "search":
         hits = search(records, query, node)
         return dict(result, suggestions=hits["suggestions"], **page(hits["matches"], offset, limit))
@@ -475,7 +524,7 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
         return dict(result, scope="Review candidates. Limits and questions do not prove an observation is unexplained.",
                     **page(sorted(items, key=lambda x: x["id"]), offset, limit))
     if not node:
-        raise ValueError("Supply the exact node ID")
+        raise ConsultationError("Supply the exact node ID")
     if view == "evidence":
         details = evidence(records, node_id)
         return dict(result, **page(details.pop("items"), offset, limit), **details)
@@ -493,8 +542,11 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                     scope="Only explicit links. Missing locators leave verification open.")
     if view == "dependencies":
         details = dependencies(records, node, family)
+        lateral = list(consultation_context.alternatives(records, node, family))
         return dict(result, **page(details.pop("items"), offset, limit), **details,
-                    objections=data.get("objections", []))
+                    objections=data.get("objections", []), checks=data.get("checks", []),
+                    related_questions=page(lateral, offset, limit),
+                    navigation="Question links only. Dossier checks are leads for review, not adjudicated objections. Verify sample overlap.")
     if view == "history":
         entries = list(data.get("decision", []))
         linked = [records[key] for key in data.get("related", []) if key in records]
@@ -510,4 +562,4 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                               ("outcome", "next_action", "reviewed_correction") if fields_at_revision.get(k)}}
         return dict(result, **page(entries, offset, limit),
                     scope="Linked decisions in this revision. Use changes to compare revisions.")
-    raise ValueError("Choose a combination ID")
+    raise ConsultationError("Choose a combination ID")

@@ -54,7 +54,7 @@ def graph_at(root, rev):
     signature = hashlib.sha256()
     for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py", "repurposing_compound_analyses.py"):
         signature.update((HERE / name).read_bytes())
-    for path in (Path(consultation.__file__), HERE / "fulltext_receipts.py"):
+    for path in (Path(consultation.__file__), Path(source.consultation_context.__file__), HERE / "fulltext_receipts.py"):
         signature.update(path.read_bytes())
     # Tool availability depends on the tracked filenames as well as the scientific blobs.
     for path, oid in files.items():
@@ -366,7 +366,9 @@ def map_bytes(g):
         template = template.replace(slot, (HERE / f"scientific_graph_navigator.{ext}").read_text())
     # Source prose remains data even for strings containing a closing script tag.
     data = json.dumps(g, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    return template.replace("GRAPH_DATA_SLOT", data).encode()
+    hints = json.dumps(dict(names=consultation.ALIASES, measures=consultation.MEASURES),
+                       ensure_ascii=False).replace("<", "\\u003c")
+    return template.replace("HINTS_DATA_SLOT", hints).replace("GRAPH_DATA_SLOT", data).encode()
 
 
 def serve(root, rev, port):
@@ -406,6 +408,8 @@ def brief_signature(revision):
     for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py",
                  "repurposing_compound_analyses.py"):
         digest.update((HERE / name).read_bytes())
+    for path in (Path(consultation.__file__), Path(source.consultation_context.__file__), HERE / "fulltext_receipts.py"):
+        digest.update(path.read_bytes())
     return digest.hexdigest()
 
 

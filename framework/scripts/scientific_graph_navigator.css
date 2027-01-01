@@ -268,3 +268,6 @@
   font-size: 12px;
   overflow-wrap: anywhere;
 }
+#nv-scope { width: 100%; margin-bottom: .7rem; font-size: 14px; }
+.nv-evidence a { display: block; margin: .4rem 0; }
+.nv-challenge small, .nv-evidence small, #nv-results button { overflow-wrap: anywhere; }

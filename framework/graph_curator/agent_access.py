@@ -31,12 +31,13 @@ class Atlas:
         self.folder = folder
         self.previous = previous
         self.expected_revision = None
+        self._combination_cache = None
 
     def pin_local(self):
         """Refuse a browser-only export or a folder replaced during a session."""
         self.expected_revision = self.read("revisione.json")["revision"]
         if not self.expected_revision:
-            raise ValueError("The local Atlas needs a revision")
+            raise consultation.ConsultationError("The local Atlas needs a revision")
         self.read("indice.json")
 
     def read(self, name):
@@ -48,7 +49,7 @@ class Atlas:
         if self.folder:
             data = json.loads((self.folder / name).read_bytes())
             if self.expected_revision and data.get("revision") != self.expected_revision:
-                raise ValueError("Local Atlas revision mismatch. Use a single edition and restart the reader.")
+                raise consultation.ConsultationError("Local Atlas revision mismatch. Use a single edition and restart the reader.")
             return data
         with urlopen(
             Request(
@@ -81,7 +82,7 @@ class Atlas:
             raise ValueError("Missing embedded graph")
         graph = json.loads(match[1])
         if graph["commit"] != revision:
-            raise ValueError("Atlas release changed while reading. Retry the request.")
+            raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
         adjacent = defaultdict(list)
         for edge in graph["edges"]:
             a, b = edge[:2]
@@ -100,8 +101,21 @@ class Atlas:
                 raise
             return None  # The deployed release may predate the lookup files.
         if data["revision"] != revision:
-            raise ValueError("Atlas release changed while reading. Retry the request.")
+            raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
         return data
+
+    def combination_review(self, revision):
+        """Reuse only one decoded edition across related questions in a reader session."""
+        key = (revision,)
+        if self.folder:
+            stamp = (self.folder / "combinations.json").stat()
+            key += (stamp.st_ino, stamp.st_mtime_ns, stamp.st_size)
+        if self._combination_cache is None or self._combination_cache[0] != key:
+            review = self.read("combinations.json")
+            if review.get("revision") != revision:
+                raise consultation.ConsultationError("Combination revision mismatch")
+            self._combination_cache = (key, review)
+        return self._combination_cache[1]
 
     def records(self, revision):
         part = self.map_part(revision, "indice")
@@ -113,19 +127,19 @@ class Atlas:
                 offset=0, limit=3, revision=""):
         current = self.read("revisione.json")["revision"]
         if revision and revision != current:
-            raise ValueError("Requested Atlas revision unavailable")
+            raise consultation.ConsultationError("Requested Atlas revision unavailable")
         previous = review = None
         combo = view == "combination" or (view in ("brief", "history", "changes") and node_id.startswith("combination:"))
         if view == "changes" and since:
             if self.previous is None:
-                raise ValueError("Use --previous-atlas-dir for a comparison of two published editions")
+                raise consultation.ConsultationError("Use --previous-atlas-dir for a comparison of two published editions")
             prior = Atlas(self.previous)
             prior.pin_local()
             if prior.expected_revision != since:
-                raise ValueError("Previous Atlas revision mismatch")
+                raise consultation.ConsultationError("Previous Atlas revision mismatch")
             previous = prior.read("combinations.json") if combo else prior.records(since)
         if combo:
-            review = self.read("combinations.json")
+            review = self.combination_review(current)
             records = {}
         elif view in ("brief", "locators") and node_id:
             part = self.map_part(current, bucket(node_id))
@@ -307,7 +321,7 @@ class Atlas:
         pointer = self.read("catalogue-index.json")
         meta = self.catalogue_asset(pointer["asset"], b"window.LEGEND_CATALOG=")
         if meta["state"]["revision"] != pointer["revision"]:
-            raise ValueError("Atlas release changed while reading. Retry the request.")
+            raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
         if scope and scope not in meta["state"]["scopes"]:
             raise ValueError("Unknown source scope")
         bucket = 0
@@ -506,7 +520,7 @@ class Atlas:
                 and card["iteration"] == data["iteration"]
             ):
                 return {**card, "ranked": True, "base_url": PUBLIC, **({"matched_by": "name equal apart from case, punctuation and spacing"} if folded else {})}
-        raise ValueError("Atlas release changed while reading. Retry the request.")
+        raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
 
     def evidence(self, pmid, status="", offset=0, limit=5):
         """Reserve indexed=false for confirmed absence from the public card inventory."""
@@ -619,6 +633,7 @@ def main():
         return
 
     from mcp.server.mcpserver import MCPServer
+    from mcp.server.mcpserver.exceptions import ToolError
 
     server = MCPServer("LEGEND scientific atlas")
 
@@ -646,7 +661,10 @@ def main():
         """Read brief, locators, evidence, dependencies, changes, history, search, unresolved or combination.
         Use an exact node ID, query for search, family for input exclusion, and since with a configured
         previous public Atlas. Use combination:ID for combination history. Evidence omits verdicts."""
-        return atlas.consult(view, node_id, query, family, since, offset, limit, revision)
+        try:
+            return atlas.consult(view, node_id, query, family, since, offset, limit, revision)
+        except consultation.ConsultationError as exc:
+            raise ToolError(str(exc)) from None
 
     @server.tool()
     def legend_sources(query: str, scope: str = "", limit: int = 8, offset: int = 0) -> dict:
@@ -681,7 +699,7 @@ def main():
             history = atlas.read(record)
             if history["revision"] == index["revision"]:
                 return {**history, "found": True, "base_url": PUBLIC}
-        raise ValueError("Atlas release changed while reading. Retry the request.")
+        raise consultation.ConsultationError("Atlas release changed while reading. Retry the request.")
 
     @server.tool()
     def legend_dossier(dossier_id: str) -> dict:

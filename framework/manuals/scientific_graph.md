@@ -41,6 +41,16 @@ For MCP use `legend_consult(view="locators", node_id="finding:relay-reserve", li
 - **Search and unresolved.** Search by a question, measure or name. Exact matches come first. Related names retain the type and relation, including Miro1 and RHOT1. CoQ10 suggestions preserve formulation differences. Related measures expose unmatched terms and each result's context. Supply an anchor ID to compare contexts. The unresolved view retrieves observations with recorded limits and open questions for reconsideration. Check whether the original explanation survives.
 - **Combinations.** Expand the exact combination ID to compare the original assessment, functional comparison, timing, omission pairs and delivery constraints. Component references preserve the stated form, route, exposure, bottleneck and pediatric limits. Catalogue membership alone leaves the actual comparison open.
 
+### Reading the same records in the browser
+
+In Map, use the search selector for a measurement, a recorded limit or the passage index by PMID. Related wording is opt-in. The paper link with `?view=evidence` hides previous interpretations until requested. A numeric panel listed as a `receipt mention` is tied to both a declared study and the exact dossier output. An explicit declaration of non-inspection is displayed separately from unknown coverage. A more precise dossier reference requires a matching study URL and supplement number. The receipt and dossier remain separate sources. The full record can document additional qualifications. Free prose cannot enter the panel field.
+
+Explicit dossier checks on specificity, sensitivity or counterexamples retain the original text and line. Treat these as leads for review. From a finding, follow related questions up to two steps and inspect the route, shared inputs and context. For example, try `consult dependencies finding:vesicle-reuse-sv2a --family shi-2026-whole-brain-perturb`. Overlap can be unknown even between records with different identifiers. In the combinations view, check each omission against exact component names. A missing pair in this catalogue leaves its value open. Expand individual entries for exposure evidence.
+
+When comparing older exports, a `coverage` change concerns fields newly available or absent in the projection. Compare the underlying source before interpreting any index difference. The CLI rebuilds both commits with the current reader. MCP compares the two supplied snapshots as exported. For combinations, a change in catalogue membership alone carries no reason for entry or removal.
+
+The public Atlas includes working rankings and curator annotations and applies publication filters. The Git view uses the committed records. For like-for-like checks, compare common IDs at one revision and inspect missing fields and extra record kinds separately. Keep the publication filters in force even if this prevents exact parity. The MCP reader reuses one combination edition for successive consultation requests. The release revision is checked on each call and a replaced local file invalidates the cached copy.
+
 ## Short local lookup
 
 `brief` returns the source, status, decision fields and at most ten typed links. Direct qualifications and objections come first. Check omitted counts, labels marked as excerpts and dated notes before relying on a summary. Correction flags are keyword hints. Notes are sections starting with a dated ADV heading in the portfolio next-action field. Undated text and other fields still require the full row. Request the exact note again for each ID you need. The curator prepares an index from committed content before private overlays. Other checkouts rebuild it on demand when the revision or reader differs.
@@ -172,7 +182,7 @@ In `legend_map`, search by name or identifier, or open an exact node to see its 
 
 `legend_compound` with `brief=true` returns the rank, score, status, limitation, and deciding evidence for both goals. Follow a dossier ID to its citations. Integrated documents link to the source line at the recorded revision. Indexed studies can have separate evidence records. The comparison with Graphify can be repeated by indexing the curator's code through its local extractor and querying that graph over MCP.
 
-For a read-only local edition, build from a clean checkout of one approved public commit into a **new** directory. Use the complete directory, including the catalogue assets. Keep `agent_access.py`, `map_assets.py` and `consultation.py` from that commit together. With the Python MCP v2 SDK installed, configure the local stdio process to run the second command with absolute paths.
+For a read-only local edition, build from a clean checkout of one approved public commit into a **new** directory. Use the complete directory, including the catalogue assets. Keep `agent_access.py`, `map_assets.py`, `consultation.py` and `consultation_context.py` from that commit together. With the Python MCP v2 SDK installed, configure the local stdio process to run the second command with absolute paths.
 
 ```bash
 python3 -B framework/graph_curator/pages.py /path/to/edition

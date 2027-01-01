@@ -49,6 +49,10 @@
 #resilience .adjusted .route{display:block}
 #resilience .profile-guide{border-left:3px solid #388169;padding:.35rem .9rem;background:#f4f8f6;font-size:.92rem}
 #resilience article details{overflow-wrap:anywhere}
+#resilience .decision-preview{border-left:3px solid #347a65;padding:.3rem .85rem;background:#edf5f1;margin:.75rem 0}
+#resilience .decision-preview p{margin:.4rem 0}
+#resilience .adjusted .decision-preview .base-only{display:none}
+#resilience details.component{padding:.55rem .8rem;background:#f7f9f8}
 #resilience .functional dl{display:grid;grid-template-columns:7rem 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:.65rem 0}
 #resilience .functional dt,#resilience .functional dd{margin:0;padding:.48rem .6rem;background:white}
 #resilience .functional dt{font-weight:bold;background:#edf5f1;color:#154c40}
@@ -91,7 +95,7 @@ PROFILE_GUIDE
     Array.from(r.querySelector('h3').textContent.matchAll(/\(([A-Z0-9][A-Za-z0-9-]+)\)/g), m => m[1].toLowerCase())));
   const byReview = new Set(['New','Strengthened','Weakened','Unresolved','Stable']);
   change.add(new Option('New or reassessed','reviewed'));
-  const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment,.functional')].map(e=>e.textContent).join(' ')));
+  const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment,.functional,.decision-preview,.component summary')].map(e=>e.textContent).join(' ')));
   let expanded = false, order = 'position';
   function switchOrder(key) {
     order = key;
