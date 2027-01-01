@@ -1,6 +1,10 @@
 """Exercise the normal catalogue update on an isolated repository and private overlay."""
 
+import hashlib
 import json
+import os
+import time
+import portal
 from pathlib import Path
 import sqlite3
 import subprocess
@@ -280,16 +284,83 @@ class CuratorTest(unittest.TestCase):
             self.db, self.root, output, {"nodes": {}}, {"revision": "a" * 40}
         )
         self.assertTrue(page.is_file())
-        shards = list((output / "nav").glob("*.js"))
-        main = next(
-            p.read_text()
-            for p in shards
-            if p.read_text().startswith("window.LEGEND_CATALOG=")
-        )
-        data = json.loads(main.removeprefix("window.LEGEND_CATALOG=").removesuffix(";"))
+        data = self.inline_catalog(page)
+        self.assertFalse(any(p.read_bytes().startswith(portal.BOOTSTRAP)
+                             for p in (output / "nav").glob("*.js")))
         self.assertEqual(len(data["sources"]), 3)
         pages = next(iter(data["edge_pages"].values()))
         self.assertIn("hypothesis", (output / "nav" / pages[0]).read_text())
+
+
+    @staticmethod
+    def inline_catalog(page):
+        return json.loads(page.read_text().split("<script>window.LEGEND_CATALOG=", 1)[1]
+                          .split(";</script>", 1)[0])
+
+    def test_private_status_churn_no_extra_indexes_or_injection(self):
+        self.scan()
+        out = self.files / "graph-curation/output"
+        attack = "</ScRiPt><script>alert(1)</script><!-- CATALOG_SCRIPT ASSET_PREFIX"
+        snapshots = []
+        for i in range(5):
+            page = publish(self.db, self.root, out, {"nodes": {}}, {"i": i, "value": attack})
+            self.assertNotIn(attack, page.read_text())
+            self.assertEqual(self.inline_catalog(page)["state"], {"i": i, "value": attack})
+            snapshots.append({p.name for p in (out / "nav").glob("*.js")})
+        self.assertTrue(snapshots[0])
+        self.assertTrue(all(x == snapshots[0] for x in snapshots))
+        self.assertEqual(page.stat().st_mode & 0o777, 0o600)
+        public = self.root / "public"
+        page = publish(self.db, self.root, public, {"nodes": {}}, {"revision": "b" * 40},
+                       public_page=public / "catalogo.html")
+        name = json.loads((public / "catalogue-index.json").read_bytes())["asset"]
+        payload = (public / "nav" / name).read_bytes()
+        self.assertEqual(name, hashlib.sha256(payload).hexdigest() + ".js")
+        self.assertTrue(payload.startswith(portal.BOOTSTRAP))
+        self.assertIn('src="nav/' + name + '"', page.read_text())
+        self.assertNotIn("window.LEGEND_CATALOG=", page.read_text())
+        self.assertFalse((public / "nav-retired.json").exists())
+
+    def test_expiry_runs_from_retirement_even_after_reuse(self):
+        nav = self.files / "nav"
+        page = self.files / "page.html"
+        old = portal.asset(nav, b"window.GRAPH_CHUNK({});")
+        boot = portal.asset(nav, portal.BOOTSTRAP + b'{"missing":"incomplete.js"};')
+        page.write_text('<script src="nav/' + boot + '"></script>')
+        for name in [old, boot]:
+            os.utime(nav / name, (1, 1))
+        foreign = nav / "unmanaged.js"
+        foreign.write_text("external")
+        start = int(time.time())
+        def rotate(days, live):
+            with patch("portal.time.time", return_value=start + days * 86400):
+                portal.private_page(page, nav, live, portal.SCRIPT_TAG, "nav", {})
+        rotate(0, set())
+        rotate(6, {old})
+        rotate(8, set())
+        self.assertFalse((nav / boot).exists())
+        rotate(15, set())
+        self.assertTrue((nav / old).exists())
+        rotate(16, set())
+        self.assertFalse((nav / old).exists())
+        self.assertTrue(foreign.exists())
+
+    def test_crash_after_revival_cannot_reuse_stale_expiry(self):
+        nav = self.files / "nav"
+        page = self.files / "page.html"
+        name = portal.asset(nav, b"window.GRAPH_CHUNK([]);")
+        ledger = self.files / "nav-retired.json"
+        ledger.write_text(json.dumps({name: 1}))
+        save = portal.atomic
+        def interrupted(path, data):
+            save(path, data)
+            if path == page:
+                raise OSError("interrupted after page switch")
+        with patch("portal.atomic", side_effect=interrupted), self.assertRaises(OSError):
+            portal.private_page(page, nav, {name}, portal.SCRIPT_TAG, "nav", {})
+        portal.private_page(page, nav, set(), portal.SCRIPT_TAG, "nav", {})
+        self.assertTrue((nav / name).exists())
+        self.assertGreater(json.loads(ledger.read_bytes())[name], 1)
 
 
 if __name__ == "__main__":

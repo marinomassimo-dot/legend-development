@@ -36,8 +36,24 @@ does not fire when the seat is replaced rather than finished, and at four succes
 night the 40-hour idle test is slower than the cadence it has to keep up with. Removing the three
 worktrees of seats superseded that night recovered 3.1 GB and took the disk from 30.4 GB, inside the
 preventive band, back to 33.5 GB. Neither the build chain nor the landing count is implicated:
-`files/graph-curation/output/nav` grows 1.1–2.4 GB/day *regardless of commits on main*, is
-content-addressed, and is pruned after 7 days (`portal.py:143-147`).
+The old `files/graph-curation/output/nav` grew 1.1–2.4 GB/day even with no commits on main.
+The private curator now embeds the startup index in the atomically replaced, owner-only
+`files/atlante-legend.html`. Treat that file as private catalogue data. The public export
+keeps its separate hashed index. Do not copy the private page into a public build.
+
+Only the curator, under its output lock, retires navigation files. `portal.py` records the
+first publication omitting each lazy shard in `nav-retired.json`. A returning shard loses
+its old expiry. The seven-day window starts on retirement, even for an old file reused
+for weeks. On migration all surviving unreferenced lazy shards receive a full window.
+Old external startup indexes age from the next index, with a full window for the last
+active one. Previously missing files are not reconstructed. A tab left open beyond the
+window may need a refresh. The regular storage sweep must leave this directory alone.
+
+For a rollback to the old mtime-based collector, wait for the private publisher to exit
+and hold its same exclusive `output/lock`. First refresh the mtimes of all remaining
+managed navigation scripts, preserve the retirement ledger outside the output directory,
+then restore the prior verified module atomically. Never run two publishers. Reinstalling
+after a rollback requires fresh migration, since an older reader cannot track reuse.
 
 Two instrument notes from the same measurement, both of which have produced wrong figures here:
 `storage_samples.tsv` is at `files/storage_samples.tsv` and **not** under `files/coordination`; and
