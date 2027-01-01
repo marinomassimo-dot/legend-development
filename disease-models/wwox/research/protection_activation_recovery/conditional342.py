@@ -1,9 +1,17 @@
 """Public Wwox mosaic. From project root run python3 conditional342.py CACHE OUT.
 Requires cycle 248 input hashes. Sensitivity after inspection of joint341.
 """
+import sys
+
+if __name__ == "__main__":
+    if any(arg in ("-h", "--help") for arg in sys.argv[1:]):
+        print(__doc__)
+        raise SystemExit(0)
+    if len(sys.argv) != 3:
+        raise SystemExit(__doc__)
+
 from pathlib import Path
 import csv
-import sys
 import numpy as np
 from balance227 import support
 from oxidant248 import load
