@@ -1,11 +1,31 @@
 """Exercise the shared link and recovery offline, without a live Codex profile."""
 import json
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
 
 import reader_guard as guard
+
+
+class PublicationRevision(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(patch.object(guard.subprocess, "run", return_value=subprocess.CompletedProcess([], 0)))
+        self.git = self.enterContext(patch.object(guard, "git"))
+
+    def test_manual_only_after_publication(self):
+        self.git.side_effect = [b"head refs/heads/main", b"", b"framework/manuals/scientific_graph.md\0"]
+        guard.verify_remote("pages")
+        self.git.assert_any_call("merge-base", "--is-ancestor", "pages", "head")
+
+    def test_rejects_other_changes_and_unrelated_history(self):
+        self.git.side_effect = [b"head refs/heads/main", b"", b"framework/graph_curator/agent_access.py\0"]
+        with self.assertRaisesRegex(RuntimeError, "differ"):
+            guard.verify_remote("pages")
+        self.git.side_effect = [b"head refs/heads/main", subprocess.CalledProcessError(1, "merge-base")]
+        with self.assertRaises(subprocess.CalledProcessError):
+            guard.verify_remote("pages")
 
 
 class ReaderGuard(unittest.TestCase):

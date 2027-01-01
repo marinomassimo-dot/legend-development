@@ -283,6 +283,9 @@ The installer checks the public edition before enabling the timer. Every five
 minutes it checks for a new revision. It compares Pages with the remote and
 local Git modules, tests the nine tools, eleven consultation improvements,
 six memory views and scoped premises, and compares CLI and MCP results.
+If the remote has advanced only this manual, the guard verifies that the
+Pages revision is its ancestor and that this file is the sole difference.
+It tests the published revision and records that revision in the comparison.
 The check can fetch missing objects for a published data update. It verifies
 the reader modules against local `main` before using them. Identical packages
 are tested in place. A changed package passes in isolation
