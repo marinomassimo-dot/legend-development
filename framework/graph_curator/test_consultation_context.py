@@ -2,13 +2,13 @@
 import unittest
 import consultation
 from map_assets import record
-from consultation_context import RECEIPTS, alternatives, enrich
+from consultation_context import RECEIPTS, alternatives, cited_supplements, enrich
 from paper_page import page
 from combinations import decision_preview, comparator_arms
 
 
 def finding(key, inputs, related=()):
-    return dict(id=key, kind="classified finding", path="result.md", details={
+    return dict(id=key, label=key, kind="classified finding", path="result.md", details={
         "consultation": dict(families=inputs, related=related, locators=[]) })
 
 
@@ -70,6 +70,41 @@ class ContextTest(unittest.TestCase):
         self.assertEqual(consultation.compare({"A": old}, {"A": row})[0]["change"], "coverage")
         row["details"]["evidence_scope"] = "Restricted"
         self.assertEqual(consultation.compare({"A": old}, {"A": row})[0]["change"], "revised")
+
+    def test_distinct_supplement_status_and_narrow_dossier_citation(self):
+        node = finding("A", ["pmid-12345678"])
+        link = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9876543/"
+        refs = list(cited_supplements(f"Study [link]({link}). S11E–F and S22. [other](url) S11G."))
+        receipt = dict(record_kind="contemporaneous_receipt", outputs=["result.md"],
+                       study_id=dict(pmid="12345678"), source_locator=link,
+                       evidence_basis=["Reported S11. Supplement not independently examined."])
+        g = enrich(dict(nodes={"A": node}), [(5, receipt)], {"result.md": refs})
+        result = consultation.evidence(g["nodes"], "A")
+        only, = result["receipt_mentions"]
+        self.assertEqual(only["supplement_review"], "explicitly not examined")
+        self.assertEqual(only["dossier_mentions"], [dict(line=1, panel="S11E–F")])
+        self.assertEqual((result["receipt_mention_count"], result["verified_link_count"]), (1, 0))
+
+    def test_specificity_is_a_check_not_an_objection(self):
+        a, b = finding("A", []), finding("B", [])
+        b["details"]["dossier_notes"] = consultation.annotations(["", "4. **Specificity.** 7 of 12."])
+        g = consultation.attach(dict(nodes={"A": a, "B": b}, edges=[("A","B","related question only","","")]))
+        result = consultation.consult(g["nodes"], "r", "dependencies", "A")
+        self.assertEqual(result["objections"], [])
+        check, = result["related_questions"]["items"][0]["checks"]
+        self.assertEqual((check["line"], check["text"]), (2, "7 of 12."))
+
+    def test_delivery_penalty_is_preserved_including_zero_and_hold(self):
+        for penalty in (None, 0, 1):
+            rank = None if penalty is None else 3
+            row = dict(id="pair", components=["a","b"], rank=rank, limit="", test="",
+                       assessment="", evidence=[], findings=[], papers=[])
+            review = dict(revision="r", ranking=[row], delivery=dict(
+                rows=[dict(row, reason="constraint", base_rank=rank, delivery_penalty=penalty)],
+                components={k: dict(sources=[]) for k in row["components"]}))
+            for view in ("brief", "combination"):
+                result = consultation.consult({}, "r", view, "combination:pair", review=review)
+                self.assertEqual(result["comparison"]["delivery"]["delivery_penalty"], penalty)
 
     def test_lateral_neighbors_are_not_votes(self):
         records = {r["id"]: r for r in (
