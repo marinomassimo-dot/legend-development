@@ -53,9 +53,21 @@ def functional_details(row):
     parts.append('</dl><p><strong>Timing precision</strong> · '+e(profile["timing"])+'</p>')
     parts.append('<p><strong>Evidence behind this comparison</strong> · '+e(row["assessment"])+'</p>')
     parts.append('<p>Compare with control and each single agent at comparable useful work.</p>')
-    if row["omissions"]:
+    return "".join(parts) + "</div>"
+
+
+def decision_preview(row, entry):
+    """Reuse the two reviews, including holds. Only exact pairs link to other cards."""
+    e = escape
+    parts = ['<div class="decision-preview">']
+    parts.append('<p><strong>What would change the decision?</strong> '+e(row["test"])+'</p>')
+    if entry:
+        parts.append('<p class="base-only"><strong>Delivery constraint</strong> · '+e(entry["reason"])+'</p>')
+        if entry["test"] != row["test"]:
+            parts.append('<p><strong>Exposure or comparison needed</strong> · '+e(entry["test"])+'</p>')
+    if row.get("omissions"):
         parts.append('<h4>Compare with all three pairs, including the best pair</h4><ul>')
-        for arm in row["omissions"]:
+        for arm in row.get("omissions"):
             name = e(" + ".join(arm["components"]))
             link = (f'<a href="#combination-{arm["id"]}">{name}</a>' if arm["id"]
                     else name+" · No separate entry")
@@ -213,8 +225,7 @@ def validate_delivery(review, rows, version):
 
 
 def delivery_details(review, entry):
-    blocks = [f'<h4>Delivery assessment · {escape(entry["delivery"])}</h4>',
-              f'<p>{escape(entry["reason"])} {escape(entry["test"])}</p>']
+    blocks = [f'<h4>Delivery assessment · {escape(entry["delivery"])}</h4>']
     if entry.get("transfer_sources"):
         blocks.append('<details><summary>Exposure references for this review</summary><p>'
                       + escape(entry["transfer_sources"]) + '</p></details>')
@@ -228,12 +239,13 @@ def delivery_details(review, entry):
         blocks.append("</ul></details>")
     for name in entry["components"]:
         part = review["components"][name]
-        blocks.append('<h4>' + ' · '.join(escape(part[k]) for k in ("form", "route", "evidence")) + '</h4>')
+        blocks.append('<details class="component"><summary>' + ' · '.join(
+            escape(part[k]) for k in ("form", "route", "evidence")) + '</summary>')
         blocks.append('<p>' + ' '.join(escape(part[k]) for k in ("exposure", "bottleneck", "pediatric")) + '</p><ul>')
         for ref in part["sources"]:
             src = review["sources"][ref]
             blocks.append(f'<li><a href="{escape(src["url"])}">{escape(src["locator"])}</a> {escape(src["note"])}</li>')
-        blocks.append('</ul>')
+        blocks.append('</ul></details>')
     return ''.join(blocks)
 
 
@@ -316,9 +328,9 @@ def render(result, nodes):
 <span>{row['evidence']}</span><small>{sign}{trend} {movement}</small>{badge}</div>
 <div class="action"><b>What it acts on</b>{e(row['mechanism'])}</div>
 <div class="assessment"><b>Updated assessment</b>{e(assessment)}{adjusted}</div>
-<details><summary>{summary}</summary>{profile}
+<details><summary>{summary}</summary>{decision_preview(row, item)}{profile}
 <p><strong>Residual risks and uncertainties</strong> · {e(row['limit'])}</p>
-<p><strong>What would change the decision?</strong> {e(row['test'])}</p>
+
 <p><strong>{review_label(row)} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{detail}
 <h4>Related Atlas findings and study records</h4>
 <small>Links can describe individual components, different models or contrary findings. Several entries may reuse one study.</small>

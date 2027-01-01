@@ -16,10 +16,11 @@ from registry_records import SOURCES, heading_lines, identity_token, parse_recor
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "graph_curator"))
 import consultation
+import consultation_context
 
 BASE = "disease-models/wwox/"
 RESEARCH = BASE + "research/"
-LEDGER = BASE + "registries/fulltext_read_receipts.jsonl"
+LEDGER = consultation_context.RECEIPTS
 DRUG = RESEARCH + "drug_repurposing/"
 PORTFOLIO = DRUG + "research_portfolio.tsv"
 CORRECTIONS = DRUG + "portfolio_corrections.tsv"
@@ -191,18 +192,26 @@ def pathograph(g, path, body):
             g.link(ident, ref, "extracted from", row["source_ref"])
 
 
-def verified_receipts(root, files):
-    """Use only the committed ledger. A missing, invalid or withdrawn receipt cannot verify a locator."""
+def ledger_rows(root, files):
+    """One validated, revision-bound read for navigational and evidence uses."""
     if LEDGER not in files:
-        return {}
+        return []
     from fulltext_receipts import active_receipts, validate_ledger_chain
     raw = subprocess.check_output(["git", "cat-file", "blob", files[LEDGER]], cwd=root)
-    rows = [json.loads(line) for line in raw.splitlines() if line.strip()]
+    pairs = [(i, json.loads(line)) for i, line in enumerate(raw.splitlines(), 1) if line.strip()]
+    rows = [r for _, r in pairs]
     if validate_ledger_chain(rows):
-        return {}
-    return {r["event_id"]: r for r in active_receipts(rows)
-            if r.get("record_kind") == "contemporaneous_receipt"
-            and r.get("evidence_depth") in ("partial_fulltext_read", "complete_fulltext_read")}
+        return []
+    lines = {r["event_id"]: i for i, r in pairs}
+    return [(lines[r["event_id"]], r) for r in active_receipts(rows)
+            if r.get("record_kind") == "contemporaneous_receipt"]
+
+
+def verified_receipts(root, files, pairs=None):
+    if pairs is None:
+        pairs = ledger_rows(root, files)
+    return {r["event_id"]: r for _, r in pairs
+            if r.get("evidence_depth") in ("partial_fulltext_read", "complete_fulltext_read")}
 
 
 def manifest(g, path, body, receipts=None):
@@ -633,7 +642,8 @@ def build(root, commit, files):
     g = Graph()
     findings = []
     corrections = ""
-    receipts = verified_receipts(root, files) if any("/deepdive_manifests/" in p for p in files) else {}
+    ledger = ledger_rows(root, files)
+    receipts = verified_receipts(root, files, ledger)
     for path, body in blobs(root, files):
         g.coverage["source files"] += 1
         if finding_file(path):
@@ -679,9 +689,9 @@ def build(root, commit, files):
     attach_dossier_decisions(g)
     inactive = {"finding:" + row["id"].strip(): ("withdrawn" if row.get("withdrawn") else "superseded")
                 for path, row in findings if row.get("withdrawn") or row.get("superseded_by")}
-    return consultation.attach({"commit": commit, "finding_review": review, "inactive": inactive, "nodes": g.nodes,
+    return consultation_context.enrich(consultation.attach({"commit": commit, "finding_review": review, "inactive": inactive, "nodes": g.nodes,
                                 "edges": g.edges, "coverage": dict(g.coverage),
-                                "unresolved": dict(g.unresolved)})
+                                "unresolved": dict(g.unresolved)}), ledger)
 
 
 def compound_register(g, path, body, files):

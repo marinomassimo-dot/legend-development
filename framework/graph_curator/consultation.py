@@ -1,5 +1,6 @@
 """Optional, revision-bound views over the existing public graph and combination reviews."""
 from collections import defaultdict
+import consultation_context
 from itertools import combinations
 import re
 
@@ -14,7 +15,7 @@ ALIASES = (
 MEASURES = (
     ("second response", "second pulse", "second stimulus", "second train", "paired pulse",
      "seconda risposta", "second impulse"),
-    ("recovery", "recovery of inhibition", "inhibitory recovery", "recovery after"),
+    ("recovery of inhibition", "inhibitory recovery", "recovery of inhibitory"),
     ("work", "workload", "matched work", "equal work", "fixed work", "parità di lavoro"),
 )
 FIGURE = re.compile(r"\b(?:Figs?\.?|Figures?)\s+\d+[A-Za-z]?(?:[–-][A-Za-z0-9]+)?"
@@ -55,12 +56,21 @@ def origin(node):
     return {k: node[k] for k in ("id", "path", "line", "anchor") if node.get(k)}
 
 
+def panel_reference(value):
+    """Only numeric figure/table references can enter the low-anchoring index."""
+    match = re.fullmatch(r"(?:Supplementary |Extended Data )?(?:Fig(?:ure)?s?\.?|Tables?|Panels?)\s+"
+                         r"[Ss]?\d{1,3}[A-Za-z]?(?:[-–][A-Za-z0-9]{1,4})?"
+                         r"(?:(?:,\s*(?:and\s+)?|\s+and\s+)[Ss]?\d{1,3}[A-Za-z]?(?:[-–][A-Za-z0-9]{1,4})?)*",
+                         str(value).strip(), re.I)
+    return match.group() if match else ""
+
+
 def passages(node):
     """Only declared observation metadata. Avoid verdicts, prose and result-ranked ordering."""
     d = fields(node)
     tag = re.match(r"^(found|sought)\b", str(d.get("found_or_sought", "")).strip(), re.I)
     return {**origin(node), "surface": d.get("surface", ""),
-            "panel": d.get("panel", d.get("anchor", "")), "status": tag[1].lower() if tag else "unspecified",
+            "panel": panel_reference(d.get("panel", "" if "details" not in node else d.get("anchor", ""))), "status": tag[1].lower() if tag else "unspecified",
             **{k: d[k] for k in ("method", "comparator", "denominator", "sample_size")
                if d.get(k)}}
 
@@ -120,12 +130,15 @@ def attach(graph):
                                 "citation": d.get("figure_citation", ""),
                                 "card": d.get("classification_file", "")})
         # The source limit survives a change of explanation. It is a prompt for review.
+        # Reprojection after publishing can change graph links but keeps dossier-level mentions.
+        locators.extend(row for row in d.get("consultation", {}).get("locators", [])
+                        if row.get("status") == "receipt mention")
         d["consultation"] = dict(
             locators=locators, objections=objections, families=d.get("evidence_sets", []),
             assumptions=assumptions, decision=decisions, unresolved=d.get("evidence_scope", ""),
             papers=papers, source_blob=d.get("source_blob", ""),
-            related=[key for key, rel, _, _ in links if rel == "related question only"
-                     and nodes[key]["kind"] == "classified finding"])
+            related=sorted({key for key, rel, _, _ in links if rel == "related question only"
+                     and nodes[key]["kind"] == "classified finding"}))
     return graph
 
 
@@ -203,7 +216,20 @@ def search(records, query, anchor=None):
               "il", "la", "di", "a", "e", "che", "con", "del", "della"}]
     if not terms:
         raise ValueError("Supply a measurement or named entity")
-    measures = [group for group in MEASURES if any(term in query for term in group)]
+    # Expand only the requested measurement. Preserve other qualifiers (cell, state, etc.).
+    def pattern(phrase):
+        return re.compile(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)")
+
+    phrase_match = pattern(query)
+    term_matches = {t: pattern(t) for t in terms}
+    measures, covered = [], set()
+    for group in MEASURES:
+        expressions = {phrase: pattern(phrase) for phrase in group}
+        requested = [phrase for phrase, expr in expressions.items() if expr.search(query)]
+        if requested:
+            measures.append(expressions)
+            covered.update(word for phrase in requested for word in phrase.split())
+    qualifiers = term_matches.keys() - covered
     for node in records.values():
         if anchor and node["id"] == anchor["id"]:
             continue
@@ -213,9 +239,9 @@ def search(records, query, anchor=None):
         text = " ".join(values.values()).casefold()
         exact = query in (node["label"].casefold(), node["id"].casefold(),
                           values["target_id"].casefold())
-        hit = [k for k, v in values.items() if query in v.casefold()]
+        hit = [k for k, v in values.items() if phrase_match.search(v.casefold())]
         reason = "exact" if exact else "phrase" if hit else ""
-        if not reason and all(t in text for t in terms):
+        if not reason and all(expr.search(text) for expr in term_matches.values()):
             reason = "terms"
         if not reason:
             for hint in hints:
@@ -223,14 +249,15 @@ def search(records, query, anchor=None):
                     reason = "related name"
                     hit = [hint["term"]]
                     break
-        if not reason and measures:
-            hit = [next((phrase for phrase in group if phrase in text), "") for group in measures]
+        if not reason and measures and all(term_matches[t].search(text) for t in qualifiers):
+            hit = [next((phrase for phrase, expr in group.items() if expr.search(text)), "")
+                   for group in measures]
             if all(hit):
                 reason = "related measurement"
         if reason:
             entry = dict(compact(node), match=reason, matched=hit)
             if reason == "related measurement":
-                entry["unmatched_terms"] = [t for t in terms if t not in text]
+                entry["unmatched_terms"] = [t for t, expr in term_matches.items() if not expr.search(text)]
             if anchor:
                 entry["context_differs"] = d.get("context") != fields(anchor).get("context")
             matches.append((("exact", "phrase", "terms", "related name", "related measurement")
@@ -243,13 +270,15 @@ def evidence(records, ident):
     node = records[ident]
     selected = fields(node).get("consultation", {})
     papers = selected.get("papers", []) if selected else [ident]
-    if not papers or any(not re.fullmatch(r"PMID:\d{6,9}", p) for p in papers):
+    mentions = [loc for loc in selected.get("locators", []) if loc.get("status") == "receipt mention"]
+    secondary = sorted({"PMID:" + loc["pmid"] for loc in mentions} - set(papers))
+    if not (papers or secondary) or any(not re.fullmatch(r"PMID:\d{6,9}", p) for p in papers):
         raise ValueError("Choose a PMID or a finding with an explicit paper link")
     items = [passages(n) for n in records.values() if n["kind"] == "source locator"
              and ":".join(n["id"].split(":")[:2]) in papers]
     items.sort(key=lambda r: (r["path"], int(re.search(r"\[(\d+)\]", r["anchor"])[1])
                               if re.fullmatch(r"entries\[\d+\]", r.get("anchor", "")) else -1))
-    return dict(papers=papers, inventory="indexed passages only", items=items,
+    return dict(papers=papers, dossier_inputs=secondary, receipt_mentions=mentions, inventory="indexed passages only", items=items,
                 sources=[origin(records[paper]) for paper in papers if paper in records],
                 coverage="partial or unknown" if items else "no passages indexed",
                 scope="Source metadata only. Open the full document for coverage and comparators. "
@@ -302,7 +331,11 @@ def compare(before, after, ident="", inactive=None):
             if a != b:
                 changed[name] = dict(before=a, after=b)
         if changed:
-            items.append(dict(id=key, change="revised", fields=changed,
+            # Rebuilding an older index can add or remove projection-only fields.
+            derived = {"consultation", "source_blob", "figure_citation"}
+            coverage = {k for k in derived & changed.keys() if k not in old or k not in new}
+            items.append(dict(id=key, change="coverage" if coverage == changed.keys() else "revised",
+                              fields=changed, **({"coverage_fields": sorted(coverage)} if coverage else {}),
                               before=origin(left), after=origin(right)))
     return items
 
@@ -393,8 +426,11 @@ def consult(records, revision, view="brief", node_id="", query="", family="", si
                     scope="Only explicit links. Missing locators leave verification open.")
     if view == "dependencies":
         details = dependencies(records, node, family)
+        lateral = list(consultation_context.alternatives(records, node, family))
         return dict(result, **page(details.pop("items"), offset, limit), **details,
-                    objections=data.get("objections", []))
+                    objections=data.get("objections", []),
+                    related_questions=page(lateral, offset, limit),
+                    navigation="Question links only. Check context, inputs and limits before inferring replication.")
     if view == "history":
         entries = list(data.get("decision", []))
         linked = [records[key] for key in data.get("related", []) if key in records]

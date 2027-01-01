@@ -990,6 +990,90 @@ const navigatorMap = (() => {
       size,
     );
   }
+  function researchLinks(n, box) {
+    const d = n.details || {}, review = d.consultation;
+    if (!review && !/^PMID:\d{6,9}$/.test(n.id)) return;
+    const panel = make('details', '');
+    panel.className = 'nv-lateral nv-evidence';
+    panel.append(make('summary', 'Sources and reading scope'));
+    box.append(panel);
+    const locators = review?.locators || [];
+    const papers = new Set([...(review?.papers || []), ...locators.filter(l => l.pmid).map(l => 'PMID:' + l.pmid)]);
+    if (!review) papers.add(n.id);
+    panel.append(make('p', [d.endpoint, d.reading_depth?.replaceAll('_', ' '), g.commit?.slice(0, 9)].filter(Boolean).join(' · ')));
+    for (const paper of papers) {
+      if (!/^PMID:\d{6,9}$/.test(paper)) continue;
+      const number = paper.slice(5);
+      const indexed = g.public_atlas && (g.nodes[paper]?.kind === 'paper evidence' ||
+        (adjacency.get(paper) || []).some(e => e.r === 'analysis linked to study'));
+      const link = make('a', paper + (indexed ? ' · Evidence first' : ' · PubMed'));
+      link.href = indexed ? 'fonti/PMID' + number + '.html?view=evidence' : 'https://pubmed.ncbi.nlm.nih.gov/' + number + '/';
+      panel.append(link);
+    }
+    for (const l of locators) {
+      const citation = [l.status, l.pmid && 'PMID ' + l.pmid, l.citation || l.anchor,
+        ...(l.supplement_mentions || []), l.line && 'line ' + l.line].filter(Boolean).join(' · ');
+      const line = make('p', citation);
+      if (l.id !== n.id && g.nodes[l.id]) nodeRow(panel, l.id, citation);
+      else {
+        panel.append(line);
+        if (l.status === 'receipt mention') panel.append(make('small', l.scope));
+      }
+    }
+    if (!locators.length) panel.append(make('p', 'No passage linked here. Check the original source.'));
+    if (!review) return;
+    const check = make('details', '');
+    check.className = 'nv-lateral nv-challenge';
+    check.append(make('summary', 'What could change this conclusion?'));
+    box.append(check);
+    if (review.unresolved) check.append(make('p', review.unresolved));
+    for (const item of [...review.objections, ...review.assumptions, ...review.decision]) {
+      if (item.scope === 'dossier' && item.text) {
+        check.append(make('p', 'Dossier · ' + item.relation + ' · line ' + item.line + ' · ' + item.text));
+      } else if (g.nodes[item.id]) nodeRow(check, item.id, item.qualification || item.next_action || item.relation || 'Decision');
+    }
+    const families = review.families;
+    for (const id of families) {
+      const key = 'evidence-set:' + id;
+      const links = (adjacency.get(key) || []).filter(e => e.r === 'analyses input');
+      if (g.nodes[key]) nodeRow(check, key, links.length + ' linked analyses to revisit if this input is excluded');
+    }
+    const seen = new Set([n.id]), candidates = [];
+    const topics = data => new Set((data.target_id || '').toLowerCase().split(' / ').filter(Boolean));
+    const target = topics(d);
+    let frontier = [n.id];
+    for (let hop = 1; hop <= 2; hop++) {
+      const next = [];
+      for (const prior of frontier) {
+        for (const id of g.nodes[prior].details.consultation?.related || []) {
+          if (seen.has(id) || !g.nodes[id]) continue;
+          seen.add(id);
+          next.push(id);
+          const data = g.nodes[id].details, inputs = data.evidence_sets || [];
+          const shared = inputs.filter(key => families.includes(key));
+          const overlap = shared.length ? 'Shares ' + shared.join(', ') :
+            inputs.length && families.length ? 'No declared overlap' : 'Overlap unknown';
+          const via = hop === 2 ? 'via ' + prior : '';
+          const common = [...topics(data)].filter(term => target.has(term));
+          candidates.push([id, [overlap, via, data.endpoint, data.evidence_scope].filter(Boolean).join(' · '), common.length, hop]);
+        }
+      }
+      frontier = next;
+    }
+    if (!families.length) check.append(make('p', 'No input family declared. Overlap unknown.'));
+    if (candidates.length) {
+      candidates.sort((a, b) => b[2] - a[2] || a[3] - b[3] || a[0].localeCompare(b[0]));
+      check.append(make('p', 'Related questions within two links. Check model and endpoint before treating any as independent evidence.'));
+      const list = make('div', '');
+      check.append(list);
+      function display(page) {
+        list.replaceChildren();
+        candidates.slice(page * 3, page * 3 + 3).forEach(([id, label]) => nodeRow(list, id, label));
+        pager(list, candidates.length, page, display, 3);
+      }
+      display(0);
+    }
+  }
   function inspectRecord(id, box) {
     const n = g.nodes[id],
       d = n.details || {};
@@ -1133,6 +1217,7 @@ const navigatorMap = (() => {
     }
     const { near, ids, npage } = displayed;
     inspectRecord(current, side);
+    researchLinks(n, side);
     const bar = make('div', '');
     bar.className = 'nv-nav';
     side.append(bar);
@@ -1242,19 +1327,59 @@ const navigatorMap = (() => {
     renderSide();
     renderTrail();
   }
+  const hints = JSON.parse(el('search-hints')?.textContent || '{}');
   function search() {
     const q = el('nv-search').value.trim().toLowerCase();
     results.replaceChildren();
     if (!q) return;
     const terms = q.split(/\s+/);
-    const matches = indexed.filter((x) =>
-      terms.every((t) => x.title.includes(t) || x.n.id.toLowerCase().includes(t)),
-    );
+    const scope = el('nv-scope').value;
+    if (scope === 'evidence') {
+      const match = /^(?:pmid[: ]*)?(\d{6,9})$/.exec(q);
+      if (!match) return results.append(make('p', 'Enter one PMID to open the recorded index.'));
+      const id = 'PMID:' + match[1];
+      const available = g.public_atlas && (g.nodes[id]?.kind === 'paper evidence' ||
+        (adjacency.get(id) || []).some(e => e.r === 'analysis linked to study'));
+      const link = make('a', available ? 'Open the passage index · ' + id : 'Open on PubMed · ' + id);
+      link.href = available ? 'fonti/PMID' + match[1] + '.html?view=evidence' : 'https://pubmed.ncbi.nlm.nih.gov/' + match[1] + '/';
+      results.append(link, make('p', 'Previous interpretations stay hidden on the index. Source selection can still give clues.'));
+      return;
+    }
+    const matches = indexed.filter(({ n, title }) => {
+      if (!scope) return terms.every(t => title.includes(t) || n.id.toLowerCase().includes(t));
+      const d = n.details || {};
+      const values = scope === 'limits' ? [d.evidence_scope, d.resume_when, d.next_action] : [d.endpoint, d.context, d.target_id];
+      const text = values.filter(Boolean).join(' ').toLowerCase();
+      return terms.every(t => text.includes(t));
+    });
+    for (const [left, a, right, b, relation] of hints.names || []) {
+      if (left.toLowerCase() !== q && right.toLowerCase() !== q) continue;
+      const other = left.toLowerCase() === q ? right : left;
+      action(left + ' (' + a + ') · ' + relation + ' · ' + right + ' (' + b + ') → Search ' + other,
+        () => { el('nv-search').value = other; searchPage = 0; search(); }, results);
+    }
+    if (scope === 'measure') {
+      for (const group of hints.measures || []) {
+        const requested = group.filter(t => (' ' + q + ' ').includes(' ' + t + ' ')).sort((a,b) => b.length - a.length)[0];
+        if (!requested) continue;
+        for (const phrase of group) {
+          if (phrase === requested) continue;
+          const variant = q.replace(requested, phrase);
+          action('Related wording · ' + variant, () => {
+            el('nv-search').value = variant; searchPage = 0; search();
+          }, results);
+        }
+      }
+    }
     const score = (x) => (x.title === q || x.n.id.toLowerCase() === q ? 2 : x.title.startsWith(q) ? 1 : 0);
     matches.sort((a, b) => score(b) - score(a) || compareIds(a.n.id, b.n.id));
     results.append(make('p', matches.length + ' results'));
     const size = 5;
-    for (const x of matches.slice(searchPage * size, (searchPage + 1) * size)) nodeRow(results, x.n.id);
+    for (const {n} of matches.slice(searchPage * size, (searchPage + 1) * size)) {
+      const d = n.details || {};
+      const why = scope === 'limits' ? d.evidence_scope || d.resume_when || d.next_action : scope ? d.endpoint || d.context || d.target_id : '';
+      nodeRow(results, n.id, why);
+    }
     pager(
       results,
       matches.length,
@@ -1266,7 +1391,7 @@ const navigatorMap = (() => {
       size,
     );
   }
-  el('nv-search').oninput = () => {
+  el('nv-scope').onchange = el('nv-search').oninput = () => {
     searchPage = 0;
     search();
   };

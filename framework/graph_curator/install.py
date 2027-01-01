@@ -35,7 +35,7 @@ def install(root, thread, publish_atlas=False):
     private = root / "files/graph-curation/bin/framework"
     for name in (
         "annotations.py",
-        "consultation.py",
+        "consultation.py", "consultation_context.py",
         "combinations.py",
         "catalog.py",
         "records.py",
@@ -86,7 +86,7 @@ def install(root, thread, publish_atlas=False):
     calendars = {"legend-graph-curator": "*-*-* *:00/10:00"}
     if publish_atlas:
         public_bin = root / "files/graph-curation/bin/public-atlas"
-        for name in ("sync_pages.py", "agent_access.py", "map_assets.py", "consultation.py"):
+        for name in ("sync_pages.py", "agent_access.py", "map_assets.py", "consultation.py", "consultation_context.py"):
             atomic(public_bin / name, (here / name).read_bytes())
         sync_script = public_bin / "sync_pages.py"
         jobs["legend-atlas-public-sync"] = (

@@ -2,6 +2,7 @@
 
 from collections import defaultdict
 import hashlib
+import consultation
 from urllib.parse import quote
 
 OPTIONAL_FIELDS = ("consultation", "found_or_sought", "decision", "outcome", "next_action",
@@ -88,8 +89,10 @@ def record(node, revision, *, extended=False):
         for key in OPTIONAL_FIELDS:
             if key in details:
                 result[key] = details[key]
-        if node["kind"] == "source locator" and "anchor" in details:
-            result["panel"] = details["anchor"]
+        if node["kind"] == "source locator":
+            projected = consultation.passages(node)
+            result["found_or_sought"] = projected["status"]
+            result["panel"] = projected["panel"]
     if source:
         result["source"] = source
     if node.get("anchor"):
