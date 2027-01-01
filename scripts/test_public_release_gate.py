@@ -1805,6 +1805,19 @@ class NestedCheckoutTests(unittest.TestCase):
             GATE.is_exempt("grants/call/answers.md", frozenset({"grants/call/answers.md/"})),
             msg="a file entry never gains prefix authority over unrelated paths")
 
+    def test_indexed_lookup_preserves_literal_prefix_and_exact_file_semantics(self) -> None:
+        from itertools import combinations
+        entries = ("", "a", "a/", "a//", "a/b/", "ab/", "/", "α/β/")
+        paths = (*entries, "a/b", "a//b", "ab/c", "abc", "/a", "α/β/γ", "a/b/c",
+                 "a/../c", "a\\b", "a/b/", "a/b")
+        for size in range(len(entries) + 1):
+            for subset in combinations(entries, size):
+                ignored = frozenset(subset)
+                expected = [path for path in paths if path not in ignored and not any(
+                    part.endswith("/") and path.startswith(part) for part in ignored)]
+                self.assertEqual(expected, [path for path in paths if not GATE.is_exempt(path, ignored)],
+                                 msg=subset)
+
     def test_a_nested_checkout_outside_gitignore_is_still_skipped(self) -> None:
         """The case the prefix exemption cannot reach, and the reason pruning also exists.
 

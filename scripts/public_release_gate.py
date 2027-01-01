@@ -127,7 +127,14 @@ def is_exempt(relative: str, exempt: frozenset[str]) -> bool:
     """
     if relative in exempt:
         return True
-    return any(entry.endswith("/") and relative.startswith(entry) for entry in exempt)
+    # Git supplies an indexed set. Every directory entry that could match must
+    # end at a literal slash in this path. Preserve repeated and leading slashes.
+    slash = relative.find("/")
+    while slash != -1:
+        if relative[:slash + 1] in exempt:
+            return True
+        slash = relative.find("/", slash + 1)
+    return False
 
 
 def tracked_paths(root: Path) -> frozenset[str] | None:
