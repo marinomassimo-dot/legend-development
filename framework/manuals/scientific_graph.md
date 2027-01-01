@@ -226,6 +226,47 @@ Check the distributed file hashes before launch. The reader pins the local revis
 
 On a lab host with the MCP SDK installed, register the server in Claude Code from the project root using `claude mcp add --scope local --transport stdio legend_atlas -- /path/to/lab/files/graph-curation/bin/public-atlas/venv/bin/python /path/to/lab/files/graph-curation/bin/public-atlas/agent_access.py`. Fresh sessions can discover the project server from linked worktrees. Check the connection with `claude mcp get legend_atlas`. The Python command provides an alternative for isolated configurations.
 
+### Restore the MCP reader check
+
+PLAN owns this user service. On a new Linux host, use a clean checkout of `main`
+with the published commit available locally, a `development` remote, systemd user
+services, Codex CLI with `queue`, and Python 3.11 or later with the MCP v2 SDK.
+Run from the checkout root. Use the same interpreter for the service and the
+shared Codex reader. For a fresh host with an existing SDK environment:
+
+```sh
+reader="$PWD/files/graph-curation/bin/public-atlas/agent_access.py"
+python="$(python3 -c 'import sys; print(sys.executable)')"
+codex mcp add legend-atlas -- "$python" -B "$reader"
+"$python" -B framework/graph_curator/reader_guard.py --install "$PLAN_THREAD"
+systemctl --user status legend-atlas-mcp-guard.timer
+```
+
+Set `PLAN_THREAD` locally to the current PLAN chat UUID. If `files/hfl20.plan`
+exists, the two bindings must agree. For an existing managed installation, use
+its interpreter and pass `--state-dir` pointing to the directory containing
+`activated.json` and the complete versioned packages. For an existing regular
+reader file, preserve the old installation outside the shared path before
+bootstrapping. Keep bindings, local paths and state outside Git.
+
+The installer checks the public edition before enabling the timer. Every five
+minutes it checks for a new revision. It compares Pages with the remote and
+local Git modules, tests the nine tools, eleven consultation improvements,
+six memory views and scoped premises, and compares CLI and MCP results.
+Identical packages are tested in place. A changed package passes in isolation
+before the shared link is replaced and the checks run again. A failed switch
+restores the previous package. An interrupted switch is recovered on the next
+run. A fresh installation has no previous package to restore.
+
+The default state directory is `~/.local/state/legend/atlas-reader`.
+Read `guard-state.json` for the last passing edition and `guard.log` for
+scheduled runs. Rollback or repeated failure queues one alert to PLAN per
+failure episode. Use the same interpreter and state directory with `--check`
+to repeat the full test. To pause, run
+`systemctl --user disable --now legend-atlas-mcp-guard.timer`.
+The shared path serves new processes. Check `legend_overview` and
+`legend_consult` in an open chat to confirm its catalog.
+
 Pages builds the map from the release revision. Add `--publish-atlas` when installing the curator on a publishing host. Source scans run every ten minutes. Public synchronization checks hourly. On a publishing host, `sync_pages.py` sends the snapshots and current annotations through the public repository gate. Changes to a source version supersede its annotations. The public catalog indexes research cards, bibliographic references, and repository sources. Full-text copies acquired by the lab stay in the local catalog.
 
 Run the reading comparison using `python3 framework/graph_curator/compare_readings.py Ganaxolone --slot 1`. Independent sessions with the same model receive the two filtered register rows, the complete record, or the compact summary. Eight fields are checked against the source. Times include session startup. Provider token counts include context and distinguish cached input. The test measures retrieval after documents have been located.
