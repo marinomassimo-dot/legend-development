@@ -296,8 +296,37 @@ scheduled runs. Rollback or repeated failure queues one alert to PLAN per
 failure episode. Use the same interpreter and state directory with `--check`
 to repeat the full test. To pause, run
 `systemctl --user disable --now legend-atlas-mcp-guard.timer`.
-The shared path serves new processes. Check `legend_overview` and
-`legend_consult` in an open chat to confirm its catalog.
+
+### Verify a reader update in an open Codex chat
+
+A running client can fetch the latest Atlas through an older reader. Check
+the guard's passing **data revision** against Pages and inspect the active
+**reader package** separately. A data-only refresh can reuse the package.
+During publication, wait for the guard to validate the edition.
+
+In the same open chat, compare a real response with a fresh process at the
+same revision. For example, check both dated impacts in
+`turning_points combination:gln-pyruvate` at limit 1 and the independent
+delivery movement for `combination:b2-naca`. With a verified pair, check
+that `changes` for `finding:par-pulse-width` returns the same result with
+and without an explicit `since` set to `previous_revision`. Use a current
+reference case if later movements displace these summaries. A tool count
+alone cannot verify which code answered.
+
+If only existing chats lag after a normal MCP reload, an authorized operator
+can test a connector-only refresh and rollback in an isolated profile.
+On the tested Codex host, changing only the `LEGEND_ATLAS_RELOAD_TOKEN`
+environment value for `legend-atlas` refreshed the cached reader. The value
+was the SHA-256 of the verified module digest map serialized with
+`json.dumps(modules, sort_keys=True).encode()`. Verify the live process
+separately. Preserve existing environment entries. Use the supported configuration
+writer with the expected version, then reload MCP and repeat the same
+queries in the open chats. If the check fails, restore the previous value
+or remove it if originally absent, reload and verify. Leave unrelated
+connectors, chat state and permissions intact. No token change is needed
+for a data-only update.
+
+### Public synchronization
 
 Pages builds the map from the release revision. Add `--publish-atlas` when installing the curator on a publishing host. Source scans run every ten minutes. Public synchronization checks hourly. On a publishing host, `sync_pages.py` sends the snapshots and current annotations through the public repository gate. Changes to a source version supersede its annotations. The public catalog indexes research cards, bibliographic references, and repository sources. Full-text copies acquired by the lab stay in the local catalog.
 
